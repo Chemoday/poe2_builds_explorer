@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import type { Messages } from '../i18n/messages'
 import type { BuildCategory, BuildPack, ClassMeta, DetailFilter, SortMode } from '../types/atlas'
+import UiIcon from './UiIcon.vue'
 
 defineProps<{
   m: Messages
   categories: BuildCategory[]
+  warningsCount: number
   classes: ClassMeta[]
   ascendancies: string[]
   packs: BuildPack[]
@@ -48,7 +50,8 @@ function classBtnCls(name: string, activeName: string) {
       <div class="controls-row">
         <div class="pill-group">
           <button class="btn" :class="{ active: filters.className === 'all' }" @click="emit('setClass', 'all')">
-            {{ m.classAll }}
+            <UiIcon name="cls:all" />
+            <span>{{ m.classAll }}</span>
           </button>
           <button
             v-for="c in classes"
@@ -57,7 +60,8 @@ function classBtnCls(name: string, activeName: string) {
             :class="classBtnCls(c.name, filters.className)"
             @click="emit('setClass', c.name)"
           >
-            {{ c.name }}
+            <UiIcon :name="`cls:${c.name}`" />
+            <span>{{ c.name }}</span>
           </button>
         </div>
 
@@ -82,11 +86,12 @@ function classBtnCls(name: string, activeName: string) {
         </div>
       </div>
 
-      <!-- Secondary row: Categories -> Detail -> Sort -> View -->
+      <!-- Secondary row: Categories -> Warnings (separate) -> Detail -> Sort -> View -->
       <div class="controls-row">
         <div class="pill-group">
           <button class="btn" :class="{ active: filters.category === 'all' }" @click="emit('setCategory', 'all')">
-            {{ m.all }}
+            <UiIcon name="cat:all" />
+            <span>{{ m.all }}</span>
           </button>
           <button
             v-for="cat in categories"
@@ -95,16 +100,28 @@ function classBtnCls(name: string, activeName: string) {
             :class="{
               active: filters.category === cat,
               'pop-btn': cat === 'popular',
-              'trap-btn': cat === 'trap',
             }"
             @click="emit('setCategory', cat)"
           >
-            {{ m.categories[cat] }}
+            <UiIcon :name="`cat:${cat}`" />
+            <span>{{ m.categories[cat] }}</span>
           </button>
           <button class="btn fav-btn" :class="{ active: filters.category === 'fav' }" @click="emit('setCategory', 'fav')">
-            {{ m.favorites }}
+            <UiIcon name="cat:fav" />
+            <span>{{ m.favorites }}</span>
           </button>
         </div>
+
+        <span v-if="warningsCount > 0" class="pill-sep" aria-hidden="true"></span>
+        <button
+          v-if="warningsCount > 0"
+          class="btn trap-btn"
+          :class="{ active: filters.category === 'trap' }"
+          @click="emit('setCategory', 'trap')"
+        >
+          <UiIcon name="cat:trap" />
+          <span>{{ m.statsTraps }} ({{ warningsCount }})</span>
+        </button>
 
         <select class="sel" :value="filters.detail" @change="emit('setDetail', ($event.target as HTMLSelectElement).value as DetailFilter)">
           <option value="all">{{ m.detailAll }}</option>

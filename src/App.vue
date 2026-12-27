@@ -112,11 +112,12 @@ onBeforeUnmount(() => {
     <FilterBar
       :m="store.t.value"
       :categories="store.availableCategories.value"
+      :warnings-count="store.availableWarningsCount.value"
       :classes="store.availableClasses.value"
       :ascendancies="store.availableAscendancies.value"
       :packs="store.allPacks.value"
       :filters="store.filters"
-      @set-category="store.filters.category = $event"
+      @set-category="store.setCategoryFilter"
       @set-class="store.setClassFilter"
       @set-asc="store.filters.ascendancy = $event"
       @set-pack="store.filters.packId = $event"

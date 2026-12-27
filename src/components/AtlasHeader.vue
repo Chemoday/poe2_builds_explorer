@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Messages } from '../i18n/messages'
 import type { Locale } from '../types/atlas'
+import UiIcon from './UiIcon.vue'
 
 defineProps<{
   m: Messages
@@ -49,7 +50,11 @@ const emit = defineEmits<{
             <b style="color:var(--detail-brief)">{{ stats.incomplete }}</b><span>{{ m.statsIncomplete }}</span>
           </button>
           <button type="button" class="stat-pill stat-btn" @click="emit('statClick', 'trap')">
-            <b style="color:var(--trap)">{{ stats.traps }}</b><span>{{ m.statsTraps }}</span>
+            <div style="display:flex;align-items:center;gap:4px">
+              <UiIcon name="cat:trap" style="color:var(--trap)" />
+              <b style="color:var(--trap)">{{ stats.traps }}</b>
+            </div>
+            <span>{{ m.statsTraps }}</span>
           </button>
           <button type="button" class="stat-pill stat-btn" @click="emit('statClick', 'fav')">
             <b style="color:var(--gold)">{{ stats.favs }}</b><span>{{ m.statsFavs }}</span>

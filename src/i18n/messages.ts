@@ -75,7 +75,7 @@ export const MESSAGES: Record<Locale, Messages> = {
       'Hover any highlighted item, gem, support, keystone, or mechanic (click to pin). Use ←/→ or ↑/↓ to browse cards.',
     importBtn: '+ Import JSON',
     all: 'All',
-    favorites: '★ Favorites',
+    favorites: 'Favorites',
     classAll: 'Class: All',
     ascAll: 'Asc: Any',
     roundAll: 'Round: All',
@@ -85,7 +85,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     detailPartial: 'Partial',
     detailBrief: 'Brief',
     detailIncomplete: 'Needs enrichment',
-    detailTrap: 'Trap',
+    detailTrap: 'Warning',
     sortLabel: 'Sort',
     sortModes: {
       default: 'Sort: Default',
@@ -103,7 +103,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     statsBuilds: 'Builds',
     statsFull: 'Full',
     statsIncomplete: 'Partial',
-    statsTraps: 'Traps',
+    statsTraps: 'Warnings',
     statsTooltips: 'Tooltips',
     statsFavs: '★ Fav',
     categories: {
@@ -116,7 +116,7 @@ export const MESSAGES: Record<Locale, Messages> = {
       trigger: 'Trigger',
       staff: 'Staff / Minion',
       tech: 'Tech / Flasks',
-      trap: 'Traps',
+      trap: 'Warnings',
     },
     profileLabels: {
       dmg: 'Damage',
@@ -178,7 +178,7 @@ export const MESSAGES: Record<Locale, Messages> = {
       'Наводи на любую подсвеченную вещь, гем, саппорт, Keystone или механику (клик закрепляет карточку). Переключение: ←/→ или ↑/↓.',
     importBtn: '+ Импорт JSON',
     all: 'Все',
-    favorites: '★ Избранное',
+    favorites: 'Избранное',
     classAll: 'Класс: Все',
     ascAll: 'Asc: Любая',
     roundAll: 'Раунд: Все',
@@ -188,7 +188,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     detailPartial: 'Частичный',
     detailBrief: 'Краткий',
     detailIncomplete: 'На доработку',
-    detailTrap: 'Ловушка',
+    detailTrap: 'Предупреждение',
     sortLabel: 'Сорт',
     sortModes: {
       default: 'Сорт: По умолчанию',
@@ -206,7 +206,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     statsBuilds: 'Билдов',
     statsFull: 'Полных',
     statsIncomplete: 'Partial',
-    statsTraps: 'Ловушки',
+    statsTraps: 'Предупреждения',
     statsTooltips: 'Тултипов',
     statsFavs: '★ Избр.',
     categories: {
@@ -219,7 +219,7 @@ export const MESSAGES: Record<Locale, Messages> = {
       trigger: 'Trigger',
       staff: 'Staff / Minion',
       tech: 'Tech / Флаконы',
-      trap: 'Ловушки',
+      trap: 'Предупреждения',
     },
     profileLabels: {
       dmg: 'Урон',

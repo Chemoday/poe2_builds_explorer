@@ -93,21 +93,32 @@ export function useAtlasStore() {
       'trigger',
       'staff',
       'tech',
-      'trap',
     ]
     const scope =
       filters.className === 'all'
-        ? allBuilds.value
-        : allBuilds.value.filter((b) => b.classes.includes(filters.className))
+        ? allBuilds.value.filter((b) => b.kind !== 'trap')
+        : allBuilds.value.filter((b) => b.kind !== 'trap' && b.classes.includes(filters.className))
     const present = new Set(scope.map((b) => b.category))
     return order.filter((c) => present.has(c))
   })
 
+  const availableWarningsCount = computed<number>(() => {
+    return allBuilds.value.filter(
+      (b) => b.kind === 'trap' && (filters.className === 'all' || b.classes.includes(filters.className)),
+    ).length
+  })
+
   const filteredBuilds = computed(() => {
     const q = filters.query.trim().toLowerCase()
+    const warningsMode = filters.category === 'trap'
     const matched = allBuilds.value.filter((b) => {
-      if (filters.category === 'fav' && !favIds.value.has(b.id)) return false
-      if (filters.category !== 'all' && filters.category !== 'fav' && b.category !== filters.category) return false
+      if (warningsMode) {
+        if (b.kind !== 'trap') return false
+      } else {
+        if (b.kind === 'trap') return false
+        if (filters.category === 'fav' && !favIds.value.has(b.id)) return false
+        if (filters.category !== 'all' && filters.category !== 'fav' && b.category !== filters.category) return false
+      }
       if (filters.className !== 'all' && !b.classes.includes(filters.className)) return false
       if (filters.ascendancy !== 'all') {
         const matchesClassWithAnyAsc =
@@ -116,13 +127,15 @@ export function useAtlasStore() {
       }
       if (filters.round !== 'all' && b.round !== filters.round) return false
       if (filters.packId !== 'all' && b.packId !== filters.packId) return false
-      if (filters.detail === 'incomplete' && b.detailLevel !== 'brief' && b.detailLevel !== 'partial') return false
-      if (
-        filters.detail !== 'all' &&
-        filters.detail !== 'incomplete' &&
-        b.detailLevel !== filters.detail
-      ) {
-        return false
+      if (!warningsMode) {
+        if (filters.detail === 'incomplete' && b.detailLevel !== 'brief' && b.detailLevel !== 'partial') return false
+        if (
+          filters.detail !== 'all' &&
+          filters.detail !== 'incomplete' &&
+          b.detailLevel !== filters.detail
+        ) {
+          return false
+        }
       }
       if (q) {
         const hay = [
@@ -168,6 +181,13 @@ export function useAtlasStore() {
     writeStorage(LS_LOCALE, next)
   }
 
+  function setCategoryFilter(cat: 'all' | 'fav' | BuildCategory) {
+    filters.category = cat
+    if (cat === 'trap') {
+      filters.detail = 'all'
+    }
+  }
+
   function setClassFilter(cls: string) {
     filters.className = cls
     if (cls !== 'all') {
@@ -175,9 +195,14 @@ export function useAtlasStore() {
       if (filters.ascendancy !== 'all' && !meta?.ascendancies.includes(filters.ascendancy)) {
         filters.ascendancy = 'all'
       }
-      const allowedCats = new Set(allBuilds.value.filter((b) => b.classes.includes(cls)).map((b) => b.category))
-      if (filters.category !== 'all' && filters.category !== 'fav' && !allowedCats.has(filters.category)) {
-        filters.category = 'all'
+      if (filters.category === 'trap') {
+        const hasWarnings = allBuilds.value.some((b) => b.kind === 'trap' && b.classes.includes(cls))
+        if (!hasWarnings) filters.category = 'all'
+      } else if (filters.category !== 'all' && filters.category !== 'fav') {
+        const allowedCats = new Set(
+          allBuilds.value.filter((b) => b.kind !== 'trap' && b.classes.includes(cls)).map((b) => b.category),
+        )
+        if (!allowedCats.has(filters.category)) filters.category = 'all'
       }
     }
   }
@@ -305,10 +330,12 @@ export function useAtlasStore() {
     availableClasses,
     availableAscendancies,
     availableCategories,
+    availableWarningsCount,
     filteredBuilds,
     selectedBuild,
     stats,
     setLocale,
+    setCategoryFilter,
     setClassFilter,
     applyStatFilter,
     toggleFav,
