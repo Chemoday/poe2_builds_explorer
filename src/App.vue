@@ -69,16 +69,32 @@ watch(
   () => store.pushHash(),
 )
 
+let controlsObserver: ResizeObserver | null = null
+
+function updateControlsHeight() {
+  const el = document.querySelector('.controls') as HTMLElement | null
+  if (!el) return
+  document.documentElement.style.setProperty('--controls-h', `${Math.ceil(el.getBoundingClientRect().height)}px`)
+}
+
 onMounted(() => {
   document.documentElement.lang = store.locale.value
   store.loadData()
   document.addEventListener('keydown', onKeydown)
   document.addEventListener('click', onGlobalClick)
+  updateControlsHeight()
+  const controlsEl = document.querySelector('.controls')
+  if (controlsEl && typeof ResizeObserver !== 'undefined') {
+    controlsObserver = new ResizeObserver(() => updateControlsHeight())
+    controlsObserver.observe(controlsEl)
+  }
 })
 
 onBeforeUnmount(() => {
   document.removeEventListener('keydown', onKeydown)
   document.removeEventListener('click', onGlobalClick)
+  controlsObserver?.disconnect()
+  controlsObserver = null
 })
 </script>
 

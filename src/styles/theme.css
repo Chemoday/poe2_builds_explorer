@@ -41,6 +41,7 @@
   --cls-merc: #d8c06e;
   --cls-huntress: #f09574;
   --cls-warrior: #e06d5c;
+  --controls-h: 112px;
   --shadow: 0 20px 52px rgba(0, 0, 0, 0.68);
 }
 
@@ -199,6 +200,46 @@ a {
   border-color: var(--cls-ranger);
   color: #c8fbe0;
 }
+.btn.cls-pill-witch.active {
+  background: rgba(209, 124, 255, 0.18);
+  border-color: var(--cls-witch);
+  color: #f0d4ff;
+}
+.btn.cls-pill-druid.active {
+  background: rgba(143, 209, 92, 0.18);
+  border-color: var(--cls-druid);
+  color: #ddf5c4;
+}
+.btn.cls-pill-monk.active {
+  background: rgba(86, 207, 255, 0.18);
+  border-color: var(--cls-monk);
+  color: #cceeff;
+}
+.btn.cls-pill-shadow.active {
+  background: rgba(155, 136, 214, 0.18);
+  border-color: var(--cls-shadow);
+  color: #e0d9fa;
+}
+.btn.cls-pill-duelist.active {
+  background: rgba(230, 157, 92, 0.18);
+  border-color: var(--cls-duelist);
+  color: #ffe0c2;
+}
+.btn.cls-pill-mercenary.active {
+  background: rgba(216, 192, 110, 0.18);
+  border-color: var(--cls-merc);
+  color: #f7ecc2;
+}
+.btn.cls-pill-huntress.active {
+  background: rgba(240, 149, 116, 0.18);
+  border-color: var(--cls-huntress);
+  color: #ffdcd0;
+}
+.btn.cls-pill-warrior.active {
+  background: rgba(224, 109, 92, 0.18);
+  border-color: var(--cls-warrior);
+  color: #ffd1cb;
+}
 .pill-group {
   display: flex;
   flex-wrap: wrap;
@@ -296,11 +337,11 @@ a {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: calc(100vh - 150px);
+  max-height: calc(100vh - var(--controls-h) - 32px);
   overflow-y: auto;
   padding-right: 4px;
   position: sticky;
-  top: 126px;
+  top: calc(var(--controls-h) + 14px);
 }
 .nav-card {
   background: var(--panel);
@@ -670,6 +711,36 @@ a {
   background: rgba(143, 209, 92, 0.14);
   color: #c2eb9e;
   border-color: rgba(143, 209, 92, 0.35);
+}
+.b-cls-monk {
+  background: rgba(86, 207, 255, 0.14);
+  color: #a8e6ff;
+  border-color: rgba(86, 207, 255, 0.35);
+}
+.b-cls-shadow {
+  background: rgba(155, 136, 214, 0.14);
+  color: #cfc5f2;
+  border-color: rgba(155, 136, 214, 0.35);
+}
+.b-cls-duelist {
+  background: rgba(230, 157, 92, 0.14);
+  color: #ffd0a6;
+  border-color: rgba(230, 157, 92, 0.35);
+}
+.b-cls-mercenary {
+  background: rgba(216, 192, 110, 0.14);
+  color: #f0e1a8;
+  border-color: rgba(216, 192, 110, 0.35);
+}
+.b-cls-huntress {
+  background: rgba(240, 149, 116, 0.14);
+  color: #ffc8b5;
+  border-color: rgba(240, 149, 116, 0.35);
+}
+.b-cls-warrior {
+  background: rgba(224, 109, 92, 0.14);
+  color: #ffbeb6;
+  border-color: rgba(224, 109, 92, 0.35);
 }
 .sort-badge {
   font-size: 10px;
