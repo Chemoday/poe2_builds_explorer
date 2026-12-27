@@ -17,7 +17,7 @@
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
-  "statusNote": "OVER BUDGET: built around Headhunter (about 315 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. Kept as an idea; a version without it has not been checked. builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
+  "statusNote": "OVER BUDGET: the reference characters wear Headhunter (about 315 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. It is a general clear-speed belt, not the mechanic of the build; a version without it has not been checked. builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
   "tags": [
     "Over budget",
     "Meta #6",
@@ -31,7 +31,6 @@
     "Headhunter"
   ],
   "keyUniques": [
-    "Headhunter",
     "Vilenta's Propulsion",
     "Lundara's Gale",
     "Morgana's Tempest",
