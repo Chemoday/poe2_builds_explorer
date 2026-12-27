@@ -1,37 +1,81 @@
-# PoE2 Build Atlas (`my_tools/build_atlas/`)
+# PoE2 Build Atlas Planner (`my_tools/build_atlas/`)
 
-Unified Vue 3 + Vite + TypeScript build atlas for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)**.
-Default UI language is **English (`lang="en"`)** with a live `EN / RU` switcher in the header. All PoE2 game entity names are strictly English.
+Unified Vue 3 + Vite + TypeScript build atlas and planner for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)**.
+Default UI language is **English (`lang="en"`)** with a live `EN / RU` switcher in the top-right corner. All repository code, docs, and PoE2 game entity names are strictly English (only `src/i18n/messages.ts` holds localized UI strings).
 
-## Quick Start
+## Prerequisites
+- **Node.js** 18+ (tested on `v24.2.0`) and **npm**
+- **Python 3** (stdlib only for `scripts/sync_entities.py` and `scripts/serve.py`)
+- Local `poe2brain` data (read-only defaults; override via env vars if needed):
+  - `POE2BRAIN_DB` → `../../poe2brain/data/poe2.sqlite`
+  - `POE2BRAIN_CACHE` → `~/.cache/poe2brain` (`builds.sqlite`, `http/*poe2scout*.json`)
+  - `POE2_PRICE_BOOK` → `../../brainstorming/2026-12-26_sorceress/prices/book.json`
 
+## Launch Instructions
+
+### 1. First-time setup
 ```bash
-cd my_tools/build_atlas
+cd /home/chemoday/projects/poe2char/my_tools/build_atlas
 npm install
-npm run dev      # runs sync_entities.py + starts Vite dev server
 ```
 
-### Build & Serve (multi-file — use HTTP, not `file://`)
+### 2. Development mode (hot reload)
+```bash
+npm run dev
+```
+Runs `scripts/sync_entities.py` and starts Vite on `http://localhost:5173/`.
+
+### 3. Production build & local HTTP server (recommended)
+This is a **multi-file** Vite app — always serve `dist/` over HTTP (opening `dist/index.html` directly via `file://` fails due to browser CORS restrictions on `fetch('./data/*.json')` and ES modules).
+
 ```bash
 npm run verify   # sync + vitest + vue-tsc + vite build
-npm run serve    # serves dist/ via stdlib HTTP at http://127.0.0.1:4173/
+npm run serve    # serves dist/ at http://127.0.0.1:4173/
 ```
 
-## Adding / Enriching Builds (one-file-per-build)
-- Each pack lives at `data/packs/<packId>/pack.json` with one JSON file per card in `data/packs/<packId>/builds/<build-id>.json`.
-- Schema: `data/schema/build-pack.schema.json`.
-- `npm run sync` validates every card, resolves all entities/icons read-only from `poe2.sqlite` + `data/entity_overrides.json`, attaches cached `poe2scout` prices (`public/data/prices.json`), computes `detailLevel` (`full` / `partial` / `brief` / `trap`), and outputs `public/data/incomplete_queue.json` for enrichment agents.
-- Override env vars: `POE2BRAIN_DB`, `POE2BRAIN_CACHE`, `POE2_PRICE_BOOK`.
+### 4. Opening from Windows host (WSL2)
+If `127.0.0.1` is not reachable from your Windows browser, bind to `0.0.0.0`:
+```bash
+python3 scripts/serve.py --host 0.0.0.0 --port 4173
+```
+Then open **`http://localhost:4173/`** in Windows (or `http://<WSL-IP>:4173/`, checking `<WSL-IP>` with `hostname -I`).
 
-## Browser Import
-Click **`+ Import JSON`** in the header to load a `BuildPack v1` or single `BuildCard` JSON file directly into `localStorage` (with schema validation, export, and removal).
+For Vite dev mode from Windows:
+```bash
+npm run sync && npx vite --host 0.0.0.0 --port 5173
+```
 
-## Layout
-- `data/packs/` — canonical one-file-per-build source (`ranger-bow-spear`: 34, `sorceress-spell`: 48)
-- `data/entity_overrides.json` — patch-drift & disambiguation overrides (`validForPatch`, `reason`)
-- `scripts/migrate_legacy.py` — one-shot read-only converter from the archival HTML/JSON atlases
-- `scripts/sync_entities.py` — validator + `public/data/*.json` builder
-- `scripts/serve.py` — zero-dependency HTTP server for `dist/`
-- `src/` — Vue 3 `<script setup lang="ts">` app (no `v-html`, zero undefined CSS vars)
+## Available npm Scripts
+| Script | What it does |
+|---|---|
+| `npm run sync` | Validates all `data/packs/*/builds/*.json` cards against `poe2.sqlite` + `entity_overrides.json`, attaches cached prices, and atomically writes `public/data/*.json` |
+| `npm run dev` | Runs `sync`, then starts Vite dev server |
+| `npm run test` | Runs Vitest suites (`richText`, `store`, `cssVars`, `dataIntegrity`) |
+| `npm run build` | Runs `sync`, `vue-tsc --noEmit`, and multi-file `vite build` into `dist/` |
+| `npm run verify` | Full check: `sync` + `test` + `build` |
+| `npm run preview` | Vite's built-in preview server for `dist/` |
+| `npm run serve` | Zero-dependency Python HTTP server for `dist/` (`scripts/serve.py`) |
+| `npm run migrate` | One-shot read-only migration from archival HTML/JSON atlases |
+
+## Adding, Discovering & Enriching Builds (`one-file-per-build`)
+- Each pack lives at `data/packs/<packId>/pack.json` with one JSON file per card in `data/packs/<packId>/builds/<build-id>.json` (validated against `data/schema/build-pack.schema.json`).
+- After editing or adding cards, run `npm run verify` to refresh `public/data/*.json` and `dist/`.
+- Unfinished cards (`brief` / `partial`) are automatically listed in `public/data/incomplete_queue.json`.
+- Click **`+ Import JSON`** in the header to temporarily load a `BuildPack v1` or single `BuildCard` `.json` file into `localStorage` (with validation, export, and removal).
+
+## Troubleshooting
+- **Blank screen / "Failed to load atlas data":** make sure you opened the app via HTTP (`npm run dev` / `npm run serve`), not `file://`.
+- **Port 4173 already in use:** pass another port (`python3 scripts/serve.py --host 0.0.0.0 --port 4180`).
+- **Missing prices / `no feed`:** run with `python3 scripts/sync_entities.py --allow-missing-prices` if the local `poe2scout` cache is absent.
+- **Patch drift warnings (`WARN: Override ...`):** `poe2.sqlite` updated past `1.0.0–1.0.1` — review entries in `data/entity_overrides.json` marked `"reason": "patch_drift"`.
+
+## Repository Layout
+- `data/packs/` — canonical one-file-per-build packs (`ranger-bow-spear`: 34, `sorceress-spell`: 48)
+- `data/schema/build-pack.schema.json` — `BuildCard v1` JSON Schema
+- `data/entity_overrides.json` — patch-drift & disambiguation overrides (`reason`, `validForPatch`)
+- `public/data/` — generated runtime JSON (`manifest`, `classes`, `entities`, `packs`, `prices`, `incomplete_queue`)
+- `scripts/` — `sync_entities.py`, `serve.py`, `migrate_legacy.py`
+- `src/` — Vue 3 `<script setup lang="ts">` app (zero `v-html`, all 10 PoE2 classes styled, dynamic sticky filter height)
+- `src/i18n/messages.ts` — UI localization (`en` default, `ru` toggle)
 - `tests/` — Vitest suites (`richText`, `store`, `cssVars`, `dataIntegrity`)
 - `SKILL.md` & `skills/` — agent playbooks (`discover-builds.md`, `add-passive-tree-pob.md`, `enrich-build-card.md`)
