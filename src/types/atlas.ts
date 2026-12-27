@@ -29,6 +29,12 @@ export interface BuildProfile {
   novelty: number | null
 }
 
+export interface ReferenceLink {
+  label: string
+  url: string
+  kind: 'ninja' | 'pob' | 'guide'
+}
+
 export interface BuildProvenance {
   source: string
   patchVerified: string
@@ -97,6 +103,7 @@ export interface BuildCard {
   status: BuildStatus
   statusNote: string
   tags: string[]
+  referenceLinks?: ReferenceLink[]
   primaryIcons: string[]
   keyUniques: string[]
   entities: string[]

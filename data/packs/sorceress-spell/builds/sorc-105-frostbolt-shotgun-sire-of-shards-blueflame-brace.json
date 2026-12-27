@@ -109,5 +109,22 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Livingbombbb (Disciple of Varashta L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jakeyone07-6448/Livingbombbb",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Czrekdziej (Chronomancer L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Kaloryferpl-6061/Czrekdziej",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: PowerPuffGurl (Chronomancer L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Peeniksenvenytin-0426/PowerPuffGurl",
+      "kind": "ninja"
+    }
+  ]
 }

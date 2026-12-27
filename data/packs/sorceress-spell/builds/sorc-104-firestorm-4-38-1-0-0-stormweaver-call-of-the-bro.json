@@ -105,5 +105,22 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: 只會玩法師 (Stormweaver L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gldmyin-6061/%E5%8F%AA%E6%9C%83%E7%8E%A9%E6%B3%95%E5%B8%AB",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: MrTitan_Sorc (Disciple of Varashta L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/MrTitan-7839/MrTitan_Sorc",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: BeatRox (Stormweaver L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BeatRock82-0006/BeatRox",
+      "kind": "ninja"
+    }
+  ]
 }

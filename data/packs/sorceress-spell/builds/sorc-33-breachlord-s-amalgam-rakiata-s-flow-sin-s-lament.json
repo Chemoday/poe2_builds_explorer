@@ -91,5 +91,17 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: IzbitMigrantom (Chronomancer L91)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/withmepain-6615/IzbitMigrantom",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: LABPEELO (Shaman L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/osmonautti-6866/LABPEELO",
+      "kind": "ninja"
+    }
+  ]
 }

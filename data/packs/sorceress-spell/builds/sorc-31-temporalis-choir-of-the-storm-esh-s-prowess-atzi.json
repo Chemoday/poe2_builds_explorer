@@ -90,5 +90,12 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: 드루한판 (Oracle L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EC%A0%84%EC%82%AC%EB%9D%BC%EA%B4%9C%EC%B0%AC%EC%95%84-4504/%EB%93%9C%EB%A3%A8%ED%95%9C%ED%8C%90",
+      "kind": "ninja"
+    }
+  ]
 }

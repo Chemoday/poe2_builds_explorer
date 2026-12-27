@@ -111,6 +111,16 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
       status,
       statusNote: String(r.statusNote || ''),
       tags: Array.isArray(r.tags) ? r.tags.filter((x): x is string => typeof x === 'string') : [],
+      referenceLinks: Array.isArray(r.referenceLinks)
+        ? r.referenceLinks
+            .filter((x): x is Record<string, unknown> => Boolean(x && typeof x === 'object'))
+            .map((x) => ({
+              label: String(x.label || 'Link'),
+              url: safeHttpsUrl(typeof x.url === 'string' ? x.url : null) || '',
+              kind: (x.kind === 'pob' || x.kind === 'guide' ? x.kind : 'ninja') as 'ninja' | 'pob' | 'guide',
+            }))
+            .filter((x) => Boolean(x.url))
+        : [],
       primaryIcons: Array.isArray(r.primaryIcons)
         ? r.primaryIcons.filter((x): x is string => typeof x === 'string')
         : [],

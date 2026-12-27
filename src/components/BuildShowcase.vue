@@ -4,6 +4,7 @@ import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, EntityEntry, GuideTab, PricesData, SortMode } from '../types/atlas'
 import { scoreOf } from '../utils/scoring'
+import { safeHttpsUrl } from '../utils/security'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
 import RichText from './RichText.vue'
@@ -37,6 +38,12 @@ const scoreText = computed(() => {
   if (v === null) return '—'
   return props.sortMode === 'total' ? `★ ${v.toFixed(1)}` : `${v}/5`
 })
+
+const safeLinks = computed(() =>
+  (props.build.referenceLinks || [])
+    .map((ln) => ({ ...ln, safeUrl: safeHttpsUrl(ln.url) }))
+    .filter((ln): ln is { label: string; url: string; kind: 'ninja' | 'pob' | 'guide'; safeUrl: string } => Boolean(ln.safeUrl)),
+)
 
 const pricedItems = computed(() => {
   if (!props.prices) return []
@@ -79,6 +86,19 @@ function classBadgeClass(cls: string): string {
           <span>{{ build.provenance.verifiedInGame ? m.verifiedInGameYes : m.verifiedInGameNo }}</span>
           <span>Updated: {{ build.provenance.updatedAt }}</span>
           <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
+        </div>
+        <div v-if="safeLinks.length" class="ref-links">
+          <a
+            v-for="ln in safeLinks"
+            :key="ln.safeUrl"
+            :href="ln.safeUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ref-pill"
+            :class="`ref-${ln.kind}`"
+          >
+            {{ ln.label }} ↗
+          </a>
         </div>
       </div>
 

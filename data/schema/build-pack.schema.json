@@ -71,6 +71,18 @@
     "status": { "enum": ["verified", "partial", "needs_test", "deprecated"] },
     "statusNote": { "type": "string" },
     "tags": { "type": "array", "items": { "type": "string" } },
+    "referenceLinks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "url", "kind"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "pattern": "^https://" },
+          "kind": { "enum": ["ninja", "pob", "guide"] }
+        }
+      }
+    },
     "primaryIcons": { "type": "array", "items": { "type": "string" } },
     "keyUniques": { "type": "array", "items": { "type": "string" } },
     "entities": { "type": "array", "items": { "type": "string" } },

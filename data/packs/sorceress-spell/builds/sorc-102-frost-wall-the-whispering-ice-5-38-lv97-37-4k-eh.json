@@ -106,5 +106,27 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: LmZSorc (Disciple of Varashta L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lemosvini-5893/LmZSorc",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Dwoxsorc (Disciple of Varashta L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/D_wox-4831/Dwoxsorc",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Enividivindicta (Chronomancer L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Pjotter231-3502/Enividivindicta",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: gwens_nova (Disciple of Varashta L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DOMV101-4812/gwens_nova",
+      "kind": "ninja"
+    }
+  ]
 }

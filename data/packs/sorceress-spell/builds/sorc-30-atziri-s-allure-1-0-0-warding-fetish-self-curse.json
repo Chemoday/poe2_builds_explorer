@@ -94,5 +94,12 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: sizemog (Gemling Legionnaire L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/pjs-8533/sizemog",
+      "kind": "ninja"
+    }
+  ]
 }

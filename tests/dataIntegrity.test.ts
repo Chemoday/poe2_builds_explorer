@@ -55,4 +55,18 @@ describe('public/data integrity', () => {
     expect(prices.exPerDiv).toBeGreaterThan(100)
     expect(prices.items['Prism of Belief']?.priceKind).toBe('floor_random')
   })
+
+  it('has valid https:// poe.ninja referenceLinks on meta builds', () => {
+    const all = packs.flatMap((p) => p.builds)
+    for (const b of all) {
+      for (const ln of b.referenceLinks ?? []) {
+        expect(ln.url.startsWith('https://'), `${b.id}:${ln.label}`).toBe(true)
+      }
+    }
+    const metaIds = [101, 102, 103, 104, 105, 106]
+    for (const lid of metaIds) {
+      const card = all.find((b) => b.packId === 'sorceress-spell' && b.legacyId === lid)
+      expect(card?.referenceLinks?.length ?? 0, `sorc #${lid}`).toBeGreaterThan(0)
+    }
+  })
 })

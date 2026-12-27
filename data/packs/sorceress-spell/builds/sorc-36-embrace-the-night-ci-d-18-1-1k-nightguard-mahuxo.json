@@ -90,5 +90,12 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: wudijo_shadowww (Infiltrator L99)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/wudijo-5623/wudijo_shadowww",
+      "kind": "ninja"
+    }
+  ]
 }

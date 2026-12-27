@@ -91,5 +91,12 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: GoblinDeez_ (Infernalist L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/bvidac1-3581/GoblinDeez_",
+      "kind": "ninja"
+    }
+  ]
 }

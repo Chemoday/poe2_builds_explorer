@@ -94,5 +94,17 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Laxzethor (Lich L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/StephanLogan-6314/Laxzethor",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: PadsTheMage (Titan L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Pads-1893/PadsTheMage",
+      "kind": "ninja"
+    }
+  ]
 }

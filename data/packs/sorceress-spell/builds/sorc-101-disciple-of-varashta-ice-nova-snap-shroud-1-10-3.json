@@ -372,5 +372,27 @@
       "Не роллить Chaos Resistance — Chaos Inoculation даёт полный иммунитет к Chaos и Bleeding.",
       "Не собирать посох +Cold, если целитесь в ArcNova или Spark (им нужен +All Spell)."
     ]
-  }
+  },
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: TsoathanPearl (Disciple of Varashta L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ApathyXVII-2550/TsoathanPearl",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: EZMT_Nova (Disciple of Varashta L91)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/XCourageExX-5098/EZMT_Nova",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: MrFitcraft (Disciple of Varashta L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/HououinKyouma-5919/MrFitcraft",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: pyrenoxx (Disciple of Varashta L91)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/L%C3%A1zl%C3%B3%C3%B3-5077/pyrenoxx",
+      "kind": "ninja"
+    }
+  ]
 }

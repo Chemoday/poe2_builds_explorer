@@ -104,5 +104,22 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: 肥腸的前奏 (Disciple of Varashta L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/vsmallfish-7344/%E8%82%A5%E8%85%B8%E7%9A%84%E5%89%8D%E5%A5%8F",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Yennefer_cow (Stormweaver L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DaGlockSaint-9136/Yennefer_cow",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: EdDy_Ussypeople_club (Stormweaver L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tmmntbyz-2788/EdDy_Ussypeople_club",
+      "kind": "ninja"
+    }
+  ]
 }

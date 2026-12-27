@@ -111,5 +111,27 @@
     "updatedBy": "migration",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Spellcasterisdead (Disciple of Varashta L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tannoobkod-2311/Spellcasterisdead",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Syxsta_Spork (Disciple of Varashta L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Syxsta-5715/Syxsta_Spork",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Triggerdeezcometnutz (Disciple of Varashta L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/J0NESCHR-6906/Triggerdeezcometnutz",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: IdoItAllTheTime (Chronomancer L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Gomilka-5682/IdoItAllTheTime",
+      "kind": "ninja"
+    }
+  ]
 }

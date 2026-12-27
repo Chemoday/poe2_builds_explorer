@@ -38,6 +38,7 @@ export interface Messages {
   priceNoFeed: string
   priceFloorNote: string
   entitiesTitle: string
+  linksTitle: string
   guideTabs: Record<'overview' | 'skills' | 'gear' | 'tree' | 'prog' | 'dont', string>
   coreGems: string
   altGems: string
@@ -133,6 +134,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     priceNoFeed: 'no feed',
     priceFloorNote: 'floor / random roll',
     entitiesTitle: 'Referenced Entities',
+    linksTitle: 'Reference Links / PoB',
     guideTabs: {
       overview: 'Overview',
       skills: 'Skills & Links',
@@ -235,6 +237,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     priceNoFeed: 'нет фида',
     priceFloorNote: 'пол / случ. ролл',
     entitiesTitle: 'Сущности карточки',
+    linksTitle: 'Ссылки / PoB',
     guideTabs: {
       overview: 'Обзор',
       skills: 'Скиллы и линки',
