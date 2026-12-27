@@ -4,7 +4,7 @@
   "legacyId": 36,
   "kind": "build",
   "title": "Embrace the Night + CI (d=18, 1.1k Nightguard!) и Mahuxotl's Soul Cores",
-  "short": "Lv99 пруф wudijo_shadowww: 0 Spirit взамен на 1,090 Nightguard поверх 10k ES! Плюс 333% Soul Cores",
+  "short": "Lv99 hc_ssf пруф wudijo_shadowww: 0 Spirit взамен на 1,090 Nightguard поверх 10k ES! Плюс 333% Soul Cores",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Embrace the Night — новый 1.0.0 keystone (d=18 от INT старта 54447!). Пруф: wudijo_shadowww L99 Infiltrator (32,225 EHP, 10,095 ES, CI + Embrace the Night).",
+  "statusNote": "Embrace the Night — новый 1.0.0 keystone (d=18 от INT старта 54447!). Пруф: wudijo_shadowww L99 Infiltrator (hc_ssf; 32,225 EHP, 10,095 ES, CI + Embrace the Night).",
   "tags": [
     "1.0.0 Keystone",
     "Lv99 Tank Proof",
@@ -66,7 +66,7 @@
     ]
   ],
   "mechanics": [
-    "<b>[[Embrace the Night]]</b> (новинка <b>1.0.0</b>, всего <b><code>d=18</code></b> от INT старта Sorceress!): забирает весь Spirit, но даёт <b>100 + 10/уровень [[Nightguard]]</b> (~1,000 на Lv90!). Любой урон по ES/Life сначала <b>резервирует Nightguard на 5 секунд</b> (как щит-поглотитель ваншотов поверх ES!). Пруф: <b>wudijo_shadowww (Lv99!)</b> с CI = 32,225 EHP / 10,095 ES.",
+    "<b>[[Embrace the Night]]</b> (новинка <b>1.0.0</b>, всего <b><code>d=18</code></b> от INT старта Sorceress!): забирает весь Spirit, но даёт <b>100 + 10/уровень [[Nightguard]]</b> (~1,000 на Lv90!). Любой урон по ES/Life сначала <b>резервирует Nightguard на 5 секунд</b> (как щит-поглотитель ваншотов поверх ES!). Пруф: <b>wudijo_shadowww (Lv99, hc_ssf!)</b> с CI = 32,225 EHP / 10,095 ES.",
     "Если нужен Spirit, есть альтернативный защитный стек: [[Mahuxotl's Machination]] (<b>66–333% increased effect of Socketed Soul Cores</b> → до 4.33× [[Atmohua's Soul Core of Retreat]]!) + [[Atziri's Splendour]] (6× Soul Cores как шлем!) + [[Aegis Aurora]] / [[Alkem Eira]].",
     "Свежие <b>1.0.0</b> защитные реворки для гибридов: [[Keeper of the Arc]] (<code>Runic Influx</code>), [[Nightscale]] (<code>Siren's Scales</code> режет Phys+Cold хиты за ману), [[Icetomb]] (<code>Arctic Tomb</code> +75% Cold Res), [[Shavronne's Satchel]] (Life Flask → ES!)."
   ],
@@ -93,7 +93,7 @@
   "deepGuide": null,
   "referenceLinks": [
     {
-      "label": "poe.ninja: wudijo_shadowww (Infiltrator L99)",
+      "label": "poe.ninja: wudijo_shadowww (Infiltrator L99, hc_ssf)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/wudijo-5623/wudijo_shadowww",
       "kind": "ninja"
     }

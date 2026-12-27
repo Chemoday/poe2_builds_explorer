@@ -17,9 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines) — 0/161 в builds.sqlite; Spirit Mirror of Refraction проверен отдельно от понерфленного Atziri's Rule.",
+  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Spirit Mirror of Refraction проверен отдельно от понерфленного Atziri's Rule.",
   "tags": [
-    "Sleeper 0/161",
+    "Not seen in sample",
     "1.0.0 Power Stack",
     "Projectile Nova",
     "Risky"
@@ -68,7 +68,7 @@
   ],
   "mechanics": [
     "Отдельный от понерфленного <code>Atziri's Rule</code> Spirit-скилл <b>[[Mirror of Refraction]]</b> периодически создаёт зеркала: попадание Spell Projectile разбивает зеркало, <b>копируя снаряды в нову</b> (отлично с [[Frostbolt]] / [[Spark]] / [[Ball Lightning]] / [[Eye of Winter]]!).",
-    "Реворк <b>1.0.0</b> [[Redflare Conduit]] (<code>0/161</code> слипер!): <b>+3 Max Power Charges</b> + 20% шанс Power Charge on Hit + 80–100% Evasion/ES. В паре с [[Serpent's Egg]] (<code>×2</code> генерация зарядов!) и [[Powertread]] (<code>+1 Max Power</code>, <code>Power Leylines</code>) даёт поток зарядов для [[Abyssal Apparition]].",
+    "Реворк <b>1.0.0</b> [[Redflare Conduit]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>+3 Max Power Charges</b> + 20% шанс Power Charge on Hit + 80–100% Evasion/ES. В паре с [[Serpent's Egg]] (<code>×2</code> генерация зарядов!) и [[Powertread]] (<code>+1 Max Power</code>, <code>Power Leylines</code>) даёт поток зарядов для [[Abyssal Apparition]].",
     "Дополнительно [[Rondel of Fragility]] (1.0.0): встроенный [[Empower Medallion]] (канальное усиление статов самого амулета!)."
   ],
   "caveats": [

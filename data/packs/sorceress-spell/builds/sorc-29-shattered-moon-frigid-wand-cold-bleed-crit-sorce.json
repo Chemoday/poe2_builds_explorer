@@ -4,7 +4,7 @@
   "legacyId": 29,
   "kind": "build",
   "title": "Shattered Moon (Frigid Wand!): Cold-Bleed Crit Sorceress",
-  "short": "Слипер 0/161! Новая 1.0.0 палочка (не лук!): +51–63% more Cold, Bleed на критах спеллами + Bloodmoon Crystals",
+  "short": "Не в выборке (0/38 Sorceress sc_trade)! Новая 1.0.0 палочка (не лук!): +51–63% more Cold, Bleed на критах спеллами + Bloodmoon Crystals",
   "classes": [
     "Sorceress"
   ],
@@ -16,9 +16,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Shattered Moon — новый 1.0.0 Frigid Wand (0/161 в builds.sqlite!). Точные моды проверены в poe2.sqlite + patch_feed; проверить в игре скейлинг Bloodmoon Crystals от Spell/Cold.",
+  "statusNote": "Shattered Moon — новый 1.0.0 Frigid Wand (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27). Точные моды проверены в poe2.sqlite + patch_feed; проверить в игре скейлинг Bloodmoon Crystals от Spell/Cold.",
   "tags": [
-    "Sleeper 0/161",
+    "Not seen in sample",
     "New 1.0.0 Wand",
     "Cold-Bleed",
     "Crit Spell"
@@ -78,7 +78,7 @@
     ]
   ],
   "mechanics": [
-    "[[Shattered Moon]] — это <b>Frigid Wand</b> (добавлен в <b>1.0.0</b>, <b>0/161</b> в снэпшоте!): <b>(51–63)% more Spell Cold Damage</b>, 25–50% шанс Bleed на Spell Crit, <b>Cold Damage Contributes to Bleeding Magnitude</b>, <b>Aggravate Bleeding on targets you Freeze</b> и авто-триггер [[Bloodmoon Crystals]] по целям, на которых одновременно висят <b>Bleed + Freeze</b>.",
+    "[[Shattered Moon]] — это <b>Frigid Wand</b> (добавлен в <b>1.0.0</b>, не найден в выборке: <b>0/38 Sorceress sc_trade, 2026-12-27</b>): <b>(51–63)% more Spell Cold Damage</b>, 25–50% шанс Bleed на Spell Crit, <b>Cold Damage Contributes to Bleeding Magnitude</b>, <b>Aggravate Bleeding on targets you Freeze</b> и авто-триггер [[Bloodmoon Crystals]] по целям, на которых одновременно висят <b>Bleed + Freeze</b>.",
     "На Sorceress это ощущается естественнее лука: встроенные крит-ноды, [[Ice Nova]] / [[Frostbolt]] / [[Frost Wall]] мгновенно фризят и критуют, а [[Arohongui's Bloodmoon]] растёт с каждым перекастом!",
     "Под [[Stormweaver]] <b>1.0.1</b> объединённый [[Shaper of Storms]] даёт бесплатный путь сразу к [[Heavy Snows]] + [[Strike Twice]]; альтернатива — [[Disciple of Varashta]] с CI и Focus в оффхэнде."
   ],

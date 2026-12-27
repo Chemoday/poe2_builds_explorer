@@ -4,7 +4,7 @@
   "legacyId": 35,
   "kind": "build",
   "title": "Offering-Cascade Spellcaster: Kulemak's Dominion + Guatelitzi's Ablation",
-  "short": "Полный слипер 0/161! Ваши Comet / Ice Nova каскадят в позиции Offerings + Power Charges каждые 4s!",
+  "short": "Не в выборке (0/38 Sorceress sc_trade)! Ваши Comet / Ice Nova каскадят в позиции Offerings + Power Charges каждые 4s!",
   "classes": [
     "Sorceress"
   ],
@@ -16,9 +16,9 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Оба Lineage-саппорта (Kulemak's Dominion, Guatelitzi's Ablation) и все Covenants — 0/161 в builds.sqlite; тексты проверены в poe2.sqlite.",
+  "statusNote": "Оба Lineage-саппорта (Kulemak's Dominion, Guatelitzi's Ablation) и все Covenants — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); тексты проверены в poe2.sqlite.",
   "tags": [
-    "Sleeper 0/161",
+    "Not seen in sample",
     "Offering Cascade",
     "Boss Overlap",
     "Power Charge"
@@ -65,8 +65,8 @@
     ]
   ],
   "mechanics": [
-    "[[Kulemak's Dominion]] (<code>0/161</code> слипер!): вставленный в Offering-скилл, заставляет <b>все ваши Cascadable Spells</b> ([[Comet]], [[Ice Nova]], [[Firestorm]], [[Living Bomb]]) <b>повторяться каскадом в точках установленных Offerings</b> (при -50% уроне на Offering-копиях, но при 2–3 Offerings это жирный множитель оверлапа!).",
-    "[[Guatelitzi's Ablation]] (<code>0/161</code>!) на том же Offering: жертвует 25% Life, даёт <b>Power Charge каждые 4s</b> (питает [[Abyssal Apparition]] / [[Pinnacle of Power]]!) и при смерти шипов заливает 300%/min Life и Mana.",
+    "[[Kulemak's Dominion]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): вставленный в Offering-скилл, заставляет <b>все ваши Cascadable Spells</b> ([[Comet]], [[Ice Nova]], [[Firestorm]], [[Living Bomb]]) <b>повторяться каскадом в точках установленных Offerings</b> (при -50% уроне на Offering-копиях, но при 2–3 Offerings это жирный множитель оверлапа!).",
+    "[[Guatelitzi's Ablation]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>) на том же Offering: жертвует 25% Life, даёт <b>Power Charge каждые 4s</b> (питает [[Abyssal Apparition]] / [[Pinnacle of Power]]!) и при смерти шипов заливает 300%/min Life и Mana.",
     "Дополнительно [[Covenant of Beidat]] (или [[Covenant of Ghorr]] под DoT) превращает жертву миньонов в <code>Tribute of Beidat</code> + more Spell Damage. (Для тотем-версии рядом стоит слипер [[Cirel's Cultivation]]: 1 тотем получает <code>+10% more dmg</code> и <code>+60% regen</code> за каждый соседний тотем!)"
   ],
   "caveats": [

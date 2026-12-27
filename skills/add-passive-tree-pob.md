@@ -55,9 +55,9 @@ Run a read-only Python BFS over `passive_nodes.connections_json`:
 
 ### 4. Optional: Generate a Local PoB2 Snapshot (Headless `poe2brain`)
 Only when you need real PoB2 numbers or a shareable import code:
-- Use an isolated slot (`scratch` or `<build-id>` — **never overwrite `main`**!).
+- Use an isolated slot prefixed with `atlas_*` (e.g., `atlas_<build-id>` — **never overwrite `main`**!).
 - Allocate the shortest path + attribute nodes + core uniques/gems using `/home/chemoday/projects/poe2char/poe2brain/.venv/bin/poe2 pob ...`.
-- Save the exported base64 code to `data/pob/<build-id>.txt` and set `provenance.pobCodePath = "my_tools/build_atlas/data/pob/<build-id>.txt"`.
+- Run `mkdir -p data/pob` if missing, save the exported base64 code to `data/pob/<build-id>.txt`, and set `provenance.pobCodePath = "my_tools/build_atlas/data/pob/<build-id>.txt"`.
 - If the build relies on a PoE2 `1.0.0–1.0.1` mechanic that PoB2 does not model cleanly (e.g. `Bloodmoon Crystals`, `Grasp of Undeath` at 1 HP, `Idle Hands`), state that explicitly in `statusNote` and keep `provenance.verifiedInGame = false`.
 - **Note on `poe.ninja` / `pobb.in`:** Do NOT upload or publish externally without user permission. If the user provides a `pobb.in` / `poe.ninja` PoB URL, add it to `referenceLinks` with `kind: "pob"`.
 

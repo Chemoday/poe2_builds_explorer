@@ -17,9 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "The Pandemonius (2× в builds.sqlite на Witchhunter!), The Deepest Tower (0/161!), Blessed Bonds и Moment of Vulnerability проверены в poe2.sqlite.",
+  "statusNote": "The Pandemonius (2× в builds.sqlite на Witchhunter!), The Deepest Tower (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27), Blessed Bonds и Moment of Vulnerability проверены в poe2.sqlite.",
   "tags": [
-    "Sleeper 0/161",
+    "Not seen in sample",
     "Always Low-Life",
     "1.0.0 Rework",
     "Execute III"
@@ -54,7 +54,7 @@
     ],
     [
       "The Deepest Tower",
-      "<b>Слипер 0/161!</b> Враги в Presence = <b>Low Life</b> (всегда!)"
+      "<b>Not seen in sample (0/38 Sorceress sc_trade):</b> враги в Presence = <b>Low Life</b> (всегда!)"
     ],
     [
       "Execute III",
@@ -67,7 +67,7 @@
   ],
   "mechanics": [
     "[[The Pandemonius]] (реворк <b>1.0.0</b>, уже у 2× Lv92–97 Witchhunter с 50–74k EHP!): даёт [[Heart of Ice]] (саппорты урона починили в <b>1.0.1</b>!), <code>50–100% Cold Res</code>, Blind Chilled, <code>Penetrates 75% Cold Res</code> и <b>инвертирует Ele Res у Frozen врагов</b>.",
-    "[[The Deepest Tower]] (<code>0/161</code> слипер!): <b>Enemies in your Presence count as being on Low Life</b> — включает [[Execute III]] (<b>+30% more dmg</b>!) на 100% HP боссах и позволяет играть вплотную с [[Ice Nova]] / [[Frost Wall]]. (Альтернативный шлем: [[Myris Uxor]] с <code>Executioner</code> Buff для настоящего добивания.)",
+    "[[The Deepest Tower]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>Enemies in your Presence count as being on Low Life</b> — включает [[Execute III]] (<b>+30% more dmg</b>!) на 100% HP боссах и позволяет играть вплотную с [[Ice Nova]] / [[Frost Wall]]. (Альтернативный шлем: [[Myris Uxor]] с <code>Executioner</code> Buff для настоящего добивания.)",
     "[[Blessed Bonds]] автоматически накладывают <b>все 3 Exposure</b> (Ignite→Cold, Shock→Fire, Crit→Lightning!), а [[Moment of Vulnerability]] спавнит временной клон цели, переносящий +20% доп. урона."
   ],
   "caveats": [

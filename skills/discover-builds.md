@@ -25,12 +25,13 @@ Ask only if genuinely missing:
    - CLI: `../../poe2brain/.venv/bin/poe2 <cmd> --json`
 
 ### Verified SQLite Schema Gotchas (Save Turns)
-- `uniques`: `id, name, base_type, slot_category, req_level, implicits_json, explicits_json, is_live_poe2, dds_file` (note: **Foci use `slot_category = 'focii'`**, not `'focus'`).
+- `uniques`: `id, name, base_type, slot_category, req_level, implicits_json, explicits_json, is_live_poe2, dds_file` (note: **Foci use `slot_category = 'focii'`**, not `'focus'`, and level is **`req_level`**, not `required_level`).
 - `gems`: `name, gem_kind, support_tier, required_level, tags_json, description, quality_stats_json, is_live_poe2, dds_file` (use `ORDER BY is_live_poe2 DESC`; unique-granted skills often have `is_live_poe2 = 0` but still hold valid descriptions!).
 - `passive_nodes`: `node_id, name, is_keystone, is_notable, is_ascendancy, ascendancy_name, stats_json, connections_json` (prefer `is_ascendancy ASC` on name collisions like `Avalanche`).
 - `augments`: `name, augment_type, slot_effects_json, bonded_effects_json, dds_file` (NOT `stats_json`).
 - `anoints`: `name, emotion_1, emotion_2, emotion_3` (order-sensitive!).
-- `builds.sqlite` (`builds`): `character, class_name, ascendancy_name, level, main_skill, skill_groups_json, support_gems_json, unique_items_json, keystones_json, anoints_json, ascendancy_notables_json, total_ehp, energy_shield, life, mana, spirit, ninja_url`.
+- `builds.sqlite` (`builds`): `character, mode, class_name, ascendancy_name, level, main_skill, skill_groups_json, support_gems_json, unique_items_json, keystones_json, anoints_json, ascendancy_notables_json, total_ehp, energy_shield, life, mana, spirit, ninja_url`. Note: `builds.sqlite` is heavily skewed (e.g., can contain `hc_ssf` rows alongside `sc_trade`, and `0` rows for popular classes like `Monk`, `Deadeye`, or `Master at Arms`) — always check `mode` and class count `n` before drawing conclusions.
+- Diacritic mismatch: `builds.sqlite` can strip accents (e.g., `Morrigan's Insight`), whereas `poe2.sqlite` uses the accented canonical name (`Mórrigan's Insight`). Normalize or add an alias when cross-checking.
 
 ### Class Start Node IDs (`passive_tree_classes`)
 - `Witch` / `Sorceress`: `54447`
@@ -46,7 +47,7 @@ Ask only if genuinely missing:
 
 ### Pass 1 — Patch Feed, Discovery CLI & Live Meta Landscape
 1. Run `poe2` discovery tools (skip network calls if offline/sandboxed):
-   - `../../poe2brain/.venv/bin/poe2 discover --json` (check ranked interaction hypotheses matching the class/theme).
+   - `../../poe2brain/.venv/bin/poe2 discover run --live --top-k 5 --json` (note: `poe2 discover --json` without `run` fails; use `--top-k 5` or larger as needed to inspect ranked interaction hypotheses matching the class/theme).
    - `../../poe2brain/.venv/bin/poe2 wiki sleepers --json` (for fresh patch ideas).
 2. Scan `patch_feed/notes.sqlite` for **new, reworked, buffed, nerfed, or bug-fixed** uniques, skills, lineage supports, keystones, and ascendancies matching the target class/idea:
    - Watch for **DB drift** where `poe2.sqlite` still holds pre-patch wording (e.g., `Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`).
@@ -61,10 +62,13 @@ Run focused read-only Python sweeps over `poe2.sqlite` to find synergies missed 
 3. **Active / Spirit / Meta / Support gems** (including cross-class skills usable by the target class, e.g., new `1.0.0` Shadow/Duelist skills).
 4. **Augments** (`Rune`, `Soul Core`, `Idol`, `Ancient Rune`, `Legacy of ...`).
 5. **Keystones & Ascendancy Notables** — compute BFS hop distances `d=N` from the class `start_node_id` via `passive_nodes.connections_json`.
-6. **Cross-check every candidate against `builds.sqlite`:** count hits across all stored builds to label each find honestly:
+6. **Cross-check every candidate against `builds.sqlite` (check `mode` and class count `n` first!):**
+   - `builds.sqlite` is **not** a random sample of the live ladder — never claim rarity from `0/total` across all rows. Always scope counts to the target class + mode + snapshot date (e.g., `0/38 Sorceress sc_trade, 2026-12-27`), and tag any `hc_ssf` reference character explicitly as `hc_ssf`.
    - **League Meta** (many ladder builds)
-   - **Pro Proof** (`1–6` builds in `builds.sqlite` — record character name + `ninja_url`)
-   - **True Sleeper** (`0/N` hits — mark `status: "needs_test"` and never invent a `poe.ninja` URL!)
+   - **Pro Proof** (`1–6` builds in `builds.sqlite` — record character name, `mode`, + `ninja_url`)
+   - **Not seen in sample** (when class sample `n >= ~30` and `0` hits; write `"Not seen in sample (0/N <Class> <mode>, <YYYY-MM-DD>)"`, set `status: "needs_test"`, and never invent a `poe.ninja` URL!)
+   - **Sample too small** (when class sample `n < ~30` — write `"sample too small (n=X)"` without any rarity label)
+   - **True Sleeper** — reserve this label **only** after verifying absence on live `poe.ninja` / ladder.
 
 ### Pass 3 — Fact-Check, Trap Audit & Pricing
 Before writing any card, try to **break** every synergy:
@@ -76,11 +80,12 @@ Before writing any card, try to **break** every synergy:
    - Cross-check every critical unique/support against `patch_feed/notes.sqlite`. When `poe2.sqlite` lags behind the latest patch, **add/update `data/entity_overrides.json`** with `"reason": "patch_drift"` and `"validForPatch": "1.0.x"`.
    - Record real nerfed/anti-synergy gotchas as dedicated **`kind: "trap"`, `category: "trap"`** cards.
 3. **Price Check (local cache only, unless user asks for live Trade2):**
-   - Extract cached `poe2scout` / `book.json` prices (never guess; mark missing/0 as no feed; flag random-roll jewels like `Prism of Belief` / `Heart of the Well` as floor prices).
+   - Extract cached `poe2scout` / `book.json` prices (never guess; mark missing/0 as no feed; flag random-roll jewels like `Prism of Belief` / `Heart of the Well` as floor prices). When reading `~/.cache/poe2brain/http/*poe2scout*.json`, **filter URLs by `Conquerors`** (the `Leagues` cache can include older leagues with wrong `exPerDiv`, e.g. `123.4` instead of `357.2`).
    - If issuing live Trade2 lots separately, always include `account_name` + price next to the URL.
 
-### Pass 4 — Write Cards, Sync, Verify & Commit
-1. For each surviving idea (and trap card), write **one file**:
+### Pass 4 — Shortlist, Write Cards, Sync, Verify & Commit
+1. **Interactive checkpoint:** present a concise shortlist of **3–7 strongest candidates** (plus notable `trap` findings) with honest sample labels, caveats, and cached prices, and **wait for user selection** before writing card files (unless the user explicitly asked to write everything immediately).
+2. For each approved idea (and trap card), write **one file**:
    `data/packs/<packId>/builds/<prefix>-<slug>.json`
    - Must match `data/schema/build-pack.schema.json` strictly (no `#` comments, unique `id`, valid `classes` + `ascendancies`, canonical `category`: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech | trap`).
    - Use **`kind: "build"`** for builds and **`kind: "trap"`** for traps (keeps ratings & `incomplete_queue.json` clean!).
@@ -89,14 +94,14 @@ Before writing any card, try to **break** every synergy:
    - Set `provenance`: `{ source, patchVerified, verifiedInGame: false, updatedAt, updatedBy, pobCodePath: null }`.
    - Attach `referenceLinks` ONLY when extracted from real `builds.sqlite` / verified sources (`https://` only).
    - Leave `deepGuide: null` for `brief` cards (or populate all 5 sections for top 1–2 picks using [enrich-build-card.md](enrich-build-card.md) + [add-passive-tree-pob.md](add-passive-tree-pob.md)).
-2. Keep `data/packs/<packId>/pack.json` metadata (`updatedAt`, `description`) accurate.
-3. Run:
+3. Keep `data/packs/<packId>/pack.json` metadata (`updatedAt`, `description`) accurate.
+4. Run:
    ```bash
    cd /home/chemoday/projects/poe2char/my_tools/build_atlas
    npm run verify
    ```
    Fix any missing entities, unlinked tokens, override warnings, or test failures before committing.
-4. Commit **only** the new/updated pack files, overrides (if changed), and regenerated `public/data/*.json` (if tracked).
+5. Stage and commit **only** the intended new/updated pack files, overrides (if changed), and regenerated `public/data/*.json` (never use `git add -A`).
 
 ---
 

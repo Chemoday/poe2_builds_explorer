@@ -4,7 +4,7 @@
   "legacyId": 32,
   "kind": "build",
   "title": "Idle Hands (1.0.0 Puppets!) + Demon Magus + Trickster's Shard",
-  "short": "Армия клонов: перчатки-куклы (0/161!) + авто-кастер Demon Magus (6× Lv97!) + Mimics",
+  "short": "Армия клонов: перчатки-куклы (0/38 Sorceress sc_trade) + авто-кастер Demon Magus (6× Lv97!) + Mimics",
   "classes": [
     "Sorceress"
   ],
@@ -17,9 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Idle Hands (реворк 1.0.0) — 0/161 в builds.sqlite; Demon Magus используют 6 топов Lv97 (GoblinDeez_, 奔波霸的霸 и др.)!",
+  "statusNote": "Idle Hands (реворк 1.0.0) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Demon Magus используют 6 топов Lv97 (GoblinDeez_, 奔波霸的霸 и др.)!",
   "tags": [
-    "Sleeper 0/161",
+    "Not seen in sample",
     "1.0.0 Rework",
     "Clone Army",
     "Demon Magus"
@@ -67,7 +67,7 @@
     ]
   ],
   "mechanics": [
-    "Реворк <b>1.0.0</b> [[Idle Hands]] (<code>0/161</code> в снэпшоте!): <b>вы считаетесь на Full Mana при ≥90%</b> (+12% Skill Speed), а встроенный скилл периодически создаёт <b>Puppets</b>, повторяющих один из ваших damaging non-channelling спеллов (и даёт Skill Speed за каждый разный спелл, который куклы могут кастовать!).",
+    "Реворк <b>1.0.0</b> [[Idle Hands]] (не найден в выборке: <code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>вы считаетесь на Full Mana при ≥90%</b> (+12% Skill Speed), а встроенный скилл периодически создаёт <b>Puppets</b>, повторяющих один из ваших damaging non-channelling спеллов (и даёт Skill Speed за каждый разный спелл, который куклы могут кастовать!).",
     "В <code>builds.sqlite</code> <b>6 топов Lv97</b> (напр. <code>GoblinDeez_</code> на [[Arc]] с 5,080 Mana!) ставят [[Demon Magus]] — воскрешаемого компаньона с [[Cursed Ground]] (бесплатное авто-проклятие), [[Romira's Requital]] (перехватывает 10% хитов, 200% Recoup!) или [[Tecrod's Revenge]] (20s Undying Soul Eater!).",
     "Удержание ≥90% Mana — через [[Lavianga's Spirits]] / [[Uhtred's Chalice]] (Overflow!) / реген."
   ],

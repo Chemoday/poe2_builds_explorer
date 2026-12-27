@@ -57,11 +57,29 @@ FLOOR_RANDOM_PRICE_ITEMS = {
 }
 
 
-def atomic_write_json(path: Path, payload: Any) -> None:
+def serialize_json(payload: Any) -> str:
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+
+
+def atomic_write_json(path: Path, payload: Any) -> bool:
+    """Write compact JSON atomically only if content changed. Returns True if written."""
+    text = serialize_json(payload)
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    tmp.write_text(text, encoding="utf-8")
     os.replace(tmp, path)
+    return True
+
+
+def read_json_if_exists(path: Path) -> Any:
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
 
 
 def load_json_list(raw: str | None) -> list:
@@ -567,12 +585,22 @@ def main() -> None:
     for w in stale_warnings:
         print("WARN:", w)
 
-    # Manifest summary
+    # Manifest summary (preserve generatedAt when outputs are unchanged)
+    now_ts = datetime.now().isoformat(timespec="seconds")
     all_builds = [b for p in packs_out for b in p["builds"]]
-    manifest = {
+    data_changed = False
+    for out_name, payload in (
+        ("classes.json", classes),
+        ("entities.json", entities_out),
+        ("packs.json", packs_out),
+        ("prices.json", prices_out),
+    ):
+        if atomic_write_json(OUT_DIR / out_name, payload):
+            data_changed = True
+
+    manifest_body = {
         "schemaVersion": 1,
         "dbTreeVersion": db_patch,
-        "generatedAt": datetime.now().isoformat(timespec="seconds"),
         "defaultLocale": "en",
         "packCount": len(packs_out),
         "totalCards": len(all_builds),
@@ -585,18 +613,41 @@ def main() -> None:
         "ddsCount": sum(1 for e in entities_out.values() if e.get("dds")),
         "packs": [{k: v for k, v in p.items() if k != "builds"} for p in packs_out],
     }
+    manifest_path = OUT_DIR / "manifest.json"
+    prev_manifest = read_json_if_exists(manifest_path)
+    prev_manifest_body = (
+        {k: v for k, v in prev_manifest.items() if k != "generatedAt"}
+        if isinstance(prev_manifest, dict)
+        else None
+    )
+    prev_manifest_ts = prev_manifest.get("generatedAt") if isinstance(prev_manifest, dict) else None
+    manifest_ts = prev_manifest_ts if (not data_changed and prev_manifest_body == manifest_body and prev_manifest_ts) else now_ts
+    manifest = {
+        "schemaVersion": manifest_body["schemaVersion"],
+        "dbTreeVersion": manifest_body["dbTreeVersion"],
+        "generatedAt": manifest_ts,
+        **{k: v for k, v in manifest_body.items() if k not in ("schemaVersion", "dbTreeVersion")},
+    }
+    atomic_write_json(manifest_path, manifest)
 
-    atomic_write_json(OUT_DIR / "classes.json", classes)
-    atomic_write_json(OUT_DIR / "entities.json", entities_out)
-    atomic_write_json(OUT_DIR / "packs.json", packs_out)
-    atomic_write_json(OUT_DIR / "prices.json", prices_out)
-    atomic_write_json(OUT_DIR / "manifest.json", manifest)
+    queue_body = {
+        "total": len(incomplete_queue),
+        "items": sorted(incomplete_queue, key=lambda x: (0 if x["detailLevel"] == "partial" else 1, x["packId"], x["id"])),
+    }
+    queue_path = OUT_DIR / "incomplete_queue.json"
+    prev_queue = read_json_if_exists(queue_path)
+    prev_queue_body = (
+        {k: v for k, v in prev_queue.items() if k != "generatedAt"}
+        if isinstance(prev_queue, dict)
+        else None
+    )
+    prev_queue_ts = prev_queue.get("generatedAt") if isinstance(prev_queue, dict) else None
+    queue_ts = prev_queue_ts if (prev_queue_body == queue_body and prev_queue_ts) else now_ts
     atomic_write_json(
-        OUT_DIR / "incomplete_queue.json",
+        queue_path,
         {
-            "generatedAt": manifest["generatedAt"],
-            "total": len(incomplete_queue),
-            "items": sorted(incomplete_queue, key=lambda x: (0 if x["detailLevel"] == "partial" else 1, x["packId"], x["id"])),
+            "generatedAt": queue_ts,
+            **queue_body,
         },
     )
 
