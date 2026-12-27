@@ -67,11 +67,11 @@
     "The -10–20% Cast Speed penalty on [[The Whispering Ice]] must be covered by the tree/rings/ascendancy."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
     "novelty": 3
   },
   "provenance": {

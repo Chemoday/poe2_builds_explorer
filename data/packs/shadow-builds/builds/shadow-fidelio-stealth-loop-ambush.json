@@ -98,12 +98,12 @@
     "[[Whispers of the Damned]] does <b>not</b> break Stealth — ideal for pre-linking packs before an Ambushing opener."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": 4,
-    "boss": 4,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
     "budget": 5,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

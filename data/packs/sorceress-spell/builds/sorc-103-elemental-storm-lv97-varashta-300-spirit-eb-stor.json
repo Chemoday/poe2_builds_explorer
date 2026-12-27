@@ -96,11 +96,11 @@
   ],
   "profile": {
     "dmg": 5,
-    "surv": 5,
+    "surv": 4,
     "clear": 5,
     "boss": 5,
-    "budget": 1,
-    "novelty": 2
+    "budget": 3,
+    "novelty": 1
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

@@ -31,6 +31,22 @@ export function scoreOf(card: Pick<BuildCard, 'kind' | 'profile'>, mode: SortMod
   return typeof v === 'number' ? v : null
 }
 
+export function scoreAxisCount(card: Pick<BuildCard, 'kind' | 'profile'>): number {
+  if (card.kind !== 'build' || !card.profile) return 0
+  return PROFILE_KEYS.filter((k) => typeof card.profile[k] === 'number').length
+}
+
+export function formatScoreLabel(card: Pick<BuildCard, 'kind' | 'profile'>, mode: SortMode): string {
+  if (mode === 'default') return ''
+  const v = scoreOf(card, mode)
+  if (v === null) return '—'
+  if (mode === 'total') {
+    const n = scoreAxisCount(card)
+    return n < PROFILE_KEYS.length ? `★ ${v.toFixed(1)} (${n}/${PROFILE_KEYS.length})` : `★ ${v.toFixed(1)}`
+  }
+  return `${v}/5`
+}
+
 export function sortBuilds(list: BuildCard[], mode: SortMode): BuildCard[] {
   if (mode === 'default') return list
   const idx = new Map(list.map((b, i) => [b.id, i]))

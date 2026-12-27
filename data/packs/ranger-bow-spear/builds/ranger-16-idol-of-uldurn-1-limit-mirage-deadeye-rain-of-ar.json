@@ -66,12 +66,12 @@
     "Verify in game whether [[Idol of Uldurn]] affects the `Maximum 1 arrow rain` cap itself."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 4
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

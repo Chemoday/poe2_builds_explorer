@@ -80,12 +80,12 @@
     "Verify whether [[Skitterbots]] pathing stays useful while held in stasis by [[Izaro's Prototype]], and confirm exact pulse interval vs the 4s <code>Heavy Trap</code> Rearm timer."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

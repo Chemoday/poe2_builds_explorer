@@ -107,11 +107,11 @@
     "Mana is the weak point in PoB2: about 69 per [[Poisonburst Arrow]] against about 54 regeneration per second. On long bosses you need the Mana Flask, Leech or [[Efficiency II]]."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 5,
     "novelty": 1
   },
   "provenance": {

@@ -72,12 +72,12 @@
     "If you play CI (1 HP), Life Recoup is useless: a Life + [[Mind Over Matter]] hybrid or ES/Mana Recoup is better. Verify exactly how the 33% no-CD interacts with CDs from Lineage gems!"
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 5,
-    "clear": 4,
-    "boss": 5,
-    "budget": 2,
-    "novelty": 5
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

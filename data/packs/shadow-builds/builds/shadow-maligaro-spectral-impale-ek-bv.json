@@ -93,12 +93,12 @@
     "Note: [[Belmund's Bane]] is ~20.96 div; start on a rare <code>Cinquedea</code> (<code>Extracts an additional Impale on Hit</code>) + [[Dreadfist]] (~1 ex)."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 4,
-    "boss": 5,
-    "budget": 3,
-    "novelty": 5
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

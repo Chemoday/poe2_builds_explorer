@@ -74,12 +74,12 @@
     "Do not put [[Fire Inhibitor]] on a pure fire spell without conversion (it gives more only to Cold and Lightning!), and remember that the spell <b>loses its bonus Infusion consumption mechanic</b> (e.g. the huge area of [[Firestorm]])."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": 4,
-    "boss": 4,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
     "budget": 4,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

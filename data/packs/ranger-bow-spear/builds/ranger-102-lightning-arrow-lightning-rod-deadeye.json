@@ -84,11 +84,11 @@
     "[[The Flame of Hope]] in weapon set 2 brings [[Avatar of Fire]]: fire Lightning skills from the main bow."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 4,
+    "surv": 3,
+    "clear": 5,
+    "boss": 4,
+    "budget": 4,
     "novelty": 1
   },
   "provenance": {

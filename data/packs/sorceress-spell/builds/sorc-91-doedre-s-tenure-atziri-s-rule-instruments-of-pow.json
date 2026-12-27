@@ -58,12 +58,12 @@
     "Double-check old 0.4–0.5.5 guides before buying these uniques!"
   ],
   "profile": {
-    "dmg": 0,
-    "surv": 0,
+    "dmg": null,
+    "surv": null,
     "clear": null,
-    "boss": 0,
+    "boss": null,
     "budget": null,
-    "novelty": 1
+    "novelty": null
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

@@ -72,12 +72,12 @@
     "Verify in game how [[Eonyr's Thunder]] (Lightning damage Electrocutes, cannot Shock) interacts with the 100% conversion of [[Voltaxic Rift]]; with [[Beyond Reach]] Electrocute already comes from Chaos."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
-    "novelty": 5
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

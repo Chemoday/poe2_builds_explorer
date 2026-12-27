@@ -76,12 +76,12 @@
     "Verify in game whether [[Heatshiver]] sums both Chills from [[Heavy Snows]] (up to ~70% Extra Fire) or takes only the strongest."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": 5,
-    "boss": 4,
-    "budget": 4,
-    "novelty": 4
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

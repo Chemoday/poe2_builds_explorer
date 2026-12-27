@@ -85,10 +85,10 @@
     "<code>Reinforced Totems I/II</code> and <code>Urgent Totems III</code> were removed in <code>1.0.0</code>. Note [[Ancestral Spirits]] die immediately if the Totem that summoned them dies."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 4,
-    "clear": 4,
-    "boss": 4,
+    "clear": 3,
+    "boss": 3,
     "budget": 4,
     "novelty": 2
   },

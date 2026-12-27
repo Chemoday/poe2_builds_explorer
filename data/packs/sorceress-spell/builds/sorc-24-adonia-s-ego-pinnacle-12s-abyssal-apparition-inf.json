@@ -73,12 +73,12 @@
     "[[Abyssal Apparition]] does not work with spells that have a Cooldown, are Channelling, Triggered or item-granted, or already spend Power Charges."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 2,
-    "clear": 4,
-    "boss": 5,
-    "budget": 3,
-    "novelty": 5
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

@@ -109,7 +109,7 @@ Before writing any card, try to **break** every synergy:
    `data/packs/<packId>/builds/<prefix>-<slug>.json`
    - Must match `data/schema/build-pack.schema.json` strictly (no `#` comments, unique `id`, valid `classes` + `ascendancies`, canonical `category`: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech | trap`).
    - Use **`kind: "build"`** for builds and **`kind: "trap"`** for traps (keeps ratings & `incomplete_queue.json` clean!).
-   - Use unified **`profile`**: `{ dmg, surv, clear, boss, budget, novelty }` (`0..5 | null` — use `null` if unknown, `null`s for traps).
+   - Use unified **`profile`**: `{ dmg, surv, clear, boss, budget, novelty }` (`1..5 | null` — follow the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md); all `null`s for `kind: "trap"`, `brief` caps `novelty/dmg/boss/clear <= 4` without live/PoB2 proof).
    - Wrap referenced items, skills, supports, notables, keystones, and keywords in `[[Entity Name]]` (no raw unescaped HTML other than `<b>`, `<i>`, `<code>`).
    - Set `provenance`: `{ source, patchVerified, verifiedInGame: false, updatedAt, updatedBy, pobCodePath: null }`.
    - Attach `referenceLinks` ONLY when extracted from real `builds.sqlite` / verified sources (`https://` only).

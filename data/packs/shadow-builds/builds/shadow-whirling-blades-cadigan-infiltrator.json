@@ -109,10 +109,10 @@
   "profile": {
     "dmg": 4,
     "surv": 4,
-    "clear": 5,
+    "clear": 4,
     "boss": 4,
-    "budget": 1,
-    "novelty": 4
+    "budget": 4,
+    "novelty": 3
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

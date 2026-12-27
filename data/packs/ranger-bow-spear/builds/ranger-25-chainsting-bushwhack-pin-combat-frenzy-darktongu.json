@@ -69,12 +69,12 @@
     "Bone Spire does not scale with Attack damage; on a single boss, account for the Pin Threshold and the [[Combat Frenzy]] cooldown."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": null,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
     "boss": 3,
-    "budget": null,
-    "novelty": 4
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

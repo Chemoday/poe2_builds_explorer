@@ -56,12 +56,12 @@
     "If you want pure melee/hybrid, these spears are good, but not for a strictly ranged Ranger."
   ],
   "profile": {
-    "dmg": 0,
-    "surv": 0,
+    "dmg": null,
+    "surv": null,
     "clear": null,
-    "boss": 0,
+    "boss": null,
     "budget": null,
-    "novelty": 1
+    "novelty": null
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

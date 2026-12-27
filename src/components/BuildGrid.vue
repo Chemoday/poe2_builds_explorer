@@ -3,7 +3,7 @@ import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, EntityEntry, SortMode } from '../types/atlas'
 import { shortAscendancy } from '../utils/ascendancy'
-import { scoreOf } from '../utils/scoring'
+import { formatScoreLabel } from '../utils/scoring'
 import EntityIcon from './EntityIcon.vue'
 
 const props = defineProps<{
@@ -24,10 +24,7 @@ function classBadgeClass(cls: string): string {
 }
 
 function scoreLabel(b: BuildCard): string {
-  if (props.sortMode === 'default') return ''
-  const v = scoreOf(b, props.sortMode)
-  if (v === null) return '—'
-  return props.sortMode === 'total' ? `★ ${v.toFixed(1)}` : `${v}/5`
+  return formatScoreLabel(b, props.sortMode)
 }
 </script>
 

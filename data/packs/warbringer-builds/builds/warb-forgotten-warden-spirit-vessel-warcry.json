@@ -83,12 +83,12 @@
     "<code>Forgotten Warden</code> has Evasion/ES base (no Armour) — stack [[Deflection]], Chaos Res, and Spirit carefully; avoid relying solely on its missing-ES Deflection without ES gear."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 4,
-    "boss": 4,
+    "clear": 3,
+    "boss": 3,
     "budget": 5,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

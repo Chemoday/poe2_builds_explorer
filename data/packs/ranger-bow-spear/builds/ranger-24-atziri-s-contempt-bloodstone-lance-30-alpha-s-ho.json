@@ -64,12 +64,12 @@
     "To stay strictly ranged you must maximise Presence Radius (otherwise you have to move closer)."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
-    "novelty": 4
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

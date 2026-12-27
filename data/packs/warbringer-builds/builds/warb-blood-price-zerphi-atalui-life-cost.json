@@ -89,12 +89,12 @@
     "[[Zerphi's Infamy]] adds a Glory requirement to the supported skill — keep at least one non-Glory builder skill to avoid stalling on dry bosses, and test whether [[Atalui's Bloodletting]] stacks cleanly with [[Blood Magic]]."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 4,
-    "clear": 4,
-    "boss": 5,
-    "budget": 3,
-    "novelty": 5
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 1,
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

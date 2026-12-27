@@ -87,12 +87,12 @@
     "<code>Arohongui's Bloodmoon</code> and <code>Bloodmoon Crystals</code> have <code>is_live_poe2=0</code> in the gems table (as unique-granted skills): verify compatible supports in game (especially non-Cold/Bleed ones!)."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 4,
-    "clear": 4,
-    "boss": 5,
-    "budget": 3,
-    "novelty": 5
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

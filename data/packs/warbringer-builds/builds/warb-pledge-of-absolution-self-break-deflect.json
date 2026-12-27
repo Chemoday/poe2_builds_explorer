@@ -84,12 +84,12 @@
     "<b>Do NOT pair [[Scavenged Plating]]</b> if it fights self-break, and avoid external [[Guard]] sources (<code>Titanrot Cataphract</code>, <code>Vanguard II</code>) that halt [[Jade Heritage]] stacks."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 4,
+    "clear": 3,
     "boss": 3,
-    "budget": 3,
-    "novelty": 5
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

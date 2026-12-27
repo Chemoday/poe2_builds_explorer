@@ -69,11 +69,11 @@
     "Requires consistent Freeze/Chill: phases/uniques with a high Freeze threshold need Freeze Buildup scaling, and the [[Nighthowl]]/[[Blood of the Warrior]] alternative is impossible (the amulet slot is taken)."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
     "novelty": 3
   },
   "provenance": {

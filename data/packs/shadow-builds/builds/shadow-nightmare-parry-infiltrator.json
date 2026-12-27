@@ -112,12 +112,12 @@
     "Verify [[Target: Cadigan's Forge]] post-<code>1.0.1</code> reservation change if adding extra supports to the chosen skill."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 2,
-    "clear": 4,
-    "boss": 4,
-    "budget": 3,
-    "novelty": 5
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

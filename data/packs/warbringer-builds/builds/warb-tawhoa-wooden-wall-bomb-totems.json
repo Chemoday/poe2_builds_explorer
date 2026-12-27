@@ -80,12 +80,12 @@
     "Totems are <b>NOT</b> Minions in PoE2 — items like <code>Siegebreaker</code> (\"Minions have 25% inc max Life\") boost [[Ancestral Spirits]], NOT Totem explosion Life."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
+    "dmg": 3,
+    "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": 3,
-    "novelty": 5
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

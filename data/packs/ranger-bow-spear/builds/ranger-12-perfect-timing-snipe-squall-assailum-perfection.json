@@ -69,12 +69,12 @@
     "Verify in game whether the Lineage support [[Greatwolf's Bane]] triggers directly from [[Perfected Endurance]] when linked with [[Snipe]]."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
-    "novelty": 4
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

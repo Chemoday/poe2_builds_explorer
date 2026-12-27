@@ -70,12 +70,12 @@
     "Keep [[Spear of Solaris]] as the **only** Glory skill on the bar so the 50% Glory does not randomly go to another skill."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
-    "novelty": 5
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

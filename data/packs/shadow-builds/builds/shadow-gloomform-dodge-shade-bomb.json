@@ -84,12 +84,12 @@
     "Taking hits while Sprinting is dangerous in PoE2 (high stun/damage risk) — treat sprint-explosions as an aggressive Softcore gimmick rather than HC tank tech."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 2,
     "surv": 4,
-    "clear": 4,
+    "clear": 3,
     "boss": 2,
     "budget": 5,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

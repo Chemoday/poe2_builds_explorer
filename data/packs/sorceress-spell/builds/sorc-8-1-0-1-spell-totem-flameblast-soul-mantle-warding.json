@@ -70,12 +70,12 @@
     "Find a way to cleanse/reduce the curses from [[Soul Mantle]] ([[Warding Fetish]] gives -30% effect)."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 4,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
-    "novelty": 5
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

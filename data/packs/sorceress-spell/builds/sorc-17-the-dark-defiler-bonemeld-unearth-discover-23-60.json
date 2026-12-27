@@ -63,11 +63,11 @@
     "Verify the real uptime of temporary minions in long boss fights without corpses."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
     "novelty": 3
   },
   "provenance": {

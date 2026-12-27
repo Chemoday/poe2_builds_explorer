@@ -69,11 +69,11 @@
     "[[Twister]] was nerfed in 1.0.0 (80–232% → 65–171%, hit interval 0.66s → 1s): better used as an addition to [[Whirlwind Lance]] / [[Storm Lance]]."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
     "novelty": 4
   },
   "provenance": {

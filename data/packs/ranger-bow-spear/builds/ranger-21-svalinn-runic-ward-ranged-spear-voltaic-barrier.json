@@ -69,12 +69,12 @@
     "Check the Strength requirement of [[Svalinn]]."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 5,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 5
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

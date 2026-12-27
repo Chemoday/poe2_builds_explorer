@@ -76,11 +76,11 @@
     "Trap: [[Ryslatha's Coil]] does NOT work on [[Skysliver]] (it only affects Physical, not Lightning)!"
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
     "novelty": 3
   },
   "provenance": {

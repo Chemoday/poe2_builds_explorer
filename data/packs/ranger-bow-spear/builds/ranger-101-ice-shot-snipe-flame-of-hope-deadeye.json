@@ -94,11 +94,11 @@
     "Both reference characters wear chase uniques (Mageblood / Headhunter, Kalandra's Touch); their EHP is not a starter target."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 5,
+    "budget": 4,
     "novelty": 1
   },
   "provenance": {

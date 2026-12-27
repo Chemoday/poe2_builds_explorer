@@ -109,12 +109,12 @@
     "[[Arcane Archery]] halves bonuses gained from the equipped Wand; [[Runeseeker's Call]] only accepts Runes (not Soul Cores)."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": 5,
+    "clear": 4,
     "boss": 4,
     "budget": 1,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

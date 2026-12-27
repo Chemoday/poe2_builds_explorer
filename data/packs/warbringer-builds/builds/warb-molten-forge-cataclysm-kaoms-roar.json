@@ -91,11 +91,11 @@
     "<code>1.0.0</code> removed <code>Branching Fissures I/II</code>. With [[Xoph's Blood]] ([[Avatar of Fire]]), you deal <b>zero non-Fire damage</b> (disables Physical corpse bleed/poison scaling)."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 4,
-    "clear": 4,
-    "boss": 5,
-    "budget": 4,
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
     "novelty": 4
   },
   "provenance": {

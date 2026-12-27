@@ -93,12 +93,12 @@
     "[[Corrosion]] was nerfed in <code>1.0.0</code> from 80% → 30% Armour Break, and Poison Chance was removed from Corruption implicits and Jewels."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 4,
-    "boss": 5,
+    "clear": 3,
+    "boss": 4,
     "budget": 4,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

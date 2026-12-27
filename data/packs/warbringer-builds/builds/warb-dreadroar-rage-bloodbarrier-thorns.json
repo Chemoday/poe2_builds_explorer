@@ -91,12 +91,12 @@
     "<b>No <code>Beetlebite</code> / <code>Icetomb</code> Thorns:</b> both lost their Thorns mods in <code>1.0.0</code> — stick to [[Crown of the Pale King]], [[Briarpatch]], and [[Legacy of Edyrn's Tusks]] (note <code>Legacy</code> runes are Socket-Bound!)."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
+    "dmg": 3,
+    "surv": 2,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": 5,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

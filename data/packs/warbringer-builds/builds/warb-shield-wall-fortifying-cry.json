@@ -87,12 +87,12 @@
     "Combining [[Fortifying Cry]] (grants [[Guard]]) with [[Jade Heritage]] pauses Jade stack generation while Guard is active — pick one Guard engine."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 4,
-    "clear": 4,
-    "boss": 5,
-    "budget": 4,
-    "novelty": 3
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 2
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

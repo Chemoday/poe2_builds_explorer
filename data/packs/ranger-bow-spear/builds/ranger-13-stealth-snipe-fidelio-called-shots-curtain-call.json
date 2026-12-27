@@ -71,12 +71,12 @@
     "The [[Fidelio]] helmet uses the same slot as [[Quipolatl's Thesis]] or [[Assailum]]: choose between Curtain Call and auto-Glory [[Eclipse]] / the Perfect Timing window (the latter is solved by the [[Opportunity]] flask!)."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 4,
-    "clear": null,
-    "boss": 5,
-    "budget": null,
-    "novelty": 5
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

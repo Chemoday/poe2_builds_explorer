@@ -69,12 +69,12 @@
     "[[Apostle of Decay]] takes away 10% max Life and 10% max ES: include it in the EHP budget!"
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 5
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

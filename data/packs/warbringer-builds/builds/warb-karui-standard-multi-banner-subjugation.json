@@ -99,12 +99,12 @@
     "<b>Cross-class distinction:</b> [[Karui Standard]] is tied to Duelist/<code>Knight</code>'s <code>Bannerlord</code>; verify in-game before assuming Warriors can slot it."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
+    "dmg": 3,
+    "surv": 3,
     "clear": 3,
-    "boss": 4,
-    "budget": 4,
-    "novelty": 5
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

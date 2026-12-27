@@ -88,12 +88,12 @@
     "Note: [[Mórrigan's Insight]] cannot support skills that natively consume Freeze; keep it on [[Freezing Trap]] / [[Whirling Blades]], not [[Concussive Trap]]."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": 4,
-    "boss": 4,
-    "budget": 3,
-    "novelty": 5
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

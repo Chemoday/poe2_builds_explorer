@@ -71,12 +71,12 @@
     "[[Blazing Vortex]] has an 8.0s cooldown: multi-Vortex needs CDR, Second Wind or [[Idol of Uldurn]] / [[Overabundance II]]."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 2,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 5
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

@@ -92,12 +92,12 @@
     "<b>Cross-class note:</b> <code>Dee_Dot</code> is a <code>Huntress/Ritualist</code> (<code>sc_trade</code>) proving the shield pairing on <code>Blazing Glare</code>, not a Warrior."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 5,
+    "dmg": 3,
+    "surv": 4,
     "clear": 3,
-    "boss": 4,
-    "budget": 4,
-    "novelty": 4
+    "boss": 3,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

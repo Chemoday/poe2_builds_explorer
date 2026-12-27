@@ -68,12 +68,12 @@
     "Also works on [[Spellslinger]] (`discover` #39): watch the mana cost of all the auto-triggers!"
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 4,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 4
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

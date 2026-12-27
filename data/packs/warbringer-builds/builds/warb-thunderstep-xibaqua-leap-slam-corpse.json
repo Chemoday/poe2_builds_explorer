@@ -87,10 +87,10 @@
   "profile": {
     "dmg": 3,
     "surv": 3,
-    "clear": 5,
-    "boss": 3,
+    "clear": 4,
+    "boss": 2,
     "budget": 5,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

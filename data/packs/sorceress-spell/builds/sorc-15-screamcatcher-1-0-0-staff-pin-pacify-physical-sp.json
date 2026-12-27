@@ -68,12 +68,12 @@
     "The staff has a hard `Deal no Elemental Damage` line: do not mix it with Ele conversions and [[Embitter]]!"
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 5,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 5
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

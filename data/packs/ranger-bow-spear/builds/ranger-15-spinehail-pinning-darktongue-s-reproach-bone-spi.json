@@ -70,12 +70,12 @@
     "Bone Spire is a **Spell**, so weapon Attack scaling does not apply to it: scale it through 15% base Crit + Critical Weakness + (opt.) [[Path Seeker]] → Sorceress."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 5
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 4
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

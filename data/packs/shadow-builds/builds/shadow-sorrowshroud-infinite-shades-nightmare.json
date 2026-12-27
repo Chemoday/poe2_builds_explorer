@@ -94,12 +94,12 @@
     "Shades cannot move on their own (they teleport on [[Shadow Assault]] final strike, and update when you weapon-swap!). Also, infinite unkillable Shades will NOT trigger [[Volatile Shades]] on enemy death."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": 4,
-    "boss": 4,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
     "budget": 5,
-    "novelty": 5
+    "novelty": 4
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",

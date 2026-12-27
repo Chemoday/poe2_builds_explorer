@@ -103,10 +103,10 @@
   ],
   "profile": {
     "dmg": 5,
-    "surv": 5,
+    "surv": 4,
     "clear": 5,
     "boss": 4,
-    "budget": 5,
+    "budget": 4,
     "novelty": 1
   },
   "provenance": {

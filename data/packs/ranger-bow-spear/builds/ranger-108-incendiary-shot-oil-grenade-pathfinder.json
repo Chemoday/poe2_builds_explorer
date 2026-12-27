@@ -79,11 +79,11 @@
     "Not a bow build: crossbow skills and bases only."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
     "novelty": 1
   },
   "provenance": {

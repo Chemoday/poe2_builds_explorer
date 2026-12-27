@@ -83,11 +83,11 @@
     "[[Deathblow]]'s infinite Cull only applies to <b>Normal and Magic</b> monsters (not Rare/Unique until Killstreak 1000!)."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 5,
-    "boss": 3,
-    "budget": 4,
+    "clear": 4,
+    "boss": 2,
+    "budget": 5,
     "novelty": 4
   },
   "provenance": {

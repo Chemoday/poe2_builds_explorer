@@ -69,12 +69,12 @@
     "The -50% Projectile Range penalty turns the build into close-range Point Blank."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 4
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

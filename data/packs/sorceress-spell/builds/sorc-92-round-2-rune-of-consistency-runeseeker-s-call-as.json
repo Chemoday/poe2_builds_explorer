@@ -63,12 +63,12 @@
     "Always compare old 0.x guides and <code>poe2.sqlite</code> lines with <code>patch_feed/notes.sqlite</code> (1.0.0–1.0.1)!"
   ],
   "profile": {
-    "dmg": 0,
-    "surv": 0,
-    "clear": 0,
-    "boss": 0,
-    "budget": 5,
-    "novelty": 3
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",

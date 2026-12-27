@@ -96,10 +96,10 @@
     "Avoid [[Poison Trap]] / [[Bursting Plague]] if relying purely on [[Lethal Venom]] without conversion skills, and remember Poison I/II/III support gems were removed in <code>1.0.0</code>."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 4,
-    "boss": 5,
+    "clear": 3,
+    "boss": 4,
     "budget": 5,
     "novelty": 4
   },

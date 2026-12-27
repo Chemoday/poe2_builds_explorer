@@ -89,12 +89,12 @@
     "Remember bosses build Stun immunity/decay after Heavy Stun; Chill from [[Tidebreaker]] + [[Brittle Armour]] extends your burst window."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
     "clear": 3,
-    "boss": 5,
-    "budget": 4,
-    "novelty": 4
+    "boss": 4,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",

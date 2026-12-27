@@ -83,11 +83,11 @@
     "This is the common version. For the Mana Flask tank idea with [[Celestial Concoction]], see card #28."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
     "novelty": 1
   },
   "provenance": {

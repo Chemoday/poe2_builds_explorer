@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, EntityEntry, GuideTab, PricesData, SortMode } from '../types/atlas'
-import { scoreOf } from '../utils/scoring'
+import { formatScoreLabel } from '../utils/scoring'
 import { safeHttpsUrl } from '../utils/security'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
@@ -32,12 +32,7 @@ const emit = defineEmits<{
 
 const tip = useTooltip()
 
-const scoreText = computed(() => {
-  if (props.sortMode === 'default') return ''
-  const v = scoreOf(props.build, props.sortMode)
-  if (v === null) return '—'
-  return props.sortMode === 'total' ? `★ ${v.toFixed(1)}` : `${v}/5`
-})
+const scoreText = computed(() => formatScoreLabel(props.build, props.sortMode))
 
 const safeLinks = computed(() =>
   (props.build.referenceLinks || [])

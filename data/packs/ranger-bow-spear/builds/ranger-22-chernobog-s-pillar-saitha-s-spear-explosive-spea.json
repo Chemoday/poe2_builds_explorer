@@ -68,12 +68,12 @@
     "High Block needs either a path into Warrior (via [[Path Seeker]]) or [[Split Personality]] (Ruby Jewel → Warrior start on Deadeye!)."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 5,
-    "clear": null,
-    "boss": 4,
-    "budget": null,
-    "novelty": 4
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",

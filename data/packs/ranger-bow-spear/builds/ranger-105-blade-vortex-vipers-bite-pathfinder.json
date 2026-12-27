@@ -88,11 +88,11 @@
     "This is not a bow build: it needs dagger skills from the Shadow gem pool."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
     "novelty": 1
   },
   "provenance": {

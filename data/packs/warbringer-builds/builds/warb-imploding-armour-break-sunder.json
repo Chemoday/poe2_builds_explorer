@@ -88,10 +88,10 @@
     "Because [[Imploding Impacts]] also lets you scale Elemental hits via [[Brittle Armour]] (Cold) or [[The Molten One's Gift]] (Fire), consider a conversion weapon or [[Sunder]] + [[Rakiata's Flow]] later."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 3,
-    "clear": 4,
-    "boss": 5,
+    "clear": 3,
+    "boss": 4,
     "budget": 5,
     "novelty": 2
   },

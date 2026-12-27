@@ -89,10 +89,10 @@
     "<code>1.0.0c</code>: non-damaging Attacks are no longer empowered by Warcries. Cap Elemental Res (75%+), Chaos Res, and Bleed/Poison mitigation for Lv 60+ maps."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
-    "clear": 5,
-    "boss": 3,
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
     "budget": 5,
     "novelty": 2
   },

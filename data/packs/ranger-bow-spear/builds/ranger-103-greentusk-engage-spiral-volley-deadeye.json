@@ -86,11 +86,11 @@
     "Tukune_CoW has only 17% Chaos Res."
   ],
   "profile": {
-    "dmg": null,
-    "surv": null,
-    "clear": null,
-    "boss": null,
-    "budget": null,
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
     "novelty": 1
   },
   "provenance": {

@@ -85,12 +85,12 @@
     "<code>Cirel's Cultivation</code> counts allied Totems in radius — check exact damage/regen per Totem tooltip in-game and ensure Totems don't die instantly to boss slams."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 3,
-    "boss": 5,
-    "budget": 3,
-    "novelty": 5
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
   },
   "provenance": {
     "source": "warbringer-discovery-2026-12-27",
