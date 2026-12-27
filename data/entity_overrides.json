@@ -4,7 +4,7 @@
     "title": "Withered",
     "sub": "Chaos Debuff",
     "lines": [
-      "Повышает Chaos DoT Damage Taken. С Keystone Withering Disintegration также повышает Chaos HIT Damage Taken (цена: вы не наносите DoT)."
+      "Increases Chaos DoT Damage Taken. With the Withering Disintegration Keystone, also increases Chaos HIT Damage Taken (cost: you deal no DoT)."
     ],
     "dds": "",
     "reason": "editorial",
@@ -13,9 +13,9 @@
   "Stormweaver": {
     "kind": "ascendancy",
     "title": "Stormweaver",
-    "sub": "Sorceress Ascendancy (1.0.1 buffed!)",
+    "sub": "Sorceress Ascendancy (1.0.1 buffed)",
     "lines": [
-      "В 1.0.1 Shaper of Storms и Shaper of Winter ОБЪЕДИНЕНЫ в одну ноду Shaper of Storms (+2 свободных очка!) — открывает сразу Heavy Snows (2 Chill), Strike Twice (2 Shock), Tempest Caller (Elemental Storm +20% more), Constant Gale, Refracted Infusion, Multiplying Squalls (+2 Limit)."
+      "In 1.0.1, Shaper of Storms and Shaper of Winter were merged into a single Shaper of Storms node (+2 free points) — unlocks Heavy Snows (2 Chills), Strike Twice (2 Shocks), Tempest Caller (Elemental Storm +20% more), Constant Gale, Refracted Infusion, and Multiplying Squalls (+2 Limit)."
     ],
     "dds": "",
     "reason": "editorial",
@@ -26,7 +26,7 @@
     "title": "Chronomancer",
     "sub": "Sorceress Ascendancy",
     "lines": [
-      "Ключевые нотаблы: Phased Form (30% отсрочка урона хитов), Now and Again (20% Repeat/Echo!), Time Freeze, Time Snap (сброс CD), Inevitable Agony (25% урона + Cull), Apex of the Moment (20% AoE Slow), Temporal Rift (починен при высоком Cast Speed в 1.0.0)."
+      "Key notables: Phased Form (30% less damage taken, deferred 4s), Now and Again (20% Repeat/Echo), Time Freeze, Time Snap (cooldown reset), Inevitable Agony (25% tracked hit damage + Cull), Apex of the Moment (20% AoE Slow), Temporal Rift (fixed at high Cast Speed in 1.0.0)."
     ],
     "dds": "",
     "reason": "editorial",
@@ -37,7 +37,7 @@
     "title": "Disciple of Varashta",
     "sub": "Sorceress Ascendancy (1.0.0c)",
     "lines": [
-      "Ключевые нотаблы: Sacred Rituals (60% ES → Armour!), The Fourth Teaching (-1s задержка ES речарджа), Instruments of Power (Staff+Focus; 1.0.0 половинит и аугменты!), Baryanic Leylines (+40% радиуса Time-Lost джевелов), Varashta's Intuition (100% Ele taken from Mana), Djinn (Ruzhan 1.0.0c Spell Cascade, Kelari 1.0.0 CDR!)."
+      "Key notables: Sacred Rituals (60% ES to Armour), The Fourth Teaching (-1s ES Recharge delay), Instruments of Power (Staff + Focus; 1.0.0 halves socketed Focus augments too), Baryanic Leylines (+40% Time-Lost jewel radius), Varashta's Intuition (100% Ele taken from Mana), Djinn (Ruzhan 1.0.0c Spell Cascade, Kelari 1.0.0 CDR scaling)."
     ],
     "dds": "",
     "reason": "editorial",
@@ -45,10 +45,10 @@
   },
   "Shaper of Storms": {
     "kind": "asc_notable",
-    "title": "Shaper of Storms (1.0.1 merged!)",
+    "title": "Shaper of Storms (1.0.1 merged)",
     "sub": "Stormweaver Notable",
     "lines": [
-      "1.0.1: Объединены старые Shaper of Storms + Shaper of Winter в одну ноду! All Damage from Hits Contributes to Shock Chance И Chill Magnitude, открывая сразу Heavy Snows и Strike Twice."
+      "1.0.1: Merged legacy Shaper of Storms + Shaper of Winter into one node. All Damage from Hits contributes to Shock Chance and Chill Magnitude, unlocking both Heavy Snows and Strike Twice."
     ],
     "dds": "",
     "reason": "editorial",
@@ -57,10 +57,10 @@
   "Decay": {
     "kind": "keyword",
     "title": "Decay",
-    "sub": "Debuff (Chaos) · Collision с Decay Support!",
+    "sub": "Debuff (Chaos) · Collision with Decay Support",
     "lines": [
-      "Ключевое слово: дебафф от Chaos-скиллов (сам по себе не наносит урон, но снимается Soulrend / Soul Extraction ради взрывного бонусного урона!).",
-      "Внимание: в poe2.sqlite также есть одноимённый саппорт Decay (100% more Decay inflicted, -25% damage) — не путать."
+      "Keyword: debuff applied by Chaos skills (deals no inherent damage, consumed by Soulrend / Soul Extraction for burst bonus damage).",
+      "Note: poe2.sqlite also contains a Decay Support gem (100% more Decay inflicted, -25% damage) — do not confuse them."
     ],
     "dds": "",
     "reason": "disambiguation",
@@ -69,10 +69,10 @@
   "Impending Doom": {
     "kind": "passive",
     "title": "Impending Doom",
-    "sub": "Notable (21748) · Collision с Support T1!",
+    "sub": "Notable (21748) · Collision with Support T1",
     "lines": [
-      "Нода дерева (node_id=21748): Your Curses have 20% increased Effect if 50% of Curse Duration expired; 40% faster Curse Activation.",
-      "Внимание: также существует одноимённый Support Gem T1 — в карточках Sorceress обычно имеется в виду Notable (или оба, проверяйте слот!)."
+      "Passive node (node_id=21748): Your Curses have 20% increased Effect if 50% of Curse Duration expired; 40% faster Curse Activation.",
+      "Note: an identically named Support Gem T1 also exists — Sorceress cards usually reference the Notable (check the slot)."
     ],
     "dds": "",
     "reason": "disambiguation",
@@ -81,10 +81,10 @@
   "Astral Projection": {
     "kind": "gem",
     "title": "Astral Projection",
-    "sub": "Support · 1.0.0 patch note!",
+    "sub": "Support · 1.0.0 patch note",
     "lines": [
       "Supports Nova Skills, causing those Skills to be centred on the target location instead of your location.",
-      "Патч 1.0.0 (patch_feed): убран штраф '25% less Area of Effect'! (В poe2.sqlite ещё осталась устаревшая строка support_astral_projection_aoe_+%_final: -25.)"
+      "Patch 1.0.0 (patch_feed): removed the '25% less Area of Effect' penalty (poe2.sqlite still carries stale stat support_astral_projection_aoe_+%_final: -25)."
     ],
     "dds": "",
     "reason": "patch_drift",
@@ -95,7 +95,7 @@
     "title": "Dark Whisper",
     "sub": "Mechanic · Veilpiercer Ring",
     "lines": [
-      "Накапливаемый эффект от кольца Veilpiercer (+1 Dark Whisper каждую секунду, пока в Presence есть проклятый враг)."
+      "Stacking effect from the Veilpiercer ring (+1 Dark Whisper every second while a Cursed enemy is in your Presence)."
     ],
     "dds": "",
     "reason": "editorial",
@@ -106,8 +106,8 @@
     "title": "Runic Ward",
     "sub": "Defence · PoE2 1.0.0",
     "lines": [
-      "Последняя линия защиты: поглощает летальный урон вместо Life (при смертельном ударе остаётся 1 Life, а урон уходит в Runic Ward).",
-      "Также тратится спеллами Wardbound Minions, Triskelion Cascade и генерирует Glory для Skyfall."
+      "Last line of protection: absorbs lethal damage instead of Life (leaves you at 1 Life while excess damage drains Runic Ward).",
+      "Also spent by Wardbound Minions and Triskelion Cascade, and builds Glory for Skyfall."
     ],
     "dds": "",
     "reason": "editorial",
@@ -118,7 +118,7 @@
     "title": "Drenched",
     "sub": "Debuff · Thunderstorm",
     "lines": [
-      "Враги под Drenched получают +50% more chance to Shock и +25% more Freeze buildup."
+      "Drenched enemies suffer 50% more chance to Shock and 25% more Freeze buildup."
     ],
     "dds": "",
     "reason": "editorial",
@@ -127,7 +127,7 @@
   "Morrigan's Insight": {
     "kind": "gem",
     "title": "Mórrigan's Insight",
-    "sub": "Lineage Support (в poe.ninja пишется как Morrigan's Insight)",
+    "sub": "Lineage Support (listed on poe.ninja without accent)",
     "lines": [
       "Supports any Skill that Hits, causing it to deal more damage and trigger Nature's Exchange when consuming Freeze on targets. Cannot Support Skills that already Consume Freeze.",
       "Stats: [\"support_morrigans_refuge_damage_+%_final_vs_frozen_enemies: 50\"]"
@@ -139,10 +139,10 @@
   "Atziri's Allure": {
     "kind": "lineage",
     "title": "Atziri's Allure",
-    "sub": "Lineage Support · 1.0.0 бафф (дрейф БД!)",
+    "sub": "Lineage Support · 1.0.0 buff (DB drift)",
     "lines": [
       "Supports Curse Spells you cast yourself, causing those Curses to ignore the usual Curse Limit, but be reflected back to you when inflicted.",
-      "Патч 1.0.0 (patch_feed): убран штраф '20% Less Curse Effect'! (В poe2.sqlite ещё осталась устаревшая строка support_atziri_curse_effect_+%_final: -20.)"
+      "Patch 1.0.0 (patch_feed): removed the '20% Less Curse Effect' penalty (poe2.sqlite still carries stale stat support_atziri_curse_effect_+%_final: -20)."
     ],
     "dds": "",
     "reason": "patch_drift",
@@ -151,10 +151,10 @@
   "Rakiata's Flow": {
     "kind": "lineage",
     "title": "Rakiata's Flow",
-    "sub": "Lineage Support · 1.0.0 нерф (дрейф БД!)",
+    "sub": "Lineage Support · 1.0.0 nerf (DB drift)",
     "lines": [
       "Hits treat target Elemental Resistances as inverted (100% chance).",
-      "Патч 1.0.0 (patch_feed): теперь поддерживает ТОЛЬКО Empowered Spells или Attacks (в poe2.sqlite ещё висит старое описание 'any Skill that hit')!"
+      "Patch 1.0.0 (patch_feed): now supports ONLY Empowered Spells or Attacks (poe2.sqlite still shows the old 'any Skill that hit' text)."
     ],
     "dds": "",
     "reason": "patch_drift",
@@ -165,7 +165,7 @@
     "title": "Nightguard",
     "sub": "Defence · Keystone Embrace the Night (1.0.0)",
     "lines": [
-      "База 100 + 10 за уровень (~1,000 на Lv90). При получении урона по ES или Life сначала резервирует Nightguard на 5 секунд (цена: 0 Spirit)."
+      "Base 100 + 10 per level (~1,000 at Lv90). Incoming Life/ES damage reserves Nightguard for 5 seconds instead (cost: 0 Spirit)."
     ],
     "dds": "",
     "reason": "editorial",
@@ -187,7 +187,7 @@
     "title": "Aggravated Bleeding",
     "sub": "Ailment",
     "lines": [
-      "Удваивает урон Bleeding (как если бы цель постоянно двигалась). В Saitha's Spear также автоматически Aggravate'ит все Ignites на цели."
+      "Doubles Bleeding damage (as if the target were constantly moving). Saitha's Spear also automatically Aggravates Ignites on the target."
     ],
     "dds": "",
     "reason": "editorial",
@@ -198,7 +198,7 @@
     "title": "Overgrown (Plant)",
     "sub": "Combat",
     "lines": [
-      "Усиленное состояние Plant-скиллов (Toxic Growth, Vine Arrow и т.д.). Активируется внутри Toxic Domain, либо через Lifesprig / Legacy of Lifesprig каждые 200 потраченной маны."
+      "Empowered state for Plant skills (Toxic Growth, Vine Arrow, etc.). Triggered inside Toxic Domain, or by Lifesprig / Legacy of Lifesprig every 200 Mana spent."
     ],
     "dds": "",
     "reason": "editorial",
