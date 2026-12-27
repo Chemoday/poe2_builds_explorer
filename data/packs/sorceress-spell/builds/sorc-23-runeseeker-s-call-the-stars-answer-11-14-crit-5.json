@@ -16,9 +16,10 @@
   "category": "staff",
   "round": "R2",
   "isNewPatch": true,
-  "status": "needs_test",
-  "statusNote": "Exact 1.0.0 numbers from patch_feed: 100% rune effect (was 200%), Legacy of Runeseeker's Call 65% (was 75%), Starfall crit 11%/14%.",
+  "status": "deprecated",
+  "statusNote": "DEPRECATED (2026-12-28): the build is made around Runeseeker's Call (about 286 div in the cached feed), far above the Atlas budget of about 20 div, and does not work as written without it. Exact 1.0.0 numbers from patch_feed: 100% rune effect (was 200%), Legacy of Runeseeker's Call 65% (was 75%), Starfall crit 11%/14%.",
   "tags": [
+    "Deprecated",
     "1.0.0 Rebalance",
     "5-Rune Wand",
     "14% Base Crit",
@@ -83,8 +84,8 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

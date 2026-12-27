@@ -14,9 +14,10 @@
   "category": "popular",
   "round": "R1",
   "isNewPatch": false,
-  "status": "partial",
-  "statusNote": "Pro Proof (sc_trade): Ezomyte_Kimchi (L98, 20,736 EHP, 1,466 Life / 2,828 ES, 145 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "status": "deprecated",
+  "statusNote": "DEPRECATED (2026-12-28): the build is made around Runeseeker's Call (about 286 div in the cached feed), far above the Atlas budget of about 20 div, and does not work as written without it. Pro Proof (sc_trade): Ezomyte_Kimchi (L98, 20,736 EHP, 1,466 Life / 2,828 ES, 145 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
   "tags": [
+    "Deprecated",
     "Pro Proof",
     "sc_trade",
     "Cross-Weapon",
@@ -39,9 +40,7 @@
   ],
   "keyUniques": [
     "The Flame of Hope",
-    "Runeseeker's Call",
     "Pragmatism",
-    "Mageblood",
     "The Fall of the Axe",
     "Beira's Anguish",
     "Nascent Hope",
@@ -119,8 +118,8 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "shadow-discovery-agent",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

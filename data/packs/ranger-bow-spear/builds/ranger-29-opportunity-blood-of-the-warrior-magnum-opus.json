@@ -26,7 +26,15 @@
     "Blood of the Warrior",
     "Bijouborne"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Opportunity",
+    "Blood of the Warrior",
+    "Bijouborne",
+    "Meginord's Girdle",
+    "Ngamahu's Chosen",
+    "Nighthowl",
+    "Beira's Anguish"
+  ],
   "entities": [
     "Opportunity",
     "Meginord's Girdle",
@@ -83,8 +91,8 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

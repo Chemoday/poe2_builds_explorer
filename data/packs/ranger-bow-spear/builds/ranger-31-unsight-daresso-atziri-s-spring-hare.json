@@ -26,7 +26,15 @@
     "Daresso's Defiance",
     "The Black Insignia"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Daresso's Defiance",
+    "The Black Insignia",
+    "Solerai's Radiance",
+    "Sevira's Devotion",
+    "Corpsewade",
+    "Painter's Servant",
+    "Belly of the Beast"
+  ],
   "entities": [
     "Unsight",
     "Solerai's Radiance",
@@ -93,8 +101,8 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

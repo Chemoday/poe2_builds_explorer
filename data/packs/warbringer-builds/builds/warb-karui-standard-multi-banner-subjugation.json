@@ -40,7 +40,6 @@
     "Daresso's Passion"
   ],
   "keyUniques": [
-    "The Fallen Formation",
     "Meginord's Girdle"
   ],
   "entities": [
@@ -111,8 +110,8 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "warbringer-discovery-agent",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

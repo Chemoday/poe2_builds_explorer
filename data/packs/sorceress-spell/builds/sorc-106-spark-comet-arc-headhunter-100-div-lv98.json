@@ -16,9 +16,10 @@
   "category": "popular",
   "round": "Meta",
   "isNewPatch": false,
-  "status": "verified",
-  "statusNote": "builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
+  "status": "deprecated",
+  "statusNote": "DEPRECATED (2026-12-28): the build is made around Headhunter (about 315 div in the cached feed), far above the Atlas budget of about 20 div, and does not work as written without it. builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
   "tags": [
+    "Deprecated",
     "Meta #6",
     "100+ div HH",
     "Lv98 Clear",
@@ -107,8 +108,8 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null,

@@ -30,7 +30,11 @@
     "Detonate",
     "Leave No Trace"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Dominus' Grasp",
+    "Uhtred's Constellation",
+    "Ryslatha's Coil"
+  ],
   "entities": [
     "Shadow",
     "Infiltrator",
@@ -103,8 +107,8 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "shadow-discovery-agent",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null
