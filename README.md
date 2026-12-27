@@ -34,4 +34,4 @@ Click **`+ Import JSON`** in the header to load a `BuildPack v1` or single `Buil
 - `scripts/serve.py` — zero-dependency HTTP server for `dist/`
 - `src/` — Vue 3 `<script setup lang="ts">` app (no `v-html`, zero undefined CSS vars)
 - `tests/` — Vitest suites (`richText`, `store`, `cssVars`, `dataIntegrity`)
-- `SKILL.md` & `skills/` — agent playbooks (`add-passive-tree-pob.md`, `enrich-build-card.md`)
+- `SKILL.md` & `skills/` — agent playbooks (`discover-builds.md`, `add-passive-tree-pob.md`, `enrich-build-card.md`)
