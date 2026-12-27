@@ -13,7 +13,8 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
    - Run a control query with a made-up name: it must return the unfiltered count, which shows what an ignored filter looks like.
    - Open 2–3 characters and confirm they really play this combo. Write the count, denominator and date into `statusNote`, and the real URLs into `referenceLinks`.
 2. **Trade2** for the key uniques: `poe2 trade picks --unique "<Name>" --json`. Mandatory for `No longer obtainable` or `0 ex` in the cache. Cached prices can be far off (`The Flame of Hope`: 15 ex cached, about 110 ex live on 2026-12-27). Next to any specific lot give `account_name` and price.
-3. If a check is impossible, write `not verified`. If the facts contradict the card, fix the card and tell the user.
+3. **Expensive items:** compare every item above the budget cap with a good rare in the same slot ([discover-builds.md](discover-builds.md), Pass 3, step 4). In `gear`, the rare goes into `choice` and the expensive item into `alt` with the loss in `notes`, unless the build stops working without it.
+4. If a check is impossible, write `not verified`. If the facts contradict the card, fix the card and tell the user.
 
 ## Required `deepGuide` Sections (All 5 Needed for `detailLevel: "full"`)
 1. **`skills`** — array of `{ name, role, meta, coreGems[], altGems[], notes }`

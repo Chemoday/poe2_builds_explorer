@@ -96,6 +96,12 @@ Before writing any card, try to **break** every synergy:
 3. **Price Check (local cache only, unless user asks for live Trade2):**
    - Extract cached `poe2scout` / `book.json` prices (never guess; mark missing/0 as no feed; flag random-roll jewels like `Prism of Belief` / `Heart of the Well` as floor prices). When reading `~/.cache/poe2brain/http/*poe2scout*.json`, **filter URLs by `Conquerors`** (the `Leagues` cache can include older leagues with wrong `exPerDiv`, e.g. `123.4` instead of `357.2`).
    - If issuing live Trade2 lots separately, always include `account_name` + price next to the URL.
+4. **Expensive Item Check (any item above the budget cap, default ~20 div):** a high price already tells you the item is strong. The question is how much the build loses without it.
+   - Replace it with a **good rare in the same slot** (realistic mid-to-high rolls from `ModItem.lua`, not a perfect item) and run both in PoB2. If `builds.sqlite` has a `pob_code` for a reference character, this takes two `poe2 pob eval-xml` runs. Compare percentages, not absolute DPS, and check that `main_skill` is the same in both runs: `calculated_skill_group` shifts when an item grants a skill.
+   - **The build stops working, or its mechanic comes from the item:** it is a real key unique. Keep it in `keyUniques`, add the `Over budget` tag and state the price in `statusNote`.
+   - **The build still works on the rare:** the rare is the default, the unique is a late upgrade. Leave it out of `keyUniques` and write the loss, e.g. `rare Wand: about -1/3 DPS`.
+   - Generic power items (`Mageblood`, `Headhunter`) are never key uniques. Fill `keyUniques` by hand: `sync` fills an empty list with every unique named in the card.
+   - No PoB2 run possible (for example a `brief` batch without a reference code): write `not compared with a rare`. Do not mark a card `deprecated` for price alone.
 
 ### Pass 4 — Shortlist, Write Cards, Sync, Verify & Commit
 1. **Interactive checkpoint:** present a concise shortlist of **3–7 strongest candidates** (plus notable `trap` findings) with honest sample labels, caveats, and cached prices, and **wait for user selection** before writing card files (unless the user explicitly asked to write everything immediately).
