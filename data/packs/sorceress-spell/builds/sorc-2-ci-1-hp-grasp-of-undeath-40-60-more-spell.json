@@ -29,7 +29,7 @@
     "Minion Pact II",
     "Grasp of Undeath",
     "Chaos Inoculation",
-    "Skeletal Warrior"
+    "Skeletal Cleric"
   ],
   "keyUniques": [
     "Grasp of Undeath"
@@ -63,7 +63,11 @@
     "Living Death",
     "Minion Pact II",
     "Minion Pact I",
-    "Cast on Elemental Ailment"
+    "Cast on Elemental Ailment",
+    "Efficiency II",
+    "Considered Casting",
+    "Skeletal Cleric",
+    "Skeletal Sniper"
   ],
   "flow": [
     [
@@ -71,8 +75,8 @@
       "Maximum Life = 1"
     ],
     [
-      "Any living minion nearby",
-      "Skeletal Warrior is enough: it pays 1–2 Life per cast"
+      "One living minion nearby",
+      "Skeletal Cleric (22 Spirit at gem level 10) pays 1–2 Life per cast"
     ],
     [
       "Minion Pact II",
@@ -87,10 +91,13 @@
     "[[Minion Pact II]]: <code>remove 150% of your maximum Life from a nearby Minion on use to deal 35% more damage</code> ([[Minion Pact I]]: 100% for 30%). It <b>only takes effect if a Minion has enough Life to pay in full</b>. With [[Chaos Inoculation]] the price is 1–2 Life, so any living Minion qualifies.",
     "[[Grasp of Undeath]] uses the same wording: <code>Spells you cast remove 100% of your maximum Life from a nearby Minion to deal (40–60)% more Damage</code>. It also has <code>Minions have 50% reduced maximum Life</code>, which does not matter at this price. That it follows the same payment rule as [[Minion Pact II]] is my inference.",
     "<b>The wand is a budget option, not an upgrade over a good rare.</b> Rough PoB2 comparison on a level 98 [[Comet]] caster, first weapon set: Grasp at 60% more is about 59k (PoB2 does not read the line, multiplied by hand), a mid rare wand 61k, a good rare wand 74k. If the tax is not paid, Grasp drops to 37k.",
-    "A rare wand or staff with [[Minion Pact II]] keeps the 1-HP trick without giving up the weapon slot."
+    "A rare wand or staff with [[Minion Pact II]] keeps the 1-HP trick without giving up the weapon slot.",
+    "<b>Rough PoB2 example</b> (Disciple of Varashta L94, [[Ice Nova]], rare staff): [[Minion Pact II]] instead of [[Efficiency II]] raises damage from 77k to 104k. The best other support tried, [[Considered Casting]], gives 88k. One [[Skeletal Cleric]] fits the existing Spirit: 212 of 220. PoB2 assumes the tax is paid."
   ],
   "caveats": [
-    "The bonus is lost when no Minion is alive nearby. Keep at least two [[Skeletal Warrior]] and check them on bosses with heavy area damage.",
+    "The bonus is lost when no Minion is alive nearby. A single [[Skeletal Cleric]] is a single point of failure on bosses with heavy area damage; add a second one if Spirit allows.",
+    "[[Skeletal Warrior]] cannot be socketed as a gem: only sceptres grant it. With a wand and Focus or a staff use [[Skeletal Cleric]].",
+    "The PoB2 example is 3 Intelligence short of a gem requirement and 2% under the Cold Resistance cap (both were so on the source character). Dropping [[Efficiency II]] also raises the Mana cost of [[Ice Nova]]; sustain was not checked.",
     "[[Minion Pact II]] supports only damaging skills you use yourself: not triggered, not persistent, not used by proxies. [[Cast on Elemental Ailment]] setups get nothing from it.",
     "Unverified: whether [[Grasp of Undeath]] and [[Minion Pact II]] both apply to one cast, and whether the wand works with triggered spells.",
     "To test: hit one target with and without a living Minion. The hit should drop by about a quarter without [[Minion Pact II]], by about a third without the wand tax."
@@ -109,7 +116,7 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-28",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-2-ci-1-hp-grasp-of-undeath-40-60-more-spell.txt"
   },
   "deepGuide": {
     "skills": [
@@ -133,17 +140,15 @@
         "notes": "[[Minion Pact II]] is the core of the idea and fits any weapon. Do not put it on triggered spells."
       },
       {
-        "name": "Skeletal Warrior",
+        "name": "Skeletal Cleric",
         "role": "Pays the 1–2 Life tax",
-        "meta": "Keep at least 2 alive and nearby",
-        "coreGems": [
-          "Raise Husk"
-        ],
+        "meta": "Keep at least 1 alive and nearby, 2 if Spirit allows",
+        "coreGems": [],
         "altGems": [
-          "Unearth",
-          "Raging Spirits"
+          "Skeletal Sniper",
+          "Unearth"
         ],
-        "notes": "Any living Minion can pay. Before [[Chaos Inoculation]] the tax is your full Life pool and can kill a Minion; with the wand this triggers [[Raise Husk]]."
+        "notes": "Any living Minion can pay. [[Skeletal Cleric]] is the cheapest socketable persistent Minion checked: 22 Spirit at gem level 10. [[Skeletal Warrior]] costs the same but comes only from a sceptre."
       }
     ],
     "gear": [
@@ -235,7 +240,7 @@
       {
         "tier": "Stage 1 · Lv 1–25",
         "items": "Before Grasp of Undeath",
-        "result": "Campaign with any spell + [[Unearth]] / [[Skeletal Warrior]]."
+        "result": "Campaign with any spell + [[Unearth]] or [[Skeletal Sniper]]."
       },
       {
         "tier": "Stage 2 · Lv 25+",
@@ -245,7 +250,7 @@
       {
         "tier": "Stage 3 · CI (4–5k ES)",
         "items": "1-HP scheme online",
-        "result": "Take [[Chaos Inoculation]] (<code>d=16</code>), add [[Minion Pact II]] to the main spell and keep [[Skeletal Warrior]] nearby."
+        "result": "Take [[Chaos Inoculation]] (<code>d=16</code>), add [[Minion Pact II]] to the main spell and keep [[Skeletal Cleric]] nearby."
       },
       {
         "tier": "Stage 4 · Endgame",
@@ -261,6 +266,11 @@
   },
   "referenceLinks": [
     {
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja, Ice Nova Varashta)",
+      "url": "https://poe.ninja/poe2/pob/33ec5",
+      "kind": "pob"
+    },
+    {
       "label": "poe.ninja tree + gear: Coconacoco (Deadeye L98, 1 HP, Minion Pact II on the main skill)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/CatsLetter-0819/Coconacoco",
       "kind": "ninja"
@@ -273,6 +283,11 @@
     {
       "label": "poe.ninja tree + gear: Sonofgodn (Varashta L91, 1 HP, Grasp of Undeath in set 2)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/sonofgodn-2317/Sonofgodn",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: MrFitcraft (Varashta L94, base of the PoB2 snapshot, no Minion Pact)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/HououinKyouma-5919/MrFitcraft",
       "kind": "ninja"
     }
   ]
