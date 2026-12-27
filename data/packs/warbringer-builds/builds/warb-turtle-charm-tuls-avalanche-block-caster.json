@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-turtle-charm-tuls-avalanche-block-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Renly's Training + Turtle Charm + Svalinn + Tul's Avalanche",
+  "short": "35% base Block on ANY shield reaches 75% Lucky Block with Svalinn (~1.07 div), auto-sealing Cascadable Spells via Tul's Avalanche on every Block!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "trigger",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Cross-class Svalinn proof exists on Huntress/Druid in builds.sqlite (41.8k–68.4k EHP), NOT on Warbringer. Test Tul's Avalanche seal rate & Turtle Charm 15% vs Svalinn 0% roll.",
+  "tags": [
+    "Off-Meta",
+    "Block",
+    "Svalinn",
+    "Spell Trigger",
+    "Lineage Support"
+  ],
+  "referenceLinks": [
+    {
+      "label": "POEZD_IZ_TORCHA (Huntress/Ritualist sc_trade Svalinn 41.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/braindead14-1495/POEZD_IZ_TORCHA",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Turtle Charm",
+    "Renly's Training",
+    "Svalinn",
+    "Tul's Avalanche"
+  ],
+  "keyUniques": [
+    "Svalinn",
+    "The Surrender",
+    "Alkem Eira"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Renly's Training",
+    "Turtle Charm",
+    "Svalinn",
+    "The Surrender",
+    "Alkem Eira",
+    "Tul's Avalanche",
+    "Cast on Block",
+    "Raise Shield",
+    "Block",
+    "Towering Shield",
+    "Vigilance",
+    "Defensive Reflexes",
+    "Core of the Guardian",
+    "Defender's Resolve",
+    "Legionstride",
+    "Unstoppable Barrier",
+    "Imploding Impacts",
+    "Soul Core of Ticaba"
+  ],
+  "flow": [
+    [
+      "[[Renly's Training]] (35% base Block) + [[Turtle Charm]] (75% max)",
+      "ANY shield base immediately hits <b>35% base Block</b> — small nodes jumped 6%→8% in <code>1.0.0</code>!"
+    ],
+    [
+      "[[Svalinn]] (~1.07 div, Lucky Block) / [[The Surrender]] (~2 ex)",
+      "Lucky Block at 75% cap = <b>~93.75% effective Block</b>! (Svalinn adds <code>Cast on Block</code> + Runic Ward!)"
+    ],
+    [
+      "[[Tul's Avalanche]] (Lineage Support)",
+      "Seals your Cascadable Spell <b>every time you Block</b> — breaks Seals to Echo!"
+    ],
+    [
+      "[[Alkem Eira]] (~1 ex, Mana Recoup) / [[Defensive Reflexes]] (d=14)",
+      "Sustains triggered spell Mana directly from Blocked Hits; [[Imploding Impacts]] buffs Hit dmg!"
+    ]
+  ],
+  "mechanics": [
+    "[[Renly's Training]] sets Equipped Shield base Block to <b>35%</b> regardless of base type, while [[Turtle Charm]] raises PoE2's base Block cap from <b>50% → 75%</b> (taking <b>15%</b> of blocked hit damage, buffed from 20% in <code>1.0.0</code>!). With [[Svalinn]] (<code>~1.07 div</code> cached, Lucky Block), 75% Lucky translates to <code>1 - 0.25² = 93.75%</code> effective Block chance!",
+    "[[Tul's Avalanche]] (Lineage Support) turns high-frequency Blocking into free offensive scaling: <i>Seals Cascadable Spells when you Block; breaking Seals makes the Spell Echo</i>. Combine with [[Svalinn]]'s granted [[Cast on Block]] (or swap [[The Surrender]] ~2 ex for 4% Max Life recovered on Block, or [[Alkem Eira]] ~1 ex for Damage Blocked Recouped as Mana).",
+    "Block tree sits right next to Warrior start: [[Defender's Resolve]] (<code>d=7</code>, +12% Block & -50% Heavy Stun decay!), [[Unstoppable Barrier]] (<code>d=11</code>), [[Defensive Reflexes]] (<code>d=14</code>, 5 Mana on Block), [[Vigilance]] (<code>d=14</code>, 10 Life on Block), [[Towering Shield]] (<code>d=16</code>, +50% Shield defences), and [[Core of the Guardian]] (<code>d=21</code>, +30% Block). Add [[Soul Core of Ticaba]] in Body/Shield for -50% enemy Crit Dmg Bonus."
+  ],
+  "caveats": [
+    "<b>Verify [[Svalinn]] roll interaction:</b> [[Turtle Charm]] says <i>\"You take 15% of damage from Blocked Hits\"</i> while a top-rolled [[Svalinn]] rolls <b>0%</b> — test whether [[Turtle Charm]] overrides a 0% roll upward to 15%!",
+    "<b>Stun & Unblockable danger:</b> you still take Stun buildup from Blocked hits (and cannot Block while Stunned/Frozen). Note <code>1.0.0c HF2</code> made <code>Melting Maelstrom</code> Chaos self-damage unblockable.",
+    "<b>Cross-class note:</b> the linked <code>poe.ninja</code> build is a <code>Huntress/Ritualist</code> (<code>sc_trade</code>) using [[Svalinn]] on <code>Blazing Glare</code> — proves shield survivability, NOT the [[Tul's Avalanche]] Warrior combo."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 5,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

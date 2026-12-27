@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-imploding-armour-break-sunder",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Imploding Impacts + Anvil's Weight + Sundered Armour Overbreak",
+  "short": "Break enemy Armour below 0 with 10% Hit-damage Armour Break, stack 1.0.0 Sundered Armour (+25% Phys taken) & Uruk's Smelting, and detonate with Armour Explosion.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Core Warbringer Armour Break archetype; confirm exact negative Armour floor/cap and Sundered Armour stacking multiplier in-game.",
+  "tags": [
+    "Archetype Pillar",
+    "Armour Break",
+    "Overbreak",
+    "1.0.0 Buff",
+    "Physical"
+  ],
+  "primaryIcons": [
+    "Imploding Impacts",
+    "Anvil's Weight",
+    "Uruk's Smelting",
+    "Empire's Grasp"
+  ],
+  "keyUniques": [
+    "Empire's Grasp",
+    "Sculpted Suffering"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Imploding Impacts",
+    "Anvil's Weight",
+    "Uruk's Smelting",
+    "Sundered Armour",
+    "Fully Broken Armour",
+    "Armour Explosion",
+    "Armour Implosion",
+    "Armour Demolisher II",
+    "Brittle Armour",
+    "Break Endurance",
+    "Meginord's Pride",
+    "Empire's Grasp",
+    "Sculpted Suffering",
+    "Sunder",
+    "Resonating Shield",
+    "Armour Breaker",
+    "The Molten One's Gift",
+    "Pile On",
+    "Irreparable",
+    "Sundering",
+    "Punctured Lung",
+    "Material Solidification"
+  ],
+  "flow": [
+    [
+      "[[Anvil's Weight]] (10% Hit Dmg) + [[Armour Demolisher II]]",
+      "Every Hit shreds Armour regardless of skill base — boosted +70% more Break!"
+    ],
+    [
+      "[[Imploding Impacts]] (Warbringer)",
+      "Breaks Armour <b>below 0</b>; Fully Broken Armour increases <b>ALL Hit Damage Taken</b>!"
+    ],
+    [
+      "[[Sundered Armour]] (<code>1.0.0</code>: +25% Phys!) + [[Uruk's Smelting]]",
+      "[[Empire's Grasp]] (~1 ex) / [[Meginord's Pride]] refresh 15s duration & stack Phys vuln!"
+    ],
+    [
+      "[[Armour Explosion]] (<code>1.0.0</code>: 40–145% Dmg) / [[Armour Implosion]]",
+      "Huge 1.6m clearing blasts; [[The Molten One's Gift]] (d=11) adds Fire scaling!"
+    ]
+  ],
+  "mechanics": [
+    "[[Imploding Impacts]] + [[Anvil's Weight]] remain [[Warbringer]]'s signature universal damage multiplier: Armour breaks <b>below 0</b> (turning negative Armour into bonus damage taken, <b>capped by the enemy's base Armour</b> per PoE2's <code>ArmourOverbreak</code> rule) and [[Fully Broken Armour]] (base 15s on monsters, +25% Phys Hit taken) scales <b>all Hit damage taken</b> instead of just Physical.",
+    "<code>1.0.0</code> buffed the entire Overbreak ecosystem: [[Sundered Armour]] rose from <b>20% → 25% additional Phys taken</b> and now <b>refreshes Fully Broken Armour's 15s duration</b>; [[Armour Explosion]] jumped from 30% flat to <b>40–145% Attack Damage</b> (scaling with parent gem level, 1.6m radius!); [[Empire's Grasp]] (~1 ex) gained Sundered Armour on Knockback; and new [[Uruk's Smelting]] permanently raises Phys taken on Fully Break up to a cap.",
+    "Key tree nodes: [[The Molten One's Gift]] (<code>d=11</code>, Fire dmg taken + 15% effect), [[Sundering]] (<code>d=13</code>, +40% Crit Dmg vs Fully Broken), [[Irreparable]] (<code>d=15</code>, +100% duration), [[Pile On]] (<code>d=15</code>, +30% effect), and [[Punctured Lung]] (<code>d=17</code>, Maim + disables Life Regen). [[Sculpted Suffering]] (~1 ex) breaks 40% of Hit damage as Armour and Shatters on kill."
+  ],
+  "caveats": [
+    "<b>Removed in 1.0.0:</b> <code>Armour Break I/II/III</code> were removed and converted to [[Break Endurance]]. Use [[Armour Demolisher II]], [[Uruk's Smelting]], or [[Anvil's Weight]] instead.",
+    "[[Sunder]] <b>consumes</b> Broken Armour, so it <b>cannot</b> be supported by [[Armour Implosion]] (verified). Pair [[Armour Implosion]] with [[Resonating Shield]] or [[Shockwave Totem]] instead.",
+    "Because [[Imploding Impacts]] also lets you scale Elemental hits via [[Brittle Armour]] (Cold) or [[The Molten One's Gift]] (Fire), consider a conversion weapon or [[Sunder]] + [[Rakiata's Flow]] later."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 4,
+    "boss": 5,
+    "budget": 5,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

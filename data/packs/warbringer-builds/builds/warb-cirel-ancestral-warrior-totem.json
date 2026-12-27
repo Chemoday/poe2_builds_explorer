@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-cirel-ancestral-warrior-totem",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cirel's Cultivation + Ancestral Warrior Totem (0-Mana Place)",
+  "short": "1.0.0 removed Ancestral Warrior Totem's placement Mana cost and Spirit Turtle feeds Endurance Charges — supercharge 1 mega-totem surrounded by allied Totems.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta synergy; confirm Cirel's Cultivation scaling cap (up to 5 nearby allied Totems) and Spirit Turtle Endurance Charge uptime.",
+  "tags": [
+    "Off-Meta",
+    "Totem",
+    "Lineage Support",
+    "1.0.0 Buff",
+    "Endurance Charge"
+  ],
+  "primaryIcons": [
+    "Cirel's Cultivation",
+    "Ancestral Warrior Totem",
+    "Answered Call",
+    "Ancestral Bond"
+  ],
+  "keyUniques": [
+    "Idol of Uldurn"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Cirel's Cultivation",
+    "Ancestral Warrior Totem",
+    "Shockwave Totem",
+    "Artillery Ballista",
+    "Answered Call",
+    "Ancestral Spirits",
+    "Ancestral Bond",
+    "Idol of Uldurn",
+    "Molten Forge",
+    "Sunder",
+    "Earthshatter",
+    "Escalating Totems",
+    "Urgent Totems II",
+    "Ancestral Artifice",
+    "Grit",
+    "Endurance",
+    "Thirst for Endurance",
+    "Strength of the Deep",
+    "Tawhoa's Overgrowth",
+    "Overgrown"
+  ],
+  "flow": [
+    [
+      "[[Shockwave Totem]] / [[Artillery Ballista]] + [[Ancestral Bond]]",
+      "Park 4–5 allied filler Totems around the boss (spawning [[Ancestral Spirits]]!)."
+    ],
+    [
+      "Spirit Turtle ([[Answered Call]], <code>1.0.0</code>)",
+      "Grants <b>1 Endurance Charge every 6s</b> inside its AoE-scaled aura!"
+    ],
+    [
+      "[[Ancestral Warrior Totem]] (<code>1.0.0</code>: 0 Mana to place)",
+      "Socket [[Sunder]] / [[Earthshatter]] / [[Molten Forge]] (no CD/channeling!)."
+    ],
+    [
+      "[[Cirel's Cultivation]] (Lineage Support)",
+      "Limits this Totem to 1, supercharging it per nearby allied Totem (<b>up to 5</b>)!"
+    ]
+  ],
+  "mechanics": [
+    "[[Ancestral Warrior Totem]] was buffed in <code>1.0.0</code> to cost <b>0 Mana to place</b> (still requires 3 Endurance Charges unless [[Ancestral Bond]] removes Charge costs for 75 Spirit/Totem). Each spirit warrior executes your socketed Mace Skill once, and [[Cirel's Cultivation]] (verified compatible!) rewards parking up to <b>5 allied Totems</b> nearby (e.g., [[Shockwave Totem]] / [[Artillery Ballista]]).",
+    "Without [[Ancestral Bond]], fuel the 3 Endurance Charges using [[Answered Call]]'s <b>Spirit Turtle</b> (+1 Endurance Charge every 6s in aura, <code>1.0.0</code>!) alongside [[Grit]] (<code>d=11</code>, 20% extra), [[Strength of the Deep]] (<code>d=16</code>, 10% max charges), [[Thirst for Endurance]] (<code>d=18</code>), and [[Endurance]] (<code>d=19</code>, +1 max).",
+    "Note [[Ancestral Warrior Totem]] explicitly bans Channelling Skills and Skills with Cooldowns — so socket [[Sunder]], [[Earthshatter]], or [[Rolling Slam]] (NOT [[Hammer of the Gods]] or [[Molten Forge]] if CD-gated!)."
+  ],
+  "caveats": [
+    "<b>Verify CD rule:</b> [[Molten Forge]] has a 6s CD in <code>1.0.0</code> preview, so [[Ancestral Warrior Totem]] likely rejects it (use [[Earthshatter]] or [[Sunder]] instead).",
+    "<b>1.0.0 Mana rule:</b> while <i>placing</i> [[Ancestral Warrior Totem]] is 0 Mana, you STILL pay the socketed Mace Skill's Mana cost every time a spirit warrior swings!",
+    "<code>Cirel's Cultivation</code> counts allied Totems in radius — check exact damage/regen per Totem tooltip in-game and ensure Totems don't die instantly to boss slams."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

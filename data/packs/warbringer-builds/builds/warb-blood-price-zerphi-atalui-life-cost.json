@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-blood-price-zerphi-atalui-life-cost",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Blood Price (1.0.0) + Atalui's Bloodletting + Zerphi's Infamy",
+  "short": "15 ex reworked Blood Price converts costs to Life, adds 25–33% of Life Cost as flat Phys, reserves 10% enemy Life — fueling Zerphi's Infamy Glory!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan",
+    "Smith of Kitava"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 Life-cost engine; note DB drift on Blood Price (poe2.sqlite says 15–20%, 1.0.0 patch notes say 25–33%). Verify Blood Magic + Atalui's double-dip.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Life Cost",
+    "Blood Magic",
+    "Glory",
+    "Lineage Support"
+  ],
+  "primaryIcons": [
+    "Blood Price",
+    "Zerphi's Infamy",
+    "Atalui's Bloodletting",
+    "Reins of the Lord"
+  ],
+  "keyUniques": [
+    "Blood Price",
+    "Reins of the Lord",
+    "Kaom's Heart"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Smith of Kitava",
+    "Blood Price",
+    "Blood Magic",
+    "Atalui's Bloodletting",
+    "Zerphi's Infamy",
+    "Reins of the Lord",
+    "Petrified Blood",
+    "Kaom's Heart",
+    "Corrupted Blood",
+    "Vampiric Transfusion",
+    "Warcaller's Bellow",
+    "Seismic Cry",
+    "Sunder",
+    "Earthshatter",
+    "Imploding Impacts",
+    "Urgent Call",
+    "Soul Core of Jiquani",
+    "Tecrod's Gaze"
+  ],
+  "flow": [
+    [
+      "[[Blood Price]] (~15.3 ex, <code>1.0.0</code> rework)",
+      "[[Blood Magic]] + +180–220 Life + <b>10% Enemy Life Reserved</b> + <b>25–33% Life Cost as Phys</b>!"
+    ],
+    [
+      "[[Atalui's Bloodletting]] + [[Zerphi's Infamy]] (Lineage)",
+      "High Life costs add extra Phys AND generate <b>5% of Life spent as Glory</b> (50 Glory cap)!"
+    ],
+    [
+      "[[Warcaller's Bellow]] + [[Seismic Cry]] / [[Sunder]]",
+      "Massive-AoE, boosted-damage Warcries & Slams bypass Mana issues completely!"
+    ],
+    [
+      "[[Reins of the Lord]] (~1 ex) + [[Urgent Call]] (d=19)",
+      "Life spent triggers [[Corrupted Blood]] → converts into [[Petrified Blood]] (+Armour = unreserved Life)!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> reworked [[Blood Price]] (<code>~15.3 ex</code>, Fierce Greathelm) into a powerhouse melee Life-cost engine: 80–100% Armour, +180–220 Life, <b>Enemies in your Presence have at least 10% of Life Reserved</b> (effective 11.1% more boss clear/cull!), [[Blood Magic]], and <b>25–33% of Life Cost gained as added Physical Damage</b> (<code>poe2.sqlite</code> still displays stale <code>15–20%</code>).",
+    "Pairing Life costs with [[Zerphi's Infamy]] (verified compatible with [[Seismic Cry]], [[Fortifying Cry]], [[Infernal Cry]], [[Shield Wall]], [[Leap Slam]], [[Earthshatter]], [[Sunder]]!) adds a 50-Glory threshold fueled at <b>5% of Life spent</b> in exchange for huge damage & AoE. Stack [[Atalui's Bloodletting]] for extra Physical damage per 20 Life spent (up to 40%)!",
+    "Optional safety net: [[Reins of the Lord]] (<code>~1 ex</code>, +175–225 Life) flips self-Life-loss into [[Petrified Blood]] (10s buff: extra Armour equal to unreserved Life + prevents 20% hit Life loss). [[Soul Core of Jiquani]] / [[Tecrod's Gaze]] sustain the cost."
+  ],
+  "caveats": [
+    "<b>DB drift alert:</b> <code>poe2.sqlite</code> displays <code>15–20%</code> on [[Blood Price]] — verify actual roll (<code>25–33%</code> in <code>1.0.0</code> patch notes) on trade before buying.",
+    "<b>Do NOT pair [[Kaom's Heart]]</b> (\"You have no Spirit\") if you need Spirit reservations like <code>Scavenged Plating</code>, <code>Banners</code>, or <code>Ancestral Bond</code>.",
+    "[[Zerphi's Infamy]] adds a Glory requirement to the supported skill — keep at least one non-Glory builder skill to avoid stalling on dry bosses, and test whether [[Atalui's Bloodletting]] stacks cleanly with [[Blood Magic]]."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 4,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

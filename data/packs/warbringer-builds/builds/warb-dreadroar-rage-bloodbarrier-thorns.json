@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-dreadroar-rage-bloodbarrier-thorns",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Dreadroar (1.0.0) + Raging Cry + Bloodbarrier Thorns/CB",
+  "short": "1 ex Dreadroar burns Warcry-built Rage for extra Empowered Attacks (+1 per 15 Rage); flex into Abyssus Phys burst or Bloodbarrier 200% Life CB on Block!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "physical",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 unique mashup; verify Dreadroar Rage-burn cycle with Raging Cry + Abyssus and Bloodbarrier DB-drift roll on Trade2.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Unique",
+    "Rage",
+    "Warcry",
+    "Corrupted Blood",
+    "Thorns"
+  ],
+  "primaryIcons": [
+    "Dreadroar",
+    "Raging Cry",
+    "Abyssus",
+    "Bloodbarrier"
+  ],
+  "keyUniques": [
+    "Dreadroar",
+    "Abyssus",
+    "Bloodbarrier",
+    "Crown of the Pale King",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Dreadroar",
+    "Raging Cry",
+    "Warcaller's Bellow",
+    "Abyssus",
+    "Bloodbarrier",
+    "Corrupted Blood",
+    "Renly's Training",
+    "Turtle Charm",
+    "Crown of the Pale King",
+    "Briarpatch",
+    "Legacy of Edyrn's Tusks",
+    "Revenge",
+    "Retaliation",
+    "Thornhide",
+    "Spiked Armour",
+    "Vengeance",
+    "Vocal Empowerment",
+    "Inherited Strength",
+    "Infernal Cry",
+    "Seismic Cry",
+    "Ngamahu's Chosen",
+    "Rage"
+  ],
+  "flow": [
+    [
+      "[[Warcaller's Bellow]] + [[Raging Cry]] (4 Rage per 5 Power)",
+      "Zero-CD Warcries refill [[Rage]] immediately; [[Ngamahu's Chosen]] refills on Fire hit!"
+    ],
+    [
+      "[[Dreadroar]] (~1 ex, <code>1.0.0</code>) + [[Vocal Empowerment]] (d=16)",
+      "Dumps Rage on Warcry → <b>+1 Empowered Attack per 15 Rage lost</b> + max-Rage Life regen!"
+    ],
+    [
+      "Offence Flex: [[Abyssus]] (~8 ex, <code>1.0.0</code>)",
+      "250% Armour + +50% Crit + <b>2–3 Phys per Rage</b> (mind +1% dmg taken per Rage!)"
+    ],
+    [
+      "Block Flex: [[Bloodbarrier]] (~1 ex) + [[Crown of the Pale King]] (~1 ex)",
+      "<code>1.0.0</code>: Block inflicts <b>200% Max Life Corrupted Blood</b> + Thorns retaliates ALL hits!"
+    ]
+  ],
+  "mechanics": [
+    "New in <code>1.0.0</code>, [[Dreadroar]] (<code>~1 ex</code>, Bloodstone Amulet) pairs naturally with [[Warcaller's Bellow]] + [[Raging Cry]] (4 Rage per 5 Power): every Warcry consumes all [[Rage]] to grant <b>+1 additional Empowered Attack per 15 Rage lost</b>, and Warcrying at max Rage recovers 1% max Life per max Rage over 4s. Stack [[Abyssus]] (<code>~8 ex</code>, <code>1.0.0</code> Goliath Greathelm: 250% Armour, +2–3 Melee Phys per Rage) ONLY if you manage its +1% damage taken per Rage (dumping Rage on Warcry actually helps mitigate it!).",
+    "For a tanky spin on [[Warbringer]]'s 35% base / 75% max Block ([[Renly's Training]] + [[Turtle Charm]]), run reworked [[Bloodbarrier]] (<code>~1 ex</code>): blocking inflicts <b>Corrupted Blood equal to 200% of your Maximum Life</b> (no CD!). Layer [[Crown of the Pale King]] (<code>~1 ex</code>, Thorns on all Hits), [[Briarpatch]] (<code>~1 ex</code>, +25% Thorns Crit), [[Legacy of Edyrn's Tusks]] (+120–160 Phys Thorns in Body), [[Revenge]] (<code>d=19</code>, 10% Body Armour as Phys Thorns), [[Retaliation]] (<code>d=19</code>, +75% after Block), and [[Spiked Armour]] (<code>d=16</code>, 50% ignore enemy Armour)."
+  ],
+  "caveats": [
+    "<b>Do NOT take <code>Primal Hunger</code> (d=17)</b> alongside [[Abyssus]] — it gives \"No Rage effect\" (kills the damage scaling; test whether it still fuels [[Dreadroar]] Empower count!).",
+    "<b>DB drift alert:</b> <code>poe2.sqlite</code> carries a mangled leftover line on [[Bloodbarrier]]; check live item text before buying.",
+    "<b>No <code>Beetlebite</code> / <code>Icetomb</code> Thorns:</b> both lost their Thorns mods in <code>1.0.0</code> — stick to [[Crown of the Pale King]], [[Briarpatch]], and [[Legacy of Edyrn's Tusks]] (note <code>Legacy</code> runes are Socket-Bound!)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-molten-forge-cataclysm-kaoms-roar",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Molten Forge (1.0.0) + Kaom's Roar + Cataclysm (1.0.1 Aftershock Buff)",
+  "short": "1.0.1 nearly doubled Molten Fissure Aftershock damage (70%→40% less); zero-CD Warcaller's Bellow + Kaom's Roar triggers them on demand!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Built directly on 1.0.0 Molten Forge + 1.0.1 Molten Fissure buff (70%->40% less). Test Kaom's Roar ICD with zero-CD Warcaller's Bellow.",
+  "tags": [
+    "Off-Meta",
+    "1.0.1 Buff",
+    "Fire",
+    "Molten Fissure",
+    "Warcry",
+    "Mace"
+  ],
+  "primaryIcons": [
+    "Molten Forge",
+    "Kaom's Roar",
+    "Cataclysm",
+    "Volcanic Fissure"
+  ],
+  "keyUniques": [
+    "Xoph's Blood",
+    "Hrimnor's Hymn"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Molten Forge",
+    "Volcanic Fissure",
+    "Kaom's Roar",
+    "Cataclysm",
+    "Warcaller's Bellow",
+    "Ancestral Cry",
+    "Infernal Cry",
+    "Tectonic Slams",
+    "Tectonic Ground",
+    "Fist of War III",
+    "Uhtred's Constellation",
+    "Uruk's Smelting",
+    "Kaom's Madness",
+    "Xoph's Blood",
+    "Avatar of Fire",
+    "Hrimnor's Hymn",
+    "The Molten One's Gift",
+    "Rhythm of Fire",
+    "Clawed Hammer",
+    "Split the Earth",
+    "Corona of the Red Sun",
+    "Imploding Impacts"
+  ],
+  "flow": [
+    [
+      "[[Molten Forge]] (<code>1.0.0</code> Mace) + [[Volcanic Fissure]] + [[Kaom's Madness]]",
+      "Drops Anvil (buffs Slams with Fire; boosted when Ignited!) + fields Molten Fissures!"
+    ],
+    [
+      "<code>1.0.1</code> Molten Fissure buff",
+      "Aftershocks deal <b>40% Less</b> instead of 70% Less — literally <b>2× Aftershock damage</b>!"
+    ],
+    [
+      "[[Kaom's Roar]] (d=22) + [[Warcaller's Bellow]]",
+      "Every zero-CD Warcry detonates ALL Molten Fissures as Aftershocks! ([[Cataclysm]] adds 4s timer)"
+    ],
+    [
+      "[[Ancestral Cry]] + [[Xoph's Blood]] (~34 ex) / [[The Molten One's Gift]] (d=11)",
+      "-25% Fire Res in Presence + [[Imploding Impacts]] Overbreak + Fire Leech via [[Corona of the Red Sun]]!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.1</code> quietly handed Fire Slam Warriors a massive <b>2× Aftershock buff</b>: Molten Fissure Aftershocks now deal <b>40% Less Damage</b> (previously 70% Less!), while fixing a [[Cataclysm]] bug that allowed faster-than-4s passive triggers.",
+    "That makes [[Kaom's Roar]] (<code>d=22</code>: <i>\"Your Warcries cause your Molten Fissures to Aftershock\"</i>) outrageous on [[Warbringer]] because [[Warcaller's Bellow]] removes Warcry cooldowns! Drop [[Molten Forge]] (<code>1.0.0</code> Mace Slam calling down a shockwave Anvil that boosts Slam Fire damage when Ignited) + [[Volcanic Fissure]] ([[Kaom's Madness]] +3 fissures, <code>1.0.0</code> 100% base AS) and scream repeatedly.",
+    "Verified support check (<code>poe2 wiki supports</code>): [[Molten Forge]] accepts [[Tectonic Slams]], [[Tectonic Ground]], [[Fist of War III]] (<code>1.0.0</code>: 10s CD, down from 14s), [[Uruk's Smelting]], and [[Uhtred's Constellation]] (+2 CD uses!). [[Xoph's Blood]] (<code>~33.7 ex</code>) adds [[Avatar of Fire]] + -25% enemy Fire Res; [[Corona of the Red Sun]] (<code>~1 ex</code>) enables Fire Life Leech against Ignited targets."
+  ],
+  "caveats": [
+    "<b>Verify [[Kaom's Roar]] ICD:</b> confirm whether zero-CD [[Warcaller's Bellow]] screams have an internal cooldown on triggering Molten Fissure Aftershocks (like [[Cataclysm]]'s 4s cap).",
+    "<b>Support trap:</b> [[Molten Forge]] <b>cannot</b> take [[Kaom's Madness]], <code>Tremors</code>, or [[Xibaqua's Rending]] (verified via <code>poe2 wiki supports</code>). Use [[Kaom's Madness]] on [[Volcanic Fissure]] instead.",
+    "<code>1.0.0</code> removed <code>Branching Fissures I/II</code>. With [[Xoph's Blood]] ([[Avatar of Fire]]), you deal <b>zero non-Fire damage</b> (disables Physical corpse bleed/poison scaling)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 4,
+    "boss": 5,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

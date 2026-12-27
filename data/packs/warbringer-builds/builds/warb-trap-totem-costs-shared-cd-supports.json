@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-trap-totem-costs-shared-cd-supports",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: 1.0.0 Totem Costs, Shared CDs, Spirit & Support Bans",
+  "short": "Player pays Mana/Life on EVERY Totem use, Totems share YOUR CDs, Ancestral Bond reserves 75 Spirit/Totem, and Shockwave/Spirits reject key supports!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified against poe2.sqlite mechanics_facts (totems_1_0_player_cost_and_shared_cooldowns), patch_1_0_deltas, and poe2 wiki supports.",
+  "tags": [
+    "Trap",
+    "Totem",
+    "1.0.0 Nerf",
+    "Removed Support",
+    "Incompatibility"
+  ],
+  "primaryIcons": [
+    "Ancestral Bond",
+    "Shockwave Totem",
+    "Ancestral Spirits",
+    "Hinekora's Protection"
+  ],
+  "keyUniques": [
+    "Siegebreaker"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Ancestral Bond",
+    "Shockwave Totem",
+    "Ancestral Warrior Totem",
+    "Ancestral Spirits",
+    "Answered Call",
+    "Tawhoa's Tending",
+    "Tecrod's Revenge",
+    "Kurgal's Leash",
+    "Break Endurance",
+    "Fist of War III",
+    "Hinekora's Protection",
+    "Siegebreaker",
+    "Mortar Cannon",
+    "Wooden Wall",
+    "Uhtred's Augury",
+    "Dialla's Desire"
+  ],
+  "flow": [
+    [
+      "<code>1.0.0</code> Totem cost & CD overhaul",
+      "YOU pay Mana/Life <b>per Totem action</b> · Shared player CDs · [[Ancestral Bond]] = <b>75 Spirit/Totem</b>!"
+    ],
+    [
+      "Verified <code>NO</code> supports (<code>poe2 wiki supports</code>)",
+      "[[Shockwave Totem]]: NO [[Break Endurance]] / [[Fist of War III]] · [[Ancestral Spirits]]: NO [[Tawhoa's Tending]] / [[Tecrod's Revenge]] / [[Kurgal's Leash]]!"
+    ],
+    [
+      "Removals & anti-synergies",
+      "<code>Reinforced Totems I/II</code> & <code>Urgent Totems III</code> removed · [[Hinekora's Protection]] blocks death-bombs!"
+    ]
+  ],
+  "mechanics": [
+    "PoE2 <code>1.0.0</code> overhauled Totems: (1) <b>you pay the Mana/Life cost EVERY time a Totem executes its skill</b> (ignore stale 0.5.5 <code>mana_sustainable</code> numbers!), (2) Totems <b>share your skill cooldowns</b> rather than running independent CDs (note [[Mortar Cannon]] limit = 1), and (3) [[Ancestral Bond]] (<code>d=21</code>) reserves <b>75 Spirit per active Totem</b>.",
+    "Verified <code>poe2 wiki supports</code> incompatibilities: [[Shockwave Totem]] rejects [[Break Endurance]] and [[Fist of War III]]; [[Ancestral Spirits]] rejects [[Tawhoa's Tending]], [[Tecrod's Revenge]], and [[Kurgal's Leash]] (it accepts [[Uhtred's Augury]] and [[Dialla's Desire]]!); [[Ancestral Warrior Totem]] rejects <code>Uhtred's Constellation</code>.",
+    "Support removals & wording traps: <code>Reinforced Totems I/II</code> and <code>Urgent Totems III</code> can no longer be obtained. Totems are <b>not Minions</b> (so [[Siegebreaker]] won't scale Totem explosion Life!). Finally, [[Hinekora's Protection]] (<code>d=19</code>, \"Totems cannot die if Summoned Recently\") directly bricks [[Tawhoa's Tending]] death-bomb setups."
+  ],
+  "caveats": [
+    "If an [[Answered Call]] Totem dies, the [[Ancestral Spirits]] minion summoned by that Totem dies with it — factor that into [[Wooden Wall]] redirect builds."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

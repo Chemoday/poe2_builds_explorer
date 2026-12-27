@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-karui-standard-multi-banner-subjugation",
+  "legacyId": null,
+  "kind": "build",
+  "title": "1.0.0 Multi-Banner + Subjugation + Daresso's Passion (Glory Loop)",
+  "short": "All classes now run 1 Banner of each type baseline (100→50 Glory via Daresso's Passion); Subjugation adds up to -50% Ele Exposure from Armour!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Cross-class proof Hiddenpoolchamp (Duelist/Knight sc_trade) runs War Banner. Note Karui Standard is exclusive to Knight's Bannerlord, not Warrior.",
+  "tags": [
+    "Off-Meta",
+    "Banner",
+    "1.0.0 Rework",
+    "Glory",
+    "Exposure",
+    "Cross-Class"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Hiddenpoolchamp (Duelist/Knight sc_trade War Banner)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/_Marejo_-2203/Hiddenpoolchamp",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "War Banner",
+    "Defiance Banner",
+    "Subjugation",
+    "Daresso's Passion"
+  ],
+  "keyUniques": [
+    "The Fallen Formation",
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Smith of Kitava",
+    "War Banner",
+    "Defiance Banner",
+    "Dread Banner",
+    "Subjugation",
+    "Daresso's Passion",
+    "Refraction I",
+    "Refraction II",
+    "The Fallen Formation",
+    "Meginord's Girdle",
+    "Inspiring Leader",
+    "Symbol of Defiance",
+    "Rallying Icon",
+    "Everlasting Glory",
+    "Reinforced Rallying",
+    "Bannerman",
+    "Glorious Anticipation",
+    "Thrill of the Fight",
+    "Lead by Example",
+    "Call Upon the Deep",
+    "Knight of Izaro",
+    "Glory",
+    "Karui Standard"
+  ],
+  "flow": [
+    [
+      "<code>1.0.0</code> Multi-Banner baseline (100 Glory each)",
+      "Run [[War Banner]] + [[Defiance Banner]] + [[Dread Banner]] simultaneously — no Tactician needed!"
+    ],
+    [
+      "[[Daresso's Passion]] (Lineage Support)",
+      "<b>-50% Glory required</b> (100→50!); [[Meginord's Girdle]] (~1 ex) adds 10 Glory/s on Life Flask!"
+    ],
+    [
+      "[[Subjugation]] (renamed Refraction III, <code>1.0.1</code> note)",
+      "Placed Banner applies <b>2% Ele Exposure per 1,000 Armour</b> (up to <b>50%</b> at 25k Armour)!"
+    ],
+    [
+      "[[Call Upon the Deep]] (d=16) + [[Reinforced Rallying]] (d=19)",
+      "+20% Ele Pen per Glory skill used + cleanses all Damaging Ailments on Banner placement!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> made <b>multi-Banner (1 of each type simultaneously) baseline for all classes</b> and halved Banner Glory cost (<b>200 → 100</b>). Slotting [[Daresso's Passion]] cuts it to <b>50 Glory</b>, while Warrior-adjacent notables supercharge loops: [[Rallying Icon]] (<code>d=15</code>, 15% Glory refund), [[Everlasting Glory]] (<code>d=16</code>, 15% no-consume), [[Call Upon the Deep]] (<code>d=16</code>, 20% Ele Pen per Glory skill used!), [[Inspiring Leader]] (<code>d=18</code>, +25% all Ele Res in Banner), [[Symbol of Defiance]] (<code>d=18</code>, 8% Life/Mana on place), and [[Reinforced Rallying]] (<code>d=19</code>, cleanses all Damaging Ailments!).",
+    "[[Subjugation]] (renamed from <code>Refraction III</code> in <code>1.0.0</code>; verified compatible with [[War Banner]]) converts Warrior Armour directly into up to <b>50% Elemental Exposure</b> (2% per 1,000 Armour) — synergizing with [[Refraction I]] / [[Refraction II]] for Armour-to-Elemental hit defence.",
+    "[[Meginord's Girdle]] (<code>~1 ex</code>, +40–50 Str) supplies 10 Glory/s during Life Flasks so you can maintain Banners even against low-add bosses. (Note: [[Karui Standard]]'s internal art leaf <code>KnightBannerKaruiSkill</code> belongs to Duelist/<code>Knight</code>'s <code>Bannerlord</code> ascendancy — do not plan a pure [[Warbringer]] around it unless obtainable cross-class.)"
+  ],
+  "caveats": [
+    "<b><code>1.0.1</code> clarification:</b> [[Subjugation]], [[Refraction I]], and [[Refraction II]] <b>only take effect while the Banner is actually placed</b> (not passively carried!).",
+    "<b>[[The Fallen Formation]] price/drop warning:</b> listed at <code>~28.0 div</code> (10,013 ex) in <code>poe2scout</code> despite <code>poe2.sqlite</code> showing <code>drop_source = No longer obtainable</code> — completely optional; build works on budget with [[Meginord's Girdle]] (~1 ex) + [[Glory]] nodes.",
+    "<b>Cross-class distinction:</b> [[Karui Standard]] is tied to Duelist/<code>Knight</code>'s <code>Bannerlord</code>; verify in-game before assuming Warriors can slot it."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-trap-turtle-charm-svalinn-anvil-cap",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Turtle Charm Cap vs Svalinn (0%), The Anvil & Stone of Lazhwar",
+  "short": "Turtle Charm hard-sets max Block to 75% and blocked dmg taken to 15% — watch Svalinn 0% rolls, +max Block items, Lazhwar Mana drain, and unblockable flasks!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified against poe2.sqlite node/unique texts, mechanics_facts (passive_block_cap_50_and_active_block), and 1.0.0c Hotfix 2 patch_feed.",
+  "tags": [
+    "Trap",
+    "Block",
+    "1.0.0c Fix",
+    "Anti-Synergy",
+    "PoE2 Rule"
+  ],
+  "primaryIcons": [
+    "Turtle Charm",
+    "Svalinn",
+    "The Anvil",
+    "Stone of Lazhwar"
+  ],
+  "keyUniques": [
+    "Svalinn",
+    "The Anvil",
+    "Stone of Lazhwar",
+    "Melting Maelstrom",
+    "Saffell's Frame"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Turtle Charm",
+    "Renly's Training",
+    "Svalinn",
+    "The Anvil",
+    "Stone of Lazhwar",
+    "Carved Mischief",
+    "Vigilance",
+    "Saffell's Frame",
+    "Melting Maelstrom",
+    "Block",
+    "Heavy Stun"
+  ],
+  "flow": [
+    [
+      "PoE2 base Block cap = <b>50%</b> (NOT PoE1's 75%!)",
+      "[[Turtle Charm]] says <i>\"Maximum Block chance is 75%\"</i> & <i>\"take 15% of dmg from Blocked Hits\"</i>"
+    ],
+    [
+      "[[The Anvil]] (+5–10% max) / [[Svalinn]] (0–20% roll)",
+      "Verify in-game: hard-set 75% & 15% may <b>waste +max Block</b> & <b>hurt a 0% Svalinn!</b>"
+    ],
+    [
+      "[[Stone of Lazhwar]] (1.0.0) & [[Melting Maelstrom]] (1.0.0c)",
+      "Lazhwar drains <b>5% Max Mana per Block</b>! Maelstrom Chaos self-dmg is <b>unblockable</b>!"
+    ]
+  ],
+  "mechanics": [
+    "PoE2's base maximum passive Block chance is <b>50%</b> (hard cap 90% with +max Block modifiers — NOT PoE1's 75%). [[Turtle Charm]] lifts you straight to <b>75% max Block</b>, taking <b>15% of damage from Blocked Hits</b> (buffed from 20% in <code>1.0.0</code>).",
+    "Watch three interactions: (1) [[Turtle Charm]]'s fixed wording (<i>\"Maximum Block chance is 75%\"</i> / <i>\"You take 15%\"</i>) means verify in-game before investing in [[The Anvil]] (<code>+5–10% max Block</code>), [[Vigilance]] (<code>+2% max</code>), [[Carved Mischief]] (Gloves <code>+5% max</code>), or a <b>0%</b> [[Svalinn]] roll (also note [[Saffell's Frame]] disables Block entirely!). (2) Reworked [[Stone of Lazhwar]] (<code>1.0.0</code>) gives +5% Block per 10% Max Mana, but <b>drains 5% of your Maximum Mana every time you Block</b> — brutal on low-Mana Warriors without Mana Recoup. (3) <code>1.0.0c Hotfix 2</code> made [[Melting Maelstrom]]'s end-of-flask Chaos self-damage <b>unblockable</b>."
+  ],
+  "caveats": [
+    "Remember Blocking does <b>not</b> prevent Stun buildup — getting [[Heavy Stun]]ned (or Frozen) disables Block completely until it clears! Also remember <b>Targes</b> grant <code>Parry</code> in <code>1.0.0</code>, NOT <code>Raise Shield</code>."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

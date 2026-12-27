@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-thunderstep-xibaqua-leap-slam-corpse",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Thunderstep (1.0.0c Fix) + Xibaqua's Rending Leap Slam Bomber",
+  "short": "1 ex boots (fixed in 1.0.0c!) + Xibaqua's Rending double-trigger Thunderous Impact (Shocked Ground) and 10% Corpse-Life Fire blasts on every Leap Slam!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0c drop-fix synergy; verify Thunderous Impact base damage scaling and Leap Slam minimum 0.65s feel in-game.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0c Fix",
+    "Budget",
+    "Leap Slam",
+    "Corpse Explode",
+    "Lineage Support"
+  ],
+  "primaryIcons": [
+    "Thunderstep",
+    "Xibaqua's Rending",
+    "Leap Slam",
+    "Warcaller's Bellow"
+  ],
+  "keyUniques": [
+    "Thunderstep"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Thunderstep",
+    "Thunderous Impact",
+    "Leap Slam",
+    "Xibaqua's Rending",
+    "Fiery Reclamation",
+    "Corpsewade",
+    "Decompose",
+    "Warcaller's Bellow",
+    "Imploding Impacts",
+    "Anvil's Weight",
+    "Fist of War III",
+    "Tectonic Slams",
+    "Rakiata's Flow",
+    "Jade Heritage",
+    "Encase in Jade",
+    "The Molten One's Gift",
+    "Unwavering Stance"
+  ],
+  "flow": [
+    [
+      "[[Leap Slam]] (<code>1.0.0</code>: 0.65s min use time) + [[Fist of War III]]",
+      "Jump pack-to-pack; triggers TWO landing explosions simultaneously!"
+    ],
+    [
+      "[[Thunderstep]] (~1 ex, <code>1.0.0c</code> drop fix)",
+      "Triggers [[Thunderous Impact]] (non-weapon attack Slam + <b>Shocked Ground</b>)!"
+    ],
+    [
+      "[[Xibaqua's Rending]] (<code>1.0.0</code> buffed: 10% Corpse Life, 2m!)",
+      "Triggers [[Fiery Reclamation]] corpse blast on landing (verified compatible with [[Leap Slam]]!)"
+    ],
+    [
+      "[[Warcaller's Bellow]] + [[Imploding Impacts]]",
+      "Chains remaining corpses for 25% Phys; Shocked Ground + negative Armour melt bosses!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0c</code> fixed the drop blocker on reworked [[Thunderstep]] (now <code>~1 ex</code> cached — ignore stale <code>poe2.sqlite</code> <code>No longer obtainable</code> tag!): 80–100% Evasion, 15–25% MS, +30–50% Lightning Res, and <b>triggers [[Thunderous Impact]] whenever a Leap skill lands</b>, dealing weapon-independent Attack Slam damage and laying Shocked Ground.",
+    "Meanwhile, <code>1.0.0</code> buffed [[Xibaqua's Rending]] (verified compatible with [[Leap Slam]]!) to detonate corpses on landing for <b>10% of Corpse max Life as base Fire Damage</b> (up from 6%) in a <b>2.0m radius</b> (up from 1.5m!). Follow up with zero-CD [[Warcaller's Bellow]] (25% Corpse Life Phys!) and [[Imploding Impacts]] to make Fire + Lightning + Physical all benefit from negative Armour.",
+    "Optional spice: add [[Corpsewade]]? Wait — both occupy Boots! So skip [[Corpsewade]] when wearing [[Thunderstep]] and generate corpses by killing the first mob (or with <code>Unearth</code>/Weapon Set 2!)."
+  ],
+  "caveats": [
+    "<b>Slot conflict avoided:</b> [[Thunderstep]] and [[Corpsewade]] are BOTH Boots — you cannot wear both simultaneously; rely on pack kills + [[Warcaller's Bellow]] for corpse chains.",
+    "<b>DB drift alert:</b> <code>poe2.sqlite</code> still marks [[Thunderstep]] as <code>No longer obtainable</code> despite <code>1.0.0c</code> restoring drops.",
+    "<code>1.0.0</code> added a <b>0.65s minimum use time</b> to [[Leap Slam]] (+ distance scaling). Test [[Unwavering Stance]] (<code>d=11</code>) if leaping into Stun packs feels rippy."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 5,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

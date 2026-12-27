@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-shockwave-totem-answered-call",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Answered Call + Ancestral Bond + Shockwave Totem (70% Less Mana)",
+  "short": "1.0.0 buffed Ancestral Spirits (25% Aftershock, +20% Phys taken, Endurance Charges) paired with cheap Shockwave Totems and Wooden Wall.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Core Warbringer totem archetype; verify Ancestral Bond 75 Spirit/Totem budget and per-use totem Mana sustainability in PoB2.",
+  "tags": [
+    "Archetype Pillar",
+    "Totem",
+    "Ancestral Spirits",
+    "1.0.0 Buff",
+    "Spirit Budget"
+  ],
+  "primaryIcons": [
+    "Answered Call",
+    "Shockwave Totem",
+    "Ancestral Bond",
+    "Wooden Wall"
+  ],
+  "keyUniques": [
+    "Idol of Uldurn"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Answered Call",
+    "Ancestral Spirits",
+    "Wooden Wall",
+    "Shockwave Totem",
+    "Ancestral Bond",
+    "Escalating Totems",
+    "Splinter Totem II",
+    "Urgent Totems II",
+    "Armour Explosion",
+    "Uruk's Smelting",
+    "Ancestral Artifice",
+    "Ancestral Blockade",
+    "Tukohama's Fury",
+    "Tawhoa's Overgrowth",
+    "Ramako's Solstice",
+    "Rongokurai's Grace",
+    "Ancestral Boon",
+    "Idol of Uldurn",
+    "Earthquake",
+    "Overgrown"
+  ],
+  "flow": [
+    [
+      "[[Answered Call]] + [[Ancestral Artifice]] (d=16)",
+      "+2 max Melee Totems; every summon triggers buffed <code>1.0.0</code> [[Ancestral Spirits]]!"
+    ],
+    [
+      "[[Shockwave Totem]] (<code>1.0.0</code>: -70% Mana Cost)",
+      "Low per-use player cost; erupts Jagged Ground from [[Earthquake]] / slams!"
+    ],
+    [
+      "[[Wooden Wall]] (<code>1.0.0</code>: 30% Hit redirect)",
+      "Combined with [[Ancestral Blockade]] (d=15, +8%) = <b>38% Hit damage</b> offloaded!"
+    ],
+    [
+      "[[Escalating Totems]] + [[Armour Explosion]] + [[Uruk's Smelting]]",
+      "Ramping +20% Skill Speed + Armour Break explosions on every Totem Slam!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> buffed [[Answered Call]]'s [[Ancestral Spirits]]: <b>Jadecaster</b> makes Pinned foes take <b>20% increased Physical damage</b>, <b>Jade Hulk</b> grants <b>25% surpassing Slam Aftershock chance</b> via its Warcry, <b>Warhorn</b> grants Strike Splash, and <b>Spirit Turtle</b> grants <b>1 Endurance Charge every 6s</b> inside its aura (plus bug fixes so AoE scales Turtle aura and Duration scales buffs!).",
+    "[[Shockwave Totem]] got a <b>70% Mana Cost reduction</b> in <code>1.0.0</code>, critical because <b>players now pay the skill cost on every Totem use</b>. Verified compatible supports include [[Escalating Totems]], [[Splinter Totem II]] (no longer penalizes Life/Speed per splinter in <code>1.0.0</code>!), [[Urgent Totems II]], [[Armour Explosion]], and [[Uruk's Smelting]].",
+    "Strong Warrior cluster (<code>d=11–19</code>): [[Tukohama's Fury]] (<code>d=14</code>, Rage on summon scales Totem dmg), [[Ancestral Blockade]] (<code>d=15</code>, +8% dmg to Totem), [[Ancestral Artifice]] (<code>d=16</code>, +1 Melee Totem), [[Ramako's Solstice]] (<code>d=16</code>, Onslaught after 4s), [[Rongokurai's Grace]] (<code>d=18</code>), and [[Ancestral Boon]] (<code>d=19</code>, 30% Totem Mana Cost Efficiency). [[Ancestral Bond]] (<code>d=21</code>) doubles Totem limit if you invest into Spirit (75 Spirit/Totem!)."
+  ],
+  "caveats": [
+    "<b>1.0.0 Totem rules:</b> player pays Mana/Life per Totem action, and Totems share your cooldowns. With [[Ancestral Bond]] (<code>d=21</code>), each active Totem reserves <b>75 Spirit</b> — track Spirit tightly.",
+    "[[Shockwave Totem]] <b>cannot</b> be supported by <code>Break Endurance</code> or <code>Fist of War III</code> (verified via <code>poe2 wiki supports</code>). Do not expect it to generate Endurance Charges.",
+    "<code>Reinforced Totems I/II</code> and <code>Urgent Totems III</code> were removed in <code>1.0.0</code>. Note [[Ancestral Spirits]] die immediately if the Totem that summoned them dies."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

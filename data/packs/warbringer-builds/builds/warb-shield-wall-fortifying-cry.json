@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-shield-wall-fortifying-cry",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Redblade Banner (1.0.0) + Shield Wall + Fortifying Cry",
+  "short": "Reworked Redblade Banner (~5 ex) guarantees Shield Attack Crits for 8s on >=20 Warcry Power while Warcaller's Bellow shatters Shield Wall.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Core Warbringer shield archetype; test Redblade Ferocity uptime with Roaring Cries + Idol of Grold against isolated bosses.",
+  "tags": [
+    "Archetype Pillar",
+    "1.0.0 Rework",
+    "Shield",
+    "Warcry",
+    "Guaranteed Crit"
+  ],
+  "primaryIcons": [
+    "Redblade Banner",
+    "Shield Wall",
+    "Fortifying Cry",
+    "Ahn's Citadel"
+  ],
+  "keyUniques": [
+    "Redblade Banner"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Redblade Banner",
+    "Redblade Ferocity",
+    "Warcaller's Bellow",
+    "Renly's Training",
+    "Shield Wall",
+    "Fortifying Cry",
+    "Shield Wave",
+    "Shield Charge",
+    "Resonating Shield",
+    "Ahn's Citadel",
+    "Styrn's Ferocity",
+    "Armour Explosion",
+    "Uruk's Smelting",
+    "Idol of Grold",
+    "Roaring Cries",
+    "Olroth's Conviction",
+    "Tireless",
+    "Towering Shield",
+    "Vigilance",
+    "Raise Shield",
+    "Guard",
+    "Crushed"
+  ],
+  "flow": [
+    [
+      "[[Redblade Banner]] (~5 ex, 1.0.0 rework)",
+      "Enemies in Presence have <b>2× Power</b>; 20+ Power Warcry triggers [[Redblade Ferocity]]!"
+    ],
+    [
+      "[[Redblade Ferocity]] (8s, no refresh)",
+      "ALL Shield Attacks ([[Shield Wall]], [[Shield Wave]], [[Shield Charge]]) <b>always Crit</b>!"
+    ],
+    [
+      "[[Shield Wall]] (1.0.0: 1.0s BAT) + [[Ahn's Citadel]]",
+      "Walls spawn along a +65% longer fissure; [[Shield Wave]] adds 5–7 Phys per 15 Shield Armour!"
+    ],
+    [
+      "[[Fortifying Cry]] + [[Warcaller's Bellow]]",
+      "Zero-CD Warcry shatters every wall segment for <b>100% more Damage</b> & triggers [[Styrn's Ferocity]]!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> reworked [[Redblade Banner]] (<code>~5 ex</code>, 20–30% inc Block) to grant [[Redblade Ferocity]] for <b>8 seconds</b> whenever your Warcry counts ≥20 Power — turning every Shield Attack into a <b>guaranteed Critical Hit</b> (with [[Renly's Training]] boosting its base Block straight to 35%!).",
+    "[[Shield Wall]] received a base attack time buff to <b>1.0s</b> (from 1.25s) and spawns up to 2 walls lasting 6s; shattering them with your own Slams, Warcries, or [[Shield Charge]] deals <b>100% more Damage</b>. Both [[Shield Wall]] and [[Shield Wave]] add 5–7 Phys damage per 15 Armour on your Shield.",
+    "Support check (<code>poe2 wiki supports</code>): [[Shield Wall]] accepts [[Ahn's Citadel]] (fissure wall), [[Styrn's Ferocity]] (Crush + Armour Break), [[Skittering Stone II]], [[Armour Explosion]], and [[Uruk's Smelting]]. [[Fortifying Cry]] is now officially a Shield Skill (<code>1.0.0</code> fix) and accepts [[Styrn's Ferocity]], [[Olroth's Conviction]], [[Tireless]], and [[Paquate's Pact]]. Note 1 Unique = 20 Power = <b>4 Shield Waves</b> (5 Power divisor)."
+  ],
+  "caveats": [
+    "[[Redblade Ferocity]] <b>cannot be refreshed while active</b> — time your Warcry right after the 8s buff expires. Test whether [[Roaring Cries]] (min 10 Power, <code>d=18</code>) + [[Idol of Grold]] (+50% counted Power) hits ≥20 on empty screens.",
+    "Do <b>not</b> let enemies break your [[Shield Wall]] within 0.5s — non-player destruction deals <b>80% less damage</b>.",
+    "Combining [[Fortifying Cry]] (grants [[Guard]]) with [[Jade Heritage]] pauses Jade stack generation while Guard is active — pick one Guard engine."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 4,
+    "boss": 5,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-chernobog-redblade-magma-barrier",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Chernobog's Pillar + Turtle Charm + Magma Barrier (1.0.0 Shield Fix)",
+  "short": "75% Block = 75% of Damage as Extra Fire via Chernobog's Pillar (~15.7 ex), paired with Magma Barrier (fixed as a Shield Skill in 1.0.0) & Styrn's Ferocity.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Cross-class proof Dee_Dot (Huntress/Ritualist sc_trade) pairs Chernobog's Pillar + Magma Barrier (26.4k EHP). Verify active-block Endurance Charge rate on Warbringer.",
+  "tags": [
+    "Off-Meta",
+    "Fire",
+    "Block",
+    "1.0.0 Fix",
+    "Shield Skill"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Dee_Dot (Huntress/Ritualist sc_trade Magma Barrier + Chernobog's Pillar)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Deeagle-4062/Dee_Dot",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Chernobog's Pillar",
+    "Magma Barrier",
+    "Turtle Charm",
+    "Renly's Training"
+  ],
+  "keyUniques": [
+    "Chernobog's Pillar",
+    "Molten Tenet"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Chernobog's Pillar",
+    "Magma Barrier",
+    "Renly's Training",
+    "Turtle Charm",
+    "Raise Shield",
+    "Resonating Shield",
+    "Styrn's Ferocity",
+    "Styrn's Mountain",
+    "Vanguard II",
+    "Armour Explosion",
+    "Uruk's Smelting",
+    "Molten Tenet",
+    "The Molten One's Gift",
+    "Imploding Impacts",
+    "Prism Guard",
+    "Idol of Greust",
+    "Flare",
+    "Endurance",
+    "Block"
+  ],
+  "flow": [
+    [
+      "[[Renly's Training]] + [[Turtle Charm]] (75% Block)",
+      "Maxes [[Chernobog's Pillar]] (~15.7 ex) to <b>75% of Damage as Extra Fire</b>!"
+    ],
+    [
+      "[[Magma Barrier]] (<code>1.0.0</code> Shield Skill fix)",
+      "Passively boosts Block + triggers Magma Spray & <b>1 Endurance Charge</b> on Block!"
+    ],
+    [
+      "[[Styrn's Ferocity]] + [[Resonating Shield]]",
+      "Crushes (-15% PDR) & breaks Armour; [[Armour Explosion]] blasts packs with Fire!"
+    ],
+    [
+      "[[Molten Tenet]] (~1 ex) + [[Prism Guard]] (d=15)",
+      "+55–80% Armour applies to Fire + 10% prevented Fire recouped as Life!"
+    ]
+  ],
+  "mechanics": [
+    "[[Chernobog's Pillar]] (<code>~15.7 ex</code>, Blacksteel Tower Shield, +30–40% Fire Res, +23–29% Chaos Res!) grants <b>Gain 1% of Damage as Fire Damage per 1% Chance to Block</b>. Reaching 75% Block with [[Renly's Training]] + [[Turtle Charm]] turns your shield slot alone into a massive <b>75% Extra Fire</b> engine while capping Chaos Res pain.",
+    "<code>1.0.0</code> fixed [[Magma Barrier]] to officially count as a <b>Shield Skill</b> — verified via <code>poe2 wiki supports</code> to accept [[Styrn's Ferocity]], [[Vanguard II]], [[Armour Explosion]], and [[Uruk's Smelting]] (note: it still <b>rejects</b> [[Styrn's Mountain]]!). Blocking with your Shield raised triggers Magma Spray and generates an Endurance Charge (feeding [[Flare]], <code>d=10</code>, +15% Extra Fire, or zero-CD Warcries).",
+    "Add [[The Molten One's Gift]] (<code>d=11</code>, Fully Broken Armour increases Fire Damage taken from Hits!) + [[Imploding Impacts]] + [[Idol of Greust]] (<code>+25%</code> Armour applies to Elemental Damage in non-parrying shields) + [[Molten Tenet]] (<code>~1 ex</code>, <code>1.0.0</code> renamed Infernoclasp)."
+  ],
+  "caveats": [
+    "<b>Verify Fire scaling:</b> [[Chernobog's Pillar]] adds Extra Fire to ALL skills — check whether <code>Magma Barrier</code> requires actively holding [[Raise Shield]] (not passive Block) to expend lava and generate Endurance Charges.",
+    "<code>1.0.0</code> <code>Tower Shield</code> base carries an inherent Movement Speed penalty — pair with [[Shield Charge]] or Sprint carefully.",
+    "<b>Cross-class note:</b> <code>Dee_Dot</code> is a <code>Huntress/Ritualist</code> (<code>sc_trade</code>) proving the shield pairing on <code>Blazing Glare</code>, not a Warrior."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 5,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

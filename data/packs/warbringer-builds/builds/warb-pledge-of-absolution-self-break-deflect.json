@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-pledge-of-absolution-self-break-deflect",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Pledge of Absolution (1.0.0 Rework) + Self-Break Deflection & Jade",
+  "short": "Renamed Aerisvane's Wings (~14 ex) converts Missing Armour into Deflection Rating and grants Divine Strikes whenever your Armour is Fully Broken!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "tech",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 self-Armour-Break tech; verify Pledge of Absolution (DB drift!) tooltip and exact Missing Armour → Deflection Rating math in-game.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Deflection",
+    "Divine Strikes",
+    "Jade",
+    "DB Drift"
+  ],
+  "primaryIcons": [
+    "Pledge of Absolution",
+    "Jade Heritage",
+    "Encase in Jade",
+    "Titanrot Cataphract"
+  ],
+  "keyUniques": [
+    "Pledge of Absolution",
+    "The Knight-errant"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Pledge of Absolution",
+    "Divine Strikes",
+    "Deflection",
+    "Jade Heritage",
+    "Encase in Jade",
+    "Guard",
+    "Fully Broken Armour",
+    "The Knight-errant",
+    "Glancing Blows",
+    "Soul Core of Ticaba",
+    "Imploding Impacts",
+    "Anvil's Weight",
+    "Boneshatter",
+    "Rolling Slam",
+    "Unbreakable",
+    "Barrier of Venarius",
+    "Scavenged Plating"
+  ],
+  "flow": [
+    [
+      "[[Pledge of Absolution]] (~14 ex, <code>1.0.0</code> rework)",
+      "Breaks your own Armour (1% Phys dealt / 40–60% Phys taken), 80–100% Break Duration!"
+    ],
+    [
+      "Missing Armour → [[Deflection]] (1:1!)",
+      "High Armour chest instantly converts into massive <b>Deflection Rating</b> when self-broken!"
+    ],
+    [
+      "[[Divine Strikes]] (active while Fully Broken)",
+      "Strikes gain <b>Splash</b> (100% Lightning!) + <b>+15% Damage as Extra Lightning</b>!"
+    ],
+    [
+      "[[Jade Heritage]] + [[Encase in Jade]] (Warbringer)",
+      "6% Max Life Guard per Jade stack covers big Physical spikes while Armour is 0!"
+    ]
+  ],
+  "mechanics": [
+    "Renamed from <code>Aerisvane's Wings</code> in <code>1.0.0</code>, [[Pledge of Absolution]] (<code>~14 ex</code>, Burnished Gauntlets) flips self-Armour Break into a dual offence/defence loop: <b>Deflection Rating equal to 100% of Missing Armour</b>, <b>80–100% inc Armour Break Duration</b>, self-break on Hit (1% Phys dealt, 40–60% Phys taken), and permanent [[Divine Strikes]] (Lightning Splash + 15% Extra Lightning) while your Armour is Fully Broken!",
+    "That makes Warrior's giant Armour chest double as a Deflection pool — pair with [[Jade Heritage]] ([[Encase in Jade]]: 6% max Life [[Guard]] per Jade stack!) so Physical hits during self-break hit your Jade Guard buffer instead of naked Life, and optionally [[Glancing Blows]] (<code>d=19</code>, Lucky Deflect!) if running Evasion hybrid (e.g., [[The Knight-errant]] ~1 ex for Valour = 40% more Armour & Evasion).",
+    "Remember [[Boneshatter]] (now grants <b>Endurance Charges on Stun</b> in <code>1.0.0</code>: 1 N/M, 2 Rare, 3 Unique!) benefits directly from [[Divine Strikes]]' Lightning Splash clearing entire packs."
+  ],
+  "caveats": [
+    "<b>DB drift alert:</b> <code>poe2.sqlite</code> still displays old <code>Aerisvane's Wings</code> mods (<code>Decimating Strike</code>, +20–30 Int) on [[Pledge of Absolution]] — check the live item in Trade2!",
+    "<b>Self-debuff risk:</b> in PoE2, Fully Broken Armour causes players to take more Physical damage (4s base duration, extended by +80–100%!) — avoid pairing with [[Unbreakable]] (<code>d=20</code>, -50% Armour Break taken) if it prevents reaching Fully Broken!",
+    "<b>Do NOT pair [[Scavenged Plating]]</b> if it fights self-break, and avoid external [[Guard]] sources (<code>Titanrot Cataphract</code>, <code>Vanguard II</code>) that halt [[Jade Heritage]] stacks."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

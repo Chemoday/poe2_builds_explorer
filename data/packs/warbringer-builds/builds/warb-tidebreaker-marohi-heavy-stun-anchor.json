@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-tidebreaker-marohi-heavy-stun-anchor",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tidebreaker (1.0.0) + Marohi Erqi + Seismic Cry Anchor Drop",
+  "short": "Heavy Stun Rare/Uniques instantly via Marohi Erqi Opening Blows or Seismic Cry to summon Tidebreaker's Brine King Anchor Drop + Crushed (-15% PDR)!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 boss-nuke swap; verify whether Tidebreaker grants Anchor Drop only when Heavy Stunning WITH Tidebreaker equipped (vs Weapon Set swap).",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Heavy Stun",
+    "Crushed",
+    "Two-Hand Mace",
+    "Bossing"
+  ],
+  "primaryIcons": [
+    "Tidebreaker",
+    "Anchor Drop",
+    "Marohi Erqi",
+    "Seismic Cry"
+  ],
+  "keyUniques": [
+    "Tidebreaker",
+    "Marohi Erqi",
+    "Hrimnor's Hymn"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Tidebreaker",
+    "Anchor Drop",
+    "Marohi Erqi",
+    "Hrimnor's Hymn",
+    "Opening Blows",
+    "Heavy Stun",
+    "Crushed",
+    "Seismic Cry",
+    "Boneshatter",
+    "Smash to Smithereens",
+    "Giant's Blood",
+    "Imploding Impacts",
+    "Anvil's Weight",
+    "Uruk's Smelting",
+    "Guided Hand",
+    "Cranial Impact",
+    "Split the Earth",
+    "Ryslatha's Coil",
+    "Aftershocks"
+  ],
+  "flow": [
+    [
+      "[[Tidebreaker]] (~4 ex, <code>1.0.0</code> rework) / [[Giant's Blood]] (d=16)",
+      "140–180% Phys, +2–3 Melee lvls, 150–200% Stun Buildup + <b>All Hits Chill</b>!"
+    ],
+    [
+      "[[Marohi Erqi]] (~15.3 ex) / [[Seismic Cry]]",
+      "Opening Blows Heavy Stun (Rare ≥90% / Unique ≥95% HP) OR instant Stun on Primed foes!"
+    ],
+    [
+      "[[Anchor Drop]] (Brine King Slam) + [[Crushed]]",
+      "Slams Rare/Unique from the sky & applies <b>Crushed (-15% PDR, stacks negative!)</b>"
+    ],
+    [
+      "[[Imploding Impacts]] + [[Uruk's Smelting]] + [[Ryslatha's Coil]] (~8 ex)",
+      "Negative Armour + Crushed + +30–40% more max Phys Attack dmg = giant nuke!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> reworked [[Tidebreaker]] (<code>~4 ex</code>, Pointed Maul) to <b>140–180% Phys</b> (up from 120–150%), +2–3 Melee Skill levels, 150–200% Stun Buildup, Chill contribution from all Hits, and the new [[Anchor Drop]] skill — calling down a massive Brine King Anchor whenever you <b>Heavy Stun a Rare or Unique enemy</b>, dealing huge Slam damage and inflicting [[Crushed]] (<b>-15% PDR</b>, which stacks into negative damage reduction!).",
+    "Pair with [[Giant's Blood]] (<code>d=16</code>: wield 2H Maces in one hand at 3× Attribute req & halved Str Life!) — or run Weapon Set 2 with [[Marohi Erqi]] (<code>~15.3 ex</code>, updated to <code>1.0.0</code> [[Opening Blows]] Heavy Stun: 65%/80%/90%/95% HP thresholds!) / [[Hrimnor's Hymn]] (<code>~1 ex</code>, <code>1.0.0</code> fixed stacking extra Aftershock!). [[Seismic Cry]] guarantees fast Heavy Stuns on Primed bosses while [[Guided Hand]] (<code>d=18</code>) Ancestrally Boosts your follow-up Slam!",
+    "Note [[Boneshatter]] now grants <b>2 Endurance Charges on Heavy Stunning a Rare / 3 on Unique</b> (<code>1.0.0</code> buff), synergizing with [[Cranial Impact]] (<code>d=14</code>) and zero-CD [[Warbringer]] Warcry setups."
+  ],
+  "caveats": [
+    "<b>Verify dual-wield/swap trigger:</b> confirm whether [[Anchor Drop]] fires when Heavy Stunning with off-hand [[Marohi Erqi]] under [[Giant's Blood]] — if it requires [[Tidebreaker]]'s own Hit, just run [[Tidebreaker]] + Shield ([[Renly's Training]]) and use its built-in 150–200% Stun Buildup!",
+    "[[Giant's Blood]] (<code>d=16</code>) <b>triples Martial Weapon Attribute requirements</b> and <b>halves inherent Life from Strength</b> (remember [[Marohi Erqi]] has +150 Str req!) — solve Str with <code>Soul Core of Atmohua</code> / high-Str gear.",
+    "Remember bosses build Stun immunity/decay after Heavy Stun; Chill from [[Tidebreaker]] + [[Brittle Armour]] extends your burst window."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 3,
+    "boss": 5,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

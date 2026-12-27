@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-forgotten-warden-spirit-vessel-warcry",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Forgotten Warden (1.0.0 Rework, 1 ex) + Spirit Vessel Warcry/Slams",
+  "short": "1 ex reworked body armour lets Spirit Vessel Minions trigger Slam and Warcry effects as if they were a player — multiplying Earthshatter & Molten Fissures!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan"
+  ],
+  "category": "tech",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 rework synergy; verify exactly which Slam/Warcry effects Spirit Vessel Minions trigger and whether they trigger Warcaller's Bellow corpse explosions.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Budget",
+    "Minion Hybrid",
+    "Slam",
+    "Warcry"
+  ],
+  "primaryIcons": [
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Earthshatter",
+    "Chober Chaber"
+  ],
+  "keyUniques": [
+    "Forgotten Warden",
+    "Chober Chaber",
+    "Siegebreaker"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Earthshatter",
+    "Volcanic Fissure",
+    "Warcaller's Bellow",
+    "Answered Call",
+    "Chober Chaber",
+    "Siegebreaker",
+    "Fixation of Yix",
+    "Deflection",
+    "Skeletal Brute",
+    "Kaom's Roar",
+    "Cataclysm"
+  ],
+  "flow": [
+    [
+      "[[Forgotten Warden]] (~1 ex, 1.0.0 rework)",
+      "<code>Spirit Vessel</code> Minions trigger <b>Slam & Warcry effects as if they were a player</b>!"
+    ],
+    [
+      "[[Earthshatter]] / [[Volcanic Fissure]] + [[Warcaller's Bellow]]",
+      "Multiple Minion triggers detonate Earthen Pillars & Molten Fissures across the arena!"
+    ],
+    [
+      "[[Chober Chaber]] (~1 ex) + [[Siegebreaker]] (~1 ex)",
+      "<i>Inc Minion Damage also affects you</i> (+50 Spirit, +2–3 Minion lvl) + 25% Minion Life!"
+    ],
+    [
+      "10–15% Deflected Hit redirect to Companion",
+      "Defensive damage split + +70–100 Deflection Rating per 50 missing ES!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> reworked [[Forgotten Warden]] (<code>~1 ex</code>, Primal Markings, 150–200% Evasion & ES) with a wild mechanical line: <b>Spirit Vessel Minions can now trigger Slam and Warcry effects as if they were a player</b> — GGG explicitly cites <b>Molten Fissures</b> and <b>Earthshatter</b>!",
+    "Pair with [[Warbringer]]'s zero-CD [[Warcaller's Bellow]] (and [[Kaom's Roar]] / [[Cataclysm]] at <code>d=22</code>) or [[Titan]]'s Aftershock nodes, plus [[Chober Chaber]] (<code>~1 ex</code>, +50 Spirit, +2–3 Minion Skills, <i>Increases and Reductions to Minion Damage also affect you</i>) and [[Siegebreaker]] (<code>~1 ex</code>, +84 Life, +28 Str, +25% Minion Life) so Minion scaling double-dips onto your own Slams.",
+    "Optional aura buff: [[Fixation of Yix]] (<code>~1 ex</code>) feeds Allies in your Presence +30–50% Crit Chance/Dmg & +10–20% Attack Speed — and [[Skeletal Brute]] adds an on-Command Warcry Minion."
+  ],
+  "caveats": [
+    "<b>Verify exact trigger scope in-game:</b> confirm whether Spirit Vessel triggers scale off <i>your</i> Warcry/Slam links and whether they detonate corpses via [[Warcaller's Bellow]].",
+    "[[Chober Chaber]] requires <b>+100 Intelligence</b> (use <code>Soul Core of Zantipi</code> or STR/INT gear to meet it on Warrior).",
+    "<code>Forgotten Warden</code> has Evasion/ES base (no Armour) — stack [[Deflection]], Chaos Res, and Spirit carefully; avoid relying solely on its missing-ES Deflection without ES gear."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

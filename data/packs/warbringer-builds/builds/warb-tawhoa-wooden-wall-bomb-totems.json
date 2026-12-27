@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-tawhoa-wooden-wall-bomb-totems",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Wooden Wall + Tawhoa's Tending Totem Death-Bomb",
+  "short": "Redirect 38% of incoming Hit damage into +25% more-Life Totems so they detonate via Tawhoa's Tending Physical blasts on death!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta death-bomb concept; verify exact Tawhoa's Tending % of Totem Life explosion damage and whether replacing a Totem counts as death.",
+  "tags": [
+    "Off-Meta",
+    "Totem",
+    "Death Bomb",
+    "1.0.0 Buff",
+    "Lineage Support"
+  ],
+  "primaryIcons": [
+    "Wooden Wall",
+    "Tawhoa's Tending",
+    "Shockwave Totem",
+    "Answered Call"
+  ],
+  "keyUniques": [
+    "Idol of Uldurn"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Wooden Wall",
+    "Tawhoa's Tending",
+    "Answered Call",
+    "Ancestral Spirits",
+    "Shockwave Totem",
+    "Ancestral Blockade",
+    "Ancestral Artifice",
+    "Hinekora's Protection",
+    "Imploding Impacts",
+    "Anvil's Weight",
+    "Splinter Totem II",
+    "Vorana's Siege",
+    "Idol of Uldurn",
+    "Ancestral Bond",
+    "Totem Life"
+  ],
+  "flow": [
+    [
+      "[[Wooden Wall]] (30%, <code>1.0.0</code> buff) + [[Ancestral Blockade]] (8%)",
+      "Redirects <b>38% of Hit damage</b> straight into your nearest Totem's Life!"
+    ],
+    [
+      "[[Tawhoa's Tending]] (Lineage Support)",
+      "Grants <b>+25% more Totem Life</b> & <b>100% Phys explosion on death</b> scaling with Totem Life!"
+    ],
+    [
+      "[[Shockwave Totem]] + [[Splinter Totem II]]",
+      "Rapidly cycles fresh Totems & splinters (<code>1.0.0</code> removed Life/Speed penalty per splinter!)"
+    ],
+    [
+      "[[Imploding Impacts]] + [[Answered Call]]",
+      "Overbroken armour amplifies Phys death-blasts while new Totems re-summon [[Ancestral Spirits]]!"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Wooden Wall]] jumped from <b>20% → 30%</b> of incoming Hit damage redirected to your nearest Totem's Life before hitting you. Stacking [[Ancestral Blockade]] (<code>d=15</code>, +8%) pushes redirection to <b>38%</b> — turning enemy hits into both huge mitigation AND a fuse for your Totems.",
+    "[[Tawhoa's Tending]] (Lineage Support, verified compatible with [[Shockwave Totem]] and [[Ancestral Warrior Totem]]) grants <b>25% more Totem Life</b> and guarantees a <b>Physical explosion on death</b> based on Totem Life — double-dipping on [[Warbringer]]'s two small +20% Totem Life passives and [[Imploding Impacts]] negative Armour!",
+    "Use [[Splinter Totem II]] (<code>1.0.0</code> buff removed its max Life & Skill Speed penalties per splinter) so one cast breeds expendable bombs right on top of packs, with zero wasted Mana on re-placement compared to full caster totems."
+  ],
+  "caveats": [
+    "<b>Anti-synergy trap:</b> do <b>NOT</b> allocate [[Hinekora's Protection]] (<code>d=19</code>, \"Totems cannot die if Summoned Recently\") — it stops your bombs from detonating!",
+    "<b>Test first:</b> confirm in-game whether hitting the Totem limit / replacing a Totem triggers [[Tawhoa's Tending]]'s death explosion, or only true HP-zero / expiration kills.",
+    "Totems are <b>NOT</b> Minions in PoE2 — items like <code>Siegebreaker</code> (\"Minions have 25% inc max Life\") boost [[Ancestral Spirits]], NOT Totem explosion Life."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

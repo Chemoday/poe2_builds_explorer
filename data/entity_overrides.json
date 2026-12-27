@@ -296,5 +296,112 @@
     "dds": "",
     "reason": "patch_drift",
     "validForPatch": "1.0.1"
+  },
+  "Warbringer": {
+    "kind": "ascendancy",
+    "title": "Warbringer",
+    "sub": "Warrior Ascendancy (1.0.0–1.0.1)",
+    "lines": [
+      "Key notables: Warcaller's Bellow (no Warcry CD consumed + 25% Corpse Life Phys explode), Answered Call (+1 max Totems + Ancestral Spirits with 1.0.0 buffs), Wooden Wall (1.0.0: 30% Hit dmg to nearest Totem), Renly's Training (35% base shield Block), Turtle Charm (1.0.0: 15% dmg from Blocked Hits, 75% max Block), Jade Heritage (Encase in Jade, 6% max Life Guard/stack), Anvil's Weight (Break 10% Hit dmg), Imploding Impacts (Break Armour below 0 + inc dmg taken)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Pledge of Absolution": {
+    "kind": "unique",
+    "title": "Pledge of Absolution (1.0.0 rework)",
+    "sub": "Unique Burnished Gauntlets · Gloves (DB drift)",
+    "lines": [
+      "Renamed from Aerisvane's Wings in 1.0.0. Now grants 80-120% increased Armour and Evasion, 8-14% increased Attack Speed, Deflection Rating equal to 100% of Missing Armour, 80-100% increased Armour Break Duration, Break your Armour equal to 1% of Physical Damage dealt, Hits against you Break Armour equal to 40-60% of Physical Damage, and Divine Strikes while your Armour is Fully Broken.",
+      "DB drift: poe2.sqlite still displays old Aerisvane's Wings stats (50-70% Armour/Eva, 5-10% AS, +20-30 Int, Decimating Strike)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "The Biting Gale": {
+    "kind": "unique",
+    "title": "The Biting Gale (1.0.0 rework)",
+    "sub": "Unique Full Plate · Body Armour (DB drift)",
+    "lines": [
+      "Renamed from Kingsguard in 1.0.0. Now grants 70-100% Armour, +60-80 Life, 10-15% all Elemental Resistances, and Deflect all Hits with Endurance Charges (-10% prevented, lose 1 Endurance Charge per deflected Hit).",
+      "DB drift: poe2.sqlite still displays old Kingsguard lines (25% reduced Endurance Charge Duration, Recover 5% Life per Endurance Charge consumed)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Blood Price": {
+    "kind": "unique",
+    "title": "Blood Price (1.0.0 rework)",
+    "sub": "Unique Fierce Greathelm · Helmet (DB drift)",
+    "lines": [
+      "Reworked in 1.0.0: 80-100% increased Armour, +180-220 max Life, Enemies in your Presence have at least 10% of Life Reserved, Blood Magic, and Attacks gain added Physical Damage equal to 25-33% of their Life Cost.",
+      "DB drift: poe2.sqlite lists 15-20% of Life Cost as added Physical Damage instead of the 1.0.0 patch note value (25-33%)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Bloodbarrier": {
+    "kind": "unique",
+    "title": "Bloodbarrier (1.0.0 rework)",
+    "sub": "Unique Iron Buckler · Shield (DB drift)",
+    "lines": [
+      "Reworked in 1.0.0: 10-15% increased Block chance, +13-17% Chaos Resistance, 5-10 Life Regen/s, Inflict Corrupted Blood equal to 200% of your Maximum Life when you Block, and Deal Physical Damage equal to 5% of Target's Corrupted Blood when inflicting Parried.",
+      "DB drift: poe2.sqlite retains a mangled leftover fragment ('your maximum Life as Physical damage per second') from the removed pre-1.0.0 mod."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Thunderstep": {
+    "kind": "unique",
+    "title": "Thunderstep (1.0.0c drop fix)",
+    "sub": "Unique Boots · Obtainable again (DB drift)",
+    "lines": [
+      "Reworked in 1.0.0 (80-100% Evasion, 15-25% Movement Speed, +10-15 Dex, +30-50% Lightning Res, grants Thunderous Impact triggered on Leap Skills). Patch 1.0.0c fixed the drop blocker — now obtainable (~1 ex cached).",
+      "DB drift: poe2.sqlite still tags drop_source as 'No longer obtainable'."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0c-1.0.1"
+  },
+  "Fully Broken Armour": {
+    "kind": "keyword",
+    "title": "Fully Broken Armour",
+    "sub": "Defence Debuff · PoE2 1.0.0",
+    "lines": [
+      "Triggered when Armour Break reduces target Armour to 0. Lasts 15 seconds on monsters (4 seconds on players): target benefits from no Armour and non-players take 25% increased Physical damage from Hits (all Hit damage with Warbringer's Imploding Impacts).",
+      "Negative Armour (Armour Break below 0) is capped by the enemy's base Armour."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Shield Wave": {
+    "kind": "gem",
+    "title": "Shield Wave",
+    "sub": "Triggered Skill · Fortifying Cry (1.0.0)",
+    "lines": [
+      "Triggered by subsequent Shield Attacks dealing damage after using Fortifying Cry (1 wave per 5 Warcry Power counted, max 50 Power; 1 Unique = 20 Power = 4 waves).",
+      "Adds 5-7 Physical damage per 15 Armour on Equipped Shield."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Fiery Reclamation": {
+    "kind": "gem",
+    "title": "Fiery Reclamation",
+    "sub": "Triggered Skill · Xibaqua's Rending (1.0.0 buff)",
+    "lines": [
+      "Triggered on landing by Leap Skills supported with Xibaqua's Rending (Lineage Support).",
+      "Patch 1.0.0 (patch_feed): explosion deals base Fire Damage equal to 10% of the Corpse's Maximum Life (was 6%) in a 2-metre radius (was 1.5m)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
   }
 }

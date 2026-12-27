@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-trap-thorns-reworks-and-db-drifts",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: 1.0.0 Thorns Removals, Dead Drops & poe2.sqlite DB Drifts",
+  "short": "Beetlebite & Icetomb lost Thorns; Merit of Service / Wailing Wall / Deepest Tower show 0 ex; Pledge, Biting Gale, Blood Price, Bloodbarrier & Thunderstep lag in DB!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan",
+    "Smith of Kitava"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified by diffing poe2.sqlite vs patch_feed/notes.sqlite (1.0.0–1.0.1) and Conquerors poe2scout cache.",
+  "tags": [
+    "Trap",
+    "DB Drift",
+    "1.0.0 Rework",
+    "Thorns",
+    "Drop Source"
+  ],
+  "primaryIcons": [
+    "Beetlebite",
+    "Icetomb",
+    "Pledge of Absolution",
+    "The Biting Gale"
+  ],
+  "keyUniques": [
+    "Beetlebite",
+    "Icetomb",
+    "Merit of Service",
+    "The Wailing Wall",
+    "The Deepest Tower",
+    "Pledge of Absolution",
+    "The Biting Gale",
+    "Blood Price",
+    "Bloodbarrier",
+    "Thunderstep"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Smith of Kitava",
+    "Beetlebite",
+    "Icetomb",
+    "Legacy of Edyrn's Tusks",
+    "Legacy of The Blood Thorn",
+    "Merit of Service",
+    "The Wailing Wall",
+    "The Deepest Tower",
+    "The Fallen Formation",
+    "Thunderstep",
+    "Pledge of Absolution",
+    "The Biting Gale",
+    "Blood Price",
+    "Bloodbarrier",
+    "Beetle Swarm",
+    "Arctic Tomb",
+    "Crown of the Pale King",
+    "Briarpatch"
+  ],
+  "flow": [
+    [
+      "Removed Thorns / Bleed mods (<code>1.0.0</code>)",
+      "[[Beetlebite]] lost 100% Thorns · [[Icetomb]] lost Mana→Thorns · <code>Legacy</code> runes lost Bleed!"
+    ],
+    [
+      "<code>No longer obtainable</code> (check price!)",
+      "[[Merit of Service]] / [[The Wailing Wall]] / [[The Deepest Tower]] = <b>0 ex</b> · [[Thunderstep]] = <b>1 ex (LIVE!)</b>"
+    ],
+    [
+      "<code>poe2.sqlite</code> DB drifts (overrides added)",
+      "[[Pledge of Absolution]] · [[The Biting Gale]] · [[Blood Price]] · [[Bloodbarrier]] lag <code>1.0.0</code>!"
+    ]
+  ],
+  "mechanics": [
+    "<b>Dead Thorns / Bleed templates from 0.5.x guides:</b> [[Beetlebite]] lost 100% Thorns damage (now spawns [[Beetle Swarm]] Armour-breakers); [[Icetomb]] lost Mana-to-Thorns (now grants [[Arctic Tomb]]); [[Legacy of Edyrn's Tusks]] lost 50% Bleed chance (now flat +120–160 Phys Thorns, Socket-Bound); [[Legacy of The Blood Thorn]] lost Bleed on Hit (now +10–17 Phys / Bonded +5% Thorns Crit). Use [[Crown of the Pale King]] + [[Briarpatch]] for real Thorns.",
+    "<b>Drop-source traps (verify against live Trade2!):</b> [[Merit of Service]], [[The Wailing Wall]], and [[The Deepest Tower]] show <code>No longer obtainable</code> and <b>0 ex</b> in cached <code>Conquerors</code> <code>poe2scout</code>. By contrast, [[Thunderstep]] (<b>1 ex</b>, fixed in <code>1.0.0c</code>!) and [[The Fallen Formation]] (<b>~28.0 div</b>!) carry stale <code>No longer obtainable</code> tags but ARE circulating.",
+    "<b><code>poe2.sqlite</code> DB drifts recorded in <code>entity_overrides.json</code>:</b> [[Pledge of Absolution]] (old Aerisvane's Wings mods), [[The Biting Gale]] (old Kingsguard mods), [[Blood Price]] (<code>15–20%</code> vs live <code>25–33%</code> Life Cost as Phys), and [[Bloodbarrier]] (mangled pre-1.0.0 fragment)."
+  ],
+  "caveats": [
+    "Always treat stale <code>poe2.sqlite</code> unique tooltips and <code>drop_source</code> flags as warnings to cross-check against Trade2 and <code>patch_feed</code>."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

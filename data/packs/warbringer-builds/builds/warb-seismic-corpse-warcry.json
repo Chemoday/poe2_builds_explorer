@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "warb-seismic-corpse-warcry",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Warcaller's Bellow + Seismic Cry Corpse Blast & Corrupted Blood",
+  "short": "Zero-CD Warcry spamming explodes corpses for 25% Life Phys damage and stacks Corrupted Blood via Paquate's Pact + Corrupting Cry II.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Core Warbringer archetype; verify Warcaller's Bellow corpse damage scaling and Paquate's Pact self-Life cost in-game.",
+  "tags": [
+    "Archetype Pillar",
+    "Warcry",
+    "Corpse Explode",
+    "Corrupted Blood",
+    "1.0.0 Rework"
+  ],
+  "primaryIcons": [
+    "Warcaller's Bellow",
+    "Seismic Cry",
+    "Paquate's Pact",
+    "Corpsewade"
+  ],
+  "keyUniques": [
+    "Corpsewade",
+    "Reins of the Lord"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Warcaller's Bellow",
+    "Seismic Cry",
+    "Infernal Cry",
+    "Paquate's Pact",
+    "Corrupting Cry I",
+    "Corrupting Cry II",
+    "Corrupted Blood",
+    "Corpsewade",
+    "Decompose",
+    "Reins of the Lord",
+    "Idol of Grold",
+    "Boar Idol",
+    "Admonisher",
+    "Deafening Cries",
+    "Cacophony",
+    "Bolstering Yell",
+    "Guttural Roar",
+    "Urgent Call",
+    "Sanguinic Corruption",
+    "Vampiric Transfusion",
+    "Raging Cry",
+    "Petrified Blood",
+    "Heavy Stun"
+  ],
+  "flow": [
+    [
+      "[[Warcaller's Bellow]] (Warbringer)",
+      "Warcries spend NO cooldown + explode Corpses for <b>25% of Life</b> as Physical!"
+    ],
+    [
+      "[[Seismic Cry]] + [[Paquate's Pact]] + [[Corrupting Cry II]]",
+      "Rapid AoE screams Heavy Stun Primed foes & stack <code>1.0.0</code> [[Corrupted Blood]]!"
+    ],
+    [
+      "[[Corpsewade]] (~1 ex) / [[Reins of the Lord]] (~1 ex)",
+      "Walk-triggered [[Decompose]] feeds corpses; self-Life cost converts to [[Petrified Blood]]!"
+    ],
+    [
+      "[[Idol of Grold]] + [[Admonisher]] (d=12) / [[Cacophony]] (d=16)",
+      "+50% counted Power + Warcry Speed/AoE; [[Urgent Call]] (d=19) heals 2% Life/Mana per shout!"
+    ]
+  ],
+  "mechanics": [
+    "[[Warcaller's Bellow]] is [[Warbringer]]'s signature engine: <b>Warcries do not expend their Cooldown</b> and explode nearby corpses for <b>25% of their maximum Life as Physical Damage</b> (also available at reduced 10–12% value on <code>Prospero's Coin</code> in <code>1.0.1</code>).",
+    "In <code>1.0.0</code>, [[Corrupting Cry I]] / [[Corrupting Cry II]] were reworked for the new [[Corrupted Blood]] cap (up to half target max Life, 50% more on Uniques; verified compatible with [[Seismic Cry]], [[Fortifying Cry]], and [[Infernal Cry]]). Pair with [[Paquate's Pact]] (Lineage Support, verified compatible) for extra Corrupted Blood stacks at Life cost.",
+    "Tree support sits right next to Warrior start (<code>47175</code>): [[Admonisher]] (<code>d=12</code>), [[Bolstering Yell]] (<code>d=12</code>), [[Deafening Cries]] (<code>d=14</code>), [[Guttural Roar]] (<code>d=15</code>, Debilitate), [[Cacophony]] (<code>d=16</code>, +40% Warcry dmg), [[Vampiric Transfusion]] (<code>d=18</code>), and [[Urgent Call]] (<code>d=19</code>, 2% Life/Mana recovery per Warcry)."
+  ],
+  "caveats": [
+    "[[Paquate's Pact]] drains Life rapidly when spamming zero-CD Warcries — stack [[Vampiric Transfusion]] / [[Urgent Call]] / regeneration or [[Reins of the Lord]] (~1 ex) to stay safe.",
+    "[[Corrupted Blood]] boss damage cap is <b>50% of enemy maximum Life</b> — pair with [[Heavy Stun]] + [[Seismic Cry]] / [[Infernal Cry]] Empowered Slams or corpse explosions for fast single-target kills.",
+    "<code>1.0.0c</code>: non-damaging Attacks are no longer empowered by Warcries. Cap Elemental Res (75%+), Chaos Res, and Bleed/Poison mitigation for Lv 60+ maps."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 5,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "warbringer-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "warbringer-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
