@@ -155,6 +155,34 @@ a {
   background: var(--panel2);
   transform: translateY(-1px);
 }
+.stat-btn.selected {
+  background: rgba(88, 199, 255, 0.14);
+  border-color: var(--ele);
+  box-shadow: 0 0 0 1px rgba(88, 199, 255, 0.35);
+}
+.stat-btn.stat-full.selected {
+  background: rgba(68, 211, 154, 0.14);
+  border-color: var(--detail-full);
+  box-shadow: 0 0 0 1px rgba(68, 211, 154, 0.35);
+}
+.stat-btn.stat-incomplete.selected {
+  background: rgba(240, 191, 90, 0.14);
+  border-color: var(--detail-brief);
+  box-shadow: 0 0 0 1px rgba(240, 191, 90, 0.35);
+}
+.stat-btn.stat-trap.selected {
+  background: rgba(240, 101, 96, 0.16);
+  border-color: var(--trap);
+  box-shadow: 0 0 0 1px rgba(240, 101, 96, 0.35);
+}
+.stat-btn.stat-fav.selected {
+  background: rgba(224, 190, 114, 0.16);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px rgba(224, 190, 114, 0.35);
+}
+.stat-btn.selected span {
+  color: var(--txt);
+}
 .stat-pill b {
   font-size: 16px;
   line-height: 1.1;

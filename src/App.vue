@@ -103,6 +103,7 @@ onBeforeUnmount(() => {
     <AtlasHeader
       :m="store.t.value"
       :locale="store.locale.value"
+      :active-stat="store.activeStat.value"
       :stats="store.stats.value"
       @toggle-locale="store.setLocale"
       @open-import="showImport = true"

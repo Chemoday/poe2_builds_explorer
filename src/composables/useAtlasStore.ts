@@ -163,6 +163,24 @@ export function useAtlasStore() {
     return list.find((b) => b.id === filters.selectedId) || list[0]
   })
 
+  const activeStat = computed<'all' | 'full' | 'incomplete' | 'trap' | 'fav' | null>(() => {
+    if (filters.category === 'trap') return 'trap'
+    if (filters.category === 'fav') return 'fav'
+    if (filters.category !== 'all') return null
+    if (filters.detail === 'full') return 'full'
+    if (filters.detail === 'incomplete') return 'incomplete'
+    if (
+      filters.detail === 'all' &&
+      filters.className === 'all' &&
+      filters.ascendancy === 'all' &&
+      filters.packId === 'all' &&
+      !filters.query.trim()
+    ) {
+      return 'all'
+    }
+    return null
+  })
+
   const stats = computed(() => {
     const builds = allBuilds.value.filter((b) => b.kind === 'build')
     return {
@@ -333,6 +351,7 @@ export function useAtlasStore() {
     availableWarningsCount,
     filteredBuilds,
     selectedBuild,
+    activeStat,
     stats,
     setLocale,
     setCategoryFilter,
