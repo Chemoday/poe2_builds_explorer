@@ -27,7 +27,9 @@
     "Snipe",
     "The Flame of Hope"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "The Flame of Hope"
+  ],
   "entities": [
     "Deadeye",
     "Ice Shot",
@@ -57,12 +59,8 @@
     "Herald of Ice",
     "Projected Mirage",
     "Cadiro's Gambit",
-    "Pragmatism",
-    "Headhunter",
     "Tornado Shot",
-    "Avatar of Fire",
-    "Mageblood",
-    "Kalandra's Touch"
+    "Avatar of Fire"
   ],
   "flow": [
     [
@@ -86,14 +84,14 @@
     "Core links on the ladder: [[Ice Shot]] with [[Elemental Armament II]] 100%, [[Ice Bite II]] 94%, [[Rapid Attacks II]] 84%, [[Fork]] 80%. [[Snipe]] with [[Concentrated Area]] 96%, [[Elemental Focus]] 94%, [[Window of Opportunity II]] 91%.",
     "[[Blazing Vortex]] is a copier, not the damage source: [[Durability II]] 98% (more copied projectiles before it ends), [[Cooldown Recovery II]] 96%, [[Multishot II]] 72%, [[Concentrated Area]] 70%.",
     "Ascendancy: [[Projectile Proximity Specialisation]] 100%, [[Endless Munitions]] 99%, [[Gathering Winds]] 96%, [[Mirage Deadeye]] 93%. Spirit: [[Herald of Ice]] 100%, [[Mirage Deadeye]] 95%, [[Projected Mirage]] 72%, [[Ghost Dance]] 72%.",
-    "<b>BowsForever</b> (L98): 60.7k EHP, 4,535 ES, 75% Chaos Res, Warmonger Bow + [[Cadiro's Gambit]]. <b>Slakertan</b> (L99): 18.2k EHP, 3,251 ES, 38% Chaos Res, [[Pragmatism]] + [[Headhunter]].",
+    "<b>BowsForever</b> (L98): 60.7k EHP, 4,535 ES, 75% Chaos Res, Warmonger Bow + [[Cadiro's Gambit]]. <b>Slakertan</b> (L99): 18.2k EHP, 3,251 ES, 38% Chaos Res, Pragmatism + Headhunter.",
     "[[Tornado Shot]] is an add-on here rather than a separate build: 15% of this group also runs it."
   ],
   "caveats": [
     "[[The Flame of Hope]] grants [[Avatar of Fire]]: do not deal your Cold damage with it. Use a rare bow for [[Ice Shot]] and [[Snipe]].",
     "[[Elemental Focus]] prevents Freeze, so keep it on [[Snipe]] and heralds, not on the skill that must Freeze.",
     "[[Snipe]] was rebalanced in 1.0.0: its explosion deals 484–2337% at gem levels 3–20 (was 764–3067%). Do not trust older guides.",
-    "Both reference characters wear chase uniques ([[Mageblood]] / [[Headhunter]], [[Kalandra's Touch]]); their EHP is not a starter target."
+    "Both reference characters wear chase uniques (Mageblood / Headhunter, Kalandra's Touch); their EHP is not a starter target."
   ],
   "profile": {
     "dmg": null,

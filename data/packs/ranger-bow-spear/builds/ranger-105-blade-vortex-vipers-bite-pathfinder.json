@@ -27,7 +27,10 @@
     "Viper's Bite",
     "Defiance of Destiny"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Defiance of Destiny",
+    "Ryslatha's Coil"
+  ],
   "entities": [
     "Pathfinder",
     "Blade Vortex",

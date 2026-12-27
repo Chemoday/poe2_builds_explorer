@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Live ladder (poe.ninja, softcore trade, 2026-12-27): the core Acidic Concoction + Vine Arrow + Toxic Growth is played by 191/3,916 Pathfinder (4.9%), so it is a variant of the poison-bow meta. The Overgrown twist is rare: Vine Arrow + Malignant Growth 19/3,916 (0.5%), and all 10 Pathfinder with Lifesprig play Explosive Concoction instead. PoB2 snapshot (L93, gear and most of the tree from the live character uwalover, no Mageblood or Headhunter): about 250k DPS from Poisonburst Arrow alone on a boss with Despair, about 38k EHP, 75% Elemental Res, 60% Chaos Res. Rough estimate, not tested in game. PoB2 cannot model the Necrotic transform, vines fed by Poison or Overgrown, so those are not in the number.",
+  "statusNote": "Live ladder (poe.ninja, softcore trade, 2026-12-27): the core Acidic Concoction + Vine Arrow + Toxic Growth is played by 191/3,916 Pathfinder (4.9%), so it is a variant of the poison-bow meta. The Overgrown twist is rare: Vine Arrow + Malignant Growth 19/3,916 (0.5%), and all 10 Pathfinder with Lifesprig play Explosive Concoction instead. PoB2 snapshot (L93, gear and most of the tree from the live character uwalover, bow: Voltaxic Rift, no Mageblood or Headhunter): about 250k DPS from Poisonburst Arrow alone on a boss with Despair, about 38k EHP, 75% Elemental Res, 60% Chaos Res. Rough estimate, not tested in game. PoB2 cannot model the Necrotic transform, vines fed by Poison or Overgrown, so those are not in the number.",
   "tags": [
     "Discover #82",
     "1.0.0 Rework",
@@ -29,7 +29,11 @@
     "Acidic Concoction",
     "Toxic Growth"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Voltaxic Rift",
+    "Snakebite",
+    "Plaguefinger"
+  ],
   "entities": [
     "Pathfinder",
     "Vine Arrow",
@@ -65,14 +69,13 @@
     "Lasting Toxins",
     "Stacking Toxins",
     "Autumn Forest",
-    "Mageblood",
-    "Headhunter",
     "Accelerated Growth",
     "The Flame of Hope",
     "Eldritch Battery",
     "Efficiency II",
     "Fork",
-    "Bursting Plague"
+    "Bursting Plague",
+    "Voltaxic Rift"
   ],
   "flow": [
     [
@@ -245,9 +248,10 @@
         "tier": "CORE",
         "choice": "Rare bow with high Physical damage + Projectile levels",
         "alt": [
+          "Voltaxic Rift",
           "Doomfletch"
         ],
-        "notes": "Reference characters use an Obliterator Bow, a Chieftain Bow and [[Doomfletch]]. Added Physical and Chaos damage feed Poison."
+        "notes": "Reference characters use an Obliterator Bow, a Chieftain Bow and [[Doomfletch]]. Added Physical and Chaos damage feed Poison. The PoB2 snapshot uses [[Voltaxic Rift]]: its Lightning becomes Chaos, which feeds Poison."
       },
       {
         "slot": "Offhand",
@@ -460,7 +464,7 @@
       {
         "tier": "Stage 4 · Investment",
         "items": "Better bow, Toxic Quiver, Lasting Trauma, Chaos Res",
-        "result": "Reference range: [[Pathfinder]] L97–98 with 13.4k–46.7k EHP and 657–691 Mana. The upper end wears [[Mageblood]] or [[Headhunter]]."
+        "result": "Reference range: [[Pathfinder]] L97–98 with 13.4k–46.7k EHP and 657–691 Mana. Some of them wear chase belts (Mageblood, Headhunter): the build does not need them."
       }
     ],
     "dontTake": [

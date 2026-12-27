@@ -15,7 +15,7 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). PoB2 snapshot (L93, gear and most of the tree from the live character uwalover, no Mageblood or Headhunter): about 250k Poison DPS on a boss with Despair, about 38k EHP, 75% Elemental Res, 60% Chaos Res. Rough estimate, not tested in game.",
+  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). PoB2 snapshot (L93, gear and most of the tree from the live character uwalover, bow: Voltaxic Rift, no Mageblood or Headhunter): about 250k Poison DPS on a boss with Despair, about 38k EHP, 75% Elemental Res, 60% Chaos Res. Rough estimate, not tested in game.",
   "tags": [
     "Pathfinder Meta #1",
     "Poison",
@@ -27,7 +27,11 @@
     "Gas Arrow",
     "Herald of Plague"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Voltaxic Rift",
+    "Plaguefinger",
+    "The Flame of Hope"
+  ],
   "entities": [
     "Pathfinder",
     "Poisonburst Arrow",

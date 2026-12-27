@@ -27,7 +27,9 @@
     "The Flame of Hope",
     "Path of the Sorceress"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "The Flame of Hope"
+  ],
   "entities": [
     "Pathfinder",
     "Ice Shot",
@@ -51,8 +53,6 @@
     "Endless Munitions",
     "Gathering Winds",
     "Projectile Proximity Specialisation",
-    "Morior Invictus",
-    "Mageblood",
     "Avatar of Fire"
   ],
   "flow": [
@@ -77,7 +77,7 @@
     "Ascendancy: [[Relentless Pursuit]] 99%, [[Path Seeker]] 96%, [[Running Assault]] 95%, [[Path of the Sorceress]] 87%, [[Traveller's Wisdom]] 72%.",
     "[[Ice Shot]] links: [[Elemental Armament II]] 97%, [[Ice Bite II]] 86%, [[Execute III]] 56%, [[Fork]] 49%, [[Rapid Attacks II]] 41%.",
     "Compared with Deadeye you lose [[Endless Munitions]], [[Gathering Winds]] and [[Projectile Proximity Specialisation]]; in return you get slow immunity, a smaller movement penalty and access to ES nodes.",
-    "<b>JieozuCW</b> (L99): 87.3k EHP, 3,978 ES, 220 Spirit, 67% Chaos Res, with [[Morior Invictus]], [[Mageblood]] and [[Arcane Archery]]."
+    "<b>JieozuCW</b> (L99): 87.3k EHP, 3,978 ES, 220 Spirit, 67% Chaos Res, with Morior Invictus, Mageblood and [[Arcane Archery]]."
   ],
   "caveats": [
     "Only one character was opened for this card, and it is an expensive one: treat its numbers as an upper example.",

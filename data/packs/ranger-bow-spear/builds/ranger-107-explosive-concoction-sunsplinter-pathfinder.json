@@ -27,7 +27,11 @@
     "Sunsplinter",
     "Fireflower"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Sunsplinter",
+    "Fireflower",
+    "Ngamahu's Chosen"
+  ],
   "entities": [
     "Pathfinder",
     "Explosive Concoction",
@@ -45,7 +49,6 @@
     "Fire Mastery",
     "Vorana's Siege",
     "Ngamahu's Chosen",
-    "Mageblood",
     "Celestial Concoction"
   ],
   "flow": [
@@ -76,7 +79,7 @@
   "caveats": [
     "Every throw spends Mana Flask charges: without [[Alchemist's Boon]] or another charge source you run dry on bosses.",
     "The [[Fireflower]] → [[Ngamahu's Chosen]] trigger is inferred from item text and usage; confirm in game that this damage counts as a Hit.",
-    "Both reference characters wear [[Mageblood]]; their EHP does not represent the entry version.",
+    "Both reference characters wear Mageblood; their EHP does not represent the entry version.",
     "This is the common version. For the Mana Flask tank idea with [[Celestial Concoction]], see card #28."
   ],
   "profile": {

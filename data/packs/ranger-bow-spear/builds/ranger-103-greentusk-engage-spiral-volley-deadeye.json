@@ -27,7 +27,12 @@
     "Engage",
     "Spiral Volley"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Greentusk",
+    "Doomfletch",
+    "The Lethal Draw",
+    "Opportunity"
+  ],
   "entities": [
     "Deadeye",
     "Greentusk",
