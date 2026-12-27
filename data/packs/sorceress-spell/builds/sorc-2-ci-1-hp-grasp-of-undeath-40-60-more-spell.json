@@ -3,8 +3,8 @@
   "id": "sorc-2-ci-1-hp-grasp-of-undeath-40-60-more-spell",
   "legacyId": 2,
   "kind": "build",
-  "title": "CI (1 HP) + Grasp of Undeath: free +40–60% more Spell!",
-  "short": "100% of Max Life (1 HP!) from a minion → a huge, almost free more multiplier",
+  "title": "CI (1 HP) + Minion Pact II / Grasp of Undeath: 1-HP Minion Tax",
+  "short": "With 1 max Life the minion life tax costs 1–2 HP: a 35% more support for any weapon, or a 1 ex wand with 40–60% more",
   "classes": [
     "Sorceress"
   ],
@@ -17,21 +17,23 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Critical in-game check: does Grasp of Undeath remove exactly 1 HP with Chaos Inoculation and still give the full (40–60)% more Damage bonus!",
+  "statusNote": "Mechanic check 2026-12-28. Game data: Minion Pact only works if a Minion has enough Life to pay the full amount, so with 1 max Life any living Minion can pay. Live ladder (poe.ninja, 2026-12-27/28): Minion Pact II is used by 250 of 248,392 characters, and 21 of the 100 top rows have exactly 1 Life; only 1 of 2,172 Disciple of Varashta uses it. Grasp of Undeath: 35 characters, 3 of them with 1 Life, all three keep the wand in the second weapon set, so nobody was seen using it as the main wand with Chaos Inoculation. Not proven: usage is not a damage test, and nothing here was tested in game.",
   "tags": [
     "★ Detailed guide",
-    "1.0.0 Tech",
-    "CI Abuse?",
+    "1 HP tech",
     "Universal Caster",
-    "Needs in-game test"
+    "Rare on ladder",
+    "Budget wand"
   ],
   "primaryIcons": [
+    "Minion Pact II",
     "Grasp of Undeath",
     "Chaos Inoculation",
-    "Skeletal Warrior",
-    "Raise Husk"
+    "Skeletal Warrior"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Grasp of Undeath"
+  ],
   "entities": [
     "Grasp of Undeath",
     "Chaos Inoculation",
@@ -58,7 +60,10 @@
     "Chronomancer",
     "Heartbound Loop",
     "Left Hand of Darkness",
-    "Living Death"
+    "Living Death",
+    "Minion Pact II",
+    "Minion Pact I",
+    "Cast on Elemental Ailment"
   ],
   "flow": [
     [
@@ -66,32 +71,35 @@
       "Maximum Life = 1"
     ],
     [
-      "Grasp of Undeath (Wand)",
-      "Removes 100% Max Life (= 1 HP!) from a minion"
-    ],
-    [
       "Any living minion nearby",
-      "Skeletal Warrior / Unearth / Raging Spirits"
+      "Skeletal Warrior is enough: it pays 1–2 Life per cast"
     ],
     [
-      "Payoff on EVERY spell",
-      "+40–60% more Damage +2 Spell +15% Cast!"
+      "Minion Pact II",
+      "150% of 1 Life → 35% more damage, works with any weapon"
+    ],
+    [
+      "Grasp of Undeath (optional wand)",
+      "100% of 1 Life → +40–60% more Damage, +2 Spell, 15% Cast Speed"
     ]
   ],
   "mechanics": [
-    "[[Grasp of Undeath]] (Wand, Lv25): `+2 to Level of all Spell Skills`, `15% Cast Speed` and the line **`Spells you cast remove 100% of your maximum Life from a nearby Minion to deal (40–60)% more Damage`** (+ `Trigger Raise Husk if a Minion is killed this way`).",
-    "With [[Chaos Inoculation]] your `Maximum Life` is **1**. In theory `100%` of `1 HP` removes just **1 point of life** from any nearby minion, giving **+40–60% more Spell Damage** on every cast with practically no minion deaths!",
-    "Minions (1–2 cheap [[Skeletal Warrior]] or [[Unearth]]) also hold an aura/bodies and can inflict Withered through [[Right Hand of Darkness]]."
+    "[[Minion Pact II]]: <code>remove 150% of your maximum Life from a nearby Minion on use to deal 35% more damage</code> ([[Minion Pact I]]: 100% for 30%). It <b>only takes effect if a Minion has enough Life to pay in full</b>. With [[Chaos Inoculation]] the price is 1–2 Life, so any living Minion qualifies.",
+    "[[Grasp of Undeath]] uses the same wording: <code>Spells you cast remove 100% of your maximum Life from a nearby Minion to deal (40–60)% more Damage</code>. It also has <code>Minions have 50% reduced maximum Life</code>, which does not matter at this price. That it follows the same payment rule as [[Minion Pact II]] is my inference.",
+    "<b>The wand is a budget option, not an upgrade over a good rare.</b> Rough PoB2 comparison on a level 98 [[Comet]] caster, first weapon set: Grasp at 60% more is about 59k (PoB2 does not read the line, multiplied by hand), a mid rare wand 61k, a good rare wand 74k. If the tax is not paid, Grasp drops to 37k.",
+    "A rare wand or staff with [[Minion Pact II]] keeps the 1-HP trick without giving up the weapon slot."
   ],
   "caveats": [
-    "**In-game check #1 (10 seconds on the beach!):** does the engine really give `40–60% more` when removing `1 HP` with [[Chaos Inoculation]] (if not, alternatives: disposable [[Raging Spirits]] / [[Unearth]] without CI, or [[Heartbound Loop]]).",
-    "Aim for the **60% more high roll** and keep minions *nearby* (out of range they do not pay the tax!)."
+    "The bonus is lost when no Minion is alive nearby. Keep at least two [[Skeletal Warrior]] and check them on bosses with heavy area damage.",
+    "[[Minion Pact II]] supports only damaging skills you use yourself: not triggered, not persistent, not used by proxies. [[Cast on Elemental Ailment]] setups get nothing from it.",
+    "Unverified: whether [[Grasp of Undeath]] and [[Minion Pact II]] both apply to one cast, and whether the wand works with triggered spells.",
+    "To test: hit one target with and without a living Minion. The hit should drop by about a quarter without [[Minion Pact II]], by about a third without the wand tax."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 4,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
     "novelty": 4
   },
@@ -99,8 +107,8 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": {
@@ -108,8 +116,9 @@
       {
         "name": "Arc",
         "role": "Any spell you like (damage core)",
-        "meta": "ANY spell works: Arc / Spark / Comet / Ice Nova / Living Bomb / Coiling Bolts",
+        "meta": "Any spell you cast yourself: Arc / Spark / Comet / Ice Nova / Living Bomb",
         "coreGems": [
+          "Minion Pact II",
           "Unleash",
           "Rapid Casting II",
           "Considered Casting"
@@ -121,12 +130,12 @@
           "Living Bomb",
           "Coiling Bolts"
         ],
-        "notes": "[[Grasp of Undeath]] is a **universal** `+40–60% more` multiplier + `+2 All Spell` + `15% Cast Speed`. Fits both [[Stormweaver]] `1.0.1` (`Arc`/`Spark`/`Comet`) and [[Disciple of Varashta]] (`Ice Nova`)."
+        "notes": "[[Minion Pact II]] is the core of the idea and fits any weapon. Do not put it on triggered spells."
       },
       {
         "name": "Skeletal Warrior",
-        "role": "Cheap battery for the 1 HP tax",
-        "meta": "Keep 1–2 skeletons nearby + opt. Unearth on bosses",
+        "role": "Pays the 1–2 Life tax",
+        "meta": "Keep at least 2 alive and nearby",
         "coreGems": [
           "Raise Husk"
         ],
@@ -134,36 +143,42 @@
           "Unearth",
           "Raging Spirits"
         ],
-        "notes": "If the tax does kill a minion (for example, before [[Chaos Inoculation]] is enabled), [[Raise Husk]] triggers automatically (poisonous ground)!"
+        "notes": "Any living Minion can pay. Before [[Chaos Inoculation]] the tax is your full Life pool and can kill a Minion; with the wand this triggers [[Raise Husk]]."
       }
     ],
     "gear": [
       {
-        "slot": "Wand (mandatory)",
+        "slot": "Weapon",
         "tier": "CORE",
-        "choice": "Grasp of Undeath (Lv25)",
-        "alt": "['Grasp of Undeath']",
-        "notes": "Look for a roll close to **60% more Damage**. Do not confuse with the Bow offhand penalty: this is the main hand at the full 100%!"
+        "choice": "Rare wand: +levels, Spell Damage, Cast Speed, Extra damage",
+        "alt": [
+          "Grasp of Undeath"
+        ],
+        "notes": "Start with [[Grasp of Undeath]] (about 1 ex, look for 55%+ more). It is about equal to a mid rare wand and roughly 20% behind a good one, so replace it later."
       },
       {
         "slot": "Focus",
         "tier": "CORE",
         "choice": "Rare High-ES Focus (+All Spell / Crit) or Carrion Call",
-        "alt": "['Carrion Call']",
+        "alt": [
+          "Carrion Call"
+        ],
         "notes": "As this is a CI caster, the Focus provides a huge part of the ES pool (plus +Spell lvl/Cast Speed/Crit). [[Carrion Call]] if you do not want to lose minions (their resistances = yours!)."
       },
       {
         "slot": "Amulet + Anoint",
         "tier": "CORE",
         "choice": "Rare (+All Spell / ES / Spirit)",
-        "alt": "['Right Hand of Darkness']",
+        "alt": [
+          "Right Hand of Darkness"
+        ],
         "notes": "Best option: [[Right Hand of Darkness]] (`Envy → Isolation → Suffering`, ~`6.91 div`: expensive, better taken on the tree at `d=24`!). Budget: cheap ES/Cast Speed nodes."
       },
       {
         "slot": "Remaining gear",
         "tier": "CORE",
         "choice": "Pure ES with Chaos Inoculation",
-        "alt": "[]",
+        "alt": [],
         "notes": "Chaos Res is not needed (CI gives immunity to Chaos and Bleeding!). Maximum Energy Shield, 75% Fire/Cold/Lightning Res (+ overcap), Stun Threshold."
       }
     ],
@@ -175,7 +190,7 @@
           {
             "name": "Chaos Inoculation",
             "distance": "d=16",
-            "note": "Max Life = 1 → Grasp of Undeath tax = 1 HP!"
+            "note": "Max Life = 1, so the Minion tax is 1–2 Life"
           },
           {
             "name": "Lord of Horrors",
@@ -225,22 +240,40 @@
       {
         "tier": "Stage 2 · Lv 25+",
         "items": "Early activation (careful!)",
-        "result": "BEFORE taking CI, [[Grasp of Undeath]] removes 100% of YOUR full Max Life from a minion (i.e. often one-shots it, triggering [[Raise Husk]]). Equip it either with a pack of [[Unearth]]/[[Raging Spirits]] or together with CI."
+        "result": "Before [[Chaos Inoculation]] the tax equals your full Life: the bonus works only with a Minion that has that much Life, and [[Grasp of Undeath]] halves Minion Life. Do not count on it yet."
       },
       {
         "tier": "Stage 3 · CI (4–5k ES)",
         "items": "1-HP scheme online",
-        "result": "Take [[Chaos Inoculation]] (`d=16`): immediately check on enemies that `+40–60% more` applies and skeletons do not die!"
+        "result": "Take [[Chaos Inoculation]] (<code>d=16</code>), add [[Minion Pact II]] to the main spell and keep [[Skeletal Warrior]] nearby."
       },
       {
         "tier": "Stage 4 · Endgame",
-        "items": "Min-maxing for the chosen spell",
-        "result": "Top ES Focus, +All Spell amulet, the right ascendancy ([[Stormweaver]] `1.0.1` / [[Disciple of Varashta]] / [[Chronomancer]])."
+        "items": "Replace the wand with a good rare",
+        "result": "Keep [[Minion Pact II]], move to a rare wand or staff, top ES Focus and a +All Spell amulet."
       }
     ],
     "dontTake": [
-      "Do NOT use [[Grasp of Undeath]] blindly on a boss without testing the 1-HP mechanic with [[Chaos Inoculation]]: if GGG fixed the cap, minions need a lot of HP / [[Carrion Call]] / [[Living Death]]!",
-      "Do NOT use [[Heartbound Loop]] on CI without testing (300 Phys dmg against 1 HP can kill you with empty ES / penetration!)."
+      "[[Minion Pact II]] on triggered or persistent skills: the gem does not support them.",
+      "Do NOT use [[Heartbound Loop]] on CI without testing (300 Phys dmg against 1 HP can kill you with empty ES / penetration!).",
+      "Paying a high price for a perfect [[Grasp of Undeath]]: a good rare wand beats even a 60% roll in PoB2."
     ]
-  }
+  },
+  "referenceLinks": [
+    {
+      "label": "poe.ninja tree + gear: Coconacoco (Deadeye L98, 1 HP, Minion Pact II on the main skill)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/CatsLetter-0819/Coconacoco",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: sadasdsadsaasdsad (Stormweaver L94, 1 HP, Hexblast + Minion Pact II)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Nicefire09-8943/sadasdsadsaasdsad",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: Sonofgodn (Varashta L91, 1 HP, Grasp of Undeath in set 2)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/sonofgodn-2317/Sonofgodn",
+      "kind": "ninja"
+    }
+  ]
 }
