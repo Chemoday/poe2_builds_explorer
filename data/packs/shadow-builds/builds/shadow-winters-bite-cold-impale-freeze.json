@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-winters-bite-cold-impale-freeze",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Winter's Bite / Legacy Rune Cold-Impale + Freezing Trap Shatter",
+  "short": "Cold counts as Physical for Impale! Better yet: socket Legacy of Winter's Bite into a high-DPS rare dagger + Freezing Trap.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Assassin"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Check Legacy of Winter's Bite Trade2 price (no poe2scout cache feed).",
+  "tags": [
+    "Off-Meta",
+    "1.0.1 Nerf Caveat",
+    "Cold",
+    "Impale",
+    "Rune Tech",
+    "Dagger"
+  ],
+  "primaryIcons": [
+    "Winter's Bite",
+    "Legacy of Winter's Bite",
+    "Freezing Trap",
+    "Mórrigan's Insight"
+  ],
+  "keyUniques": [
+    "Winter's Bite",
+    "The Pandemonius"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Assassin",
+    "Winter's Bite",
+    "Legacy of Winter's Bite",
+    "Freezing Trap",
+    "Concussive Trap",
+    "Whirling Blades",
+    "Blade Vortex",
+    "Herald of Ice",
+    "Mórrigan's Insight",
+    "The Pandemonius",
+    "Target: Maligaro's Workshop",
+    "Specialty Sapper",
+    "Ice Bite II",
+    "Freeze",
+    "Rearm II",
+    "Multitrap",
+    "Skitterbots",
+    "Vivisection",
+    "Shuriken",
+    "Opening Blows"
+  ],
+  "flow": [
+    [
+      "[[Winter's Bite]] (~80 ex) OR [[Legacy of Winter's Bite]]",
+      "Cold Damage counts as Physical for [[Impale]] Magnitude (+40% Freeze bonded)"
+    ],
+    [
+      "[[Freezing Trap]] + [[Specialty Sapper]]",
+      "Freeze consumed an extra time + Extracting Impale triggers Ice Fragments!"
+    ],
+    [
+      "[[Mórrigan's Insight]] (~0.94 div) + [[Concussive Trap]]",
+      "+50% more vs Frozen & consumes Freeze for Nature's Exchange"
+    ],
+    [
+      "[[The Pandemonius]] (~8 ex) + [[Herald of Ice]]",
+      "75% Cold Pen + Blind Chilled + Invert Ele Res vs Frozen!"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0's [[Winter's Bite]] (~80 ex, <code>Glass Shank</code>; <code>1.0.1</code> Verisium Upgrades added!) turns Cold Damage into Physical for [[Impale]] Magnitude and Impales Frozen targets 5 times per Hit — and crucially, the <b>[[Legacy of Winter's Bite]]</b> Dagger Rune extracts that core mod (+ 40% Freeze Buildup bonded!) onto a <b>high-tier rare Dagger</b> with 5× higher flat damage!",
+    "[[Freezing Trap]] (confirmed compatible with [[Freeze]], [[Ice Bite II]], [[Rearm II]], [[Multitrap]], [[Skitterbots]], and [[Mórrigan's Insight]] ~0.94 div) specifically states: <b>Extracting Impale from a target triggers Ice Fragments</b> — and [[Specialty Sapper]] lets Hazards consume Freeze an additional time.",
+    "[[The Pandemonius]] (~8 ex) adds 75% Cold Pen, Blinds Chilled enemies (feeding [[Stolen Sight]] on [[Infiltrator]]!), and inverts Elemental Resistances against Frozen targets."
+  ],
+  "caveats": [
+    "<b><code>1.0.1</code> nerf:</b> [[Winter's Bite]]'s guaranteed Freeze on [[Opening Blows]] now works only <b>once per enemy</b> (not repeatable on re-engages), and its base flat damage is only <code>8–10 to 15–18 Cold</code> without Verisium Upgrades.",
+    "<code>Legacy of Winter's Bite</code> had no cached <code>poe2scout</code> price feed — check live Trade2 before budgeting.",
+    "Note: [[Mórrigan's Insight]] cannot support skills that natively consume Freeze; keep it on [[Freezing Trap]] / [[Whirling Blades]], not [[Concussive Trap]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

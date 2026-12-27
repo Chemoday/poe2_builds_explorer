@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-dart-traps-elemental-infiltrator",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Dart Traps Cold/Crit Chain Infiltrator",
+  "short": "Pro Proof (sc_trade L96, 32.7k EHP): Dart Traps main trigger engine + Gambleshot + Herald of Ice + Stolen Sight.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof (sc_trade): ssdd_ (L96, 32,721 EHP, 1,788 Life / 1,437 ES, 139 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Dart Traps",
+    "Cold",
+    "Chase Unique"
+  ],
+  "referenceLinks": [
+    {
+      "label": "ssdd_ (sc_trade Infiltrator L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gypgyp-4564/ssdd_",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Dart Traps",
+    "Freezing Trap",
+    "Crest of Ardura",
+    "Herald of Ice"
+  ],
+  "keyUniques": [
+    "Crest of Ardura",
+    "Mageblood",
+    "Nascent Hope",
+    "Beira's Anguish",
+    "Lavianga's Spirits",
+    "Heart of the Well"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Dart Traps",
+    "Target: The Lord's Labyrinth",
+    "Stolen Sight",
+    "The Grand Heist",
+    "Expert Planning",
+    "Freezing Trap",
+    "Concussive Trap",
+    "Null Trap",
+    "Contingency Plan",
+    "Scrap Collector",
+    "Frost Bomb",
+    "Freezing Mark",
+    "Blasphemy",
+    "Herald of Ice",
+    "Crest of Ardura",
+    "Mageblood",
+    "Nascent Hope",
+    "Beira's Anguish",
+    "Lavianga's Spirits",
+    "Heart of the Well",
+    "Shatter Palm",
+    "Gambleshot",
+    "Chain III",
+    "Dominus' Grasp",
+    "Culling Strike II",
+    "Blinding Potency",
+    "Uhtred's Rite",
+    "Cold Attunement",
+    "Chaos Attunement",
+    "Multitrap",
+    "Rearm II",
+    "Freeze",
+    "Ice Bite II",
+    "Elemental Armament II"
+  ],
+  "flow": [
+    [
+      "[[Freezing Trap]] + [[Null Trap]] + [[Concussive Trap]]",
+      "Triggers [[Target: The Lord's Labyrinth]] -> cross-pattern [[Dart Traps]]"
+    ],
+    [
+      "[[Dart Traps]] 6-Link",
+      "[[Gambleshot]] + [[Chain III]] + [[Dominus' Grasp]] (~62.3 ex) + [[Culling Strike II]]"
+    ],
+    [
+      "[[Blinding Potency]] + [[Stolen Sight]]",
+      "+20% more Accuracy/Evasion, +30% Crit, -30% enemy Crit"
+    ],
+    [
+      "[[Crest of Ardura]] + [[Expert Planning]]",
+      "30–50% CDR + +1 Cooldown Use + [[Scrap Collector]] Ordnance"
+    ]
+  ],
+  "mechanics": [
+    "Verified <code>sc_trade</code> reference (<b>ssdd_</b>, L96, <b>32,721 EHP</b>, 139 Spirit): turns the ascendancy-granted [[Dart Traps]] into the primary clearing & bossing skill instead of a side-effect.",
+    "[[Dart Traps]] links [[Gambleshot]] (random Fork/Chain/Pierce), [[Chain III]], [[Dominus' Grasp]] (~62.3 ex), [[Culling Strike II]], and [[Blinding Potency]] (boosting [[Stolen Sight]] magnitude since Blind modifiers also scale [[Stolen Sight]]!).",
+    "[[Freezing Trap]] + [[Concussive Trap]] (shatters Frozen enemies!) + [[Null Trap]] ([[Multitrap]] + [[Cold Attunement]] + [[Chaos Attunement]]) continuously detonate Hazards to trigger [[Dart Traps]], feeding [[Freezing Mark]] and [[Herald of Ice]].",
+    "[[Crest of Ardura]] (~1 ex, 30–50% CDR) stacks with [[Expert Planning]] (30% CDR + +1 Cooldown Use), [[Contingency Plan]] ([[Uhtred's Rite]] ~45.5 ex), and [[Scrap Collector]] for constant Trap Ordnance."
+  ],
+  "caveats": [
+    "Reference character uses [[Mageblood]] (~346.51 div in cache) and [[Heart of the Well]] (floor ~79.1 ex) plus [[Lavianga's Spirits]] (~1.22 div), [[Nascent Hope]] (~40 ex), and [[Beira's Anguish]] (~8 ex); the [[Crest of Ardura]] + [[Dominus' Grasp]] core works on a much smaller budget.",
+    "[[Dart Traps]] fires from where the Hazard activates, so positioning and [[Freezing Trap]] / [[Frost Bomb]] overlap dictate single-target uptime."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 5,
+    "boss": 4,
+    "budget": 2,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

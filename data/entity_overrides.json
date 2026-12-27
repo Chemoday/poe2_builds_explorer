@@ -214,5 +214,87 @@
     "dds": "",
     "reason": "editorial",
     "validForPatch": "1.0.0-1.0.1"
+  },
+  "Assassin": {
+    "kind": "ascendancy",
+    "title": "Assassin",
+    "sub": "Shadow Ascendancy (1.0.0–1.0.1)",
+    "lines": [
+      "Key notables: Lethal Venom (30% faster Poison + 50% re-inflict as 16s Necrotic Poison, blocks multi non-Necrotic Poisons), First Blood (Bloodstalker + Death's Dagger, 1.0.1 fixed), Marked for Death (Assassin's Mark), Into the Shadows, Dark Fortune (Darkness regen + Shadowcloak), Prospero's Blade (2x Prospero's Coins), Reaper's Touch (1.0.1: 15s refreshed), Soul Collector (1.0.1 Killstreak rework)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Infiltrator": {
+    "kind": "ascendancy",
+    "title": "Infiltrator",
+    "sub": "Shadow Ascendancy (1.0.0–1.0.1)",
+    "lines": [
+      "Key notables: Target: Cadigan's Forge (Runic Ward; 1.0.1 waives base Reservation only), Target: Maligaro's Workshop (Spectral Impales + Neurotoxin), Target: The Lord's Labyrinth (Dart Traps on Hazard detonate), The Grand Heist, Expert Planning (+1 Cooldown Use, 30% CDR), Leave No Trace (Area Fire Skills are Detonators, +20% more), Perfect Crime (Scapegoat + 20% hit to Shade), Stolen Sight (Blind buff + 30% reduced enemy Crit)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Killstreak": {
+    "kind": "keyword",
+    "title": "Killstreak (1.0.1 reworked)",
+    "sub": "Mechanic · Soul Collector (DB drift)",
+    "lines": [
+      "Milestones unlocked per area from Soul Collector (saved per-instance in 1.0.1). Base tiers include 25 (15% more Evasion & ES), 60 (20 Reaper's Touch), 100 (5 Life on Opening Blow), 250 (8% Skill Speed), 600 (ramping Crit up to 40%), 800 (+50% Opening Blow Threshold), 1000 (Cull Unique +100% threshold).",
+      "Patch 1.0.1 (patch_feed): removed hidden Damage/Movement Speed bonuses; added 150 (+30% Damage), moved Haunted to 200 (4s), moved Intimidate to 350, and added 450 (+10% Movement Speed). poe2.sqlite still lists old 150/400 tiers."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.1"
+  },
+  "Target: Cadigan's Forge": {
+    "kind": "asc_notable",
+    "title": "Target: Cadigan's Forge (1.0.1 nerf)",
+    "sub": "Infiltrator Notable (DB drift)",
+    "lines": [
+      "Grants +1 max Runic Ward per 5 Armour/Evasion and +2 per 5 ES on Equipped Body Armour, plus 100% increased Runic Ward Cost Efficiency on the chosen skill (Leylines, Remnants of Kalguur, Conductive Runes, or Fragments Of The Past).",
+      "Patch 1.0.1 (patch_feed): now removes only the BASE Reservation of the chosen skill, no longer ignoring additional Reservation from socketed support gems (poe2.sqlite still says 'no Reservation')."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.1"
+  },
+  "Winter's Bite": {
+    "kind": "unique",
+    "title": "Winter's Bite (1.0.1 updated)",
+    "sub": "Unique Glass Shank · Dagger (DB drift)",
+    "lines": [
+      "No Physical Damage; adds (8-10) to (15-18) Cold; Hits Impale Frozen enemies 5 times; treats Cold as Physical for Impale Magnitude; (40-50)% less Freeze Duration.",
+      "Patch 1.0.1 (patch_feed): added Verisium Upgrades, and the guaranteed Freeze on Opening Blows now applies only ONCE per enemy (poe2.sqlite omits the once-per-enemy limit)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.1"
+  },
+  "Gloomform": {
+    "kind": "unique",
+    "title": "Gloomform (1.0.0 rework / 1.0.1 note)",
+    "sub": "Unique Waxed Jacket (DB drift)",
+    "lines": [
+      "1.0.0 rework: (100-150)% inc Evasion & ES, Enemies in your Presence are Blinded, Double Evasion while Sprinting, and Grants Skill: Shadow Illusion.",
+      "DB drift: poe2.sqlite still lists the removed 'Smoke Cloud while stationary' line. In 1.0.1, Shadow Illusion still has NO cooldown when hit while sprinting despite its misleading 1s tooltip."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Shadow Illusion": {
+    "kind": "gem",
+    "title": "Shadow Illusion (1.0.1 tooltip bug)",
+    "sub": "Granted Spirit Skill · Gloomform (DB drift)",
+    "lines": [
+      "While active, creates a short-lived 1-Life Shade on dodge roll that explodes if destroyed by an enemy Hit; the same explosion also triggers if you are Hit while Sprinting.",
+      "Patch 1.0.1 (patch_feed): the in-game tooltip misleadingly shows a 1-second cooldown when triggered by being hit while sprinting, but functionality still has NO cooldown."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.1"
   }
 }

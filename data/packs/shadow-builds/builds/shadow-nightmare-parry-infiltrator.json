@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-nightmare-parry-infiltrator",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Nightmare + Silverthorne Parry + Withering Disintegration",
+  "short": "Pro Proof (sc_trade L94): Silverthorne Parry (10 Critical Weakness) + Nightmare + Eclipse + Leave No Trace Traps.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof (sc_trade): Mullematsch (L94, 17,596 EHP, 1,550 Life / 0 ES, 100 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Nightmare",
+    "Parry",
+    "Chaos Hit",
+    "1.0.0 New"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Mullematsch (sc_trade Infiltrator L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Mullematsch-1240/Mullematsch",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Nightmare",
+    "Silverthorne",
+    "Withering Disintegration",
+    "Eclipse"
+  ],
+  "keyUniques": [
+    "Silverthorne",
+    "The Fall of the Axe",
+    "Prism of Belief",
+    "Pale Sovereign's Demand",
+    "Heart of the Well"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Nightmare",
+    "Eclipse",
+    "Silverthorne",
+    "Parry",
+    "Withering Disintegration",
+    "Wither",
+    "Critical Weakness",
+    "Target: Cadigan's Forge",
+    "Stolen Sight",
+    "Leave No Trace",
+    "Expert Planning",
+    "Weaver's Trap",
+    "Null Trap",
+    "Shroud",
+    "Contingency Plan",
+    "Detonate",
+    "Blasphemy",
+    "Wind Dancer",
+    "Purity of Fire",
+    "The Fall of the Axe",
+    "Prism of Belief",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Void",
+    "Delayed Gratification",
+    "Glorious Carnage",
+    "Chaos Attunement",
+    "Calculated Traps",
+    "Multitrap",
+    "Vorana's Siege",
+    "Blinding Potency",
+    "Explosive Retreat",
+    "Deadly Resolve",
+    "Surprise Attack"
+  ],
+  "flow": [
+    [
+      "[[Silverthorne]] (~1 ex) [[Parry]]",
+      "Applies 10 stacks of [[Critical Weakness]] (+10% total Crit Chance)"
+    ],
+    [
+      "[[Nightmare]] + [[Eclipse]]",
+      "[[Delayed Gratification]] + [[Glorious Carnage]] double-use Glory payoffs"
+    ],
+    [
+      "[[Weaver's Trap]] + [[Null Trap]]",
+      "[[Calculated Traps]] + [[Vorana's Siege]] (~20.18 div) + [[Chaos Attunement]]"
+    ],
+    [
+      "[[Withering Disintegration]] (d=18)",
+      "Turns [[Wither]] into Chaos Hit Damage Taken (cost: no DoT)"
+    ]
+  ],
+  "mechanics": [
+    "Verified <code>sc_trade</code> reference (<b>Mullematsch</b>, L94, <b>17,596 EHP</b>, 1,550 Life / 0 ES): pairs 1.0.0's [[Nightmare]] (transforms Shades into invulnerable autonomous demonic creatures) with [[Eclipse]] — both linked to [[Delayed Gratification]] + [[Glorious Carnage]] for extra uses once Glory is filled.",
+    "[[Silverthorne]] (~1 ex) gives [[Parry]] instant <b>10 stacks of [[Critical Weakness]]</b> (+10% flat Crit Chance against Parried targets), paired with [[Surprise Attack]] and [[Deadly Resolve]].",
+    "[[Withering Disintegration]] (<code>d=18</code>) and anointed [[Void]] (<code>Isolation / Ire / Disgust</code>) turn [[Wither]] into pure Chaos Hit scaling for [[Null Trap]] ([[Calculated Traps]] + [[Vorana's Siege]] ~20.18 div) and [[Nightmare]].",
+    "Note how <b>Mullematsch</b> leaves [[Detonate]] unlinked (confirming our audit: [[Detonate]] only accepts 13 supports!)."
+  ],
+  "caveats": [
+    "<b>Squishy reference EHP (17,596, 1,550 Life / 0 ES)</b> — heavily reliant on [[Shroud]] ([[Blinding Potency]] + [[Explosive Retreat]]), [[Stolen Sight]], [[Parry]], and [[Wind Dancer]]; add Chaos Res and a larger ES/Runic Ward pool for softcore comfort.",
+    "[[Prism of Belief]] (floor ~1 ex), [[Heart of the Well]] (floor ~79.1 ex), and [[Pale Sovereign's Demand]] (floor ~10.28 div) have variable rolls; [[The Fall of the Axe]] is ~5.88 div.",
+    "Verify [[Target: Cadigan's Forge]] post-<code>1.0.1</code> reservation change if adding extra supports to the chosen skill."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-fidelio-stealth-loop-ambush",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Fidelio + Curtain Call + First Blood / Assassin's Mark Stealth Loop",
+  "short": "2 ex Shaded Mask: Mark Activation auto-casts Curtain Call (Blind + Stealth + Shade) -> Surprised Lucky Crits + Bloodstalker!",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin"
+  ],
+  "category": "trigger",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin in builds.sqlite); live poe.ninja ladder not checked. Verify Curtain Call internal cooldown and Bloodstalker 1.0.1 chains.",
+  "tags": [
+    "Off-Meta",
+    "Assassin",
+    "Stealth",
+    "Ambushing",
+    "1.0.1 Fixed",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Fidelio",
+    "Curtain Call",
+    "First Blood",
+    "Marked for Death"
+  ],
+  "keyUniques": [
+    "Fidelio",
+    "Seske's Spoon",
+    "Nightwalker"
+  ],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Fidelio",
+    "Curtain Call",
+    "First Blood",
+    "Bloodstalker",
+    "Marked for Death",
+    "Assassin's Mark",
+    "Into the Shadows",
+    "Into The Shadows",
+    "Dark Fortune",
+    "Shadowcloak",
+    "Darkness",
+    "Stealth",
+    "Surprised",
+    "Critical Weakness",
+    "Ambushing",
+    "Conceal",
+    "Beguiling Shades",
+    "Explosive Retreat",
+    "Deatheater",
+    "Shroud",
+    "Blade of Night",
+    "Shadow Extraction",
+    "Oath of the Brotherhood",
+    "Silent Steps",
+    "Teachings of the Brotherhood",
+    "Seske's Spoon",
+    "Legacy of Seske's Spoon",
+    "Whispers of the Damned",
+    "Grim Bargain",
+    "Cloak of Darkness"
+  ],
+  "flow": [
+    [
+      "[[Marked for Death]] -> [[Assassin's Mark]]",
+      "Immobilise activates Mark -> 10 [[Critical Weakness]] (+10% total Crit!)"
+    ],
+    [
+      "[[Fidelio]] (~2 ex) -> [[Curtain Call]]",
+      "Auto smoke Blind + [[Stealth]] + Shade! Losing Stealth Surprises foes!"
+    ],
+    [
+      "[[First Blood]] -> [[Bloodstalker]] (1.0.1 fixed)",
+      "Deathtouched chain + heals + triggers even on ally/DoT kills"
+    ],
+    [
+      "[[Conceal]] + [[Dark Fortune]] + [[Cloak of Darkness]]",
+      "Consuming [[Darkness]] -> Guard + [[Shadowcloak]] flat Phys mitigation"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0's [[Fidelio]] (~2 ex, <code>Shaded Mask</code>) ties [[Assassin]]'s entire kit into a self-rearming loop: <b>Activating a Mark triggers [[Curtain Call]]</b> (smoke Blind + [[Stealth]] + Shade), and breaking Stealth grants <b>Lucky Deflect</b> + inflicts <b>[[Surprised]]</b> (Lucky Crit Chance for the next Hit!) in Presence.",
+    "[[Marked for Death]] grants [[Assassin's Mark]] (Immobilising activates it for potent [[Critical Weakness]] — remember Marks do <b>not</b> break Stealth!), while [[First Blood]] ([[Bloodstalker]]) was heavily fixed in <code>1.0.1</code> to trigger quickly and fire Death's Dagger even when a Deathtouched foe dies to another source or DoT.",
+    "Stack [[Darkness]] via [[Conceal]] (on [[Shroud]]), [[Grim Bargain]] (on Crit), and a rare <code>Spectral Kris</code> (+5–7 max Darkness); spend it through [[Cloak of Darkness]] (converts consumed Darkness to Guard) and [[Dark Fortune]] (3 Darkness/sec + [[Shadowcloak]]). Weapon option: <code>Ornate Knife</code> (Lucky Ambush damage!) or [[Seske's Spoon]] (~2 ex, Daze on Full Life + 100% Ambush Crit, or [[Legacy of Seske's Spoon]] Rune)."
+  ],
+  "caveats": [
+    "<b>Zero Assassin characters exist in <code>builds.sqlite</code></b> — verify [[Curtain Call]]'s internal cooldown and whether repeated re-stealthing resets boss detection cleanly.",
+    "[[Fidelio]] grants Lucky Crit via [[Surprised]] for a <b>single Hit</b> (removed when the target takes a Hit), so favor big-hit openers ([[Shadow Extraction]], [[Blade of Night]], or cross-weapon Snipe) rather than tiny rapid pokes.",
+    "[[Whispers of the Damned]] does <b>not</b> break Stealth — ideal for pre-linking packs before an Ambushing opener."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

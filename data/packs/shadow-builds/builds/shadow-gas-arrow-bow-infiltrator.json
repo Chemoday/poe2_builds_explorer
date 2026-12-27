@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-gas-arrow-bow-infiltrator",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Gas Arrow + Arcane Archery + Runeseeker's Call Infiltrator",
+  "short": "Pro Proof (sc_trade L98, 20.7k EHP): Cross-weapon Bow+Wand Gas Arrow with The Flame of Hope + Cadigan's Forge.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Pro Proof (sc_trade): Ezomyte_Kimchi (L98, 20,736 EHP, 1,466 Life / 2,828 ES, 145 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Cross-Weapon",
+    "Bow",
+    "Wand",
+    "Chase Unique"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Ezomyte_Kimchi (sc_trade Infiltrator L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EB%91%90%EB%B6%80%EC%99%80%EC%BD%A9%EC%A6%99-7220/Ezomyte_Kimchi",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Gas Arrow",
+    "The Flame of Hope",
+    "Runeseeker's Call",
+    "Arcane Archery"
+  ],
+  "keyUniques": [
+    "The Flame of Hope",
+    "Runeseeker's Call",
+    "Pragmatism",
+    "Mageblood",
+    "The Fall of the Axe",
+    "Beira's Anguish",
+    "Nascent Hope",
+    "Lavianga's Spirits"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Gas Arrow",
+    "Arcane Archery",
+    "The Flame of Hope",
+    "Runeseeker's Call",
+    "Pragmatism",
+    "Mageblood",
+    "The Fall of the Axe",
+    "Beira's Anguish",
+    "Nascent Hope",
+    "Lavianga's Spirits",
+    "Target: Cadigan's Forge",
+    "Stolen Sight",
+    "The Grand Heist",
+    "Expert Planning",
+    "Remnants of Kalguur",
+    "Cadigan's Masterwork",
+    "Herald of Ice",
+    "Herald of Thunder",
+    "Ghost Dance",
+    "Frost Wall",
+    "Frost Bomb",
+    "Elemental Weakness",
+    "Dialla's Desire",
+    "Vorana's Siege",
+    "Atziri's Communion",
+    "Kalisa's Crescendo",
+    "Khatal's Rejuvenation",
+    "Elemental Armament II"
+  ],
+  "flow": [
+    [
+      "[[Arcane Archery]] (d=11 from Shadow!)",
+      "Equips [[The Flame of Hope]] (Bow) + [[Runeseeker's Call]] (Wand)"
+    ],
+    [
+      "[[Gas Arrow]] 6-Link",
+      "[[Dialla's Desire]] (~47.36 div) + [[Vorana's Siege]] (~20.18 div) + [[Elemental Armament II]]"
+    ],
+    [
+      "[[Target: Cadigan's Forge]] + [[Expert Planning]]",
+      "[[Remnants of Kalguur]] + [[Khatal's Rejuvenation]] + +1 Cooldown / 30% CDR"
+    ],
+    [
+      "Elemental Overlap",
+      "[[Herald of Ice]] + [[Herald of Thunder]] + [[Frost Wall]] + [[Elemental Weakness]]"
+    ]
+  ],
+  "mechanics": [
+    "Verified <code>sc_trade</code> reference (<b>Ezomyte_Kimchi</b>, L98, <b>20,736 EHP</b>, 1,466 Life / 2,828 ES, 145 Spirit): demonstrates how close [[Arcane Archery]] is to Shadow start (<b><code>d=11</code></b> — Shadow's closest Keystone!), enabling a Bow + Wand hybrid.",
+    "Combines [[The Flame of Hope]] (~105.2 ex) and [[Runeseeker's Call]] (~64.47 div, Runes only!) with [[Pragmatism]] (~5.10 div) and elemental [[Gas Arrow]] scaling (<code>1.0.0</code> buffed Gas Arrow explosion to 307–876% Attack Damage!), NOT a pure Poison build.",
+    "Uses [[Target: Cadigan's Forge]] (note <code>1.0.1</code> base-reservation nerf!) with [[Remnants of Kalguur]] ([[Khatal's Rejuvenation]]), [[Expert Planning]] (+1 Cooldown Use / 30% CDR), and [[Stolen Sight]].",
+    "Cross-class note: bow-poison and [[The Flame of Hope]] concepts overlap with <code>ranger-bow-spear</code>, but [[Infiltrator]] uniquely adds [[Expert Planning]] + Runic Ward + [[Stolen Sight]] utility."
+  ],
+  "caveats": [
+    "Extreme chase budget: [[Mageblood]] (~346.51 div), [[Atziri's Communion]] (~111.01 div), [[Runeseeker's Call]] (~64.47 div), [[Dialla's Desire]] (~47.36 div), [[Vorana's Siege]] (~20.18 div), [[The Fall of the Axe]] (~5.88 div), plus [[Pragmatism]] (~5.10 div).",
+    "[[Arcane Archery]] halves bonuses gained from the equipped Wand; [[Runeseeker's Call]] only accepts Runes (not Soul Cores)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 5,
+    "boss": 4,
+    "budget": 1,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

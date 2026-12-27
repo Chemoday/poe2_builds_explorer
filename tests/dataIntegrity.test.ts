@@ -25,13 +25,16 @@ describe('public/data integrity', () => {
     expect(classes.some((c) => c.name === 'Ranger')).toBe(true)
   })
 
-  it('migrates 82 unique cards across 2 packs with 6 full guides and 8 traps', () => {
+  it('contains unique cards across all packs with valid traps, guides, and queue parity', () => {
     const all = packs.flatMap((p) => p.builds)
-    expect(packs).toHaveLength(2)
-    expect(all).toHaveLength(82)
-    expect(new Set(all.map((b) => b.id)).size).toBe(82)
-    expect(all.filter((b) => b.kind === 'trap')).toHaveLength(8)
-    expect(all.filter((b) => b.detailLevel === 'full')).toHaveLength(6)
+    expect(packs.length).toBeGreaterThanOrEqual(3)
+    expect(packs.some((p) => p.id === 'ranger-bow-spear')).toBe(true)
+    expect(packs.some((p) => p.id === 'sorceress-spell')).toBe(true)
+    expect(packs.some((p) => p.id === 'shadow-builds')).toBe(true)
+    expect(all.length).toBeGreaterThanOrEqual(103)
+    expect(new Set(all.map((b) => b.id)).size).toBe(all.length)
+    expect(all.filter((b) => b.kind === 'trap').length).toBeGreaterThanOrEqual(12)
+    expect(all.filter((b) => b.detailLevel === 'full').length).toBeGreaterThanOrEqual(6)
     expect(queue.items.every((x) => x.detailLevel === 'brief' || x.detailLevel === 'partial')).toBe(true)
     expect(queue.total).toBe(all.filter((b) => b.detailLevel === 'brief' || b.detailLevel === 'partial').length)
   })

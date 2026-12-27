@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-izaros-prototype-rearm-hazards",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Izaro's Prototype + Heavy Trap + Skitterbots Hazard Loop",
+  "short": "1.0.1 isolated Totem pulse sequence + 100% Rearm Heavy Trap + walking Skitterbots + Dart Traps triggers.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "trigger",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Test Izaro's Prototype pulse cadence vs 4s Heavy Trap Rearm timer in-game.",
+  "tags": [
+    "Off-Meta",
+    "1.0.1 Buffed",
+    "Traps",
+    "Totem",
+    "Skitterbots",
+    "Rearm"
+  ],
+  "primaryIcons": [
+    "Izaro's Prototype",
+    "Skitterbots",
+    "Electrocution Trap"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Izaro's Prototype",
+    "Target: The Lord's Labyrinth",
+    "Dart Traps",
+    "Expert Planning",
+    "Skitterbots",
+    "Rearm II",
+    "Specialty Sapper",
+    "Clever Construction",
+    "Electrocution Trap",
+    "Shrapnel Trap",
+    "Null Trap",
+    "Scrap Collector",
+    "Esh's Radiance",
+    "Eonyr's Thunder",
+    "Uhtred's Constellation",
+    "Atziri's Impatience",
+    "Jiquani's Soul Core of Snares"
+  ],
+  "flow": [
+    [
+      "<code>Heavy Trap</code> / <code>Lead Trap</code> base",
+      "100% Surpassing Chance to Rearm (4s Rearm time)"
+    ],
+    [
+      "[[Izaro's Prototype]] (1.0.1 isolated)",
+      "Holds Hazards in stasis; pulses to trigger & Rearm in sequence!"
+    ],
+    [
+      "[[Skitterbots]] + [[Electrocution Trap]]",
+      "Mechanical legs chase targets; electrifies Impales + [[Esh's Radiance]]"
+    ],
+    [
+      "[[Target: The Lord's Labyrinth]]",
+      "Every pulsed Hazard fires [[Dart Traps]] automatically"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.1</code>, [[Izaro's Prototype]] no longer shares a detonation sequence with traps triggered by other means — AND it is the explicit exception to the patch change forcing rearmed traps to explode instantaneously instead of sequencing.",
+    "Pairing it with a <code>Heavy Trap</code> (L77) or <code>Lead Trap</code> (L48) base grants <b>100% Surpassing Chance to Rearm</b> (4s Rearm timer), boosted further by [[Rearm II]] (35% Surpassing Rearm) and [[Specialty Sapper]] (+10% Surpassing Rearm plus extra Electrocute/Freeze consumption on Hazards!).",
+    "[[Skitterbots]] (T5 support, confirmed compatible on [[Shrapnel Trap]], [[Cluster Trap]], [[Null Trap]], and [[Freezing Trap]]) puts mechanical legs on Traps so they chase mobile bosses, while [[Electrocution Trap]] electrifies Impales and accepts [[Esh's Radiance]] (~11.74 div) / [[Eonyr's Thunder]].",
+    "Socket [[Jiquani's Soul Core of Snares]] (no cached price feed) in the weapon for <code>+1 to Level of all Hazard Skill Gems</code>, and run [[Scrap Collector]] for Ordnance cooldown bypasses."
+  ],
+  "caveats": [
+    "[[Izaro's Prototype]] holds Hazards in stasis until its pulse fires, which can feel delayed on fast-clearing packs — swap to normal [[Shrapnel Trap]] / [[Cluster Trap]] throws for trash and drop the Totem on bosses/Rituals.",
+    "Verify whether [[Skitterbots]] pathing stays useful while held in stasis by [[Izaro's Prototype]], and confirm exact pulse interval vs the 4s <code>Heavy Trap</code> Rearm timer."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

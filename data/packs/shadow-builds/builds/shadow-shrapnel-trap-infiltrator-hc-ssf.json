@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-shrapnel-trap-infiltrator-hc-ssf",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shrapnel Trap + Embrace the Night CI Infiltrator (hc_ssf)",
+  "short": "Pro Proof (hc_ssf L99, 10.1k ES): CI + Embrace the Night + Shrapnel Trap + Dart Traps + Maligaro's Workshop.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof (hc_ssf): wudijo_shadowww (L99, 32,225 EHP, 10,095 ES). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "tags": [
+    "Pro Proof",
+    "hc_ssf",
+    "CI",
+    "Traps",
+    "Nightguard",
+    "1.0.0 New"
+  ],
+  "referenceLinks": [
+    {
+      "label": "wudijo_shadowww (hc_ssf Infiltrator L99)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/wudijo-5623/wudijo_shadowww",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Shrapnel Trap",
+    "Embrace the Night",
+    "Chaos Inoculation",
+    "Ryslatha's Coil"
+  ],
+  "keyUniques": [
+    "Ryslatha's Coil",
+    "Nascent Hope"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Shrapnel Trap",
+    "Dart Traps",
+    "Cluster Trap",
+    "Fire Trap",
+    "Null Trap",
+    "Weaver's Trap",
+    "Contingency Plan",
+    "Shroud",
+    "Eclipse",
+    "Despair",
+    "Cadigan's Masterwork",
+    "Chaos Inoculation",
+    "Embrace the Night",
+    "Nightguard",
+    "Target: Maligaro's Workshop",
+    "Target: The Lord's Labyrinth",
+    "The Grand Heist",
+    "Expert Planning",
+    "Ryslatha's Coil",
+    "Nascent Hope",
+    "Spray and Pray",
+    "Rearm II",
+    "Brutality II",
+    "Magnified Area II",
+    "Heft",
+    "Multitrap",
+    "Corrosion",
+    "Excision",
+    "Chain III",
+    "Conceal",
+    "Deatheater",
+    "Resilient Shades II",
+    "Blinding Potency",
+    "Glorious Carnage",
+    "Cursed Ground",
+    "Prospero's Pact",
+    "Catalytic Trigger",
+    "Engineering Enigma",
+    "Specialty Sapper",
+    "Clever Construction",
+    "Lasting Anguish",
+    "Shuriken",
+    "Spectral Impale",
+    "Neurotoxin"
+  ],
+  "flow": [
+    [
+      "[[Chaos Inoculation]] + [[Embrace the Night]]",
+      "d=16 & d=14: 0 Spirit, 10.1k ES + ~1,090 [[Nightguard]] buffer"
+    ],
+    [
+      "[[Shrapnel Trap]] + [[Cluster Trap]]",
+      "[[Rearm II]] + [[Multitrap]] + [[Ryslatha's Coil]] (~30.6 ex) Phys top-end"
+    ],
+    [
+      "[[Target: Maligaro's Workshop]]",
+      "[[Spectral Impale]] + [[Neurotoxin]] Chaos burst & 5s Immobilise"
+    ],
+    [
+      "[[Target: The Lord's Labyrinth]]",
+      "Every Hazard triggers [[Dart Traps]] ([[Corrosion]] + [[Excision]] + [[Chain III]])"
+    ]
+  ],
+  "mechanics": [
+    "Verified <code>hc_ssf</code> reference (<b>wudijo_shadowww</b>, L99, <b>32,225 EHP</b>, <b>10,095 ES</b>, 0 Spirit): sacrifices all Spirit to [[Embrace the Night]] (<code>d=14</code>) alongside [[Chaos Inoculation]] (<code>d=16</code>, immune to Chaos and Bleeding) for a ~1,090 [[Nightguard]] hit-buffer plus [[Nascent Hope]] (~40 ex) to kick-start ES Recharge on Freeze.",
+    "Main 6-link: [[Shrapnel Trap]] + [[Rearm II]] (<code>1.0.0</code>: 35% Surpassing Rearm) + [[Brutality II]] + [[Magnified Area II]] + [[Heft]] + [[Multitrap]], backed by [[Ryslatha's Coil]] (~30.6 ex) and anoint [[Spray and Pray]] (<code>Fear / Greed / Suffering</code>).",
+    "Multi-trap engine uses [[Cluster Trap]], [[Fire Trap]], [[Null Trap]] (with [[Blinding Potency]]), [[Weaver's Trap]], [[Contingency Plan]], and [[Shroud]] ([[Conceal]] + [[Deatheater]] + [[Resilient Shades II]]) to feed [[Eclipse]] ([[Glorious Carnage]]).",
+    "[[Target: The Lord's Labyrinth]] automatically fires [[Dart Traps]] whenever any Hazard detonates, applying [[Corrosion]] (30% Armour Break post-1.0.0), [[Excision]] (extra Impale extraction), and [[Chain III]], while [[Target: Maligaro's Workshop]] converts Impales to [[Spectral Impale]] and applies [[Neurotoxin]]."
+  ],
+  "caveats": [
+    "<b>hc_ssf reference</b> — SSF-friendly with only 2 cheap uniques (~70.6 ex combined in Conquerors cache at 1 div = 357.2 ex), so Softcore Trade upgrades (e.g. high-tier rare Trap weapon with +1 Limit / +1 Cooldown) will push damage far past the SSF PoB.",
+    "[[Embrace the Night]] locks Spirit to <code>0</code> — you cannot run [[Scrap Collector]], [[Ghost Dance]], or [[Blasphemy]].",
+    "[[Shroud]] carried a <code>1.0.0</code> hotfix note saying it temporarily could not kill with Hits or inflict damaging ailments; verify live behavior in-game."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 5,
+    "clear": 4,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

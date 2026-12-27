@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-poison-impale-festering-eruption",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Impale-Poison Eruption: Festering Wounds + Necrosectomy",
+  "short": "1.0.0b rule: Extracting Impale off a Poisoned foe erupts for 20% stored damage + 20× Festering Wounds (+40% more Poison!).",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "chaos",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Verify whether Spectral Impale (Maligaro's Workshop) also triggers Festering Wounds eruption.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0b Buffed",
+    "Poison",
+    "Impale",
+    "Double-Dip",
+    "Dagger"
+  ],
+  "primaryIcons": [
+    "Festering Wounds",
+    "Necrosectomy",
+    "Whirling Blades",
+    "Plague Bearer"
+  ],
+  "keyUniques": [
+    "Belmund's Bane",
+    "Idol of Thruldana",
+    "Snakebite",
+    "Plaguefinger"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Festering Wounds",
+    "Necrosectomy",
+    "Infused Edge",
+    "Instilled Venom",
+    "Vivisection",
+    "Shuriken",
+    "Whirling Blades",
+    "Blade Vortex",
+    "Pestilent Volley",
+    "Plague Bearer",
+    "Ravenous Swarm",
+    "Excision",
+    "Corrosion",
+    "Arakaali's Lust",
+    "Escalating Poison",
+    "Deadly Poison II",
+    "Target: Maligaro's Workshop",
+    "Idol of Thruldana",
+    "Soul Core of Tacati",
+    "Uromoti's Soul Core of Attenuation",
+    "Belmund's Bane",
+    "Snakebite",
+    "Plaguefinger",
+    "Lethal Venom"
+  ],
+  "flow": [
+    [
+      "Poison + [[Impale]] Stacking",
+      "[[Pestilent Volley]] / [[Ravenous Swarm]] + [[Whirling Blades]] / [[Belmund's Bane]]"
+    ],
+    [
+      "Extract Impale on Poisoned Foe",
+      "1.0.0b eruption: 20% stored Phys in 1.5m + [[Festering Wounds]] (8s!)"
+    ],
+    [
+      "20 Stacks = +40% more Poison",
+      "Feeds [[Necrosectomy]] (d=15: +45% Impale Mag) & [[Festering Wounds]] (d=16)"
+    ],
+    [
+      "[[Corrosion]] + [[Arakaali's Lust]]",
+      "30% Armour Break + up to 40% more Hit dmg (~7.5 ex)"
+    ]
+  ],
+  "mechanics": [
+    "PoE2 <code>1.0.0</code>–<code>1.0.0b</code> cross-ailment rule: <b>Extracting [[Impale]] from a Poisoned target</b> erupts in 1.5m for unscalable secondary Physical damage equal to 20% of the Impale's stored damage and applies <b>[[Festering Wounds]]</b> — <b>2% more Poison Effect per stack</b>, up to 20 stacks (<b>+40% more Poison!</b>), buffed from 4s to <b>8s</b> in <code>1.0.0b</code>.",
+    "Shadow's tree clusters directly bridge both mechanics: [[Festering Wounds]] notable (<code>d=16</code>: +1% Poison Mag per Impale), [[Necrosectomy]] (<code>d=15</code>: +15% Impale Mag per Necrotic Poison, cap +45%), [[Infused Edge]] (<code>d=16</code>), and [[Instilled Venom]] (<code>d=17</code>: Wither chance per Necrotic Poison).",
+    "Weapon sockets scale hard with [[Idol of Thruldana]] (+1 max Poison, 10% slower Poison) or [[Soul Core of Tacati]] (~72.9 ex, +25% Poison Mag); boots use [[Uromoti's Soul Core of Attenuation]] (~7.7 ex, +20% Poison/Curse Duration). [[Arakaali's Lust]] (~7.5 ex) was bug-fixed in <code>1.0.0</code> to properly cap at 40% more Hit damage."
+  ],
+  "caveats": [
+    "<b>Do NOT pick [[Lethal Venom]] (Assassin)</b> if stacking multiple regular Poisons via [[Snakebite]] (~1 ex) / [[Idol of Thruldana]] / [[Escalating Poison]] — it forbids inflicting non-Necrotic Poison on targets already affected by one!",
+    "Test in-game whether [[Target: Maligaro's Workshop]] (which converts Impales to Chaos Spectral Impales) still triggers the 20% Physical [[Festering Wounds]] eruption.",
+    "[[Corrosion]] was nerfed in <code>1.0.0</code> from 80% → 30% Armour Break, and Poison Chance was removed from Corruption implicits and Jewels."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 5,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

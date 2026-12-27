@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-whirling-blades-cadigan-infiltrator",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Whirling Blades + Belmund's Bane + Cadigan's Forge",
+  "short": "Pro Proof (sc_trade L98, 28.7k EHP): Winged Dagger 5× Impale + Whirling Blades + Withering Disintegration + Verisium.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof (sc_trade): КиётакаАянокоджиДербент (L98, 28,721 EHP, 1,485 Life / 2,356 ES, 142 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Dagger",
+    "Impale",
+    "Chase Unique",
+    "1.0.0 New"
+  ],
+  "referenceLinks": [
+    {
+      "label": "КиётакаАянокоджиДербент (sc_trade Infiltrator L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/YunoGasai_1337-0600/%D0%9A%D0%B8%D1%91%D1%82%D0%B0%D0%BA%D0%B0%D0%90%D1%8F%D0%BD%D0%BE%D0%BA%D0%BE%D0%B4%D0%B6%D0%B8%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Whirling Blades",
+    "Belmund's Bane",
+    "Blade of Night",
+    "Target: Cadigan's Forge"
+  ],
+  "keyUniques": [
+    "Belmund's Bane",
+    "Mageblood",
+    "The Fall of the Axe",
+    "Pale Sovereign's Demand"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Whirling Blades",
+    "Belmund's Bane",
+    "Blade of Night",
+    "Verisium Manifestations",
+    "Rain of Blades",
+    "Shroud",
+    "Blasphemy",
+    "Ghost Dance",
+    "Ravenous Swarm",
+    "Eclipse",
+    "Remnants of Kalguur",
+    "Cadigan's Masterwork",
+    "Target: Cadigan's Forge",
+    "Stolen Sight",
+    "Target: Maligaro's Workshop",
+    "The Grand Heist",
+    "Withering Disintegration",
+    "Spectral Impale",
+    "Neurotoxin",
+    "Mageblood",
+    "The Fall of the Axe",
+    "Pale Sovereign's Demand",
+    "Dangerous Blossom",
+    "Brutality II",
+    "Heft",
+    "Retreat III",
+    "Dominus' Grasp",
+    "Chain III",
+    "Excision",
+    "Chaos Attunement",
+    "Conceal",
+    "Deatheater"
+  ],
+  "flow": [
+    [
+      "[[Belmund's Bane]] (~20.96 div)",
+      "<code>Winged Dagger</code> (+1 Chain) + Hits [[Impale]] 5 times + anti-regen"
+    ],
+    [
+      "[[Blade of Night]] (Melee Hit)",
+      "Enables [[Retreat III]] Projectile bonus on [[Whirling Blades]]"
+    ],
+    [
+      "[[Whirling Blades]] + [[Dominus' Grasp]]",
+      "Spiral knives + [[Chain III]] + [[Brutality II]] + [[Heft]]"
+    ],
+    [
+      "[[Target: Maligaro's Workshop]] + [[Withering Disintegration]]",
+      "[[Spectral Impale]] Chaos pops + [[Neurotoxin]] + [[Wither]] Hit scaling"
+    ]
+  ],
+  "mechanics": [
+    "Verified <code>sc_trade</code> reference (<b>КиётакаАянокоджиДербент</b>, L98, <b>28,721 EHP</b>, 1,485 Life / 2,356 ES, 142 Spirit): the sole live Dagger build in <code>builds.sqlite</code>.",
+    "[[Belmund's Bane]] (~20.96 div, <code>Winged Dagger</code> implicit <code>+1 Chain</code>): 260% inc Physical, +6.51% Crit, and <b>Hits Impale 5 times</b> — paired with [[Target: Maligaro's Workshop]] for instant [[Spectral Impale]] Chaos explosions and [[Neurotoxin]].",
+    "Clever [[Retreat III]] loop: melee hits with [[Blade of Night]] empower the projectile spiral of [[Whirling Blades]] (linked with [[Brutality II]], [[Heft]], [[Retreat III]], [[Dominus' Grasp]] ~62.3 ex, and [[Chain III]]).",
+    "Runs [[Target: Cadigan's Forge]] ([[Remnants of Kalguur]] + [[Verisium Manifestations]] + [[Cadigan's Masterwork]]) alongside [[Ghost Dance]] and anoint [[Dangerous Blossom]] (<code>+10% Extra Physical</code>)."
+  ],
+  "caveats": [
+    "High chase budget on the reference character ([[Mageblood]] ~346.51 div, [[Belmund's Bane]] ~20.96 div, [[Pale Sovereign's Demand]] floor ~10.28 div, [[The Fall of the Axe]] ~5.88 div); can start on a rare <code>Winged Dagger</code> or <code>Cinquedea</code> before buying [[Belmund's Bane]].",
+    "<code>1.0.1</code> nerf: [[Target: Cadigan's Forge]] now waives only the <b>base</b> Reservation of the chosen skill (not support gem reservation)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 5,
+    "boss": 4,
+    "budget": 1,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

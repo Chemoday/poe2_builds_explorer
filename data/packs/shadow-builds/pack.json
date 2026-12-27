@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-builds",
+  "title": "Shadow Assassin & Infiltrator Atlas",
+  "description": "21 Shadow cards (5 Pro Proof from builds.sqlite n=5, 12 off-meta synergies, and 4 verified trap cards) for PoE2 1.0.0–1.0.1.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-27"
+}

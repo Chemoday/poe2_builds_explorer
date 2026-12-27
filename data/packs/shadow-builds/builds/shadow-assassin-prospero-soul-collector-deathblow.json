@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-assassin-prospero-soul-collector-deathblow",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Assassin Prospero's Blade + Reaper's Touch + Deathblow Map Blaster",
+  "short": "1.0.1 buffed Prospero's Coins + 15s Reaper's Touch + Deathblow (infinite Cull on Normal/Magic) + reworked Killstreak!",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin"
+  ],
+  "category": "tech",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin in builds.sqlite); live poe.ninja ladder not checked. Verify current Prospero's Coin market rolls on Trade2 (no poe2scout feed).",
+  "tags": [
+    "Off-Meta",
+    "Assassin",
+    "1.0.1 Reworked",
+    "Mapping",
+    "Cull",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Prospero's Blade",
+    "Reaper's Touch",
+    "Soul Collector",
+    "Deathblow"
+  ],
+  "keyUniques": [
+    "Deathblow",
+    "The Black Insignia"
+  ],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Prospero's Blade",
+    "Reaper's Touch",
+    "Soul Collector",
+    "Killstreak",
+    "Deathblow",
+    "Legacy of Deathblow",
+    "Culling Strike",
+    "Culling Strike II",
+    "First Blood",
+    "Bloodstalker",
+    "Marked for Death",
+    "The Black Insignia",
+    "Haunted",
+    "Whirling Blades",
+    "Amanamu's Tithe",
+    "Ryslatha's Coil"
+  ],
+  "flow": [
+    [
+      "[[Prospero's Blade]] (2× Prospero's Coins)",
+      "1.0.1 buffed Hulking Form, Jade Heritage (5% PDR), Warcaller's Bellow!"
+    ],
+    [
+      "[[Reaper's Touch]] + [[Deathblow]] (~3 ex)",
+      "1.0.1: 15s refreshed stacks -> infinite Cull threshold on Normal/Magic!"
+    ],
+    [
+      "[[Soul Collector]] -> [[Killstreak]] (1.0.1)",
+      "Saved per-instance: 150 (+30% Dmg), 200 (Haunted), 350 (Intimidate), 450 (+10% MS)"
+    ],
+    [
+      "[[The Black Insignia]] (~1 ex) + [[Amanamu's Tithe]]",
+      "Tailwind on Crit + Abyssal Monster Modifier on Cull!"
+    ]
+  ],
+  "mechanics": [
+    "[[Prospero's Blade]] lets [[Assassin]] equip up to <b>2 Prospero's Coins</b> dropped by Unique bosses — and <code>1.0.1</code> buffed several Coin mods (new rolls only): <code>Hulking Form</code> (7% max Life, 10% Extra Phys, 10% Attack AoE/Dmg), <code>Jade Heritage</code> (5% PDR), <code>Manifest Weapon</code> (40–50% Dmg), <code>Warcaller's Bellow</code> (10–12% Corpse Life Phys), plus fixed <code>Pyromantic Pact</code>.",
+    "<code>1.0.1</code> extended <b>all</b> sources of [[Reaper's Touch]] from 10s → <b>15s refreshed on gain</b>! Pairing the notable (+15% more vs Rare/Unique) with [[Deathblow]] (~3 ex, or [[Legacy of Deathblow]] Glove Rune for free [[Culling Strike]]) gives one-tap executions on Normal/Magic packs, feeding [[Soul Collector]]'s [[Killstreak]] ladder (now <b>saved per-instance</b> in <code>1.0.1</code>!).",
+    "Slotting [[Amanamu's Tithe]] on your main clear skill steals an Abyssal Monster Modifier on Cull, while [[The Black Insignia]] (~1 ex) supplies Tailwind on Crit for zoom-mapping."
+  ],
+  "caveats": [
+    "<b>Zero Assassin characters exist in <code>builds.sqlite</code></b>, and <b><code>Prospero's Coin</code> has no cached <code>poe2scout</code> price feed</b> (check Trade2 for new post-<code>1.0.1</code> rolls — changes are NOT retroactive!).",
+    "<b><code>1.0.1</code> nerf:</b> [[Soul Collector]] lost its unintended hidden Damage & Movement Speed bonuses from Killstreak progress (only partially replaced by the 150/450 milestones).",
+    "[[Deathblow]]'s infinite Cull only applies to <b>Normal and Magic</b> monsters (not Rare/Unique until Killstreak 1000!)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 5,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-gloomform-dodge-shade-bomb",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Gloomform (1.0.1) + Shadow Illusion Shade-Bomb + Stolen Sight",
+  "short": "1 ex reworked Waxed Jacket: Blind aura + 2× Sprint Evasion + no-cooldown Shadow Illusion dodge/sprint Shade bombs!",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "tech",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Confirm Shadow Illusion explosion scaling and 1.0.1 no-CD sprint trigger in-game.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "1.0.1 Tooltip Bug",
+    "Blind",
+    "Stolen Sight",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Gloomform",
+    "Shadow Illusion",
+    "Stolen Sight",
+    "Solerai's Radiance"
+  ],
+  "keyUniques": [
+    "Gloomform",
+    "Solerai's Radiance",
+    "Decree of Acuity"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Gloomform",
+    "Shadow Illusion",
+    "Void Illusion",
+    "Stolen Sight",
+    "Blind",
+    "Blinding Potency",
+    "Volatile Shades",
+    "Resilient Shades II",
+    "Shroud",
+    "Deatheater",
+    "Solerai's Radiance",
+    "Decree of Acuity",
+    "Sand and Death",
+    "Distracted Target",
+    "Stealth",
+    "Darkness"
+  ],
+  "flow": [
+    [
+      "[[Gloomform]] (~1 ex, 1.0.0 rework)",
+      "Permanent [[Blind]] in Presence + 2× Evasion while Sprinting!"
+    ],
+    [
+      "[[Stolen Sight]] (Infiltrator)",
+      "+20% more Accuracy/Evasion, +30% Crit, -30% enemy Crit Chance!"
+    ],
+    [
+      "[[Shadow Illusion]] (1.0.1: NO sprint CD!)",
+      "1-Life exploding Shade on Dodge Roll OR Hit while Sprinting!"
+    ],
+    [
+      "[[Solerai's Radiance]] (~30 ex) / [[Distracted Target]]",
+      "Blinded foes cannot inflict Damaging Ailments! (d=13: +20% Hit vs Blind)"
+    ]
+  ],
+  "mechanics": [
+    "Reworked in <code>1.0.0</code>, [[Gloomform]] (~1 ex, <code>Waxed Jacket</code>) grants 100–150% Evasion & ES, <b>Blinds all enemies in your Presence</b>, doubles Evasion while Sprinting, and grants [[Shadow Illusion]] (creates a 1-Life Shade on dodge roll that explodes if killed, and triggers the same explosion when Hit while Sprinting).",
+    "<code>1.0.1</code> patch feed confirms a <b>misleading tooltip bug</b>: [[Shadow Illusion]] displays a 1s cooldown for sprint-hit triggers, but the actual mechanic still has <b>no cooldown</b>! (And remember you can pair [[Volatile Shades]] on Shade skills for extra death blasts.)",
+    "Permanent Presence [[Blind]] permanently activates [[Infiltrator]]'s [[Stolen Sight]] (+20% more Accuracy & Evasion, +30% Crit, -30% enemy Crit) — and [[Solerai's Radiance]] (~30 ex) makes Blinded enemies <b>completely unable to inflict Damaging Ailments</b> (Ignite/Bleed/Poison lockdown!). Optional twist: [[Decree of Acuity]] (~7 ex) reverses Blind on yourself while converting Evasion to Armour."
+  ],
+  "caveats": [
+    "<b>DB drift alert:</b> <code>poe2.sqlite</code> still displays the removed <code>Smoke Cloud while stationary</code> line on [[Gloomform]].",
+    "<b>Anti-synergy with [[Stealth]]:</b> you have <b>no Presence while in Stealth</b>, so [[Gloomform]]'s Blind aura and [[Stolen Sight]] temporarily switch off until Stealth breaks.",
+    "Taking hits while Sprinting is dangerous in PoE2 (high stun/damage risk) — treat sprint-explosions as an aggressive Softcore gimmick rather than HC tank tech."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 2,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

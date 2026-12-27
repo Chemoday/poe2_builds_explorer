@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-sorrowshroud-infinite-shades-nightmare",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Helmetless Sorrowshroud Infinite Shades + Perfect Crime / Nightmare",
+  "short": "2 ex body armour: unequipped Helmet makes Shades invulnerable & infinite! Pair with Nightwalker (+2 Limit) & Perfect Crime.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Assassin"
+  ],
+  "category": "tech",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Critical test: do invulnerable Shades absorb Perfect Crime's 20% Hit redirect indefinitely?",
+  "tags": [
+    "Off-Meta",
+    "Shades",
+    "1.0.0 New",
+    "Budget",
+    "Theory Test"
+  ],
+  "primaryIcons": [
+    "Sorrowshroud",
+    "Nightwalker",
+    "Perfect Crime",
+    "Nightmare"
+  ],
+  "keyUniques": [
+    "Sorrowshroud",
+    "Nightwalker"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Assassin",
+    "Sorrowshroud",
+    "Nightwalker",
+    "Shadowstep",
+    "Perfect Crime",
+    "Scapegoat",
+    "Nightmare",
+    "Eclipse",
+    "Shadow Assault",
+    "Shadow Extraction",
+    "Duplicity",
+    "Shroud",
+    "Shade",
+    "Deceptive Coin",
+    "Dissimulation",
+    "Substitution",
+    "Veil Beyond Death",
+    "Whispers from the Dark",
+    "Haunted",
+    "Dark Torture",
+    "Inner Rage",
+    "Delayed Gratification",
+    "Glorious Carnage",
+    "Resilient Shades II",
+    "Volatile Shades",
+    "Ambushing",
+    "Blade of Night"
+  ],
+  "flow": [
+    [
+      "[[Sorrowshroud]] (~2 ex) + Empty Helmet",
+      "Infinite [[Shade]] duration + Shades cannot be damaged by enemies!"
+    ],
+    [
+      "[[Nightwalker]] (~1 ex) + [[Deceptive Coin]] + [[Dissimulation]]",
+      "Base 3 + 2 + 1 + 1 = <b>7 persistent Shades</b> (+ [[Shadowstep]])"
+    ],
+    [
+      "[[Perfect Crime]] (Infiltrator) + [[Shadow Assault]]",
+      "20% Hit damage redirected to nearest Shade + all 7 Shades Echo Ambush!"
+    ],
+    [
+      "[[Whispers from the Dark]] + [[Nightmare]]",
+      "Permanent [[Haunted]] aura (+10% DoT taken, -20% detect) + 7-Shade [[Nightmare]]"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0's [[Sorrowshroud]] (~2 ex, <code>Ascetic Garb</code>) gives 180–240% Evasion/ES, +30–50% [[Ambushing]] Crit, <b>infinite [[Shade]] duration</b>, and <b>Shades cannot be damaged by enemies while you have no Equipped Helmet</b>.",
+    "Stacking Shade Limit via [[Nightwalker]] (~1 ex, +2 Limit + [[Shadowstep]]), [[Deceptive Coin]] (<code>d=17</code>, +1 Limit + 25% Unlucky enemy damage), and [[Dissimulation]] (<code>d=17</code>, +1 Limit) pushes you to <b>7 permanent spectral clones</b> — each permanently applying [[Haunted]] in 2m via [[Whispers from the Dark]] (<code>d=15</code>), turning Spectral via [[Veil Beyond Death]] (<code>d=19</code>), and Echoing Ambushing Melee hits like [[Shadow Assault]] ([[Dark Torture]] + [[Inner Rage]]).",
+    "<b>High-priority hypothesis to test in-game:</b> [[Perfect Crime]] reads <code>20% of Damage from Hits is taken from your nearest Shade's Life before you</code> — confirm whether enemy-invulnerable [[Sorrowshroud]] Shades also ignore redirected damage (yielding a permanent 20% Hit mitigation!) or still take it (triggering [[Substitution]] <code>d=15</code> Recoup + [[Volatile Shades]] explosions!)."
+  ],
+  "caveats": [
+    "<b>Huge opportunity cost:</b> wearing <b>no Helmet</b> forfeits [[Fidelio]], [[Atsak's Sight]], flat ES/Evasion (also hurting [[Subterfuge Mask]]!), resists, and Helmet sockets/Soul Cores.",
+    "[[Nightmare]] transforms Shades into autonomous demons that <b>do NOT copy your Skills or scale with your Ambushing weapon/crit</b> — treat [[Nightmare]] as a separate payoff rather than double-dipping [[Sorrowshroud]]'s Ambushing Crit.",
+    "Shades cannot move on their own (they teleport on [[Shadow Assault]] final strike, and update when you weapon-swap!). Also, infinite unkillable Shades will NOT trigger [[Volatile Shades]] on enemy death."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

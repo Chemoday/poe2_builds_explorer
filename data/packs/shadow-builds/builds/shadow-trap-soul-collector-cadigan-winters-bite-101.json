@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-trap-soul-collector-cadigan-winters-bite-101",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: 1.0.1 Nerfs — Cadigan's Forge, Soul Collector, Winter's Bite & Rakiata",
+  "short": "Four stale DB traps: Cadigan waives base Reservation only, Soul Collector lost hidden MS/Dmg, Winter's Bite freezes once.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin",
+    "Infiltrator"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Verified against patch_feed/notes.sqlite (1.0.0–1.0.1); patch_drift overrides added to data/entity_overrides.json.",
+  "tags": [
+    "Trap",
+    "1.0.1 Nerf",
+    "DB Drift"
+  ],
+  "primaryIcons": [
+    "Target: Cadigan's Forge",
+    "Soul Collector",
+    "Winter's Bite",
+    "Rakiata's Flow"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Infiltrator",
+    "Target: Cadigan's Forge",
+    "Soul Collector",
+    "Killstreak",
+    "Winter's Bite",
+    "Rakiata's Flow",
+    "Conductive Runes",
+    "Calculated Traps",
+    "Multitrap"
+  ],
+  "flow": [
+    [
+      "[[Target: Cadigan's Forge]] (1.0.1)",
+      "Waives <b>base</b> Reservation only — support gem multipliers STILL cost Spirit!"
+    ],
+    [
+      "[[Soul Collector]] / [[Killstreak]] (1.0.1)",
+      "Hidden Dmg/MS bonuses removed; replaced by 150 (+30% Dmg) & 450 (+10% MS)"
+    ],
+    [
+      "[[Winter's Bite]] (1.0.1) & [[Rakiata's Flow]] (1.0.0)",
+      "Guaranteed Freeze ONCE per enemy · Rakiata only supports <b>Empowered</b> Skills!"
+    ]
+  ],
+  "mechanics": [
+    "<b>[[Target: Cadigan's Forge]] (<code>1.0.1</code> nerf):</b> <code>poe2.sqlite</code> still prints <i>\"no Reservation\"</i>, but <code>1.0.1</code> changed it to waive only the <b>base</b> Reservation of the chosen skill — additional Reservation from socketed support gems still applies.",
+    "<b>[[Soul Collector]] / [[Killstreak]] (<code>1.0.1</code> nerf/rework):</b> unintended hidden Damage and Movement Speed scaling was removed; new milestones are <code>150</code> (+30% Damage), <code>200</code> (Haunted 4s), <code>350</code> (Intimidate on kill), and <code>450</code> (+10% Movement Speed), saved per-instance.",
+    "<b>[[Winter's Bite]] (<code>1.0.1</code> nerf):</b> guaranteed Opening Blow Freeze now occurs only <b>once per enemy</b> (not repeatable). <b>[[Rakiata's Flow]] (<code>1.0.0</code> nerf):</b> still appears compatible on Traps in <code>poe2.sqlite</code>, but patch notes restrict it to <b>Empowered</b> Spells or Attacks only!",
+    "Also note [[Conductive Runes]] accepts [[Rearm II]], NOT [[Calculated Traps]] or [[Multitrap]] (it's a Rune Hazard, not a Trap)."
+  ],
+  "caveats": [
+    "Always cross-check <code>data/entity_overrides.json</code> (<code>reason: \"patch_drift\"</code>) when evaluating Shadow ascendancies and 1.0.0–1.0.1 uniques."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

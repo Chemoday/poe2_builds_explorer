@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-cadigan-conductive-runes-hazard",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cadigan's Forge Conductive Runes + Dart Traps Hazard Hybrid",
+  "short": "Cross-branch Infiltrator: Conductive Runes (Runic Ward) triggers Dart Traps & scales ES->Ward with Svalinn/Olroth.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Confirm Conductive Runes triggers Dart Traps reliably in-game.",
+  "tags": [
+    "Off-Meta",
+    "Runic Ward",
+    "Hazard",
+    "Electrocute",
+    "1.0.1 Nerf Caveat"
+  ],
+  "primaryIcons": [
+    "Conductive Runes",
+    "Target: Cadigan's Forge",
+    "Svalinn",
+    "Dart Traps"
+  ],
+  "keyUniques": [
+    "Svalinn",
+    "Olroth's Resolve",
+    "Uhtred's Chalice"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Conductive Runes",
+    "Target: Cadigan's Forge",
+    "Target: The Lord's Labyrinth",
+    "Dart Traps",
+    "Remnants of Kalguur",
+    "Leylines",
+    "Fragments Of The Past",
+    "Runic Ward",
+    "Svalinn",
+    "Olroth's Resolve",
+    "Uhtred's Chalice",
+    "Rearm II",
+    "Specialty Sapper",
+    "Esh's Radiance",
+    "Eonyr's Thunder",
+    "Electrocution Trap",
+    "Embrace the Night",
+    "Chaos Inoculation"
+  ],
+  "flow": [
+    [
+      "High-ES Body + [[Target: Cadigan's Forge]]",
+      "+2 max [[Runic Ward]] per 5 Body ES (+1 per 5 Armour/Evasion)"
+    ],
+    [
+      "[[Conductive Runes]] (Hazardous Runes)",
+      "Weapon-independent Attack + Electrocute! Accepts [[Rearm II]] & [[Esh's Radiance]]"
+    ],
+    [
+      "[[Target: The Lord's Labyrinth]]",
+      "Triggers [[Dart Traps]] whenever ANY Hazard detonates"
+    ],
+    [
+      "[[Svalinn]] (~174.6 ex) + [[Olroth's Resolve]] (~22 ex)",
+      "Lucky Block + Runic Ward regen + Guard overflow defense"
+    ]
+  ],
+  "mechanics": [
+    "[[Target: Cadigan's Forge]] unlocks 4 Runic Ward skills — choosing [[Conductive Runes]] creates a cone of <b>Hazardous Runes</b> with Attack damage independent of your Weapon damage, Electrocution buildup, and 100% increased Runic Ward Cost Efficiency.",
+    "Because [[Conductive Runes]] carries the <b>Hazard</b> tag, our <code>poe2 wiki supports</code> check confirms it accepts [[Rearm II]] and [[Esh's Radiance]] (~11.74 div), and benefits from [[Specialty Sapper]] (+10% Surpassing Rearm + extra Electrocute consumption) — while theoretically feeding [[Target: The Lord's Labyrinth]]'s [[Dart Traps]] trigger!",
+    "Defense layer uses a massive ES Body Armour (+2 max [[Runic Ward]] per 5 ES), [[Svalinn]] (~174.6 ex), and [[Olroth's Resolve]] (~22 ex, regenerates Runic Ward and converts excess recovery into Guard)."
+  ],
+  "caveats": [
+    "<b><code>1.0.1</code> nerf:</b> [[Target: Cadigan's Forge]] now removes only the <b>base</b> Reservation of the chosen skill — socketed support gem Reservation multipliers STILL consume Spirit!",
+    "Verified <b>incompatibilities</b> on [[Conductive Runes]]: it is a Rune Hazard (NOT a Trap), so [[Calculated Traps]] and [[Multitrap]] do <b>not</b> support it — test whether [[Dart Traps]] triggers from Rune Hazards in-game.",
+    "Do NOT blindly take [[Chaos Inoculation]] with [[Uhtred's Chalice]] (~58.2 ex) without testing the <code>Lose 5% Life per second while no Runic Ward</code> line at 1 Life."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 5,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

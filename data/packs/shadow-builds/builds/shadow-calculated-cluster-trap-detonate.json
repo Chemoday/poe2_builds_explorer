@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-calculated-cluster-trap-detonate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Calculated Cluster Trap + Leave No Trace + Devastating Devices",
+  "short": "Stealth Detonate sequences Ambushing Cluster Traps with +20% Detonator damage, Darkness scaling & Rearm II chains.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Verify Stealth Detonate Ambushing + Darkness interaction in-game.",
+  "tags": [
+    "Off-Meta",
+    "Traps",
+    "Stealth",
+    "Ambushing",
+    "Impale",
+    "1.0.0 New"
+  ],
+  "primaryIcons": [
+    "Cluster Trap",
+    "Calculated Traps",
+    "Detonate",
+    "Leave No Trace"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Cluster Trap",
+    "Calculated Traps",
+    "Detonate",
+    "Fire Trap",
+    "Leave No Trace",
+    "Expert Planning",
+    "Target: Maligaro's Workshop",
+    "Target: The Lord's Labyrinth",
+    "Dart Traps",
+    "Shroud",
+    "Multitrap",
+    "Rearm II",
+    "Chain Reaction",
+    "Brutality II",
+    "Dominus' Grasp",
+    "Vorana's Siege",
+    "Uhtred's Constellation",
+    "Devastating Devices",
+    "Prospero's Pact",
+    "Engineering Enigma",
+    "Clever Construction",
+    "Catalytic Trigger",
+    "Darkness",
+    "Stealth",
+    "Ambushing",
+    "Conceal",
+    "Ryslatha's Coil",
+    "Spectral Impale"
+  ],
+  "flow": [
+    [
+      "[[Cluster Trap]] + [[Calculated Traps]]",
+      "Disables proximity trigger; boosts detonation damage & stacks bombs"
+    ],
+    [
+      "[[Shroud]] ([[Conceal]]) -> [[Stealth]]",
+      "Traps regain +1 cooldown use on entry; builds [[Darkness]]"
+    ],
+    [
+      "[[Detonate]] or [[Fire Trap]] ([[Leave No Trace]])",
+      "Stealth [[Detonate]] = [[Ambushing]] + [[Darkness]]! Area Fire = +20% more"
+    ],
+    [
+      "[[Devastating Devices]] + [[Prospero's Pact]]",
+      "d=18: 3rd Trap gets +40% Surpassing Rearm & 66% Lucky Hits!"
+    ]
+  ],
+  "mechanics": [
+    "[[Cluster Trap]] accepts [[Calculated Traps]], [[Multitrap]], [[Rearm II]], [[Chain Reaction]], [[Dominus' Grasp]] (~62.3 ex), [[Vorana's Siege]] (~20.18 div), and [[Uhtred's Constellation]] (~45.7 ex) — disabling premature proximity trips so you can pre-stack an entire boss kill.",
+    "Casting [[Detonate]] from [[Stealth]] turns every sequenced Trap detonation into an [[Ambushing]] hit benefiting from [[Darkness]] (<code>+2% more damage per Darkness expended</code>; base cap 30 = +60% more!), while [[Devastating Devices]] (<code>d=18</code>) and [[Prospero's Pact]] (<code>d=18</code>) ramp the 1st/2nd/3rd Stealth-broken Traps up to <b>+40% Surpassing Rearm</b> and <b>66% Lucky Hits</b>.",
+    "Alternatively, [[Leave No Trace]] turns non-persistent area Fire skills (such as [[Fire Trap]] or other Fire AoEs) into Detonators that grant <b>20% more Damage</b> to detonated skills; rare <code>Mechanised Trap</code> (<code>+1 Cooldown Use</code>) or <code>Masterwork Trap</code> (<code>+1 Trap Limit</code>) bases scale smoothly alongside [[Clever Construction]] and [[Engineering Enigma]] (<code>d=15</code>)."
+  ],
+  "caveats": [
+    "[[Detonate]] only accepts <b>13 support gems</b> (no [[Magnified Area II]], no [[Cooldown Recovery II]], no [[Delayed Gratification]], no [[Conceal]]).",
+    "While in [[Stealth]], skill cooldowns do <b>not</b> recover (only Traps regain 1 use when entering Stealth), and you have <b>no Presence</b>. Also [[Darkness]] fights Rage if you mix Rage items.",
+    "In <code>1.0.1</code>, Rearmed Traps explode immediately instead of sequencing (only [[Izaro's Prototype]] preserves sequence behavior)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 3,
+    "boss": 5,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

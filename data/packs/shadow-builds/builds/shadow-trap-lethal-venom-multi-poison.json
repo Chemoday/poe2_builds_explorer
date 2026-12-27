@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-trap-lethal-venom-multi-poison",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Lethal Venom vs Multi-Poison Stacking & 1.0.0 Poison Removals",
+  "short": "Lethal Venom blocks stacking regular Poisons! Poison I/II/III were removed & Corrosion dropped 80% -> 30%.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Confirmed directly against poe2.sqlite node text and 1.0.0 patch_feed notes.",
+  "tags": [
+    "Trap",
+    "Anti-Synergy",
+    "1.0.0 Nerf",
+    "Poison"
+  ],
+  "primaryIcons": [
+    "Lethal Venom",
+    "Stacking Toxins",
+    "Corrosion"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Lethal Venom",
+    "Necrotic Poison",
+    "Stacking Toxins",
+    "Idol of Thruldana",
+    "Snakebite",
+    "Escalating Poison",
+    "Corrosion",
+    "Viper's Bite",
+    "Cobra Lash",
+    "Herald of Plague"
+  ],
+  "flow": [
+    [
+      "[[Lethal Venom]] (Assassin)",
+      "Cannot inflict non-Necrotic Poison if target already has one!"
+    ],
+    [
+      "[[Stacking Toxins]] / [[Idol of Thruldana]] / [[Snakebite]]",
+      "DEAD value on regular Poisons while Lethal Venom is allocated"
+    ],
+    [
+      "1.0.0 removals & nerfs",
+      "<code>Poison I/II/III</code> removed · Jewel/Corruption Poison Chance gone · [[Corrosion]] 80%->30%"
+    ]
+  ],
+  "mechanics": [
+    "[[Lethal Venom]] explicitly states: <code>Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison</code>. Players expecting classic multi-poison stacking via [[Stacking Toxins]], [[Snakebite]], [[Idol of Thruldana]], or [[Escalating Poison]] brick those slots unless actively converting into [[Necrotic Poison]] (e.g. [[Viper's Bite]] or [[Cobra Lash]]).",
+    "In <code>1.0.0</code>: <code>Poison I, II, and III</code> support gems can no longer be obtained, Poison Chance was removed from Corruption implicits and Jewels, and [[Corrosion]] Armour Break dropped from <b>80% → 30%</b> of Poison damage.",
+    "Also remember [[Necrotic Poison]] <b>cannot be Spread</b> (so [[Herald of Plague]] / Contagion won't proliferate Necrotic stacks!), and gas clouds can only hold 1 Necrotic Poison per target."
+  ],
+  "caveats": [
+    "To use [[Lethal Venom]] properly, treat regular Poison purely as fuel for [[Necrotic Poison]] conversion — or skip [[Lethal Venom]] entirely on multi-poison [[Infiltrator]] setups."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-lethal-venom-necrotic-viper-cobra",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Assassin Lethal Venom + Viper's Bite / Cobra Lash Necrotic Stacker",
+  "short": "Turns Lethal Venom's restriction into upside: infinite Necrotic Poison stacks via Cobra Lash, Viper's Bite & Plague Bearer.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin"
+  ],
+  "category": "chaos",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin in builds.sqlite); live poe.ninja ladder not checked. Verify Viper's Bite serpent trigger frequency in-game.",
+  "tags": [
+    "Off-Meta",
+    "Assassin",
+    "Poison",
+    "Necrotic Poison",
+    "1.0.0 New"
+  ],
+  "primaryIcons": [
+    "Viper's Bite",
+    "Cobra Lash",
+    "Lethal Venom",
+    "Plague Bearer"
+  ],
+  "keyUniques": [
+    "Viper's Pledge",
+    "Splinter of Lorrata",
+    "Icefang Orbit",
+    "Quatl's Molt"
+  ],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Lethal Venom",
+    "Viper's Bite",
+    "Cobra Lash",
+    "Pestilent Volley",
+    "Viper Strike",
+    "Plague Bearer",
+    "Ravenous Swarm",
+    "Herald of Plague",
+    "Acidic Concoction",
+    "Cloud Of Vipers",
+    "Bursting Plague",
+    "Arakaali's Lust",
+    "Corrosion",
+    "Dominus' Grasp",
+    "Chain III",
+    "Retreat III",
+    "Necrotic Poison",
+    "Viper's Pledge",
+    "Splinter of Lorrata",
+    "Icefang Orbit",
+    "Quatl's Molt",
+    "Serpent Bearer",
+    "Low Tolerance",
+    "First Sting",
+    "Leeching Toxins",
+    "Instilled Venom",
+    "Infused Edge",
+    "Tacati's Soul Core of Affliction"
+  ],
+  "flow": [
+    [
+      "Apply 1 Big Poison + [[Low Tolerance]]",
+      "d=13: +60% Poison Mag on unpoisoned target ([[Viper Strike]] / [[Pestilent Volley]])"
+    ],
+    [
+      "[[Viper's Bite]] / [[Cobra Lash]]",
+      "Converts regular Poison -> uncapped [[Necrotic Poison]] & refreshes!"
+    ],
+    [
+      "[[Lethal Venom]] (Assassin)",
+      "30% faster Poison + 50% re-inflict as 16s unscalable [[Necrotic Poison]]"
+    ],
+    [
+      "[[Plague Bearer]] + [[Ravenous Swarm]]",
+      "1.0.0 permanent swarms break Armour; [[Plague Bearer]] pops Necrotic AoE"
+    ]
+  ],
+  "mechanics": [
+    "[[Lethal Venom]] reads harshly (forbids applying a second non-Necrotic Poison), yet <b>[[Necrotic Poison]] has NO stack cap</b>! Every time [[Cobra Lash]] (chains from Stealth) or [[Viper's Bite]] (fixed Mana cost in <code>1.0.0b</code>; summons a massive serpent on heavily poisoned foes) converts regular Poison into [[Necrotic Poison]], the target becomes open for a fresh regular Poison — repeatedly triggering [[Low Tolerance]] (<code>d=13</code>, <b>+60% Magnitude</b> on unpoisoned targets)!",
+    "Pair [[Pestilent Volley]] (<code>Cloud Of Vipers</code> + <code>Corrosion</code> + <code>Arakaali's Lust</code> ~7.5 ex) or [[Acidic Concoction]] (<code>1.0.0</code> rework: converts ALL poisons to Necrotic & expands Gas Cloud) with [[Ravenous Swarm]] (<code>1.0.0</code>: 40% faster, permanent, breaks Armour) and [[Plague Bearer]].",
+    "Cheap 1–8 ex unique enablers: [[Viper's Pledge]] (~7.6 ex, 1.0.1 Verisium Upgrade), [[Icefang Orbit]] (~1 ex, 1.0.0 rework: Chills vs Poisoned!), [[Quatl's Molt]] (~1 ex, Poison immune + [[Serpent Bearer]]), or cross-weapon [[Splinter of Lorrata]] (~7.6 ex, forces all spear poisons to be Necrotic)."
+  ],
+  "caveats": [
+    "<b>Zero Assassin characters exist in <code>builds.sqlite</code></b> — this archetype is pure verified DB theory and needs live ladder/in-game checks.",
+    "[[Necrotic Poison]] <b>cannot be Spread</b> (so [[Herald of Plague]] / Contagion only spreads regular Poisons before conversion!), and a target can only hold 1 Gas Cloud Necrotic Poison at a time.",
+    "Avoid [[Poison Trap]] / [[Bursting Plague]] if relying purely on [[Lethal Venom]] without conversion skills, and remember Poison I/II/III support gems were removed in <code>1.0.0</code>."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 5,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

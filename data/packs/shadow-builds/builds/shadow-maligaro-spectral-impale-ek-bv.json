@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-maligaro-spectral-impale-ek-bv",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spectral Impale Engine: Ethereal Knives + Blade Vortex",
+  "short": "Stealth EK stacks Spectral Impales without breaking Stealth -> Blade Vortex rips them for 60% Chaos pops + Neurotoxin!",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "chaos",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Verify BV extraction rate vs Spectral Impale cap in-game.",
+  "tags": [
+    "Off-Meta",
+    "Dagger",
+    "Spectral Impale",
+    "Neurotoxin",
+    "Stealth",
+    "1.0.0 New"
+  ],
+  "primaryIcons": [
+    "Ethereal Knives",
+    "Blade Vortex",
+    "Target: Maligaro's Workshop",
+    "Dreadfist"
+  ],
+  "keyUniques": [
+    "Belmund's Bane",
+    "Dreadfist",
+    "Maligaro's Virtuosity"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Ethereal Knives",
+    "Blade Vortex",
+    "Target: Maligaro's Workshop",
+    "Maligaro's Extraction",
+    "Spectral Impale",
+    "Neurotoxin",
+    "Withering Disintegration",
+    "Wither",
+    "Stealth",
+    "Jagged Edge",
+    "Impale",
+    "Excision",
+    "Vivisection",
+    "Shuriken",
+    "Lasting Anguish",
+    "Torturer's Thrill",
+    "Belmund's Bane",
+    "Dreadfist",
+    "Maligaro's Virtuosity",
+    "Dominus' Grasp",
+    "Chain III",
+    "Chaos Attunement",
+    "Concentrated Area",
+    "Brutality II",
+    "Shroud"
+  ],
+  "flow": [
+    [
+      "Stealth [[Ethereal Knives]] + [[Impale]]",
+      "Does NOT break Stealth or backflip; tight spread stacks [[Spectral Impale]]!"
+    ],
+    [
+      "[[Dreadfist]] (~1 ex) / [[Belmund's Bane]] (~20.96 div)",
+      "Crits Impale without Extracting (Dreadfist) OR 5 Impales/Hit (Belmund)"
+    ],
+    [
+      "[[Blade Vortex]] + [[Excision]]",
+      "Channels to Extract Impales in a wide radius into orbiting blades"
+    ],
+    [
+      "[[Target: Maligaro's Workshop]] + [[Withering Disintegration]]",
+      "60% stored Chaos AoE + [[Neurotoxin]] (5s Immobilise, +20% Chaos taken)"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0's [[Ethereal Knives]] behaves completely differently from [[Stealth]]: it <b>does not break Stealth or backflip</b>, throwing a tight fan of spectral knives that deal zero Hit damage but inflict potent [[Spectral Impale]] stacks (safe boss pre-stacking!).",
+    "Channel [[Blade Vortex]] (or [[Maligaro's Extraction]]!) with [[Excision]] to rip Impales off every nearby target, keeping orbiting blades spinning after releasing. [[Target: Maligaro's Workshop]] turns <b>all</b> Impales into [[Spectral Impale]] (60% stored Chaos AoE explosion in 1.5m) AND inflicts [[Neurotoxin]] (5s Immobilise + <b>20% increased Chaos damage taken</b>!).",
+    "Stack max Impales with [[Vivisection]] (<code>d=20</code>, +5), [[Shuriken]] (<code>d=15</code>, +2), and [[Lasting Anguish]] (<code>d=10</code>, 25% Surpassing extra extract). Scale Chaos Hit damage via [[Withering Disintegration]] (<code>d=18</code>), [[Chaos Attunement]], and [[Maligaro's Virtuosity]] (~14.8 ex, 250% Crit Bonus) or [[Dreadfist]] (~1 ex, pure stacker)."
+  ],
+  "caveats": [
+    "Enemies become <b>immune to [[Neurotoxin]] for 12s</b> after its 5s Immobilise ends.",
+    "[[Ethereal Knives]] from [[Stealth]] does <b>not</b> hit or deal damage directly, so leech/on-hit procs won't fire until [[Blade Vortex]] extracts. Also confirm whether [[Brutality II]] blocks Chaos explosions from [[Spectral Impale]] (skip Brutality if scaling Chaos!).",
+    "Note: [[Belmund's Bane]] is ~20.96 div; start on a rare <code>Cinquedea</code> (<code>Extracts an additional Impale on Hit</code>) + [[Dreadfist]] (~1 ex)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

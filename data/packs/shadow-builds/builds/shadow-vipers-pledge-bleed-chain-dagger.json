@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow-vipers-pledge-bleed-chain-dagger",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Viper's Pledge (1.0.1 Verisium) Dagger-Chain + Bleed/Corrupted Blood",
+  "short": "7.6 ex Bloodletting Dagger: infinite projectile Chains off Bleeding enemies + 1.0.1 Verisium Upgrade + Sharpened Storm!",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin",
+    "Infiltrator"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked. Verify Verisium Upgrade rolls on Viper's Pledge in-game.",
+  "tags": [
+    "Off-Meta",
+    "1.0.1 Buffed",
+    "Dagger",
+    "Bleed",
+    "Chain",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Viper's Pledge",
+    "Whirling Blades",
+    "Cobra Lash",
+    "Apron of Emiran"
+  ],
+  "keyUniques": [
+    "Viper's Pledge",
+    "Apron of Emiran",
+    "Ryslatha's Coil",
+    "The Smiling Knight"
+  ],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Infiltrator",
+    "Viper's Pledge",
+    "Whirling Blades",
+    "Ethereal Knives",
+    "Cobra Lash",
+    "Sharpened Storm",
+    "Perandus Heirloom",
+    "Crimson Assault",
+    "Apron of Emiran",
+    "Guillotine",
+    "Ryslatha's Coil",
+    "The Smiling Knight",
+    "Legacy of The Smiling Knight",
+    "Dominus' Grasp",
+    "Chain III",
+    "Retreat III",
+    "Aggravated",
+    "First Blood",
+    "Bloodstalker"
+  ],
+  "flow": [
+    [
+      "[[Viper's Pledge]] (~7.6 ex, 1.0.1 Verisium)",
+      "50% Bleed on Hit + Dagger Projectiles Chain off ALL Bleeding targets!"
+    ],
+    [
+      "[[Sharpened Storm]] (d=22) + [[Dominus' Grasp]]",
+      "20% chance to double Dagger projectiles + Chain scaling"
+    ],
+    [
+      "[[Apron of Emiran]] (~1 ex) / [[Crimson Assault]]",
+      "[[Aggravated]] Bleeding (d=19: 1s duration, +50% Mag) + [[Guillotine]] cull"
+    ],
+    [
+      "[[Whirling Blades]] / [[Cobra Lash]]",
+      "Clear packs via uncapped Bleeding chains + Corrupted Blood regen"
+    ]
+  ],
+  "mechanics": [
+    "[[Viper's Pledge]] (~7.6 ex, <code>Bloodletting Dagger</code> — <b>newly granted Verisium Upgrades in <code>1.0.1</code>!</b>) rolls 120–140% inc Phys, +(3–6)% Crit, 50% Bleed on Hit, and its signature build-around: <b>Projectiles from Dagger Skills can Chain from any number of Bleeding targets</b>.",
+    "Pairs directly with [[Whirling Blades]], [[Ethereal Knives]], or [[Cobra Lash]] plus [[Sharpened Storm]] (<code>d=22</code>, 20% chance to double Dagger projectiles) and [[Perandus Heirloom]] (<code>d=19</code>, +20% Proj Speed, +0.4m melee range).",
+    "Add [[Apron of Emiran]] (~1 ex) for free [[Aggravated]] Bleeding + the [[Guillotine]] execute slam (avoiding [[Crimson Assault]]'s 1s duration cap if you want long Bleeding targets to keep chaining!), or take [[Crimson Assault]] (<code>d=19</code>) for burst boss Bleeds with [[Ryslatha's Coil]] (~30.6 ex). [[Assassin]] [[First Blood]] (fixed in <code>1.0.1</code>) chains Deathtouched clears even further."
+  ],
+  "caveats": [
+    "[[Viper's Pledge]]'s base flat Physical damage is modest for T15+ bosses without upgrading it via <code>1.0.1</code> <b>Verisium Upgrades</b> (exact upgrade tiers are not yet parsed in <code>poe2.sqlite</code> — check in-game before committing!).",
+    "[[Crimson Assault]] slashes Bleed duration to <b>1s</b>, which can expire before follow-up chains; [[Apron of Emiran]] (~1 ex) or [[Legacy of The Smiling Knight]] Helmet Rune gives Aggravated Bleed without shortening duration.",
+    "Remember PoE2 rule: Bleed bypasses Energy Shield, so cap Chaos/Bleed defenses (or [[Chaos Inoculation]])."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 5,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "shadow-discovery-2026-12-27",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "shadow-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
