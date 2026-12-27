@@ -52,6 +52,7 @@ npm run sync && npx vite --host 0.0.0.0 --port 5173
 | `npm run dev` | Runs `sync`, then starts Vite dev server |
 | `npm run test` | Runs Vitest suites (`richText`, `store`, `cssVars`, `dataIntegrity`) |
 | `npm run build` | Runs `sync`, `vue-tsc --noEmit`, and multi-file `vite build` into `dist/` |
+| `npm run build:ci` | Runs `vue-tsc --noEmit` and `vite build` without `sync` (used by GitHub Actions) |
 | `npm run verify` | Full check: `sync` + `test` + `build` |
 | `npm run preview` | Vite's built-in preview server for `dist/` |
 | `npm run serve` | Zero-dependency Python HTTP server for `dist/` (`scripts/serve.py`) |
@@ -62,6 +63,14 @@ npm run sync && npx vite --host 0.0.0.0 --port 5173
 - After editing or adding cards, run `npm run verify` to refresh `public/data/*.json` and `dist/`.
 - Unfinished cards (`brief` / `partial`) are automatically listed in `public/data/incomplete_queue.json`.
 - Click **`+ Import JSON`** in the header to temporarily load a `BuildPack v1` or single `BuildCard` `.json` file into `localStorage` (with validation, export, and removal).
+
+## GitHub Pages Deployment (CI/CD)
+This app deploys as a static site via [`.github/workflows/pages.yml`](.github/workflows/pages.yml) on every push to `main` (and via manual `workflow_dispatch`).
+
+Because GitHub Actions does not have access to the local `poe2brain` SQLite database or `poe2scout` cache:
+1. Run `npm run verify` locally after editing cards or `data/entity_overrides.json`, and commit the regenerated `public/data/*.json` files.
+2. CI runs `npm ci`, `npm run test`, and `npm run build:ci` (skipping `npm run sync`), then deploys `./dist` to GitHub Pages.
+3. In the GitHub repository settings: **Settings -> Pages -> Build and deployment -> Source -> GitHub Actions**.
 
 ## Troubleshooting
 - **Blank screen / "Failed to load atlas data":** make sure you opened the app via HTTP (`npm run dev` / `npm run serve`), not `file://`.

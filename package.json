@@ -8,6 +8,7 @@
     "sync": "python3 scripts/sync_entities.py",
     "dev": "npm run sync && vite",
     "build": "npm run sync && vue-tsc --noEmit && vite build",
+    "build:ci": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "serve": "python3 scripts/serve.py",
     "test": "vitest run",
