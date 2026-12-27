@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Live ladder (poe.ninja, softcore trade, 2026-12-27): the core Acidic Concoction + Vine Arrow + Toxic Growth is played by 191/3,916 Pathfinder (4.9%), so it is a variant of the poison-bow meta. The Overgrown twist is rare: Vine Arrow + Malignant Growth 19/3,916 (0.5%), and all 10 Pathfinder with Lifesprig play Explosive Concoction instead. Not tested in game; no PoB2 run was made, and the damage scores are estimates.",
+  "statusNote": "Live ladder (poe.ninja, softcore trade, 2026-12-27): the core Acidic Concoction + Vine Arrow + Toxic Growth is played by 191/3,916 Pathfinder (4.9%), so it is a variant of the poison-bow meta. The Overgrown twist is rare: Vine Arrow + Malignant Growth 19/3,916 (0.5%), and all 10 Pathfinder with Lifesprig play Explosive Concoction instead. PoB2 snapshot (L93, gear and most of the tree from the live character uwalover, no Mageblood or Headhunter): about 250k DPS from Poisonburst Arrow alone on a boss with Despair, about 38k EHP, 75% Elemental Res, 60% Chaos Res. Rough estimate, not tested in game. PoB2 cannot model the Necrotic transform, vines fed by Poison or Overgrown, so those are not in the number.",
   "tags": [
     "Discover #82",
     "1.0.0 Rework",
@@ -69,7 +69,10 @@
     "Headhunter",
     "Accelerated Growth",
     "The Flame of Hope",
-    "Eldritch Battery"
+    "Eldritch Battery",
+    "Efficiency II",
+    "Fork",
+    "Bursting Plague"
   ],
   "flow": [
     [
@@ -100,7 +103,8 @@
     "[[Lifesprig]] and the [[Legacy of Lifesprig]] rune work only in the Wand slot, so both need [[Arcane Archery]] and cost you the Quiver. [[Spring Forest]] gives the same trigger for 9 extra passive points.",
     "[[Gas Arrow]] and [[Acidic Concoction]] clouds do not stack their Poison: a target can have only one Necrotic Poison from gas clouds at a time.",
     "A Gas Cloud does NOT explode from Ignited enemies: you need a Detonator skill such as [[Detonating Arrow]].",
-    "<b>Check in game (untested):</b> does throwing [[Acidic Concoction]] count as using a Flask for [[Spring Forest]]? Place [[Vine Arrow]] within 4m of you, throw the Concoction without pressing a Flask, and watch whether the vines Overgrow (larger area). If they do, your main button also Overgrows the vines. If not, press a Flask yourself or cast inside [[Toxic Domain]]."
+    "<b>Check in game (untested):</b> does throwing [[Acidic Concoction]] count as using a Flask for [[Spring Forest]]? Place [[Vine Arrow]] within 4m of you, throw the Concoction without pressing a Flask, and watch whether the vines Overgrow (larger area). If they do, your main button also Overgrows the vines. If not, press a Flask yourself or cast inside [[Toxic Domain]].",
+    "Mana is the weak point in PoB2: about 69 per [[Poisonburst Arrow]] against about 54 regeneration per second. On long bosses you need the Mana Flask, Leech or [[Efficiency II]]."
   ],
   "profile": {
     "dmg": 5,
@@ -114,9 +118,9 @@
     "source": "poe.ninja live ladder + 3 character imports; Trade2; poe2.sqlite; PoB2 skill data; brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-6-overgrown-poison-plant-pathfinder-lifesprig-acid.txt"
   },
   "deepGuide": {
     "skills": [
@@ -144,16 +148,17 @@
         "meta": "L20: 274% dmg · 4s Poison (1.0.0) · area hit",
         "coreGems": [
           "Deadly Poison II",
-          "Escalating Poison",
+          "Swift Affliction II",
           "Brutality II",
-          "Fork"
+          "Concentrated Area",
+          "Chaos Attunement"
         ],
         "altGems": [
+          "Fork",
           "Bursting Plague",
-          "Swift Affliction II",
-          "Heft"
+          "Rapid Attacks II"
         ],
-        "notes": "Hit the boss and the plants together. [[Escalating Poison]] raises the Poison limit, which gives [[Acidic Concoction]] more to transform."
+        "notes": "Hit the boss and the plants together. Boss links from the PoB2 snapshot; use [[Fork]] + [[Bursting Plague]] for maps. [[Escalating Poison]] lowered DPS by about 18% in PoB2."
       },
       {
         "name": "Acidic Concoction",
@@ -170,7 +175,7 @@
           "Arakaali's Lust",
           "Tacati's Ire"
         ],
-        "notes": "Throw it when the regular Poison limit is full, not on cooldown. It uses its own Physical damage, so a bow does not help this hit."
+        "notes": "Throw it when the regular Poison limit is full (6 in the snapshot, about 3 seconds of shooting), not on cooldown. My estimate is roughly a third more Poison on the target, not double. It uses its own Physical damage, so a bow does not help this hit."
       },
       {
         "name": "Toxic Growth",
@@ -304,6 +309,17 @@
       }
     ],
     "treeStages": [
+      {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 140 nodes at L93",
+        "goal": "Live trees to compare: the poe.ninja links at the top",
+        "nodes": [
+          {
+            "name": "Spring Forest",
+            "distance": "PoB2",
+            "note": "Taken with Autumn Forest for 6 points; Brew Concoction replaces Running Assault"
+          }
+        ]
+      },
       {
         "stage": "1. Poison core (from Ranger start 50459)",
         "goal": "Shortest skeleton: 46 points for all seven",
@@ -453,23 +469,34 @@
       "[[Accelerated Growth]] or [[Malignant Growth]] as a damage plan: fixed base damage that ignores your bow.",
       "[[The Flame of Hope]] in the set that applies Poison: [[Avatar of Fire]] removes non-Fire damage.",
       "[[Eldritch Battery]] for a bigger mana pool: it doubles Mana Costs and removes ES.",
-      "[[Gas Arrow]] together with the [[Acidic Concoction]] cloud for single-target stacking: only one gas-cloud Poison counts."
+      "[[Gas Arrow]] together with the [[Acidic Concoction]] cloud for single-target stacking: only one gas-cloud Poison counts.",
+      "[[Escalating Poison]]: about -18% DPS in PoB2, because the limit is hard to fill."
     ]
   },
   "referenceLinks": [
     {
-      "label": "poe.ninja: YaNePoison (Pathfinder L97, Vine Arrow + Spring Forest)",
+      "label": "PoB2 code: full tree, gear, gems",
+      "url": "https://github.com/Chemoday/poe2_builds_explorer/blob/main/data/pob/ranger-6-overgrown-poison-plant-pathfinder-lifesprig-acid.txt",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: YaNePoison (Pathfinder L97, Vine Arrow + Spring Forest)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Lionzerer-5820/YaNePoison",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: LastVenomTakumi (Pathfinder L97, Vine Arrow + Malignant Growth)",
+      "label": "poe.ninja tree + gear: LastVenomTakumi (Pathfinder L97, Vine Arrow + Malignant Growth)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BenzTakumi-0212/LastVenomTakumi",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: StinkendeSabine (Pathfinder L98, core without Overgrown)",
+      "label": "poe.ninja tree + gear: StinkendeSabine (Pathfinder L98, core without Overgrown)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/IxP41N-2502/StinkendeSabine",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: uwalover (Pathfinder L93, base of the PoB2 snapshot)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/aho1192-1007/uwalover",
       "kind": "ninja"
     }
   ]

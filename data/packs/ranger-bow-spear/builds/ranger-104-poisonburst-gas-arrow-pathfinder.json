@@ -15,7 +15,7 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). Shares come from the ladder; links, gear and tree from 8 checked characters. Not tested in game; damage and survivability scores left empty because no PoB2 run was made.",
+  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). PoB2 snapshot (L93, gear and most of the tree from the live character uwalover, no Mageblood or Headhunter): about 250k Poison DPS on a boss with Despair, about 38k EHP, 75% Elemental Res, 60% Chaos Res. Rough estimate, not tested in game.",
   "tags": [
     "Pathfinder Meta #1",
     "Poison",
@@ -65,7 +65,10 @@
     "Building Toxins",
     "Acidic Concoction",
     "Chaos Inoculation",
-    "Elemental Armament II"
+    "Elemental Armament II",
+    "Efficiency II",
+    "Concentrated Area",
+    "Chaos Attunement"
   ],
   "flow": [
     [
@@ -96,7 +99,8 @@
     "[[Overwhelming Toxicity]] halves Poison duration: you must keep hitting bosses to hold the stacks.",
     "[[Herald of Plague]] needs kills, so it does nothing against a lone boss.",
     "Direct hits are not the damage source here: in-game tooltips and single-skill DPS will understate the build.",
-    "[[The Flame of Hope]] belongs in weapon set 2: its [[Avatar of Fire]] removes all non-Fire damage, including your Poison."
+    "[[The Flame of Hope]] belongs in weapon set 2: its [[Avatar of Fire]] removes all non-Fire damage, including your Poison.",
+    "Mana is the weak point in PoB2: about 69 per [[Poisonburst Arrow]] against about 54 regeneration per second. On long bosses you need the Mana Flask, Leech or [[Efficiency II]]."
   ],
   "profile": {
     "dmg": null,
@@ -110,9 +114,9 @@
     "source": "poe.ninja live ladder (softcore trade, 2026-12-27) + builds.sqlite + character imports; Trade2; poe2.sqlite; PoB2 skill data",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-104-poisonburst-gas-arrow-pathfinder.txt"
   },
   "deepGuide": {
     "skills": [
@@ -122,18 +126,18 @@
         "meta": "L20: 274% dmg · 4s Poison (1.0.0) · area hit",
         "coreGems": [
           "Deadly Poison II",
-          "Fork",
-          "Bursting Plague",
-          "Swift Affliction II"
+          "Swift Affliction II",
+          "Brutality II",
+          "Concentrated Area",
+          "Chaos Attunement"
         ],
         "altGems": [
-          "Brutality II",
-          "Tacati's Ire",
-          "Escalating Poison",
-          "Concentrated Area",
-          "Arakaali's Lust"
+          "Fork",
+          "Bursting Plague",
+          "Rapid Attacks II",
+          "Tacati's Ire"
         ],
-        "notes": "Ladder: [[Deadly Poison II]] 96%, [[Fork]] 59%, [[Bursting Plague]] 56%. For bosses swap the clear links for [[Escalating Poison]] or [[Arakaali's Lust]]. [[Tacati's Ire]] needs a Rage source."
+        "notes": "Core = boss links from the PoB2 snapshot. For maps use [[Fork]] + [[Bursting Plague]] instead of [[Concentrated Area]] + [[Chaos Attunement]] (ladder: [[Fork]] 59%, [[Bursting Plague]] 56%); [[Fork]] instead of [[Concentrated Area]] costs roughly a quarter of boss DPS. Skip [[Escalating Poison]]: it lowered DPS by about 18% in PoB2."
       },
       {
         "name": "Gas Arrow",
@@ -201,7 +205,7 @@
       },
       {
         "name": "Despair",
-        "role": "Optional boss curse",
+        "role": "Boss curse",
         "meta": "Lowers Chaos Resistance",
         "coreGems": [
           "Heightened Curse",
@@ -212,7 +216,7 @@
           "Efficiency II",
           "Cursed Ground"
         ],
-        "notes": "Used by 22%. The cheapest single-target upgrade if you have a free button."
+        "notes": "Used by only 22%, but removing it cost about 28% of boss DPS in PoB2. The cheapest single-target upgrade. Gem level 18 is needed for level 82 monsters."
       },
       {
         "name": "Herald of Plague",
@@ -302,6 +306,17 @@
       }
     ],
     "treeStages": [
+      {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 141 nodes at L93",
+        "goal": "Live trees to compare: the poe.ninja links at the top",
+        "nodes": [
+          {
+            "name": "Overwhelming Toxicity",
+            "distance": "PoB2",
+            "note": "Poison limit in the snapshot: 6"
+          }
+        ]
+      },
       {
         "stage": "1. Poison core (from Ranger start 50459)",
         "goal": "Shortest skeleton: 46 points. Five of the seven are on all 8 trees checked",
@@ -470,22 +485,28 @@
       "[[Chaos Inoculation]] as an early switch: it costs 22 points of travel and drops all your Life; the reference characters are Life-based.",
       "[[Elemental Armament II]] on [[Poisonburst Arrow]]: without [[Plaguefinger]] Elemental damage does not contribute to Poison.",
       "Several [[Gas Arrow]] clouds on one boss: only one gas-cloud Poison counts.",
-      "[[Tacati's Ire]] without a steady Rage source."
+      "[[Tacati's Ire]] without a steady Rage source.",
+      "[[Escalating Poison]] in this setup: the higher limit is hard to fill and its shorter duration costs more than it gives (about -18% DPS in PoB2)."
     ]
   },
   "referenceLinks": [
     {
-      "label": "poe.ninja: uwalover (Pathfinder L93)",
+      "label": "PoB2 code: full tree, gear, gems",
+      "url": "https://github.com/Chemoday/poe2_builds_explorer/blob/main/data/pob/ranger-104-poisonburst-gas-arrow-pathfinder.txt",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: uwalover (Pathfinder L93)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/aho1192-1007/uwalover",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: FirztFirst (Pathfinder L93)",
+      "label": "poe.ninja tree + gear: FirztFirst (Pathfinder L93)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/YaThumNu-3659/FirztFirst",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: ZiggyStarduster (Pathfinder L92)",
+      "label": "poe.ninja tree + gear: ZiggyStarduster (Pathfinder L92)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ZiggyStardust-8860/ZiggyStarduster",
       "kind": "ninja"
     }
