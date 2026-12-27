@@ -3,8 +3,8 @@
   "id": "sorc-91-doedre-s-tenure-atziri-s-rule-instruments-of-pow",
   "legacyId": 91,
   "kind": "trap",
-  "title": "Ловушка: Doedre's Tenure, Atziri's Rule и Instruments of Power (1.0.0)",
-  "short": "+0.1s Total Cast Time, убран Mirror-chain и половинятся аугменты в Focus",
+  "title": "Trap: Doedre's Tenure, Atziri's Rule and Instruments of Power (1.0.0)",
+  "short": "+0.1s Total Cast Time, Mirror chain removed and Focus augments halved",
   "classes": [
     "Sorceress"
   ],
@@ -15,10 +15,10 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Все 3 изменения подтверждены в официальных 1.0.0 patch notes.",
+  "statusNote": "All 3 changes are confirmed in the official 1.0.0 patch notes.",
   "tags": [
     "1.0.0 Nerf",
-    "Ловушка"
+    "Trap"
   ],
   "primaryIcons": [
     "Doedre's Tenure",
@@ -41,21 +41,21 @@
     ],
     [
       "Atziri's Rule",
-      "Mirror больше не цепочит снаряды"
+      "Mirror no longer chains projectiles"
     ],
     [
       "Instruments of Power",
-      "Половинит И сокеты в Focus!"
+      "Halves Focus sockets TOO!"
     ]
   ],
   "mechanics": [
-    "[[Doedre's Tenure]]: вместо -15–25% Cast Speed теперь жёсткие **+0.1s к Total Cast Time** (убивает быстрые спам-спеллы!).",
-    "[[Atziri's Rule]]: [[Mirror of Refraction]] больше не создаёт доп. снаряды при взрыве зеркал.",
-    "[[Instruments of Power]]: в 1.0.0 баг починили — теперь режет на 50% **и все руны/Soul Cores/Idols**, вставленные в Focus!",
-    "Также помнить: [[Rathpith Globe]] потерял старые Vaal-моды на ману, а [[Screamcatcher]] запрещает весь Elemental Damage."
+    "[[Doedre's Tenure]]: instead of -15–25% Cast Speed it now has a harsh **+0.1s to Total Cast Time** (kills fast spam spells!).",
+    "[[Atziri's Rule]]: [[Mirror of Refraction]] no longer creates extra projectiles when mirrors explode.",
+    "[[Instruments of Power]]: a bug was fixed in 1.0.0, so it now **also cuts all runes/Soul Cores/Idols** socketed in the Focus by 50%!",
+    "Also remember: [[Rathpith Globe]] lost its old Vaal mana mods, and [[Screamcatcher]] forbids all Elemental Damage."
   ],
   "caveats": [
-    "Перепроверять старые гайды 0.4–0.5.5 перед покупкой этих уников!"
+    "Double-check old 0.4–0.5.5 guides before buying these uniques!"
   ],
   "profile": {
     "dmg": 0,

@@ -3,8 +3,8 @@
   "id": "ranger-26-tangletongue-skysliver-glacial-storm-lance",
   "legacyId": 26,
   "kind": "build",
-  "title": "Трио крит/лайтнинг/колд копий: Tangletongue, Skysliver, Glacial/Storm Lance",
-  "short": "Bifurcated Crits, Lucky min/max молнии, 755% Glacial и 531% Storm Detonation",
+  "title": "Crit/Lightning/Cold Spear Trio: Tangletongue, Skysliver, Glacial/Storm Lance",
+  "short": "Bifurcated Crits, Lucky min/max lightning, 755% Glacial and 531% Storm Detonation",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Большинство механик в базе; проверять Lucky-источники под Skysliver.",
+  "statusNote": "Most mechanics are in the database; verify Lucky sources for Skysliver.",
   "tags": [
     "1.0.0 Buffed",
     "Crit",
@@ -51,29 +51,29 @@
   "flow": [
     [
       "Tangletongue",
-      "2 броска крита → супер-крит (с Bullseye)"
+      "2 crit rolls → super-crit (with Bullseye)"
     ],
     [
       "Skysliver + Lucky",
-      "Только min/max → 75% шанс максимума"
+      "Only min/max → 75% chance of the maximum"
     ],
     [
       "Glacial Lance (1.0.0: 755%)",
-      "Frenzy-взрыв + The Pandemonius"
+      "Frenzy explosion + The Pandemonius"
     ],
     [
       "Storm Lance → Explosive Spear",
-      "531% Detonation + залп молний"
+      "531% Detonation + lightning volley"
     ]
   ],
   "mechanics": [
-    "**[[Tangletongue]]:** [[Bifurcated Critical Hits]] (бросает крит дважды — оба успеха дают супер-крит!). Идеально с [[Bullseye]] (+10 Critical Weakness) и [[Sandstorm Visage]].",
-    "**[[Skysliver]]:** No Phys, 1–120 Lightning, **бросает только min или max**! С Lucky ([[The Spring Hare]] / [[Lightning Rod]]) шанс максимума растёт 50% → 75% (+ [[Grounding Rod]] / [[Eonyr's Thunder]]).",
-    "**[[Glacial Lance]] (1.0.0 бафф: 314–755%):** осколки взрываются за Frenzy + [[The Pandemonius]] (инверсия резистов).",
-    "**[[Storm Lance]] (1.0.0 бафф: Detonation 189–531%):** кидаешь Frenzy-копьё → взрываешь [[Explosive Spear]] (+ [[Ancient Rune of Prowess]]: 30% шанс на доп. Charge; проверить [[Idol of Uldurn]] на Limit 1 lodged spear)."
+    "**[[Tangletongue]]:** [[Bifurcated Critical Hits]] (rolls crit twice; both successes give a super-crit!). Ideal with [[Bullseye]] (+10 Critical Weakness) and [[Sandstorm Visage]].",
+    "**[[Skysliver]]:** No Phys, 1–120 Lightning, **rolls only min or max**! With Lucky ([[The Spring Hare]] / [[Lightning Rod]]) the chance of the maximum rises 50% → 75% (+ [[Grounding Rod]] / [[Eonyr's Thunder]]).",
+    "**[[Glacial Lance]] (1.0.0 buff: 314–755%):** the shards explode for Frenzy + [[The Pandemonius]] (resistance inversion).",
+    "**[[Storm Lance]] (1.0.0 buff: Detonation 189–531%):** throw a Frenzy spear → detonate it with [[Explosive Spear]] (+ [[Ancient Rune of Prowess]]: 30% chance of an extra Charge; verify [[Idol of Uldurn]] on Limit 1 lodged spear)."
   ],
   "caveats": [
-    "Ловушка: [[Ryslatha's Coil]] НЕ работает на [[Skysliver]] (он только для Physical, не Lightning)!"
+    "Trap: [[Ryslatha's Coil]] does NOT work on [[Skysliver]] (it only affects Physical, not Lightning)!"
   ],
   "profile": {
     "dmg": 4,

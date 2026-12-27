@@ -4,7 +4,7 @@
   "legacyId": 38,
   "kind": "build",
   "title": "Mirror of Refraction (Spirit) + Redflare Conduit (+3 Power) + Serpent's Egg",
-  "short": "Спящие Power-Charge и копирующие снаряды: +3 Max Power, ×2 заряды и Spirit-зеркала (не Atziri's Rule!)",
+  "short": "Dormant Power Charge and projectile-copying tech: +3 Max Power, ×2 charges and Spirit mirrors (not Atziri's Rule!)",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Spirit Mirror of Refraction проверен отдельно от понерфленного Atziri's Rule. Live ladder (item only): Redflare Conduit 1/10,241 ascended Sorceress; 423/248,394 total. Combo: Redflare Conduit + Serpent's Egg 277 total, all classes (poe.ninja, 2026-12-27).",
+  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines): Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); the Spirit version of Mirror of Refraction was checked separately from the nerfed Atziri's Rule. Live ladder (item only): Redflare Conduit 1/10,241 ascended Sorceress; 423/248,394 total. Combo: Redflare Conduit + Serpent's Egg 277 total, all classes (poe.ninja, 2026-12-27).",
   "tags": [
     "Rare on Sorceress",
     "1.0.0 Power Stack",
@@ -51,11 +51,11 @@
   "flow": [
     [
       "Redflare Conduit",
-      "1.0.0: <b>+3 Max Power Charges</b> + 20% Charge on Hit (Shock на капе!)"
+      "1.0.0: <b>+3 Max Power Charges</b> + 20% Charge on Hit (Shock at the cap!)"
     ],
     [
       "Serpent's Egg",
-      "<b>+1 дополнительный Charge</b> при каждом получении заряда!"
+      "<b>+1 additional Charge</b> every time you gain a charge!"
     ],
     [
       "Powertread",
@@ -63,17 +63,17 @@
     ],
     [
       "Mirror of Refraction",
-      "Spirit-бафф: зеркала в Presence копируют Spell Projectiles в нову!"
+      "Spirit buff: mirrors in Presence copy Spell Projectiles into a nova!"
     ]
   ],
   "mechanics": [
-    "Отдельный от понерфленного <code>Atziri's Rule</code> Spirit-скилл <b>[[Mirror of Refraction]]</b> периодически создаёт зеркала: попадание Spell Projectile разбивает зеркало, <b>копируя снаряды в нову</b> (отлично с [[Frostbolt]] / [[Spark]] / [[Ball Lightning]] / [[Eye of Winter]]!).",
-    "Реворк <b>1.0.0</b> [[Redflare Conduit]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>+3 Max Power Charges</b> + 20% шанс Power Charge on Hit + 80–100% Evasion/ES. В паре с [[Serpent's Egg]] (<code>×2</code> генерация зарядов!) и [[Powertread]] (<code>+1 Max Power</code>, <code>Power Leylines</code>) даёт поток зарядов для [[Abyssal Apparition]].",
-    "Дополнительно [[Rondel of Fragility]] (1.0.0): встроенный [[Empower Medallion]] (канальное усиление статов самого амулета!)."
+    "Separate from the nerfed <code>Atziri's Rule</code>, the Spirit skill <b>[[Mirror of Refraction]]</b> periodically creates mirrors: a Spell Projectile hit shatters the mirror, <b>copying the projectiles into a nova</b> (great with [[Frostbolt]] / [[Spark]] / [[Ball Lightning]] / [[Eye of Winter]]!).",
+    "<b>1.0.0</b> rework of [[Redflare Conduit]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>+3 Max Power Charges</b> + 20% chance of a Power Charge on Hit + 80–100% Evasion/ES. Paired with [[Serpent's Egg]] (<code>×2</code> charge generation!) and [[Powertread]] (<code>+1 Max Power</code>, <code>Power Leylines</code>) it provides a stream of charges for [[Abyssal Apparition]].",
+    "Additionally [[Rondel of Fragility]] (1.0.0): built-in [[Empower Medallion]] (channelled boost to the amulet's own stats!)."
   ],
   "caveats": [
-    "<b>Ловушка [[Redflare Conduit]]:</b> при достижении максимума <b>сбрасывает ВСЕ Power Charges и вешает Shock</b> на вас! Без иммунитета к Shock ([[Byrnabas]]) и ранней траты ([[Abyssal Apparition]]) конфликтует с <code>Pinnacle of Power</code> / <code>Charge Inhibitor</code>.",
-    "Цепное копирование зеркал [[Mirror of Refraction]] проверить в игре на предмет влияния патча 1.0.0 (<code>Atziri's Rule</code> порезали точно, а отдельный Spirit-гем может работать иначе!)."
+    "<b>[[Redflare Conduit]] trap:</b> on reaching maximum it <b>removes ALL Power Charges and Shocks</b> you! Without Shock immunity ([[Byrnabas]]) and early spending ([[Abyssal Apparition]]) it conflicts with <code>Pinnacle of Power</code> / <code>Charge Inhibitor</code>.",
+    "Verify in game whether patch 1.0.0 affected the chained mirror copying of [[Mirror of Refraction]] (<code>Atziri's Rule</code> was definitely cut, but the separate Spirit gem may work differently!)."
   ],
   "profile": {
     "dmg": 5,

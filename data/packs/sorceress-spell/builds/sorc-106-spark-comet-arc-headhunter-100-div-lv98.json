@@ -3,8 +3,8 @@
   "id": "sorc-106-spark-comet-arc-headhunter-100-div-lv98",
   "legacyId": 106,
   "kind": "build",
-  "title": "Spark + Comet & Arc (Headhunter 100+ div тир, Lv98!)",
-  "short": "Ультра-клир эндгейма: Spellcasterisdead L98, Syxsta_Spork, Triggerdeezcometnutz, IdoItAllTheTime",
+  "title": "Spark + Comet & Arc (Headhunter 100+ div tier, Lv98!)",
+  "short": "Endgame ultra-clear: Spellcasterisdead L98, Syxsta_Spork, Triggerdeezcometnutz, IdoItAllTheTime",
   "classes": [
     "Sorceress"
   ],
@@ -75,25 +75,25 @@
     ],
     [
       "Mana Tempest",
-      "[[Lundara's Gale]] + [[Morgana's Tempest]] (летящие штормы + твистеры!)"
+      "[[Lundara's Gale]] + [[Morgana's Tempest]] (flying storms + twisters!)"
     ],
     [
       "Headhunter",
-      "Скейлинг скорости и урона в плотных картах (3/3 топов Spark!)"
+      "Speed and damage scaling in dense maps (3/3 top Spark players!)"
     ],
     [
       "Comet",
-      "[[Morrigan's Insight]] / [[Uhtred's Augury]] (или [[Zarokh's Refrain]] на Chronomancer)"
+      "[[Morrigan's Insight]] / [[Uhtred's Augury]] (or [[Zarokh's Refrain]] on Chronomancer)"
     ]
   ],
   "mechanics": [
     "<b>Spellcasterisdead</b> ([[Disciple of Varashta]] <b>Lv98</b>): 26,180 EHP, 8,937 ES, CI, [[Headhunter]] + [[Barya of Navira]]/[[Navira's Well]], [[Spark]] (<code>Pierce III + Vilenta's Propulsion + Zenith II + Freeze</code>) + [[Mana Tempest]] (<code>Morgana's Tempest + Lundara's Gale</code>).",
-    "<b>Syxsta_Spork</b> (Lv96): 24,523 EHP, [[Deathrattle]] (20% шанс старта ES Recharge on Kill!) + [[Headhunter]] + [[Uhtred's Augury]] (+2 lvl, если ровно 2 других саппорта!) на [[Comet]]. <b>odehmoney</b> (Lv96): 27,114 EHP, [[Headhunter]] + [[Blood of the Warrior]] + [[Elemental Equilibrium]].",
+    "<b>Syxsta_Spork</b> (Lv96): 24,523 EHP, [[Deathrattle]] (20% chance to start ES Recharge on Kill!) + [[Headhunter]] + [[Uhtred's Augury]] (+2 lvl with exactly 2 other supports!) on [[Comet]]. <b>odehmoney</b> (Lv96): 27,114 EHP, [[Headhunter]] + [[Blood of the Warrior]] + [[Elemental Equilibrium]].",
     "<b>Triggerdeezcometnutz</b> ([[Arc]] Lv96): 24,649 EHP, 8,528 ES, [[Headhunter]] + [[Lundara's Gale]] + [[Vorana's Siege]]. <b>IdoItAllTheTime</b> ([[Chronomancer]] [[Comet]] Lv92): [[Zarokh's Refrain]] + [[Zarokh's Revolt]] + [[Splintering Ice]] + [[Doedre's Undoing]]."
   ],
   "caveats": [
-    "<b>100+ div порог входа</b> ([[Headhunter]] + <code>+All Spell</code> посох — посох <code>+Cold</code> от [[Ice Nova]] НЕ подходит!).",
-    "В <code>RESULT.md</code>: <code>ArcNova</code> (85.5/100) сам автор называет «very piano», а <code>Spark + Comet</code> (83/100) раскрывается именно с [[Headhunter]] и Lineage-гемами."
+    "<b>100+ div entry threshold</b> ([[Headhunter]] + a <code>+All Spell</code> staff; the <code>+Cold</code> staff from [[Ice Nova]] does NOT work!).",
+    "In <code>RESULT.md</code>, <code>ArcNova</code> (85.5/100) is called \"very piano\" by its own author, and <code>Spark + Comet</code> (83/100) only comes alive with [[Headhunter]] and Lineage gems."
   ],
   "profile": {
     "dmg": 5,

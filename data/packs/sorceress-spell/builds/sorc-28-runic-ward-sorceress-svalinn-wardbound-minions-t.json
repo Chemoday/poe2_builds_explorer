@@ -4,7 +4,7 @@
   "legacyId": 28,
   "kind": "build",
   "title": "Runic Ward Sorceress: Svalinn + Wardbound Minions + Triskelion Cascade",
-  "short": "Офф-мета оффхэнд Svalinn (Lucky Block + Ward): миньоны-кастеры (1.0.0 Cold!) и 6-лучевой каскад",
+  "short": "Off-meta Svalinn offhand (Lucky Block + Ward): caster minions (1.0.0 Cold!) and a 6-ray cascade",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Svalinn, Wardbound Minions (1.0.0: Cold tag, без Repeatable), Triskelion Cascade, Animus Exchange и Skyfall проверены в poe2.sqlite.",
+  "statusNote": "Svalinn, Wardbound Minions (1.0.0: Cold tag, no Repeatable), Triskelion Cascade, Animus Exchange and Skyfall verified in poe2.sqlite.",
   "tags": [
     "Off-Meta",
     "Svalinn Block",
@@ -44,29 +44,29 @@
   "flow": [
     [
       "Svalinn",
-      "Lucky Block + 0–20% урона с блока + <b>+(50–100) Runic Ward</b> + <code>Cast on Block</code>!"
+      "Lucky Block + 0–20% damage taken from blocked hits + <b>+(50–100) Runic Ward</b> + <code>Cast on Block</code>!"
     ],
     [
       "Animus Exchange",
-      "Life → восстановление и Overflow Runic Ward!"
+      "Life → Runic Ward recovery and Overflow!"
     ],
     [
       "Triskelion Cascade",
-      "Тратит Ward → 6-лучевой каскад вокруг себя (+10% more Q)!"
+      "Spends Ward → 6-ray cascade around you (+10% more Q)!"
     ],
     [
       "Wardbound Minions",
-      "1.0.0 тег <code>Cold</code> → тратит Ward на миньонов-кастеров + Glory под [[Skyfall]]!"
+      "1.0.0 <code>Cold</code> tag → spends Ward on caster minions + Glory for [[Skyfall]]!"
     ]
   ],
   "mechanics": [
-    "Sorceress может надеть <code>Wand/Sceptre</code> + [[Svalinn]] (<code>Crucible Tower Shield</code>): <code>Lucky Block</code>, всего 0–20% урона с заблокированных ударов, встроенный <code>Cast on Block</code> и <b>+(50–100) Runic Ward</b>.",
-    "Трата Ward кормит сразу 3 спелла: [[Wardbound Minions]] (в <b>1.0.0</b> убрали Repeatable и дали тег <b>Cold</b> — скейлится с +Cold!), [[Triskelion Cascade]] (усиливает следующий Cascadable-спелл в 6-лучевую звезду вокруг вас!) и [[Skyfall]] (Glory за трату Ward → Verisium метеорит!).",
-    "Подпитка Ward: [[Animus Exchange]] (Overflow!), [[Olroth's Resolve]] (реген % Runic Ward)."
+    "A Sorceress can equip a <code>Wand/Sceptre</code> + [[Svalinn]] (<code>Crucible Tower Shield</code>): <code>Lucky Block</code>, only 0–20% damage taken from blocked hits, built-in <code>Cast on Block</code> and <b>+(50–100) Runic Ward</b>.",
+    "Spending Ward feeds 3 spells at once: [[Wardbound Minions]] (in <b>1.0.0</b> lost Repeatable and gained the <b>Cold</b> tag, so it scales with +Cold!), [[Triskelion Cascade]] (turns your next Cascadable spell into a 6-ray star around you!) and [[Skyfall]] (Glory for Ward spent → Verisium meteor!).",
+    "Ward refill: [[Animus Exchange]] (Overflow!), [[Olroth's Resolve]] (% Runic Ward regen)."
   ],
   "caveats": [
-    "<b>Обязательный тест пула!</b> Без узлов [[Runic Ward]] (ascendancy / дерево) база 50–100 с [[Svalinn]] мала для спама — нужен <code>Animus Exchange</code> + Overflow и много <b>не-CI</b> Life (с CI 1 HP <code>Animus Exchange</code> бесполезен!).",
-    "В [[Svalinn]] высокий STR-порог на базе Tower Shield — считать атрибуты в PoB2."
+    "<b>Mandatory pool test!</b> Without [[Runic Ward]] nodes (ascendancy / tree) the 50–100 base from [[Svalinn]] is too small for spamming: you need <code>Animus Exchange</code> + Overflow and plenty of <b>non-CI</b> Life (with CI at 1 HP <code>Animus Exchange</code> is useless!).",
+    "[[Svalinn]] has a high STR requirement on its Tower Shield base: calculate attributes in PoB2."
   ],
   "profile": {
     "dmg": 3,

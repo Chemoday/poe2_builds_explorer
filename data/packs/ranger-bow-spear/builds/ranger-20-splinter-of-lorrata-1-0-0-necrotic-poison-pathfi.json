@@ -3,8 +3,8 @@
   "id": "ranger-20-splinter-of-lorrata-1-0-0-necrotic-poison-pathfi",
   "legacyId": 20,
   "kind": "build",
-  "title": "Splinter of Lorrata (реворк 1.0.0: Necrotic Poison!) + Pathfinder",
-  "short": "Бесконечные стаки Necrotic Poison с дистанции без Overwhelming Toxicity",
+  "title": "Splinter of Lorrata (1.0.0 rework: Necrotic Poison!) + Pathfinder",
+  "short": "Unlimited ranged Necrotic Poison stacks without Overwhelming Toxicity",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Реворк 1.0.0: теперь Necrotic Poison вместо старого infinite regular poison.",
+  "statusNote": "1.0.0 rework: now Necrotic Poison instead of the old infinite regular poison.",
   "tags": [
     "1.0.0 Rework",
     "Necrotic Poison",
@@ -45,15 +45,15 @@
   "flow": [
     [
       "Whirlwind Lance (1.0.0 Proj!)",
-      "Дистанционный спам Projectile-хитов"
+      "Ranged Projectile hit spam"
     ],
     [
       "Splinter of Lorrata (1.0.0)",
-      "100% шанс → Necrotic Poison (без капа)"
+      "100% chance → Necrotic Poison (uncapped)"
     ],
     [
-      "Бонус Pathfinder",
-      "Свободны 2 очка (не нужен Overwhelming)"
+      "Pathfinder bonus",
+      "2 points freed (Overwhelming not needed)"
     ],
     [
       "Legacy of Bushwhack + Necrosectomy",
@@ -61,12 +61,12 @@
     ]
   ],
   "mechanics": [
-    "Патч 1.0.0 переработал [[Splinter of Lorrata]]: вместо старого бесконечного обычного Poison теперь **любой ваш Poison становится [[Necrotic Poison]]** (также не ограничен капом стаков, но **не может spread'иться**).",
-    "Это освобождает [[Pathfinder]] от обязательного Overwhelming Toxicity — очки уходят в [[Sustainable Practices]], [[Running Assault]] или [[Acidic Concoction]].",
-    "[[Whirlwind Lance]] в 1.0.0 перевели с melee на **Projectile Damage**, а штраф скорости при броске снизили с 70% до 50%!"
+    "Patch 1.0.0 reworked [[Splinter of Lorrata]]: instead of the old unlimited regular Poison, **any Poison you inflict now becomes [[Necrotic Poison]]** (also not limited by the stack cap, but it **cannot be spread**).",
+    "This frees [[Pathfinder]] from the mandatory Overwhelming Toxicity: the points go into [[Sustainable Practices]], [[Running Assault]] or [[Acidic Concoction]].",
+    "In 1.0.0 [[Whirlwind Lance]] was changed from melee to **Projectile Damage**, and the throwing speed penalty was reduced from 70% to 50%!"
   ],
   "caveats": [
-    "[[Twister]] в 1.0.0 понерфлен (80–232% → 65–171%, интервал хитов 0.66s → 1s) — лучше использовать его как дополнение к [[Whirlwind Lance]] / [[Storm Lance]]."
+    "[[Twister]] was nerfed in 1.0.0 (80–232% → 65–171%, hit interval 0.66s → 1s): better used as an addition to [[Whirlwind Lance]] / [[Storm Lance]]."
   ],
   "profile": {
     "dmg": 4,

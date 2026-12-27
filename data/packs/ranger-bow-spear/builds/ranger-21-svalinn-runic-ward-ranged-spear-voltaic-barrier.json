@@ -4,7 +4,7 @@
   "legacyId": 21,
   "kind": "build",
   "title": "Svalinn + Runic Ward Ranged Spear (Voltaic Barrier + Rain of Blades)",
-  "short": "То, что невозможно на луке: щит Svalinn открывает Runic Ward скиллы!",
+  "short": "What a bow cannot do: the Svalinn shield unlocks Runic Ward skills!",
   "classes": [
     "Ranger"
   ],
@@ -16,12 +16,12 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить реальный пул и регенерацию Runic Ward под Voltaic Barrier / Rain of Blades.",
+  "statusNote": "Verify the real Runic Ward pool and regeneration for Voltaic Barrier / Rain of Blades.",
   "tags": [
     "1.0.0 Tech",
     "Runic Ward",
     "Spear + Shield",
-    "Нужен тест в игре"
+    "Needs in-game test"
   ],
   "primaryIcons": [
     "Svalinn",
@@ -47,26 +47,26 @@
       "+(50–100) max Runic Ward + Lucky Block"
     ],
     [
-      "Voltaic Barrier (стена)",
-      "Копья сквозь стену триггерят Voltaic Beam"
+      "Voltaic Barrier (wall)",
+      "Spears through the wall trigger Voltaic Beam"
     ],
     [
       "Rain of Blades (59 Ward)",
-      "232% blades (0.3s CD) на каждый Projectile hit"
+      "232% blades (0.3s CD) on every Projectile hit"
     ],
     [
       "Animus Splinters",
-      "Копия бросает сокетнутое копьё"
+      "The mirage throws the socketed spear"
     ]
   ],
   "mechanics": [
-    "Поскольку Spear — **одноручное** оружие, щит [[Svalinn]] (Lv60: **+(50–100) max Runic Ward**, Lucky Block, 0–20% урона от заблокированных хитов) полностью легален!",
-    "[[Voltaic Barrier]] ставит электрическую стену (6m, 6s): брошенные **сквозь неё копья** триггерят Voltaic Beam on Hit (125% Attack dmg, 3 Chain, +3 цели, 100% Phys → Lightning!).",
-    "[[Rain of Blades]] (59 Ward на L20) обрушивает 232% Attack blades с 0.3s CD на всех врагов, задетых Projectile Attacks (плюс `all_damage_can_pin`)."
+    "Since a Spear is a **one-handed** weapon, the [[Svalinn]] shield (Lv60: **+(50–100) max Runic Ward**, Lucky Block, 0–20% damage taken from blocked hits) is fully legal!",
+    "[[Voltaic Barrier]] places an electric wall (6m, 6s): spears thrown **through it** trigger Voltaic Beam on Hit (125% Attack dmg, 3 Chain, +3 targets, 100% Phys → Lightning!).",
+    "[[Rain of Blades]] (59 Ward at L20) drops 232% Attack blades with a 0.3s CD on all enemies hit by Projectile Attacks (plus `all_damage_can_pin`)."
   ],
   "caveats": [
-    "На L20 [[Voltaic Barrier]] стоит **108 Ward**, а [[Svalinn]] даёт 50–100 — обязательно либо держать гем ниже L20, либо добирать max Runic Ward / Cost Efficiency, и обеспечить реген через [[Olroth's Resolve]].",
-    "Проверить требования по Strength для [[Svalinn]]."
+    "At L20 [[Voltaic Barrier]] costs **108 Ward**, while [[Svalinn]] gives 50–100: either keep the gem below L20 or gain more max Runic Ward / Cost Efficiency, and secure regeneration via [[Olroth's Resolve]].",
+    "Check the Strength requirement of [[Svalinn]]."
   ],
   "profile": {
     "dmg": 5,

@@ -3,8 +3,8 @@
   "id": "ranger-30-4-volt-salvo-lunar-bombardment-electromagnetism",
   "legacyId": 30,
   "kind": "build",
-  "title": "4 скрытых саппорта: Volt, Salvo, Lunar Bombardment, Electromagnetism",
-  "short": "+40% Extra Lightning за 10m бега, +6 стрел, Moonbeam 389% и стяжка",
+  "title": "4 Hidden Supports: Volt, Salvo, Lunar Bombardment, Electromagnetism",
+  "short": "+40% Extra Lightning per 10m of running, +6 arrows, 389% Moonbeam and a pull",
   "classes": [
     "Ranger"
   ],
@@ -13,7 +13,7 @@
   "round": "R4",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Все 4 саппорта есть в poe2.sqlite; точный шаг Chain у Volt проверить на геме.",
+  "statusNote": "All 4 supports are in poe2.sqlite; check the exact Chain step of Volt on the gem.",
   "tags": [
     "Supports",
     "Clear",
@@ -45,30 +45,30 @@
   ],
   "flow": [
     [
-      "Volt (10m движения = 40 Charge)",
-      "+40% Extra Lightning + доп. Chain'ы"
+      "Volt (10m of movement = 40 Charge)",
+      "+40% Extra Lightning + extra Chains"
     ],
     [
-      "Salvo (до 6 Seal'ов, 1/s)",
-      "+6 стрел в случайные стороны"
+      "Salvo (up to 6 Seals, 1/s)",
+      "+6 arrows in random directions"
     ],
     [
       "Lunar Bombardment (Frenzy)",
-      "Moonbeam: 389% Attack dmg + 8 лучей"
+      "Moonbeam: 389% Attack dmg + 8 beams"
     ],
     [
       "Electromagnetism (≥3 Shocked)",
-      "Стяжка Shocking Rift (2.5m, лимит 3)"
+      "Shocking Rift pull (2.5m, limit 3)"
     ]
   ],
   "mechanics": [
-    "[[Volt]] (T2): копит 4 Voltaic Charge за метр (кап 40 = всего 10m!). Сжигает всё на выстрел ради **+40% Extra Lightning** и доп. Chain'ов — имба с [[Running Assault]] / [[Rhoa Mount]] / [[Spiral Volley]].",
-    "[[Salvo]] (T3): до 6 Seal'ов (по 1/с) → +6 доп. снарядов (случайное направление; пробовать на [[Blazing Vortex]] / [[Tornado Shot]] / [[Lightning Arrow]]).",
-    "[[Lunar Bombardment]] (T2): при генерации Frenzy Charge даёт бафф → следующие атаки триггерят **Moonbeam** (2.0s CD, **389% Attack dmg** на L20, +8 лучей!).",
-    "[[Electromagnetism]] (T3): удар рядом с ≥3 Shocked/Electrocuted врагами (4m) триггерит **Shocking Rift** (стяжка 2.5m, лимит 3)."
+    "[[Volt]] (T2): builds 4 Voltaic Charge per metre (cap 40 = just 10m!). Consumes everything on a shot for **+40% Extra Lightning** and extra Chains; excellent with [[Running Assault]] / [[Rhoa Mount]] / [[Spiral Volley]].",
+    "[[Salvo]] (T3): up to 6 Seals (1/s each) → +6 extra projectiles (random direction; try it on [[Blazing Vortex]] / [[Tornado Shot]] / [[Lightning Arrow]]).",
+    "[[Lunar Bombardment]] (T2): gaining a Frenzy Charge grants a buff → your next attacks trigger **Moonbeam** (2.0s CD, **389% Attack dmg** at L20, +8 beams!).",
+    "[[Electromagnetism]] (T3): a hit near ≥3 Shocked/Electrocuted enemies (4m) triggers **Shocking Rift** (2.5m pull, limit 3)."
   ],
   "caveats": [
-    "[[Salvo]] не поддерживает скиллы с Cooldown или встроенными Seal'ами (например, [[Freezing Salvo]])."
+    "[[Salvo]] does not support skills with a Cooldown or built-in Seals (for example, [[Freezing Salvo]])."
   ],
   "profile": {
     "dmg": 4,

@@ -4,7 +4,7 @@
   "legacyId": 37,
   "kind": "build",
   "title": "The Pandemonius (1.0.0!) + The Deepest Tower + Blessed Bonds",
-  "short": "Инверсия резистов по Frozen + Heart of Ice + все враги в Presence на Low Life (+30% more Execute III!)",
+  "short": "Resistance inversion vs Frozen + Heart of Ice + all enemies in Presence on Low Life (+30% more Execute III!)",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "deprecated",
-  "statusNote": "DEPRECATED (2026-12-27): The Deepest Tower and Blessed Bonds are currently unobtainable: 0 Trade2 listings, unknown to poe.ninja filters, no poe2scout price. The build cannot be assembled as written. The Pandemonius (2× в builds.sqlite на Witchhunter!), The Deepest Tower (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27), Blessed Bonds и Moment of Vulnerability проверены в poe2.sqlite.",
+  "statusNote": "DEPRECATED (2026-12-27): The Deepest Tower and Blessed Bonds are currently unobtainable: 0 Trade2 listings, unknown to poe.ninja filters, no poe2scout price. The build cannot be assembled as written. The Pandemonius (2× in builds.sqlite on Witchhunter!), The Deepest Tower (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27), Blessed Bonds and Moment of Vulnerability verified in poe2.sqlite.",
   "tags": [
     "Deprecated",
     "Always Low-Life",
@@ -50,29 +50,29 @@
   "flow": [
     [
       "The Pandemonius",
-      "1.0.0: [[Heart of Ice]] + 75% Cold Pen + <b>инверсия Res по Frozen!</b>"
+      "1.0.0: [[Heart of Ice]] + 75% Cold Pen + <b>Res inversion vs Frozen!</b>"
     ],
     [
       "The Deepest Tower",
-      "<b>Not seen in sample (0/38 Sorceress sc_trade):</b> враги в Presence = <b>Low Life</b> (всегда!)"
+      "<b>Not seen in sample (0/38 Sorceress sc_trade):</b> enemies in Presence = <b>Low Life</b> (always!)"
     ],
     [
       "Execute III",
-      "+30% more по Low Life (работает с самого первого хита!)"
+      "+30% more vs Low Life (works from the very first hit!)"
     ],
     [
       "Moment of Vulnerability",
-      "Временной клон по Frozen/Electrocuted/Primed (+20% доп. урона!)"
+      "Temporary clone of Frozen/Electrocuted/Primed targets (+20% extra damage!)"
     ]
   ],
   "mechanics": [
-    "[[The Pandemonius]] (реворк <b>1.0.0</b>, уже у 2× Lv92–97 Witchhunter с 50–74k EHP!): даёт [[Heart of Ice]] (саппорты урона починили в <b>1.0.1</b>!), <code>50–100% Cold Res</code>, Blind Chilled, <code>Penetrates 75% Cold Res</code> и <b>инвертирует Ele Res у Frozen врагов</b>.",
-    "[[The Deepest Tower]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>Enemies in your Presence count as being on Low Life</b> — включает [[Execute III]] (<b>+30% more dmg</b>!) на 100% HP боссах и позволяет играть вплотную с [[Ice Nova]] / [[Frost Wall]]. (Альтернативный шлем: [[Myris Uxor]] с <code>Executioner</code> Buff для настоящего добивания.)",
-    "[[Blessed Bonds]] автоматически накладывают <b>все 3 Exposure</b> (Ignite→Cold, Shock→Fire, Crit→Lightning!), а [[Moment of Vulnerability]] спавнит временной клон цели, переносящий +20% доп. урона."
+    "[[The Pandemonius]] (<b>1.0.0</b> rework, already on 2× Lv92–97 Witchhunter with 50–74k EHP!): grants [[Heart of Ice]] (damage supports fixed in <b>1.0.1</b>!), <code>50–100% Cold Res</code>, Blind Chilled, <code>Penetrates 75% Cold Res</code> and <b>inverts the Ele Res of Frozen enemies</b>.",
+    "[[The Deepest Tower]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>Enemies in your Presence count as being on Low Life</b>: enables [[Execute III]] (<b>+30% more dmg</b>!) on bosses at 100% HP and supports close-range play with [[Ice Nova]] / [[Frost Wall]]. (Alternative helmet: [[Myris Uxor]] with the <code>Executioner</code> Buff for a true finisher.)",
+    "[[Blessed Bonds]] automatically apply <b>all 3 Exposures</b> (Ignite→Cold, Shock→Fire, Crit→Lightning!), and [[Moment of Vulnerability]] spawns a temporary clone of the target that transfers +20% extra damage."
   ],
   "caveats": [
-    "<b>Критично (#93):</b> не совмещайте [[The Pandemonius]] с [[Blessed Bonds]] / Exposure / Hypothermia вслепую — если резист цели уже отрицательный, инверсия способна сыграть <b>против вас</b>! Проверить в PoB2/игре.",
-    "[[The Deepest Tower]] режет Presence AoE на <b>-50%</b> — работает только в ближне-средней дистанции (идеально под [[Ice Nova]], плохо для оффскрин [[Spark]])."
+    "<b>Critical (#93):</b> do not blindly combine [[The Pandemonius]] with [[Blessed Bonds]] / Exposure / Hypothermia: if the target's resistance is already negative, the inversion can work <b>against you</b>! Verify in PoB2/in game.",
+    "[[The Deepest Tower]] cuts Presence AoE by <b>-50%</b>: it only works at close to medium range (ideal for [[Ice Nova]], bad for offscreen [[Spark]])."
   ],
   "profile": {
     "dmg": 5,

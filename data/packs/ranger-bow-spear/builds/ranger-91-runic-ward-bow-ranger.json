@@ -3,8 +3,8 @@
   "id": "ranger-91-runic-ward-bow-ranger",
   "legacyId": 91,
   "kind": "trap",
-  "title": "Ловушка: Runic Ward скиллы на чистом Bow Ranger",
-  "short": "Olroth's Resolve не даёт max Runic Ward > 0; щит Svalinn с луком запрещён",
+  "title": "Trap: Runic Ward skills on a pure Bow Ranger",
+  "short": "Olroth's Resolve does not give max Runic Ward > 0; the Svalinn shield cannot be used with a bow",
   "classes": [
     "Ranger"
   ],
@@ -13,10 +13,10 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Зато на одноручном Thrown Spear (см. #21) Svalinn работает легально!",
+  "statusNote": "But on a one-handed Thrown Spear (see #21) Svalinn works legally!",
   "tags": [
-    "Отсеяно для Bow",
-    "Решено на Spear"
+    "Rejected for Bow",
+    "Solved on Spear"
   ],
   "primaryIcons": [
     "Rain of Blades",
@@ -34,22 +34,22 @@
   "flow": [
     [
       "Bow (2H)",
-      "Щит Svalinn нельзя"
+      "Svalinn shield not allowed"
     ],
     [
       "Olroth's Resolve",
-      "Лишь % регена от max Ward"
+      "Only % regen of max Ward"
     ],
     [
-      "Итог",
-      "Пул ~0 (перейти на Spear #21)"
+      "Result",
+      "Pool ~0 (switch to Spear #21)"
     ]
   ],
   "mechanics": [
-    "[[Rain of Blades]] (59 Ward), [[Voltaic Barrier]] (108 Ward) и [[Animus Splinters]] требуют реального пула [[Runic Ward]], которого у Ranger с луком почти нет (основной источник — Infiltrator или щит [[Svalinn]])."
+    "[[Rain of Blades]] (59 Ward), [[Voltaic Barrier]] (108 Ward) and [[Animus Splinters]] need a real [[Runic Ward]] pool, which a bow Ranger barely has (the main sources are Infiltrator or the [[Svalinn]] shield)."
   ],
   "caveats": [
-    "Для Runic Ward билда на Ranger берите одноручное Spear + [[Svalinn]] (#21)."
+    "For a Runic Ward build on Ranger, use a one-handed Spear + [[Svalinn]] (#21)."
   ],
   "profile": {
     "dmg": 0,

@@ -4,7 +4,7 @@
   "legacyId": 9,
   "kind": "build",
   "title": "The Whispering Ice (Heart of Ice fixed 1.0.1!) + Taryn's Shiver",
-  "short": "Int-stack, 50–60% Exposure, Heart of Ice с саппортами и +100% dmg по Frozen",
+  "short": "Int stacking, 50–60% Exposure, Heart of Ice with supports and +100% dmg vs Frozen",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "1.0.1 починил поддержку damage-саппортов для Heart of Ice на The Whispering Ice.",
+  "statusNote": "1.0.1 fixed damage support compatibility for Heart of Ice on The Whispering Ice.",
   "tags": [
     "1.0.1 Fix",
     "Int-Stack",
@@ -47,24 +47,24 @@
     ],
     [
       "Heart of Ice (1.0.1 fix)",
-      "Теперь работают саппорты урона!"
+      "Damage supports now work!"
     ],
     [
       "Icestorm + Comet",
-      "Массовый Freeze по экрану"
+      "Mass Freeze across the screen"
     ],
     [
-      "Свап → Taryn's Shiver",
-      "Frozen враги получают +100% inc Damage"
+      "Swap → Taryn's Shiver",
+      "Frozen enemies take +100% inc Damage"
     ]
   ],
   "mechanics": [
-    "**Фикс 1.0.1:** [[Heart of Ice]] на [[The Whispering Ice]] (и [[The Pandemonius]]) теперь поддерживает **damage-модифицирующие саппорты**!",
-    "[[The Whispering Ice]] даёт `+(5–7)` Cold Spell levels, `2% inc Spell Damage per 10 Int` и **50–60% Elemental Exposure on Hit**.",
-    "На weapon-swap (или отдельно) [[Taryn's Shiver]] увеличивает урон по Frozen-целям на **+100%**, плюс 1.0.1 [[Stormweaver]] (`Shaper of Storms` + `Heavy Snows`)."
+    "**1.0.1 fix:** [[Heart of Ice]] on [[The Whispering Ice]] (and [[The Pandemonius]]) now accepts **damage-modifying supports**!",
+    "[[The Whispering Ice]] gives `+(5–7)` Cold Spell levels, `2% inc Spell Damage per 10 Int` and **50–60% Elemental Exposure on Hit**.",
+    "On weapon swap (or on its own) [[Taryn's Shiver]] increases damage against Frozen targets by **+100%**, plus 1.0.1 [[Stormweaver]] (`Shaper of Storms` + `Heavy Snows`)."
   ],
   "caveats": [
-    "Штраф -10–20% Cast Speed на [[The Whispering Ice]] нужно закрывать деревом/кольцами/ассенданси."
+    "The -10–20% Cast Speed penalty on [[The Whispering Ice]] must be covered by the tree/rings/ascendancy."
   ],
   "profile": {
     "dmg": 4,

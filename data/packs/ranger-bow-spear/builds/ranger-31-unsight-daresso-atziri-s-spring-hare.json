@@ -3,8 +3,8 @@
   "id": "ranger-31-unsight-daresso-atziri-s-spring-hare",
   "legacyId": 31,
   "kind": "build",
-  "title": "Защитные и джевел-энэйблеры: Unsight, Daresso, Atziri's, Spring Hare",
-  "short": "Анти-крит/анти-ailment метки, Life-резерв Spirit, Lucky/Unlucky, Necrosectomy",
+  "title": "Defensive and Jewel Enablers: Unsight, Daresso, Atziri's, Spring Hare",
+  "short": "Anti-crit/anti-ailment marks, Life reservation for Spirit, Lucky/Unlucky, Necrosectomy",
   "classes": [
     "Ranger"
   ],
@@ -13,7 +13,7 @@
   "round": "R4",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Пассивки и уники проверены в poe2.sqlite.",
+  "statusNote": "Passives and uniques verified in poe2.sqlite.",
   "tags": [
     "Defenses",
     "Utility",
@@ -57,29 +57,29 @@
   "flow": [
     [
       "Unsight + Solerai's Radiance",
-      "Враги не критуют и не вешают DoT"
+      "Enemies cannot crit or inflict DoTs"
     ],
     [
       "Atziri's Communion (Lineage)",
-      "Резерв Life = 66% от Spirit-резерва"
+      "Life reservation = 66% of the Spirit reservation"
     ],
     [
       "Daresso's Defiance + Glancing Blows",
-      "Armour → Ele Dmg от Chance to Deflect"
+      "Armour → Ele Dmg from Chance to Deflect"
     ],
     [
       "Flesh Crucible / Black Insignia",
-      "Случайный Keystone / Tailwind Pathfinder'у"
+      "Random Keystone / Tailwind for Pathfinder"
     ]
   ],
   "mechanics": [
-    "**[[Unsight]] + [[Solerai's Radiance]]:** помеченные враги не могут критовать, соседи Blinded — а пояс запрещает Blinded врагам накладывать Damaging Ailments (+80–100% faster Ignite по ним!).",
-    "**[[Atziri's Communion]]:** резервирует Life (66% от базового Spirit-резерва) вместо Spirit → лишний [[Trinity]] / [[Mirage Deadeye]] / [[Azmerian Swarms]] (1.0.1 fix как undamageable minions!).",
-    "**[[Daresso's Defiance]] + [[The Black Insignia]] + [[The Spring Hare]]:** Armour → Ele Dmg от Deflect, Tailwind для [[Pathfinder]], 20% Lucky свой урон / 20% Unlucky враги.",
-    "**Прочее:** [[Necrosectomy]] (+45% Impale Mag от [[Necrotic Poison]]), [[Sevira's Devotion]] (Blood Nova 264% от 25% current Life), [[Corpsewade]] ([[Decompose]] при кайте), [[The Lethal Draw]] + [[Belly of the Beast]] (instant Overflow flask!), [[Painter's Servant]] + [[Doomfletch]] + [[Trinity]], [[Flesh Crucible]] (случайный Keystone без pathing)."
+    "**[[Unsight]] + [[Solerai's Radiance]]:** marked enemies cannot crit and their neighbours are Blinded, while the belt prevents Blinded enemies from inflicting Damaging Ailments (+80–100% faster Ignite against them!).",
+    "**[[Atziri's Communion]]:** reserves Life (66% of the base Spirit reservation) instead of Spirit → an extra [[Trinity]] / [[Mirage Deadeye]] / [[Azmerian Swarms]] (1.0.1 fix as undamageable minions!).",
+    "**[[Daresso's Defiance]] + [[The Black Insignia]] + [[The Spring Hare]]:** Armour → Ele Dmg from Deflect, Tailwind for [[Pathfinder]], 20% Lucky own damage / 20% Unlucky enemies.",
+    "**Other:** [[Necrosectomy]] (+45% Impale Mag from [[Necrotic Poison]]), [[Sevira's Devotion]] (Blood Nova 264% from 25% current Life), [[Corpsewade]] ([[Decompose]] while kiting), [[The Lethal Draw]] + [[Belly of the Beast]] (instant Overflow flask!), [[Painter's Servant]] + [[Doomfletch]] + [[Trinity]], [[Flesh Crucible]] (random Keystone without pathing)."
   ],
   "caveats": [
-    "[[Hinekora's Sight]] использовать ТОЛЬКО при уже высоком крите (Bullseye / Sandstorm Visage) — иначе штраф 50% less Crit Dmg Bonus за каждый реролл съест весь урон!"
+    "Use [[Hinekora's Sight]] ONLY with an already high crit chance (Bullseye / Sandstorm Visage): otherwise the 50% less Crit Dmg Bonus penalty per reroll eats all the damage!"
   ],
   "profile": {
     "dmg": 5,

@@ -3,8 +3,8 @@
   "id": "ranger-8-windripper-perfect-squall-slivertongue-drillneck",
   "legacyId": 8,
   "kind": "build",
-  "title": "Windripper (Perfect Squall) и Slivertongue + Drillneck",
-  "short": "Бесконечный Pen по Shocked/Chilled ИЛИ каскад Fork → Pierce ALL → Return",
+  "title": "Windripper (Perfect Squall) and Slivertongue + Drillneck",
+  "short": "Infinite Pen vs Shocked/Chilled OR a Fork → Pierce ALL → Return cascade",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Windripper ещё нет в Data/Uniques/ pinned PoB2; Slivertongue+Drillneck — #36 в discover.",
+  "statusNote": "Windripper is not yet in Data/Uniques/ of the pinned PoB2; Slivertongue+Drillneck is #36 in discover.",
   "tags": [
     "1.0.0 New",
     "Discover #36",
@@ -48,7 +48,7 @@
     ],
     [
       "Perfect Squall (Wind)",
-      "Поглощает Elemental Ground / Whirlwind"
+      "Consumes Elemental Ground / Whirlwind"
     ],
     [
       "Slivertongue + Drillneck",
@@ -56,15 +56,15 @@
     ],
     [
       "Split Shot (+75%)",
-      "+доп. снаряд на Fork → стек крита/урона"
+      "+extra projectile on Fork → stacking crit/damage"
     ]
   ],
   "mechanics": [
-    "[[Windripper]] (новый 1.0.0 Greatbow, Lv54): **30% Extra Lightning**, **30% Extra Cold**, **infinite Lightning Pen** по Shocked и **infinite Cold Pen** по Chilled, + Level 19 [[Perfect Squall]] (канальный шквал, распадающийся на 5 скваллов; берёт элемент от [[Charged Mark]] или [[Whirlwind Lance]] по свапу).",
-    "[[Slivertongue]] + [[Drillneck]] (`discover` #36): стрелы Fork → Pierce ALL → Return (после 2–4 Pierce), каждый Pierce даёт **+42–64% inc Damage и Crit** + Deflection Rating от 24–32% Evasion. Усиливается нотаблом [[Split Shot]] (+75% доп. снаряд при Fork)."
+    "[[Windripper]] (new 1.0.0 Greatbow, Lv54): **30% Extra Lightning**, **30% Extra Cold**, **infinite Lightning Pen** vs Shocked and **infinite Cold Pen** vs Chilled, + Level 19 [[Perfect Squall]] (a channelled squall that splits into 5 squalls; takes its element from [[Charged Mark]] or a weapon-swapped [[Whirlwind Lance]]).",
+    "[[Slivertongue]] + [[Drillneck]] (`discover` #36): arrows Fork → Pierce ALL → Return (after 2–4 Pierces), each Pierce gives **+42–64% inc Damage and Crit** + Deflection Rating from 24–32% Evasion. Boosted by the [[Split Shot]] notable (+75% extra projectile on Fork)."
   ],
   "caveats": [
-    "[[Slivertongue]] + [[Drillneck]] слабо работает по голому одиночному боссу без аддов (Fork/Pierce не на чем стакать) — нужна вторая связка или [[Tornado Shot]]."
+    "[[Slivertongue]] + [[Drillneck]] is weak against a lone boss without adds (nothing to stack Fork/Pierce on): you need a second setup or [[Tornado Shot]]."
   ],
   "profile": {
     "dmg": 4,

@@ -4,7 +4,7 @@
   "legacyId": 3,
   "kind": "build",
   "title": "The Burden of Shadows (Life Cost → +200% Extra Chaos) & Atziri's Rule",
-  "short": "Конверт манакоста в Life Cost: 600 HP за каст = +200% Extra Chaos!",
+  "short": "Mana cost converted to Life Cost: 600 HP per cast = +200% Extra Chaos!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "Atziri's Rule понерфлен в 1.0.0 (Mirror of Refraction больше не размножает снаряды цепным взрывом).",
+  "statusNote": "Atziri's Rule was nerfed in 1.0.0 (Mirror of Refraction no longer multiplies projectiles through chained explosions).",
   "tags": [
     "Life-Cost",
     "Chaos",
@@ -49,10 +49,10 @@
     ],
     [
       "The Covenant (+100% Life Cost)",
-      "600 Life Cost за спелл!"
+      "600 Life Cost per spell!"
     ],
     [
-      "Бонус посоха",
+      "Staff bonus",
       "1% Extra Chaos / 3 Life = +200% Extra!"
     ],
     [
@@ -61,13 +61,13 @@
     ]
   ],
   "mechanics": [
-    "[[The Burden of Shadows]] (Chiming Staff, Lv56): конвертит манакост в Life Cost и даёт **+1% Extra Chaos за каждые 3 Life Cost** (чем дороже спелл, тем сильнее бьёт!).",
-    "В паре с [[The Covenant]] (10% Spell Damage Leeched as Life + +100% Mana Cost как Extra Life Cost) и [[Original Sin]] (1.0.0: Chaos Res врагов в Presence = 0!).",
-    "Альтернативный посох: [[Atziri's Rule]] (`+(3–5)` Corrupted Spell Gems + **+80–120% Extra Physical** для спеллов за Life + [[Mirror of Refraction]])."
+    "[[The Burden of Shadows]] (Chiming Staff, Lv56): converts mana cost to Life Cost and gives **+1% Extra Chaos per 3 Life Cost** (the more expensive the spell, the harder it hits!).",
+    "Paired with [[The Covenant]] (10% Spell Damage Leeched as Life + +100% Mana Cost as Extra Life Cost) and [[Original Sin]] (1.0.0: Chaos Res of enemies in Presence = 0!).",
+    "Alternative staff: [[Atziri's Rule]] (`+(3–5)` Corrupted Spell Gems + **+80–120% Extra Physical** for spells that cost Life + [[Mirror of Refraction]])."
   ],
   "caveats": [
-    "В 1.0.0 [[Mirror of Refraction]] на [[Atziri's Rule]] больше **не создаёт** доп. снаряды при взрыве зеркал.",
-    "Следите за self-damage на [[Chronomancer]] (`Phased Form` + Recoup + [[Temporal Rift]])!"
+    "In 1.0.0 [[Mirror of Refraction]] on [[Atziri's Rule]] **no longer creates** extra projectiles when mirrors explode.",
+    "Watch the self-damage on [[Chronomancer]] (`Phased Form` + Recoup + [[Temporal Rift]])!"
   ],
   "profile": {
     "dmg": 5,

@@ -3,8 +3,8 @@
   "id": "sorc-11-dusk-vigil-ember-fusillade-the-searing-touch-sol",
   "legacyId": 11,
   "kind": "build",
-  "title": "Dusk Vigil (авто-Ember Fusillade) + The Searing Touch + Solerai's Spite",
-  "short": "Каждый спелл бесплатно триггерит Ember Fusillade + спред Ignite 1.5m/1s",
+  "title": "Dusk Vigil (auto-Ember Fusillade) + The Searing Touch + Solerai's Spite",
+  "short": "Every spell triggers a free Ember Fusillade + 1.5m/1s Ignite spread",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Сигнал discover #123 (Dusk Vigil).",
+  "statusNote": "Discover signal #123 (Dusk Vigil).",
   "tags": [
     "Discover #123",
     "Fire",
@@ -44,24 +44,24 @@
       "+30–50% Extra Fire + Trigger Fusillade"
     ],
     [
-      "Любой спам-спелл",
-      "Бесплатные самонаводящиеся угли"
+      "Any spammable spell",
+      "Free homing embers"
     ],
     [
       "Spirits of Solerai",
-      "Ещё и духи кастуют Spiritfire!"
+      "Spirits also cast Spiritfire!"
     ],
     [
-      "Альт.: The Searing Touch",
-      "100% Flammability/Ignite + спред"
+      "Alt: The Searing Touch",
+      "100% Flammability/Ignite + spread"
     ]
   ],
   "mechanics": [
-    "[[Dusk Vigil]] (`discover` #123) даёт +30–50% Extra Fire и **триггерит [[Ember Fusillade]] на КАЖДЫЙ каст спелла** (идеально кормится [[Spirits of Solerai]]!).",
-    "[[The Searing Touch]] — альтернатива под чистый Ignite-спред (+100% Flammability, +100% Ignite, [[Solar Orb]], [[Solerai's Spite]])."
+    "[[Dusk Vigil]] (`discover` #123) gives +30–50% Extra Fire and **triggers [[Ember Fusillade]] on EVERY spell cast** (fed perfectly by [[Spirits of Solerai]]!).",
+    "[[The Searing Touch]] is the alternative for pure Ignite spread (+100% Flammability, +100% Ignite, [[Solar Orb]], [[Solerai's Spite]])."
   ],
   "caveats": [
-    "Если нужен щит/Focus под EHP — проверять, не лучше ли [[Ashcaller]] (#7)."
+    "If you need a shield/Focus for EHP, check whether [[Ashcaller]] (#7) is better."
   ],
   "profile": {
     "dmg": 4,

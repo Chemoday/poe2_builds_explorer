@@ -4,7 +4,7 @@
   "legacyId": 28,
   "kind": "build",
   "title": "Explosive Concoction + Celestial + Arakaali's Gift + Glowswarm",
-  "short": "L27–30 = 688–860% Fire + Mana Flask кормит и Life (60%), и Guard (100%)!",
+  "short": "L27–30 = 688–860% Fire + the Mana Flask feeds both Life (60%) and Guard (100%)!",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R4",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить округление Widowhail × (+1 Proj на колчане) для Concoctions.",
+  "statusNote": "Verify Widowhail × (+1 Proj on quiver) rounding for Concoctions.",
   "tags": [
     "1.0.0 Buffed",
     "Concoction",
@@ -41,8 +41,8 @@
   ],
   "flow": [
     [
-      "Mana Regen Rate стек",
-      "Celestial Concoction → размер Mana Flask"
+      "Mana Regen Rate stacking",
+      "Celestial Concoction → Mana Flask size"
     ],
     [
       "Arakaali's Gift (1.0.0 buff)",
@@ -54,16 +54,16 @@
     ],
     [
       "Explosive Concoction L27–30",
-      "688–860% Fire + до 6 Mini Flasks"
+      "688–860% Fire + up to 6 Mini Flasks"
     ]
   ],
   "mechanics": [
-    "[[Explosive Concoction]] не зависит от урона оружия! На L20: 408% (461–691 Fire); на L27: **688% (720–1080)**; на L30: **860% (846–1269)** + до 6 Mini Flasks (4 база + 2 Q) по Ignited целям.",
-    "Флакон-танк движок: [[Celestial Concoction]] (`Mana Regen Rate` → восстановление Mana Flask!) + [[The Cup Runneth Over]] + [[Arakaali's Gift]] (1.0.0: 15–20% → **40–60% в Life**) + [[Glowswarm]] (**100% в Guard** на 4s!).",
-    "Сверху можно пристегнуть [[Ambrosia I]] (тратит 14% макс. зарядов Mana Flask → **+2% Extra Lightning за заряд**) или [[Ambrosia II]] (35% → +1% за заряд)."
+    "[[Explosive Concoction]] does not depend on weapon damage! At L20: 408% (461–691 Fire); at L27: **688% (720–1080)**; at L30: **860% (846–1269)** + up to 6 Mini Flasks (4 base + 2 Q) vs Ignited targets.",
+    "Flask tank engine: [[Celestial Concoction]] (`Mana Regen Rate` → Mana Flask recovery!) + [[The Cup Runneth Over]] + [[Arakaali's Gift]] (1.0.0: 15–20% → **40–60% to Life**) + [[Glowswarm]] (**100% as Guard** for 4s!).",
+    "You can also add [[Ambrosia I]] (spends 14% of max Mana Flask charges → **+2% Extra Lightning per charge**) or [[Ambrosia II]] (35% → +1% per charge)."
   ],
   "caveats": [
-    "По `mod_tiers`: на Quivers максимум **+1 Projectile**, а на Bows/Spears моды +4 Proj и +2 Attack делят одно семейство `IncreaseSocketedGemLevel`."
+    "Per `mod_tiers`: Quivers have at most **+1 Projectile**, and on Bows/Spears the +4 Proj and +2 Attack mods share one `IncreaseSocketedGemLevel` family."
   ],
   "profile": {
     "dmg": 5,

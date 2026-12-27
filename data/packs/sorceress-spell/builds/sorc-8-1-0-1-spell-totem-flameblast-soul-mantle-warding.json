@@ -4,7 +4,7 @@
   "legacyId": 8,
   "kind": "build",
   "title": "1.0.1 Spell Totem + Flameblast + Soul Mantle + Warding Fetish",
-  "short": "В 1.0.1 починили Flameblast на тотемах — больше не нужно стоять на месте!",
+  "short": "1.0.1 fixed Flameblast on totems: no more standing still!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Фикс Spell Totem + Flameblast вышел только в 1.0.1!",
+  "statusNote": "The Spell Totem + Flameblast fix only arrived in 1.0.1!",
   "tags": [
     "1.0.1 Fix",
     "Totems",
@@ -45,29 +45,29 @@
   "flow": [
     [
       "Infusion of Power (d=16)",
-      "Power Charges для вызова Spell Totem"
+      "Power Charges to summon the Spell Totem"
     ],
     [
       "Soul Mantle + Ancestral Bond",
-      "+1 Limit / 2× Limit (75 Spirit/тотем)"
+      "+1 Limit / 2× Limit (75 Spirit/totem)"
     ],
     [
       "Spell Totem + Flameblast (1.0.1 fix)",
-      "Сами заряжают взрыв — вы бегаете!"
+      "They charge the explosion while you run around!"
     ],
     [
       "Warding Fetish + Tawhoa's Tending",
-      "+30% dmg/Curse на вас + взрыв тотема"
+      "+30% dmg/Curse on you + totem explosion"
     ]
   ],
   "mechanics": [
-    "**Фикс 1.0.1:** [[Spell Totem]] теперь корректно кастует **[[Flameblast]]** — главная проблема кастеров (стоять и чаннелить) полностью исчезла!",
-    "[[Soul Mantle]] даёт +75 Spirit, +1 Max Totems и вешает на вас случайные проклятия при смерти тотемов — нотабл [[Warding Fetish]] (`d=18`) превращает это в **+30% inc Damage ЗА КАЖДОЕ проклятие на вас** + 60% ES с Focus!",
-    "Добавьте [[Tawhoa's Tending]] (взрыв тотемов при смерти) и [[The Searing Touch]] (или [[Blackflame Covenant]] для Chaos Ignite!)."
+    "**1.0.1 fix:** [[Spell Totem]] now casts **[[Flameblast]]** correctly: the main caster problem (standing still and channelling) is completely gone!",
+    "[[Soul Mantle]] gives +75 Spirit, +1 Max Totems and applies random curses to you when totems die; the [[Warding Fetish]] notable (`d=18`) turns this into **+30% inc Damage PER curse on you** + 60% ES from Focus!",
+    "Add [[Tawhoa's Tending]] (totems explode on death) and [[The Searing Touch]] (or [[Blackflame Covenant]] for Chaos Ignite!)."
   ],
   "caveats": [
-    "[[Ancestral Bond]] резервирует **75 Spirit за каждый тотем** — заранее посчитать Spirit-пул (либо играть только через [[Soul Mantle]] без [[Ancestral Bond]]!).",
-    "Подбирать способ чистки/редукции проклятий с [[Soul Mantle]] ([[Warding Fetish]] даёт -30% эффекта)."
+    "[[Ancestral Bond]] reserves **75 Spirit per totem**: calculate your Spirit pool in advance (or play with [[Soul Mantle]] only, without [[Ancestral Bond]]!).",
+    "Find a way to cleanse/reduce the curses from [[Soul Mantle]] ([[Warding Fetish]] gives -30% effect)."
   ],
   "profile": {
     "dmg": 5,

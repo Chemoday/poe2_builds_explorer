@@ -4,7 +4,7 @@
   "legacyId": 29,
   "kind": "build",
   "title": "Shattered Moon (Frigid Wand!): Cold-Bleed Crit Sorceress",
-  "short": "Не в выборке (0/38 Sorceress sc_trade)! Новая 1.0.0 палочка (не лук!): +51–63% more Cold, Bleed на критах спеллами + Bloodmoon Crystals",
+  "short": "Not in sample (0/38 Sorceress sc_trade)! New 1.0.0 wand (not a bow!): +51–63% more Cold, Bleed on spell crits + Bloodmoon Crystals",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Shattered Moon — новый 1.0.0 Frigid Wand (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27). Точные моды проверены в poe2.sqlite + patch_feed; проверить в игре скейлинг Bloodmoon Crystals от Spell/Cold. Live ladder (item only): Shattered Moon 13/10,241 ascended Sorceress; 159/248,394 total. Combo: Shattered Moon + The Pandemonius 3 total; Shattered Moon + Apron of Emiran 0 (poe.ninja, 2026-12-27).",
+  "statusNote": "Shattered Moon is a new 1.0.0 Frigid Wand (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27). Exact mods verified in poe2.sqlite + patch_feed; verify Bloodmoon Crystals scaling from Spell/Cold in game. Live ladder (item only): Shattered Moon 13/10,241 ascended Sorceress; 159/248,394 total. Combo: Shattered Moon + The Pandemonius 3 total; Shattered Moon + Apron of Emiran 0 (poe.ninja, 2026-12-27).",
   "tags": [
     "Rare on ladder",
     "New 1.0.0 Wand",
@@ -62,29 +62,29 @@
   "flow": [
     [
       "Shattered Moon",
-      "<b>Frigid Wand!</b> 51–63% more Cold Spell + 25–50% Bleed на Spell Crit!"
+      "<b>Frigid Wand!</b> 51–63% more Cold Spell + 25–50% Bleed on Spell Crit!"
     ],
     [
       "Arohongui's Bloodmoon",
-      "Накапливаемый шар луны с Cold AoE + Aggravate Bleed на Frozen!"
+      "A growing moon orb with Cold AoE + Aggravate Bleed on Frozen!"
     ],
     [
       "Bloodmoon Crystals",
-      "Авто-триггер при попадании по <b>Bleeding И Frozen</b> цели!"
+      "Auto-triggers on hitting a target that is <b>Bleeding AND Frozen</b>!"
     ],
     [
       "Apron of Emiran",
-      "Гарантированный Aggravate Bleed + [[Heavy Snows]] (2 Chill)!"
+      "Guaranteed Aggravate Bleed + [[Heavy Snows]] (2 Chill)!"
     ]
   ],
   "mechanics": [
-    "[[Shattered Moon]] — это <b>Frigid Wand</b> (добавлен в <b>1.0.0</b>, не найден в выборке: <b>0/38 Sorceress sc_trade, 2026-12-27</b>): <b>(51–63)% more Spell Cold Damage</b>, 25–50% шанс Bleed на Spell Crit, <b>Cold Damage Contributes to Bleeding Magnitude</b>, <b>Aggravate Bleeding on targets you Freeze</b> и авто-триггер [[Bloodmoon Crystals]] по целям, на которых одновременно висят <b>Bleed + Freeze</b>.",
-    "На Sorceress это ощущается естественнее лука: встроенные крит-ноды, [[Ice Nova]] / [[Frostbolt]] / [[Frost Wall]] мгновенно фризят и критуют, а [[Arohongui's Bloodmoon]] растёт с каждым перекастом!",
-    "Под [[Stormweaver]] <b>1.0.1</b> объединённый [[Shaper of Storms]] даёт бесплатный путь сразу к [[Heavy Snows]] + [[Strike Twice]]; альтернатива — [[Disciple of Varashta]] с CI и Focus в оффхэнде."
+    "[[Shattered Moon]] is a <b>Frigid Wand</b> (added in <b>1.0.0</b>, not found in the sample: <b>0/38 Sorceress sc_trade, 2026-12-27</b>): <b>(51–63)% more Spell Cold Damage</b>, 25–50% chance to Bleed on Spell Crit, <b>Cold Damage Contributes to Bleeding Magnitude</b>, <b>Aggravate Bleeding on targets you Freeze</b> and auto-triggered [[Bloodmoon Crystals]] on targets that have both <b>Bleed + Freeze</b>.",
+    "On a Sorceress it feels more natural than a bow: native crit nodes, and [[Ice Nova]] / [[Frostbolt]] / [[Frost Wall]] freeze and crit instantly, while [[Arohongui's Bloodmoon]] grows with every recast!",
+    "On [[Stormweaver]] <b>1.0.1</b> the merged [[Shaper of Storms]] gives a free path straight to [[Heavy Snows]] + [[Strike Twice]]; the alternative is [[Disciple of Varashta]] with CI and an offhand Focus."
   ],
   "caveats": [
-    "Помнить про <b>ловушку инверсии резистов</b>, если ставите [[The Pandemonius]] рядом с Exposure / Hypothermia (см. #93).",
-    "<code>Arohongui's Bloodmoon</code> и <code>Bloodmoon Crystals</code> имеют <code>is_live_poe2=0</code> в таблице gems (как скиллы с уника), проверить в игре совместимые саппорты (особенно не-Cold/Bleed!)."
+    "Remember the <b>resistance inversion trap</b> if you use [[The Pandemonius]] alongside Exposure / Hypothermia (see #93).",
+    "<code>Arohongui's Bloodmoon</code> and <code>Bloodmoon Crystals</code> have <code>is_live_poe2=0</code> in the gems table (as unique-granted skills): verify compatible supports in game (especially non-Cold/Bleed ones!)."
   ],
   "profile": {
     "dmg": 5,
@@ -105,9 +105,9 @@
   "deepGuide": {
     "skills": [
       {
-        "name": "Arohongui's Bloodmoon (Встроенный Cold-нюк)",
+        "name": "Arohongui's Bloodmoon (Built-in Cold nuke)",
         "role": "MAIN",
-        "meta": "Копится с каждым перекастом → летит в цель",
+        "meta": "Grows with every recast → flies at the target",
         "coreGems": [
           "Arohongui's Bloodmoon",
           "Considered Casting",
@@ -118,12 +118,12 @@
           "Freeze",
           "Spell Cascade"
         ],
-        "notes": "Встроен в <b>Shattered Moon</b>; проверить в игре, какие exactly саппорты поддерживают рост стадий Bloodmoon."
+        "notes": "Built into <b>Shattered Moon</b>; verify in game exactly which supports work with Bloodmoon stage growth."
       },
       {
-        "name": "Триггер-двигатель Bleed + Freeze",
+        "name": "Bleed + Freeze trigger engine",
         "role": "CORE",
-        "meta": "Частые крит-хиты по уже замороженным врагам!",
+        "meta": "Frequent crit hits on already frozen enemies!",
         "coreGems": [
           "Ice Nova",
           "Freeze",
@@ -136,53 +136,53 @@
           "Spell Cascade",
           "Uhtred's Constellation"
         ],
-        "notes": "Каждое попадание по <b>Bleeding + Frozen</b> цели запускает <b>Bloodmoon Crystals</b>, которые взрываются Physical AoE от ожидаемого урона Bleed!"
+        "notes": "Every hit on a <b>Bleeding + Frozen</b> target triggers <b>Bloodmoon Crystals</b>, which explode in a Physical AoE based on the expected Bleed damage!"
       },
       {
-        "name": "Bloodmoon Crystals (Пассивный взрыв)",
+        "name": "Bloodmoon Crystals (Passive explosion)",
         "role": "TRIGGER",
-        "meta": "Сам Bleed не накладывает — только взрывает чужой Bleed!",
+        "meta": "Does not inflict Bleed itself, only detonates existing Bleed!",
         "coreGems": [
           "Bloodmoon Crystals"
         ],
         "altGems": [],
-        "notes": "Масштабировать именно величину Cold-критов и Bleed Magnitude, а не длительность кристаллов."
+        "notes": "Scale Cold crit size and Bleed Magnitude, not crystal duration."
       }
     ],
     "gear": [
       {
         "slot": "Wand",
         "tier": "CORE",
-        "choice": "Shattered Moon (ролл 58–63% more Cold, 40–50% Bleed on Crit)",
+        "choice": "Shattered Moon (58–63% more Cold, 40–50% Bleed on Crit roll)",
         "alt": "—",
-        "notes": "Незаменимое ядро: весь Cold урон автоматически идёт в Bleeding Magnitude!"
+        "notes": "The irreplaceable core: all Cold damage automatically contributes to Bleeding Magnitude!"
       },
       {
         "slot": "Offhand (Focus)",
         "tier": "CORE",
-        "choice": "Редкий Crit / +Spell / ES Focus",
-        "alt": "Effigy of Cruelty (+Critical Weakness на критах!)",
-        "notes": "Focus + Crit на спеллы стабильно поддерживает 100% аптайм Bleed на боссах."
+        "choice": "Rare Crit / +Spell / ES Focus",
+        "alt": "Effigy of Cruelty (+Critical Weakness on crits!)",
+        "notes": "Focus + spell Crit keeps 100% Bleed uptime on bosses."
       },
       {
         "slot": "Body Armour",
         "tier": "BIS",
         "choice": "Apron of Emiran (Aggravate Bleed + Evasion/ES)",
-        "alt": "Редкая ES-броня со Spirit",
-        "notes": "Даёт постоянный Aggravate даже между заморозками (на боссах с высоким Freeze Threshold)."
+        "alt": "Rare ES body armour with Spirit",
+        "notes": "Gives constant Aggravate even between Freezes (on bosses with a high Freeze Threshold)."
       },
       {
         "slot": "Amulet / Gloves",
         "tier": "BIS",
-        "choice": "The Pandemonius (1.0.0) или редкий +3 Spell / Crit / Spirit",
-        "alt": "Maligaro's Virtuosity (250% Crit Multi) или Blueflame Bracers",
-        "notes": "С <b>The Pandemonius</b> не стакайте слепо Exposure — проверьте инверсию резистов!"
+        "choice": "The Pandemonius (1.0.0) or a rare with +3 Spell / Crit / Spirit",
+        "alt": "Maligaro's Virtuosity (250% Crit Multi) or Blueflame Bracers",
+        "notes": "With <b>The Pandemonius</b>, do not blindly stack Exposure: check the resistance inversion!"
       }
     ],
     "treeStages": [
       {
-        "stage": "1. Крит + Freeze",
-        "goal": "Высокий базовый Spell Crit для срабатывания 25–50% Bleed",
+        "stage": "1. Crit + Freeze",
+        "goal": "High base Spell Crit to trigger the 25–50% Bleed",
         "nodes": [
           {
             "name": "Rhythm of Ice",
@@ -203,7 +203,7 @@
       },
       {
         "stage": "2. Ascendancy",
-        "goal": "Stormweaver 1.0.1 (двойной Chill + Shock) или CI-танк Varashta",
+        "goal": "Stormweaver 1.0.1 (double Chill + Shock) or a CI Varashta tank",
         "nodes": [
           {
             "name": "Shaper of Storms",
@@ -225,20 +225,20 @@
     ],
     "progression": [
       {
-        "tier": "1. Проверка",
+        "tier": "1. Test",
         "items": "Shattered Moon + Crit Focus + Ice Nova / Frostbolt",
-        "result": "Замерить в игре прок Bloodmoon Crystals на боссах и реальный DPS Bleed"
+        "result": "Measure Bloodmoon Crystals procs on bosses and real Bleed DPS in game"
       },
       {
-        "tier": "2. Лейт",
-        "items": "Apron of Emiran / +3 Spirit амулет + Maligaro's Virtuosity + High-ES",
-        "result": "Взрывной гибрид Cold Hit + Aggravated Bleed + Bloodmoon Crystals"
+        "tier": "2. Late",
+        "items": "Apron of Emiran / +3 Spirit amulet + Maligaro's Virtuosity + High-ES",
+        "result": "Explosive hybrid of Cold Hit + Aggravated Bleed + Bloodmoon Crystals"
       }
     ],
     "dontTake": [
-      "Не брать Crimson Assault — он режет базу Bleed до 1 секунды и может ломать аптайм комбо Bleed+Freeze!",
-      "Не брать Elemental Focus на скилл-триггер, если он блокирует Freeze.",
-      "Не ставить The Pandemonius вслепую поверх Hypothermia + Exposure — проверить инверсию резистов!"
+      "Do not take Crimson Assault: it cuts base Bleed to 1 second and can break Bleed+Freeze combo uptime!",
+      "Do not put Elemental Focus on the trigger skill if it blocks Freeze.",
+      "Do not blindly add The Pandemonius on top of Hypothermia + Exposure: check the resistance inversion!"
     ]
   }
 }

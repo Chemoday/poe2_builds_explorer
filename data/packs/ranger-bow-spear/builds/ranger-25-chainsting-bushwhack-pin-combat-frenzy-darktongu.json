@@ -4,7 +4,7 @@
   "legacyId": 25,
   "kind": "build",
   "title": "Chainsting / Bushwhack (Pin) + Combat Frenzy + Darktongue's Reproach",
-  "short": "Бесконечный Pin → Frenzy для Lance-скиллов + Spell Bone Spire",
+  "short": "Endless Pin → Frenzy for Lance skills + Spell Bone Spire",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить частоту проков Combat Frenzy + Bone Spire на боссах.",
+  "statusNote": "Verify Combat Frenzy + Bone Spire proc rates on bosses.",
   "tags": [
     "Pin",
     "Frenzy Loop",
@@ -45,7 +45,7 @@
   "flow": [
     [
       "Chainsting / Bushwhack",
-      "Весь урон (или Phys) копит Pin"
+      "All damage (or Phys) builds Pin"
     ],
     [
       "Combat Frenzy",
@@ -53,20 +53,20 @@
     ],
     [
       "Glacial / Storm / Lightning",
-      "Трата Frenzy (+Thrilling Chase)"
+      "Frenzy spender (+Thrilling Chase)"
     ],
     [
       "Darktongue's Reproach",
-      "Сжигает Pin → Bone Spire (15% Crit)"
+      "Consumes Pin → Bone Spire (15% Crit)"
     ]
   ],
   "mechanics": [
-    "[[Chainsting]] (Hunting Spear): весь урон от хитов идёт в [[Pin]] buildup. Универсальная замена для любого физ-копья: руна [[Legacy of Bushwhack]] в ботинки (`Physical Damage is Pinning`).",
-    "Каждый Pin кормит [[Combat Frenzy]] → бесконечные Frenzy Charges для [[Glacial Lance]], [[Storm Lance]] и [[Lightning Spear]] + [[Avidity]] / [[Thrilling Chase]].",
-    "На втором скилле [[Darktongue's Reproach]] сжигает Pin и спамит Bone Spire (L20: 473–709 Phys Spell, 15% base Crit)."
+    "[[Chainsting]] (Hunting Spear): all damage from hits contributes to [[Pin]] buildup. A universal substitute for any phys spear: the [[Legacy of Bushwhack]] rune in boots (`Physical Damage is Pinning`).",
+    "Every Pin feeds [[Combat Frenzy]] → endless Frenzy Charges for [[Glacial Lance]], [[Storm Lance]] and [[Lightning Spear]] + [[Avidity]] / [[Thrilling Chase]].",
+    "On the second skill, [[Darktongue's Reproach]] consumes Pin and spams Bone Spire (L20: 473–709 Phys Spell, 15% base Crit)."
   ],
   "caveats": [
-    "Bone Spire не скейлится Attack-уроном; на одиночном боссе учитывать Pin Threshold и кулдаун [[Combat Frenzy]]."
+    "Bone Spire does not scale with Attack damage; on a single boss, account for the Pin Threshold and the [[Combat Frenzy]] cooldown."
   ],
   "profile": {
     "dmg": 4,

@@ -4,7 +4,7 @@
   "legacyId": 19,
   "kind": "build",
   "title": "Spire of Ire (Helix Spear) + Chaotic Surge",
-  "short": "Lucky Phys + каждый Frenzy-бросок даёт 2 взрывающихся Chaos-снаряда",
+  "short": "Lucky Phys + every Frenzy throw yields 2 exploding Chaos projectiles",
   "classes": [
     "Ranger"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить новый 1.0.0 implicit Helix Spear и Chaos-скейлинг Chaotic Surge.",
+  "statusNote": "Verify the new 1.0.0 Helix Spear implicit and Chaotic Surge Chaos scaling.",
   "tags": [
     "1.0.0 New Implicit",
     "Chaos",
@@ -52,29 +52,29 @@
   ],
   "flow": [
     [
-      "Frenzy-бросок копья",
+      "Frenzy spear throw",
       "Lightning / Glacial / Storm / Whirlwind"
     ],
     [
       "Spire of Ire",
-      "Потребление Charge → 2 Chaos Surges"
+      "Charge consumption → 2 Chaos Surges"
     ],
     [
       "Chaotic Surge",
-      "Взрыв 1.8m (100% Chaos) на конце полёта"
+      "1.8m explosion (100% Chaos) at the end of flight"
     ],
     [
       "Original Sin (1.0.0)",
-      "0 Chaos Res у врагов в Presence"
+      "0 Chaos Res on enemies in Presence"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 база Helix Spear (Lv61) получила implicit **Physical Damage with Hits is Lucky**.",
-    "[[Spire of Ire]] добавляет 167–201 to 267–333 flat Chaos, включает **Life Leech с Chaos** и при каждом потреблении Charge триггерит [[Chaotic Surge]] (+2 Surges) — ваши метательные копья **взрываются на конце полёта** (1.8m, 100% Phys → Chaos).",
-    "На [[Deadeye]] — через [[Avidity]] + [[Thrilling Chase]] + [[Sniper's Mark]]; на [[Pathfinder]] — через [[Path Seeker]] → [[Withering Disintegration]] + [[Original Sin]] (1.0.0: Chaos Res врагов в Presence = 0!) + [[Ming's Heart]]."
+    "In 1.0.0 the Helix Spear base (Lv61) received the implicit **Physical Damage with Hits is Lucky**.",
+    "[[Spire of Ire]] adds 167–201 to 267–333 flat Chaos, enables **Life Leech from Chaos** and triggers [[Chaotic Surge]] (+2 Surges) on every Charge consumption: your thrown spears **explode at the end of flight** (1.8m, 100% Phys → Chaos).",
+    "On [[Deadeye]]: via [[Avidity]] + [[Thrilling Chase]] + [[Sniper's Mark]]; on [[Pathfinder]]: via [[Path Seeker]] → [[Withering Disintegration]] + [[Original Sin]] (1.0.0: Chaos Res of enemies in Presence = 0!) + [[Ming's Heart]]."
   ],
   "caveats": [
-    "В оффхэнд доступны щиты/баклеры ([[Sunsplinter]], [[Mahuxotl's Machination]], [[Idol of Greust]]), что сильно поднимает выживаемость по сравнению с луком."
+    "The offhand can hold shields/bucklers ([[Sunsplinter]], [[Mahuxotl's Machination]], [[Idol of Greust]]), which greatly improves survivability compared to a bow."
   ],
   "profile": {
     "dmg": 5,

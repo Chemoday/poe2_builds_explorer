@@ -3,8 +3,8 @@
   "id": "ranger-1-cold-bleed-shattered-moon-nighthowl",
   "legacyId": 1,
   "kind": "build",
-  "title": "Cold-Bleed Лучник: Shattered Moon + Nighthowl",
-  "short": "Ice Shot + Escape Shot + Rain of Arrows → Cold-Bleed → Blood Moon & Haemocrystals (без Freezing Salvo!)",
+  "title": "Cold-Bleed Archer: Shattered Moon + Nighthowl",
+  "short": "Ice Shot + Escape Shot + Rain of Arrows → Cold-Bleed → Blood Moon & Haemocrystals (no Freezing Salvo!)",
   "classes": [
     "Ranger"
   ],
@@ -16,12 +16,12 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Shattered Moon и Windripper ещё нет в Data/Uniques/ pinned PoB2 (только FlavourText.lua + poe2.sqlite). Цены Liquid Emotions — live economy из poe2 wiki anoint.",
+  "statusNote": "Shattered Moon and Windripper are not yet in Data/Uniques/ of the pinned PoB2 (only FlavourText.lua + poe2.sqlite). Liquid Emotions prices are live economy values from poe2 wiki anoint.",
   "tags": [
-    "★ Подробный гайд",
+    "★ Detailed guide",
     "1.0.0 New",
     "Cold-Bleed",
-    "Без Freezing Salvo",
+    "No Freezing Salvo",
     "Fragment"
   ],
   "primaryIcons": [
@@ -111,11 +111,11 @@
   "flow": [
     [
       "Ice Shot / Escape Shot",
-      "Надёжный hit + Freeze (+585% на Escape)"
+      "Reliable hit + Freeze (+585% on Escape)"
     ],
     [
       "Nighthowl",
-      "100% Bleed при Freeze"
+      "100% Bleed on Freeze"
     ],
     [
       "Shattered Moon",
@@ -127,16 +127,16 @@
     ]
   ],
   "mechanics": [
-    "Без [[Freezing Salvo]]: основу держат надёжные [[Ice Shot]] (`344%`, `80% Phys → Cold`, `25% more Freeze`, конус из 7 осколков), [[Escape Shot]] (`+585% more Freeze`, `7 → 11` Ice Fragments!) и [[Rain of Arrows]] (`3.6m`, хит каждые `0.12s`, `+150%` с Frenzy).",
-    "Keystone [[Arcane Archery]] (`d=11` от старта Ranger) даёт носить [[Shattered Moon]] (Wand) вместе с луком вместо Quiver; [[Nighthowl]] гарантирует [[Bleeding]] на каждый Freeze.",
-    "[[Shattered Moon]] позволяет Cold-урону скейлить Bleed (30%/s pre-mit, 8s на монстрах!), сразу делает его [[Aggravated]] при заморозке и каждые `0.33s` спавнит Blood Moon Crystals (`4 → 8` осколков по `9%` оставшегося Bleed!).",
-    "[[Open Wound II]] на [[Ice Shot]] удлиняет Bleed и повышает **входящий Physical урон** — усиливает сразу **оба** типа осколков (Blood Moon + [[Haemocrystals]], у которого `+2` снаряда по Aggravated → до `10` осколков!).",
-    "Дерево + Anoint: [[Avalanche]] (`d=20`), [[Hoarfrost]] (`d=20`, `+3` осколка!), [[Heavy Frost]] (`d=23`), а [[Shattering Claws]] (`d=33`, `20%` двойной взрыв!) берём Anoint'ом на [[Nighthowl]] (~`0.57 div`)."
+    "No [[Freezing Salvo]]: the core is the reliable [[Ice Shot]] (`344%`, `80% Phys → Cold`, `25% more Freeze`, cone of 7 shards), [[Escape Shot]] (`+585% more Freeze`, `7 → 11` Ice Fragments!) and [[Rain of Arrows]] (`3.6m`, a hit every `0.12s`, `+150%` with Frenzy).",
+    "The [[Arcane Archery]] keystone (`d=11` from the Ranger start) lets you wield [[Shattered Moon]] (Wand) together with a bow in place of a Quiver; [[Nighthowl]] guarantees [[Bleeding]] on every Freeze.",
+    "[[Shattered Moon]] lets Cold damage scale Bleed (30%/s pre-mit, 8s on monsters!), immediately makes it [[Aggravated]] on Freeze, and spawns Blood Moon Crystals every `0.33s` (`4 → 8` shards at `9%` of the remaining Bleed each!).",
+    "[[Open Wound II]] on [[Ice Shot]] extends Bleed and raises **Physical damage taken**, boosting **both** shard types at once (Blood Moon + [[Haemocrystals]], which gets `+2` projectiles against Aggravated → up to `10` shards!).",
+    "Tree + Anoint: [[Avalanche]] (`d=20`), [[Hoarfrost]] (`d=20`, `+3` shards!), [[Heavy Frost]] (`d=23`), while [[Shattering Claws]] (`d=33`, `20%` double detonation!) is taken as an Anoint on [[Nighthowl]] (~`0.57 div`)."
   ],
   "caveats": [
-    "[[Arcane Archery]] забирает Quiver и режет бонусы Wand на `50% less` — проверить в игре, не ломает ли штраф бинарные/триггерные строки [[Shattered Moon]].",
-    "[[Haemocrystals]]: в описании гема нет потребления Bleed, но внутренний stat_id называется `consume_bleed_to_create_X_haemocrystals` — проверить за 1 минуту в игре! Если ест Bleed, оставить на отдельном финишере.",
-    "НЕ брать [[Crimson Assault]] (режет Bleed `8s → 1s`, убивая урон Blood Moon в 8 раз!), [[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] (`faster`), [[Elemental Focus]] (отключает Freeze), [[Plaguefinger]] и [[See Red]] (несовместим с [[Ice Shot]])."
+    "[[Arcane Archery]] takes the Quiver slot and cuts Wand bonuses by `50% less`: check in game whether the penalty breaks the binary/trigger lines of [[Shattered Moon]].",
+    "[[Haemocrystals]]: the gem description does not mention consuming Bleed, but the internal stat_id is `consume_bleed_to_create_X_haemocrystals`. A 1-minute in-game check! If it does eat Bleed, keep it on a separate finisher.",
+    "Do NOT take [[Crimson Assault]] (cuts Bleed `8s → 1s`, reducing Blood Moon damage 8 times!), [[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] (`faster`), [[Elemental Focus]] (disables Freeze), [[Plaguefinger]] or [[See Red]] (incompatible with [[Ice Shot]])."
   ],
   "profile": {
     "dmg": 5,
@@ -158,7 +158,7 @@
     "skills": [
       {
         "name": "Ice Shot",
-        "role": "Основной клир + аппликатор Cold-Bleed",
+        "role": "Main clear + Cold-Bleed applicator",
         "meta": "L20: 344% dmg · 80% Phys → Cold · 25% more Freeze · 50% more Chill · 7 shards",
         "coreGems": [
           "Open Wound II",
@@ -174,11 +174,11 @@
           "Frost Nexus",
           "Deep Cuts II"
         ],
-        "notes": "Быстрый, комфортный, отлично попадает. [[Open Wound II]] удлиняет Bleed и повышает входящий Phys-урон от обоих видов кристаллов. [[Deep Cuts II]] — опция для теста в игре (больше Bleed за счёт штрафа hit-урона). НЕ ставить [[Elemental Focus]] или [[Haemocrystals]] на главный [[Ice Shot]]!"
+        "notes": "Fast, comfortable, hits reliably. [[Open Wound II]] extends Bleed and raises Phys damage taken from both crystal types. [[Deep Cuts II]] is an option to test in game (more Bleed at the cost of a hit damage penalty). Do NOT put [[Elemental Focus]] or [[Haemocrystals]] on the main [[Ice Shot]]!"
       },
       {
         "name": "Escape Shot",
-        "role": "Кнопка гарантированной заморозки + 11 осколков",
+        "role": "Guaranteed Freeze button + 11 shards",
         "meta": "L20: 265% dmg · +585% more Freeze · 2.4m AoE · 7→11 Ice Fragments (245%)",
         "coreGems": [
           "Freeze",
@@ -192,12 +192,12 @@
           "Magnified Area II",
           "Ice Bite II"
         ],
-        "notes": "Вместо Freezing Salvo! Отпрыжка + мгновенный Freeze даже на плотных Rare/Unique (Q 20%: +120% more Freeze Buildup). С [[Avalanche]] (+1) и [[Hoarfrost]] (+3) выпускает до 11 Ice Fragments. При желании [[Long Fuse II]] + [[Glaciated]] разгоняет AoE и урон задержки."
+        "notes": "Replaces Freezing Salvo! Leap back + instant Freeze even on tanky Rares/Uniques (Q 20%: +120% more Freeze Buildup). With [[Avalanche]] (+1) and [[Hoarfrost]] (+3) it releases up to 11 Ice Fragments. Optionally, [[Long Fuse II]] + [[Glaciated]] boosts AoE and delayed damage."
       },
       {
         "name": "Rain of Arrows",
-        "role": "Босс-прокер кристаллов (Blood Moon + Haemocrystals)",
-        "meta": "L20: 181% dmg · 39 стрел · зона 3.6m · хит каждые 0.12s · +150% с Frenzy",
+        "role": "Boss crystal proccer (Blood Moon + Haemocrystals)",
+        "meta": "L20: 181% dmg · 39 arrows · 3.6m area · a hit every 0.12s · +150% with Frenzy",
         "coreGems": [
           "Haemocrystals",
           "Concentrated Area",
@@ -210,12 +210,12 @@
           "Freeze",
           "Magnified Area II"
         ],
-        "notes": "Невозможно промахнуться! Поливает босса каждые 0.12s, выжимая максимум из CD Blood Moon Crystals (0.33s) и [[Haemocrystals]] (0.5s, 4+2 Aggravated + 4 с дерева = до 10 осколков!). Сам скилл не накладывает Bleed (штраф [[Haemocrystals]]), поэтому Bleed поддерживает [[Ice Shot]] / [[Escape Shot]]."
+        "notes": "Impossible to miss! Rains on the boss every 0.12s, getting the most out of the CD of Blood Moon Crystals (0.33s) and [[Haemocrystals]] (0.5s, 4+2 Aggravated + 4 from the tree = up to 10 shards!). The skill itself does not inflict Bleed ([[Haemocrystals]] penalty), so Bleed is maintained by [[Ice Shot]] / [[Escape Shot]]."
       },
       {
         "name": "Called Shots",
-        "role": "Опциональный бафф + авто-метка Deadeye",
-        "meta": "Auto-Mark в 10m · +10 Critical Weakness с Bullseye",
+        "role": "Optional buff + Deadeye auto-mark",
+        "meta": "Auto-Mark within 10m · +10 Critical Weakness with Bullseye",
         "coreGems": [
           "Freezing Mark",
           "Eternal Mark",
@@ -226,12 +226,12 @@
           "Sniper's Mark",
           "Ice-Tipped Arrows"
         ],
-        "notes": "[[Freezing Mark]] даёт +20% Freeze buildup и бафф Extra Cold; [[Sniper's Mark]] (1.0.0: 3 Frenzy на Unique!) кормит усиленный [[Rain of Arrows]]. [[Mark of Siphoning II]] закрывает Leech Life+Mana. Отдельным слотом можно держать [[Ice-Tipped Arrows]] на доп. Ice Fragments."
+        "notes": "[[Freezing Mark]] gives +20% Freeze buildup and an Extra Cold buff; [[Sniper's Mark]] (1.0.0: 3 Frenzy on Uniques!) feeds the empowered [[Rain of Arrows]]. [[Mark of Siphoning II]] covers Life+Mana Leech. [[Ice-Tipped Arrows]] can take a separate slot for extra Ice Fragments."
       },
       {
         "name": "Mirage Deadeye",
-        "role": "Spirit / Meta / Поддержка",
-        "meta": "Копия стреляет Rain of Arrows / Ice Shot (починено в 1.0.0!)",
+        "role": "Spirit / Meta / Support",
+        "meta": "The mirage fires Rain of Arrows / Ice Shot (fixed in 1.0.0!)",
         "coreGems": [
           "Ice Shot",
           "Prolonged Duration II"
@@ -241,7 +241,7 @@
           "Combat Frenzy",
           "Cast on Freeze"
         ],
-        "notes": "Также обязательно [[Herald of Ice]] (30 Spirit — цепочка Shatter на клире), опционально [[Combat Frenzy]] (если не используете [[Sniper's Mark]]) и [[Cast on Freeze]] (поддерживать Cold-спелл, который Spell-критами обновляет Bleed с [[Shattered Moon]]!)."
+        "notes": "Also mandatory: [[Herald of Ice]] (30 Spirit, Shatter chain for clear). Optional: [[Combat Frenzy]] (if you do not use [[Sniper's Mark]]) and [[Cast on Freeze]] (support a Cold spell whose Spell crits refresh Bleed through [[Shattered Moon]]!)."
       }
     ],
     "gear": [
@@ -250,67 +250,67 @@
         "tier": "CORE",
         "choice": "Rare Cultist Bow / Double Limb Bow → Windripper",
         "alt": "['Windripper']",
-        "notes": "На старте: Cultist Bow (1.0.0: 6.5% base Crit!) или Double Limb Bow (20–25% Repeat) с высоким Phys/Cold DPS, Crit, AS, +Projectile Levels. Эндгейм: [[Windripper]] (Lv54: +30% Extra Cold, +30% Extra Lightning, Infinite Cold Pen по Chilled, +43% Non-Damaging Ailment Mag!)."
+        "notes": "Starter: Cultist Bow (1.0.0: 6.5% base Crit!) or Double Limb Bow (20–25% Repeat) with high Phys/Cold DPS, Crit, AS, +Projectile Levels. Endgame: [[Windripper]] (Lv54: +30% Extra Cold, +30% Extra Lightning, Infinite Cold Pen vs Chilled, +43% Non-Damaging Ailment Mag!)."
       },
       {
         "slot": "Offhand (Wand)",
         "tier": "CORE",
-        "choice": "Shattered Moon (через Arcane Archery)",
+        "choice": "Shattered Moon (via Arcane Archery)",
         "alt": "['Shattered Moon', 'Perfect Glacial Rune', \"Opiloti's Soul Core of Assault\"]",
-        "notes": "Обязательный движок билда (Lv45). Сокеты (половинятся [[Arcane Archery]]): [[Perfect Glacial Rune]] (+9% Extra Cold за сокет после штрафа) или [[Opiloti's Soul Core of Assault]] (25% доп. Frenzy Charge)."
+        "notes": "The mandatory engine of the build (Lv45). Sockets (halved by [[Arcane Archery]]): [[Perfect Glacial Rune]] (+9% Extra Cold per socket after the penalty) or [[Opiloti's Soul Core of Assault]] (25% extra Frenzy Charge)."
       },
       {
         "slot": "Amulet + Anoint",
         "tier": "CORE",
-        "choice": "Nighthowl (Lv42) — ОБЯЗАТЕЛЕН",
+        "choice": "Nighthowl (Lv42), MANDATORY",
         "alt": "['Nighthowl', 'Shattering Claws', 'Congelation', 'Heavy Frost']",
-        "notes": "Anoint (порядок Liquid Emotions важен!):\n• Топ: [[Shattering Claws]] — Concentrated Liquid Fear → Liquid Paranoia → Liquid Envy (~0.57 div, 20% double-detonate!)\n• Бюджет: [[Congelation]] — Diluted Liquid Guilt → Liquid Paranoia → Liquid Despair (~0.19 div, +50% Fragment dmg)\n• Анти-резист боссов: [[Heavy Frost]] — Liquid Despair → Concentrated Liquid Fear → Liquid Paranoia (~0.72 div)."
+        "notes": "Anoint (Liquid Emotions order matters!):\n• Best: [[Shattering Claws]] — Concentrated Liquid Fear → Liquid Paranoia → Liquid Envy (~0.57 div, 20% double-detonate!)\n• Budget: [[Congelation]] — Diluted Liquid Guilt → Liquid Paranoia → Liquid Despair (~0.19 div, +50% Fragment dmg)\n• Against boss resists: [[Heavy Frost]] — Liquid Despair → Concentrated Liquid Fear → Liquid Paranoia (~0.72 div)."
       },
       {
         "slot": "Rings",
         "tier": "CORE",
         "choice": "Venopuncture + Rare (Chaos Res!)",
         "alt": "['Venopuncture']",
-        "notes": "[[Venopuncture]] усиливает Bleed (+15–25%), разгоняет Chill от всего урона по Bleeding и заставляет Bleeding-врагов Shatter (под [[Herald of Ice]]!). Второе кольцо: Life, Ele Res, **Chaos Res** (2× Chaos dmg по ES!), flat Cold/Phys."
+        "notes": "[[Venopuncture]] strengthens Bleed (+15–25%), boosts Chill from all damage against Bleeding enemies and makes Bleeding enemies Shatter (for [[Herald of Ice]]!). Second ring: Life, Ele Res, **Chaos Res** (2× Chaos dmg to ES!), flat Cold/Phys."
       },
       {
         "slot": "Helmet",
         "tier": "CORE",
         "choice": "Sandstorm Visage / Heatshiver / Alpha's Howl",
         "alt": "['Sandstorm Visage', 'Heatshiver', \"Alpha's Howl\"]",
-        "notes": "• [[Sandstorm Visage]] — Blind + Critical Weakness каждую сек.\n• [[Heatshiver]] — Cold → Extra Fire по Chilled.\n• [[Alpha's Howl]] — +60 Spirit под [[Cast on Freeze]] + [[Mirage Deadeye]] + [[Herald of Ice]].\n• Или Rare Evasion/ES (Life + Res + Chaos Res)."
+        "notes": "• [[Sandstorm Visage]] — Blind + Critical Weakness every second.\n• [[Heatshiver]] — Cold → Extra Fire vs Chilled.\n• [[Alpha's Howl]] — +60 Spirit for [[Cast on Freeze]] + [[Mirage Deadeye]] + [[Herald of Ice]].\n• Or Rare Evasion/ES (Life + Res + Chaos Res)."
       },
       {
         "slot": "Body Armour",
         "tier": "CORE",
-        "choice": "Hyrri's Ire или Rare Evasion/ES",
+        "choice": "Hyrri's Ire or Rare Evasion/ES",
         "alt": "[\"Hyrri's Ire\"]",
-        "notes": "[[Hyrri's Ire]] даёт +10–20% Extra Cold, +25% Freeze Dur и 2× Evasion. На поздних картах часто безопаснее Rare Evasion/ES с высоким Life + добором до **75% Chaos Res**."
+        "notes": "[[Hyrri's Ire]] gives +10–20% Extra Cold, +25% Freeze Dur and 2× Evasion. In late maps a Rare Evasion/ES with high Life + a top-up to **75% Chaos Res** is often safer."
       },
       {
         "slot": "Gloves & Boots",
         "tier": "CORE",
-        "choice": "Rare Evasion/ES (НЕ Plaguefinger!)",
+        "choice": "Rare Evasion/ES (NOT Plaguefinger!)",
         "alt": "[]",
-        "notes": "Перчатки: flat Cold/Phys, AS, Crit, Leech/Res. Ботинки: 30%+ MS, Life, Res, Chaos Res. Пояс: Life, Res, Charm slots."
+        "notes": "Gloves: flat Cold/Phys, AS, Crit, Leech/Res. Boots: 30%+ MS, Life, Res, Chaos Res. Belt: Life, Res, Charm slots."
       },
       {
         "slot": "Flasks & Charm",
         "tier": "CORE",
         "choice": "Blood of the Warrior + Ngamahu's Chosen",
         "alt": "['Blood of the Warrior', \"Ngamahu's Chosen\"]",
-        "notes": "[[Ngamahu's Chosen]] мгновенно даёт максимум Rage → [[Nighthowl]] переводит его в **+60% Freeze Buildup** (при 30 Rage)! [[Blood of the Warrior]] отключает естественный спад Rage + 15–30% Recoup. Вторая банка — Rare Mana Flask."
+        "notes": "[[Ngamahu's Chosen]] instantly grants maximum Rage → [[Nighthowl]] turns it into **+60% Freeze Buildup** (at 30 Rage)! [[Blood of the Warrior]] disables natural Rage decay + 15–30% Recoup. Second flask: a Rare Mana Flask."
       }
     ],
     "treeStages": [
       {
-        "stage": "Ранний путь (d = 11–15 от старта Ranger)",
+        "stage": "Early path (d = 11–15 from the Ranger start)",
         "goal": "",
         "nodes": [
           {
             "name": "Arcane Archery",
             "distance": "d=11",
-            "note": "Открывает слот Wand для Shattered Moon"
+            "note": "Unlocks the Wand slot for Shattered Moon"
           },
           {
             "name": "Essence of the Mountain",
@@ -320,7 +320,7 @@
           {
             "name": "Non Lethal",
             "distance": "d=11",
-            "note": "+20% Bleeding Duration (жирнее remaining Bleed!)"
+            "note": "+20% Bleeding Duration (bigger remaining Bleed!)"
           },
           {
             "name": "Perfectly Placed Knife",
@@ -330,13 +330,13 @@
         ]
       },
       {
-        "stage": "Ядро карт (d = 19–23)",
+        "stage": "Mapping core (d = 19–23)",
         "goal": "",
         "nodes": [
           {
             "name": "Deep Freeze",
             "distance": "d=19",
-            "note": "+20% Freeze Buildup, -8% Cold Res по Frozen"
+            "note": "+20% Freeze Buildup, -8% Cold Res vs Frozen"
           },
           {
             "name": "Avalanche",
@@ -346,33 +346,33 @@
           {
             "name": "Hoarfrost",
             "distance": "d=20",
-            "note": "Fragment +3 Projectiles (если не было недавно) + 25% Freeze"
+            "note": "Fragment +3 Projectiles (if none recently) + 25% Freeze"
           },
           {
             "name": "Heavy Frost",
             "distance": "d=23",
-            "note": "Игнор неотрицательных Ele Res по Frozen + 20% Freeze"
+            "note": "Ignore non-negative Ele Res vs Frozen + 20% Freeze"
           }
         ]
       },
       {
-        "stage": "Эндгейм / Anoint (d = 28–36)",
+        "stage": "Endgame / Anoint (d = 28–36)",
         "goal": "",
         "nodes": [
           {
             "name": "Shattering Claws",
             "distance": "d=33 (ANOINT)",
-            "note": "20% шанс двойного взрыва Fragment! (~0.57 div)"
+            "note": "20% chance of a double Fragment detonation! (~0.57 div)"
           },
           {
             "name": "Congelation",
-            "distance": "d=36 (бюдж. Anoint)",
+            "distance": "d=36 (budget Anoint)",
             "note": "+50% Fragment Damage, +30% Detonation Time (~0.19 div)"
           },
           {
             "name": "Glaciated",
             "distance": "d=35",
-            "note": "+10% AoE Fragment за секунду Detonation Time"
+            "note": "+10% Fragment AoE per second of Detonation Time"
           },
           {
             "name": "Inescapable Cold",
@@ -392,12 +392,12 @@
         "nodes": [
           {
             "name": "Deadeye",
-            "distance": "Основной",
-            "note": "[[Gathering Winds]] → [[Endless Munitions]] → [[Called Shots]] + [[Bullseye]] (10 Critical Weakness!) → опц. [[Mirage Deadeye]]"
+            "distance": "Main",
+            "note": "[[Gathering Winds]] → [[Endless Munitions]] → [[Called Shots]] + [[Bullseye]] (10 Critical Weakness!) → opt. [[Mirage Deadeye]]"
           },
           {
             "name": "Pathfinder",
-            "distance": "Танк-альтернатива",
+            "distance": "Tanky alternative",
             "note": "[[Sustainable Practices]] (60% Evasion → Ele DR) + [[Relentless Pursuit]] / [[Running Assault]] + [[Shattering Concoction]] (12% Crit Cold Exposure)"
           }
         ]
@@ -405,34 +405,34 @@
     ],
     "progression": [
       {
-        "tier": "Этап 1 · Lv 1–45",
-        "items": "Кампания (до Shattered Moon)",
-        "result": "Обычный Cold [[Deadeye]]: [[Ice Shot]] + [[Escape Shot]] + [[Herald of Ice]] + [[Freezing Mark]]. Прокладываем путь к [[Arcane Archery]], [[Essence of the Mountain]] и [[Non Lethal]]."
+        "tier": "Stage 1 · Lv 1–45",
+        "items": "Campaign (before Shattered Moon)",
+        "result": "Regular Cold [[Deadeye]]: [[Ice Shot]] + [[Escape Shot]] + [[Herald of Ice]] + [[Freezing Mark]]. Path towards [[Arcane Archery]], [[Essence of the Mountain]] and [[Non Lethal]]."
       },
       {
-        "tier": "Этап 2 · Lv 45–60",
-        "items": "Запуск ядра Cold-Bleed",
-        "result": "Надеваем [[Nighthowl]] (Lv42) и [[Shattered Moon]] (Lv45), включаем [[Arcane Archery]]. Ставим [[Open Wound II]] на [[Ice Shot]], добавляем [[Rain of Arrows]] + [[Haemocrystals]], добираем [[Avalanche]] + [[Hoarfrost]] и бюджетный Anoint [[Congelation]] (~0.19 div)."
+        "tier": "Stage 2 · Lv 45–60",
+        "items": "Cold-Bleed core online",
+        "result": "Equip [[Nighthowl]] (Lv42) and [[Shattered Moon]] (Lv45), enable [[Arcane Archery]]. Put [[Open Wound II]] on [[Ice Shot]], add [[Rain of Arrows]] + [[Haemocrystals]], pick up [[Avalanche]] + [[Hoarfrost]] and the budget Anoint [[Congelation]] (~0.19 div)."
       },
       {
-        "tier": "Этап 3 · Lv 60–80",
-        "items": "Карты T1–T15 и живучесть",
-        "result": "Приоритет выживания: 75% Ele Res + оверкап + **Chaos Res** (2× Chaos dmg по ES!). Добираем [[Venopuncture]], [[Hyrri's Ire]] (или Rare Evasion/ES), связку [[Blood of the Warrior]] + [[Ngamahu's Chosen]] (Rage → Freeze), и переходим на [[Windripper]] / сильный Cultist Bow."
+        "tier": "Stage 3 · Lv 60–80",
+        "items": "T1–T15 maps and survivability",
+        "result": "Survival first: 75% Ele Res + overcap + **Chaos Res** (2× Chaos dmg to ES!). Add [[Venopuncture]], [[Hyrri's Ire]] (or Rare Evasion/ES), the [[Blood of the Warrior]] + [[Ngamahu's Chosen]] pair (Rage → Freeze), and move to [[Windripper]] / a strong Cultist Bow."
       },
       {
-        "tier": "Этап 4 · Эндгейм",
-        "items": "Pinnacle-боссы и минмакс",
-        "result": "Меняем Anoint на [[Shattering Claws]] (~0.57 div; либо [[Heavy Frost]] ~0.72 div, если не взята деревом). Добираем [[Sandstorm Visage]] или [[Alpha's Howl]] (+ [[Cast on Freeze]] / [[Mirage Deadeye]]), [[Perfect Glacial Rune]] в [[Shattered Moon]]."
+        "tier": "Stage 4 · Endgame",
+        "items": "Pinnacle bosses and min-maxing",
+        "result": "Switch the Anoint to [[Shattering Claws]] (~0.57 div; or [[Heavy Frost]] ~0.72 div if not taken on the tree). Add [[Sandstorm Visage]] or [[Alpha's Howl]] (+ [[Cast on Freeze]] / [[Mirage Deadeye]]), and [[Perfect Glacial Rune]] in [[Shattered Moon]]."
       }
     ],
     "dontTake": [
-      "[[Crimson Assault]] — режет базовую длительность Bleed с **8s → 1s** (remaining Bleed падает в 8×, убивая урон Blood Moon Crystals!).",
-      "[[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] — ускоряют тики Bleed («deals damage faster»), быстрее сжигая оставшийся Bleed.",
-      "[[Elemental Focus]] — отключает Freeze (ломает всю цепочку [[Nighthowl]]!).",
-      "[[Plaguefinger]] — отключает Elemental Ailments (Freeze/Chill).",
-      "[[See Red]] — несовместим с [[Ice Shot]] (нет в `poe2 wiki supports` / unobtainable).",
-      "[[Snipe]] как основной скилл — имеет `never_freeze` на стреле и сжигает Freeze на Perfect Timing (оставлять максимум как добивание!).",
-      "[[Freezing Salvo]] — убрано по запросу (плохо попадает)."
+      "[[Crimson Assault]]: cuts base Bleed duration from **8s → 1s** (remaining Bleed drops 8×, killing Blood Moon Crystals damage!).",
+      "[[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]]: speed up Bleed ticks (\"deals damage faster\"), burning through the remaining Bleed sooner.",
+      "[[Elemental Focus]]: disables Freeze (breaks the whole [[Nighthowl]] chain!).",
+      "[[Plaguefinger]]: disables Elemental Ailments (Freeze/Chill).",
+      "[[See Red]]: incompatible with [[Ice Shot]] (absent from `poe2 wiki supports` / unobtainable).",
+      "[[Snipe]] as the main skill: has `never_freeze` on the arrow and consumes Freeze on Perfect Timing (keep it as a finisher at most!).",
+      "[[Freezing Salvo]]: removed on request (hits unreliably)."
     ]
   }
 }

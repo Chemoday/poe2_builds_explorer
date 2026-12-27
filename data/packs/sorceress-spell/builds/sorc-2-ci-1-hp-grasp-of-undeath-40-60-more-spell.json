@@ -3,8 +3,8 @@
   "id": "sorc-2-ci-1-hp-grasp-of-undeath-40-60-more-spell",
   "legacyId": 2,
   "kind": "build",
-  "title": "CI (1 HP) + Grasp of Undeath: бесплатные +40–60% more Spell!",
-  "short": "100% от Max Life (1 HP!) с миньона → почти бесплатный огромный more-множитель",
+  "title": "CI (1 HP) + Grasp of Undeath: free +40–60% more Spell!",
+  "short": "100% of Max Life (1 HP!) from a minion → a huge, almost free more multiplier",
   "classes": [
     "Sorceress"
   ],
@@ -17,13 +17,13 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Критически проверить в игре: снимает ли Grasp of Undeath ровно 1 HP при Chaos Inoculation и выдаёт ли полный бонус (40–60)% more Damage!",
+  "statusNote": "Critical in-game check: does Grasp of Undeath remove exactly 1 HP with Chaos Inoculation and still give the full (40–60)% more Damage bonus!",
   "tags": [
-    "★ Подробный гайд",
+    "★ Detailed guide",
     "1.0.0 Tech",
     "CI Abuse?",
     "Universal Caster",
-    "Нужен тест в игре"
+    "Needs in-game test"
   ],
   "primaryIcons": [
     "Grasp of Undeath",
@@ -67,25 +67,25 @@
     ],
     [
       "Grasp of Undeath (Wand)",
-      "Снимает 100% Max Life (= 1 HP!) с миньона"
+      "Removes 100% Max Life (= 1 HP!) from a minion"
     ],
     [
-      "Любой живой миньон рядом",
+      "Any living minion nearby",
       "Skeletal Warrior / Unearth / Raging Spirits"
     ],
     [
-      "Выхлоп на КАЖДЫЙ спелл",
+      "Payoff on EVERY spell",
       "+40–60% more Damage +2 Spell +15% Cast!"
     ]
   ],
   "mechanics": [
-    "[[Grasp of Undeath]] (Wand, Lv25): `+2 to Level of all Spell Skills`, `15% Cast Speed` и строка **`Spells you cast remove 100% of your maximum Life from a nearby Minion to deal (40–60)% more Damage`** (+ `Trigger Raise Husk if a Minion is killed this way`).",
-    "С [[Chaos Inoculation]] ваш `Maximum Life` равен **1**. Теоретически `100%` от `1 HP` снимает с любого ближайшего миньона всего **1 единицу здоровья**, отдавая **+40–60% more Spell Damage** на каждый каст практически без смерти миньона!",
-    "Миньоны (1–2 дешёвых [[Skeletal Warrior]] или [[Unearth]]) заодно держат ауру/тела и могут вешать Withered через [[Right Hand of Darkness]]."
+    "[[Grasp of Undeath]] (Wand, Lv25): `+2 to Level of all Spell Skills`, `15% Cast Speed` and the line **`Spells you cast remove 100% of your maximum Life from a nearby Minion to deal (40–60)% more Damage`** (+ `Trigger Raise Husk if a Minion is killed this way`).",
+    "With [[Chaos Inoculation]] your `Maximum Life` is **1**. In theory `100%` of `1 HP` removes just **1 point of life** from any nearby minion, giving **+40–60% more Spell Damage** on every cast with practically no minion deaths!",
+    "Minions (1–2 cheap [[Skeletal Warrior]] or [[Unearth]]) also hold an aura/bodies and can inflict Withered through [[Right Hand of Darkness]]."
   ],
   "caveats": [
-    "**Проверка №1 в игре (10 секунд на пляже!):** точно ли движок даёт `40–60% more` при снятии `1 HP` под [[Chaos Inoculation]] (если нет — альтернатива: использовать одноразовые [[Raging Spirits]] / [[Unearth]] без CI, либо [[Heartbound Loop]]).",
-    "Не забудьте **High-Roll 60% more** и держать миньонов *nearby* (без ренджа они не попадают под налог!)."
+    "**In-game check #1 (10 seconds on the beach!):** does the engine really give `40–60% more` when removing `1 HP` with [[Chaos Inoculation]] (if not, alternatives: disposable [[Raging Spirits]] / [[Unearth]] without CI, or [[Heartbound Loop]]).",
+    "Aim for the **60% more high roll** and keep minions *nearby* (out of range they do not pay the tax!)."
   ],
   "profile": {
     "dmg": 5,
@@ -107,8 +107,8 @@
     "skills": [
       {
         "name": "Arc",
-        "role": "Любой ваш любимый спелл (ядро урона)",
-        "meta": "Подходит ЛЮБОЙ спелл: Arc / Spark / Comet / Ice Nova / Living Bomb / Coiling Bolts",
+        "role": "Any spell you like (damage core)",
+        "meta": "ANY spell works: Arc / Spark / Comet / Ice Nova / Living Bomb / Coiling Bolts",
         "coreGems": [
           "Unleash",
           "Rapid Casting II",
@@ -121,12 +121,12 @@
           "Living Bomb",
           "Coiling Bolts"
         ],
-        "notes": "[[Grasp of Undeath]] — **универсальный** множитель `+40–60% more` + `+2 All Spell` + `15% Cast Speed`. Подходит и под [[Stormweaver]] `1.0.1` (`Arc`/`Spark`/`Comet`), и под [[Disciple of Varashta]] (`Ice Nova`)."
+        "notes": "[[Grasp of Undeath]] is a **universal** `+40–60% more` multiplier + `+2 All Spell` + `15% Cast Speed`. Fits both [[Stormweaver]] `1.0.1` (`Arc`/`Spark`/`Comet`) and [[Disciple of Varashta]] (`Ice Nova`)."
       },
       {
         "name": "Skeletal Warrior",
-        "role": "Дешёвая батарейка для налога в 1 HP",
-        "meta": "Держать 1–2 скелета рядом + опц. Unearth на боссах",
+        "role": "Cheap battery for the 1 HP tax",
+        "meta": "Keep 1–2 skeletons nearby + opt. Unearth on bosses",
         "coreGems": [
           "Raise Husk"
         ],
@@ -134,83 +134,83 @@
           "Unearth",
           "Raging Spirits"
         ],
-        "notes": "Если вдруг налог всё же убьёт миньона (например, до включения [[Chaos Inoculation]]), автоматически триггерится [[Raise Husk]] (отравленная земля)!"
+        "notes": "If the tax does kill a minion (for example, before [[Chaos Inoculation]] is enabled), [[Raise Husk]] triggers automatically (poisonous ground)!"
       }
     ],
     "gear": [
       {
-        "slot": "Wand (обяз.)",
+        "slot": "Wand (mandatory)",
         "tier": "CORE",
         "choice": "Grasp of Undeath (Lv25)",
         "alt": "['Grasp of Undeath']",
-        "notes": "Искать ролл близко к **60% more Damage**. Не путать с оффхэнд-штрафом Bow: здесь это main hand на полные 100%!"
+        "notes": "Look for a roll close to **60% more Damage**. Do not confuse with the Bow offhand penalty: this is the main hand at the full 100%!"
       },
       {
         "slot": "Focus",
         "tier": "CORE",
-        "choice": "Rare High-ES Focus (+All Spell / Crit) или Carrion Call",
+        "choice": "Rare High-ES Focus (+All Spell / Crit) or Carrion Call",
         "alt": "['Carrion Call']",
-        "notes": "Поскольку это CI-кастер, Focus даёт огромную часть ES-пула (плюс +Spell lvl/Cast Speed/Crit). [[Carrion Call]] — если хотите не терять миньонов (их резисты = вашим!)."
+        "notes": "As this is a CI caster, the Focus provides a huge part of the ES pool (plus +Spell lvl/Cast Speed/Crit). [[Carrion Call]] if you do not want to lose minions (their resistances = yours!)."
       },
       {
         "slot": "Amulet + Anoint",
         "tier": "CORE",
         "choice": "Rare (+All Spell / ES / Spirit)",
         "alt": "['Right Hand of Darkness']",
-        "notes": "Топ-опция: [[Right Hand of Darkness]] (`Envy → Isolation → Suffering`, ~`6.91 div` — дорого, лучше брать деревом `d=24`!). Бюджет: дешёвые ES/Cast Speed ноды."
+        "notes": "Best option: [[Right Hand of Darkness]] (`Envy → Isolation → Suffering`, ~`6.91 div`: expensive, better taken on the tree at `d=24`!). Budget: cheap ES/Cast Speed nodes."
       },
       {
-        "slot": "Остальной шмот",
+        "slot": "Remaining gear",
         "tier": "CORE",
-        "choice": "Pure ES под Chaos Inoculation",
+        "choice": "Pure ES with Chaos Inoculation",
         "alt": "[]",
-        "notes": "Chaos Res не нужен (CI даёт иммунитет к Chaos и Bleeding!). Максимум Energy Shield, 75% Fire/Cold/Lightning Res (+ оверкап), Stun Threshold."
+        "notes": "Chaos Res is not needed (CI gives immunity to Chaos and Bleeding!). Maximum Energy Shield, 75% Fire/Cold/Lightning Res (+ overcap), Stun Threshold."
       }
     ],
     "treeStages": [
       {
-        "stage": "Ядро (от INT start 54447)",
+        "stage": "Core (from INT start 54447)",
         "goal": "",
         "nodes": [
           {
             "name": "Chaos Inoculation",
             "distance": "d=16",
-            "note": "Max Life = 1 → налог Grasp of Undeath = 1 HP!"
+            "note": "Max Life = 1 → Grasp of Undeath tax = 1 HP!"
           },
           {
             "name": "Lord of Horrors",
             "distance": "d=21",
-            "note": "12% Reservation Efficiency миньонов"
+            "note": "12% minion Reservation Efficiency"
           },
           {
             "name": "Fleshcrafting",
             "distance": "d=22",
-            "note": "15% Life миньонов → ES + 4% Max Life → ES"
+            "note": "15% of minion Life → ES + 4% Max Life → ES"
           },
           {
             "name": "Right Hand of Darkness",
             "distance": "d=24",
-            "note": "Миньоны вешают Withered + 5% Extra Chaos Spells"
+            "note": "Minions inflict Withered + 5% Extra Chaos Spells"
           }
         ]
       },
       {
-        "stage": "Ascendancy (любая из трёх!)",
+        "stage": "Ascendancy (any of the three!)",
         "goal": "",
         "nodes": [
           {
             "name": "Disciple of Varashta",
-            "distance": "Танк-выбор",
-            "note": "[[Sacred Rituals]] + [[The Fourth Teaching]] (огромный ES + быстрый речардж)"
+            "distance": "Tank choice",
+            "note": "[[Sacred Rituals]] + [[The Fourth Teaching]] (huge ES + fast recharge)"
           },
           {
             "name": "Stormweaver",
-            "distance": "Урон-выбор (1.0.1)",
-            "note": "Объединённый Shaper of Storms + Heavy Snows + Strike Twice!"
+            "distance": "Damage choice (1.0.1)",
+            "note": "Merged Shaper of Storms + Heavy Snows + Strike Twice!"
           },
           {
             "name": "Chronomancer",
-            "distance": "Контроль-выбор",
+            "distance": "Control choice",
             "note": "Time Freeze + Time Snap + Phased Form"
           }
         ]
@@ -218,29 +218,29 @@
     ],
     "progression": [
       {
-        "tier": "Этап 1 · Lv 1–25",
-        "items": "До Grasp of Undeath",
-        "result": "Кампания через любой спелл + [[Unearth]] / [[Skeletal Warrior]]."
+        "tier": "Stage 1 · Lv 1–25",
+        "items": "Before Grasp of Undeath",
+        "result": "Campaign with any spell + [[Unearth]] / [[Skeletal Warrior]]."
       },
       {
-        "tier": "Этап 2 · Lv 25+",
-        "items": "Раннее подключение (осторожно!)",
-        "result": "ДО взятия CI [[Grasp of Undeath]] снимает 100% ВАШЕГО полного Max Life с миньона (т.е. часто ваншотает их, триггеря [[Raise Husk]]). Лучше надевать либо с пачкой [[Unearth]]/[[Raging Spirits]], либо сразу под CI."
+        "tier": "Stage 2 · Lv 25+",
+        "items": "Early activation (careful!)",
+        "result": "BEFORE taking CI, [[Grasp of Undeath]] removes 100% of YOUR full Max Life from a minion (i.e. often one-shots it, triggering [[Raise Husk]]). Equip it either with a pack of [[Unearth]]/[[Raging Spirits]] or together with CI."
       },
       {
-        "tier": "Этап 3 · CI (4–5k ES)",
-        "items": "Включение 1-HP схемы",
-        "result": "Берём [[Chaos Inoculation]] (`d=16`) — сразу проверяем на врагах, что `+40–60% more` включается и скелеты не умирают!"
+        "tier": "Stage 3 · CI (4–5k ES)",
+        "items": "1-HP scheme online",
+        "result": "Take [[Chaos Inoculation]] (`d=16`): immediately check on enemies that `+40–60% more` applies and skeletons do not die!"
       },
       {
-        "tier": "Этап 4 · Эндгейм",
-        "items": "Минмакс под выбранный спелл",
-        "result": "Focus с топ ES, +All Spell амулет, нужная ассенданси ([[Stormweaver]] `1.0.1` / [[Disciple of Varashta]] / [[Chronomancer]])."
+        "tier": "Stage 4 · Endgame",
+        "items": "Min-maxing for the chosen spell",
+        "result": "Top ES Focus, +All Spell amulet, the right ascendancy ([[Stormweaver]] `1.0.1` / [[Disciple of Varashta]] / [[Chronomancer]])."
       }
     ],
     "dontTake": [
-      "НЕ включать [[Grasp of Undeath]] вслепую на боссе без теста 1-HP механики с [[Chaos Inoculation]] — если GGG пофиксил кап, миньонам нужно много HP / [[Carrion Call]] / [[Living Death]]!",
-      "НЕ использовать [[Heartbound Loop]] на CI без тестов (300 Phys dmg по 1 HP может убить при пустом ES / пробитии!)."
+      "Do NOT use [[Grasp of Undeath]] blindly on a boss without testing the 1-HP mechanic with [[Chaos Inoculation]]: if GGG fixed the cap, minions need a lot of HP / [[Carrion Call]] / [[Living Death]]!",
+      "Do NOT use [[Heartbound Loop]] on CI without testing (300 Phys dmg against 1 HP can kill you with empty ES / penetration!)."
     ]
   }
 }

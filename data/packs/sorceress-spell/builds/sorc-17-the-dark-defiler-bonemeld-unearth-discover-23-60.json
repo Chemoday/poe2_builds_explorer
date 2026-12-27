@@ -4,7 +4,7 @@
   "legacyId": 17,
   "kind": "build",
   "title": "The Dark Defiler + Bonemeld + Unearth (Discover #23, #60, #104)",
-  "short": "+5% Extra Chaos за каждого Undead Minion + скелетный спам",
+  "short": "+5% Extra Chaos per Undead Minion + skeleton spam",
   "classes": [
     "Sorceress"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Сигналы discover: #23, #60, #104, #106.",
+  "statusNote": "Discover signals: #23, #60, #104, #106.",
   "tags": [
     "Discover #60",
     "Sceptre+Focus",
@@ -41,26 +41,26 @@
   "flow": [
     [
       "Unearth + Skeletal Warriors",
-      "Армия дешёвых Undead Minions"
+      "An army of cheap Undead Minions"
     ],
     [
       "The Dark Defiler (Sceptre)",
-      "+5% Extra Chaos за КАЖДОГО миньона"
+      "+5% Extra Chaos for EACH minion"
     ],
     [
       "Carrion Call (Focus)",
-      "HP/урон миньонам + твои резисты"
+      "HP/damage for minions + your resistances"
     ],
     [
-      "Spell-нюк сверху",
-      "Гигантский Extra Chaos от толпы"
+      "Spell nuke on top",
+      "Huge Extra Chaos from the horde"
     ]
   ],
   "mechanics": [
-    "[[The Dark Defiler]] даёт **+5% of Damage as Extra Chaos** за каждого живого Undead Minion (`10` миньонов = **+50% Extra Chaos**, `20` = **+100%**!). Отлично сочетается с [[Unearth]] (плодит толпу временных скелетов) и [[Carrion Call]] Focus."
+    "[[The Dark Defiler]] gives **+5% of Damage as Extra Chaos** per living Undead Minion (`10` minions = **+50% Extra Chaos**, `20` = **+100%**!). Combines well with [[Unearth]] (spawns a crowd of temporary skeletons) and the [[Carrion Call]] Focus."
   ],
   "caveats": [
-    "Проверить реальный аптайм временных миньонов на затяжных боссах без трупов."
+    "Verify the real uptime of temporary minions in long boss fights without corpses."
   ],
   "profile": {
     "dmg": 4,

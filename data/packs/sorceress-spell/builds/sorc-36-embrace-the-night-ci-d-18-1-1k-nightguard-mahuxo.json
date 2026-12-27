@@ -3,8 +3,8 @@
   "id": "sorc-36-embrace-the-night-ci-d-18-1-1k-nightguard-mahuxo",
   "legacyId": 36,
   "kind": "build",
-  "title": "Embrace the Night + CI (d=18, 1.1k Nightguard!) и Mahuxotl's Soul Cores",
-  "short": "Lv99 hc_ssf пруф wudijo_shadowww: 0 Spirit взамен на 1,090 Nightguard поверх 10k ES! Плюс 333% Soul Cores",
+  "title": "Embrace the Night + CI (d=18, 1.1k Nightguard!) and Mahuxotl's Soul Cores",
+  "short": "Lv99 hc_ssf proof wudijo_shadowww: 0 Spirit in exchange for 1,090 Nightguard on top of 10k ES! Plus 333% Soul Cores",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Embrace the Night — новый 1.0.0 keystone (d=18 от INT старта 54447!). Пруф: wudijo_shadowww L99 Infiltrator (hc_ssf; 32,225 EHP, 10,095 ES, CI + Embrace the Night).",
+  "statusNote": "Embrace the Night is a new 1.0.0 keystone (d=18 from INT start 54447!). Proof: wudijo_shadowww L99 Infiltrator (hc_ssf; 32,225 EHP, 10,095 ES, CI + Embrace the Night).",
   "tags": [
     "1.0.0 Keystone",
     "Lv99 Tank Proof",
@@ -50,15 +50,15 @@
   "flow": [
     [
       "Embrace the Night",
-      "<b>d=18 от INT старта!</b> 0 Spirit → <b>100 + 10/lvl Nightguard</b> (1,000+ буфер!)"
+      "<b>d=18 from the INT start!</b> 0 Spirit → <b>100 + 10/lvl Nightguard</b> (1,000+ buffer!)"
     ],
     [
       "Chaos Inoculation",
-      "Урон резервирует Nightguard на 5s ВМЕСТО снятия ES!"
+      "Damage reserves Nightguard for 5s INSTEAD of removing ES!"
     ],
     [
       "Mahuxotl's Machination",
-      "Ветка со Spirit: <b>66–333% эффект Soul Cores</b> (до 4.33×!)"
+      "Spirit branch: <b>66–333% Soul Core effect</b> (up to 4.33×!)"
     ],
     [
       "Keeper of the Arc",
@@ -66,13 +66,13 @@
     ]
   ],
   "mechanics": [
-    "<b>[[Embrace the Night]]</b> (новинка <b>1.0.0</b>, всего <b><code>d=18</code></b> от INT старта Sorceress!): забирает весь Spirit, но даёт <b>100 + 10/уровень [[Nightguard]]</b> (~1,000 на Lv90!). Любой урон по ES/Life сначала <b>резервирует Nightguard на 5 секунд</b> (как щит-поглотитель ваншотов поверх ES!). Пруф: <b>wudijo_shadowww (Lv99, hc_ssf!)</b> с CI = 32,225 EHP / 10,095 ES.",
-    "Если нужен Spirit, есть альтернативный защитный стек: [[Mahuxotl's Machination]] (<b>66–333% increased effect of Socketed Soul Cores</b> → до 4.33× [[Atmohua's Soul Core of Retreat]]!) + [[Atziri's Splendour]] (6× Soul Cores как шлем!) + [[Aegis Aurora]] / [[Alkem Eira]].",
-    "Свежие <b>1.0.0</b> защитные реворки для гибридов: [[Keeper of the Arc]] (<code>Runic Influx</code>), [[Nightscale]] (<code>Siren's Scales</code> режет Phys+Cold хиты за ману), [[Icetomb]] (<code>Arctic Tomb</code> +75% Cold Res), [[Shavronne's Satchel]] (Life Flask → ES!)."
+    "<b>[[Embrace the Night]]</b> (new in <b>1.0.0</b>, just <b><code>d=18</code></b> from the Sorceress INT start!): takes all Spirit but gives <b>100 + 10/level [[Nightguard]]</b> (~1,000 at Lv90!). Any damage to ES/Life first <b>reserves Nightguard for 5 seconds</b> (like a one-shot absorber on top of ES!). Proof: <b>wudijo_shadowww (Lv99, hc_ssf!)</b> with CI = 32,225 EHP / 10,095 ES.",
+    "If you need Spirit, there is an alternative defensive stack: [[Mahuxotl's Machination]] (<b>66–333% increased effect of Socketed Soul Cores</b> → up to 4.33× [[Atmohua's Soul Core of Retreat]]!) + [[Atziri's Splendour]] (6× Soul Cores as a helmet!) + [[Aegis Aurora]] / [[Alkem Eira]].",
+    "Recent <b>1.0.0</b> defensive reworks for hybrids: [[Keeper of the Arc]] (<code>Runic Influx</code>), [[Nightscale]] (<code>Siren's Scales</code> reduces Phys+Cold hits for mana), [[Icetomb]] (<code>Arctic Tomb</code> +75% Cold Res), [[Shavronne's Satchel]] (Life Flask → ES!)."
   ],
   "caveats": [
-    "<b>[[Embrace the Night]] ставит <code>You have no Spirit</code>!</b> Нельзя включать [[Cast on Elemental Ailment]], [[Siphon Elements]], [[Mana Remnants]], [[Blasphemy]] или [[Demon Magus]].",
-    "Патч <b>1.0.0b</b> починил баг в Trials of the Sekhemas (Honour теперь теряется нормально)."
+    "<b>[[Embrace the Night]] sets <code>You have no Spirit</code>!</b> You cannot enable [[Cast on Elemental Ailment]], [[Siphon Elements]], [[Mana Remnants]], [[Blasphemy]] or [[Demon Magus]].",
+    "Patch <b>1.0.0b</b> fixed a bug in the Trials of the Sekhemas (Honour is now lost normally)."
   ],
   "profile": {
     "dmg": 2,

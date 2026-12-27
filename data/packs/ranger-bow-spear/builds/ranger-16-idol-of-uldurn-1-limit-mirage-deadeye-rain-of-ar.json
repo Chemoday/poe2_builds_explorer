@@ -4,7 +4,7 @@
   "legacyId": 16,
   "kind": "build",
   "title": "Idol of Uldurn (+1 Limit) + Mirage Deadeye + Rain of Arrows",
-  "short": "Удвоение лимита дождей стрел (1 → 2) + починенный в 1.0.0 Mirage",
+  "short": "Doubled arrow rain limit (1 → 2) + Mirage fixed in 1.0.0",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить, снимает ли Idol of Uldurn кап Maximum 1 arrow rain на Rain of Arrows.",
+  "statusNote": "Verify whether Idol of Uldurn lifts the Maximum 1 arrow rain cap on Rain of Arrows.",
   "tags": [
     "1.0.0 Fix",
     "Limit",
@@ -51,19 +51,19 @@
     ],
     [
       "Mirage Deadeye (1.0.0 fix)",
-      "Теперь корректно спамит Rain of Arrows"
+      "Now spams Rain of Arrows correctly"
     ],
     [
       "Frenzy Charge",
-      "+150% more Arrows и быстрее падение"
+      "+150% more Arrows and faster fall"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 базы Artillery Bow и Obliterator Bow получили implicit **Bow Rain Skills fire 50% increased number of Projectiles**, а [[Mirage Deadeye]] починили — теперь он повторно кастует [[Rain of Arrows]] после приземления стрел.",
-    "[[Idol of Uldurn]] (Lv24: **Skills have +1 to Limit**) потенциально поднимает [[Rain of Arrows]] с 1 → 2, [[Vine Arrow]] с 3 → 4 и [[Toxic Growth]] с 12 → 13."
+    "In 1.0.0 the Artillery Bow and Obliterator Bow bases received the implicit **Bow Rain Skills fire 50% increased number of Projectiles**, and [[Mirage Deadeye]] was fixed: it now recasts [[Rain of Arrows]] after the arrows land.",
+    "[[Idol of Uldurn]] (Lv24: **Skills have +1 to Limit**) potentially raises [[Rain of Arrows]] from 1 → 2, [[Vine Arrow]] from 3 → 4 and [[Toxic Growth]] from 12 → 13."
   ],
   "caveats": [
-    "Проверить в игре, действует ли [[Idol of Uldurn]] именно на кап `Maximum 1 arrow rain`."
+    "Verify in game whether [[Idol of Uldurn]] affects the `Maximum 1 arrow rain` cap itself."
   ],
   "profile": {
     "dmg": 4,

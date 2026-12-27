@@ -3,8 +3,8 @@
   "id": "sorc-93-round-3-rakiata-s-flow-atziri-s-allure-inverted",
   "legacyId": 93,
   "kind": "trap",
-  "title": "Ловушки Round 3: Rakiata's Flow, Atziri's Allure, Inverted Res и Embrace",
-  "short": "1.0.0 дрейф БД по Rakiata's и Allure, ловушка Exposure с инверсией, 0 Spirit и самоурон 25%",
+  "title": "Round 3 Traps: Rakiata's Flow, Atziri's Allure, Inverted Res and Embrace",
+  "short": "1.0.0 DB drift on Rakiata's and Allure, the Exposure + inversion trap, 0 Spirit and 25% self-damage",
   "classes": [
     "Sorceress"
   ],
@@ -13,7 +13,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Все 5 ловушек проверены напрямую в patch_feed/notes.sqlite (1.0.0–1.0.0b) и poe2.sqlite.",
+  "statusNote": "All 5 traps verified directly in patch_feed/notes.sqlite (1.0.0–1.0.0b) and poe2.sqlite.",
   "tags": [
     "Trap",
     "1.0.0 Drift",
@@ -39,29 +39,29 @@
   "flow": [
     [
       "Rakiata's Flow",
-      "1.0.0: <b>ТОЛЬКО Empowered Spells/Attacks!</b> (В БД старый текст!)"
+      "1.0.0: <b>Empowered Spells/Attacks ONLY!</b> (The DB has the old text!)"
     ],
     [
       "The Pandemonius",
-      "Инверсия Res + Exposure/Curse → риск <b>сделать резист положительным!</b>"
+      "Res inversion + Exposure/Curse → risk of <b>making the resistance positive!</b>"
     ],
     [
       "Embrace the Night",
-      "<b>You have no Spirit!</b> Отключает все Spirit/Meta-ауры"
+      "<b>You have no Spirit!</b> Disables all Spirit/Meta auras"
     ],
     [
       "Atziri's Impatience",
-      "Списывает <b>25% Life, ES и Mana</b> на каждый каст CD-скилла!"
+      "Takes <b>25% Life, ES and Mana</b> on every cast of a CD skill!"
     ]
   ],
   "mechanics": [
-    "<b>[[Rakiata's Flow]] (1.0.0 nerf / дрейф БД):</b> <code>patch_feed</code> подтверждает — теперь поддерживает <b>только Empowered Spells или Attacks</b>, а не любой Hit-скилл (хотя в <code>poe2.sqlite</code> висит старое описание!).",
-    "<b>[[Atziri's Allure]] (1.0.0 buff / дрейф БД):</b> наоборот, патч <code>1.0.0</code> <b>убрал штраф 20% less Curse Effect</b> (в <code>poe2.sqlite</code> всё ещё <code>-20</code>!).",
-    "<b>Инверсия резистов ([[The Pandemonius]] / [[Rakiata's Flow]]):</b> если враг уже загнан в минус проклятиями и Exposure, инверсия может перевернуть его резист обратно в плюс — всегда тестировать порядок расчёта в PoB2/игре.",
-    "<b>[[Embrace the Night]]:</b> ставит <code>You have no Spirit</code> (минус [[Cast on Elemental Ailment]], [[Siphon Elements]], [[Mana Remnants]], [[Demon Magus]]). <b>[[Atziri's Impatience]]:</b> снимает <b>25% Life, ES и Mana</b> при каждом использовании. <b>[[Redflare Conduit]]:</b> сбрасывает заряды + шокает на капе (нужен [[Byrnabas]]!)."
+    "<b>[[Rakiata's Flow]] (1.0.0 nerf / DB drift):</b> <code>patch_feed</code> confirms it now supports <b>only Empowered Spells or Attacks</b>, not any Hit skill (although <code>poe2.sqlite</code> still has the old description!).",
+    "<b>[[Atziri's Allure]] (1.0.0 buff / DB drift):</b> the opposite case, patch <code>1.0.0</code> <b>removed the 20% less Curse Effect penalty</b> (<code>poe2.sqlite</code> still says <code>-20</code>!).",
+    "<b>Resistance inversion ([[The Pandemonius]] / [[Rakiata's Flow]]):</b> if curses and Exposure have already pushed the enemy into negative resistance, the inversion can flip it back to positive: always test the calculation order in PoB2/in game.",
+    "<b>[[Embrace the Night]]:</b> sets <code>You have no Spirit</code> (no [[Cast on Elemental Ailment]], [[Siphon Elements]], [[Mana Remnants]], [[Demon Magus]]). <b>[[Atziri's Impatience]]:</b> takes <b>25% Life, ES and Mana</b> on every use. <b>[[Redflare Conduit]]:</b> removes charges + Shocks you at the cap (needs [[Byrnabas]]!)."
   ],
   "caveats": [
-    "Сразу проверяйте критичные Lineage-саппорты в <code>patch_feed/notes.sqlite</code> — локальный <code>poe2.sqlite</code> отстаёт минимум по <code>Astral Projection</code>, <code>Atziri's Allure</code> и <code>Rakiata's Flow</code>!"
+    "Check critical Lineage supports in <code>patch_feed/notes.sqlite</code> right away: the local <code>poe2.sqlite</code> lags behind at least on <code>Astral Projection</code>, <code>Atziri's Allure</code> and <code>Rakiata's Flow</code>!"
   ],
   "profile": {
     "dmg": 0,

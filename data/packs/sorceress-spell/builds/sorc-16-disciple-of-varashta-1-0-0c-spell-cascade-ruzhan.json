@@ -4,7 +4,7 @@
   "legacyId": 16,
   "kind": "build",
   "title": "Disciple of Varashta 1.0.0c: Spell Cascade Ruzhan + CDR Kelari",
-  "short": "Свежий 1.0.0c ап: тройные взрывы Ruzhan's Brand и CDR-скейлинг жуков Kelari!",
+  "short": "Fresh 1.0.0c buff: triple Ruzhan's Brand explosions and CDR scaling for Kelari's beetles!",
   "classes": [
     "Sorceress"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "1.0.0c апдейт Ruzhan's Brand + Spell Cascade и 1.0.0 CDR-скейлинг Kelari's Malediction.",
+  "statusNote": "1.0.0c update of Ruzhan's Brand + Spell Cascade and 1.0.0 CDR scaling of Kelari's Malediction.",
   "tags": [
     "1.0.0c Buff",
     "Djinn",
@@ -44,11 +44,11 @@
   "flow": [
     [
       "1.0.0c Ruzhan + Spell Cascade",
-      "Перекрывающиеся взрывы по экрану"
+      "Overlapping explosions across the screen"
     ],
     [
       "1.0.0 Kelari's Malediction",
-      "Частота жуков теперь от CDR!"
+      "Beetle frequency now scales with CDR!"
     ],
     [
       "Sands of Silk + Crest of Ardura",
@@ -56,15 +56,15 @@
     ],
     [
       "Baryanic Leylines",
-      "+40% радиуса Time-Lost джевелов"
+      "+40% radius for Time-Lost jewels"
     ]
   ],
   "mechanics": [
-    "**В 1.0.0c** командный скилл Ruzhan's Brand получил поддержку **[[Spell Cascade]]** (перекрывающиеся огненные взрывы!), а `Ruzhan's Trap` переименован в [[Ruzhan's Gambit]].",
-    "**В 1.0.0** [[Kelari's Malediction]] перестал штрафоваться длительностью и теперь **скейлит частоту спавна жуков с Cooldown Recovery Rate** (`Sands of Silk` + `Temporal Mastery` `d=18` + `Multitasking` `d=30` + `Crest of Ardura` на свапе/в руке!)."
+    "**In 1.0.0c** the Ruzhan's Brand command skill gained **[[Spell Cascade]]** support (overlapping fire explosions!), and `Ruzhan's Trap` was renamed to [[Ruzhan's Gambit]].",
+    "**In 1.0.0** [[Kelari's Malediction]] is no longer penalised by duration and now **scales beetle spawn frequency with Cooldown Recovery Rate** (`Sands of Silk` + `Temporal Mastery` `d=18` + `Multitasking` `d=30` + `Crest of Ardura` on swap/in hand!)."
   ],
   "caveats": [
-    "Помнить 1.0.0 фикс [[Instruments of Power]]: теперь **половинит и сокетнутые в Focus аугменты**!"
+    "Remember the 1.0.0 fix to [[Instruments of Power]]: it now **also halves augments socketed in the Focus**!"
   ],
   "profile": {
     "dmg": 4,

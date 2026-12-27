@@ -3,8 +3,8 @@
   "id": "ranger-92-hinekora-s-sight-plaguefinger-ele-ailments",
   "legacyId": 92,
   "kind": "trap",
-  "title": "Ловушка: Hinekora's Sight при низком крите & Plaguefinger + Ele Ailments",
-  "short": "50% less Crit Dmg Bonus за КАЖДЫЙ реролл; Plaguefinger банит Ignite/Freeze/Shock",
+  "title": "Trap: Hinekora's Sight at low crit & Plaguefinger + Ele Ailments",
+  "short": "50% less Crit Dmg Bonus for EACH reroll; Plaguefinger bans Ignite/Freeze/Shock",
   "classes": [
     "Ranger"
   ],
@@ -13,10 +13,10 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Проверено по keywords и uniques в poe2.sqlite.",
+  "statusNote": "Verified via keywords and uniques in poe2.sqlite.",
   "tags": [
-    "Отсеяно",
-    "Ловушка"
+    "Rejected",
+    "Trap"
   ],
   "primaryIcons": [
     "Hinekora's Sight",
@@ -43,16 +43,16 @@
     ],
     [
       "Iron Reflexes / Ryslatha",
-      "Не бустят Item Armour / Lightning"
+      "Do not boost Item Armour / Lightning"
     ]
   ],
   "mechanics": [
-    "[[Hinekora's Sight]]: по keyword `Inevitable Critical Hits` каждый неудачный реролл даёт **50% less Critical Damage Bonus** — при низком крите множитель крит-урона обнуляется.",
-    "[[Plaguefinger]]: строка `Cannot inflict Elemental Ailments` полностью отключает Ignite/Freeze/Shock.",
-    "[[Iron Reflexes]] не добавляет **Item Armour** для [[Ironbound]], а [[Ryslatha's Coil]] влияет только на Physical (не работает на Lightning [[Skysliver]])."
+    "[[Hinekora's Sight]]: per the `Inevitable Critical Hits` keyword, each failed reroll gives **50% less Critical Damage Bonus**: at low crit chance the crit damage multiplier drops to nothing.",
+    "[[Plaguefinger]]: the `Cannot inflict Elemental Ailments` line fully disables Ignite/Freeze/Shock.",
+    "[[Iron Reflexes]] does not add **Item Armour** for [[Ironbound]], and [[Ryslatha's Coil]] only affects Physical (does not work on Lightning [[Skysliver]])."
   ],
   "caveats": [
-    "Проверять формулировки локальных/глобальных модов перед покупкой уников."
+    "Check the wording of local/global mods before buying uniques."
   ],
   "profile": {
     "dmg": 0,

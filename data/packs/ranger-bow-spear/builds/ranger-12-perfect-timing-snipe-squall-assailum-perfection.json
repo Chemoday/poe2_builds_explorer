@@ -4,7 +4,7 @@
   "legacyId": 12,
   "kind": "build",
   "title": "Perfect-Timing Snipe / Squall: Assailum + Perfection + Rhythm of Ice",
-  "short": "Удвоенное окно Perfect Timing + доп. поглощение Freeze + Bloodmoon Beams",
+  "short": "Doubled Perfect Timing window + extra Freeze consumption + Bloodmoon Beams",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить совместимость Perfected Endurance + Greatwolf's Bane на Snipe в игре.",
+  "statusNote": "Verify Perfected Endurance + Greatwolf's Bane compatibility on Snipe in game.",
   "tags": [
     "1.0.0 Buffed",
     "Perfect Timing",
@@ -44,16 +44,16 @@
   ],
   "flow": [
     [
-      "Assailum (или флакон Opportunity)",
-      "+80–150% длиннее окно Perfect Timing"
+      "Assailum (or the Opportunity flask)",
+      "+80–150% longer Perfect Timing window"
     ],
     [
       "Window of Opportunity II + Perfection",
-      "Огромный множитель без штрафа"
+      "Huge multiplier with no penalty"
     ],
     [
       "Rhythm of Ice",
-      "Шанс поглотить Freeze ещё +1 раз"
+      "Chance to consume Freeze +1 more time"
     ],
     [
       "Perfected Endurance + Greatwolf's Bane",
@@ -61,12 +61,12 @@
     ]
   ],
   "mechanics": [
-    "[[Assailum]] (+100–150% окно [[Perfect Timing]]) полностью перекрывает сужение окна от [[Window of Opportunity II]] и удерживает серию баффа [[Perfection]] (спадает при любом промахе!).",
-    "В 1.0.0 [[Snipe]] получил -50% манакоста и **многократное поглощение Freeze** по Rare/Unique — усиливается нотаблом [[Rhythm of Ice]] (+5% Surpassing за Power монстра).",
-    "После раунда 4: флакон [[Opportunity]] сам активируется на Perfect Timing и даёт +80–120% окна, позволяя **освободить слот шлема**! (См. #29.)"
+    "[[Assailum]] (+100–150% [[Perfect Timing]] window) fully offsets the narrower window from [[Window of Opportunity II]] and keeps the [[Perfection]] buff streak going (it drops on any miss!).",
+    "In 1.0.0 [[Snipe]] received -50% mana cost and **multiple Freeze consumption** on Rares/Uniques, boosted by the [[Rhythm of Ice]] notable (+5% Surpassing per monster Power).",
+    "After round 4: the [[Opportunity]] flask activates itself on Perfect Timing and gives a +80–120% window, which **frees the helmet slot**! (See #29.)"
   ],
   "caveats": [
-    "Проверить в игре, срабатывает ли Lineage [[Greatwolf's Bane]] напрямую от [[Perfected Endurance]] в связке со [[Snipe]]."
+    "Verify in game whether the Lineage support [[Greatwolf's Bane]] triggers directly from [[Perfected Endurance]] when linked with [[Snipe]]."
   ],
   "profile": {
     "dmg": 5,

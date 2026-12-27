@@ -4,7 +4,7 @@
   "legacyId": 13,
   "kind": "build",
   "title": "Stealth-Snipe + Fidelio + Called Shots (Curtain Call + Surprised)",
-  "short": "Авто-метки триггерят Stealth и Lucky Crit, а Snipe не срывает Stealth",
+  "short": "Auto-marks trigger Stealth and Lucky Crit, and Snipe does not break Stealth",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Fidelio / Curtain Call и 1.0.0 Stealth-правило Snipe проверять в игре.",
+  "statusNote": "Verify Fidelio / Curtain Call and the 1.0.0 Snipe Stealth rule in game.",
   "tags": [
     "1.0.0 New",
     "Stealth",
@@ -46,29 +46,29 @@
   ],
   "flow": [
     [
-      "Called Shots (авто-Marks)",
-      "Активация метки триггерит Curtain Call"
+      "Called Shots (auto-Marks)",
+      "Mark activation triggers Curtain Call"
     ],
     [
       "Curtain Call (0.5s CD)",
-      "Вход в Stealth + 2s нельзя обнаружить"
+      "Enter Stealth + 2s of being undetectable"
     ],
     [
       "Snipe (1.0.0)",
-      "Зарядка НЕ срывает Stealth до выстрела"
+      "Channelling does NOT break Stealth until the shot"
     ],
     [
-      "Релиз по врагу",
+      "Release at the enemy",
       "Ambush + Surprised (Lucky Crit) + Lucky Deflect"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 [[Snipe]] получил `Does not break Stealth until released`.",
-    "[[Fidelio]] (Shaded Mask, Lv54) при активации меток (от [[Called Shots]]!) автоматически триггерит Curtain Call (`0.5s` CD, 2s необнаружимости в Stealth), при выходе из Stealth даёт **Lucky Deflect** и вешает [[Surprised]] (Lucky Crit Chance!).",
-    "Добивается [[Sorrowshroud]] (+30–50% Crit с Ambushing), нотаблом [[Silent Steps]] (+40% Crit Dmg Bonus с Ambushing), [[Nightwalker]] (+2 Shade Limit) или шлемом [[Atsak's Sight]] (Ambushing Hits накладывают Poison)."
+    "In 1.0.0 [[Snipe]] gained `Does not break Stealth until released`.",
+    "[[Fidelio]] (Shaded Mask, Lv54) automatically triggers Curtain Call when marks activate (from [[Called Shots]]!) (`0.5s` CD, 2s undetectable in Stealth), grants **Lucky Deflect** on leaving Stealth and applies [[Surprised]] (Lucky Crit Chance!).",
+    "Rounded out by [[Sorrowshroud]] (+30–50% Crit with Ambushing), the [[Silent Steps]] notable (+40% Crit Dmg Bonus with Ambushing), [[Nightwalker]] (+2 Shade Limit) or the [[Atsak's Sight]] helmet (Ambushing Hits inflict Poison)."
   ],
   "caveats": [
-    "Шлем [[Fidelio]] занимает тот же слот, что [[Quipolatl's Thesis]] или [[Assailum]] — выбирать между Curtain Call и авто-Glory [[Eclipse]] / окном Perfect Timing (последнее решается флаконом [[Opportunity]]!)."
+    "The [[Fidelio]] helmet uses the same slot as [[Quipolatl's Thesis]] or [[Assailum]]: choose between Curtain Call and auto-Glory [[Eclipse]] / the Perfect Timing window (the latter is solved by the [[Opportunity]] flask!)."
   ],
   "profile": {
     "dmg": 5,

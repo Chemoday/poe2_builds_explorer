@@ -4,7 +4,7 @@
   "legacyId": 23,
   "kind": "build",
   "title": "Runeseeker's Call (The Stars Answer 11%/14% Crit!) + 5 Runes",
-  "short": "1.0.0 срезал руны 200%→100%, но апнул крит Small/Large Stars до 11% / 14%!",
+  "short": "1.0.0 cut runes 200%→100% but raised Small/Large Stars crit to 11% / 14%!",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Точные цифры 1.0.0 из patch_feed: 100% rune effect (было 200%), Legacy of Runeseeker's Call 65% (было 75%), Starfall crit 11%/14%.",
+  "statusNote": "Exact 1.0.0 numbers from patch_feed: 100% rune effect (was 200%), Legacy of Runeseeker's Call 65% (was 75%), Starfall crit 11%/14%.",
   "tags": [
     "1.0.0 Rebalance",
     "5-Rune Wand",
@@ -47,29 +47,29 @@
   "flow": [
     [
       "Runeseeker's Call",
-      "5 сокетов <b>ТОЛЬКО под Runes</b> + <b>100% effect</b> (было 200%!)"
+      "5 sockets <b>for Runes ONLY</b> + <b>100% effect</b> (was 200%!)"
     ],
     [
       "The Stars Answer",
-      "1.0.0 бафф крита: Small <b>11%</b> (было 8%), Large <b>14%</b> (было 12%)!"
+      "1.0.0 crit buff: Small <b>11%</b> (was 8%), Large <b>14%</b> (was 12%)!"
     ],
     [
       "Rune of Renown",
-      "Archon recovery 30% faster ×2 = 60% быстрее за сокет!"
+      "Archon recovery 30% faster ×2 = 60% faster per socket!"
     ],
     [
       "Cast on Critical",
-      "Высокая база 11–14% идеально кормит CoC / [[Effigy of Cruelty]]!"
+      "The high 11–14% base feeds CoC / [[Effigy of Cruelty]] perfectly!"
     ]
   ],
   "mechanics": [
-    "Патч <b>1.0.0</b> раздвоил [[Runeseeker's Call]]: стаки рун срезаны вдвое (<code>200% → 100%</code>; [[Legacy of Runeseeker's Call]] на второй ванд — <code>75% → 65%</code>), зато встроенный [[The Stars Answer]] получил <b>гигантскую базу крита: 11% / 14%</b> (Starfall сам бьёт по врагам вокруг!).",
-    "В 5 сокетов можно разогнать специализированные эффекты Runes (например, [[Rune of Renown]] под [[Arbiter's Ignition]] / Elemental Archon или [[Ancient Rune of Decay]] под Wither/Chaos).",
-    "Сверхэкзотика: шлем [[Rune of Consistency]] (<code>+200% Crit Chance</code>, но <code>no Crit Dmg Bonus</code>) делает почти каждый Star критом под [[Cast on Critical]], если основной урон не зависит от Crit Multi!"
+    "Patch <b>1.0.0</b> cut both ways for [[Runeseeker's Call]]: rune stacking was halved (<code>200% → 100%</code>; [[Legacy of Runeseeker's Call]] on the second wand <code>75% → 65%</code>), but the built-in [[The Stars Answer]] got a <b>huge base crit: 11% / 14%</b> (Starfall hits surrounding enemies by itself!).",
+    "The 5 sockets can boost specialised Rune effects (for example, [[Rune of Renown]] for [[Arbiter's Ignition]] / Elemental Archon or [[Ancient Rune of Decay]] for Wither/Chaos).",
+    "Super exotic: a [[Rune of Consistency]] helmet (<code>+200% Crit Chance</code>, but <code>no Crit Dmg Bonus</code>) makes almost every Star a crit for [[Cast on Critical]], if your main damage does not depend on Crit Multi!"
   ],
   "caveats": [
-    "<b>Строго только Runes!</b> Soul Cores и Idols в [[Runeseeker's Call]] не ставятся.",
-    "[[Rune of Reach]] усиливает не только радиус сбора Remnants (+50%), но и <b>удваивает штраф -25% эффекта Remnants</b> внутри этого ванда — опасно!"
+    "<b>Strictly Runes only!</b> Soul Cores and Idols cannot be socketed in [[Runeseeker's Call]].",
+    "[[Rune of Reach]] boosts not only Remnant pickup radius (+50%) but also <b>doubles the -25% Remnant effect penalty</b> inside this wand: dangerous!"
   ],
   "profile": {
     "dmg": 4,

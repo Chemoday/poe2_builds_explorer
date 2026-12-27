@@ -4,7 +4,7 @@
   "legacyId": 15,
   "kind": "build",
   "title": "Screamcatcher (1.0.0 Staff!) — Pin-Pacify Physical Spell Sorceress",
-  "short": "83–97% more Spell Dmg, +3 Phys Spell, Pacify на Pin и авто-Eternal Screams!",
+  "short": "83–97% more Spell Dmg, +3 Phys Spell, Pacify on Pin and auto-Eternal Screams!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Screamcatcher новый 1.0.0 Roaring Staff (Lv49) — проверить интервал Eternal Screams и Impale extract.",
+  "statusNote": "Screamcatcher is a new 1.0.0 Roaring Staff (Lv49): verify the Eternal Screams interval and Impale extract.",
   "tags": [
     "1.0.0 New",
     "Physical Spell",
@@ -45,7 +45,7 @@
   "flow": [
     [
       "Bone Cage (Q: +50% Pin) + Staff",
-      "+50% Pin Buildup → мгновенный Pin"
+      "+50% Pin Buildup → instant Pin"
     ],
     [
       "Screamcatcher (Lv49)",
@@ -53,7 +53,7 @@
     ],
     [
       "Eternal Screams (auto 0.5s)",
-      "Бьёт Pinned-цели и извлекает Impale!"
+      "Hits Pinned targets and extracts Impale!"
     ],
     [
       "Bonestorm + Darktongue",
@@ -61,11 +61,11 @@
     ]
   ],
   "mechanics": [
-    "[[Screamcatcher]] (новый 1.0.0 Roaring Staff, Lv49): **`(83–97)% more Spell Damage`**, `+3 Physical Spell Skills`, встроенный [[Unleash]], `+50% Pin Buildup`, **Enemies Pinned by you are Pacified** (не могут атаковать!) и **триггерит [[Eternal Screams]]** каждые 0.5s до конца Pin (причём `spells_can_extract_impale`!).",
-    "В паре с [[Bone Cage]] (Q: +50% Pin buildup), [[Bonestorm]] (навешивает Impale!), [[Bone Shrapnel]] и [[Eternal Agony]] (`d=19`, вечные проклятия на Pinned!)."
+    "[[Screamcatcher]] (new 1.0.0 Roaring Staff, Lv49): **`(83–97)% more Spell Damage`**, `+3 Physical Spell Skills`, built-in [[Unleash]], `+50% Pin Buildup`, **Enemies Pinned by you are Pacified** (they cannot attack!) and **triggers [[Eternal Screams]]** every 0.5s until Pin ends (and `spells_can_extract_impale`!).",
+    "Pairs with [[Bone Cage]] (Q: +50% Pin buildup), [[Bonestorm]] (applies Impale!), [[Bone Shrapnel]] and [[Eternal Agony]] (`d=19`, permanent curses on Pinned enemies!)."
   ],
   "caveats": [
-    "На посохе жёсткая строка `Deal no Elemental Damage` — нельзя смешивать с Ele-конверсиями и [[Embitter]]!"
+    "The staff has a hard `Deal no Elemental Damage` line: do not mix it with Ele conversions and [[Embitter]]!"
   ],
   "profile": {
     "dmg": 5,

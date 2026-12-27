@@ -3,8 +3,8 @@
   "id": "ranger-93-spear-riptide-tyranny-s-grip-daevata-s-wind-lorr",
   "legacyId": 93,
   "kind": "trap",
-  "title": "Отсеянные Spear-уники: Riptide, Tyranny's Grip, Daevata's Wind, старый Lorrata",
-  "short": "Не подходят под строго ranged или устарели в патче 1.0.0",
+  "title": "Rejected Spear Uniques: Riptide, Tyranny's Grip, Daevata's Wind, old Lorrata",
+  "short": "Not suitable for a strictly ranged build or outdated by patch 1.0.0",
   "classes": [
     "Ranger"
   ],
@@ -13,10 +13,10 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Проверено по skill_mechanics и 1.0.0 patch notes.",
+  "statusNote": "Verified via skill_mechanics and the 1.0.0 patch notes.",
   "tags": [
-    "Отсеяно",
-    "Не Ranged",
+    "Rejected",
+    "Not Ranged",
     "1.0.0 Patch"
   ],
   "primaryIcons": [
@@ -43,17 +43,17 @@
     ],
     [
       "Daevata's Wind",
-      "Требует melee + projectile"
+      "Requires melee + projectile"
     ]
   ],
   "mechanics": [
-    "[[Riptide]] (новый 1.0.0 Seaglass Spear): его фирменный [[Tasalio's Charge]] — это **melee lunge/strike**, не ranged.",
-    "[[Tyranny's Grip]] прямо запрещает Projectile Attacks.",
-    "[[Daevata's Wind]] требует постоянно чередовать melee и projectile удары.",
-    "[[Splinter of Lorrata]] в 1.0.0 переделан: вместо бесконечного *обычного* Poison теперь [[Necrotic Poison]] (без spread, см. #20)."
+    "[[Riptide]] (new 1.0.0 Seaglass Spear): its signature [[Tasalio's Charge]] is a **melee lunge/strike**, not ranged.",
+    "[[Tyranny's Grip]] explicitly forbids Projectile Attacks.",
+    "[[Daevata's Wind]] requires constantly alternating melee and projectile hits.",
+    "[[Splinter of Lorrata]] was reworked in 1.0.0: instead of unlimited *regular* Poison it now gives [[Necrotic Poison]] (no spread, see #20)."
   ],
   "caveats": [
-    "Если нужен чистый melee/гибрид — эти копья хороши, но не для строго дистанционного Ranger."
+    "If you want pure melee/hybrid, these spears are good, but not for a strictly ranged Ranger."
   ],
   "profile": {
     "dmg": 0,

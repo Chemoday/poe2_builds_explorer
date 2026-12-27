@@ -4,7 +4,7 @@
   "legacyId": 2,
   "kind": "build",
   "title": "Attack-Archmage + Mana Tempest: The Thaumic Draw + Widowhail",
-  "short": "Перенос Archmage и Mana Tempest на атаки + разгон колчана ×3.5",
+  "short": "Archmage and Mana Tempest moved to attacks + ×3.5 quiver scaling",
   "classes": [
     "Ranger"
   ],
@@ -15,13 +15,13 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "The Thaumic Draw ещё нет в Data/Uniques/ pinned PoB2.",
+  "statusNote": "The Thaumic Draw is not yet in Data/Uniques/ of the pinned PoB2.",
   "tags": [
     "1.0.0 New",
     "Mana-Stack",
     "Widowhail",
     "Lightning",
-    "Нужен тест в игре"
+    "Needs in-game test"
   ],
   "primaryIcons": [
     "The Thaumic Draw",
@@ -46,30 +46,30 @@
   "flow": [
     [
       "Path Seeker → Sorceress",
-      "Мана, MoM/EB, +4 очка"
+      "Mana, MoM/EB, +4 points"
     ],
     [
       "Widowhail (250%)",
-      "×3.5 к бонусам Quiver"
+      "×3.5 to Quiver bonuses"
     ],
     [
       "The Thaumic Draw",
-      "Archmage + Mana Tempest на Attacks"
+      "Archmage + Mana Tempest on Attacks"
     ],
     [
       "Mana Leech + Flask",
-      "Сустейн дренажа Tempest"
+      "Sustains the Tempest drain"
     ]
   ],
   "mechanics": [
-    "[[The Thaumic Draw]] (Lv60) даёт Level 14 [[Archmage]] (4% Extra Lightning за 100 max Mana, 100 Spirit) и Level 14 [[Mana Tempest]] (+66% Extra Lightning, Split +2 на L14), **переносит их эффекты на Attacks** и добавляет Mana Leech с Lightning.",
-    "[[Widowhail]] (150–250%) разгоняет плоские статы одного колчана до **525–875** flat Mana, **35–56%** AS и **280–350%** Mana Recovery from Flasks.",
-    "[[Pathfinder]] через [[Path Seeker]] (выход в Sorceress + 4 очка) легко добирается до мана-кластеров, [[Celestial Concoction]] и [[Traveller's Wisdom]] (5% Cost Efficiency / Damage на мелких атрибутах).",
-    "Можно скомбинировать с [[Embitter]] (#27), превратив весь Extra Lightning в Extra Cold под [[The Pandemonius]]."
+    "[[The Thaumic Draw]] (Lv60) grants Level 14 [[Archmage]] (4% Extra Lightning per 100 max Mana, 100 Spirit) and Level 14 [[Mana Tempest]] (+66% Extra Lightning, Split +2 at L14), **transfers their effects to Attacks** and adds Mana Leech from Lightning.",
+    "[[Widowhail]] (150–250%) boosts the flat stats of a single quiver to **525–875** flat Mana, **35–56%** AS and **280–350%** Mana Recovery from Flasks.",
+    "[[Pathfinder]] through [[Path Seeker]] (exit into Sorceress + 4 points) easily reaches mana clusters, [[Celestial Concoction]] and [[Traveller's Wisdom]] (5% Cost Efficiency / Damage on small attribute nodes).",
+    "Can be combined with [[Embitter]] (#27), turning all Extra Lightning into Extra Cold for [[The Pandemonius]]."
   ],
   "caveats": [
-    "Проверить в игре, как [[Archmage]] (+6.7% max Mana к стоимости) и [[Mana Tempest]] считают манакост Attack-скиллов.",
-    "Проверить, какие именно строки [[The Thaumic Draw]] масштабируются [[Widowhail]]."
+    "Verify in game how [[Archmage]] (+6.7% max Mana to cost) and [[Mana Tempest]] calculate the mana cost of Attack skills.",
+    "Verify exactly which lines of [[The Thaumic Draw]] are scaled by [[Widowhail]]."
   ],
   "profile": {
     "dmg": 5,

@@ -4,7 +4,7 @@
   "legacyId": 4,
   "kind": "build",
   "title": "Decay Payoff: Soul Extraction (1.0.0!) + Inevitable Agony + Vile Communion",
-  "short": "Новый T11 Occult-нюк снимает Decay ради огромного Chaos burst + Cull Chronomancer",
+  "short": "New T11 Occult nuke removes Decay for a huge Chaos burst + Chronomancer Cull",
   "classes": [
     "Sorceress"
   ],
@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Decay и Soul Extraction новые механики 1.0.0 — сверять Burst в игре.",
+  "statusNote": "Decay and Soul Extraction are new 1.0.0 mechanics: check the Burst in game.",
   "tags": [
     "1.0.0 New",
     "Decay",
@@ -45,7 +45,7 @@
   "flow": [
     [
       "Essence Drain / Contagion",
-      "Накладывают новый 1.0.0 дебафф Decay"
+      "Inflict the new 1.0.0 Decay debuff"
     ],
     [
       "Vile Communion (Amulet)",
@@ -53,20 +53,20 @@
     ],
     [
       "Soul Extraction (T11)",
-      "Снимает Decay → массивный Chaos burst"
+      "Removes Decay → massive Chaos burst"
     ],
     [
       "Inevitable Agony + Time Freeze",
-      "+25% от хитов одним ударом + Cull"
+      "+25% of hits in one strike + Cull"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 добавлена механика [[Decay]] на [[Essence Drain]], [[Contagion]] и [[Profane Ritual]], и новый T11 спелл **[[Soul Extraction]]**, который снимает Decay ради гигантского урона!",
-    "На [[Chronomancer]]: [[Inevitable Agony]] записывает 25% Hit dmg и добивает цель (Cull), а [[Vile Communion]] (переработан в 1.0.0!) тратит половину Mana Flask за **+2% more Chaos DoT** за заряд.",
-    "Нотаблы рядом с INT стартом: [[Necrolyte]] (`d=12`, спрэдит 20% Decay при убийстве) и [[Apostle of Decay]] (`d=20`, +41% Decay)."
+    "1.0.0 added the [[Decay]] mechanic to [[Essence Drain]], [[Contagion]] and [[Profane Ritual]], and the new T11 spell **[[Soul Extraction]]**, which removes Decay for giant damage!",
+    "On [[Chronomancer]]: [[Inevitable Agony]] records 25% Hit dmg and finishes the target (Cull), while [[Vile Communion]] (reworked in 1.0.0!) spends half a Mana Flask for **+2% more Chaos DoT** per charge.",
+    "Notables near the INT start: [[Necrolyte]] (`d=12`, spreads 20% Decay on kill) and [[Apostle of Decay]] (`d=20`, +41% Decay)."
   ],
   "caveats": [
-    "[[Apostle of Decay]] отнимает 10% max Life и 10% max ES — учитывать в EHP-бюджете!"
+    "[[Apostle of Decay]] takes away 10% max Life and 10% max ES: include it in the EHP budget!"
   ],
   "profile": {
     "dmg": 4,

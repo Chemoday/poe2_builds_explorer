@@ -4,7 +4,7 @@
   "legacyId": 15,
   "kind": "build",
   "title": "Spinehail (Pinning) + Darktongue's Reproach (Bone Spire)",
-  "short": "Жертвенные Pin-стрелы кормят Spell-колья 473–709 Phys с 15% base Crit",
+  "short": "Sacrificial Pin arrows feed Spell spikes of 473–709 Phys with 15% base Crit",
   "classes": [
     "Ranger"
   ],
@@ -16,13 +16,13 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Spinehail и Darktongue's Reproach ещё проверить по точным коэффициентам в игре.",
+  "statusNote": "Exact Spinehail and Darktongue's Reproach coefficients still need in-game verification.",
   "tags": [
     "1.0.0 New",
     "Lineage",
     "Pin",
     "Spell-Trigger",
-    "Нужен тест в игре"
+    "Needs in-game test"
   ],
   "primaryIcons": [
     "Spinehail",
@@ -47,11 +47,11 @@
   "flow": [
     [
       "Spinehail + Bow Attack",
-      "Жертва миньона → гарантированный Pin"
+      "Minion sacrifice → guaranteed Pin"
     ],
     [
-      "Вторичный скилл + Darktongue",
-      "Сжигает Pin → Bone Spire"
+      "Secondary skill + Darktongue",
+      "Consumes Pin → Bone Spire"
     ],
     [
       "Bone Spire (L20)",
@@ -59,15 +59,15 @@
     ],
     [
       "Critical Weakness",
-      "От Bullseye / Sandstorm Visage"
+      "From Bullseye / Sandstorm Visage"
     ]
   ],
   "mechanics": [
-    "[[Darktongue's Reproach]] (Lineage Support): запрещает скиллу накладывать [[Pin]], но при попадании по Pinned врагу сжигает Pin и триггерит Bone Spire (L20: **473–709 Phys Spell, 15% base Crit**).",
-    "Стрелы [[Spinehail]] становятся Pinning после жертвы миньона — плюс нотабл [[Ossification]] (+15% Extra Phys по Pinned) и саппорт [[Sitting Duck]] (+inc Phys dmg taken)."
+    "[[Darktongue's Reproach]] (Lineage Support): prevents the skill from inflicting [[Pin]], but on hitting a Pinned enemy it consumes Pin and triggers Bone Spire (L20: **473–709 Phys Spell, 15% base Crit**).",
+    "[[Spinehail]] arrows become Pinning after a minion sacrifice, plus the [[Ossification]] notable (+15% Extra Phys vs Pinned) and the [[Sitting Duck]] support (+inc Phys dmg taken)."
   ],
   "caveats": [
-    "Bone Spire — это **Spell**, поэтому оружейный Attack-скейлинг на него не ложится: качать через 15% base Crit + Critical Weakness + (опц.) [[Path Seeker]] → Sorceress."
+    "Bone Spire is a **Spell**, so weapon Attack scaling does not apply to it: scale it through 15% base Crit + Critical Weakness + (opt.) [[Path Seeker]] → Sorceress."
   ],
   "profile": {
     "dmg": 4,

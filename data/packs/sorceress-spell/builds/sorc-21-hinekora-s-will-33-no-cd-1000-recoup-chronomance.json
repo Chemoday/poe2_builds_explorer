@@ -4,7 +4,7 @@
   "legacyId": 21,
   "kind": "build",
   "title": "Hinekora's Will (33% No-CD + 1000% Recoup!) Chronomancer",
-  "short": "Новый 1.0.0 Stellar Amulet: 33% не тратить Cooldown + 1000% скорость Recoup + Future-Past!",
+  "short": "New 1.0.0 Stellar Amulet: 33% not to expend Cooldown + 1000% Recoup speed + Future-Past!",
   "classes": [
     "Sorceress"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Hinekora's Will и Future-Past проверены в poe2.sqlite + patch_feed 1.0.0; проверить в игре, работает ли 33% no-CD на Zarokh's Refrain/Revolt и Uhtred's Constellation!",
+  "statusNote": "Hinekora's Will and Future-Past verified in poe2.sqlite + patch_feed 1.0.0; verify in game whether the 33% no-CD works on Zarokh's Refrain/Revolt and Uhtred's Constellation!",
   "tags": [
     "New 1.0.0",
     "33% No-CD",
@@ -47,29 +47,29 @@
   "flow": [
     [
       "Hinekora's Will",
-      "<b>33% шанс не тратить Cooldown</b> + +1 All Spell!"
+      "<b>33% chance not to expend Cooldown</b> + +1 All Spell!"
     ],
     [
       "Zarokh's Refrain",
-      "Тройной Echo-нюк с CD (1 из 3 кастов бесплатный без отката!)"
+      "Triple Echo nuke with a CD (1 in 3 casts is free with no cooldown!)"
     ],
     [
       "Phased Form",
-      "Отсрочка урона + 20–30% Recoup с <b>33% × 1000% Recoup Speed!</b>"
+      "Delayed damage + 20–30% Recoup with <b>33% × 1000% Recoup Speed!</b>"
     ],
     [
       "Now and Again",
-      "Стек с родным сбросом CD [[Chronomancer]]!"
+      "Stacks with the native [[Chronomancer]] CD reset!"
     ]
   ],
   "mechanics": [
-    "[[Hinekora's Will]] (новый <b>1.0.0</b> <code>Stellar Amulet</code>, Lv44): +1 All Spell, 20–30% Damage Recouped as Life и Mana, <b>33% chance to not expend Cooldowns when used</b>, <b>33% chance for Recouped Life or Mana to have 1000% increased Recoup Speed</b>!",
-    "Поверх этого [[Chronomancer]] даёт [[Phased Form]] (растягивает входящие хиты) + [[Now and Again]] (ещё шанс сброса отката) — практически бесконечные откаты на [[Comet]] с [[Zarokh's Refrain]], [[Frost Wall]] с [[Uhtred's Constellation]] и <code>Time Freeze</code>/[[Time Snap]]!",
-    "1000% Recoup Speed превращает медленный Recoup (8s) в почти мгновенный хил/реген маны (сильно усиливает гибридный Life/Mana танк через [[Mind Over Matter]])."
+    "[[Hinekora's Will]] (new <b>1.0.0</b> <code>Stellar Amulet</code>, Lv44): +1 All Spell, 20–30% Damage Recouped as Life and Mana, <b>33% chance to not expend Cooldowns when used</b>, <b>33% chance for Recouped Life or Mana to have 1000% increased Recoup Speed</b>!",
+    "On top of that [[Chronomancer]] gives [[Phased Form]] (spreads incoming hits over time) + [[Now and Again]] (another chance to reset the cooldown): almost endless cooldowns on [[Comet]] with [[Zarokh's Refrain]], [[Frost Wall]] with [[Uhtred's Constellation]] and <code>Time Freeze</code>/[[Time Snap]]!",
+    "1000% Recoup Speed turns slow Recoup (8s) into an almost instant heal/mana refill (greatly strengthens a hybrid Life/Mana tank via [[Mind Over Matter]])."
   ],
   "caveats": [
-    "Встроенный скилл [[Future-Past]] <b>мешает избегать хитов во время Dodge Roll</b> (внимательно на босс-ваншотах!), а с Q ещё и жертвует Undead-миньонами при касте.",
-    "Если играть через CI (1 HP), Life Recoup бесполезен — выгоднее гибрид Life + [[Mind Over Matter]] или ES/Mana Recoup. Проверить точное взаимодействие 33% no-CD с CD от Lineage-гемов!"
+    "The built-in [[Future-Past]] skill <b>prevents avoiding hits during Dodge Roll</b> (careful with boss one-shots!), and with Q it also sacrifices Undead minions on cast.",
+    "If you play CI (1 HP), Life Recoup is useless: a Life + [[Mind Over Matter]] hybrid or ES/Mana Recoup is better. Verify exactly how the 33% no-CD interacts with CDs from Lineage gems!"
   ],
   "profile": {
     "dmg": 5,

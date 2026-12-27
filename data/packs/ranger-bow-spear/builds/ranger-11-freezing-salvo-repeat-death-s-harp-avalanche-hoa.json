@@ -3,8 +3,8 @@
   "id": "ranger-11-freezing-salvo-repeat-death-s-harp-avalanche-hoa",
   "legacyId": 11,
   "kind": "build",
-  "title": "Freezing Salvo Repeat-машина: Death's Harp + Avalanche / Hoarfrost",
-  "short": "+проектайлы превращаются в повторы + детонацию Ice Fragments",
+  "title": "Freezing Salvo Repeat Machine: Death's Harp + Avalanche / Hoarfrost",
+  "short": "+Projectiles turn into repeats + Ice Fragment detonation",
   "classes": [
     "Ranger"
   ],
@@ -15,13 +15,13 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "Проверить, конвертируется ли Surpassing chance с Death's Harp в повторы Freezing Salvo.",
+  "statusNote": "Verify whether Surpassing chance from Death's Harp converts into Freezing Salvo repeats.",
   "tags": [
     "Fragment",
     "Cold",
     "Repeat",
     "Surpassing",
-    "Нужен тест в игре"
+    "Needs in-game test"
   ],
   "primaryIcons": [
     "Death's Harp",
@@ -43,29 +43,29 @@
   ],
   "flow": [
     [
-      "Endless Munitions + Руны",
-      "Доп. снаряды → авто-повторы Salvo"
+      "Endless Munitions + Runes",
+      "Extra projectiles → automatic Salvo repeats"
     ],
     [
       "Death's Harp (+300–380% Surp.)",
-      "3–4 доп. стрелы (проверить!)"
+      "3–4 extra arrows (verify!)"
     ],
     [
       "Escape Shot / Ice-Tipped Arrows",
-      "Генерация Ice Fragments"
+      "Ice Fragment generation"
     ],
     [
       "Avalanche (+1) + Hoarfrost (+3)",
-      "Шотган + детонация осколков"
+      "Shotgun + shard detonation"
     ]
   ],
   "mechanics": [
-    "У [[Freezing Salvo]] встроенный мод `base_modifiers_to_number_of_projectiles_instead_apply_to_repeats`: каждый дополнительный снаряд превращается в **дополнительный повтор**, а каждый повтор дополнительно бьёт в отдельный Ice Fragment, мгновенно его взрывая!",
-    "Нотаблы [[Avalanche]] (-30% Detonation Time, +1 Projectile) и [[Hoarfrost]] (+3 Projectiles если недавно не было триггеров) разгоняют [[Escape Shot]] (7 → 11 осколков!).",
-    "[[Death's Harp]] даёт суммарно **+300–380% [[Surpassing Chance]]** на доп. стрелу (+ [[Ancient Rune of Splinters]], [[Countess Seske's Rune of Archery]])."
+    "[[Freezing Salvo]] has a built-in `base_modifiers_to_number_of_projectiles_instead_apply_to_repeats` mod: every additional projectile becomes an **additional repeat**, and every repeat also strikes a separate Ice Fragment, detonating it instantly!",
+    "The notables [[Avalanche]] (-30% Detonation Time, +1 Projectile) and [[Hoarfrost]] (+3 Projectiles if nothing triggered recently) boost [[Escape Shot]] (7 → 11 shards!).",
+    "[[Death's Harp]] gives a total of **+300–380% [[Surpassing Chance]]** for an additional arrow (+ [[Ancient Rune of Splinters]], [[Countess Seske's Rune of Archery]])."
   ],
   "caveats": [
-    "Обязательно проверить в игре, переводит ли [[Freezing Salvo]] именно **Surpassing Chance** с [[Death's Harp]] в повторы (плоские +projectiles от [[Endless Munitions]] и руны Countess Seske работают точно)."
+    "Must be tested in game: does [[Freezing Salvo]] convert the **Surpassing Chance** from [[Death's Harp]] into repeats (flat +projectiles from [[Endless Munitions]] and Countess Seske runes definitely work)."
   ],
   "profile": {
     "dmg": 4,

@@ -4,7 +4,7 @@
   "legacyId": 22,
   "kind": "build",
   "title": "Chernobog's Pillar + Saitha's Spear + Explosive Spear (Block-Ignite)",
-  "short": "1% Extra Fire за 1% Block + 817% баффнутое копьё + двойной Aggravate",
+  "short": "1% Extra Fire per 1% Block + buffed 817% spear + double Aggravate",
   "classes": [
     "Ranger"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить 1.0.0 бафф Frenzy-версии Explosive Spear и двойной Aggravate в игре.",
+  "statusNote": "Verify the 1.0.0 buff to the Frenzy version of Explosive Spear and the double Aggravate in game.",
   "tags": [
     "1.0.0 Buffed",
     "Discover #178",
@@ -44,7 +44,7 @@
   "flow": [
     [
       "Chernobog's Pillar",
-      "+1% Extra Fire за 1% Block Chance"
+      "+1% Extra Fire per 1% Block Chance"
     ],
     [
       "Explosive Spear (Frenzy, 1.0.0)",
@@ -56,16 +56,16 @@
     ],
     [
       "Solerai's Radiance",
-      "+80–100% faster Ignite по Blinded"
+      "+80–100% faster Ignite vs Blinded"
     ]
   ],
   "mechanics": [
-    "[[Chernobog's Pillar]] даёт **+1% of damage as Extra Fire за каждый 1% Block Chance** (на танковом Ranger через [[Path Seeker]] → Warrior легко +50–75% Extra Fire). Альтернатива: руна [[Legacy of Chernobog's Pillar]] (1% за 2% Block) в другой щит.",
-    "[[Explosive Spear]] (1.0.0 бафф): Frenzy-версия бьёт **200–817%** и даёт **100% more Ignite Magnitude** (вместо increased!).",
-    "[[Saitha's Spear]] (`discover` #178): 15–25% Bleed on Hit, 25–40% Aggravate Bleed on Hit и строка **Aggravating any Bleeding also Aggravates all Ignites on the target**."
+    "[[Chernobog's Pillar]] gives **+1% of damage as Extra Fire per 1% Block Chance** (on a tanky Ranger via [[Path Seeker]] → Warrior that is easily +50–75% Extra Fire). Alternative: the [[Legacy of Chernobog's Pillar]] rune (1% per 2% Block) in another shield.",
+    "[[Explosive Spear]] (1.0.0 buff): the Frenzy version hits for **200–817%** and gives **100% more Ignite Magnitude** (instead of increased!).",
+    "[[Saitha's Spear]] (`discover` #178): 15–25% Bleed on Hit, 25–40% Aggravate Bleed on Hit and the line **Aggravating any Bleeding also Aggravates all Ignites on the target**."
   ],
   "caveats": [
-    "Для высокого Block нужен либо путь в Warrior (через [[Path Seeker]]), либо [[Split Personality]] (Ruby Jewel → старт Warrior на Deadeye!)."
+    "High Block needs either a path into Warrior (via [[Path Seeker]]) or [[Split Personality]] (Ruby Jewel → Warrior start on Deadeye!)."
   ],
   "profile": {
     "dmg": 5,

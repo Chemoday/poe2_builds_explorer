@@ -4,7 +4,7 @@
   "legacyId": 34,
   "kind": "build",
   "title": "Breach-Chaos Ailment Matrix: Solus Ipse + Esh/Tul/Xoph + The Unborn Lich",
-  "short": "+40% Extra Chaos и Chaos→Freeze/Shock/Ignite + Solus Ipse (+2 копии каждого Lineage Support!)",
+  "short": "+40% Extra Chaos and Chaos→Freeze/Shock/Ignite + Solus Ipse (+2 copies of each Lineage Support!)",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Tul's Stillness уже в 5 билдах, Esh's Radiance — в 2 (Laxzethor L97 Lich, dablinkyyyy L95 Oracle), The Unborn Lich — у PadsTheMage L92; не найден в выборке только Solus Ipse (0/38 Sorceress sc_trade, 2026-12-27). Live ladder (item only): Solus Ipse 4/10,241 ascended Sorceress; 22/248,394 total. Combo with Esh's Radiance / Tul's Stillness not verified (poe.ninja, 2026-12-27).",
+  "statusNote": "Tul's Stillness is already in 5 builds, Esh's Radiance in 2 (Laxzethor L97 Lich, dablinkyyyy L95 Oracle), The Unborn Lich on PadsTheMage L92; only Solus Ipse was not found in the sample (0/38 Sorceress sc_trade, 2026-12-27). Live ladder (item only): Solus Ipse 4/10,241 ascended Sorceress; 22/248,394 total. Combo with Esh's Radiance / Tul's Stillness not verified (poe.ninja, 2026-12-27).",
   "tags": [
     "Rare on ladder: Solus Ipse",
     "3× Lineage",
@@ -58,11 +58,11 @@
     ],
     [
       "Tul's Stillness",
-      "<b>+40% Cold as Extra Chaos</b> + Chaos→Freeze (5× в мете!)"
+      "<b>+40% Cold as Extra Chaos</b> + Chaos→Freeze (5× in the meta!)"
     ],
     [
       "Solus Ipse",
-      "<b>Not seen in sample (Solus Ipse: 0/38 Sorceress sc_trade):</b> +2 доп. копии КАЖДОГО Lineage Support в разных скиллах!"
+      "<b>Not seen in sample (Solus Ipse: 0/38 Sorceress sc_trade):</b> +2 extra copies of EACH Lineage Support in different skills!"
     ],
     [
       "The Unborn Lich",
@@ -70,13 +70,13 @@
     ]
   ],
   "mechanics": [
-    "Матрица Breach Lineage-саппортов даёт по <b>+40% стихии/физы как Extra Chaos</b> и разрешает этому Chaos-урону накладывать родной статус: [[Esh's Radiance]] (Shock), [[Tul's Stillness]] (Freeze), [[Xoph's Pyre]] (Ignite), [[Uul-Netol's Embrace]] (20% Armour Break)!",
-    "Обычно каждый Lineage ограничен 1 копией, НО шлем [[Solus Ipse]] (<code>Grand Visage</code>, улучшен в <b>1.0.0</b>, не найден в выборке: <code>0/38 Sorceress sc_trade, 2026-12-27</code>) открывает <b>+2 доп. копии КАЖДОГО Lineage Support</b> в разных скиллах — то есть сразу 3 скилла с [[Esh's Radiance]] / [[Tul's Stillness]] / [[Uhtred's Constellation]] / [[Sione's Temper]]!",
-    "Посох [[The Unborn Lich]] (<b>+100–160% Chaos / Elemental / Spell Phys</b>, +40–60 Spirit, -5..8% Chaos Res проклятым, <code>60–80%</code> Desecrated magn.!) + [[Original Sin]] (1.0.0: 0 Chaos Res) + [[Withering Disintegration]] (<code>d=16</code>)."
+    "The Breach Lineage support matrix gives <b>+40% of an element/phys as Extra Chaos</b> each and lets that Chaos damage inflict the native ailment: [[Esh's Radiance]] (Shock), [[Tul's Stillness]] (Freeze), [[Xoph's Pyre]] (Ignite), [[Uul-Netol's Embrace]] (20% Armour Break)!",
+    "Normally each Lineage support is limited to 1 copy, BUT the [[Solus Ipse]] helmet (<code>Grand Visage</code>, improved in <b>1.0.0</b>, not found in the sample: <code>0/38 Sorceress sc_trade, 2026-12-27</code>) allows <b>+2 extra copies of EACH Lineage Support</b> in different skills, i.e. 3 skills at once with [[Esh's Radiance]] / [[Tul's Stillness]] / [[Uhtred's Constellation]] / [[Sione's Temper]]!",
+    "The [[The Unborn Lich]] staff (<b>+100–160% Chaos / Elemental / Spell Phys</b>, +40–60 Spirit, -5..8% Chaos Res to cursed enemies, <code>60–80%</code> Desecrated magn.!) + [[Original Sin]] (1.0.0: 0 Chaos Res) + [[Withering Disintegration]] (<code>d=16</code>)."
   ],
   "caveats": [
-    "[[Solus Ipse]] повышает требования к атрибутам на <b>+25%</b> для всей экипировки и гемов! На [[The Unborn Lich]] нет родного <code>+Spell Level</code> — сравнивать с топ-редким посохом в PoB2.",
-    "Если берёте [[Withering Disintegration]] (<code>no DoT</code>), не смешивайте с Ignite от [[Xoph's Pyre]]!"
+    "[[Solus Ipse]] raises attribute requirements by <b>+25%</b> for all equipment and gems! [[The Unborn Lich]] has no native <code>+Spell Level</code>: compare it with a top rare staff in PoB2.",
+    "If you take [[Withering Disintegration]] (<code>no DoT</code>), do not mix it with Ignite from [[Xoph's Pyre]]!"
   ],
   "profile": {
     "dmg": 5,

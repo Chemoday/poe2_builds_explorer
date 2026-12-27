@@ -3,8 +3,8 @@
   "id": "sorc-90-blackflame-ignite-dot",
   "legacyId": 90,
   "kind": "trap",
-  "title": "Ловушка: старый Blackflame (кольцо) для Ignite DoT",
-  "short": "В 1.0.0 Withered усиливает ТОЛЬКО Fire HIT Damage Taken, не Ignite DoT!",
+  "title": "Trap: old Blackflame (ring) for Ignite DoT",
+  "short": "Since 1.0.0 Withered boosts ONLY Fire HIT Damage Taken, not Ignite DoT!",
   "classes": [
     "Sorceress"
   ],
@@ -13,10 +13,10 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Подтверждено в 1.0.0 patch notes.",
+  "statusNote": "Confirmed in the 1.0.0 patch notes.",
   "tags": [
     "1.0.0 Nerf",
-    "Ловушка"
+    "Trap"
   ],
   "primaryIcons": [
     "Blackflame",
@@ -31,22 +31,22 @@
   "flow": [
     [
       "Blackflame 0.5",
-      "Wither → весь Fire (и DoT)"
+      "Wither → all Fire (including DoT)"
     ],
     [
       "Blackflame 1.0.0",
-      "Только Fire HIT Damage Taken"
+      "Only Fire HIT Damage Taken"
     ],
     [
-      "Итог",
-      "Не качать под чистый Ignite DoT"
+      "Result",
+      "Do not build it for pure Ignite DoT"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 кольцо [[Blackflame]] понерфили: теперь `Withered you inflict also increases Fire Hit Damage Taken` (ранее — all Fire Damage Taken). При этом `Withered does not expire on Ignited` всё ещё работает для Chaos-хитов!"
+    "In 1.0.0 the [[Blackflame]] ring was nerfed: it is now `Withered you inflict also increases Fire Hit Damage Taken` (previously all Fire Damage Taken). However, `Withered does not expire on Ignited` still works for Chaos hits!"
   ],
   "caveats": [
-    "Для Chaos-Ignite берите Keystone [[Blackflame Covenant]], но не рассчитывайте на Withered-множитель самого DoT от кольца."
+    "For Chaos Ignite take the [[Blackflame Covenant]] keystone, but do not count on a Withered multiplier from the ring for the DoT itself."
   ],
   "profile": {
     "dmg": 0,

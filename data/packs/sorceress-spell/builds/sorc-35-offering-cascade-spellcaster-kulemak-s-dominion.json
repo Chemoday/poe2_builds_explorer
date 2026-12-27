@@ -4,7 +4,7 @@
   "legacyId": 35,
   "kind": "build",
   "title": "Offering-Cascade Spellcaster: Kulemak's Dominion + Guatelitzi's Ablation",
-  "short": "Не в выборке (0/38 Sorceress sc_trade)! Ваши Comet / Ice Nova каскадят в позиции Offerings + Power Charges каждые 4s!",
+  "short": "Not in sample (0/38 Sorceress sc_trade)! Your Comet / Ice Nova cascade to Offering positions + Power Charges every 4s!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Оба Lineage-саппорта (Kulemak's Dominion, Guatelitzi's Ablation) и все Covenants — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); тексты проверены в poe2.sqlite. Live ladder (gem only): Kulemak's Dominion 3/10,241 ascended Sorceress, 24/248,394 total; Guatelitzi's Ablation 49/10,241 ascended Sorceress (48 of them Chronomancer), 123/248,394 total. Combo of both: 3 total (poe.ninja, 2026-12-27).",
+  "statusNote": "Both Lineage supports (Kulemak's Dominion, Guatelitzi's Ablation) and all Covenants: Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); texts verified in poe2.sqlite. Live ladder (gem only): Kulemak's Dominion 3/10,241 ascended Sorceress, 24/248,394 total; Guatelitzi's Ablation 49/10,241 ascended Sorceress (48 of them Chronomancer), 123/248,394 total. Combo of both: 3 total (poe.ninja, 2026-12-27).",
   "tags": [
     "Rare on ladder",
     "Offering Cascade",
@@ -49,29 +49,29 @@
   "flow": [
     [
       "Kulemak's Dominion",
-      "Cascadable-спеллы <b>также каскадят в точки ваших Offerings</b>!"
+      "Cascadable spells <b>also cascade to your Offerings</b>!"
     ],
     [
       "Guatelitzi's Ablation",
-      "Offerings тратят 25% Life → <b>Power Charge каждые 4s</b> + 300%/min реген!"
+      "Offerings spend 25% Life → <b>a Power Charge every 4s</b> + 300%/min regen!"
     ],
     [
       "Covenant of Beidat",
-      "Дренит Mana, жертвует Undead-миньонов → more Spell Dmg + Mana on Kill!"
+      "Drains Mana, sacrifices Undead minions → more Spell Dmg + Mana on Kill!"
     ],
     [
       "Comet",
-      "Оверлап каскадных взрывов прямо под ногами босса!"
+      "Overlapping cascade explosions right under the boss!"
     ]
   ],
   "mechanics": [
-    "[[Kulemak's Dominion]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): вставленный в Offering-скилл, заставляет <b>все ваши Cascadable Spells</b> ([[Comet]], [[Ice Nova]], [[Firestorm]], [[Living Bomb]]) <b>повторяться каскадом в точках установленных Offerings</b> (при -50% уроне на Offering-копиях, но при 2–3 Offerings это жирный множитель оверлапа!).",
-    "[[Guatelitzi's Ablation]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>) на том же Offering: жертвует 25% Life, даёт <b>Power Charge каждые 4s</b> (питает [[Abyssal Apparition]] / [[Pinnacle of Power]]!) и при смерти шипов заливает 300%/min Life и Mana.",
-    "Дополнительно [[Covenant of Beidat]] (или [[Covenant of Ghorr]] под DoT) превращает жертву миньонов в <code>Tribute of Beidat</code> + more Spell Damage. (Для тотем-версии рядом стоит слипер [[Cirel's Cultivation]]: 1 тотем получает <code>+10% more dmg</code> и <code>+60% regen</code> за каждый соседний тотем!)"
+    "[[Kulemak's Dominion]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>): socketed into an Offering skill, it makes <b>all your Cascadable Spells</b> ([[Comet]], [[Ice Nova]], [[Firestorm]], [[Living Bomb]]) <b>repeat as cascades at the positions of placed Offerings</b> (with -50% damage on the Offering copies, but 2–3 Offerings make it a big overlap multiplier!).",
+    "[[Guatelitzi's Ablation]] (<code>0/38 Sorceress sc_trade, 2026-12-27</code>) on the same Offering: sacrifices 25% Life, gives <b>a Power Charge every 4s</b> (feeds [[Abyssal Apparition]] / [[Pinnacle of Power]]!) and restores 300%/min Life and Mana when the spikes die.",
+    "Additionally [[Covenant of Beidat]] (or [[Covenant of Ghorr]] for DoT) turns minion sacrifice into <code>Tribute of Beidat</code> + more Spell Damage. (For a totem version there is a related sleeper, [[Cirel's Cultivation]]: 1 totem gets <code>+10% more dmg</code> and <code>+60% regen</code> per neighbouring totem!)"
   ],
   "caveats": [
-    "[[Guatelitzi's Ablation]] жертвует <b>25% max Life</b> на каст — <b>плохо сочетается с CI</b> (проверить, не убьёт ли / не заблокирует ли каст при 1 HP!).",
-    "Убедитесь в игре, что [[Kulemak's Dominion]] каскадит именно выбранный вами спелл с тегом Cascadable."
+    "[[Guatelitzi's Ablation]] sacrifices <b>25% max Life</b> per cast: <b>a poor fit for CI</b> (verify whether it kills you / blocks the cast at 1 HP!).",
+    "Confirm in game that [[Kulemak's Dominion]] cascades your chosen spell with the Cascadable tag."
   ],
   "profile": {
     "dmg": 5,

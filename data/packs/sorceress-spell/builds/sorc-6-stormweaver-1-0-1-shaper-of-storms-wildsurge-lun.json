@@ -4,7 +4,7 @@
   "legacyId": 6,
   "kind": "build",
   "title": "Stormweaver 1.0.1 (Shaper of Storms!) + Wildsurge + Lundara's Gale",
-  "short": "В 1.0.1 объединили Shaper of Storms + Winter (+2 фри очка!) под Storm/Plant нюк",
+  "short": "1.0.1 merged Shaper of Storms + Winter (+2 free points!) for a Storm/Plant nuke",
   "classes": [
     "Sorceress"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "1.0.1 слияние Shaper of Storms + Shaper of Winter может быть ещё не отражено в старых PoB2-деревьях.",
+  "statusNote": "The 1.0.1 merge of Shaper of Storms + Shaper of Winter may not yet be reflected in older PoB2 trees.",
   "tags": [
     "1.0.1 HUGE Buff",
     "Stormweaver",
@@ -47,11 +47,11 @@
   "flow": [
     [
       "Stormweaver 1.0.1",
-      "1 нода Shaper of Storms → Shock + Chill!"
+      "1 Shaper of Storms node → Shock + Chill!"
     ],
     [
       "Heavy Snows + Strike Twice",
-      "2× Chill + 2× Shock (+2 фри очка!)"
+      "2× Chill + 2× Shock (+2 free points!)"
     ],
     [
       "Wildsurge Incantation (d=14)",
@@ -59,16 +59,16 @@
     ],
     [
       "Lundara's Gale + Thunderstorm",
-      "Drench + спам твистеров + Overgrow"
+      "Drench + twister spam + Overgrow"
     ]
   ],
   "mechanics": [
-    "**Огромный бафф 1.0.1:** [[Shaper of Storms]] и Shaper of Winter объединены в ОДНУ ноду — сразу открыты и [[Heavy Snows]] (2 Chill), и [[Strike Twice]] (2 Shock) с экономией 2 ascendancy-очков!",
-    "Дополнительно [[Tempest Caller]] ([[Elemental Storm]] апнут **+20% more** в 1.0.0!) и [[Multiplying Squalls]] (+2 Limit Elemental Skills).",
-    "Keystone [[Wildsurge Incantation]] (`d=14`): Storm и Plant спеллы получают **+50% more damage**, **50% less cost** (цена: 75% less duration) — идеально к [[Thunderstorm]], [[Tornado]], [[Thrashing Vines]] и Lineage [[Lundara's Gale]] (+ пояс [[Byrnabas]])."
+    "**Huge 1.0.1 buff:** [[Shaper of Storms]] and Shaper of Winter were merged into ONE node: both [[Heavy Snows]] (2 Chill) and [[Strike Twice]] (2 Shock) open at once, saving 2 ascendancy points!",
+    "Additionally [[Tempest Caller]] ([[Elemental Storm]] was buffed **+20% more** in 1.0.0!) and [[Multiplying Squalls]] (+2 Limit Elemental Skills).",
+    "The [[Wildsurge Incantation]] keystone (`d=14`): Storm and Plant spells get **+50% more damage**, **50% less cost** (price: 75% less duration), ideal for [[Thunderstorm]], [[Tornado]], [[Thrashing Vines]] and the Lineage support [[Lundara's Gale]] (+ the [[Byrnabas]] belt)."
   ],
   "caveats": [
-    "Из-за 75% less duration у [[Wildsurge Incantation]] нужен быстрый рекаст (или играть только ради burst + [[Lundara's Gale]])."
+    "Because of the 75% less duration on [[Wildsurge Incantation]] you need fast recasts (or play purely for burst + [[Lundara's Gale]])."
   ],
   "profile": {
     "dmg": 5,

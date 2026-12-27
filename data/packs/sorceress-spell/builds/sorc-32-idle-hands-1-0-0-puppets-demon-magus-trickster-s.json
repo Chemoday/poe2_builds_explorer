@@ -4,7 +4,7 @@
   "legacyId": 32,
   "kind": "build",
   "title": "Idle Hands (1.0.0 Puppets!) + Demon Magus + Trickster's Shard",
-  "short": "Армия клонов: перчатки-куклы (0/38 Sorceress sc_trade) + авто-кастер Demon Magus (6× Lv97!) + Mimics",
+  "short": "Clone army: puppet gloves (0/38 Sorceress sc_trade) + Demon Magus auto-caster (6× Lv97!) + Mimics",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Idle Hands (реворк 1.0.0) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Demon Magus используют 6 топов Lv97 (GoblinDeez_, 奔波霸的霸 и др.)! Live ladder (item only): Idle Hands 12/10,241 ascended Sorceress; 45/248,394 total. Combo: Idle Hands + Demon Magus 6 total (poe.ninja, 2026-12-27).",
+  "statusNote": "Idle Hands (1.0.0 rework): Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Demon Magus is used by 6 top Lv97 players (GoblinDeez_, 奔波霸的霸 and others)! Live ladder (item only): Idle Hands 12/10,241 ascended Sorceress; 45/248,394 total. Combo: Idle Hands + Demon Magus 6 total (poe.ninja, 2026-12-27).",
   "tags": [
     "Rare on ladder",
     "1.0.0 Rework",
@@ -51,29 +51,29 @@
   "flow": [
     [
       "Idle Hands",
-      "1.0.0 rework: ≥90% Mana = Full → <b>Puppets кастуют ваши спеллы!</b>"
+      "1.0.0 rework: ≥90% Mana = Full → <b>Puppets cast your spells!</b>"
     ],
     [
       "Demon Magus",
-      "6× Lv97 пруфов: компаньон авто-кастует [[Cursed Ground]] / спеллы!"
+      "6× Lv97 proofs: the companion auto-casts [[Cursed Ground]] / spells!"
     ],
     [
       "The Sands of Time",
-      "4 Sand Mimics при кастах + [[Abyssal Apparition]] (Power Charge)"
+      "4 Sand Mimics on cast + [[Abyssal Apparition]] (Power Charge)"
     ],
     [
       "Trickster's Shard",
-      "Fractured Mimic сверху на основном [[Arc]] / Projectile-спелле!"
+      "Fractured Mimic on top of the main [[Arc]] / Projectile spell!"
     ]
   ],
   "mechanics": [
-    "Реворк <b>1.0.0</b> [[Idle Hands]] (не найден в выборке: <code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>вы считаетесь на Full Mana при ≥90%</b> (+12% Skill Speed), а встроенный скилл периодически создаёт <b>Puppets</b>, повторяющих один из ваших damaging non-channelling спеллов (и даёт Skill Speed за каждый разный спелл, который куклы могут кастовать!).",
-    "В <code>builds.sqlite</code> <b>6 топов Lv97</b> (напр. <code>GoblinDeez_</code> на [[Arc]] с 5,080 Mana!) ставят [[Demon Magus]] — воскрешаемого компаньона с [[Cursed Ground]] (бесплатное авто-проклятие), [[Romira's Requital]] (перехватывает 10% хитов, 200% Recoup!) или [[Tecrod's Revenge]] (20s Undying Soul Eater!).",
-    "Удержание ≥90% Mana — через [[Lavianga's Spirits]] / [[Uhtred's Chalice]] (Overflow!) / реген."
+    "<b>1.0.0</b> rework of [[Idle Hands]] (not found in the sample: <code>0/38 Sorceress sc_trade, 2026-12-27</code>): <b>you count as being on Full Mana at ≥90%</b> (+12% Skill Speed), and the built-in skill periodically creates <b>Puppets</b> that repeat one of your damaging non-channelling spells (and gives Skill Speed for each different spell the puppets can cast!).",
+    "In <code>builds.sqlite</code> <b>6 top Lv97 players</b> (e.g. <code>GoblinDeez_</code> on [[Arc]] with 5,080 Mana!) use [[Demon Magus]], a revivable companion with [[Cursed Ground]] (free automatic curse), [[Romira's Requital]] (intercepts 10% of hits, 200% Recoup!) or [[Tecrod's Revenge]] (20s Undying Soul Eater!).",
+    "Keep ≥90% Mana with [[Lavianga's Spirits]] / [[Uhtred's Chalice]] (Overflow!) / regeneration."
   ],
   "caveats": [
-    "Куклы [[Idle Hands]] не кастуют Channelling/Cooldown/Triggered-спеллы и требуют высокий аптайм ≥90% маны — иначе отключается бонус 12% Skill Speed.",
-    "<code>Idle Hands</code> (skill) имеет <code>is_live_poe2=0</code> в gems — проверить в игре реальную частоту спавна кукол и их скейлинг!"
+    "[[Idle Hands]] puppets do not cast Channelling/Cooldown/Triggered spells and need high uptime of ≥90% mana, otherwise the 12% Skill Speed bonus is lost.",
+    "<code>Idle Hands</code> (skill) has <code>is_live_poe2=0</code> in gems: verify the real puppet spawn rate and scaling in game!"
   ],
   "profile": {
     "dmg": 4,

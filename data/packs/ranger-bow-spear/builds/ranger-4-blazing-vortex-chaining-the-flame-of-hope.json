@@ -4,7 +4,7 @@
   "legacyId": 4,
   "kind": "build",
   "title": "Blazing Vortex + Chaining: The Flame of Hope",
-  "short": "Каскадное копирование chaining-снарядов между Vortex'ами (откачено в 1.0.1!)",
+  "short": "Cascading copies of chaining projectiles between Vortices (reverted in 1.0.1!)",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "The Flame of Hope ещё нет в Data/Uniques/ pinned PoB2.",
+  "statusNote": "The Flame of Hope is not yet in Data/Uniques/ of the pinned PoB2.",
   "tags": [
     "1.0.0 New",
     "1.0.1 Verified",
@@ -49,26 +49,26 @@
     ],
     [
       "Spiral Volley (Frenzy)",
-      "25 стрел, +2 Chains за заряд, +60% more"
+      "25 arrows, +2 Chains per charge, +60% more"
     ],
     [
-      "Каскад копий",
-      "Копии копируются другими Vortex'ами"
+      "Copy cascade",
+      "Copies are copied by other Vortices"
     ],
     [
       "Fan The Flames II",
-      "Wind-взрыв + спред быстрого Ignite"
+      "Wind explosion + spread of a fast Ignite"
     ]
   ],
   "mechanics": [
-    "В отличие от [[Tornado Shot]], скопированные снаряды [[Blazing Vortex]] **могут снова копироваться другими Vortex'ами** (Quality: +2 to Limit of Vortices).",
-    "Патч **1.0.1** специально *откатил* случайный запрет на копирование **chaining-снарядов** (запрещены только Returning Projectiles).",
-    "[[Spiral Volley]] в 1.0.0 апнут до **60% more Damage** и **+2 Chains** за каждый Frenzy Charge (25 стрел!) — вместе с [[Avidity]] + [[Thrilling Chase]] и [[Fan The Flames II]] (тег Wind!) получается огненный фейерверк.",
-    "Сам [[The Flame of Hope]] даёт [[Avatar of Fire]], спред Ignite в 2m и Ignites deal dmg 50–100% faster."
+    "Unlike [[Tornado Shot]], projectiles copied by [[Blazing Vortex]] **can be copied again by other Vortices** (Quality: +2 to Limit of Vortices).",
+    "Patch **1.0.1** specifically *reverted* the accidental ban on copying **chaining projectiles** (only Returning Projectiles are disallowed).",
+    "In 1.0.0 [[Spiral Volley]] was buffed to **60% more Damage** and **+2 Chains** per Frenzy Charge (25 arrows!): together with [[Avidity]] + [[Thrilling Chase]] and [[Fan The Flames II]] (Wind tag!) it becomes a firework show.",
+    "[[The Flame of Hope]] itself grants [[Avatar of Fire]], a 2m Ignite spread and Ignites deal dmg 50–100% faster."
   ],
   "caveats": [
-    "[[Avatar of Fire]] обнуляет весь non-Fire урон — имплисит базы Tribal Bow на +1 Poison здесь полностью мёртв.",
-    "У [[Blazing Vortex]] cooldown 8.0s — для мульти-Vortex нужен CDR, Second Wind или [[Idol of Uldurn]] / [[Overabundance II]]."
+    "[[Avatar of Fire]] zeroes all non-Fire damage: the +1 Poison implicit of the Tribal Bow base is completely dead here.",
+    "[[Blazing Vortex]] has an 8.0s cooldown: multi-Vortex needs CDR, Second Wind or [[Idol of Uldurn]] / [[Overabundance II]]."
   ],
   "profile": {
     "dmg": 5,

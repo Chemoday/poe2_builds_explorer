@@ -4,7 +4,7 @@
   "legacyId": 5,
   "kind": "build",
   "title": "Candlemaker (1.0.1 fix) + Blackflame Covenant + Incinerate + Solerai's Spite",
-  "short": "Починенный 1.0.1 Incinerate: Chaos-поджог, двойной Flammability и Solerai's Sun",
+  "short": "Incinerate fixed in 1.0.1: Chaos ignite, double Flammability and Solerai's Sun",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "1.0.1 починил набор стадий у Candlemaker's Incinerate и MS-штраф Incinerate.",
+  "statusNote": "1.0.1 fixed stage gain on Candlemaker's Incinerate and the Incinerate MS penalty.",
   "tags": [
     "1.0.1 Fix",
     "Discover #7",
@@ -42,7 +42,7 @@
   "flow": [
     [
       "Candlemaker (1.0.1 fix)",
-      "Двойной Flammability + Incinerate"
+      "Double Flammability + Incinerate"
     ],
     [
       "Blackflame Covenant (d=13)",
@@ -50,20 +50,20 @@
     ],
     [
       "Solerai's Spite (Lineage)",
-      "Сжигает Ignite → Solerai's Sun"
+      "Consumes Ignite → Solerai's Sun"
     ],
     [
-      "1.0.0 пометка по кольцу",
-      "Blackflame ring баффает HIT, не Ignite DoT!"
+      "1.0.0 note on the ring",
+      "The Blackflame ring boosts HIT, not Ignite DoT!"
     ]
   ],
   "mechanics": [
-    "[[Candlemaker]] (реворк 1.0.0, **починен в 1.0.1**: теперь корректно набирает стадии!) удваивает Flammability Magnitude и даёт Candlemaker's Incinerate.",
-    "Keystone [[Blackflame Covenant]] (`d=13`): конвертит Fire Spells в **100% Chaos** и делает их Ignite хаосовым. Сверху [[Solerai's Spite]] (Lineage): сжигает Ignite на ударе и создаёт Solerai's Sun, преследующее врагов и спрэдящее Ignite.",
-    "Сигнал `poe2 discover`: #7 (`Incinerate + Blackflame`)."
+    "[[Candlemaker]] (1.0.0 rework, **fixed in 1.0.1**: now gains stages correctly!) doubles Flammability Magnitude and grants Candlemaker's Incinerate.",
+    "The [[Blackflame Covenant]] keystone (`d=13`): converts Fire Spells to **100% Chaos** and makes their Ignite deal Chaos. On top, [[Solerai's Spite]] (Lineage): consumes Ignite on hit and creates Solerai's Sun, which chases enemies and spreads Ignite.",
+    "`poe2 discover` signal: #7 (`Incinerate + Blackflame`)."
   ],
   "caveats": [
-    "Кольцо [[Blackflame]] в 1.0.0 понерфлено: Withered теперь усиливает Fire **Hit** Damage Taken (а НЕ Ignite DoT!)."
+    "The [[Blackflame]] ring was nerfed in 1.0.0: Withered now increases Fire **Hit** Damage Taken (NOT Ignite DoT!)."
   ],
   "profile": {
     "dmg": 4,

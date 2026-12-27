@@ -4,7 +4,7 @@
   "legacyId": 10,
   "kind": "build",
   "title": "Sire of Shards + Sigil of Power + Trickster's Shard",
-  "short": "Discover #107: +4 круговых снаряда (8× spread!) + Fractured Mimic копирует спелл",
+  "short": "Discover #107: +4 circular projectiles (8× spread!) + Fractured Mimic copies the spell",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "Ball Lightning / Frostbolt / Fireball помечены unmodeled_spread_projectiles (8.0×) в poe2 discover structural.",
+  "statusNote": "Ball Lightning / Frostbolt / Fireball are flagged unmodeled_spread_projectiles (8.0×) in poe2 discover structural.",
   "tags": [
     "Discover #107",
     "Lineage",
@@ -43,27 +43,27 @@
   "flow": [
     [
       "Sire of Shards (Staff)",
-      "Sigil of Power + +4 Projectiles в круг"
+      "Sigil of Power + +4 Projectiles in a circle"
     ],
     [
       "Ball Lightning / Frostbolt / Fireball",
-      "8.0× unmodeled spread в discover!"
+      "8.0× unmodeled spread in discover!"
     ],
     [
       "Snakepit (Ring)",
-      "Fork (левый) или Chain +1 (правый)"
+      "Fork (left) or Chain +1 (right)"
     ],
     [
       "Trickster's Shard (Lineage)",
-      "Fractured Mimic повторяет спелл"
+      "Fractured Mimic repeats the spell"
     ]
   ],
   "mechanics": [
-    "Сигнал `poe2 discover` #107: [[Sire of Shards]] (+4 круговых снаряда + [[Sigil of Power]]) в связке со скиллами с `unmodeled_spread_projectiles` ([[Ball Lightning]], [[Frostbolt]], [[Fireball]]).",
-    "Lineage [[Trickster's Shard]] спавнит Fractured Mimic, который дополнительно кастует ваш non-instant спелл!"
+    "`poe2 discover` signal #107: [[Sire of Shards]] (+4 circular projectiles + [[Sigil of Power]]) combined with skills flagged `unmodeled_spread_projectiles` ([[Ball Lightning]], [[Frostbolt]], [[Fireball]]).",
+    "The Lineage support [[Trickster's Shard]] spawns a Fractured Mimic that additionally casts your non-instant spell!"
   ],
   "caveats": [
-    "В PoB2 single-projectile DPS сильно занижен относительно реального shotgun/spread (проверять в игре!)."
+    "In PoB2 single-projectile DPS is heavily understated relative to the real shotgun/spread (verify in game!)."
   ],
   "profile": {
     "dmg": 4,

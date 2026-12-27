@@ -4,7 +4,7 @@
   "legacyId": 25,
   "kind": "build",
   "title": "Inhibitor Loop: Fire/Cold/Lightning Inhibitor + Elemental Equilibrium",
-  "short": "Новые 1.0.0 саппорты: +15% more других стихий БЕЗ расхода Infusions!",
+  "short": "New 1.0.0 supports: +15% more of the other elements WITHOUT consuming Infusions!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Все 4 саппорта (Fire/Cold/Lightning/Infusion Inhibitor) добавлены в 1.0.0 и проверены в poe2.sqlite; проверить мультипликативность стаков в PoB2/игре.",
+  "statusNote": "All 4 supports (Fire/Cold/Lightning/Infusion Inhibitor) were added in 1.0.0 and verified in poe2.sqlite; verify in PoB2/in game that they stack multiplicatively.",
   "tags": [
     "New 1.0.0",
     "Infusions",
@@ -50,28 +50,28 @@
   "flow": [
     [
       "Elemental Equilibrium",
-      "Инверсия Remnants (Fire→Lightning, Lightning→Cold, Cold→Fire)"
+      "Remnant inversion (Fire→Lightning, Lightning→Cold, Cold→Fire)"
     ],
     [
       "Refracted Infusion",
-      "Двойные Remnants + [[Siphon Elements]] + [[Frost Bomb]]"
+      "Double Remnants + [[Siphon Elements]] + [[Frost Bomb]]"
     ],
     [
       "Fire Inhibitor",
-      "Пока висит Fire Infusion → <b>+15% more Cold & Lightning</b> (НЕ тратит!)"
+      "While you have a Fire Infusion → <b>+15% more Cold & Lightning</b> (does NOT consume it!)"
     ],
     [
       "Infusion Inhibitor",
-      "Ещё <b>+15% more</b> при любом Infusion без расхода!"
+      "Another <b>+15% more</b> with any Infusion, without consuming it!"
     ]
   ],
   "mechanics": [
-    "Патч <b>1.0.0</b> добавил целое семейство: [[Fire Inhibitor]], [[Cold Inhibitor]], [[Lightning Inhibitor]] и [[Infusion Inhibitor]]. Они блокируют потребление Infusion у <i>Infusible Spells</i>, но дают <b>+15% more</b> урона (стихийные — двум <i>другим</i> элементам!).",
-    "Отлично ложится на мульти-элементные спеллы ([[Firestorm]], [[Comet]] с Fire→Cold, конверсии через [[Call of the Brotherhood]] / [[Blueflame Bracers]] / [[Painter's Servant]]) и на [[Stormweaver]] ([[Refracted Infusion]] + [[Storm's Recollection]]).",
-    "Комбинируется с [[Rising Tempest]] (в 1.0.0 окно расширено до 8s: +12% more за каждый тип стихий использованных скиллов)."
+    "Patch <b>1.0.0</b> added a whole family: [[Fire Inhibitor]], [[Cold Inhibitor]], [[Lightning Inhibitor]] and [[Infusion Inhibitor]]. They stop <i>Infusible Spells</i> from consuming Infusion but give <b>+15% more</b> damage (the elemental ones to the two <i>other</i> elements!).",
+    "Works great with multi-element spells ([[Firestorm]], [[Comet]] with Fire→Cold, conversions via [[Call of the Brotherhood]] / [[Blueflame Bracers]] / [[Painter's Servant]]) and on [[Stormweaver]] ([[Refracted Infusion]] + [[Storm's Recollection]]).",
+    "Combines with [[Rising Tempest]] (window extended to 8s in 1.0.0: +12% more per element type of skills used)."
   ],
   "caveats": [
-    "Не ставить [[Fire Inhibitor]] на чисто огненный спелл без конверсии (он даёт more только Cold и Lightning!), и помните — спелл <b>теряет бонусную механику потребления Infusion</b> (напр. огромную область [[Firestorm]])."
+    "Do not put [[Fire Inhibitor]] on a pure fire spell without conversion (it gives more only to Cold and Lightning!), and remember that the spell <b>loses its bonus Infusion consumption mechanic</b> (e.g. the huge area of [[Firestorm]])."
   ],
   "profile": {
     "dmg": 4,

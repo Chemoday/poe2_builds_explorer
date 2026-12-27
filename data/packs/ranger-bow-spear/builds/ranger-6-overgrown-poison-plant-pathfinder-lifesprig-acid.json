@@ -4,7 +4,7 @@
   "legacyId": 6,
   "kind": "build",
   "title": "Overgrown Poison-Plant Pathfinder: Lifesprig + Acidic + Gas Arrow",
-  "short": "Тотальный 1.0.0 реворк растений, Necrotic Poison и Gas Arrow ×3",
+  "short": "Complete 1.0.0 plant rework, Necrotic Poison and Gas Arrow ×3",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Реворк Acidic Concoction 1.0.0c и Overgrown не полностью считается single-skill FullDPS в PoB2.",
+  "statusNote": "The 1.0.0c Acidic Concoction rework and Overgrown are not fully counted by single-skill FullDPS in PoB2.",
   "tags": [
     "Discover #82",
     "1.0.0 Rework",
@@ -52,29 +52,29 @@
   "flow": [
     [
       "Toxic Growth + Vine Arrow",
-      "Лимит пустул 12, лозы 12s (67% DPS)"
+      "Pustule limit 12, vines 12s (67% DPS)"
     ],
     [
       "Toxic Domain / Lifesprig",
-      "Триггер Overgrown (каждые 200 маны)"
+      "Overgrown trigger (every 200 mana)"
     ],
     [
       "Accelerated / Malignant Growth",
-      "Взрывные цветы на Overgrow"
+      "Explosive flowers on Overgrow"
     ],
     [
       "Acidic Concoction (1.0.0c)",
-      "Обычные Poison → Necrotic + Gas Cloud"
+      "Regular Poison → Necrotic + Gas Cloud"
     ]
   ],
   "mechanics": [
-    "[[Toxic Growth]] в 1.0.0: лимит пустул **5 → 12**, манакост сильно срезан, Quality теперь 20% more Poison Magnitude. [[Vine Arrow]]: 8s → 12s, до 67% Poison DPS.",
-    "[[Toxic Domain]] делает Plant-скиллы [[Overgrown]] внутри домена; а [[Arcane Archery]] с реворкнутым [[Lifesprig]] (или руна [[Legacy of Lifesprig]]) даёт Overgrown **каждые 200 потраченной маны** даже вне домена.",
-    "[[Acidic Concoction]] (1.0.0c) превращает обычные Poison в [[Necrotic Poison]] (сверх лимита!) с обновлением длительности и создаёт Gas Cloud (+20–30% more dmg и +30% more AoE за снятый Poison).",
-    "[[Gas Arrow]] в 1.0.0 апнут в ~3 раза (Explosion 307–876%, Cloud 273–779%, Necrotic Poison — макс 1 Gas Cloud poison на цель); в 1.0.1 [[Herald of Plague]] спрэдит на **3–5 целей** (было 1)."
+    "[[Toxic Growth]] in 1.0.0: pustule limit **5 → 12**, mana cost heavily reduced, Quality is now 20% more Poison Magnitude. [[Vine Arrow]]: 8s → 12s, up to 67% Poison DPS.",
+    "[[Toxic Domain]] makes Plant skills [[Overgrown]] inside the domain, while [[Arcane Archery]] with the reworked [[Lifesprig]] (or the [[Legacy of Lifesprig]] rune) grants Overgrown **every 200 mana spent** even outside it.",
+    "[[Acidic Concoction]] (1.0.0c) turns regular Poisons into [[Necrotic Poison]] (beyond the limit!) with refreshed duration and creates a Gas Cloud (+20–30% more dmg and +30% more AoE per Poison removed).",
+    "[[Gas Arrow]] was buffed ~3 times in 1.0.0 (Explosion 307–876%, Cloud 273–779%, Necrotic Poison, max 1 Gas Cloud poison per target); in 1.0.1 [[Herald of Plague]] spreads to **3–5 targets** (was 1)."
   ],
   "caveats": [
-    "Gas Cloud НЕ взрывается сам от Ignited врагов — нужен Detonator ([[Detonating Arrow]] или [[Explosive Grenade]] через [[Trarthan Ingenuity]])."
+    "A Gas Cloud does NOT explode by itself from Ignited enemies: you need a Detonator ([[Detonating Arrow]] or [[Explosive Grenade]] via [[Trarthan Ingenuity]])."
   ],
   "profile": {
     "dmg": 5,

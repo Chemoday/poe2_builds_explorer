@@ -3,8 +3,8 @@
   "id": "ranger-27-embitter-support-t2-extra-cold",
   "legacyId": 27,
   "kind": "build",
-  "title": "Embitter (Support, T2) — универсальный Extra Cold конвертер",
-  "short": "Все источники Gain X% as Extra ... превращает в чистый Extra Cold",
+  "title": "Embitter (Support, T2): Universal Extra Cold Converter",
+  "short": "Turns every Gain X% as Extra ... source into pure Extra Cold",
   "classes": [
     "Ranger"
   ],
@@ -13,7 +13,7 @@
   "round": "R4",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Проверить, не конвертирует ли Embitter сам бонус Heatshiver.",
+  "statusNote": "Verify whether Embitter converts the Heatshiver bonus itself.",
   "tags": [
     "Enabler",
     "Extra Cold",
@@ -41,7 +41,7 @@
   ],
   "flow": [
     [
-      "Любой Extra-источник",
+      "Any Extra source",
       "Archmage / Doomfletch / Chernobog / Volt"
     ],
     [
@@ -50,19 +50,19 @@
     ],
     [
       "Freeze + Chill Mag",
-      "Мгновенная заморозка боссов"
+      "Instant boss freeze"
     ],
     [
       "Pandemonius + Heatshiver",
-      "Инверсия резистов + Extra Fire"
+      "Resistance inversion + Extra Fire"
     ]
   ],
   "mechanics": [
-    "Мод `all_damage_gained_as_cold_instead` переводит **все** бонусы `Gain % as Extra ...` на поддержанном скилле в **Extra Cold**.",
-    "Раскрывает [[The Thaumic Draw]] (Archmage + Mana Tempest), [[Doomfletch]] (+300% Extra Ele), [[Detonating Arrow]] (+600% Extra Fire!), [[Chernobog's Pillar]], [[Spinehail]], [[Ambrosia I]] и [[Volt]]."
+    "The `all_damage_gained_as_cold_instead` mod converts **all** `Gain % as Extra ...` bonuses on the supported skill into **Extra Cold**.",
+    "Unlocks [[The Thaumic Draw]] (Archmage + Mana Tempest), [[Doomfletch]] (+300% Extra Ele), [[Detonating Arrow]] (+600% Extra Fire!), [[Chernobog's Pillar]], [[Spinehail]], [[Ambrosia I]] and [[Volt]]."
   ],
   "caveats": [
-    "Проверить в игре порядок расчёта [[Embitter]] и [[Heatshiver]] (конвертит ли он сам Fire-бонус Heatshiver)."
+    "Verify the calculation order of [[Embitter]] and [[Heatshiver]] in game (does it convert Heatshiver's own Fire bonus)."
   ],
   "profile": {
     "dmg": 5,

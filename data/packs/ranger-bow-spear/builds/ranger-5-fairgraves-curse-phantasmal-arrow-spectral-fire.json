@@ -4,7 +4,7 @@
   "legacyId": 5,
   "kind": "build",
   "title": "Fairgraves' Curse + Phantasmal Arrow (Spectral Fire)",
-  "short": "Апнутый в 1.0.0 (200–300% Flammability) отложенный взрыв Ignite",
+  "short": "Delayed Ignite explosion buffed in 1.0.0 (200–300% Flammability)",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Fairgraves' Curse есть в poe2.sqlite; проверить свежий ролл Flammability/Ignite после 1.0.0.",
+  "statusNote": "Fairgraves' Curse is in poe2.sqlite; check the current Flammability/Ignite roll after 1.0.0.",
   "tags": [
     "Discover #99",
     "1.0.0 Buffed",
@@ -47,26 +47,26 @@
     ],
     [
       "Fairgraves' Curse",
-      "Attack Hits вешают Spectral Fire (8s)"
+      "Attack Hits apply Spectral Fire (8s)"
     ],
     [
-      "Накопление Ignite",
-      "Весь Ignite копится в дебафф"
+      "Ignite accumulation",
+      "All Ignite is stored in the debuff"
     ],
     [
-      "Смерть / конец 8s",
-      "Взрыв 1.8m всего накопленного урона"
+      "Death / end of 8s",
+      "1.8m explosion of all stored damage"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 [[Fairgraves' Curse]] сильно баффнули: **200–300% inc Flammability Magnitude** (было 30–50%) и **75–100% inc Ignite Magnitude** (было 10–20%).",
-    "Дебафф [[Spectral Fire]] блокирует тики Ignite и копит весь его урон 8 секунд, после чего взрывает всё в радиусе 1.8m (модификаторы урона к самому взрыву не применяются).",
-    "Сигнал `poe2 discover`: #99, #293, #301. В связке с [[Frostfire]] (если заморозить) или [[Solerai's Radiance]] (ускорение Ignite по Blinded)."
+    "In 1.0.0 [[Fairgraves' Curse]] was heavily buffed: **200–300% inc Flammability Magnitude** (was 30–50%) and **75–100% inc Ignite Magnitude** (was 10–20%).",
+    "The [[Spectral Fire]] debuff blocks Ignite ticks and stores all of its damage for 8 seconds, then explodes everything within 1.8m (damage modifiers do not apply to the explosion itself).",
+    "`poe2 discover` signal: #99, #293, #301. Pairs with [[Frostfire]] (if you Freeze) or [[Solerai's Radiance]] (faster Ignite vs Blinded)."
   ],
   "caveats": [
-    "Hotfix 4 (1.0.0) запретил самому взрыву [[Spectral Fire]] поджигать (анти-луп).",
-    "НЕ брать [[Blackflame Covenant]] — он работает только на Fire Spells, а не на атаки (ловушка `discover`).",
-    "Штраф -50% Projectile Range превращает билд в ближний Point Blank."
+    "Hotfix 4 (1.0.0) prevented the [[Spectral Fire]] explosion itself from Igniting (anti-loop).",
+    "Do NOT take [[Blackflame Covenant]]: it only works on Fire Spells, not attacks (a `discover` trap).",
+    "The -50% Projectile Range penalty turns the build into close-range Point Blank."
   ],
   "profile": {
     "dmg": 4,

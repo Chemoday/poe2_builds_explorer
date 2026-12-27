@@ -3,8 +3,8 @@
   "id": "sorc-101-disciple-of-varashta-ice-nova-snap-shroud-1-10-3",
   "legacyId": 101,
   "kind": "build",
-  "title": "Disciple of Varashta: Ice Nova + Snap + Shroud (Топ-1 мета, 10/38)",
-  "short": "Топ-1 мета-маппер (RESULT.md 88/100): медиана 25.4k EHP, 8.4k ES, CI 8/10, 2.3–5 div старт",
+  "title": "Disciple of Varashta: Ice Nova + Snap + Shroud (Top-1 meta, 10/38)",
+  "short": "Top-1 meta mapper (RESULT.md 88/100): median 25.4k EHP, 8.4k ES, CI 8/10, 2.3–5 div start",
   "classes": [
     "Sorceress"
   ],
@@ -15,7 +15,7 @@
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
-  "statusNote": "Проверено в RESULT.md + PLAN_START.md (реальные лоты Trade2 26.12.2026) и builds.sqlite (n=10, medEHP=25,413, medES=8,368, medSpirit=202). Нужен Spirit ≥ 160!",
+  "statusNote": "Verified in RESULT.md + PLAN_START.md (real Trade2 listings, 26.12.2026) and builds.sqlite (n=10, medEHP=25,413, medES=8,368, medSpirit=202). Requires Spirit ≥ 160!",
   "tags": [
     "Meta #1",
     "CI 8/10",
@@ -75,31 +75,31 @@
   "flow": [
     [
       "Ice Nova",
-      "Основной клир (с [[Astral Projection]] без штрафа -25% AoE в 1.0.0!)"
+      "Main clear (with [[Astral Projection]], no -25% AoE penalty since 1.0.0!)"
     ],
     [
       "Snap",
-      "Взрыв заморозки/шока → Infusion Remnants (без него темп ×0.5!)"
+      "Freeze/Shock detonation → Infusion Remnants (without it the pace is ×0.5!)"
     ],
     [
       "Cast on Elemental Ailment",
-      "Авто-триггер [[Comet]] (100 Spirit) + [[Siphon Elements]] (30) + [[Mana Remnants]] (30)"
+      "Auto-triggers [[Comet]] (100 Spirit) + [[Siphon Elements]] (30) + [[Mana Remnants]] (30)"
     ],
     [
       "Shroud",
-      "Рывок через Dagger во 2-м сете (иммун к оглушению в спринте)"
+      "Dash via a Dagger in weapon set 2 (stun immune while sprinting)"
     ]
   ],
   "mechanics": [
-    "По снэпшоту <code>builds.sqlite</code> (<code>n=38</code>): <code>Ice Nova</code> — <b>15/38 (39.5%)</b>, а именно связка [[Disciple of Varashta]] + [[Ice Nova]] — <b>10/38 (26.3%)</b>, CI <b>8/10</b>, медиана <b>25,413 EHP / 8,368 ES / 202 Spirit</b>.",
-    "Сравнение из <code>RESULT.md</code> (патч 1.0.1, 1 div = 357 ex): [[Disciple of Varashta]] <b>88/100</b> (22–23k EHP), <code>ArcNova</code> 85.5/100, <code>Spark + Comet</code> 83/100 (100+ div), [[Chronomancer]] <code>Ice Nova + Snap</code> 76.5/100 (14–16k EHP).",
-    "Правка <b>PLAN_START.md</b>: комплекты на 2/3/7 div давали лишь 130 Spirit вместо нужных <b>160</b> ([[Cast on Elemental Ailment]] 100 + [[Siphon Elements]] 30 + [[Mana Remnants]] 30). Реальный старт ~2.3 div: 22.6k EHP / 5.4k ES / 19k [[Ice Nova]] / 67k [[Snap]]; с посохом 3 div (~5 div итог): 33k [[Ice Nova]] / 115k [[Snap]].",
-    "[[Blueflame Bracers]] (<b>36.8%</b> меты!) конвертируют 100% Fire → Cold + дают <code>Frostflame</code>; [[Byrnabas]] (<b>21.1%</b>) даёт +1 Limit Storm Skills и <code>Storm Caster</code>; [[Astral Projection]] в 1.0.0 <b>потерял штраф -25% AoE</b>."
+    "Per the <code>builds.sqlite</code> snapshot (<code>n=38</code>): <code>Ice Nova</code> is <b>15/38 (39.5%)</b>, and the [[Disciple of Varashta]] + [[Ice Nova]] combination specifically is <b>10/38 (26.3%)</b>, CI <b>8/10</b>, median <b>25,413 EHP / 8,368 ES / 202 Spirit</b>.",
+    "Comparison from <code>RESULT.md</code> (patch 1.0.1, 1 div = 357 ex): [[Disciple of Varashta]] <b>88/100</b> (22–23k EHP), <code>ArcNova</code> 85.5/100, <code>Spark + Comet</code> 83/100 (100+ div), [[Chronomancer]] <code>Ice Nova + Snap</code> 76.5/100 (14–16k EHP).",
+    "<b>PLAN_START.md</b> correction: the 2/3/7 div sets gave only 130 Spirit instead of the required <b>160</b> ([[Cast on Elemental Ailment]] 100 + [[Siphon Elements]] 30 + [[Mana Remnants]] 30). Realistic start at ~2.3 div: 22.6k EHP / 5.4k ES / 19k [[Ice Nova]] / 67k [[Snap]]; with a 3 div staff (~5 div total): 33k [[Ice Nova]] / 115k [[Snap]].",
+    "[[Blueflame Bracers]] (<b>36.8%</b> of the meta!) convert 100% Fire → Cold + grant <code>Frostflame</code>; [[Byrnabas]] (<b>21.1%</b>) gives +1 Limit Storm Skills and <code>Storm Caster</code>; [[Astral Projection]] <b>lost its -25% AoE penalty</b> in 1.0.0."
   ],
   "caveats": [
-    "<b>Обязательно ≥ 160 Spirit</b> (база 100, остальное с брони и амулета). Пропускать карты с повышенным Ailment Threshold (ломает Freeze и триггеры).",
-    "Посох <code>+5 Cold</code> даёт львиную долю урона (апгрейд до посоха живого игрока поднял [[Ice Nova]] с 21–30k до 49k), но <b>не подходит</b> для [[Arc]]/[[Spark]] — им нужен <code>+All Spell</code>.",
-    "[[Chaos Inoculation]] полностью закрывает Chaos и Bleeding → брать Fire/Cold/Lightning резисты. Время карты по секундомеру в игре не замерено (оценка 2–4 мин)."
+    "<b>At least 160 Spirit is mandatory</b> (100 base, the rest from body armour and amulet). Skip maps with increased Ailment Threshold (breaks Freeze and the triggers).",
+    "A <code>+5 Cold</code> staff provides the lion's share of damage (upgrading to a live player's staff raised [[Ice Nova]] from 21–30k to 49k), but it is <b>not suitable</b> for [[Arc]]/[[Spark]], which need <code>+All Spell</code>.",
+    "[[Chaos Inoculation]] fully covers Chaos and Bleeding → get Fire/Cold/Lightning resistances. Map time has not been measured with an in-game stopwatch (estimate 2–4 min)."
   ],
   "profile": {
     "dmg": 5,
@@ -120,7 +120,7 @@
   "deepGuide": {
     "skills": [
       {
-        "name": "Ice Nova (Основной клир)",
+        "name": "Ice Nova (Main clear)",
         "role": "MAIN",
         "meta": "PLAN_START.md + TsoathanPearl / EZMT_Nova / pyrenoxx",
         "coreGems": [
@@ -136,12 +136,12 @@
           "Astral Projection",
           "Elemental Penetration"
         ],
-        "notes": "<b>Efficiency II</b> вместо <b>Rising Tempest</b> снижает стоимость маны с 229 до ~105–115. Для безопасного рендж-каста ставьте <b>Astral Projection</b> (в 1.0.0 штраф -25% AoE убран, -17% урона против Deliberation)."
+        "notes": "<b>Efficiency II</b> instead of <b>Rising Tempest</b> lowers the mana cost from 229 to ~105–115. For safe ranged casting use <b>Astral Projection</b> (the -25% AoE penalty was removed in 1.0.0; -17% damage compared to Deliberation)."
       },
       {
-        "name": "Snap (Обязательный взрыв)",
+        "name": "Snap (Mandatory detonation)",
         "role": "CORE",
-        "meta": "Без Snap модель карты падает с 2.65 до 1.33 моб/с!",
+        "meta": "Without Snap the map model drops from 2.65 to 1.33 mobs/s!",
         "coreGems": [
           "Snap",
           "Rising Tempest",
@@ -153,12 +153,12 @@
           "Deliberation",
           "Spell Cascade"
         ],
-        "notes": "Пожирает Freeze/Shock/Ignite, создаёт волну взрыва и спавнит Infusion Remnants. На старте ~5 div бьёт на <b>115k</b> (против 67k на ~2.3 div)."
+        "notes": "Consumes Freeze/Shock/Ignite, creates a blast wave and spawns Infusion Remnants. At a ~5 div start it hits for <b>115k</b> (vs 67k at ~2.3 div)."
       },
       {
         "name": "Cast on Elemental Ailment + Comet",
         "role": "TRIGGER",
-        "meta": "100 Spirit — включать с ~5000 ES и 130–160+ Spirit",
+        "meta": "100 Spirit; enable from ~5000 ES and 130–160+ Spirit",
         "coreGems": [
           "Cast on Elemental Ailment",
           "Comet",
@@ -168,12 +168,12 @@
           "Boundless Energy II",
           "Morrigan's Insight"
         ],
-        "notes": "<b>Morrigan's Insight</b> (у живого образца ~458 ex) на старте пропускается — не влияет на урон Ice Nova и Snap."
+        "notes": "<b>Morrigan's Insight</b> (~458 ex on the live reference character) is skipped at the start: it does not affect Ice Nova or Snap damage."
       },
       {
-        "name": "Spirit-баффы и утилити",
+        "name": "Spirit buffs and utility",
         "role": "BUFF",
-        "meta": "60 Spirit (итого 160 Spirit)",
+        "meta": "60 Spirit (160 Spirit total)",
         "coreGems": [
           "Siphon Elements",
           "Mana Remnants",
@@ -187,67 +187,67 @@
           "Orb of Storms",
           "Elemental Weakness"
         ],
-        "notes": "<b>Atmospheric Mana</b> (1.0.0) спасает при просадке маны. На живых Lv92–94 почти всегда стоят <b>Frost Wall</b> (<b>Spell Cascade + Cooldown Recovery II</b>) + <b>Frost Bomb</b> + <b>Elemental Weakness</b> (<b>Heightened Curse + Ritualistic Curse</b>)."
+        "notes": "<b>Atmospheric Mana</b> (1.0.0) helps when mana runs low. Live Lv92–94 characters almost always use <b>Frost Wall</b> (<b>Spell Cascade + Cooldown Recovery II</b>) + <b>Frost Bomb</b> + <b>Elemental Weakness</b> (<b>Heightened Curse + Ritualistic Curse</b>)."
       },
       {
-        "name": "Shroud (Сейф-рывок во 2-м сете)",
+        "name": "Shroud (Safe dash in weapon set 2)",
         "role": "MOBILITY",
-        "meta": "Dagger во 2-м комплекте оружия",
+        "meta": "Dagger in weapon set 2",
         "coreGems": [
           "Shroud"
         ],
         "altGems": [],
-        "notes": "Патч 1.0.0c убрал сброс CD от удара самого Shroud, но сброс от убийств другими скиллами работает. Закрывает главную смерть маппера — оглушение в спринте."
+        "notes": "Patch 1.0.0c removed the CD reset from Shroud's own hit, but the reset from kills with other skills still works. Covers the mapper's main cause of death: being stunned while sprinting."
       }
     ],
     "gear": [
       {
-        "slot": "Staff (Приоритет #1!)",
+        "slot": "Staff (Priority #1!)",
         "tier": "CORE",
         "choice": "+5 Cold Spell, 69% more, 53% Extra Cold, 33% cast (~3 div)",
-        "alt": "Старт 3 chaos: +5 Cold, 50% Extra Cold, 37% cast, +162 Mana",
-        "notes": "Самый важный слот: даёт до +50–100% урона. Не брать +Cold, если планируете переходить в Arc/Spark."
+        "alt": "3 chaos starter: +5 Cold, 50% Extra Cold, 37% cast, +162 Mana",
+        "notes": "The most important slot: gives up to +50–100% damage. Do not take +Cold if you plan to move to Arc/Spark."
       },
       {
         "slot": "Focus",
         "tier": "CORE",
-        "choice": "+1 Spell, 19% cast, ES (~10 chaos старт)",
-        "alt": "Топ-ES Focus (~10–14 div) — не спешить (+1–3k EHP)",
-        "notes": "Instruments of Power в 1.0.0 половинит и сокетнутые в Focus аугменты!"
+        "choice": "+1 Spell, 19% cast, ES (~10 chaos starter)",
+        "alt": "Top ES Focus (~10–14 div): no rush (+1–3k EHP)",
+        "notes": "Since 1.0.0 Instruments of Power also halves augments socketed in the Focus!"
       },
       {
         "slot": "Amulet + Body Armour",
         "tier": "CORE",
-        "choice": "Spirit ≥ 60 суммарно (+2 Spell/+39 Spirit ~1 div; Body +50 Spirit ~12 chaos)",
-        "alt": "Апгрейд +3 Spell со Spirit (~8 div, +14% урона)",
-        "notes": "Обязательно набрать 160 Spirit суммарно с базовой 100."
+        "choice": "Spirit ≥ 60 in total (+2 Spell/+39 Spirit ~1 div; Body +50 Spirit ~12 chaos)",
+        "alt": "Upgrade to +3 Spell with Spirit (~8 div, +14% damage)",
+        "notes": "You must reach 160 Spirit in total including the base 100."
       },
       {
         "slot": "Gloves",
         "tier": "CORE",
         "choice": "Blueflame Bracers (100% Fire→Cold + Frostflame)",
-        "alt": "Maligaro's Virtuosity (крит-вариант, как MrFitcraft)",
-        "notes": "Blueflame Bracers стоят у 37% всех Sorceress в снэпшоте."
+        "alt": "Maligaro's Virtuosity (crit variant, as on MrFitcraft)",
+        "notes": "Blueflame Bracers are used by 37% of all Sorceresses in the snapshot."
       },
       {
         "slot": "Belt + Charms",
         "tier": "BIS",
         "choice": "Byrnabas (+1 Limit Storm + Storm Caster) / Nascent Hope + Beira's Anguish",
-        "alt": "Mageblood (хай-энд, pyrenoxx)",
-        "notes": "Nascent Hope (~29 ex) — анти-Freeze и старт ES Recharge! Lavianga's Spirits решает ману."
+        "alt": "Mageblood (high-end, pyrenoxx)",
+        "notes": "Nascent Hope (~29 ex): anti-Freeze and starts ES Recharge! Lavianga's Spirits solves mana."
       },
       {
         "slot": "Jewels / Rings",
         "tier": "BIS",
-        "choice": "Heart of the Well (~79 ex) + Pale Sovereign's Demand + кольца с Mana/Cast/Ele Res",
-        "alt": "Rare jewels со Stun Threshold против оглушения",
-        "notes": "Chaos Resistance не нужен из-за Chaos Inoculation!"
+        "choice": "Heart of the Well (~79 ex) + Pale Sovereign's Demand + rings with Mana/Cast/Ele Res",
+        "alt": "Rare jewels with Stun Threshold against stuns",
+        "notes": "Chaos Resistance is not needed thanks to Chaos Inoculation!"
       }
     ],
     "treeStages": [
       {
-        "stage": "Прокачка 1–90",
-        "goal": "Быстрый старт на Dusk Vigil (1 ex) + Spark → переход в Ice Nova + Snap",
+        "stage": "Levelling 1–90",
+        "goal": "Fast start on Dusk Vigil (1 ex) + Spark → switch to Ice Nova + Snap",
         "nodes": [
           {
             "name": "Spark",
@@ -287,7 +287,7 @@
         ]
       },
       {
-        "stage": "Выход на карты (~2.3 div)",
+        "stage": "Entering maps (~2.3 div)",
         "goal": "Chaos Inoculation + 160 Spirit + 5k+ ES",
         "nodes": [
           {
@@ -318,8 +318,8 @@
         ]
       },
       {
-        "stage": "Фарм 5–30 div",
-        "goal": "Аноинт + Cluster/Jewel скейлинг + Cast on Elemental Ailment",
+        "stage": "Farming 5–30 div",
+        "goal": "Anoint + Cluster/Jewel scaling + Cast on Elemental Ailment",
         "nodes": [
           {
             "name": "Harness the Elements",
@@ -351,26 +351,26 @@
     ],
     "progression": [
       {
-        "tier": "1. Старт (~2.3 div)",
-        "items": "Посох 3 chaos (+5 Cold), Focus 10 chaos, Body +50 Spirit 12 chaos, Amulet +2/39 Spirit 1 div, Blueflame Bracers, дешёвые кольца/пояс (1 ex)",
-        "result": "22.6k EHP / 5.4k ES, Ice Nova 19k, Snap 67k, ~2.49 моб/с"
+        "tier": "1. Start (~2.3 div)",
+        "items": "3 chaos staff (+5 Cold), 10 chaos Focus, Body +50 Spirit 12 chaos, Amulet +2/39 Spirit 1 div, Blueflame Bracers, cheap rings/belt (1 ex)",
+        "result": "22.6k EHP / 5.4k ES, Ice Nova 19k, Snap 67k, ~2.49 mobs/s"
       },
       {
-        "tier": "2. Мид (~5 div)",
-        "items": "Замена посоха на +5 Cold / 69% more / 53% Extra Cold / 33% cast (~3 div)",
-        "result": "Ice Nova 33k (+74%), Snap 115k (+72%), ~2.76 моб/с"
+        "tier": "2. Mid (~5 div)",
+        "items": "Replace the staff with +5 Cold / 69% more / 53% Extra Cold / 33% cast (~3 div)",
+        "result": "Ice Nova 33k (+74%), Snap 115k (+72%), ~2.76 mobs/s"
       },
       {
-        "tier": "3. Лейт (10–30 div)",
-        "items": "Heart of the Well, посох 76%+ more / crit, амулет +3 со Spirit, Shroud во 2-м сете",
-        "result": "Живые игроки Lv92–94: медиана 25.4k EHP / 8.4k ES, 47–63k+ Ice Nova"
+        "tier": "3. Late (10–30 div)",
+        "items": "Heart of the Well, a 76%+ more / crit staff, a +3 amulet with Spirit, Shroud in weapon set 2",
+        "result": "Live Lv92–94 players: median 25.4k EHP / 8.4k ES, 47–63k+ Ice Nova"
       }
     ],
     "dontTake": [
-      "Не брать ранний топовый Focus/Body за 10–25 div — даёт лишь +1–3k EHP при нулевом уроне.",
-      "Не брать старые шаблоны plan_2div/plan_7div из 2026-12-26 — в них не хватает Spirit (130 из 160)!",
-      "Не роллить Chaos Resistance — Chaos Inoculation даёт полный иммунитет к Chaos и Bleeding.",
-      "Не собирать посох +Cold, если целитесь в ArcNova или Spark (им нужен +All Spell)."
+      "Do not buy a top-end Focus/Body for 10–25 div early: it gives only +1–3k EHP and zero damage.",
+      "Do not use the old plan_2div/plan_7div templates from 2026-12-26: they are short on Spirit (130 of 160)!",
+      "Do not roll Chaos Resistance: Chaos Inoculation gives full immunity to Chaos and Bleeding.",
+      "Do not build a +Cold staff if you are aiming for ArcNova or Spark (they need +All Spell)."
     ]
   },
   "referenceLinks": [

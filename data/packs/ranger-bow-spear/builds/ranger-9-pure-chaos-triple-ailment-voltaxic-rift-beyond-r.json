@@ -4,7 +4,7 @@
   "legacyId": 9,
   "kind": "build",
   "title": "Pure Chaos Triple-Ailment: Voltaxic Rift + Beyond Reach + Withering",
-  "short": "100% Chaos стрелы, накладывающие Shock + Freeze + Electrocute разом",
+  "short": "100% Chaos arrows that inflict Shock + Freeze + Electrocute at once",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Withering Disintegration новый 1.0.0 Keystone — проверить стек с Wither и Eonyr's Thunder.",
+  "statusNote": "Withering Disintegration is a new 1.0.0 Keystone: verify stacking with Wither and Eonyr's Thunder.",
   "tags": [
     "1.0.0 New",
     "Pure Chaos",
@@ -56,20 +56,20 @@
     ],
     [
       "Withering Disintegration",
-      "Withered баффает Chaos HIT урон"
+      "Withered boosts Chaos HIT damage"
     ],
     [
       "Yoke + Grounding Rod",
-      "До +60% inc dmg taken + Lightning Burst"
+      "Up to +60% inc dmg taken + Lightning Burst"
     ]
   ],
   "mechanics": [
-    "[[Voltaxic Rift]] конвертирует весь Lightning в Chaos и позволяет Chaos накладывать Shock; [[Beyond Reach]] (Xesht) добавляет 10–20% Phys → Extra Chaos и включает **Freeze и Electrocute от Chaos**.",
-    "Через [[Path Seeker]] → Sorceress берём новый Keystone [[Withering Disintegration]]: **Withered увеличивает Chaos Hit Damage Taken** (цена: нет DoT) — питаем через [[Withering Presence]] / Despair.",
-    "[[Yoke of Suffering]] видит все 3 элементальных статуса (Shock + Freeze + Chill) → **+45–60% inc damage taken** на чистом Chaos-уроне! Сверху [[Ming's Heart]] (+30–40% Extra Chaos) и [[Grounding Rod]] (Lightning Burst 0.3s CD)."
+    "[[Voltaxic Rift]] converts all Lightning to Chaos and lets Chaos inflict Shock; [[Beyond Reach]] (Xesht) adds 10–20% Phys → Extra Chaos and enables **Freeze and Electrocute from Chaos**.",
+    "Through [[Path Seeker]] → Sorceress take the new [[Withering Disintegration]] keystone: **Withered increases Chaos Hit Damage Taken** (cost: no DoT), fed by [[Withering Presence]] / Despair.",
+    "[[Yoke of Suffering]] sees all 3 elemental ailments (Shock + Freeze + Chill) → **+45–60% inc damage taken** on pure Chaos damage! Plus [[Ming's Heart]] (+30–40% Extra Chaos) and [[Grounding Rod]] (Lightning Burst 0.3s CD)."
   ],
   "caveats": [
-    "Проверить в игре взаимодействие [[Eonyr's Thunder]] (Lightning damage Electrocutes, cannot Shock) с 100% конверсией [[Voltaxic Rift]] — при [[Beyond Reach]] Electrocute уже идёт от Chaos."
+    "Verify in game how [[Eonyr's Thunder]] (Lightning damage Electrocutes, cannot Shock) interacts with the 100% conversion of [[Voltaxic Rift]]; with [[Beyond Reach]] Electrocute already comes from Chaos."
   ],
   "profile": {
     "dmg": 5,

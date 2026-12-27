@@ -3,8 +3,8 @@
   "id": "ranger-14-the-pandemonius-heatshiver-asphyxia-s-wrath",
   "legacyId": 14,
   "kind": "build",
-  "title": "The Pandemonius + Heatshiver + Asphyxia's Wrath (Инверсия резистов)",
-  "short": "Чем выше резист босса, тем больнее бьёт инвертированный Cold + Fire",
+  "title": "The Pandemonius + Heatshiver + Asphyxia's Wrath (Resistance Inversion)",
+  "short": "The higher the boss's resistance, the harder the inverted Cold + Fire hits",
   "classes": [
     "Ranger"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Все 3 уника базовые; синергия раскрывается на максимуме с Embitter (#27).",
+  "statusNote": "All 3 uniques are standard; the synergy peaks with Embitter (#27).",
   "tags": [
     "Cold/Fire",
     "Res Inversion",
@@ -49,24 +49,24 @@
     ],
     [
       "Asphyxia's Wrath",
-      "Враг получает +inc dmg taken = Chill Mag"
+      "Enemy takes +inc dmg taken = Chill Mag"
     ],
     [
       "Heatshiver",
-      "1% Cold → Extra Fire за 1% Chill Mag"
+      "1% Cold → Extra Fire per 1% Chill Mag"
     ],
     [
       "The Pandemonius",
-      "Инверсия ВСЕХ Ele Res по Frozen!"
+      "Inverts ALL Ele Res of Frozen enemies!"
     ]
   ],
   "mechanics": [
-    "[[The Pandemonius]] (Lapis Amulet, Lv52): Hits по Frozen врагам **инвертируют элементальные резисты монстра** + 75% Cold Pen + аура [[Heart of Ice]].",
-    "[[Heatshiver]] добавляет 1% Cold как Extra Fire за 1% Chill Magnitude — и этот Fire тоже бьёт по **инвертированному** Fire Res! (Добивается нотаблом [[Climate Change]]: +25% Cold → Extra Fire по Frozen.)",
-    "[[Asphyxia's Wrath]] превращает Chill Magnitude в **increased damage taken** на враге. Работает и на [[Doomfletch]] / [[Periphery]] / [[Embitter]] (#27)."
+    "[[The Pandemonius]] (Lapis Amulet, Lv52): Hits against Frozen enemies **invert the monster's elemental resistances** + 75% Cold Pen + the [[Heart of Ice]] aura.",
+    "[[Heatshiver]] adds 1% of Cold as Extra Fire per 1% Chill Magnitude, and that Fire also hits the **inverted** Fire Res! (Rounded out by the [[Climate Change]] notable: +25% Cold → Extra Fire vs Frozen.)",
+    "[[Asphyxia's Wrath]] turns Chill Magnitude into **increased damage taken** on the enemy. Also works with [[Doomfletch]] / [[Periphery]] / [[Embitter]] (#27)."
   ],
   "caveats": [
-    "Требует стабильного Freeze/Chill — на фазах/униках с высоким порогом заморозки нужен разгон Freeze Buildup и [[Nighthowl]]/[[Blood of the Warrior]] альтернатива невозможна (занят слот амулета)."
+    "Requires consistent Freeze/Chill: phases/uniques with a high Freeze threshold need Freeze Buildup scaling, and the [[Nighthowl]]/[[Blood of the Warrior]] alternative is impossible (the amulet slot is taken)."
   ],
   "profile": {
     "dmg": 5,

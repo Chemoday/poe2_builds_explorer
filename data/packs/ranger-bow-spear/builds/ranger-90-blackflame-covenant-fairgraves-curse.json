@@ -3,8 +3,8 @@
   "id": "ranger-90-blackflame-covenant-fairgraves-curse",
   "legacyId": 90,
   "kind": "trap",
-  "title": "Ловушка: Blackflame Covenant на Fairgraves' Curse",
-  "short": "Poe2 discover подмешивает Blackflame, но Keystone работает ТОЛЬКО на Fire Spells",
+  "title": "Trap: Blackflame Covenant on Fairgraves' Curse",
+  "short": "Poe2 discover suggests Blackflame, but the Keystone works ONLY on Fire Spells",
   "classes": [
     "Ranger"
   ],
@@ -13,10 +13,10 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Проверено по stats_json в poe2.sqlite — строго Fire Spells.",
+  "statusNote": "Verified via stats_json in poe2.sqlite: strictly Fire Spells.",
   "tags": [
-    "Отсеяно",
-    "Ловушка"
+    "Rejected",
+    "Trap"
   ],
   "primaryIcons": [
     "Blackflame Covenant",
@@ -31,22 +31,22 @@
   "flow": [
     [
       "Blackflame Covenant",
-      "Только Fire Spells"
+      "Fire Spells only"
     ],
     [
       "Phantasmal Arrow",
       "Attack!"
     ],
     [
-      "Итог",
-      "НЕ работает"
+      "Result",
+      "Does NOT work"
     ]
   ],
   "mechanics": [
-    "Гипотезы `poe2 discover` (#293, #301) связывают [[Fairgraves' Curse]] и [[Blackflame Covenant]], но в тексте Keystone прямо указано **Fire Spells**, а [[Phantasmal Arrow]] и bow-удары — Attack."
+    "`poe2 discover` hypotheses (#293, #301) link [[Fairgraves' Curse]] and [[Blackflame Covenant]], but the Keystone text explicitly says **Fire Spells**, while [[Phantasmal Arrow]] and bow hits are Attacks."
   ],
   "caveats": [
-    "Не тратить очки на [[Blackflame Covenant]] в атаковом билде с луком."
+    "Do not spend points on [[Blackflame Covenant]] in a bow attack build."
   ],
   "profile": {
     "dmg": 0,

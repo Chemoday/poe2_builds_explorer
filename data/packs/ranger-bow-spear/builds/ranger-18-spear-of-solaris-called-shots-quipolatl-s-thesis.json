@@ -3,8 +3,8 @@
   "id": "ranger-18-spear-of-solaris-called-shots-quipolatl-s-thesis",
   "legacyId": 18,
   "kind": "build",
-  "title": "Спам Spear of Solaris: Called Shots + Quipolatl's Thesis",
-  "short": "2 активации метки = 100% Glory → бесконечный орбитальный удар",
+  "title": "Spear of Solaris Spam: Called Shots + Quipolatl's Thesis",
+  "short": "2 mark activations = 100% Glory → endless orbital strike",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить реальную частоту прока Quipolatl's Thesis с Eternal Mark в бою.",
+  "statusNote": "Verify the real proc rate of Quipolatl's Thesis with Eternal Mark in combat.",
   "tags": [
     "1.0.0 Meta-Breaker",
     "Glory Spam",
@@ -46,28 +46,28 @@
   "flow": [
     [
       "Called Shots + Eternal Mark",
-      "Авто-наложение и повторная активация"
+      "Automatic application and reactivation"
     ],
     [
       "Quipolatl's Thesis (Helmet)",
-      "+50% max Glory за активацию метки"
+      "+50% max Glory per mark activation"
     ],
     [
       "Spear of Solaris (L20: 612%)",
-      "Отпрыгивающий бросок + skybeam"
+      "Leap-back throw + skybeam"
     ],
     [
       "Call Upon the Deep",
-      "+20% Ele Pen за каждое юзанье (6s)"
+      "+20% Ele Pen per use (6s)"
     ]
   ],
   "mechanics": [
-    "Soul Core [[Quipolatl's Thesis]] в **Helmet**: **A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate**!",
-    "Всего **2 активации метки = 20/20 Glory** → постоянный спам дистанционного отпрыгивающего [[Spear of Solaris]] (1.0.0: 612% Impact на L20, 75% Phys → Fire, skybeam + Ignited Ground; Q: 25% сохранить 40% Glory).",
-    "Сверху ложатся [[Call Upon the Deep]] (+20% Ele Pen за каждый каст Glory-скилла за 6s!) и [[Thrill of the Fight]] (до +60% inc Attack dmg). *(На луке та же схема бесконечно кормит [[Eclipse]] для Stealth-[[Snipe]]!)*"
+    "The Soul Core [[Quipolatl's Thesis]] in a **Helmet**: **A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate**!",
+    "Just **2 mark activations = 20/20 Glory** → constant spam of the ranged leap-back [[Spear of Solaris]] (1.0.0: 612% Impact at L20, 75% Phys → Fire, skybeam + Ignited Ground; Q: 25% to keep 40% Glory).",
+    "On top of that, [[Call Upon the Deep]] (+20% Ele Pen per Glory skill cast over 6s!) and [[Thrill of the Fight]] (up to +60% inc Attack dmg). *(On a bow the same scheme endlessly feeds [[Eclipse]] for Stealth-[[Snipe]]!)*"
   ],
   "caveats": [
-    "Держать [[Spear of Solaris]] **единственным** Glory-скиллом на панели, чтобы 50% Glory не улетало случайно в другой скилл."
+    "Keep [[Spear of Solaris]] as the **only** Glory skill on the bar so the 50% Glory does not randomly go to another skill."
   ],
   "profile": {
     "dmg": 5,

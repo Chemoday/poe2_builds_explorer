@@ -3,8 +3,8 @@
   "id": "sorc-92-round-2-rune-of-consistency-runeseeker-s-call-as",
   "legacyId": 92,
   "kind": "trap",
-  "title": "Ловушки Round 2: Rune of Consistency, Runeseeker's Call и Astral Projection",
-  "short": "Нет Crit Multi на руне, запрет Soul Cores в Runeseeker's, реворк Lazhwar и баг строки Astral Projection",
+  "title": "Round 2 Traps: Rune of Consistency, Runeseeker's Call and Astral Projection",
+  "short": "No Crit Multi on the rune, no Soul Cores in Runeseeker's, Lazhwar rework and a stale Astral Projection line",
   "classes": [
     "Sorceress"
   ],
@@ -13,7 +13,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Все 4 пункта проверены напрямую в poe2.sqlite и patch_feed/notes.sqlite (1.0.0–1.0.1).",
+  "statusNote": "All 4 points verified directly in poe2.sqlite and patch_feed/notes.sqlite (1.0.0–1.0.1).",
   "tags": [
     "Trap",
     "1.0.0 Gotchas",
@@ -38,29 +38,29 @@
   "flow": [
     [
       "Rune of Consistency",
-      "+200% Crit Chance, НО <b>NO Critical Damage Bonus!</b>"
+      "+200% Crit Chance, BUT <b>NO Critical Damage Bonus!</b>"
     ],
     [
       "Runeseeker's Call",
-      "Принимает <b>только Runes</b> (НЕ Soul Cores / Idols)"
+      "Accepts <b>Runes only</b> (NOT Soul Cores / Idols)"
     ],
     [
       "Stone of Lazhwar",
-      "1.0.0 убрал Focus Block, снимает <b>5% max Mana</b> за блок"
+      "1.0.0 removed Focus Block, costs <b>5% max Mana</b> per block"
     ],
     [
       "Astral Projection",
-      "Патч 1.0.0 <b>убрал -25% AoE</b> (в базе poe2.sqlite осталась старая строка!)"
+      "Patch 1.0.0 <b>removed the -25% AoE</b> (poe2.sqlite still has the old line!)"
     ]
   ],
   "mechanics": [
-    "<b>[[Rune of Consistency]] (Helmet)</b>: убивает урон крит-билдов (<code>You have no Critical Damage Bonus</code>). Брать ТОЛЬКО для триггер-саппорта ([[Effigy of Cruelty]], [[Cast on Critical]]), если сам дамаг не с критов.",
-    "<b>[[Runeseeker's Call]]</b>: нельзя вставлять <code>Xopec's Soul Core of Power</code> или <code>Idol</code> — сокеты залочены строго под Runes.",
-    "<b>[[Stone of Lazhwar]] (1.0.0)</b>: старые гайды ссылаются на <code>+15–25% Block while holding a Focus</code> — это свойство удалено в 1.0.0, а блок теперь стоит <b>5% max Mana</b>.",
-    "<b>[[Astral Projection]] (1.0.0)</b>: официальный патч-ноут 1.0.0 удалил штраф <code>25% less AoE</code>, но локальный парсер <code>poe2.sqlite</code> всё ещё показывает старую строку <code>support_astral_projection_aoe_+%_final: -25</code> — доверять патчу 1.0.0 (проверить визуально в игре)."
+    "<b>[[Rune of Consistency]] (Helmet)</b>: kills the damage of crit builds (<code>You have no Critical Damage Bonus</code>). Take it ONLY for trigger support ([[Effigy of Cruelty]], [[Cast on Critical]]) if your damage does not come from crits.",
+    "<b>[[Runeseeker's Call]]</b>: you cannot socket <code>Xopec's Soul Core of Power</code> or an <code>Idol</code>: the sockets are locked strictly to Runes.",
+    "<b>[[Stone of Lazhwar]] (1.0.0)</b>: old guides refer to <code>+15–25% Block while holding a Focus</code>; that property was removed in 1.0.0, and a block now costs <b>5% max Mana</b>.",
+    "<b>[[Astral Projection]] (1.0.0)</b>: the official 1.0.0 patch note removed the <code>25% less AoE</code> penalty, but the local <code>poe2.sqlite</code> parser still shows the old line <code>support_astral_projection_aoe_+%_final: -25</code>. Trust the 1.0.0 patch (check visually in game)."
   ],
   "caveats": [
-    "Всегда сверяйте старые 0.x гайды и строки <code>poe2.sqlite</code> с <code>patch_feed/notes.sqlite</code> (1.0.0–1.0.1)!"
+    "Always compare old 0.x guides and <code>poe2.sqlite</code> lines with <code>patch_feed/notes.sqlite</code> (1.0.0–1.0.1)!"
   ],
   "profile": {
     "dmg": 0,

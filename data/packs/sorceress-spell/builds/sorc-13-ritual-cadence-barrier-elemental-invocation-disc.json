@@ -3,8 +3,8 @@
   "id": "sorc-13-ritual-cadence-barrier-elemental-invocation-disc",
   "legacyId": 13,
   "kind": "build",
-  "title": "Ritual Cadence: авто-Barrier / Elemental Invocation (Discover #18, #38)",
-  "short": "Каждые 2s бесплатный сброс Invocation за 50% меньше Energy!",
+  "title": "Ritual Cadence: auto-Barrier / Elemental Invocation (Discover #18, #38)",
+  "short": "A free Invocation release every 2s for 50% less Energy!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Топ-гипотезы poe2 discover: #18 (17.80), #38 (14.40), #39 (14.40).",
+  "statusNote": "Top poe2 discover hypotheses: #18 (17.80), #38 (14.40), #39 (14.40).",
   "tags": [
     "Discover #18 & #38",
     "Meta Trigger",
@@ -44,15 +44,15 @@
   "flow": [
     [
       "Ritual Cadence (d=14)",
-      "Триггер каждые 2s + 50% less Energy!"
+      "Triggers every 2s + 50% less Energy!"
     ],
     [
       "Chronomancer + Barrier Inv.",
-      "Урон по ES → энергия → авто-каст"
+      "Damage to ES → energy → auto-cast"
     ],
     [
       "Stormweaver + Elemental Inv.",
-      "Shock/Freeze/Ignite → энергия → Comet"
+      "Shock/Freeze/Ignite → energy → Comet"
     ],
     [
       "Dynamism + Evoc. Practitioner",
@@ -60,12 +60,12 @@
     ]
   ],
   "mechanics": [
-    "Keystone [[Ritual Cadence]] (`d=14`): Invocation-скиллы **автоматически** триггерят спеллы каждые 2s и тратят **50% less Energy** (цена: не копят энергию во время срабатывания).",
-    "**Вариант A (`discover` #18):** [[Chronomancer]] ([[Phased Form]]) + [[Barrier Invocation]] — любой урон по ES конвертится в энергию (1 за 10 потерянного ES) → постоянный авто-сброс [[Comet]] / дебаффов.",
-    "**Вариант B (`discover` #38):** [[Stormweaver]] (1.0.1 `Shaper of Storms`!) + [[Elemental Invocation]] → каждый Shock/Freeze/Ignite заливает [[Comet]] или [[Lightning Conduit]]!"
+    "The [[Ritual Cadence]] keystone (`d=14`): Invocation skills **automatically** trigger spells every 2s and spend **50% less Energy** (cost: they gain no energy while triggering).",
+    "**Variant A (`discover` #18):** [[Chronomancer]] ([[Phased Form]]) + [[Barrier Invocation]]: any damage to ES is converted into energy (1 per 10 ES lost) → constant automatic release of [[Comet]] / debuffs.",
+    "**Variant B (`discover` #38):** [[Stormweaver]] (1.0.1 `Shaper of Storms`!) + [[Elemental Invocation]] → every Shock/Freeze/Ignite charges [[Comet]] or [[Lightning Conduit]]!"
   ],
   "caveats": [
-    "Также работает на [[Spellslinger]] (`discover` #39) — следить за манакостом всех авто-триггеров!"
+    "Also works on [[Spellslinger]] (`discover` #39): watch the mana cost of all the auto-triggers!"
   ],
   "profile": {
     "dmg": 5,

@@ -4,7 +4,7 @@
   "legacyId": 26,
   "kind": "build",
   "title": "Berek's Rings + Byrnabas + Tornado + Lundara's Gale",
-  "short": "Бессетапный Wind-Storm: кольца Berek's всегда дают Tornado / твистерам бонусы Ground Surfaces!",
+  "short": "Setup-free Wind-Storm: Berek's rings always give Tornado / twisters the Ground Surface bonuses!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Все 3 кольца Berek's, Tornado, Thunderstorm, Byrnabas и Lundara's Gale проверены в poe2.sqlite.",
+  "statusNote": "All 3 Berek's rings, Tornado, Thunderstorm, Byrnabas and Lundara's Gale verified in poe2.sqlite.",
   "tags": [
     "Zero-Setup Ground",
     "Wind/Storm",
@@ -48,15 +48,15 @@
   "flow": [
     [
       "Berek's Grip",
-      "Wind-скиллы <b>считаются усиленными Shocked Ground</b> (без земли!)"
+      "Wind skills <b>count as empowered by Shocked Ground</b> (without the ground!)"
     ],
     [
       "Berek's Respite",
-      "Второе кольцо → <b>Ignited Ground</b> (или [[Berek's Pass]] → Chilled Ground)"
+      "Second ring → <b>Ignited Ground</b> (or [[Berek's Pass]] → Chilled Ground)"
     ],
     [
       "Tornado",
-      "Поглощает поверхности + [[Byrnabas]] (+1 Limit Storm + <code>Storm Caster</code>)"
+      "Consumes surfaces + [[Byrnabas]] (+1 Limit Storm + <code>Storm Caster</code>)"
     ],
     [
       "Thunderstorm",
@@ -64,12 +64,12 @@
     ]
   ],
   "mechanics": [
-    "Кольца [[Berek's Grip]], [[Berek's Pass]] и [[Berek's Respite]] в PoE2 — не про спред шока/фриза, а <b>активаторы Wind-скиллов</b>: любой Wind-скилл, бустящийся Elemental Ground Surfaces ([[Tornado]], твистеры от [[Lundara's Gale]]), работает так, будто стоит на <b>Shocked / Chilled / Ignited Ground</b>!",
-    "Реворк <b>1.0.0</b> [[Byrnabas]] даёт <b>+1 Limit of Storm Skills</b> (Cold и Lightning варианты!) + [[Storm Caster]], а [[Morgana's Tempest]] добавляет ещё +1 Limit (внимание: -35% dmg, -25% AoE).",
-    "Сверху [[Stormweaver]] <b>1.0.1</b> объединила Shock+Chill в одну ноду [[Shaper of Storms]] → свободные 2 очка на [[Multiplying Squalls]] (+2 Limit!)."
+    "In PoE2 the [[Berek's Grip]], [[Berek's Pass]] and [[Berek's Respite]] rings are not about spreading shock/freeze; they are <b>Wind skill enablers</b>: any Wind skill boosted by Elemental Ground Surfaces ([[Tornado]], twisters from [[Lundara's Gale]]) acts as if standing on <b>Shocked / Chilled / Ignited Ground</b>!",
+    "The <b>1.0.0</b> rework of [[Byrnabas]] gives <b>+1 Limit of Storm Skills</b> (Cold and Lightning variants!) + [[Storm Caster]], and [[Morgana's Tempest]] adds another +1 Limit (note: -35% dmg, -25% AoE).",
+    "On top, [[Stormweaver]] <b>1.0.1</b> merged Shock+Chill into the single [[Shaper of Storms]] node → 2 free points for [[Multiplying Squalls]] (+2 Limit!)."
   ],
   "caveats": [
-    "2 кольца [[Berek's Grip]]/[[Berek's Pass]]/[[Berek's Respite]] забирают оба слота колец (меньше Mana Cost Efficiency / Cast Speed / Res). Проверить в игре, баффают ли Berek's твистеры от [[Lundara's Gale]] так же, как основной [[Tornado]]."
+    "2 rings out of [[Berek's Grip]]/[[Berek's Pass]]/[[Berek's Respite]] take both ring slots (less Mana Cost Efficiency / Cast Speed / Res). Verify in game whether Berek's buffs twisters from [[Lundara's Gale]] the same way as the main [[Tornado]]."
   ],
   "profile": {
     "dmg": 4,

@@ -3,8 +3,8 @@
   "id": "sorc-30-atziri-s-allure-1-0-0-warding-fetish-self-curse",
   "legacyId": 30,
   "kind": "build",
-  "title": "Atziri's Allure (1.0.0 бафф!) + Warding Fetish: Self-Curse Stacker",
-  "short": "В 1.0.0 убрали -20% штрафа! Бесконечные проклятия на враге И на себе (+30% inc Dmg за штуку!)",
+  "title": "Atziri's Allure (1.0.0 buff!) + Warding Fetish: Self-Curse Stacker",
+  "short": "1.0.0 removed the -20% penalty! Unlimited curses on the enemy AND on yourself (+30% inc Dmg each!)",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Пруф в builds.sqlite: sizemog (Gemling L96) с Atziri's Allure. В patch_feed 1.0.0 подтверждено удаление -20% Less Curse Effect! Warding Fetish d=18.",
+  "statusNote": "Proof in builds.sqlite: sizemog (Gemling L96) with Atziri's Allure. patch_feed 1.0.0 confirms the removal of -20% Less Curse Effect! Warding Fetish d=18.",
   "tags": [
     "1.0.0 Buff",
     "Self-Curse",
@@ -54,29 +54,29 @@
   "flow": [
     [
       "Atziri's Allure",
-      "<b>1.0.0 бафф (0 штрафа!)</b>: Curses без лимита + отражаются на ВАС!"
+      "<b>1.0.0 buff (0 penalty!)</b>: unlimited Curses + reflected onto YOU!"
     ],
     [
       "Warding Fetish",
-      "<b>d=18</b>: +30% inc Damage за КАЖДОЕ проклятие на вас + 60% ES с Focus!"
+      "<b>d=18</b>: +30% inc Damage for EACH curse on you + 60% ES from Focus!"
     ],
     [
       "Coward's Legacy",
-      "1.0.0: <b>всегда Low Life</b> + Despair + 5% MS → [[Pain Attunement]] (+20% more)!"
+      "1.0.0: <b>always Low Life</b> + Despair + 5% MS → [[Pain Attunement]] (+20% more)!"
     ],
     [
       "Solus Ipse",
-      "Опционально: +2 копии [[Atziri's Allure]] в разные проклятия!"
+      "Optional: +2 copies of [[Atziri's Allure]] in different curses!"
     ]
   ],
   "mechanics": [
-    "Патч <b>1.0.0</b> апнул [[Atziri's Allure]] (в <code>patch_feed</code>: <b><code>No longer has Supported Skills have 20% Less Curse Effect</code></b> — строка <code>-20</code> в <code>poe2.sqlite</code> устарела!). Проклятия <b>игнорируют лимит</b> и отражаются на вас.",
-    "На Sorceress это идеально питает [[Warding Fetish]] (<code>d=18</code> от INT старта): <b>+30% inc Damage за каждое проклятие на вас</b> (6–7 штук = +180–210%!) + 30% reduced Curse effect on you + 60% ES с Focus!",
-    "Поверх этого [[Coward's Legacy]] (реворк <b>1.0.0</b>) держит вас <b>всегда на Low Life</b> (+Despair на себе для ещё +30%!), открывая [[Pain Attunement]] (<code>d=19</code>) и [[Execute III]]; [[Solus Ipse]] позволяет вставить [[Atziri's Allure]] сразу в <b>3 разных</b> скилла-проклятия! Живой пруф: <code>sizemog</code> (Lv96, 4,730 Mana)."
+    "Patch <b>1.0.0</b> buffed [[Atziri's Allure]] (in <code>patch_feed</code>: <b><code>No longer has Supported Skills have 20% Less Curse Effect</code></b>; the <code>-20</code> line in <code>poe2.sqlite</code> is outdated!). Curses <b>ignore the limit</b> and are reflected onto you.",
+    "On a Sorceress this feeds [[Warding Fetish]] perfectly (<code>d=18</code> from the INT start): <b>+30% inc Damage per curse on you</b> (6–7 curses = +180–210%!) + 30% reduced Curse effect on you + 60% ES from Focus!",
+    "On top of that [[Coward's Legacy]] (<b>1.0.0</b> rework) keeps you <b>always on Low Life</b> (+Despair on yourself for another +30%!), enabling [[Pain Attunement]] (<code>d=19</code>) and [[Execute III]]; [[Solus Ipse]] lets you put [[Atziri's Allure]] into <b>3 different</b> curse skills at once! Live proof: <code>sizemog</code> (Lv96, 4,730 Mana)."
   ],
   "caveats": [
-    "Отражённые на вас проклятия <b>режут ваши собственные резисты и скорость</b> — обязательно перекапывать Ele Res на -40..80% запаса и брать <code>reduced Effect of Curses</code> ([[Warding Fetish]] даёт лишь 30%)!",
-    "[[Time of Need]] снимает проклятия с вас — не включать, если хотите держать максимальный стак [[Warding Fetish]]."
+    "Curses reflected onto you <b>lower your own resistances and speed</b>: overcap Ele Res by a 40..80% margin and take <code>reduced Effect of Curses</code> ([[Warding Fetish]] gives only 30%)!",
+    "[[Time of Need]] removes curses from you: do not use it if you want to keep the maximum [[Warding Fetish]] stack."
   ],
   "profile": {
     "dmg": 5,

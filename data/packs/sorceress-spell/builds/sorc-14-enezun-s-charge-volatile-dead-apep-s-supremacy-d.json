@@ -4,7 +4,7 @@
   "legacyId": 14,
   "kind": "build",
   "title": "Enezun's Charge + Volatile Dead + Apep's Supremacy (Discover #92)",
-  "short": "35% шанс не сжигать труп + 100% Poison на Spell Hit от Apep's!",
+  "short": "35% chance not to consume the corpse + 100% Poison on Spell Hit from Apep's!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Проверено по discover #92.",
+  "statusNote": "Verified via discover #92.",
   "tags": [
     "Discover #92",
     "Corpse",
@@ -39,27 +39,27 @@
   "flow": [
     [
       "Enezun's Charge (25%)",
-      "+ Q Volatile Dead (10%) = 35% сохранения"
+      "+ Q Volatile Dead (10%) = 35% to preserve"
     ],
     [
       "Volatile Dead / Detonate Dead",
-      "Повторные взрывы одного трупа"
+      "Repeated explosions of one corpse"
     ],
     [
       "Apep's Supremacy (Focus)",
       "100% Poison on Spell Hit + 20% Ele→Chaos"
     ],
     [
-      "Bitter Dead (опц.)",
-      "Chill + взрывные Runic-сферы"
+      "Bitter Dead (opt.)",
+      "Chill + explosive Runic orbs"
     ]
   ],
   "mechanics": [
-    "[[Enezun's Charge]] (`discover` #92) даёт 25% шанс не уничтожать трупы (+10% от Q [[Volatile Dead]] = **35%**), превращая один труп в серию самонаводящихся взрывных сфер.",
-    "В оффхэнд [[Apep's Supremacy]] (Focus): **100% Poison on Spell Hit**, 100–200% ES и 20% Elemental taken as Chaos."
+    "[[Enezun's Charge]] (`discover` #92) gives a 25% chance not to destroy corpses (+10% from Q [[Volatile Dead]] = **35%**), turning one corpse into a series of homing explosive orbs.",
+    "Offhand [[Apep's Supremacy]] (Focus): **100% Poison on Spell Hit**, 100–200% ES and 20% Elemental taken as Chaos."
   ],
   "caveats": [
-    "На голых боссах без аддов нужен генератор трупов ([[Unearth]] / [[Profane Ritual]])."
+    "Lone bosses without adds need a corpse generator ([[Unearth]] / [[Profane Ritual]])."
   ],
   "profile": {
     "dmg": 4,

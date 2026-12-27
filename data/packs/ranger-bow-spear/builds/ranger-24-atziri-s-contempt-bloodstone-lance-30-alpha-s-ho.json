@@ -4,7 +4,7 @@
   "legacyId": 24,
   "kind": "build",
   "title": "Atziri's Contempt (Bloodstone Lance × 30) + Alpha's Howl",
-  "short": "Взрыв до 30 Bloodstone Lances (+600% more) с удвоенной Presence дистанцией",
+  "short": "Detonates up to 30 Bloodstone Lances (+600% more) at doubled Presence range",
   "classes": [
     "Ranger"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "Проверить фактический радиус Presence и точное срабатывание Shattering Spite в игре.",
+  "statusNote": "Verify the actual Presence radius and exact Shattering Spite behaviour in game.",
   "tags": [
     "Discover #176",
     "Boss-Burst",
@@ -39,29 +39,29 @@
   ],
   "flow": [
     [
-      "Ranged Spear спам",
-      "Стаки Bloodstone Lance до 30 на цели"
+      "Ranged Spear spam",
+      "Up to 30 Bloodstone Lance stacks on the target"
     ],
     [
       "Alpha's Howl + Contempt",
-      "2× радиус Presence (+60–80% inc AoE)"
+      "2× Presence radius (+60–80% inc AoE)"
     ],
     [
       "Shattering Spite",
-      "Взрыв всех копий в Presence (+600% more!)"
+      "Detonates all lances in Presence (+600% more!)"
     ],
     [
-      "Leech со всех элементов",
-      "Встроен в Shattering Spite от ≥10 стаков"
+      "Leech from all elements",
+      "Built into Shattering Spite at ≥10 stacks"
     ]
   ],
   "mechanics": [
-    "[[Atziri's Contempt]] (Pronged Spear): любой Spear Skill вешает Bloodstone Lance on Hit (до 30 на цель) и уже даёт +60–80% inc Presence AoE.",
-    "[[Shattering Spite]] (`discover` #176) уничтожает все копии на врагах в Presence: **+20% more Damage за штуку** (= **+600% more** на 30 стаках!) + 10% Life Leech от всех элементов.",
-    "[[Alpha's Howl]] удваивает Presence Radius (+60 Spirit), позволяя детонировать с безопасной дистанции."
+    "[[Atziri's Contempt]] (Pronged Spear): any Spear Skill applies Bloodstone Lance on Hit (up to 30 per target) and it already gives +60–80% inc Presence AoE.",
+    "[[Shattering Spite]] (`discover` #176) destroys all lances on enemies in Presence: **+20% more Damage each** (= **+600% more** at 30 stacks!) + 10% Life Leech from all elements.",
+    "[[Alpha's Howl]] doubles Presence Radius (+60 Spirit), letting you detonate from a safe distance."
   ],
   "caveats": [
-    "Чтобы оставаться строго ranged, обязательно максить Presence Radius (иначе придётся подходить ближе)."
+    "To stay strictly ranged you must maximise Presence Radius (otherwise you have to move closer)."
   ],
   "profile": {
     "dmg": 4,

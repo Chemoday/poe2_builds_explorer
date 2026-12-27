@@ -3,8 +3,8 @@
   "id": "ranger-3-minion-sacrifice-spinehail-widowhail",
   "legacyId": 3,
   "kind": "build",
-  "title": "Minion-Sacrifice Лучник: Spinehail + Widowhail",
-  "short": "Жертва reviving-миньона → +2–3 стрелы, Pinning и +30–40% Extra Phys",
+  "title": "Minion-Sacrifice Archer: Spinehail + Widowhail",
+  "short": "Reviving minion sacrifice → +2–3 arrows, Pinning and +30–40% Extra Phys",
   "classes": [
     "Ranger"
   ],
@@ -16,13 +16,13 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Spinehail ещё нет в Data/Uniques/ pinned PoB2.",
+  "statusNote": "Spinehail is not yet in Data/Uniques/ of the pinned PoB2.",
   "tags": [
     "1.0.0 New",
     "Minion Hybrid",
     "Widowhail",
     "Pin",
-    "Нужен тест в игре"
+    "Needs in-game test"
   ],
   "primaryIcons": [
     "Spinehail",
@@ -47,24 +47,24 @@
     ],
     [
       "Spinehail",
-      "Жертва миньона на выстрел"
+      "Minion sacrifice per shot"
     ],
     [
-      "Бонус выстрела",
-      "+2–3 стрелы, Pinning, +30–40% Extra Phys"
+      "Shot bonus",
+      "+2–3 arrows, Pinning, +30–40% Extra Phys"
     ],
     [
       "Combat Frenzy / Bone Spire",
-      "Опц. комбо через Pin (#15)"
+      "Opt. combo via Pin (#15)"
     ]
   ],
   "mechanics": [
-    "[[Spinehail]] (Penetrating Quiver, Lv55) жертвует случайного Reviving Minion на атаку ради **+2–3 дополнительных стрел**, свойства **Pinning** и **+30–40% Extra Physical Damage**.",
-    "Сам колчан даёт (60–80)% faster Minion Revive и (40–60)% Reservation Efficiency миньонов + implicit +100% Surpassing Pierce.",
-    "Через [[Pin]] идеально связывается с [[Combat Frenzy]] (бесконечные Frenzy) и [[Darktongue's Reproach]] (см. #15)."
+    "[[Spinehail]] (Penetrating Quiver, Lv55) sacrifices a random Reviving Minion per attack for **+2–3 additional arrows**, the **Pinning** property and **+30–40% Extra Physical Damage**.",
+    "The quiver itself gives (60–80)% faster Minion Revive and (40–60)% minion Reservation Efficiency + implicit +100% Surpassing Pierce.",
+    "Through [[Pin]] it links perfectly with [[Combat Frenzy]] (endless Frenzy) and [[Darktongue's Reproach]] (see #15)."
   ],
   "caveats": [
-    "Главный вопрос для теста в игре: множит ли [[Widowhail]] число жертвенных стрел (2–3), Extra Phys, Revive Speed и Reservation Efficiency, или только часть строк."
+    "The key question to test in game: does [[Widowhail]] multiply the number of sacrifice arrows (2–3), Extra Phys, Revive Speed and Reservation Efficiency, or only some of the lines."
   ],
   "profile": {
     "dmg": 4,

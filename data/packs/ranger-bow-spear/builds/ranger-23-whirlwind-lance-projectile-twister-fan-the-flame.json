@@ -4,7 +4,7 @@
   "legacyId": 23,
   "kind": "build",
   "title": "Whirlwind Lance (Projectile!) + Twister + Fan The Flames II",
-  "short": "В 1.0.0 Whirlwind Lance перевели на Projectile Damage — идеальный Wind-комбо",
+  "short": "In 1.0.0 Whirlwind Lance was switched to Projectile Damage: an ideal Wind combo",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Проверить фактический DPS Twister после нерфа 1.0.0 (65–171%, 1s интервал).",
+  "statusNote": "Verify the actual Twister DPS after the 1.0.0 nerf (65–171%, 1s interval).",
   "tags": [
     "1.0.0 Rework",
     "Wind",
@@ -42,28 +42,28 @@
   "flow": [
     [
       "Whirlwind Lance (Frenzy)",
-      "3 стадии, в 1.0.0 = Projectile Damage"
+      "3 stages, Projectile Damage as of 1.0.0"
     ],
     [
       "Twister (Wind)",
-      "Поглощает Whirlwind → пачка мощных Twister'ов"
+      "Consumes Whirlwind → a volley of powerful Twisters"
     ],
     [
       "Fan The Flames II",
-      "Wind-хиты по Ignited взрывают + спредят"
+      "Wind hits vs Ignited explode + spread"
     ],
     [
       "Sunsplinter / Idol of Greust",
-      "+2/+1/+1 gem lvl ИЛИ 20% Evasion → Deflect"
+      "+2/+1/+1 gem lvl OR 20% Evasion → Deflect"
     ]
   ],
   "mechanics": [
-    "В 1.0.0 **[[Whirlwind Lance]] перевели с Melee на Projectile Damage** — теперь он скейлится всем деревом лучника, [[Far Shot]] и [[Endless Munitions]], плюс штраф MS срезан 70% → 50%.",
-    "Оба скилла ([[Whirlwind Lance]] и [[Twister]]) имеют тег Wind, поэтому поддерживаются [[Fan The Flames II]] (взрыв + спред Ignite при попадании по Ignited).",
-    "В оффхэнд: [[Sunsplinter]] (1.0.0: +2/+1/+1 Fire/Cold/Light + +1/+2/+3 Max Ele Res) или Parrying Shield с [[Idol of Greust]] (Deflection Rating = 20% Evasion)."
+    "In 1.0.0 **[[Whirlwind Lance]] was switched from Melee to Projectile Damage**: it now scales with the whole archer tree, [[Far Shot]] and [[Endless Munitions]], and the MS penalty was cut 70% → 50%.",
+    "Both skills ([[Whirlwind Lance]] and [[Twister]]) have the Wind tag, so they are supported by [[Fan The Flames II]] (explosion + Ignite spread on hitting Ignited enemies).",
+    "Offhand: [[Sunsplinter]] (1.0.0: +2/+1/+1 Fire/Cold/Light + +1/+2/+3 Max Ele Res) or a Parrying Shield with [[Idol of Greust]] (Deflection Rating = 20% Evasion)."
   ],
   "caveats": [
-    "Сам [[Twister]] в 1.0.0 понерфили (80–232% → 65–171%, 0.66s → 1s между хитами)."
+    "[[Twister]] itself was nerfed in 1.0.0 (80–232% → 65–171%, 0.66s → 1s between hits)."
   ],
   "profile": {
     "dmg": 4,

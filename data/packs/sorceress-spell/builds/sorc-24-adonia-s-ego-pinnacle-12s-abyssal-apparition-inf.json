@@ -4,7 +4,7 @@
   "legacyId": 24,
   "kind": "build",
   "title": "Adonia's Ego (Pinnacle 12s!) + Abyssal Apparition + Infusion of Power",
-  "short": "Постоянные 12s Pinnacle of Power (1.0.0) + трата Power Charges на теней-копий ваших спеллов!",
+  "short": "Permanent 12s Pinnacle of Power (1.0.0) + spending Power Charges on shadows that copy your spells!",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Adonia's Ego, Pinnacle of Power (12s в 1.0.0), Abyssal Apparition, Power Siphon и Charge Inhibitor проверены в poe2.sqlite; уже тестируется в builds.sqlite (theBAUBAU).",
+  "statusNote": "Adonia's Ego, Pinnacle of Power (12s in 1.0.0), Abyssal Apparition, Power Siphon and Charge Inhibitor verified in poe2.sqlite; already being tried in builds.sqlite (theBAUBAU).",
   "tags": [
     "Power Charges",
     "1.0.0 12s Buff",
@@ -48,7 +48,7 @@
   "flow": [
     [
       "Infusion of Power",
-      "Расход Infusion → стабильный поток Power Charges!"
+      "Infusion consumption → steady flow of Power Charges!"
     ],
     [
       "Adonia's Ego",
@@ -56,21 +56,21 @@
     ],
     [
       "Pinnacle of Power",
-      "1.0.0: фикс <b>12s</b> (Q: <b>+2% more Ele / charge</b>!)"
+      "1.0.0: fixed <b>12s</b> (Q: <b>+2% more Ele / charge</b>!)"
     ],
     [
       "Abyssal Apparition",
-      "Тратит Power Charge → тень перекастовывает ваш спелл!"
+      "Spends a Power Charge → a shadow recasts your spell!"
     ]
   ],
   "mechanics": [
-    "[[Adonia's Ego]] (<code>Siphoning Wand</code>): +100–150 Mana, <b>+3 All Spell</b>, 15–30% Cast Speed, грантит [[Power Siphon]] и [[Pinnacle of Power]]. В <b>1.0.0</b> длительность [[Pinnacle of Power]] стала фиксированные <b>12 секунд</b> (вместо 5s за заряд — проще поддерживать!).",
-    "[[Abyssal Apparition]] ест Power Charge при касте любого damaging-спелла (без CD/channel) и спавнит тень, которая <b>повторяет тот же спелл за вас</b>! Заряды добираются через [[Infusion of Power]] (Infusion → Power Charge), [[Power Siphon]] и [[Xopec's Soul Core of Power]] (50% доп. заряд).",
-    "Альтернатива без траты: [[Charge Inhibitor]] (реворк 1.0.0: <code>+15% more</code> при наличии заряда, <b>запрещает тратить</b>) — если нужен постоянный резист/бафф, а не [[Abyssal Apparition]]!"
+    "[[Adonia's Ego]] (<code>Siphoning Wand</code>): +100–150 Mana, <b>+3 All Spell</b>, 15–30% Cast Speed, grants [[Power Siphon]] and [[Pinnacle of Power]]. In <b>1.0.0</b> the duration of [[Pinnacle of Power]] became a fixed <b>12 seconds</b> (instead of 5s per charge, so it is easier to maintain!).",
+    "[[Abyssal Apparition]] eats a Power Charge when you cast any damaging spell (no CD/channel) and spawns a shadow that <b>repeats the same spell for you</b>! Charges come from [[Infusion of Power]] (Infusion → Power Charge), [[Power Siphon]] and [[Xopec's Soul Core of Power]] (50% extra charge).",
+    "A no-spend alternative: [[Charge Inhibitor]] (1.0.0 rework: <code>+15% more</code> while you have a charge, <b>prevents spending</b>), if you want a permanent resistance/buff rather than [[Abyssal Apparition]]!"
   ],
   "caveats": [
-    "<b>Жёсткий штраф: -10% ко всем Elemental Resistances за каждый Power Charge!</b> При 6 зарядах нужно закрыть лишние <b>-60% Ele Res</b>.",
-    "[[Abyssal Apparition]] не работает со спеллами с Cooldown, Channelling, Triggered, item-granted или уже тратящими Power Charges."
+    "<b>Harsh penalty: -10% to all Elemental Resistances per Power Charge!</b> At 6 charges you must cover an extra <b>-60% Ele Res</b>.",
+    "[[Abyssal Apparition]] does not work with spells that have a Cooldown, are Channelling, Triggered or item-granted, or already spend Power Charges."
   ],
   "profile": {
     "dmg": 5,

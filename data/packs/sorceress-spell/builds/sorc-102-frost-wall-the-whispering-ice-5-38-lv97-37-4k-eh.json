@@ -4,7 +4,7 @@
   "legacyId": 102,
   "kind": "build",
   "title": "Frost Wall + The Whispering Ice (5/38, Lv97, 37.4k EHP!)",
-  "short": "Топ-2 мета-скилл: LmZSorc (11.9k ES, 37.4k EHP) и Dwoxsorc с Uhtred's Constellation под 1.0.0 CD",
+  "short": "Top-2 meta skill: LmZSorc (11.9k ES, 37.4k EHP) and Dwoxsorc with Uhtred's Constellation for the 1.0.0 CD",
   "classes": [
     "Sorceress"
   ],
@@ -17,7 +17,7 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Данные из builds.sqlite (n=5: 3 Varashta, 1 Chronomancer, 1 Stormweaver). LmZSorc L97: 37,378 EHP, 11,898 ES, CI.",
+  "statusNote": "Data from builds.sqlite (n=5: 3 Varashta, 1 Chronomancer, 1 Stormweaver). LmZSorc L97: 37,378 EHP, 11,898 ES, CI.",
   "tags": [
     "Meta #2",
     "Lv97 37.4k EHP",
@@ -65,30 +65,30 @@
   "flow": [
     [
       "Frost Wall",
-      "Патч 1.0.0: 1 use / 3s CD → чинится [[Uhtred's Constellation]] (+2 uses!)"
+      "Patch 1.0.0: 1 use / 3s CD → fixed by [[Uhtred's Constellation]] (+2 uses!)"
     ],
     [
       "The Whispering Ice",
-      "+5–7 Cold Spell, 50–60% Exposure, [[Heart of Ice]] (починен 1.0.1!)"
+      "+5–7 Cold Spell, 50–60% Exposure, [[Heart of Ice]] (fixed in 1.0.1!)"
     ],
     [
       "Spell Cascade",
-      "Стакаем стены вокруг цели + взрыв [[Snap]] / [[Ice Nova]] / [[Frost Bomb]]"
+      "Stack walls around the target + detonate with [[Snap]] / [[Ice Nova]] / [[Frost Bomb]]"
     ],
     [
       "Atmospheric Mana",
-      "Спасает манапул на спаме в хай-энд картах"
+      "Saves the mana pool when spamming in high-end maps"
     ]
   ],
   "mechanics": [
     "<b>LmZSorc</b> ([[Disciple of Varashta]] Lv97): <b>37,378 EHP, 11,898 ES</b>, CI, [[The Whispering Ice]], [[Frost Wall]] (<code>Rising Tempest + Spell Cascade + Considered Casting + Cooldown Recovery II + Uhtred's Constellation</code>) + [[Icestorm]] (<code>Growing Storm + Potent Exposure</code>).",
-    "<b>Dwoxsorc</b> ([[Disciple of Varashta]] Lv97): 22,636 EHP, [[The Whispering Ice]] + [[Blueflame Bracers]] + <code>Mageblood</code> + [[Vorana's Siege]] + [[Uhtred's Constellation]] + [[Morrigan's Insight]] на [[Snap]].",
+    "<b>Dwoxsorc</b> ([[Disciple of Varashta]] Lv97): 22,636 EHP, [[The Whispering Ice]] + [[Blueflame Bracers]] + <code>Mageblood</code> + [[Vorana's Siege]] + [[Uhtred's Constellation]] + [[Morrigan's Insight]] on [[Snap]].",
     "<b>Enividivindicta</b> ([[Chronomancer]] Lv92): 19,974 EHP, 8,385 ES, <code>Wand + Focus</code> + [[Whispers of Doom]] + [[Dominion]]. <b>BigPigCoc</b> ([[Stormweaver]] Lv92): <code>Headhunter</code>.",
-    "Сдвиг <b>1.0.0</b>: [[Frost Wall]] сменили с 3 uses / 5s CD на <b>1 use / 3s CD</b> — поэтому [[Uhtred's Constellation]] (+2 CD uses, -50% CD speed, +8% more за другой CD-скилл) стала фактическим стандартом."
+    "<b>1.0.0</b> shift: [[Frost Wall]] went from 3 uses / 5s CD to <b>1 use / 3s CD</b>, so [[Uhtred's Constellation]] (+2 CD uses, -50% CD speed, +8% more per other CD skill) became the de facto standard."
   ],
   "caveats": [
-    "[[Uhtred's Constellation]] режет базу Cooldown Speed на <b>-50%</b> — компенсируйте через [[Cooldown Recovery II]] и разные CD-скиллы ([[Frost Bomb]], [[Sigil of Power]]).",
-    "В [[Heart of Ice]] саппорты урона починили только в <b>1.0.1</b>; на [[The Whispering Ice]] -10–20% Cast Speed."
+    "[[Uhtred's Constellation]] cuts base Cooldown Speed by <b>-50%</b>: compensate with [[Cooldown Recovery II]] and different CD skills ([[Frost Bomb]], [[Sigil of Power]]).",
+    "Damage supports on [[Heart of Ice]] were only fixed in <b>1.0.1</b>; [[The Whispering Ice]] has -10–20% Cast Speed."
   ],
   "profile": {
     "dmg": 5,

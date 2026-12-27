@@ -3,8 +3,8 @@
   "id": "ranger-10-detonating-arrow-plaguefinger-600-extra-fire-poi",
   "legacyId": 10,
   "kind": "build",
-  "title": "Detonating Arrow + Plaguefinger (+600% Extra Fire в Poison!)",
-  "short": "5 стадий × 120% Extra Fire целиком уходят в гигантский Poison",
+  "title": "Detonating Arrow + Plaguefinger (+600% Extra Fire into Poison!)",
+  "short": "5 stages × 120% Extra Fire all go into one giant Poison",
   "classes": [
     "Ranger"
   ],
@@ -15,7 +15,7 @@
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Все уники есть в базе; проверить расчёт Poison Magnitude с 5 стадиями.",
+  "statusNote": "All uniques exist in the database; verify the Poison Magnitude calculation at 5 stages.",
   "tags": [
     "Poison",
     "Mega-Hit",
@@ -41,28 +41,28 @@
   "flow": [
     [
       "Detonating Arrow (Q: +1 stage)",
-      "5 стадий × 120% = +600% Extra Fire"
+      "5 stages × 120% = +600% Extra Fire"
     ],
     [
       "Plaguefinger",
-      "Весь урон хита → Poison Magnitude"
+      "All hit damage → Poison Magnitude"
     ],
     [
       "Pathfinder",
-      "Overwhelming Toxicity (2× лимит)"
+      "Overwhelming Toxicity (2× limit)"
     ],
     [
-      "Альт.: Doomfletch + Lethal Draw",
-      "+300% Extra Ele от flat Phys флакона"
+      "Alt: Doomfletch + Lethal Draw",
+      "+300% Extra Ele from the flask's flat Phys"
     ]
   ],
   "mechanics": [
-    "[[Detonating Arrow]] даёт +120% Extra Fire за стадию (макс 4, с Quality +1 Max Stages → **5 стадий = +600% Extra Fire**!). В 1.0.0 манакост снижен на 20%.",
-    "[[Plaguefinger]] разрешает **всему урону от хитов** входить в Poison Magnitude — один выстрел с ~7× множителем вешает ядерный Poison.",
-    "Альтернативная сборка: [[Doomfletch]] (+100% Phys as Extra КАЖДОГО элемента = +300% Extra Ele) + [[The Lethal Draw]] (flat Phys с Life Flask) + [[Plaguefinger]]."
+    "[[Detonating Arrow]] gives +120% Extra Fire per stage (max 4, with Quality +1 Max Stages → **5 stages = +600% Extra Fire**!). Its mana cost was reduced by 20% in 1.0.0.",
+    "[[Plaguefinger]] lets **all damage from hits** contribute to Poison Magnitude: one shot with a ~7× multiplier applies a nuclear Poison.",
+    "Alternative setup: [[Doomfletch]] (+100% Phys as Extra of EACH element = +300% Extra Ele) + [[The Lethal Draw]] (flat Phys from the Life Flask) + [[Plaguefinger]]."
   ],
   "caveats": [
-    "[[Plaguefinger]] полностью **отключает Elemental Ailments** (нельзя поджигать, морозить или шокать)."
+    "[[Plaguefinger]] fully **disables Elemental Ailments** (no Ignite, Freeze or Shock)."
   ],
   "profile": {
     "dmg": 5,

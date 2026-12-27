@@ -4,7 +4,7 @@
   "legacyId": 12,
   "kind": "build",
   "title": "The Sands of Time (1.0.0 Sceptre!) — 4 Sand Mimics + Transience",
-  "short": "Новый 1.0.0 Sceptre: каждый спелл спавнит Mimic (до 4 = +200% лишних кастов!)",
+  "short": "New 1.0.0 Sceptre: every spell spawns a Mimic (up to 4 = +200% extra casts!)",
   "classes": [
     "Sorceress"
   ],
@@ -16,7 +16,7 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "The Sands of Time (Sceptre) новый 1.0.0 предмет — проверить взаимодействие с unreserved Spirit и Focus.",
+  "statusNote": "The Sands of Time (Sceptre) is a new 1.0.0 item: verify its interaction with unreserved Spirit and a Focus.",
   "tags": [
     "1.0.0 New",
     "Mimics",
@@ -50,25 +50,25 @@
       "70% reduced Spirit, +10% Spell / 10 Unres."
     ],
     [
-      "Каст любого спелла",
-      "Триггер Suspend in Time → Sand Mimic"
+      "Cast any spell",
+      "Triggers Suspend in Time → Sand Mimic"
     ],
     [
-      "Лимит 4 Sand Mimics",
-      "На лимите ВСЕ 4 докастовывают (50% less ×4)!"
+      "Limit of 4 Sand Mimics",
+      "At the limit ALL 4 finish casting (50% less ×4)!"
     ],
     [
-      "Аура Transience",
+      "Transience aura",
       "+Skill Speed & Cooldown Recovery Rate"
     ]
   ],
   "mechanics": [
-    "[[The Sands of Time]] (новый 1.0.0 Chronal Sceptre, Lv58): триггерит [[Suspend in Time]] при касте — создаёт **Sand Mimic** (до 4 шт., 5s). Когда достигнут лимит 4, все они **заканчивают каст своих копий спелла** (по 50% less = **+200% суммарного каст-объёма**!).",
-    "Попутно даёт `+4–6% Cast Speed` за разные non-instant спеллы, `+3–4% Mana Regen` за 10 Reserved Spirit, **+10% Spell Damage за 10 Unreserved Spirit** и ауру [[Transience]] (Skill Speed + CDR).",
-    "На [[Chronomancer]] с [[Now and Again]] (20% Repeat/Echo!) и [[Time Snap]] это превращается в калейдоскоп копий!"
+    "[[The Sands of Time]] (new 1.0.0 Chronal Sceptre, Lv58): triggers [[Suspend in Time]] on cast, creating a **Sand Mimic** (up to 4, 5s). When the limit of 4 is reached, they all **finish casting their copies of the spell** (50% less each = **+200% total cast volume**!).",
+    "It also gives `+4–6% Cast Speed` for different non-instant spells, `+3–4% Mana Regen` per 10 Reserved Spirit, **+10% Spell Damage per 10 Unreserved Spirit** and the [[Transience]] aura (Skill Speed + CDR).",
+    "On [[Chronomancer]] with [[Now and Again]] (20% Repeat/Echo!) and [[Time Snap]] this becomes a kaleidoscope of copies!"
   ],
   "caveats": [
-    "Штраф `70% reduced Spirit` — балансировать между Unreserved Spirit (под +10% Spell Dmg) и дешёвыми аурами ([[Threaded Light]] Focus!)."
+    "The `70% reduced Spirit` penalty: balance between Unreserved Spirit (for +10% Spell Dmg) and cheap auras ([[Threaded Light]] Focus!)."
   ],
   "profile": {
     "dmg": 5,
