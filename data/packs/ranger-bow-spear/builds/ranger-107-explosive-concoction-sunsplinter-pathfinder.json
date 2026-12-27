@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-107-explosive-concoction-sunsplinter-pathfinder",
+  "legacyId": 107,
+  "kind": "build",
+  "title": "Explosive Concoction + Sunsplinter (Pathfinder, 9%)",
+  "short": "No weapon needed: Fire levels on a buckler and amulet, Mana Flask charges as ammunition",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live ladder: Explosive Concoction 360/3,916 Pathfinder (9.2%); 88% wear Fireflower and 80% Sunsplinter (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Pathfinder Meta #4",
+    "Fire",
+    "No Weapon",
+    "1.0.0 Buff"
+  ],
+  "primaryIcons": [
+    "Explosive Concoction",
+    "Sunsplinter",
+    "Fireflower"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Pathfinder",
+    "Explosive Concoction",
+    "Sunsplinter",
+    "Fireflower",
+    "Alchemist's Boon",
+    "War Banner",
+    "Berserk",
+    "Parry",
+    "Sustainable Practices",
+    "Honed Blade",
+    "Elemental Armament II",
+    "Multishot II",
+    "Fire Attunement",
+    "Fire Mastery",
+    "Vorana's Siege",
+    "Ngamahu's Chosen",
+    "Mageblood",
+    "Celestial Concoction"
+  ],
+  "flow": [
+    [
+      "Brew Concoction",
+      "Unlocks [[Explosive Concoction]], damage does not use a weapon"
+    ],
+    [
+      "Fireflower + Sunsplinter + Fire Mastery",
+      "Stack levels of Fire skills"
+    ],
+    [
+      "Ignite",
+      "Extra mini flasks fly at nearby Ignited enemies"
+    ],
+    [
+      "Alchemist's Boon",
+      "Passive flask charges to keep throwing"
+    ]
+  ],
+  "mechanics": [
+    "[[Explosive Concoction]] was buffed in 1.0.0: 461–691 Fire at gem level 20 (was 384–576), 408% added damage effectiveness (was 185%), 2m radius.",
+    "Links: [[Elemental Armament II]] 98%, [[Multishot II]] 87%, [[Fire Attunement]] 69%, [[Fire Mastery]] 68%, [[Vorana's Siege]] 36%.",
+    "Fire levels: [[Fireflower]] +1–4, [[Sunsplinter]] +1, [[Fire Mastery]] +1. [[Sunsplinter]] also raises all maximum Elemental Resistances.",
+    "[[Ngamahu's Chosen]] (82%) grants maximum Rage when a Fire hit is taken. [[Fireflower]] deals 100 Fire damage to you on Ignite, which probably is the trigger; [[Berserk]] (53%) then holds the Rage.",
+    "<b>reZe___</b> (L98): 98.6k EHP, 1,842 Life, 0 ES, 75% Chaos Res. <b>slavikback</b> (L98): 44.5k EHP, 1,783 Life, 64% Chaos Res."
+  ],
+  "caveats": [
+    "Every throw spends Mana Flask charges: without [[Alchemist's Boon]] or another charge source you run dry on bosses.",
+    "The [[Fireflower]] → [[Ngamahu's Chosen]] trigger is inferred from item text and usage; confirm in game that this damage counts as a Hit.",
+    "Both reference characters wear [[Mageblood]]; their EHP does not represent the entry version.",
+    "This is the common version. For the Mana Flask tank idea with [[Celestial Concoction]], see card #28."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: reZe___ (Pathfinder L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zukito_09-4458/reZe___",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: slavikback (Pathfinder L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/barigaaga-6803/slavikback",
+      "kind": "ninja"
+    }
+  ]
+}

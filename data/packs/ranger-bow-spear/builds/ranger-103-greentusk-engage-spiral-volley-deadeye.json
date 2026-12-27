@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-103-greentusk-engage-spiral-volley-deadeye",
+  "legacyId": 103,
+  "kind": "build",
+  "title": "Greentusk Engage → Spiral Volley (Deadeye, 13%)",
+  "short": "Two Greentusk swords generate Frenzy with Engage, then a bow swap spends it on Spiral Volley",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live ladder: Engage 1,670/13,008 Deadeye (12.8%); of those 99% wear Greentusk, 75% run Spiral Volley and 23% Eviscerate (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Meta #3",
+    "Frenzy",
+    "Weapon Swap",
+    "1.0.0 New Unique"
+  ],
+  "primaryIcons": [
+    "Greentusk",
+    "Engage",
+    "Spiral Volley"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Deadeye",
+    "Greentusk",
+    "Engage",
+    "Spiral Volley",
+    "Doomfletch",
+    "The Lethal Draw",
+    "Opportunity",
+    "Rage III",
+    "Wind Dancer",
+    "Ghost Dance",
+    "Herald of Ice",
+    "Heightened Charges",
+    "Thrilling Chase",
+    "Charge Profusion II",
+    "Rapid Attacks II",
+    "Ancestral Call II",
+    "Charge Regulation",
+    "Eviscerate",
+    "Agnar"
+  ],
+  "flow": [
+    [
+      "Greentusk ×2",
+      "Off-hand: [[Engage]] applies Parried. Main hand: every hit counts as consuming it"
+    ],
+    [
+      "Engage",
+      "Explosion + a Frenzy Charge from the Parried target"
+    ],
+    [
+      "Avidity",
+      "50% chance of an additional Frenzy Charge"
+    ],
+    [
+      "Swap → Spiral Volley",
+      "[[Doomfletch]] + [[The Lethal Draw]] spend the charges"
+    ]
+  ],
+  "mechanics": [
+    "[[Greentusk]] removes the need to actually parry: in the off-hand [[Engage]] applies Parried on Hit, in the main hand hits count as consuming the debuff without removing it.",
+    "[[Spiral Volley]] in 1.0.0: <b>60% more Damage per Frenzy Charge</b> (was 30%) and 2 extra Chains per charge. [[Heightened Charges]] and [[Thrilling Chase]] (97%) can double what each charge gives.",
+    "Bow side: [[Doomfletch]] (68%) gains 100% of Physical as Extra damage of each Element, and [[The Lethal Draw]] (68%) adds flat Physical from the Life Flask. [[Opportunity]] (61%) has a much larger recovery amount, which should raise that flat Physical.",
+    "[[Engage]] links: [[Charge Profusion II]] 94%, [[Rapid Attacks II]] 92%, [[Rage III]] 85%, [[Ancestral Call II]] 77%. Spirit: [[Charge Regulation]] 72%.",
+    "<b>Tukune_CoW</b> (L98, Spiral Volley): 45.2k EHP, 2,212 ES. Melee variant: <b>Conq_ItThatZoomZooms</b> (L98) spends the charges on [[Eviscerate]] with two [[Agnar]], 89.2k EHP."
+  ],
+  "caveats": [
+    "You must stand in melee range to build charges, so this is not a purely ranged build.",
+    "[[Spiral Volley]] can hit each target only once per use: single-target damage depends on charge generation between volleys.",
+    "[[The Lethal Draw]] consumes 10% of maximum Life Flask charges per bow attack. The exact interaction with [[Opportunity]] is read from item text and needs an in-game check.",
+    "Tukune_CoW has only 17% Chaos Res."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Tukune_CoW (Deadeye L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tukune-3550/Tukune_CoW",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Conq_ItThatZoomZooms (Deadeye L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Ynead-1429/Conq_ItThatZoomZooms",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: slashanzoo_ (Deadeye L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/sometimes-6203/slashanzoo_",
+      "kind": "ninja"
+    }
+  ]
+}

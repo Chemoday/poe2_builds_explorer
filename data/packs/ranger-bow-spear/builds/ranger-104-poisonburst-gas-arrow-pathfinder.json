@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-104-poisonburst-gas-arrow-pathfinder",
+  "legacyId": 104,
+  "kind": "build",
+  "title": "Poisonburst Arrow + Gas Arrow (Pathfinder, 36%)",
+  "short": "The main Pathfinder build: stacked Poison with a doubled limit and Herald of Plague chain spread",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Pathfinder Meta #1",
+    "Poison",
+    "Bow",
+    "1.0.0 Buff"
+  ],
+  "primaryIcons": [
+    "Poisonburst Arrow",
+    "Gas Arrow",
+    "Herald of Plague"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Pathfinder",
+    "Poisonburst Arrow",
+    "Gas Arrow",
+    "Herald of Plague",
+    "Vine Arrow",
+    "Wind Dancer",
+    "Ghost Dance",
+    "Withering Presence",
+    "Fork",
+    "Brutality II",
+    "Sustainable Practices",
+    "Necrotic Poison",
+    "Deadly Poison II",
+    "Bursting Plague",
+    "Tacati's Ire",
+    "Overwhelming Toxicity",
+    "Relentless Pursuit",
+    "Running Assault",
+    "Lasting Trauma",
+    "Arakaali's Lust"
+  ],
+  "flow": [
+    [
+      "Poisonburst Arrow",
+      "Fast area Poison application"
+    ],
+    [
+      "Overwhelming Toxicity",
+      "Doubles the Poison limit, 50% less duration"
+    ],
+    [
+      "Gas Arrow + Toxic Growth",
+      "Cloud applies [[Necrotic Poison]]; Poisoned pustules detonate harder"
+    ],
+    [
+      "Herald of Plague",
+      "Kills spread Poison to nearby enemies"
+    ]
+  ],
+  "mechanics": [
+    "[[Poisonburst Arrow]] links: [[Deadly Poison II]] 96%, [[Fork]] 59%, [[Bursting Plague]] 56%, [[Brutality II]] 44%, [[Tacati's Ire]] 37% (Poison ticks faster with Rage).",
+    "[[Gas Arrow]] was heavily buffed in 1.0.0: the cloud deals 273–779% (was 115–218%), the explosion 307–876% (was 147–281%), and it applies [[Necrotic Poison]]. [[Poisonburst Arrow]] Poison lasts 4s (was 3s).",
+    "Ascendancy: [[Overwhelming Toxicity]] 98%, [[Relentless Pursuit]] 96%, [[Running Assault]] 82%, [[Sustainable Practices]] 55%. Most common Anoint: [[Lasting Trauma]] 43%.",
+    "[[Arakaali's Lust]] is on 86% of characters: more damage per Poison on the target.",
+    "<b>uwalover</b> (L93): 40.7k EHP, 1,964 Life, 1,331 ES. <b>ZiggyStarduster</b> (L92): 16.1k EHP, 1,968 Life, 210 Spirit."
+  ],
+  "caveats": [
+    "[[Overwhelming Toxicity]] halves Poison duration: you must keep hitting bosses to hold the stacks.",
+    "[[Herald of Plague]] needs kills, so it does nothing against a lone boss.",
+    "Direct hits are not the damage source here: in-game tooltips and single-skill DPS will understate the build."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: uwalover (Pathfinder L93)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/aho1192-1007/uwalover",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: FirztFirst (Pathfinder L93)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/YaThumNu-3659/FirztFirst",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: ZiggyStarduster (Pathfinder L92)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ZiggyStardust-8860/ZiggyStarduster",
+      "kind": "ninja"
+    }
+  ]
+}

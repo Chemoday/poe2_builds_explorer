@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "ranger-bow-spear",
-  "title": "Ranger Bow & Ranged Spear Atlas",
-  "description": "34 bow & strictly ranged spear concepts + traps from PoE2 1.0.0 discovery (rounds 1–4).",
+  "title": "Ranger Atlas: Bow, Ranged Spear & Meta",
+  "description": "42 Ranger cards: bow & strictly ranged spear concepts, traps (PoE2 1.0.0 discovery, rounds 1–4), and 8 live poe.ninja meta archetypes (2026-12-27).",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-27"

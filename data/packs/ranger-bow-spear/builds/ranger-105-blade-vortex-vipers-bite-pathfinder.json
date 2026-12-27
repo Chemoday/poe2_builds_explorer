@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-105-blade-vortex-vipers-bite-pathfinder",
+  "legacyId": 105,
+  "kind": "build",
+  "title": "Blade Vortex + Viper's Bite Dagger Poison (Pathfinder, 13%)",
+  "short": "Cross-class Shadow skills on two daggers: Impale feeds Blade Vortex, Viper's Bite turns Poison Necrotic",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live ladder: Blade Vortex 492/3,916 Pathfinder (12.6%); 94% use two daggers (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Pathfinder Meta #2",
+    "Poison",
+    "Dual Dagger",
+    "1.0.0 New Skill"
+  ],
+  "primaryIcons": [
+    "Blade Vortex",
+    "Viper's Bite",
+    "Defiance of Destiny"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Pathfinder",
+    "Blade Vortex",
+    "Viper's Bite",
+    "Defiance of Destiny",
+    "Shroud",
+    "Whispers of the Damned",
+    "Herald of Plague",
+    "Ryslatha's Coil",
+    "Instilled Venom",
+    "Enduring Elixirs",
+    "Impale",
+    "Necrotic Poison",
+    "Durability II",
+    "Deadly Poison II",
+    "Excision",
+    "Tacati's Ire",
+    "Brutality II",
+    "Blasphemy",
+    "Verisium Manifestations",
+    "Remnants of Kalguur",
+    "Repulsion",
+    "Overwhelming Toxicity",
+    "Relentless Pursuit",
+    "Running Assault"
+  ],
+  "flow": [
+    [
+      "Blasphemy + Repulsion",
+      "Aura applies the curse and the supported [[Impale]]"
+    ],
+    [
+      "Blade Vortex",
+      "Extracts Impales to create orbiting blades that Poison"
+    ],
+    [
+      "Viper's Bite",
+      "Turns regular Poison into [[Necrotic Poison]] and refreshes it; lures a serpent"
+    ],
+    [
+      "Shroud",
+      "Dash, Stealth and Blind"
+    ]
+  ],
+  "mechanics": [
+    "[[Blade Vortex]] links are almost fixed: [[Durability II]] 98%, [[Deadly Poison II]] 98%, [[Excision]] 96% (removes an additional Impale), [[Tacati's Ire]] 95%, [[Brutality II]] 84%.",
+    "Patch 1.0.1 buffed [[Blade Vortex]]: movement penalty while channelling is 35% (was 70%), and blades last an additional hit.",
+    "Spirit: [[Blasphemy]] 97%, [[Verisium Manifestations]] 93%, [[Remnants of Kalguur]] 93%. Kills and Immobilised enemies refill Runic Ward, which both [[Repulsion]] and [[Verisium Manifestations]] spend.",
+    "Ascendancy: [[Overwhelming Toxicity]] 100%, [[Relentless Pursuit]] 98%, [[Running Assault]] 92%, [[Enduring Elixirs]] 85%. Anoint: [[Instilled Venom]] 77%.",
+    "Defence is Life with [[Defiance of Destiny]] (90%), not Evasion or ES. <b>scudfinder</b> (L97): 2,424 Life, 70% Chaos Res, only 9.8k EHP."
+  ],
+  "caveats": [
+    "Low EHP is typical: most top characters on the ladder page show about 9–11k EHP. This is a melee-range glass build.",
+    "[[Tacati's Ire]] scales with Rage, so without a Rage source the link loses value.",
+    "This is not a bow build: it needs dagger skills from the Shadow gem pool."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: scudfinder (Pathfinder L97)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/irvs-7729/scudfinder",
+      "kind": "ninja"
+    }
+  ]
+}

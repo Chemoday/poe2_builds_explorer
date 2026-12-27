@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-108-incendiary-shot-oil-grenade-pathfinder",
+  "legacyId": 108,
+  "kind": "build",
+  "title": "Incendiary Shot + Oil Grenade Ignite (Pathfinder, 9%)",
+  "short": "Crossbow Ignite: cover the ground in Oil, light it up and let Tornado absorb the fire",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live ladder: 356/3,916 Pathfinder use a crossbow (9.1%); 94% of them run Oil Grenade, 91% Incendiary Shot (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Pathfinder Meta #5",
+    "Ignite",
+    "Crossbow",
+    "1.0.0 Buff"
+  ],
+  "primaryIcons": [
+    "Incendiary Shot",
+    "Oil Grenade",
+    "Tornado"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Pathfinder",
+    "Incendiary Shot",
+    "Oil Grenade",
+    "Tornado",
+    "Rapid Shot",
+    "Wind Dancer",
+    "Berserk",
+    "Scrap Collector",
+    "Withering Presence",
+    "Flamekeeper",
+    "Swift Affliction II",
+    "Searing Flame III",
+    "Ignite III",
+    "Short Fuse II",
+    "Nova Projectiles",
+    "Relentless Pursuit",
+    "Sustainable Practices",
+    "Enduring Elixirs",
+    "Running Assault",
+    "Pragmatism"
+  ],
+  "flow": [
+    [
+      "Oil Grenade",
+      "Covers the ground and enemies in Oil"
+    ],
+    [
+      "Incendiary Shot",
+      "Main Ignite; also lights the Oil"
+    ],
+    [
+      "Tornado",
+      "Absorbs the burning ground and applies its debuff"
+    ],
+    [
+      "Rapid Shot",
+      "Builds Heat for crossbow skills"
+    ]
+  ],
+  "mechanics": [
+    "Shared supports on the ladder: [[Swift Affliction II]] 91%, [[Searing Flame III]] 90%, [[Ignite III]] 87%, [[Short Fuse II]] 88% and [[Nova Projectiles]] 86% (the last two on [[Oil Grenade]]).",
+    "1.0.0 changed [[Incendiary Shot]]: its Ignites deal damage 200% <i>more</i> rapidly (was 200% faster), each fragment gives 30% <i>more</i> Ignite duration, and it consumes 5 Heat (was 15). [[Tornado]] deals 50% more Physical damage and gained elemental tags.",
+    "Ascendancy: [[Relentless Pursuit]] 81%, [[Sustainable Practices]] 73%, [[Enduring Elixirs]] 69%, [[Running Assault]] 65%.",
+    "<b>guanyii</b> (L98): 74.7k EHP, 2,319 Life, 42% Chaos Res. <b>HuaYannn_nlA</b> (L99): 63.3k EHP, 2,277 Life, 75% Chaos Res. Both are Life-based and wear [[Pragmatism]]."
+  ],
+  "caveats": [
+    "The damage is Ignite, so extra hit damage that does not feed the Ignite is wasted.",
+    "[[Tornado]] must overlap the burning ground to absorb it; on mobile bosses this setup needs repeating.",
+    "Not a bow build: crossbow skills and bases only."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: guanyii (Pathfinder L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/1400408410-6342/guanyii",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: HuaYannn_nlA (Pathfinder L99)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lockie6128-5236/HuaYannn_nlA",
+      "kind": "ninja"
+    }
+  ]
+}

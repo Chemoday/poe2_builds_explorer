@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-106-ice-shot-path-of-the-sorceress-pathfinder",
+  "legacyId": 106,
+  "kind": "build",
+  "title": "Ice Shot via Path of the Sorceress (Pathfinder, 12%)",
+  "short": "The Ice Shot meta without Deadeye: Sorceress start, +4 points and faster movement while shooting",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live ladder: Ice Shot 477/3,916 Pathfinder (12.2%); 87% take Path of the Sorceress (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Pathfinder Meta #3",
+    "Cold",
+    "Bow",
+    "Attribute Nodes"
+  ],
+  "primaryIcons": [
+    "Ice Shot",
+    "The Flame of Hope",
+    "Path of the Sorceress"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Pathfinder",
+    "Ice Shot",
+    "The Flame of Hope",
+    "Path of the Sorceress",
+    "Snipe",
+    "Barrage",
+    "Freezing Mark",
+    "Execute III",
+    "Rigwald's Ferocity",
+    "Arcane Archery",
+    "Blazing Vortex",
+    "Relentless Pursuit",
+    "Path Seeker",
+    "Running Assault",
+    "Traveller's Wisdom",
+    "Elemental Armament II",
+    "Ice Bite II",
+    "Fork",
+    "Rapid Attacks II",
+    "Endless Munitions",
+    "Gathering Winds",
+    "Projectile Proximity Specialisation",
+    "Morior Invictus",
+    "Mageblood",
+    "Avatar of Fire"
+  ],
+  "flow": [
+    [
+      "Path Seeker → Path of the Sorceress",
+      "Opens the Sorceress start and gives 4 passive points"
+    ],
+    [
+      "Traveller's Wisdom",
+      "Attribute nodes give Damage, defences or Cost Efficiency instead"
+    ],
+    [
+      "The Flame of Hope",
+      "[[Blazing Vortex]] copies arrows (92%)"
+    ],
+    [
+      "Ice Shot + Herald of Ice",
+      "Freeze and Shatter clear while moving"
+    ]
+  ],
+  "mechanics": [
+    "Ascendancy: [[Relentless Pursuit]] 99%, [[Path Seeker]] 96%, [[Running Assault]] 95%, [[Path of the Sorceress]] 87%, [[Traveller's Wisdom]] 72%.",
+    "[[Ice Shot]] links: [[Elemental Armament II]] 97%, [[Ice Bite II]] 86%, [[Execute III]] 56%, [[Fork]] 49%, [[Rapid Attacks II]] 41%.",
+    "Compared with Deadeye you lose [[Endless Munitions]], [[Gathering Winds]] and [[Projectile Proximity Specialisation]]; in return you get slow immunity, a smaller movement penalty and access to ES nodes.",
+    "<b>JieozuCW</b> (L99): 87.3k EHP, 3,978 ES, 220 Spirit, 67% Chaos Res, with [[Morior Invictus]], [[Mageblood]] and [[Arcane Archery]]."
+  ],
+  "caveats": [
+    "Only one character was opened for this card, and it is an expensive one: treat its numbers as an upper example.",
+    "[[Arcane Archery]] is used by just 14% of the group; Bow + Quiver remains the default (68%).",
+    "[[The Flame of Hope]] grants [[Avatar of Fire]]: do not shoot Cold skills with it."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: JieozuCW (Pathfinder L99)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jiezou-1622/JieozuCW",
+      "kind": "ninja"
+    }
+  ]
+}

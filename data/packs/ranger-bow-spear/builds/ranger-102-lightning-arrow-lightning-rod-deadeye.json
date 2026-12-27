@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-102-lightning-arrow-lightning-rod-deadeye",
+  "legacyId": 102,
+  "kind": "build",
+  "title": "Lightning Arrow + Lightning Rod (Deadeye, 12%)",
+  "short": "Second bow archetype: Rods in the ground turn Chaining beams into repeated Lightning bursts",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Live ladder: Lightning Arrow 1,609/13,008 Deadeye (12.4%); 98% of them also run Lightning Rod (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "tags": [
+    "Meta #2",
+    "Lightning",
+    "Bow"
+  ],
+  "primaryIcons": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Herald of Thunder"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Deadeye",
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Herald of Thunder",
+    "Blazing Vortex",
+    "The Flame of Hope",
+    "Heavy Projectiles II",
+    "Deliberation",
+    "Wind Dancer",
+    "Ghost Dance",
+    "Elemental Armament II",
+    "Rapid Attacks II",
+    "Innervate",
+    "Dominus' Grasp",
+    "Mirage Deadeye",
+    "Projected Mirage",
+    "Projectile Proximity Specialisation",
+    "Endless Munitions",
+    "Gathering Winds",
+    "Arcane Archery",
+    "Runeseeker's Call",
+    "Avatar of Fire"
+  ],
+  "flow": [
+    [
+      "Lightning Rod",
+      "Arrows stay in the ground and wait for Chaining Lightning"
+    ],
+    [
+      "Lightning Arrow",
+      "Beams Chain to the Rods; this skill also shortens their burst delay"
+    ],
+    [
+      "Voltaic Mark",
+      "Easier Electrocute, then an Extra Lightning buff"
+    ],
+    [
+      "Mirage Deadeye",
+      "Mirages fire more [[Lightning Arrow]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Lightning Arrow]] links on the ladder: [[Elemental Armament II]] 99%, [[Rapid Attacks II]] 87%, [[Innervate]] 81%, [[Heavy Projectiles II]] 56%, [[Dominus' Grasp]] 49% (more Chains).",
+    "Spirit: [[Herald of Thunder]] 99%, [[Mirage Deadeye]] 92%, [[Wind Dancer]] 89%, [[Projected Mirage]] 80%. Ascendancy matches the Ice Shot meta: [[Projectile Proximity Specialisation]], [[Endless Munitions]], [[Gathering Winds]], [[Mirage Deadeye]].",
+    "62% also use [[Blazing Vortex]] from [[The Flame of Hope]]; <b>iWillAmazeU</b> plays without it, so it is an upgrade, not a requirement.",
+    "<b>SugarLyfe</b> (L98): 26.3k EHP, 4,157 ES. <b>iWillAmazeU</b> (L98): 21.6k EHP, 2,213 ES. Both take [[Arcane Archery]] and hold [[Runeseeker's Call]] instead of a Quiver, but only 3% of the group does this.",
+    "1.0.0 raised [[Lightning Arrow]] attack speed to 100% of base (was 90%)."
+  ],
+  "caveats": [
+    "The default is Bow + rare Quiver (95%). Do not copy the [[Runeseeker's Call]] setup of the reference characters on a budget.",
+    "Chaos Res is unfinished on both reference characters (42% and 57%), and Chaos deals double damage to ES.",
+    "[[The Flame of Hope]] in weapon set 2 brings [[Avatar of Fire]]: fire Lightning skills from the main bow."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "claude",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: SugarLyfe (Deadeye L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SugarLeap-2652/SugarLyfe",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: iWillAmazeU (Deadeye L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Herorewind-0887/iWillAmazeU",
+      "kind": "ninja"
+    }
+  ]
+}
