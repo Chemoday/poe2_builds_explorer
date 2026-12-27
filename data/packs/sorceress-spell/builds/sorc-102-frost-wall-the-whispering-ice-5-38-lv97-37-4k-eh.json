@@ -99,11 +99,11 @@
     "Damage supports on [[Heart of Ice]] were only fixed in <b>1.0.1</b>; [[The Whispering Ice]] has -10–20% Cast Speed."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 5,
-    "clear": 4,
-    "boss": 5,
-    "budget": 4,
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 4,
+    "budget": 3,
     "novelty": 1
   },
   "provenance": {

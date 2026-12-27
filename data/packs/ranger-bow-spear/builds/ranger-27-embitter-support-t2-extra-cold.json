@@ -65,11 +65,11 @@
     "Verify the calculation order of [[Embitter]] and [[Heatshiver]] in game (does it convert Heatshiver's own Fire bonus)."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 3,
-    "boss": 4,
-    "budget": 5,
+    "boss": 3,
+    "budget": 4,
     "novelty": 3
   },
   "provenance": {

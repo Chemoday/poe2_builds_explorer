@@ -17,8 +17,9 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 Life-cost engine; note DB drift on Blood Price (poe2.sqlite says 15–20%, 1.0.0 patch notes say 25–33%). Verify Blood Magic + Atalui's double-dip.",
+  "statusNote": "OVER BUDGET: the core includes Atalui's Bloodletting (about 40 div), cached prices, 2026-12-28; not compared with a cheaper setup. Sample too small (n=0 Warbringer, n=1 Warrior sc_trade; live poe.ninja not checked). Off-meta 1.0.0 Life-cost engine; note DB drift on Blood Price (poe2.sqlite says 15–20%, 1.0.0 patch notes say 25–33%). Verify Blood Magic + Atalui's double-dip.",
   "tags": [
+    "Over budget",
     "Off-Meta",
     "1.0.0 Rework",
     "Life Cost",

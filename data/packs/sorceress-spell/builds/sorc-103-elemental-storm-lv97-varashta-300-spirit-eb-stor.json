@@ -95,10 +95,10 @@
     "<code>PLAN_START.md</code> notes that a budget [[Stormweaver]] setup for [[Elemental Storm]] is bottlenecked by ~290 Spirit."
   ],
   "profile": {
-    "dmg": 5,
+    "dmg": 4,
     "surv": 4,
-    "clear": 5,
-    "boss": 5,
+    "clear": 4,
+    "boss": 4,
     "budget": 3,
     "novelty": 1
   },

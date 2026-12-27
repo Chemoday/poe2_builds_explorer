@@ -103,10 +103,10 @@
     "In <code>RESULT.md</code>, <code>ArcNova</code> (85.5/100) is called \"very piano\" by its own author, and <code>Spark + Comet</code> (83/100) only comes alive with [[Headhunter]] and Lineage gems."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
-    "clear": 5,
-    "boss": 4,
+    "clear": 4,
+    "boss": 3,
     "budget": 3,
     "novelty": 1
   },

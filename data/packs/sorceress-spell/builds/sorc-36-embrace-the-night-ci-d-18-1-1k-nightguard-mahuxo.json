@@ -76,10 +76,10 @@
   ],
   "profile": {
     "dmg": 1,
-    "surv": 5,
+    "surv": 4,
     "clear": 2,
-    "boss": 3,
-    "budget": 5,
+    "boss": 2,
+    "budget": 4,
     "novelty": 3
   },
   "provenance": {

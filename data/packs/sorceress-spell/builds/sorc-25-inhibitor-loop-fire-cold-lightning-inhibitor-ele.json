@@ -78,7 +78,7 @@
     "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": 4,
+    "budget": null,
     "novelty": 4
   },
   "provenance": {

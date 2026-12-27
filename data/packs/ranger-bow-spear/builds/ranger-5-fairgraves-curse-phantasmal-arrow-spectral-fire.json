@@ -71,9 +71,9 @@
   "profile": {
     "dmg": 3,
     "surv": 3,
-    "clear": 3,
+    "clear": 2,
     "boss": 3,
-    "budget": 5,
+    "budget": 4,
     "novelty": 3
   },
   "provenance": {

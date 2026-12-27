@@ -83,10 +83,10 @@
     "With [[Esh's Prowess]], average damage without Lucky/Crit skew swings heavily (min = almost 0, max = one-shot)."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 3,
-    "clear": 5,
-    "boss": 5,
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 4,
     "budget": 1,
     "novelty": 3
   },

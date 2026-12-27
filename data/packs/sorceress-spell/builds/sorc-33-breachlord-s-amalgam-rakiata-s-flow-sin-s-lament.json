@@ -17,8 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Proof: IzbitMigrantom (Chronomancer L91) with Breachlord's Amalgam on Freezing Shards + LABPEELO (Shaman L97) with Rakiata's Flow on Arc!",
+  "statusNote": "OVER BUDGET: the core includes Rakiata's Flow (about 28 div), cached prices, 2026-12-28; not compared with a cheaper setup. Proof: IzbitMigrantom (Chronomancer L91) with Breachlord's Amalgam on Freezing Shards + LABPEELO (Shaman L97) with Rakiata's Flow on Arc!",
   "tags": [
+    "Over budget",
     "Returning Proj",
     "Pro Proof",
     "1.0.0 Tech",
@@ -88,7 +89,7 @@
     "dmg": 4,
     "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 1,
     "novelty": 3
   },
