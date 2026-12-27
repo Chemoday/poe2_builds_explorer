@@ -69,15 +69,18 @@ export function useAtlasStore() {
   const allPacks = computed(() => [...builtInPacks.value, ...importedPacks.value])
   const allBuilds = computed<BuildCard[]>(() => allPacks.value.flatMap((p) => p.builds))
 
+  const availableClasses = computed<ClassMeta[]>(() => {
+    const present = new Set(allBuilds.value.flatMap((b) => b.classes))
+    return classes.value.filter((c) => present.has(c.name))
+  })
+
   const availableAscendancies = computed(() => {
     if (filters.className === 'all') {
-      return [...new Set(classes.value.flatMap((c) => c.ascendancies))].sort()
+      return [...new Set(allBuilds.value.flatMap((b) => b.ascendancies))].sort()
     }
     const found = classes.value.find((c) => c.name === filters.className)
     return found ? found.ascendancies : []
   })
-
-  const availableRounds = computed(() => [...new Set(allBuilds.value.map((b) => b.round))])
 
   const availableCategories = computed<BuildCategory[]>(() => {
     const order: BuildCategory[] = [
@@ -92,7 +95,11 @@ export function useAtlasStore() {
       'tech',
       'trap',
     ]
-    const present = new Set(allBuilds.value.map((b) => b.category))
+    const scope =
+      filters.className === 'all'
+        ? allBuilds.value
+        : allBuilds.value.filter((b) => b.classes.includes(filters.className))
+    const present = new Set(scope.map((b) => b.category))
     return order.filter((c) => present.has(c))
   })
 
@@ -168,7 +175,19 @@ export function useAtlasStore() {
       if (filters.ascendancy !== 'all' && !meta?.ascendancies.includes(filters.ascendancy)) {
         filters.ascendancy = 'all'
       }
+      const allowedCats = new Set(allBuilds.value.filter((b) => b.classes.includes(cls)).map((b) => b.category))
+      if (filters.category !== 'all' && filters.category !== 'fav' && !allowedCats.has(filters.category)) {
+        filters.category = 'all'
+      }
     }
+  }
+
+  function applyStatFilter(target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav') {
+    resetFilters()
+    if (target === 'full') filters.detail = 'full'
+    else if (target === 'incomplete') filters.detail = 'incomplete'
+    else if (target === 'trap') filters.category = 'trap'
+    else if (target === 'fav') filters.category = 'fav'
   }
 
   function toggleFav(id: string) {
@@ -283,14 +302,15 @@ export function useAtlasStore() {
     allBuilds,
     favIds,
     filters,
+    availableClasses,
     availableAscendancies,
-    availableRounds,
     availableCategories,
     filteredBuilds,
     selectedBuild,
     stats,
     setLocale,
     setClassFilter,
+    applyStatFilter,
     toggleFav,
     resetFilters,
     addImportedPack,

@@ -89,8 +89,11 @@ a {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   gap: 16px;
+}
+.hero-left {
+  flex: 1 1 420px;
 }
 .kicker {
   font-size: 11px;
@@ -116,11 +119,13 @@ a {
   flex-direction: column;
   align-items: flex-end;
   gap: 10px;
+  margin-left: auto;
 }
 .hero-btns {
   display: flex;
   gap: 8px;
   align-items: center;
+  justify-content: flex-end;
 }
 .stats-row {
   display: flex;
@@ -137,6 +142,17 @@ a {
   flex-direction: column;
   align-items: center;
   min-width: 64px;
+  color: var(--txt);
+  font: inherit;
+}
+.stat-btn {
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, transform 0.12s ease;
+}
+.stat-btn:hover {
+  border-color: var(--ele);
+  background: var(--panel2);
+  transform: translateY(-1px);
 }
 .stat-pill b {
   font-size: 16px;
@@ -160,13 +176,28 @@ a {
   border-bottom: 1px solid var(--line);
   padding: 10px 24px;
 }
-.controls-inner {
+.controls-stack {
   max-width: 1520px;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.controls-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+}
+.btn.cls-pill-sorceress.active {
+  background: rgba(185, 140, 255, 0.18);
+  border-color: var(--cls-sorc);
+  color: #ebd9ff;
+}
+.btn.cls-pill-ranger.active {
+  background: rgba(94, 216, 138, 0.18);
+  border-color: var(--cls-ranger);
+  color: #c8fbe0;
 }
 .pill-group {
   display: flex;
@@ -265,11 +296,11 @@ a {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: calc(100vh - 140px);
+  max-height: calc(100vh - 150px);
   overflow-y: auto;
   padding-right: 4px;
   position: sticky;
-  top: 108px;
+  top: 126px;
 }
 .nav-card {
   background: var(--panel);

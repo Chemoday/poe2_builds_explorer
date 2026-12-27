@@ -90,20 +90,19 @@ onBeforeUnmount(() => {
       :stats="store.stats.value"
       @toggle-locale="store.setLocale"
       @open-import="showImport = true"
+      @stat-click="store.applyStatFilter"
     />
 
     <FilterBar
       :m="store.t.value"
       :categories="store.availableCategories.value"
-      :classes="store.classes.value"
+      :classes="store.availableClasses.value"
       :ascendancies="store.availableAscendancies.value"
-      :rounds="store.availableRounds.value"
       :packs="store.allPacks.value"
       :filters="store.filters"
       @set-category="store.filters.category = $event"
       @set-class="store.setClassFilter"
       @set-asc="store.filters.ascendancy = $event"
-      @set-round="store.filters.round = $event"
       @set-pack="store.filters.packId = $event"
       @set-detail="store.filters.detail = $event"
       @set-sort="store.filters.sort = $event"
