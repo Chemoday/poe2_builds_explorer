@@ -88,7 +88,7 @@
     ],
     [
       "[[Dart Traps]] 6-Link",
-      "[[Gambleshot]] + [[Chain III]] + [[Dominus' Grasp]] (~62.3 ex) + [[Culling Strike II]]"
+      "[[Gambleshot]] + [[Chain III]] + [[Dominus' Grasp]] (~31.7 ex) + [[Culling Strike II]]"
     ],
     [
       "[[Blinding Potency]] + [[Stolen Sight]]",
@@ -101,13 +101,14 @@
   ],
   "mechanics": [
     "Verified <code>sc_trade</code> reference (<b>ssdd_</b>, L96, <b>32,721 EHP</b>, 139 Spirit): turns the ascendancy-granted [[Dart Traps]] into the primary clearing & bossing skill instead of a side-effect.",
-    "[[Dart Traps]] links [[Gambleshot]] (random Fork/Chain/Pierce), [[Chain III]], [[Dominus' Grasp]] (~62.3 ex), [[Culling Strike II]], and [[Blinding Potency]] (boosting [[Stolen Sight]] magnitude since Blind modifiers also scale [[Stolen Sight]]!).",
+    "[[Dart Traps]] links [[Gambleshot]] (random Fork/Chain/Pierce), [[Chain III]], [[Dominus' Grasp]] (~31.7 ex), [[Culling Strike II]], and [[Blinding Potency]] (boosting [[Stolen Sight]] magnitude since Blind modifiers also scale [[Stolen Sight]]!).",
     "[[Freezing Trap]] + [[Concussive Trap]] (shatters Frozen enemies!) + [[Null Trap]] ([[Multitrap]] + [[Cold Attunement]] + [[Chaos Attunement]]) continuously detonate Hazards to trigger [[Dart Traps]], feeding [[Freezing Mark]] and [[Herald of Ice]].",
-    "[[Crest of Ardura]] (~1 ex, 30–50% CDR) stacks with [[Expert Planning]] (30% CDR + +1 Cooldown Use), [[Contingency Plan]] ([[Uhtred's Rite]] ~45.5 ex), and [[Scrap Collector]] for constant Trap Ordnance."
+    "[[Crest of Ardura]] (~3 ex, 30–50% CDR) stacks with [[Expert Planning]] (30% CDR + +1 Cooldown Use), [[Contingency Plan]] ([[Uhtred's Rite]] ~77.1 ex), and [[Scrap Collector]] for constant Trap Ordnance."
   ],
   "caveats": [
-    "Reference character uses [[Mageblood]] (~346.51 div in cache) and [[Heart of the Well]] (floor ~79.1 ex) plus [[Lavianga's Spirits]] (~1.22 div), [[Nascent Hope]] (~40 ex), and [[Beira's Anguish]] (~8 ex); the [[Crest of Ardura]] + [[Dominus' Grasp]] core works on a much smaller budget.",
-    "[[Dart Traps]] fires from where the Hazard activates, so positioning and [[Freezing Trap]] / [[Frost Bomb]] overlap dictate single-target uptime."
+    "Reference character uses [[Mageblood]] (~556.54 div in cache) and [[Heart of the Well]] (floor ~46.1 ex) plus [[Lavianga's Spirits]] (~0.98 div / 349.4 ex), [[Nascent Hope]] (~30.4 ex), and [[Beira's Anguish]] (~4 ex); the [[Crest of Ardura]] + [[Dominus' Grasp]] core works on a much smaller budget.",
+    "[[Dart Traps]] fires from where the Hazard activates, so positioning and [[Freezing Trap]] / [[Frost Bomb]] overlap dictate single-target uptime.",
+    "Live <code>poe.ninja</code> ladder check was not performed in this offline pass (<code>sample too small: n=5 Shadow, 0 Assassin</code>)."
   ],
   "profile": {
     "dmg": 5,
@@ -122,8 +123,292 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-28",
-    "updatedBy": "claude",
+    "updatedBy": "gemini",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Dart Traps (Main trigger engine)",
+        "role": "MAIN",
+        "meta": "Granted by Target: The Lord's Labyrinth · 179 compatible supports verified",
+        "coreGems": [
+          "Dart Traps",
+          "Gambleshot",
+          "Chain III",
+          "Dominus' Grasp",
+          "Culling Strike II",
+          "Blinding Potency"
+        ],
+        "altGems": [
+          "Elemental Armament II",
+          "Cold Attunement"
+        ],
+        "notes": "Verified via <code>poe2 wiki supports \"Dart Traps\"</code> (all 5 supports compatible). Fires Maiming and Poisoning darts in a cross pattern whenever any Hazard activates; [[Blinding Potency]] scales [[Stolen Sight]] magnitude while [[Dominus' Grasp]] (~31.7 ex) adds heavy burst."
+      },
+      {
+        "name": "Freezing Trap (Hazard activator & Freeze)",
+        "role": "CORE",
+        "meta": "Primary Hazard trigger for Dart Traps + Freeze uptime",
+        "coreGems": [
+          "Freezing Trap",
+          "Freeze",
+          "Ice Bite II",
+          "Elemental Armament II",
+          "Rearm II",
+          "Cold Attunement"
+        ],
+        "altGems": [
+          "Multitrap"
+        ],
+        "notes": "High Freeze potential fuels [[Herald of Ice]] shatters and activates [[Freezing Mark]]. Do NOT put [[Elemental Focus]] here — it breaks Freeze."
+      },
+      {
+        "name": "Null Trap & Concussive Trap (Secondary Hazards)",
+        "role": "CORE",
+        "meta": "Continuous Hazard overlap for boss Dart Traps procs",
+        "coreGems": [
+          "Null Trap",
+          "Multitrap",
+          "Cold Attunement",
+          "Chaos Attunement",
+          "Elemental Armament II",
+          "Execute II"
+        ],
+        "altGems": [
+          "Concussive Trap",
+          "Concentrated Area",
+          "Elemental Focus"
+        ],
+        "notes": "On <code>ssdd_</code>, [[Concussive Trap]] runs <code>Concentrated Area + Elemental Armament II + Cold Attunement + Elemental Focus + Execute II</code> to shatter already-Frozen targets for burst."
+      },
+      {
+        "name": "Contingency Plan (Cooldown burst)",
+        "role": "TRIGGER",
+        "meta": "Emergency trap reserve buff scaled by CDR",
+        "coreGems": [
+          "Contingency Plan",
+          "Uhtred's Rite",
+          "Cooldown Recovery II",
+          "Prolonged Duration II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "Stacks with [[Expert Planning]] (+1 Cooldown Use, 30% CDR) and [[Crest of Ardura]] (30–50% CDR). [[Uhtred's Rite]] is ~77.1 ex in the 2026-12-27 Conquerors cache."
+      },
+      {
+        "name": "Spirit buffs & Curse aura (139 Spirit on ssdd_)",
+        "role": "BUFF",
+        "meta": "Scrap Collector (30) + Herald of Ice (30) + Blasphemy/Elemental Weakness",
+        "coreGems": [
+          "Scrap Collector",
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Remnant Potency",
+          "Precision I",
+          "Herald of Ice"
+        ],
+        "altGems": [
+          "Blasphemy",
+          "Elemental Weakness",
+          "Magnified Area II",
+          "Ritualistic Curse",
+          "Heightened Curse"
+        ],
+        "notes": "[[Herald of Ice]] (30 Spirit) links <code>Magnified Area II + Elemental Armament II + Freeze + Cold Attunement + Execute II</code>. [[Blasphemy]] wraps [[Elemental Weakness]] for passive resistance shred."
+      },
+      {
+        "name": "Exposure, Mark & Utility",
+        "role": "UTILITY",
+        "meta": "Single-target debuffs & filler",
+        "coreGems": [
+          "Frost Bomb",
+          "Potent Exposure",
+          "Prolonged Duration II",
+          "Magnified Area II",
+          "Cold Mastery"
+        ],
+        "altGems": [
+          "Freezing Mark",
+          "Charged Mark",
+          "Mark of Siphoning II",
+          "Innervate",
+          "Shrapnel Trap",
+          "Raise Shield",
+          "Cadigan's Masterwork"
+        ],
+        "notes": "[[Frost Bomb]] delivers Elemental Exposure on bosses while [[Freezing Mark]] accelerates Freeze and triggers buffs on Frozen targets. Keep <code>Raise Shield</code> / <code>Cadigan's Masterwork</code> available for utility slots."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Shield (Core CDR)",
+        "tier": "CORE",
+        "choice": "Crest of Ardura (30–50% CDR, 30–50% Mana Regen, +10–20 INT; ~3 ex)",
+        "alt": "High ES/Block rare shield with life and resists",
+        "notes": "Cheapest high-impact piece in the build; target a 45–50% CDR roll to push [[Contingency Plan]] and [[Dart Traps]] frequency."
+      },
+      {
+        "slot": "Weapon (Dagger / Trap Rare)",
+        "tier": "CORE",
+        "choice": "Rare Trap/Cold/Crit Dagger or main-hand matching ssdd_ (139 Spirit baseline)",
+        "alt": "Budget +Trap Skill / Crit Chance / Attack Speed rare",
+        "notes": "Exact rare mods are not stored in builds.sqlite — verify Spirit, DEX/INT requirements (46 DEX / 46 INT for [[Scrap Collector]]), and weapon DPS in PoB2 before buying."
+      },
+      {
+        "slot": "Belt",
+        "tier": "BIS",
+        "choice": "Mageblood (utility/Mage's Legacy scaling; ~556.54 div in 2026-12-27 cache)",
+        "alt": "Rare belt with Life, ES, Elemental Res, and Chaos Res",
+        "notes": "Pure chase luxury on <code>ssdd_</code> — NOT required for the [[Crest of Ardura]] + [[Dart Traps]] loop to function."
+      },
+      {
+        "slot": "Body Armour / Helmet / Gloves / Boots",
+        "tier": "CORE",
+        "choice": "Hybrid Life/ES/Evasion rares capping Elemental Res (75%+) and Chaos Res",
+        "alt": "High-ES Helmet paired with Subterfuge Mask (d=12) for Evasion scaling",
+        "notes": "Remember PoE2 rules: Chaos deals <b>2× damage to ES</b>, and Bleed/Poison bypass ES. Reference <code>ssdd_</code> runs <b>1,788 Life / 1,437 ES</b> (not CI) with 139 Spirit."
+      },
+      {
+        "slot": "Amulet (Anoint)",
+        "tier": "CORE",
+        "choice": "Rare +Skills / Spirit / Life / Res amulet anointed with Shatter Palm",
+        "alt": "Budget +Spirit + Life + Res rare",
+        "notes": "Exact anoint recipe from <code>poe2.sqlite</code>: <b>Shatter Palm</b> (<code>Greed -> Despair -> Paranoia</code>): +30% Stun Buildup, +30% Critical Damage Bonus."
+      },
+      {
+        "slot": "Charms & Flasks",
+        "tier": "BIS",
+        "choice": "Nascent Hope (~30.4 ex) + Beira's Anguish (~4 ex) + Lavianga's Spirits (~0.98 div)",
+        "alt": "Rare mana/life flasks with Bleed & Freeze removal",
+        "notes": "[[Nascent Hope]] kicks off ES Recharge on use; [[Lavianga's Spirits]] solves sustained mana drain; [[Beira's Anguish]] scales Ignited Ground off max Life (500%) — do NOT pair with [[Chaos Inoculation]]."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "BIS",
+        "choice": "Heart of the Well (floor ~46.1 ex, random 4 Desecrated mods)",
+        "alt": "Rare jewels with Trap/Cold/Crit/Life/ES/Res",
+        "notes": "Price shown is the floor for random rolls — filter actual mods on Trade2."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "1. Ascendancy & Core Trap Skeleton (from Shadow start 44683)",
+        "goal": "Shortest BFS skeleton (~55–65 pts) before Life/ES/attribute/Spirit travel fill",
+        "nodes": [
+          {
+            "name": "Target: The Lord's Labyrinth",
+            "distance": "Asc",
+            "note": "Grants Dart Traps; triggers whenever a Hazard detonates"
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Asc",
+            "note": "Infiltrator utility notable on ssdd_"
+          },
+          {
+            "name": "Expert Planning",
+            "distance": "Asc",
+            "note": "+1 Cooldown Use on non-instant cooldown skills + 30% CDR"
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Asc",
+            "note": "Stolen Sight while Blinded enemy is in Presence; -30% enemy Crit"
+          },
+          {
+            "name": "Engineering Enigma",
+            "distance": "d=15",
+            "note": "+1 Cooldown Use for Trap-throwing skills"
+          },
+          {
+            "name": "Specialty Sapper",
+            "distance": "d=15",
+            "note": "10% Surpassing Chance for Hazards to Rearm"
+          },
+          {
+            "name": "Clever Construction",
+            "distance": "d=21",
+            "note": "+1 Level of all Trap Skills + +1 Trap Limit"
+          }
+        ]
+      },
+      {
+        "stage": "2. Cold, Blind & Crit Scaling (Anoint target)",
+        "goal": "Convert Freeze + Blind uptime into Crit multiplier and shattered clear",
+        "nodes": [
+          {
+            "name": "Subterfuge Mask",
+            "distance": "d=12",
+            "note": "+1 Evasion per 1 Item ES on Equipped Helmet"
+          },
+          {
+            "name": "Distracted Target",
+            "distance": "d=13",
+            "note": "+20% Hit dmg vs Blinded enemies (always on via Stolen Sight)"
+          },
+          {
+            "name": "Silent Steps",
+            "distance": "d=17",
+            "note": "+40% Crit Damage Bonus with Ambushing Skills"
+          },
+          {
+            "name": "Thin Ice",
+            "distance": "d=17",
+            "note": "+50% Hit dmg vs Frozen + 20% Freeze Buildup"
+          },
+          {
+            "name": "Shatter Palm",
+            "distance": "d=17 (Anoint)",
+            "note": "Greed -> Despair -> Paranoia (+30% Stun Buildup, +30% Crit Multi)"
+          }
+        ]
+      },
+      {
+        "stage": "3. Travel Fill & Resist/Spirit Budget (Lv 85–96)",
+        "goal": "Close Life/ES/Evasion, Elemental/Chaos caps, and >=139 Spirit (not a bare BFS tree)",
+        "nodes": [
+          {
+            "name": "Elemental Weakness",
+            "distance": "Spirit",
+            "note": "Confirm total Spirit covers Scrap Collector (30) + Herald of Ice (30) + Blasphemy aura"
+          },
+          {
+            "name": "Nascent Hope",
+            "distance": "Charm",
+            "note": "Bridges hybrid Life/ES recovery on 1,788 Life / 1,437 ES"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16 (Skip)",
+            "note": "Only for a dedicated high-ES CI pivot — bricks Beira's Anguish"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "1. Budget Start (~0.5–1 div)",
+        "items": "Crest of Ardura (~3 ex), Dominus' Grasp (~31.7 ex), Nascent Hope (~30.4 ex), Beira's Anguish (~4 ex), hybrid Life/ES/Res rares, Shatter Palm anoint",
+        "result": "Core Dart Traps + Freezing Trap + Herald of Ice loop online (no fake DPS claimed)"
+      },
+      {
+        "tier": "2. Mid Upgrade (~2–4 div)",
+        "items": "Add Uhtred's Rite (~77.1 ex), Lavianga's Spirits (~0.98 div / 349.4 ex), Heart of the Well (floor ~46.1 ex), higher-roll Trap/Crit weapon and +Spirit gear",
+        "result": "Sustained mana + CDR uptime for Contingency Plan & Blasphemy Elemental Weakness"
+      },
+      {
+        "tier": "3. Chase / Reference (ssdd_ L96 sc_trade)",
+        "items": "Mageblood (~556.54 div cached), high-roll rare armour/jewellery, full 6-link Dart Traps / Freezing Trap / Herald of Ice",
+        "result": "32,721 EHP, 1,788 Life / 1,437 ES, 139 Spirit on live poe.ninja reference"
+      }
+    ],
+    "dontTake": [
+      "Do NOT take Embrace the Night (d=14) — sets Spirit to 0 and disables Scrap Collector, Herald of Ice, and Blasphemy.",
+      "Do NOT socket Elemental Focus into Freezing Trap — it prevents Freeze, breaking Herald of Ice shatters and Freezing Mark.",
+      "Do NOT pivot blindly into Chaos Inoculation (d=16) while keeping Beira's Anguish — at 1 Max Life its Ignited Ground deals near-zero damage.",
+      "Do NOT assume Mageblood (~556.54 div) is required — Crest of Ardura (~3 ex) + Expert Planning already powers the CDR engine.",
+      "Do NOT treat sample too small (n=5 Shadow in builds.sqlite) as proof of ladder rarity until checked live on poe.ninja."
+    ]
+  }
 }
