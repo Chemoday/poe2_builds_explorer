@@ -100,7 +100,7 @@
     "[[Lifesprig]] and the [[Legacy of Lifesprig]] rune work only in the Wand slot, so both need [[Arcane Archery]] and cost you the Quiver. [[Spring Forest]] gives the same trigger for 9 extra passive points.",
     "[[Gas Arrow]] and [[Acidic Concoction]] clouds do not stack their Poison: a target can have only one Necrotic Poison from gas clouds at a time.",
     "A Gas Cloud does NOT explode from Ignited enemies: you need a Detonator skill such as [[Detonating Arrow]].",
-    "Not confirmed: whether throwing [[Acidic Concoction]] counts as using a Flask for [[Spring Forest]]. Test it before planning around it."
+    "<b>Check in game (untested):</b> does throwing [[Acidic Concoction]] count as using a Flask for [[Spring Forest]]? Place [[Vine Arrow]] within 4m of you, throw the Concoction without pressing a Flask, and watch whether the vines Overgrow (larger area). If they do, your main button also Overgrows the vines. If not, press a Flask yourself or cast inside [[Toxic Domain]]."
   ],
   "profile": {
     "dmg": 5,
