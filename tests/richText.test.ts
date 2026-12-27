@@ -1,7 +1,9 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { parseRichText } from '../src/utils/richText'
+import { parseRichText, type RichSegment } from '../src/utils/richText'
 import { ddsToPoe2dbIcon } from '../src/utils/security'
-import type { EntityEntry } from '../src/types/atlas'
+import type { BuildPack, EntityEntry } from '../src/types/atlas'
 
 describe('parseRichText', () => {
   it('parses [[Entity]], <code>, <b>, <i>, **bold**, and backtick code cleanly', () => {
@@ -33,6 +35,52 @@ describe('parseRichText', () => {
   it('keeps unknown HTML tags as plain harmless text (no v-html XSS)', () => {
     const segs = parseRichText('<script>alert(1)</script>')
     expect(segs).toEqual([{ type: 'text', value: '<script>alert(1)</script>' }])
+  })
+
+  it('recursively parses [[Entity]], <code>, and <i> inside <b> blocks', () => {
+    const segs = parseRichText("<b>Zero Assassin in <code>builds.sqlite</code> for [[Atsak's Sight]]</b>")
+    expect(segs).toEqual([
+      {
+        type: 'bold',
+        value: "Zero Assassin in <code>builds.sqlite</code> for [[Atsak's Sight]]",
+        children: [
+          { type: 'text', value: 'Zero Assassin in ' },
+          { type: 'code', value: 'builds.sqlite' },
+          { type: 'text', value: ' for ' },
+          { type: 'entity', key: "Atsak's Sight" },
+        ],
+      },
+    ])
+  })
+
+  it('leaves zero leaked <code>/<b>/<i> or [[...]] tokens across all packs', () => {
+    const packsPath = path.resolve(__dirname, '../public/data/packs.json')
+    const packs = JSON.parse(fs.readFileSync(packsPath, 'utf-8')) as BuildPack[]
+    const leaked: string[] = []
+    const check = (label: string, segs: RichSegment[]) => {
+      for (const s of segs) {
+        if (s.type === 'text' && (/<\/?(code|b|i)>/i.test(s.value) || /\[\[/.test(s.value))) {
+          leaked.push(`${label}: ${s.value}`)
+        } else if ((s.type === 'bold' || s.type === 'italic') && s.children) {
+          check(label, s.children)
+        } else if ((s.type === 'bold' || s.type === 'italic') && /<\/?(code|b|i)>/i.test(s.value)) {
+          leaked.push(`${label}: ${s.value}`)
+        }
+      }
+    }
+    for (const p of packs) {
+      for (const b of p.builds) {
+        check(`${b.id}.short`, parseRichText(b.short))
+        check(`${b.id}.statusNote`, parseRichText(b.statusNote))
+        b.flow.forEach((row, i) => {
+          check(`${b.id}.flow[${i}][0]`, parseRichText(row[0]))
+          check(`${b.id}.flow[${i}][1]`, parseRichText(row[1]))
+        })
+        b.mechanics.forEach((m, i) => check(`${b.id}.mechanics[${i}]`, parseRichText(m)))
+        b.caveats.forEach((c, i) => check(`${b.id}.caveats[${i}]`, parseRichText(c)))
+      }
+    }
+    expect(leaked).toEqual([])
   })
 })
 
