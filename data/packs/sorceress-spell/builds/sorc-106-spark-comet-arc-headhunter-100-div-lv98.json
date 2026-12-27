@@ -16,10 +16,10 @@
   "category": "popular",
   "round": "Meta",
   "isNewPatch": false,
-  "status": "deprecated",
-  "statusNote": "DEPRECATED (2026-12-28): the build is made around Headhunter (about 315 div in the cached feed), far above the Atlas budget of about 20 div, and does not work as written without it. builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
+  "status": "verified",
+  "statusNote": "OVER BUDGET: built around Headhunter (about 315 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. Kept as an idea; a version without it has not been checked. builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
   "tags": [
-    "Deprecated",
+    "Over budget",
     "Meta #6",
     "100+ div HH",
     "Lv98 Clear",
@@ -30,7 +30,14 @@
     "Comet",
     "Headhunter"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Headhunter",
+    "Vilenta's Propulsion",
+    "Lundara's Gale",
+    "Morgana's Tempest",
+    "Zarokh's Refrain",
+    "Zarokh's Revolt"
+  ],
   "entities": [
     "Disciple of Varashta",
     "Chronomancer",

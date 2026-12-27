@@ -16,10 +16,10 @@
   "category": "staff",
   "round": "R2",
   "isNewPatch": true,
-  "status": "deprecated",
-  "statusNote": "DEPRECATED (2026-12-28): the build is made around Runeseeker's Call (about 286 div in the cached feed), far above the Atlas budget of about 20 div, and does not work as written without it. Exact 1.0.0 numbers from patch_feed: 100% rune effect (was 200%), Legacy of Runeseeker's Call 65% (was 75%), Starfall crit 11%/14%.",
+  "status": "needs_test",
+  "statusNote": "OVER BUDGET: built around Runeseeker's Call (about 286 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. Kept as an idea; a version without it has not been checked. Exact 1.0.0 numbers from patch_feed: 100% rune effect (was 200%), Legacy of Runeseeker's Call 65% (was 75%), Starfall crit 11%/14%.",
   "tags": [
-    "Deprecated",
+    "Over budget",
     "1.0.0 Rebalance",
     "5-Rune Wand",
     "14% Base Crit",
@@ -30,7 +30,10 @@
     "The Stars Answer",
     "Legacy of Runeseeker's Call"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Runeseeker's Call",
+    "Effigy of Cruelty"
+  ],
   "entities": [
     "Stormweaver",
     "Disciple of Varashta",

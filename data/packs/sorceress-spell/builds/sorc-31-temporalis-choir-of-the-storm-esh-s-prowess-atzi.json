@@ -15,10 +15,10 @@
   "category": "trigger",
   "round": "R3",
   "isNewPatch": true,
-  "status": "deprecated",
-  "statusNote": "DEPRECATED (2026-12-28): the build is made around Temporalis (about 3879 div in the cached feed), far above the Atlas budget of about 20 div, and does not work as written without it. Proof in builds.sqlite (3× Lv96–97 with Temporalis, 2× Oracle with Choir of the Storm + Esh's Prowess!). Atziri's Impatience and Sacrosanctum verified in poe2.sqlite.",
+  "status": "partial",
+  "statusNote": "OVER BUDGET: built around Temporalis (about 3879 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. Kept as an idea; a version without it has not been checked. Proof in builds.sqlite (3× Lv96–97 with Temporalis, 2× Oracle with Choir of the Storm + Esh's Prowess!). Atziri's Impatience and Sacrosanctum verified in poe2.sqlite.",
   "tags": [
-    "Deprecated",
+    "Over budget",
     "T0 Chase",
     "Flat -CD",
     "Crit Bolt",
@@ -29,7 +29,14 @@
     "Choir of the Storm",
     "Esh's Prowess"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Temporalis",
+    "Choir of the Storm",
+    "Esh's Prowess",
+    "Atziri's Impatience",
+    "Sacrosanctum",
+    "Hinekora's Will"
+  ],
   "entities": [
     "Stormweaver",
     "Chronomancer",
