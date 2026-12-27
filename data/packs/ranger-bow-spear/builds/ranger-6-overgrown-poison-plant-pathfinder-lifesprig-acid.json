@@ -3,8 +3,8 @@
   "id": "ranger-6-overgrown-poison-plant-pathfinder-lifesprig-acid",
   "legacyId": 6,
   "kind": "build",
-  "title": "Overgrown Poison-Plant Pathfinder: Lifesprig + Acidic + Gas Arrow",
-  "short": "Complete 1.0.0 plant rework, Necrotic Poison and Gas Arrow ×3",
+  "title": "Overgrown Vine Arrow Pathfinder: Acidic Concoction + Gas Arrow",
+  "short": "Convert capped Poison to Necrotic, and Overgrow the vines instead of the pustules",
   "classes": [
     "Ranger"
   ],
@@ -15,66 +15,92 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "The 1.0.0c Acidic Concoction rework and Overgrown are not fully counted by single-skill FullDPS in PoB2.",
+  "statusNote": "Live ladder (poe.ninja, softcore trade, 2026-12-27): the core Acidic Concoction + Vine Arrow + Toxic Growth is played by 191/3,916 Pathfinder (4.9%), so it is a variant of the poison-bow meta. The Overgrown twist is rare: Vine Arrow + Malignant Growth 19/3,916 (0.5%), and all 10 Pathfinder with Lifesprig play Explosive Concoction instead. Not tested in game; no PoB2 run was made, and the damage scores are estimates.",
   "tags": [
     "Discover #82",
     "1.0.0 Rework",
-    "1.0.1 Buff",
     "Poison",
     "Plant",
-    "Overgrown"
+    "Overgrown",
+    "4.9% of Pathfinder"
   ],
   "primaryIcons": [
-    "Toxic Growth",
-    "Lifesprig",
-    "Acidic Concoction"
+    "Vine Arrow",
+    "Acidic Concoction",
+    "Toxic Growth"
   ],
   "keyUniques": [],
   "entities": [
-    "Toxic Growth",
+    "Pathfinder",
     "Vine Arrow",
-    "Toxic Domain",
-    "Gas Arrow",
     "Acidic Concoction",
+    "Toxic Growth",
+    "Gas Arrow",
+    "Poisonburst Arrow",
+    "Herald of Plague",
+    "Necrotic Poison",
+    "Spring Forest",
+    "Toxic Domain",
+    "Overgrown",
     "Lifesprig",
     "Legacy of Lifesprig",
     "Arcane Archery",
-    "Accelerated Growth",
+    "Detonating Arrow",
+    "Acrimony",
     "Malignant Growth",
-    "Poison Spores",
-    "Herald of Plague",
-    "Overwhelming Toxicity",
+    "Escalating Poison",
+    "Long Fuse II",
+    "Short Fuse II",
+    "Wind Dancer",
+    "Ghost Dance",
+    "Plague Bearer",
+    "Doomfletch",
+    "Blazing Vortex",
+    "Avatar of Fire",
+    "Snakebite",
+    "Plaguefinger",
     "Sustainable Practices",
-    "Necrotic Poison",
-    "Overgrown",
-    "Detonating Arrow"
+    "Lasting Trauma",
+    "Crippling Toxins",
+    "Lasting Toxins",
+    "Stacking Toxins",
+    "Autumn Forest",
+    "Mageblood",
+    "Headhunter",
+    "Accelerated Growth",
+    "The Flame of Hope",
+    "Eldritch Battery"
   ],
   "flow": [
     [
-      "Toxic Growth + Vine Arrow",
-      "Pustule limit 12, vines 12s (67% DPS)"
+      "Poisonburst Arrow",
+      "Fill the regular Poison limit, also Poison the plants"
     ],
     [
-      "Toxic Domain / Lifesprig",
-      "Overgrown trigger (every 200 mana)"
+      "Vine Arrow",
+      "Up to 3 plants; Poison on the plant feeds the vines"
     ],
     [
-      "Accelerated / Malignant Growth",
-      "Explosive flowers on Overgrow"
+      "Acidic Concoction",
+      "Regular Poison → [[Necrotic Poison]], duration refreshed, limit free again"
     ],
     [
-      "Acidic Concoction (1.0.0c)",
-      "Regular Poison → Necrotic + Gas Cloud"
+      "Overgrow the vines",
+      "[[Spring Forest]] or [[Toxic Domain]]: 50% more damage and area"
     ]
   ],
   "mechanics": [
-    "[[Toxic Growth]] in 1.0.0: pustule limit **5 → 12**, mana cost heavily reduced, Quality is now 20% more Poison Magnitude. [[Vine Arrow]]: 8s → 12s, up to 67% Poison DPS.",
-    "[[Toxic Domain]] makes Plant skills [[Overgrown]] inside the domain, while [[Arcane Archery]] with the reworked [[Lifesprig]] (or the [[Legacy of Lifesprig]] rune) grants Overgrown **every 200 mana spent** even outside it.",
-    "[[Acidic Concoction]] (1.0.0c) turns regular Poisons into [[Necrotic Poison]] (beyond the limit!) with refreshed duration and creates a Gas Cloud (+20–30% more dmg and +30% more AoE per Poison removed).",
-    "[[Gas Arrow]] was buffed ~3 times in 1.0.0 (Explosion 307–876%, Cloud 273–779%, Necrotic Poison, max 1 Gas Cloud poison per target); in 1.0.1 [[Herald of Plague]] spreads to **3–5 targets** (was 1)."
+    "[[Acidic Concoction]] is the engine: every regular Poison on the target becomes [[Necrotic Poison]] with a refreshed duration. Necrotic Poison does not count towards the limit, so you can fill the regular limit again.",
+    "Its Gas Cloud also grows with each Poison transformed: 30% more area each, and 20% more damage in the 1.0.0 patch notes (PoB data says 30%).",
+    "[[Vine Arrow]] gains <b>50% more damage and 50% more area when [[Overgrown]]</b> (PoB stat data, up to 3 plants at gem level 20). Vines last 12s and add up to 67% of the Poison damage per second on the plant.",
+    "[[Toxic Growth]] gains little from [[Overgrown]]: its pustules only grow as if taking about 194 extra Poison damage per second (gem level 20). A real Poison stack already passes that.",
+    "Three ways to Overgrow: [[Toxic Domain]] (cast inside it), the [[Spring Forest]] notable (use a Flask with plants in your 4m Presence), or [[Lifesprig]] / [[Legacy of Lifesprig]] (every 200 mana spent)."
   ],
   "caveats": [
-    "A Gas Cloud does NOT explode by itself from Ignited enemies: you need a Detonator ([[Detonating Arrow]] or [[Explosive Grenade]] via [[Trarthan Ingenuity]])."
+    "[[Lifesprig]] and the [[Legacy of Lifesprig]] rune work only in the Wand slot, so both need [[Arcane Archery]] and cost you the Quiver. [[Spring Forest]] gives the same trigger for 9 extra passive points.",
+    "[[Gas Arrow]] and [[Acidic Concoction]] clouds do not stack their Poison: a target can have only one Necrotic Poison from gas clouds at a time.",
+    "A Gas Cloud does NOT explode from Ignited enemies: you need a Detonator skill such as [[Detonating Arrow]].",
+    "Not confirmed: whether throwing [[Acidic Concoction]] counts as using a Flask for [[Spring Forest]]. Test it before planning around it."
   ],
   "profile": {
     "dmg": 5,
@@ -82,15 +108,369 @@
     "clear": null,
     "boss": 5,
     "budget": null,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
-    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "source": "poe.ninja live ladder + 3 character imports; Trade2; poe2.sqlite; PoB2 skill data; brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Vine Arrow",
+        "role": "Damage over time + Slow",
+        "meta": "L20: 3 plants · 12s · 40% Slow · 50% more damage when Overgrown",
+        "coreGems": [
+          "Swift Affliction II",
+          "Acrimony",
+          "Chaos Mastery",
+          "Prolonged Duration II"
+        ],
+        "altGems": [
+          "Malignant Growth",
+          "Slow Potency",
+          "Magnified Area II",
+          "Chaos Attunement"
+        ],
+        "notes": "[[Acrimony]] boosts the vines because they are not an Ailment. [[Malignant Growth]] is optional: it triggers on Overgrow but has its own fixed Physical damage and does not use your bow."
+      },
+      {
+        "name": "Poisonburst Arrow",
+        "role": "Main Poison applicator",
+        "meta": "L20: 274% dmg · 4s Poison (1.0.0) · area hit",
+        "coreGems": [
+          "Deadly Poison II",
+          "Escalating Poison",
+          "Brutality II",
+          "Fork"
+        ],
+        "altGems": [
+          "Bursting Plague",
+          "Swift Affliction II",
+          "Heft"
+        ],
+        "notes": "Hit the boss and the plants together. [[Escalating Poison]] raises the Poison limit, which gives [[Acidic Concoction]] more to transform."
+      },
+      {
+        "name": "Acidic Concoction",
+        "role": "Transform + refresh button",
+        "meta": "5 Mana Flask charges per throw · 281% dmg · no weapon damage",
+        "coreGems": [
+          "Deadly Poison II",
+          "Brutality II",
+          "Physical Mastery",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Rapid Attacks II",
+          "Arakaali's Lust",
+          "Tacati's Ire"
+        ],
+        "notes": "Throw it when the regular Poison limit is full, not on cooldown. It uses its own Physical damage, so a bow does not help this hit."
+      },
+      {
+        "name": "Toxic Growth",
+        "role": "Burst on bosses",
+        "meta": "4 pustules per cast · limit 12 · up to 300% more damage from Poison",
+        "coreGems": [
+          "Deadly Poison II",
+          "Concentrated Area",
+          "Arakaali's Lust",
+          "Long Fuse II"
+        ],
+        "altGems": [
+          "Brutality II",
+          "Swift Affliction II",
+          "Short Fuse II"
+        ],
+        "notes": "Poison speeds the pustules up. Use [[Long Fuse II]] if they already burst quickly, or [[Short Fuse II]] while leveling."
+      },
+      {
+        "name": "Gas Arrow",
+        "role": "Necrotic Poison area",
+        "meta": "Cloud 779% · explosion 876% at L20",
+        "coreGems": [
+          "Deadly Poison II",
+          "Persistent Ground II",
+          "Bursting Plague"
+        ],
+        "altGems": [
+          "Corrosion",
+          "Cloud Of Vipers",
+          "Magnified Area II"
+        ],
+        "notes": "Covers packs. On a single target its Poison does not add to the [[Acidic Concoction]] cloud."
+      },
+      {
+        "name": "Toxic Domain",
+        "role": "Optional Overgrow zone",
+        "meta": "8s duration · 11s cooldown · +25% mana cost inside",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Chaos Mastery",
+          "Second Wind III"
+        ],
+        "notes": "Only for fights where you can stand still. With [[Spring Forest]] you can skip it."
+      },
+      {
+        "name": "Herald of Plague",
+        "role": "Spirit: clear",
+        "meta": "30 Spirit · spreads Poison on kill",
+        "coreGems": [
+          "Chaos Mastery"
+        ],
+        "altGems": [
+          "Wind Dancer",
+          "Ghost Dance",
+          "Plague Bearer"
+        ],
+        "notes": "[[Herald of Plague]], [[Wind Dancer]] and [[Ghost Dance]] cost 30 each: 90 of the 100 campaign Spirit. [[Plague Bearer]] needs 30 more from gear."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Bow",
+        "tier": "CORE",
+        "choice": "Rare bow with high Physical damage + Projectile levels",
+        "alt": [
+          "Doomfletch"
+        ],
+        "notes": "Reference characters use an Obliterator Bow, a Chieftain Bow and [[Doomfletch]]. Added Physical and Chaos damage feed Poison."
+      },
+      {
+        "slot": "Offhand",
+        "tier": "CORE",
+        "choice": "Rare Toxic Quiver",
+        "alt": [],
+        "notes": "Two of three reference characters use a Toxic Quiver. Keep it: the Wand slot route costs too much."
+      },
+      {
+        "slot": "Weapon Set 2",
+        "tier": "OPTIONAL",
+        "choice": "The Flame of Hope",
+        "alt": [
+          "The Flame of Hope"
+        ],
+        "notes": "Only for [[Blazing Vortex]]. [[Avatar of Fire]] removes all non-Fire damage, so never apply Poison with it. Trade2 floor on 2026-12-27 was about 110 ex."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "CORE",
+        "choice": "Snakebite or Plaguefinger",
+        "alt": [
+          "Snakebite",
+          "Plaguefinger"
+        ],
+        "notes": "[[Snakebite]]: +1 Poison on the target and some Chaos Res (from 4 ex). [[Plaguefinger]]: all hit damage contributes to Poison Magnitude (from 5 ex), but no Elemental Ailments. Trade2, 2026-12-27."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "CORE",
+        "choice": "Rare Evasion or Evasion/ES (Slipstrike Vest)",
+        "alt": [
+          "Pragmatism"
+        ],
+        "notes": "High Evasion also feeds [[Sustainable Practices]] (60% of Evasion as Elemental damage reduction)."
+      },
+      {
+        "slot": "Amulet + Anoint",
+        "tier": "CORE",
+        "choice": "Rare amulet with Life, Resistances, levels",
+        "alt": [
+          "Lasting Trauma"
+        ],
+        "notes": "[[Lasting Trauma]]: Concentrated Liquid Suffering → Liquid Paranoia → Liquid Envy, in this order. +30% Ailment Magnitude, +20% duration."
+      },
+      {
+        "slot": "Mana Flask",
+        "tier": "CORE",
+        "choice": "Ultimate Mana Flask with extra charges",
+        "alt": [],
+        "notes": "This is ammunition: 5 charges per [[Acidic Concoction]]. [[Spring Forest]] also gives 0.25 Mana Flask charges per second."
+      },
+      {
+        "slot": "Helmet, Boots, Rings, Belt",
+        "tier": "CORE",
+        "choice": "Rares: Life, 75% Elemental Res, Chaos Res",
+        "alt": [],
+        "notes": "Reference characters sit at 46–67% Chaos Res. Poison and Bleeding bypass ES, and Chaos deals double damage to ES, so do not neglect it."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "1. Poison core (from Ranger start 50459)",
+        "goal": "Shortest skeleton: 46 points for all seven",
+        "nodes": [
+          {
+            "name": "Crippling Toxins",
+            "distance": "d=11",
+            "note": "+25% Poison Magnitude; +25% Maim chance"
+          },
+          {
+            "name": "Lasting Toxins",
+            "distance": "d=12",
+            "note": "+40% Poison Duration"
+          },
+          {
+            "name": "Stacking Toxins",
+            "distance": "d=13",
+            "note": "+1 Poison on the target, -20% Magnitude"
+          },
+          {
+            "name": "Low Tolerance",
+            "distance": "d=13",
+            "note": "+60% Magnitude on targets that are not Poisoned yet"
+          },
+          {
+            "name": "Leeching Toxins",
+            "distance": "d=18",
+            "note": "+30% Magnitude; 3% Life on killing a Poisoned enemy"
+          },
+          {
+            "name": "Escalating Toxins",
+            "distance": "d=19",
+            "note": "Up to +100% Poison Duration while you keep applying"
+          },
+          {
+            "name": "Building Toxins",
+            "distance": "d=20",
+            "note": "+1 Poison on the target, -20% Duration"
+          }
+        ]
+      },
+      {
+        "stage": "2. Overgrow",
+        "goal": "+9 points on top of the core",
+        "nodes": [
+          {
+            "name": "Autumn Forest",
+            "distance": "d=16",
+            "note": "+20% Plant duration; Life Flask charges"
+          },
+          {
+            "name": "Spring Forest",
+            "distance": "d=16",
+            "note": "Overgrow Plants in your Presence when you use a Flask"
+          }
+        ]
+      },
+      {
+        "stage": "3. Damage and defence fill",
+        "goal": "Skeleton only: about 55 points before travel attributes and defences",
+        "nodes": [
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "+30% Evasion, movement speed"
+          },
+          {
+            "name": "Beastial Skin",
+            "distance": "d=17",
+            "note": "+100% Evasion from Body Armour"
+          },
+          {
+            "name": "Kite Runner",
+            "distance": "d=19",
+            "note": "Projectile speed and damage, movement speed"
+          },
+          {
+            "name": "Toxic Tolerance",
+            "distance": "d=20",
+            "note": "Immune to Poison"
+          }
+        ]
+      },
+      {
+        "stage": "4. Anoint",
+        "goal": "Too far to walk",
+        "nodes": [
+          {
+            "name": "Lasting Trauma",
+            "distance": "d=27 (ANOINT)",
+            "note": "+30% Ailment Magnitude, +20% duration, -5% Attack Speed"
+          }
+        ]
+      },
+      {
+        "stage": "5. Ascendancy: Pathfinder",
+        "goal": "Order is my suggestion",
+        "nodes": [
+          {
+            "name": "Overwhelming Toxicity",
+            "distance": "1st",
+            "note": "Double Poison limit, 50% less duration"
+          },
+          {
+            "name": "Brew Concoction",
+            "distance": "2nd",
+            "note": "Choose [[Acidic Concoction]]"
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "3rd",
+            "note": "Ignore Slows"
+          },
+          {
+            "name": "Sustainable Practices",
+            "distance": "4th",
+            "note": "Evasion reduces Elemental damage"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Stage 1 · Lv 1–30",
+        "items": "Poisonburst Arrow, Vine Arrow (Lv 7), Toxic Growth (Lv 15), Gas Arrow (Lv 23)",
+        "result": "Plain Poison bow. Take [[Crippling Toxins]], [[Lasting Toxins]] and [[Stacking Toxins]]."
+      },
+      {
+        "tier": "Stage 2 · Lv 30–60",
+        "items": "Herald of Plague, Overwhelming Toxicity, Brew Concoction",
+        "result": "Learn the rhythm: fill Poison, then throw [[Acidic Concoction]]. Finish the Poison core on the tree."
+      },
+      {
+        "tier": "Stage 3 · Early maps",
+        "items": "Snakebite or Plaguefinger, 75% Elemental Res",
+        "result": "Add [[Autumn Forest]] + [[Spring Forest]]. Check in game that a Flask Overgrows vines and whether a Concoction does too."
+      },
+      {
+        "tier": "Stage 4 · Investment",
+        "items": "Better bow, Toxic Quiver, Lasting Trauma, Chaos Res",
+        "result": "Reference range: [[Pathfinder]] L97–98 with 13.4k–46.7k EHP and 657–691 Mana. The upper end wears [[Mageblood]] or [[Headhunter]]."
+      }
+    ],
+    "dontTake": [
+      "[[Lifesprig]] as the first buy: cheap (about 1 ex), but it needs [[Arcane Archery]], removes the Quiver, and its spell stats do nothing for bow skills.",
+      "Overgrow investment for [[Toxic Growth]] alone: about 194 extra Poison damage per second of growth is negligible at endgame.",
+      "[[Accelerated Growth]] or [[Malignant Growth]] as a damage plan: fixed base damage that ignores your bow.",
+      "[[The Flame of Hope]] in the set that applies Poison: [[Avatar of Fire]] removes non-Fire damage.",
+      "[[Eldritch Battery]] for a bigger mana pool: it doubles Mana Costs and removes ES.",
+      "[[Gas Arrow]] together with the [[Acidic Concoction]] cloud for single-target stacking: only one gas-cloud Poison counts."
+    ]
+  },
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: YaNePoison (Pathfinder L97, Vine Arrow + Spring Forest)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Lionzerer-5820/YaNePoison",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: LastVenomTakumi (Pathfinder L97, Vine Arrow + Malignant Growth)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BenzTakumi-0212/LastVenomTakumi",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: StinkendeSabine (Pathfinder L98, core without Overgrown)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/IxP41N-2502/StinkendeSabine",
+      "kind": "ninja"
+    }
+  ]
 }

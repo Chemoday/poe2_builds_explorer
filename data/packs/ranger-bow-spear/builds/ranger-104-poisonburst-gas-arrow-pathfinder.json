@@ -15,7 +15,7 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "Live ladder: Poisonburst Arrow 1,397/3,916 Pathfinder (35.7%); 95% of them also run Gas Arrow and Toxic Growth (poe.ninja, softcore trade, 2026-12-27). Shares come from the ladder; links, gear and tree from 8 checked characters. Not tested in game; damage and survivability scores left empty because no PoB2 run was made.",
   "tags": [
     "Pathfinder Meta #1",
     "Poison",
@@ -33,22 +33,39 @@
     "Poisonburst Arrow",
     "Gas Arrow",
     "Herald of Plague",
-    "Vine Arrow",
-    "Wind Dancer",
-    "Ghost Dance",
-    "Withering Presence",
-    "Fork",
-    "Brutality II",
-    "Sustainable Practices",
     "Necrotic Poison",
     "Deadly Poison II",
+    "Fork",
     "Bursting Plague",
+    "Brutality II",
     "Tacati's Ire",
     "Overwhelming Toxicity",
     "Relentless Pursuit",
     "Running Assault",
+    "Sustainable Practices",
     "Lasting Trauma",
-    "Arakaali's Lust"
+    "Arakaali's Lust",
+    "The Flame of Hope",
+    "Avatar of Fire",
+    "Escalating Poison",
+    "Wind Dancer",
+    "Ghost Dance",
+    "Withering Presence",
+    "Plague Bearer",
+    "Voltaxic Rift",
+    "Murkshaft",
+    "Plaguefinger",
+    "Snakebite",
+    "Heart of the Well",
+    "Crippling Toxins",
+    "Lasting Toxins",
+    "Stacking Toxins",
+    "Leeching Toxins",
+    "Escalating Toxins",
+    "Building Toxins",
+    "Acidic Concoction",
+    "Chaos Inoculation",
+    "Elemental Armament II"
   ],
   "flow": [
     [
@@ -73,12 +90,13 @@
     "[[Gas Arrow]] was heavily buffed in 1.0.0: the cloud deals 273–779% (was 115–218%), the explosion 307–876% (was 147–281%), and it applies [[Necrotic Poison]]. [[Poisonburst Arrow]] Poison lasts 4s (was 3s).",
     "Ascendancy: [[Overwhelming Toxicity]] 98%, [[Relentless Pursuit]] 96%, [[Running Assault]] 82%, [[Sustainable Practices]] 55%. Most common Anoint: [[Lasting Trauma]] 43%.",
     "[[Arakaali's Lust]] is on 86% of characters: more damage per Poison on the target.",
-    "<b>uwalover</b> (L93): 40.7k EHP, 1,964 Life, 1,331 ES. <b>ZiggyStarduster</b> (L92): 16.1k EHP, 1,968 Life, 210 Spirit."
+    "<b>uwalover</b> (L93): 40.7k EHP, 1,964 Life, 1,331 ES. <b>FirztFirst</b> (L93): 16.0k EHP, 1,566 Life. <b>ZiggyStarduster</b> (L92): 16.1k EHP, 1,968 Life, 210 Spirit."
   ],
   "caveats": [
     "[[Overwhelming Toxicity]] halves Poison duration: you must keep hitting bosses to hold the stacks.",
     "[[Herald of Plague]] needs kills, so it does nothing against a lone boss.",
-    "Direct hits are not the damage source here: in-game tooltips and single-skill DPS will understate the build."
+    "Direct hits are not the damage source here: in-game tooltips and single-skill DPS will understate the build.",
+    "[[The Flame of Hope]] belongs in weapon set 2: its [[Avatar of Fire]] removes all non-Fire damage, including your Poison."
   ],
   "profile": {
     "dmg": null,
@@ -89,14 +107,372 @@
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja live ladder (softcore trade, 2026-12-27) + builds.sqlite + character imports; Trade2; poe2.sqlite; PoB2 skill data",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
     "updatedBy": "claude",
     "pobCodePath": null
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Poisonburst Arrow",
+        "role": "Main skill: clear + Poison stacks",
+        "meta": "L20: 274% dmg · 4s Poison (1.0.0) · area hit",
+        "coreGems": [
+          "Deadly Poison II",
+          "Fork",
+          "Bursting Plague",
+          "Swift Affliction II"
+        ],
+        "altGems": [
+          "Brutality II",
+          "Tacati's Ire",
+          "Escalating Poison",
+          "Concentrated Area",
+          "Arakaali's Lust"
+        ],
+        "notes": "Ladder: [[Deadly Poison II]] 96%, [[Fork]] 59%, [[Bursting Plague]] 56%. For bosses swap the clear links for [[Escalating Poison]] or [[Arakaali's Lust]]. [[Tacati's Ire]] needs a Rage source."
+      },
+      {
+        "name": "Gas Arrow",
+        "role": "Necrotic Poison area",
+        "meta": "Cloud 779% · explosion 876% at L20",
+        "coreGems": [
+          "Deadly Poison II",
+          "Persistent Ground II",
+          "Encroaching Ground"
+        ],
+        "altGems": [
+          "Corrosion",
+          "Magnified Area II",
+          "Bursting Plague"
+        ],
+        "notes": "Place one cloud and keep shooting: only one gas-cloud Poison works per target. It explodes only from a Detonator skill."
+      },
+      {
+        "name": "Toxic Growth",
+        "role": "Boss burst",
+        "meta": "4 pustules per cast · limit 12 · up to 300% more damage from Poison",
+        "coreGems": [
+          "Deadly Poison II",
+          "Concentrated Area",
+          "Arakaali's Lust"
+        ],
+        "altGems": [
+          "Long Fuse II",
+          "Short Fuse II",
+          "Swift Affliction II"
+        ],
+        "notes": "Cast it on an already Poisoned target: the Poison damage grows the pustules and makes them burst sooner."
+      },
+      {
+        "name": "Vine Arrow",
+        "role": "Slow + damage over time",
+        "meta": "L20: 3 plants · 12s · 40% Slow",
+        "coreGems": [
+          "Swift Affliction II",
+          "Acrimony",
+          "Prolonged Duration II",
+          "Chaos Mastery"
+        ],
+        "altGems": [
+          "Magnified Area II",
+          "Slow Potency"
+        ],
+        "notes": "Used by 70% of the group. Poison the plant as well: the vines gain up to 67% of that Poison damage per second."
+      },
+      {
+        "name": "Blazing Vortex",
+        "role": "Optional arrow copier",
+        "meta": "From The Flame of Hope, weapon set 2",
+        "coreGems": [
+          "Durability II",
+          "Cooldown Recovery II",
+          "Multishot II"
+        ],
+        "altGems": [
+          "Efficiency II",
+          "Prolonged Duration II",
+          "Concentrated Area"
+        ],
+        "notes": "Used by 40%. Swap, place it, swap back and shoot through it."
+      },
+      {
+        "name": "Despair",
+        "role": "Optional boss curse",
+        "meta": "Lowers Chaos Resistance",
+        "coreGems": [
+          "Heightened Curse",
+          "Focused Curse",
+          "Prolonged Duration II"
+        ],
+        "altGems": [
+          "Efficiency II",
+          "Cursed Ground"
+        ],
+        "notes": "Used by 22%. The cheapest single-target upgrade if you have a free button."
+      },
+      {
+        "name": "Herald of Plague",
+        "role": "Spirit: clear",
+        "meta": "30 Spirit · 1.0.1: spreads to 3–5 enemies",
+        "coreGems": [
+          "Chaos Mastery"
+        ],
+        "altGems": [
+          "Wind Dancer",
+          "Ghost Dance",
+          "Withering Presence",
+          "Plague Bearer"
+        ],
+        "notes": "[[Herald of Plague]] 95%, [[Wind Dancer]] 92%, [[Ghost Dance]] 63%: 30 Spirit each, 90 of the 100 campaign Spirit. [[Withering Presence]] or [[Plague Bearer]] needs 30 more from gear."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Bow",
+        "tier": "CORE",
+        "choice": "Rare bow: Physical/Chaos damage, Attack Speed, Projectile levels",
+        "alt": [
+          "Voltaxic Rift"
+        ],
+        "notes": "Reference bows: Obliterator Bow, Warbow. [[Voltaxic Rift]] converts all its Lightning to Chaos, which feeds Poison (uwalover)."
+      },
+      {
+        "slot": "Offhand",
+        "tier": "CORE",
+        "choice": "Rare Toxic Quiver",
+        "alt": [
+          "Murkshaft"
+        ],
+        "notes": "Four of the five sampled characters use a Toxic Quiver base; [[Murkshaft]] is the unique version."
+      },
+      {
+        "slot": "Weapon Set 2",
+        "tier": "OPTIONAL",
+        "choice": "The Flame of Hope",
+        "alt": [
+          "The Flame of Hope"
+        ],
+        "notes": "597/1,397 of the group own it (43%). Trade2 floor on 2026-12-27 was about 110 ex; the cached feed price is lower and outdated. Buy after a good main bow."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "CORE",
+        "choice": "Plaguefinger or Snakebite",
+        "alt": [
+          "Plaguefinger",
+          "Snakebite"
+        ],
+        "notes": "[[Plaguefinger]]: all hit damage contributes to Poison Magnitude, so Elemental damage on the bow stops being wasted (from 5 ex). [[Snakebite]]: +1 Poison and Chaos Res (from 4 ex), but only 27/1,397 use it. Trade2, 2026-12-27."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "CORE",
+        "choice": "Rare Evasion or Evasion/ES (Slipstrike Vest)",
+        "alt": [],
+        "notes": "Evasion works twice with [[Sustainable Practices]]."
+      },
+      {
+        "slot": "Amulet + Anoint",
+        "tier": "CORE",
+        "choice": "Rare amulet with Life, Resistances, Spirit",
+        "alt": [
+          "Lasting Trauma"
+        ],
+        "notes": "43% of the group use [[Lasting Trauma]]: Concentrated Liquid Suffering → Liquid Paranoia → Liquid Envy, in this order."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "UPGRADE",
+        "choice": "Rare Emeralds: Poison Magnitude, Attack Speed, Life",
+        "alt": [
+          "Heart of the Well"
+        ],
+        "notes": "[[Heart of the Well]] is random: judge each roll, do not buy the name. Limited to 1."
+      },
+      {
+        "slot": "Helmet, Boots, Rings, Belt",
+        "tier": "CORE",
+        "choice": "Rares: Life, 75% Elemental Res, Chaos Res",
+        "alt": [],
+        "notes": "Poison and Bleeding bypass ES, and Chaos deals double damage to ES. Cap Resistances before buying damage."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "1. Poison core (from Ranger start 50459)",
+        "goal": "Shortest skeleton: 46 points. Five of the seven are on all 8 trees checked",
+        "nodes": [
+          {
+            "name": "Crippling Toxins",
+            "distance": "d=11",
+            "note": "+25% Poison Magnitude; +25% Maim chance"
+          },
+          {
+            "name": "Lasting Toxins",
+            "distance": "d=12",
+            "note": "+40% Poison Duration"
+          },
+          {
+            "name": "Stacking Toxins",
+            "distance": "d=13",
+            "note": "+1 Poison on the target, -20% Magnitude"
+          },
+          {
+            "name": "Low Tolerance",
+            "distance": "d=13",
+            "note": "+60% Magnitude on targets that are not Poisoned yet"
+          },
+          {
+            "name": "Leeching Toxins",
+            "distance": "d=18",
+            "note": "+30% Magnitude; 3% Life on killing a Poisoned enemy"
+          },
+          {
+            "name": "Escalating Toxins",
+            "distance": "d=19",
+            "note": "Up to +100% Poison Duration while you keep applying"
+          },
+          {
+            "name": "Building Toxins",
+            "distance": "d=20",
+            "note": "+1 Poison on the target, -20% Duration"
+          }
+        ]
+      },
+      {
+        "stage": "2. Common fill on live trees",
+        "goal": "Core + these five: about 65 points",
+        "nodes": [
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "+30% Evasion, movement speed (7 of 8 trees)"
+          },
+          {
+            "name": "Intense Dose",
+            "distance": "d=11",
+            "note": "More chance to inflict Ailments, +15% duration (6 of 8)"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=15",
+            "note": "+50% hit damage vs Rare and Unique (6 of 8)"
+          },
+          {
+            "name": "Beastial Skin",
+            "distance": "d=17",
+            "note": "+100% Evasion from Body Armour (6 of 8)"
+          },
+          {
+            "name": "Kite Runner",
+            "distance": "d=19",
+            "note": "Projectile speed and damage (8 of 8)"
+          }
+        ]
+      },
+      {
+        "stage": "3. Defence and attributes",
+        "goal": "Skeletons skip these; add as gear requires",
+        "nodes": [
+          {
+            "name": "Subterfuge Mask",
+            "distance": "d=12",
+            "note": "Evasion from Helmet ES"
+          },
+          {
+            "name": "Enhanced Reflexes",
+            "distance": "d=17",
+            "note": "Evasion, Dexterity, Deflection"
+          },
+          {
+            "name": "First Principle of the Hollow",
+            "distance": "d=18",
+            "note": "Evasion, ES, Cold and Lightning Res"
+          },
+          {
+            "name": "Toxic Tolerance",
+            "distance": "d=20",
+            "note": "Immune to Poison"
+          }
+        ]
+      },
+      {
+        "stage": "4. Anoint",
+        "goal": "Too far to walk",
+        "nodes": [
+          {
+            "name": "Lasting Trauma",
+            "distance": "d=27 (ANOINT)",
+            "note": "+30% Ailment Magnitude, +20% duration, -5% Attack Speed"
+          }
+        ]
+      },
+      {
+        "stage": "5. Ascendancy: Pathfinder",
+        "goal": "Ladder usage; order is my suggestion",
+        "nodes": [
+          {
+            "name": "Overwhelming Toxicity",
+            "distance": "98%",
+            "note": "Double Poison limit, 50% less duration"
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "96%",
+            "note": "Ignore Slows"
+          },
+          {
+            "name": "Running Assault",
+            "distance": "82%",
+            "note": "40% less movement penalty while shooting"
+          },
+          {
+            "name": "Sustainable Practices",
+            "distance": "55%",
+            "note": "60% of Evasion as Elemental damage reduction"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Stage 1 · Lv 1–30",
+        "items": "Poisonburst Arrow from Lv 1, then Vine Arrow (7), Toxic Growth (15), Gas Arrow (23), Herald of Plague (27)",
+        "result": "The build works from the first level. Path to [[Crippling Toxins]], [[Lasting Toxins]], [[Stacking Toxins]]."
+      },
+      {
+        "tier": "Stage 2 · Lv 30–65",
+        "items": "Overwhelming Toxicity, Wind Dancer, Ghost Dance",
+        "result": "Add [[Leeching Toxins]], [[Escalating Toxins]], [[Building Toxins]]. Upgrade the bow whenever clear slows down."
+      },
+      {
+        "tier": "Stage 3 · Early maps (about 1 div)",
+        "items": "Plaguefinger, Toxic Quiver, 75% Elemental Res",
+        "result": "Both glove uniques cost a few Exalted Orbs. Spend the rest on Life, Resistances and Chaos Res."
+      },
+      {
+        "tier": "Stage 4 · Investment",
+        "items": "Strong rare bow, Lasting Trauma, The Flame of Hope in set 2",
+        "result": "Reference range at L92–93: 16.0k–40.7k EHP. Rare bow and jewel prices were not checked."
+      },
+      {
+        "tier": "Stage 5 · Variant",
+        "items": "Brew Concoction instead of Running Assault or Sustainable Practices",
+        "result": "[[Acidic Concoction]] turns capped Poison into [[Necrotic Poison]]. 223/1,397 of this group run it; see card #6."
+      }
+    ],
+    "dontTake": [
+      "[[The Flame of Hope]] as the main bow: [[Avatar of Fire]] removes all non-Fire damage.",
+      "[[Chaos Inoculation]] as an early switch: it costs 22 points of travel and drops all your Life; the reference characters are Life-based.",
+      "[[Elemental Armament II]] on [[Poisonburst Arrow]]: without [[Plaguefinger]] Elemental damage does not contribute to Poison.",
+      "Several [[Gas Arrow]] clouds on one boss: only one gas-cloud Poison counts.",
+      "[[Tacati's Ire]] without a steady Rage source."
+    ]
+  },
   "referenceLinks": [
     {
       "label": "poe.ninja: uwalover (Pathfinder L93)",
