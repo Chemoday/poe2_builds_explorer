@@ -1,5 +1,7 @@
 # PoE2 Build Atlas Planner (`my_tools/build_atlas/`)
 
+**Live site:** https://chemoday.github.io/poe2_builds_explorer/
+
 Unified Vue 3 + Vite + TypeScript build atlas and planner for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)**.
 Default UI language is **English (`lang="en"`)** with a live `EN / RU` switcher in the top-right corner. All repository code, docs, and PoE2 game entity names are strictly English (only `src/i18n/messages.ts` holds localized UI strings).
 
