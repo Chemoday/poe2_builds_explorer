@@ -2,6 +2,7 @@
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, EntityEntry, SortMode } from '../types/atlas'
+import { shortAscendancy } from '../utils/ascendancy'
 import { scoreOf } from '../utils/scoring'
 import EntityIcon from './EntityIcon.vue'
 
@@ -68,7 +69,16 @@ function scoreLabel(b: BuildCard): string {
         />
         <span style="margin-left:auto;display:flex;gap:3px;flex-wrap:wrap">
           <span v-for="c in b.classes" :key="c" class="badge b-cls" :class="classBadgeClass(c)">{{ c }}</span>
-          <span v-for="a in b.ascendancies.slice(0, 2)" :key="a" class="badge b-round">{{ a }}</span>
+          <span v-for="a in b.ascendancies.slice(0, 2)" :key="a" class="badge b-round" :title="a">
+            {{ shortAscendancy(a) }}
+          </span>
+          <span
+            v-if="b.ascendancies.length > 2"
+            class="badge b-round"
+            :title="b.ascendancies.slice(2).join(', ')"
+          >
+            +{{ b.ascendancies.length - 2 }}
+          </span>
         </span>
       </div>
     </div>
