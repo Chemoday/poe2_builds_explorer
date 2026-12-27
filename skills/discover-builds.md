@@ -25,7 +25,7 @@ Ask only if genuinely missing:
    - CLI: `../../poe2brain/.venv/bin/poe2 <cmd> --json`
 
 ### Verified SQLite Schema Gotchas (Save Turns)
-- `uniques`: `id, name, base_type, slot_category, req_level, implicits_json, explicits_json, is_live_poe2, dds_file` (note: **Foci use `slot_category = 'focii'`**, not `'focus'`, and level is **`req_level`**, not `required_level`).
+- `uniques`: `id, name, base_type, slot_category, req_level, implicits_json, explicits_json, is_live_poe2, drop_source, dds_file` (note: **Foci use `slot_category = 'focii'`**, not `'focus'`, and level is **`req_level`**, not `required_level`). `drop_source = 'No longer obtainable'` is a **warning, not a filter**: `The Fallen Formation` and `Thunderstep` carry it but are widely used, while `The Deepest Tower` and `Blessed Bonds` really are gone. Confirm with the `poe2scout` price, the live ladder, and Trade2.
 - `gems`: `name, gem_kind, support_tier, required_level, tags_json, description, quality_stats_json, is_live_poe2, dds_file` (use `ORDER BY is_live_poe2 DESC`; unique-granted skills often have `is_live_poe2 = 0` but still hold valid descriptions!).
 - `passive_nodes`: `node_id, name, is_keystone, is_notable, is_ascendancy, ascendancy_name, stats_json, connections_json` (prefer `is_ascendancy ASC` on name collisions like `Avalanche`).
 - `augments`: `name, augment_type, slot_effects_json, bonded_effects_json, dds_file` (NOT `stats_json`).
@@ -47,7 +47,7 @@ Ask only if genuinely missing:
 
 ### Pass 1 — Patch Feed, Discovery CLI & Live Meta Landscape
 1. Run `poe2` discovery tools (skip network calls if offline/sandboxed):
-   - `../../poe2brain/.venv/bin/poe2 discover run --live --top-k 5 --json` (note: `poe2 discover --json` without `run` fails; use `--top-k 5` or larger as needed to inspect ranked interaction hypotheses matching the class/theme).
+   - `../../poe2brain/.venv/bin/poe2 discover run --live --top-k 1000 --json > <temp-file>` (the default returns only 20 hypotheses; save to a temporary file and filter by class/theme instead of printing it; `poe2 discover --json` without `run` fails).
    - `../../poe2brain/.venv/bin/poe2 wiki sleepers --json` (for fresh patch ideas).
 2. Scan `patch_feed/notes.sqlite` for **new, reworked, buffed, nerfed, or bug-fixed** uniques, skills, lineage supports, keystones, and ascendancies matching the target class/idea:
    - Watch for **DB drift** where `poe2.sqlite` still holds pre-patch wording (e.g., `Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`).
@@ -68,7 +68,13 @@ Run focused read-only Python sweeps over `poe2.sqlite` to find synergies missed 
    - **Pro Proof** (`1–6` builds in `builds.sqlite` — record character name, `mode`, + `ninja_url`)
    - **Not seen in sample** (when class sample `n >= ~30` and `0` hits; write `"Not seen in sample (0/N <Class> <mode>, <YYYY-MM-DD>)"`, set `status: "needs_test"`, and never invent a `poe.ninja` URL!)
    - **Sample too small** (when class sample `n < ~30` — write `"sample too small (n=X)"` without any rarity label)
-   - **True Sleeper** — reserve this label **only** after verifying absence on live `poe.ninja` / ladder.
+   - **Rare on ladder** — live count above `0` but below `1%` of the ascendancy. Always give numbers, scope and date: `Live ladder (item only): 13/10,241 ascended Sorceress; 159/248,394 total (poe.ninja, 2026-12-27)`.
+   - **True Sleeper** — `0` live characters with the **combo** (not just one item), confirmed by the live ladder check below.
+7. **Live ladder check (shortlisted candidates only, needs a browser):** open `https://poe.ninja/poe2/builds/conquerorsofwraeclast?<filters>` and read `Found N characters`.
+   - `class=<Ascendancy>`: use the ascendancy, never the base class (`class=Sorceress` returns only unascended characters; `ninja_search_url` from `poe2 ninja search --class` has the same flaw). Sum the ascendancies for a class total.
+   - `items=<Unique>` or `items=A,B` (both equipped); `skills=<Skill>`; `allskills=<Gem>` also covers supports. Filters combine with `&`. `support=` / `supports=` do nothing.
+   - **Unknown names and parameters are silently ignored.** Record the count without the new filter first: if adding it does not change the number, report `not verified`, never a result. A real `0` means the name was recognized.
+   - A count shows who uses the items, not who plays the build: open 2–3 characters before claiming the same build exists.
 
 ### Pass 3 — Fact-Check, Trap Audit & Pricing
 Before writing any card, try to **break** every synergy:
@@ -108,7 +114,7 @@ Before writing any card, try to **break** every synergy:
 ## Multi-Pass Execution Strategy
 - Stop adding breadth once new sweeps hit steep diminishing returns (typically 2–3 rounds: Pass 1–2 broad → Pass 3 niche augments/cross-class/lineage → finalize traps + `League Meta`).
 - In the final reply, report:
-  1. Count of new cards added (`League Meta` / `Pro Proof` / `Sleeper 0/N` / `Traps`).
+  1. Count of new cards added (`League Meta` / `Pro Proof` / `Rare on ladder` / `Not seen in sample` / `True Sleeper` / `Traps`).
   2. Top 3–5 standouts with honest caveats and what to verify in-game.
   3. Any `patch_drift` overrides added to `data/entity_overrides.json`.
   4. Confirmation of `npm run verify` output and git commit hash.

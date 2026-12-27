@@ -16,10 +16,10 @@
   "category": "elemental",
   "round": "R3",
   "isNewPatch": true,
-  "status": "needs_test",
-  "statusNote": "The Pandemonius (2× в builds.sqlite на Witchhunter!), The Deepest Tower (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27), Blessed Bonds и Moment of Vulnerability проверены в poe2.sqlite.",
+  "status": "deprecated",
+  "statusNote": "DEPRECATED (2026-12-27): The Deepest Tower and Blessed Bonds are currently unobtainable: 0 Trade2 listings, unknown to poe.ninja filters, no poe2scout price. The build cannot be assembled as written. The Pandemonius (2× в builds.sqlite на Witchhunter!), The Deepest Tower (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27), Blessed Bonds и Moment of Vulnerability проверены в poe2.sqlite.",
   "tags": [
-    "Not seen in sample",
+    "Deprecated",
     "Always Low-Life",
     "1.0.0 Rework",
     "Execute III"
@@ -87,7 +87,7 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

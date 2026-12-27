@@ -17,9 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Spirit Mirror of Refraction проверен отдельно от понерфленного Atziri's Rule.",
+  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Spirit Mirror of Refraction проверен отдельно от понерфленного Atziri's Rule. Live ladder (item only): Redflare Conduit 1/10,241 ascended Sorceress; 423/248,394 total. Combo: Redflare Conduit + Serpent's Egg 277 total, all classes (poe.ninja, 2026-12-27).",
   "tags": [
-    "Not seen in sample",
+    "Rare on Sorceress",
     "1.0.0 Power Stack",
     "Projectile Nova",
     "Risky"
@@ -88,7 +88,7 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null

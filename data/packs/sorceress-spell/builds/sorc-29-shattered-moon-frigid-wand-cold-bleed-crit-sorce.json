@@ -16,9 +16,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Shattered Moon — новый 1.0.0 Frigid Wand (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27). Точные моды проверены в poe2.sqlite + patch_feed; проверить в игре скейлинг Bloodmoon Crystals от Spell/Cold.",
+  "statusNote": "Shattered Moon — новый 1.0.0 Frigid Wand (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27). Точные моды проверены в poe2.sqlite + patch_feed; проверить в игре скейлинг Bloodmoon Crystals от Spell/Cold. Live ladder (item only): Shattered Moon 13/10,241 ascended Sorceress; 159/248,394 total. Combo: Shattered Moon + The Pandemonius 3 total; Shattered Moon + Apron of Emiran 0 (poe.ninja, 2026-12-27).",
   "tags": [
-    "Not seen in sample",
+    "Rare on ladder",
     "New 1.0.0 Wand",
     "Cold-Bleed",
     "Crit Spell"
@@ -99,7 +99,7 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": {

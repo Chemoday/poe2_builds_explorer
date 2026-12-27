@@ -17,9 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Idle Hands (реворк 1.0.0) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Demon Magus используют 6 топов Lv97 (GoblinDeez_, 奔波霸的霸 и др.)!",
+  "statusNote": "Idle Hands (реворк 1.0.0) — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); Demon Magus используют 6 топов Lv97 (GoblinDeez_, 奔波霸的霸 и др.)! Live ladder (item only): Idle Hands 12/10,241 ascended Sorceress; 45/248,394 total. Combo: Idle Hands + Demon Magus 6 total (poe.ninja, 2026-12-27).",
   "tags": [
-    "Not seen in sample",
+    "Rare on ladder",
     "1.0.0 Rework",
     "Clone Army",
     "Demon Magus"
@@ -88,7 +88,7 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null,

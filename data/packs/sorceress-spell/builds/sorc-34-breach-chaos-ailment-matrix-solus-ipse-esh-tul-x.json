@@ -17,9 +17,9 @@
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Tul's Stillness уже в 5 билдах, Esh's Radiance — в 2 (Laxzethor L97 Lich, dablinkyyyy L95 Oracle), The Unborn Lich — у PadsTheMage L92; не найден в выборке только Solus Ipse (0/38 Sorceress sc_trade, 2026-12-27).",
+  "statusNote": "Tul's Stillness уже в 5 билдах, Esh's Radiance — в 2 (Laxzethor L97 Lich, dablinkyyyy L95 Oracle), The Unborn Lich — у PadsTheMage L92; не найден в выборке только Solus Ipse (0/38 Sorceress sc_trade, 2026-12-27). Live ladder (item only): Solus Ipse 4/10,241 ascended Sorceress; 22/248,394 total. Combo with Esh's Radiance / Tul's Stillness not verified (poe.ninja, 2026-12-27).",
   "tags": [
-    "Sleeper Solus Ipse",
+    "Rare on ladder: Solus Ipse",
     "3× Lineage",
     "Chaos Ailments",
     "Pro Proof"
@@ -91,7 +91,7 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null,

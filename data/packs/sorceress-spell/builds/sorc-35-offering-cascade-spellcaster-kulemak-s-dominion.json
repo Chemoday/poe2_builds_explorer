@@ -16,9 +16,9 @@
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Оба Lineage-саппорта (Kulemak's Dominion, Guatelitzi's Ablation) и все Covenants — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); тексты проверены в poe2.sqlite.",
+  "statusNote": "Оба Lineage-саппорта (Kulemak's Dominion, Guatelitzi's Ablation) и все Covenants — Not seen in sample (0/38 Sorceress sc_trade, 2026-12-27); тексты проверены в poe2.sqlite. Live ladder (gem only): Kulemak's Dominion 3/10,241 ascended Sorceress, 24/248,394 total; Guatelitzi's Ablation 49/10,241 ascended Sorceress (48 of them Chronomancer), 123/248,394 total. Combo of both: 3 total (poe.ninja, 2026-12-27).",
   "tags": [
-    "Not seen in sample",
+    "Rare on ladder",
     "Offering Cascade",
     "Boss Overlap",
     "Power Charge"
@@ -86,7 +86,7 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
+    "updatedBy": "claude",
     "pobCodePath": null
   },
   "deepGuide": null
