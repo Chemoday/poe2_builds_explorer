@@ -15,7 +15,7 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "OVER BUDGET: built around Runeseeker's Call (about 286 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. Kept as an idea; a version without it has not been checked. Pro Proof (sc_trade): Ezomyte_Kimchi (L98, 20,736 EHP, 1,466 Life / 2,828 ES, 145 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "statusNote": "OVER BUDGET at full strength. Rough PoB2 comparison on the reference character (2026-12-28, Gas Arrow, percentages only): Runeseeker's Call (about 286 div cached) replaced by a good rare Wand costs about 1/3 of DPS (about 1/4 with a near-perfect one), so it is an upgrade, not a requirement. Without any chase item, and without Elemental Conflux, which needs Atziri's Communion for Spirit, about half of DPS is left (roughly 107k to 49k) with about 15k EHP: it works, but it is weak. Attributes and Spirit did not add up in the imported snapshot, so treat the numbers as approximate. Pro Proof (sc_trade): Ezomyte_Kimchi (L98, 20,736 EHP, 1,466 Life / 2,828 ES, 145 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
   "tags": [
     "Over budget",
     "Pro Proof",
@@ -39,7 +39,6 @@
     "Arcane Archery"
   ],
   "keyUniques": [
-    "Runeseeker's Call",
     "The Flame of Hope",
     "Pragmatism",
     "The Fall of the Axe",
@@ -77,7 +76,8 @@
     "Atziri's Communion",
     "Kalisa's Crescendo",
     "Khatal's Rejuvenation",
-    "Elemental Armament II"
+    "Elemental Armament II",
+    "Perfect Glacial Rune"
   ],
   "flow": [
     [
@@ -101,7 +101,8 @@
     "Verified <code>sc_trade</code> reference (<b>Ezomyte_Kimchi</b>, L98, <b>20,736 EHP</b>, 1,466 Life / 2,828 ES, 145 Spirit): demonstrates how close [[Arcane Archery]] is to Shadow start (<b><code>d=11</code></b> — Shadow's closest Keystone!), enabling a Bow + Wand hybrid.",
     "Combines [[The Flame of Hope]] (~105.2 ex) and [[Runeseeker's Call]] (~64.47 div, Runes only!) with [[Pragmatism]] (~5.10 div) and elemental [[Gas Arrow]] scaling (<code>1.0.0</code> buffed Gas Arrow explosion to 307–876% Attack Damage!), NOT a pure Poison build.",
     "Uses [[Target: Cadigan's Forge]] (note <code>1.0.1</code> base-reservation nerf!) with [[Remnants of Kalguur]] ([[Khatal's Rejuvenation]]), [[Expert Planning]] (+1 Cooldown Use / 30% CDR), and [[Stolen Sight]].",
-    "Cross-class note: bow-poison and [[The Flame of Hope]] concepts overlap with <code>ranger-bow-spear</code>, but [[Infiltrator]] uniquely adds [[Expert Planning]] + Runic Ward + [[Stolen Sight]] utility."
+    "Cross-class note: bow-poison and [[The Flame of Hope]] concepts overlap with <code>ranger-bow-spear</code>, but [[Infiltrator]] uniquely adds [[Expert Planning]] + Runic Ward + [[Stolen Sight]] utility.",
+    "<b>Rare Wand instead of [[Runeseeker's Call]]:</b> the build needs a Wand that gives <code>Gain % of Damage as Extra</code> (halved by [[Arcane Archery]]), not this exact unique. Look for two or three such prefixes plus [[Perfect Glacial Rune]] in the sockets."
   ],
   "caveats": [
     "Extreme chase budget: [[Mageblood]] (~346.51 div), [[Atziri's Communion]] (~111.01 div), [[Runeseeker's Call]] (~64.47 div), [[Dialla's Desire]] (~47.36 div), [[Vorana's Siege]] (~20.18 div), [[The Fall of the Axe]] (~5.88 div), plus [[Pragmatism]] (~5.10 div).",
