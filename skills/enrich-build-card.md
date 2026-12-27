@@ -4,8 +4,16 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 
 ## Target Selection
 1. Read `public/data/incomplete_queue.json`.
-2. Pick **one** card (`file` points directly to `data/packs/<packId>/builds/<build-id>.json`).
+2. Pick **one** card, or two if the user asked for both (`file` points directly to `data/packs/<packId>/builds/<build-id>.json`).
 3. Do **not** modify trap cards (`kind: "trap"` — they are intentionally excluded from the queue).
+
+## Live Check (Required Before Filling `deepGuide`)
+1. **`poe.ninja` ladder** (browser, at least 2.5 s between requests; filter rules are in [discover-builds.md](discover-builds.md), Pass 2, step 7):
+   - Use `class=<Ascendancy>` and check the **combo** (`items=A,B`, `allskills=A,B`), not one item.
+   - Run a control query with a made-up name: it must return the unfiltered count, which shows what an ignored filter looks like.
+   - Open 2–3 characters and confirm they really play this combo. Write the count, denominator and date into `statusNote`, and the real URLs into `referenceLinks`.
+2. **Trade2** for the key uniques: `poe2 trade picks --unique "<Name>" --json`. Mandatory for `No longer obtainable` or `0 ex` in the cache. Cached prices can be far off (`The Flame of Hope`: 15 ex cached, about 110 ex live on 2026-12-27). Next to any specific lot give `account_name` and price.
+3. If a check is impossible, write `not verified`. If the facts contradict the card, fix the card and tell the user.
 
 ## Required `deepGuide` Sections (All 5 Needed for `detailLevel: "full"`)
 1. **`skills`** — array of `{ name, role, meta, coreGems[], altGems[], notes }`
@@ -26,6 +34,6 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 - Check `data/entity_overrides.json` for patch-drift items (`Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`, `Mórrigan's Insight`).
 - Run `npm run verify` — confirm:
   - `SYNC OK` with `0` missing entities/tokens;
-  - `fullCount` incremented by `+1` and `incomplete_queue.json` shrunk by `-1`;
+  - `fullCount` incremented by `+1` and `incomplete_queue.json` shrunk by `-1` (per card);
   - Vitest + `vue-tsc` + `vite build` all green.
 - Commit only the updated card file (`data/packs/<packId>/builds/<build-id>.json`) and regenerated `public/data/*.json` if tracked.

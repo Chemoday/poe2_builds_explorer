@@ -14,6 +14,14 @@ Ask only if genuinely missing:
 
 ---
 
+## Tiers
+| Tier | Scope | Browser / Trade2 | Writing | Verify |
+|---|---|---|---|---|
+| **1: `brief`** | Broad sweep of a class/ascendancy, `deepGuide: null` | No: local DBs and caches only | All approved cards in one batch | One `sync`, one audit, one `npm run verify`, one commit |
+| **2: `full`** | 1–2 cards the user picked | Yes: live ladder + Trade2, see [enrich-build-card.md](enrich-build-card.md) | Target cards only | One `npm run verify`, one commit |
+
+This playbook is Tier 1. Approval still comes first (Pass 4, step 1).
+
 ## Preflight (Avoid Duplicates & Know Your DB)
 1. Read `public/data/manifest.json` and list existing cards in `data/packs/<packId>/builds/` (or create `data/packs/<new-pack-id>/pack.json` + `builds/` if starting a new class/theme).
 2. Read `data/schema/build-pack.schema.json` and `data/entity_overrides.json`.
@@ -70,7 +78,7 @@ Run focused read-only Python sweeps over `poe2.sqlite` to find synergies missed 
    - **Sample too small** (when class sample `n < ~30` — write `"sample too small (n=X)"` without any rarity label)
    - **Rare on ladder** — live count above `0` but below `1%` of the ascendancy. Always give numbers, scope and date: `Live ladder (item only): 13/10,241 ascended Sorceress; 159/248,394 total (poe.ninja, 2026-12-27)`.
    - **True Sleeper** — `0` live characters with the **combo** (not just one item), confirmed by the live ladder check below.
-7. **Live ladder check (shortlisted candidates only, needs a browser):** open `https://poe.ninja/poe2/builds/conquerorsofwraeclast?<filters>` and read `Found N characters`.
+7. **Live ladder check (optional for `brief`; required for `True Sleeper`, `Rare on ladder`, ladder-based `League Meta` and `full`):** check only the top 3–5 candidates and pause at least 2.5 s between `poe.ninja` requests. Open `https://poe.ninja/poe2/builds/conquerorsofwraeclast?<filters>` and read `Found N characters`.
    - `class=<Ascendancy>`: use the ascendancy, never the base class (`class=Sorceress` returns only unascended characters; `ninja_search_url` from `poe2 ninja search --class` has the same flaw). Sum the ascendancies for a class total.
    - `items=<Unique>` or `items=A,B` (both equipped); `skills=<Skill>`; `allskills=<Gem>` also covers supports. Filters combine with `&`. `support=` / `supports=` do nothing.
    - **Unknown names and parameters are silently ignored.** Record the count without the new filter first: if adding it does not change the number, report `not verified`, never a result. A real `0` means the name was recognized.
@@ -101,13 +109,27 @@ Before writing any card, try to **break** every synergy:
    - Attach `referenceLinks` ONLY when extracted from real `builds.sqlite` / verified sources (`https://` only).
    - Leave `deepGuide: null` for `brief` cards (or populate all 5 sections for top 1–2 picks using [enrich-build-card.md](enrich-build-card.md) + [add-passive-tree-pob.md](add-passive-tree-pob.md)).
 3. Keep `data/packs/<packId>/pack.json` metadata (`updatedAt`, `description`) accurate.
-4. Run:
+4. Audit the new cards (allow a non-Latin player nickname only if you know it is one):
+   ```bash
+   python3 - <pack-id> <<'PY'
+   import glob, json, re, sys
+   cyr = re.compile(r"[\u0400-\u04FF]+")
+   for p in sorted(glob.glob(f"data/packs/{sys.argv[1]}/builds/*.json")):
+       txt = open(p, encoding="utf-8").read()
+       d = json.loads(txt)
+       if cyr.search(txt): print("CYRILLIC", d["id"], set(cyr.findall(txt)))
+       if "True Sleeper" in txt: print("CHECK LIVE LADDER PROOF", d["id"])
+       if d["kind"] == "trap" and any(v is not None for v in d["profile"].values()): print("TRAP PROFILE", d["id"])
+   PY
+   ```
+   Update the pack count in `README.md` (`data/packs/` line).
+5. Run:
    ```bash
    cd /home/chemoday/projects/poe2char/my_tools/build_atlas
    npm run verify
    ```
    Fix any missing entities, unlinked tokens, override warnings, or test failures before committing.
-5. Stage and commit **only** the intended new/updated pack files, overrides (if changed), and regenerated `public/data/*.json` (never use `git add -A`).
+6. Stage and commit **only** the intended new/updated pack files, overrides (if changed), and regenerated `public/data/*.json` (never use `git add -A`).
 
 ---
 
