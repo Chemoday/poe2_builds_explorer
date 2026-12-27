@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-104-firestorm-4-38-1-0-0-stormweaver-call-of-the-bro",
+  "legacyId": 104,
+  "kind": "build",
+  "title": "Firestorm (4/38, бафф 1.0.0!): Stormweaver и Call of the Brotherhood",
+  "short": "Ап базы до 133–200 на Lv20; живые версии на The Whispering Ice, Mageblood и Call of the Brotherhood",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "builds.sqlite (n=4: 3 Stormweaver, 1 Varashta). Патч 1.0.0 баффнул Firestorm (111–167 → 133–200 на L20) и Ice Bolts.",
+  "tags": [
+    "Meta #4",
+    "1.0.0 Buff",
+    "3-Infusion",
+    "Lv97"
+  ],
+  "primaryIcons": [
+    "Firestorm",
+    "Call of the Brotherhood",
+    "Lundara's Gale"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Firestorm",
+    "The Whispering Ice",
+    "Icestorm",
+    "Heart of Ice",
+    "Elemental Storm",
+    "Tempest Caller",
+    "Multiplying Squalls",
+    "Refracted Infusion",
+    "Storm's Recollection",
+    "Zarokh's Refrain",
+    "Zarokh's Revolt",
+    "Lundara's Gale",
+    "Morrigan's Insight",
+    "Uhtred's Constellation",
+    "Call of the Brotherhood",
+    "Elemental Equilibrium",
+    "Byrnabas",
+    "Beira's Anguish",
+    "Splintering Ice",
+    "Frost Wall",
+    "Mind Over Matter",
+    "Chaos Inoculation",
+    "Dominion",
+    "Thin Ice",
+    "Kalandra's Touch",
+    "Nascent Hope",
+    "The Fall of the Axe",
+    "Lavianga's Spirits",
+    "Pale Sovereign's Demand"
+  ],
+  "flow": [
+    [
+      "Firestorm",
+      "1.0.0 бафф урона (133–200 Lv20) + потребляет ВСЕ 3 типа Infusion!"
+    ],
+    [
+      "Icestorm",
+      "У Lv97 Stormweaver идёт с [[Lundara's Gale]] + [[Zarokh's Revolt]]"
+    ],
+    [
+      "Call of the Brotherhood",
+      "Вариант MrTitan_Sorc: 100% Lightning→Cold + [[Elemental Equilibrium]]"
+    ],
+    [
+      "Elemental Storm",
+      "[[Morrigan's Insight]] + <code>Shock</code> добивает сингл-таргет"
+    ]
+  ],
+  "mechanics": [
+    "Патч <b>1.0.0</b> поднял базу [[Firestorm]] (<code>111–167 → 133–200</code> на Lv20) и Ice Bolts (<code>27–40 → 32–48</code> на Lv11). Потребляет все 3 стихии Infusion: Fire (радиус), Lightning (молнии), Cold (ледяные болты).",
+    "<b>只會玩法師</b> ([[Stormweaver]] Lv97): 24,699 EHP, <b>10,676 ES</b>, [[The Whispering Ice]] + <code>Mageblood</code>, [[Firestorm]] с [[Zarokh's Refrain]], [[Icestorm]] с [[Lundara's Gale]] + [[Zarokh's Revolt]], [[Frost Wall]] с [[Uhtred's Constellation]], <code>Trinity</code> с <code>Atziri's Communion</code> + <code>Atmospheric Mana</code>.",
+    "<b>MrTitan_Sorc</b> ([[Disciple of Varashta]] Lv92): 18,747 EHP, 6,702 ES, CI, [[Call of the Brotherhood]] + [[Elemental Equilibrium]] + [[Byrnabas]] (<code>Storm Caster</code>). <b>BeatRox</b> ([[Stormweaver]] Lv94): CI + [[Mind Over Matter]] + [[Splintering Ice]] на [[Frost Wall]]."
+  ],
+  "caveats": [
+    "Без [[Refracted Infusion]] / [[Siphon Elements]] / [[Frost Bomb]] шторм не добирает 3 типа Infusion и теряет львиную долю силы.",
+    "У [[Stormweaver]] медиана EHP ниже [[Disciple of Varashta]] (18.4k против 25.4k в снэпшоте)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 5,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

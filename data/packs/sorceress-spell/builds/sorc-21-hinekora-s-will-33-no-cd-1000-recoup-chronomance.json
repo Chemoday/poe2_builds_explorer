@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-21-hinekora-s-will-33-no-cd-1000-recoup-chronomance",
+  "legacyId": 21,
+  "kind": "build",
+  "title": "Hinekora's Will (33% No-CD + 1000% Recoup!) Chronomancer",
+  "short": "Новый 1.0.0 Stellar Amulet: 33% не тратить Cooldown + 1000% скорость Recoup + Future-Past!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer"
+  ],
+  "category": "trigger",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Hinekora's Will и Future-Past проверены в poe2.sqlite + patch_feed 1.0.0; проверить в игре, работает ли 33% no-CD на Zarokh's Refrain/Revolt и Uhtred's Constellation!",
+  "tags": [
+    "New 1.0.0",
+    "33% No-CD",
+    "1000% Recoup",
+    "Chronomancer"
+  ],
+  "primaryIcons": [
+    "Hinekora's Will",
+    "Future-Past",
+    "Zarokh's Refrain"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Chronomancer",
+    "Hinekora's Will",
+    "Future-Past",
+    "Now and Again",
+    "Phased Form",
+    "Quicksand Hourglass",
+    "Zarokh's Refrain",
+    "Zarokh's Revolt",
+    "Uhtred's Constellation",
+    "Frost Wall",
+    "Comet",
+    "Mind Over Matter",
+    "Eldritch Battery",
+    "Time Snap"
+  ],
+  "flow": [
+    [
+      "Hinekora's Will",
+      "<b>33% шанс не тратить Cooldown</b> + +1 All Spell!"
+    ],
+    [
+      "Zarokh's Refrain",
+      "Тройной Echo-нюк с CD (1 из 3 кастов бесплатный без отката!)"
+    ],
+    [
+      "Phased Form",
+      "Отсрочка урона + 20–30% Recoup с <b>33% × 1000% Recoup Speed!</b>"
+    ],
+    [
+      "Now and Again",
+      "Стек с родным сбросом CD [[Chronomancer]]!"
+    ]
+  ],
+  "mechanics": [
+    "[[Hinekora's Will]] (новый <b>1.0.0</b> <code>Stellar Amulet</code>, Lv44): +1 All Spell, 20–30% Damage Recouped as Life и Mana, <b>33% chance to not expend Cooldowns when used</b>, <b>33% chance for Recouped Life or Mana to have 1000% increased Recoup Speed</b>!",
+    "Поверх этого [[Chronomancer]] даёт [[Phased Form]] (растягивает входящие хиты) + [[Now and Again]] (ещё шанс сброса отката) — практически бесконечные откаты на [[Comet]] с [[Zarokh's Refrain]], [[Frost Wall]] с [[Uhtred's Constellation]] и <code>Time Freeze</code>/[[Time Snap]]!",
+    "1000% Recoup Speed превращает медленный Recoup (8s) в почти мгновенный хил/реген маны (сильно усиливает гибридный Life/Mana танк через [[Mind Over Matter]])."
+  ],
+  "caveats": [
+    "Встроенный скилл [[Future-Past]] <b>мешает избегать хитов во время Dodge Roll</b> (внимательно на босс-ваншотах!), а с Q ещё и жертвует Undead-миньонами при касте.",
+    "Если играть через CI (1 HP), Life Recoup бесполезен — выгоднее гибрид Life + [[Mind Over Matter]] или ES/Mana Recoup. Проверить точное взаимодействие 33% no-CD с CD от Lineage-гемов!"
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": 4,
+    "boss": 5,
+    "budget": 2,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

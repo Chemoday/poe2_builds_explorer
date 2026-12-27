@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-13-stealth-snipe-fidelio-called-shots-curtain-call",
+  "legacyId": 13,
+  "kind": "build",
+  "title": "Stealth-Snipe + Fidelio + Called Shots (Curtain Call + Surprised)",
+  "short": "Авто-метки триггерят Stealth и Lucky Crit, а Snipe не срывает Stealth",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "bow",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Fidelio / Curtain Call и 1.0.0 Stealth-правило Snipe проверять в игре.",
+  "tags": [
+    "1.0.0 New",
+    "Stealth",
+    "Ambush",
+    "Lucky Crit",
+    "Marks"
+  ],
+  "primaryIcons": [
+    "Fidelio",
+    "Snipe",
+    "Sorrowshroud"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Fidelio",
+    "Called Shots",
+    "Snipe",
+    "Sorrowshroud",
+    "Atsak's Sight",
+    "Nightwalker",
+    "Silent Steps",
+    "Shroud",
+    "Eclipse",
+    "Quipolatl's Thesis",
+    "Surprised",
+    "Explosive Retreat",
+    "Beguiling Shades"
+  ],
+  "flow": [
+    [
+      "Called Shots (авто-Marks)",
+      "Активация метки триггерит Curtain Call"
+    ],
+    [
+      "Curtain Call (0.5s CD)",
+      "Вход в Stealth + 2s нельзя обнаружить"
+    ],
+    [
+      "Snipe (1.0.0)",
+      "Зарядка НЕ срывает Stealth до выстрела"
+    ],
+    [
+      "Релиз по врагу",
+      "Ambush + Surprised (Lucky Crit) + Lucky Deflect"
+    ]
+  ],
+  "mechanics": [
+    "В 1.0.0 [[Snipe]] получил `Does not break Stealth until released`.",
+    "[[Fidelio]] (Shaded Mask, Lv54) при активации меток (от [[Called Shots]]!) автоматически триггерит Curtain Call (`0.5s` CD, 2s необнаружимости в Stealth), при выходе из Stealth даёт **Lucky Deflect** и вешает [[Surprised]] (Lucky Crit Chance!).",
+    "Добивается [[Sorrowshroud]] (+30–50% Crit с Ambushing), нотаблом [[Silent Steps]] (+40% Crit Dmg Bonus с Ambushing), [[Nightwalker]] (+2 Shade Limit) или шлемом [[Atsak's Sight]] (Ambushing Hits накладывают Poison)."
+  ],
+  "caveats": [
+    "Шлем [[Fidelio]] занимает тот же слот, что [[Quipolatl's Thesis]] или [[Assailum]] — выбирать между Curtain Call и авто-Glory [[Eclipse]] / окном Perfect Timing (последнее решается флаконом [[Opportunity]]!)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

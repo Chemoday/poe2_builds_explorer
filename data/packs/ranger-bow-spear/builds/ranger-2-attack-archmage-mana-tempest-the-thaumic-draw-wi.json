@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-2-attack-archmage-mana-tempest-the-thaumic-draw-wi",
+  "legacyId": 2,
+  "kind": "build",
+  "title": "Attack-Archmage + Mana Tempest: The Thaumic Draw + Widowhail",
+  "short": "Перенос Archmage и Mana Tempest на атаки + разгон колчана ×3.5",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "The Thaumic Draw ещё нет в Data/Uniques/ pinned PoB2.",
+  "tags": [
+    "1.0.0 New",
+    "Mana-Stack",
+    "Widowhail",
+    "Lightning",
+    "Нужен тест в игре"
+  ],
+  "primaryIcons": [
+    "The Thaumic Draw",
+    "Widowhail",
+    "Archmage"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Thaumic Draw",
+    "Widowhail",
+    "Archmage",
+    "Mana Tempest",
+    "Path Seeker",
+    "Traveller's Wisdom",
+    "Enduring Elixirs",
+    "Celestial Concoction",
+    "The Cup Runneth Over",
+    "Embitter",
+    "Lightning Arrow",
+    "Stormcaller Arrow"
+  ],
+  "flow": [
+    [
+      "Path Seeker → Sorceress",
+      "Мана, MoM/EB, +4 очка"
+    ],
+    [
+      "Widowhail (250%)",
+      "×3.5 к бонусам Quiver"
+    ],
+    [
+      "The Thaumic Draw",
+      "Archmage + Mana Tempest на Attacks"
+    ],
+    [
+      "Mana Leech + Flask",
+      "Сустейн дренажа Tempest"
+    ]
+  ],
+  "mechanics": [
+    "[[The Thaumic Draw]] (Lv60) даёт Level 14 [[Archmage]] (4% Extra Lightning за 100 max Mana, 100 Spirit) и Level 14 [[Mana Tempest]] (+66% Extra Lightning, Split +2 на L14), **переносит их эффекты на Attacks** и добавляет Mana Leech с Lightning.",
+    "[[Widowhail]] (150–250%) разгоняет плоские статы одного колчана до **525–875** flat Mana, **35–56%** AS и **280–350%** Mana Recovery from Flasks.",
+    "[[Pathfinder]] через [[Path Seeker]] (выход в Sorceress + 4 очка) легко добирается до мана-кластеров, [[Celestial Concoction]] и [[Traveller's Wisdom]] (5% Cost Efficiency / Damage на мелких атрибутах).",
+    "Можно скомбинировать с [[Embitter]] (#27), превратив весь Extra Lightning в Extra Cold под [[The Pandemonius]]."
+  ],
+  "caveats": [
+    "Проверить в игре, как [[Archmage]] (+6.7% max Mana к стоимости) и [[Mana Tempest]] считают манакост Attack-скиллов.",
+    "Проверить, какие именно строки [[The Thaumic Draw]] масштабируются [[Widowhail]]."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

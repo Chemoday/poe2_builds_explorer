@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-31-temporalis-choir-of-the-storm-esh-s-prowess-atzi",
+  "legacyId": 31,
+  "kind": "build",
+  "title": "Temporalis + Choir of the Storm + Esh's Prowess + Atziri's Impatience",
+  "short": "Флэт -1..-2s CD + 100% CDR + крит-молния игнорит Res и роллит ТОЛЬКО min/max!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "trigger",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Пруф в builds.sqlite (3× Lv96–97 с Temporalis, 2× Oracle с Choir of the Storm + Esh's Prowess!). Atziri's Impatience и Sacrosanctum проверены в poe2.sqlite.",
+  "tags": [
+    "T0 Chase",
+    "Flat -CD",
+    "Crit Bolt",
+    "Pro Proof"
+  ],
+  "primaryIcons": [
+    "Temporalis",
+    "Choir of the Storm",
+    "Esh's Prowess"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Chronomancer",
+    "Temporalis",
+    "Choir of the Storm",
+    "Lightning Bolt",
+    "Esh's Prowess",
+    "Atziri's Impatience",
+    "Sacrosanctum",
+    "Hinekora's Will",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Time Snap",
+    "Phased Form",
+    "Execute III",
+    "Spell Cascade",
+    "Deliberation"
+  ],
+  "flow": [
+    [
+      "Temporalis",
+      "<b>-(1–2)s к базе Cooldown</b> + 5–30% Life/Mana Recoup!"
+    ],
+    [
+      "Choir of the Storm",
+      "Крит триггерит [[Lightning Bolt]] (криты игнорируют Lightning Res!)"
+    ],
+    [
+      "Esh's Prowess",
+      "+1 lvl + молния роллит <b>ТОЛЬКО min или max</b> (безумный пик!)"
+    ],
+    [
+      "Atziri's Impatience",
+      "Альтернатива: +100% CDR за цену 25% Life/ES/Mana за каст!"
+    ]
+  ],
+  "mechanics": [
+    "В <code>builds.sqlite</code> <b>двое Lv96–97 топов</b> (<code>드루한판</code>, <code>テンポラぶりんく</code>) крутят [[Temporalis]] + [[Choir of the Storm]] + [[Esh's Prowess]] на [[Lightning Bolt]] (4.1–4.4k Mana через [[Eldritch Battery]] + [[Mind Over Matter]]): крит-молния игнорирует Lightning Res, а с <code>-1..-2s</code> CD у [[Temporalis]] триггерится пулемётом!",
+    "Sorceress даёт сверху [[Stormweaver]] (двойной Shock от [[Strike Twice]]) или [[Chronomancer]] ([[Time Snap]] + [[Phased Form]]).",
+    "Бюджетный/альтернативный CDR-трюк: [[Atziri's Impatience]] (<b>+100% CDR</b>, но -25% Life/ES/Mana за каст) вместе с [[Sacrosanctum]] (Life Recoup → ES Recoup) и/или [[Hinekora's Will]] (1000% Recoup Speed)."
+  ],
+  "caveats": [
+    "[[Temporalis]] — ультра-дорогой T0 чейз-уник. <b>Не смешивать вслепую [[Atziri's Impatience]] с low-EHP мана-пулом</b>: потеря 25% Mana/ES/Life на каждом касте быстро обнулит щит!",
+    "С [[Esh's Prowess]] средний урон без Lucky/Crit перекоса сильно скачет (min = почти 0, max = ваншот)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 5,
+    "boss": 5,
+    "budget": 1,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

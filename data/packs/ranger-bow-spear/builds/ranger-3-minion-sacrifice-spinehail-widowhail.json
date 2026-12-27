@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-3-minion-sacrifice-spinehail-widowhail",
+  "legacyId": 3,
+  "kind": "build",
+  "title": "Minion-Sacrifice Лучник: Spinehail + Widowhail",
+  "short": "Жертва reviving-миньона → +2–3 стрелы, Pinning и +30–40% Extra Phys",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Spinehail ещё нет в Data/Uniques/ pinned PoB2.",
+  "tags": [
+    "1.0.0 New",
+    "Minion Hybrid",
+    "Widowhail",
+    "Pin",
+    "Нужен тест в игре"
+  ],
+  "primaryIcons": [
+    "Spinehail",
+    "Widowhail",
+    "Skeletal Warrior"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Spinehail",
+    "Widowhail",
+    "Skeletal Warrior",
+    "Skeletal Sniper",
+    "Darktongue's Reproach",
+    "Path Seeker",
+    "Combat Frenzy",
+    "Pin"
+  ],
+  "flow": [
+    [
+      "Reviving Minions",
+      "Skeletal Warriors / Snipers"
+    ],
+    [
+      "Spinehail",
+      "Жертва миньона на выстрел"
+    ],
+    [
+      "Бонус выстрела",
+      "+2–3 стрелы, Pinning, +30–40% Extra Phys"
+    ],
+    [
+      "Combat Frenzy / Bone Spire",
+      "Опц. комбо через Pin (#15)"
+    ]
+  ],
+  "mechanics": [
+    "[[Spinehail]] (Penetrating Quiver, Lv55) жертвует случайного Reviving Minion на атаку ради **+2–3 дополнительных стрел**, свойства **Pinning** и **+30–40% Extra Physical Damage**.",
+    "Сам колчан даёт (60–80)% faster Minion Revive и (40–60)% Reservation Efficiency миньонов + implicit +100% Surpassing Pierce.",
+    "Через [[Pin]] идеально связывается с [[Combat Frenzy]] (бесконечные Frenzy) и [[Darktongue's Reproach]] (см. #15)."
+  ],
+  "caveats": [
+    "Главный вопрос для теста в игре: множит ли [[Widowhail]] число жертвенных стрел (2–3), Extra Phys, Revive Speed и Reservation Efficiency, или только часть строк."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

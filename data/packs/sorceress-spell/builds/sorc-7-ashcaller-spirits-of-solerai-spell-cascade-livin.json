@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-7-ashcaller-spirits-of-solerai-spell-cascade-livin",
+  "legacyId": 7,
+  "kind": "build",
+  "title": "Ashcaller + Spirits of Solerai + Spell Cascade Living Bomb (1.0.0c–1.0.1)",
+  "short": "+50% Extra Fire, Ancestrally Boosted спеллы и неуязвимые огненные духи!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Ashcaller и Spirits of Solerai новые 1.0.0; Living Bomb обновлён в 1.0.0c и 1.0.1.",
+  "tags": [
+    "1.0.0 New",
+    "1.0.1 Buff",
+    "Infusion",
+    "Fire",
+    "Spirits"
+  ],
+  "primaryIcons": [
+    "Ashcaller",
+    "Spirits of Solerai",
+    "Living Bomb"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ashcaller",
+    "Spirits of Solerai",
+    "Burning Effigy",
+    "Living Bomb",
+    "Spell Cascade",
+    "Refracted Infusion",
+    "Storm's Recollection",
+    "Infusion of Power",
+    "Empowering Infusions",
+    "Everlasting Infusions",
+    "Infused Limits",
+    "Stormweaver",
+    "Fireball",
+    "Comet"
+  ],
+  "flow": [
+    [
+      "Living Bomb + Spell Cascade (1.0.0c)",
+      "Q 1.0.1: 30% more Ignite + Fire Infusions"
+    ],
+    [
+      "Ashcaller (Wand, Lv45)",
+      "+50% Extra Fire + 3 Ancestrally Boosted!"
+    ],
+    [
+      "Spirits of Solerai (1.0.0 Spirit)",
+      "Неуязвимые духи кастуют Spiritfire"
+    ],
+    [
+      "Refracted + Storm's Recollection",
+      "Двойные инфузии + повторный спавн"
+    ]
+  ],
+  "mechanics": [
+    "[[Ashcaller]] (новый 1.0.0 Searing Wand, Lv45): **+50% Extra Fire**, +118% inc Fire, `Burning Effigy` + `Spirits of Ngamahu`, и после Fire Infusion следующие **3 Fire-спелла — Ancestrally Boosted** (+20% эффекта за каждого Spirit of Ngamahu!).",
+    "[[Spirits of Solerai]] (новый 1.0.0 Sorceress Spirit-гем!): ваши Fire-спеллы спавнят **неуязвимых духов**, которые сами летят к врагам и кастуют Spiritfire.",
+    "[[Living Bomb]] в **1.0.0c** получил [[Spell Cascade]], а в **1.0.1** — Quality `30% more Ignite Magnitude` + бесконечный pickup range Fire Infusions!"
+  ],
+  "caveats": [
+    "Не путать с `Instruments of Power` (Varashta) — [[Ashcaller]] это Wand, носится с обычным редким ES-Focus на 100% эффективности."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

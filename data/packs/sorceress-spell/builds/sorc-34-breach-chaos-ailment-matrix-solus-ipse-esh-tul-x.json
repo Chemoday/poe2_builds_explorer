@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-34-breach-chaos-ailment-matrix-solus-ipse-esh-tul-x",
+  "legacyId": 34,
+  "kind": "build",
+  "title": "Breach-Chaos Ailment Matrix: Solus Ipse + Esh/Tul/Xoph + The Unborn Lich",
+  "short": "+40% Extra Chaos и Chaos→Freeze/Shock/Ignite + Solus Ipse (+2 копии каждого Lineage Support!)",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "chaos",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Tul's Stillness уже в 5 билдах, Esh's Radiance — в 2 (Laxzethor L97 Lich, dablinkyyyy L95 Oracle), The Unborn Lich — у PadsTheMage L92; Solus Ipse — 0/161 слипер!",
+  "tags": [
+    "Sleeper Solus Ipse",
+    "3× Lineage",
+    "Chaos Ailments",
+    "Pro Proof"
+  ],
+  "primaryIcons": [
+    "Solus Ipse",
+    "The Unborn Lich",
+    "Esh's Radiance"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Chronomancer",
+    "Solus Ipse",
+    "The Unborn Lich",
+    "Esh's Radiance",
+    "Tul's Stillness",
+    "Xoph's Pyre",
+    "Uul-Netol's Embrace",
+    "Original Sin",
+    "Feast of Flesh",
+    "Dark Effigy",
+    "Spark",
+    "His Scattering Calamity",
+    "Withering Disintegration",
+    "Chaos Inoculation",
+    "Sione's Temper",
+    "Ming's Heart",
+    "Evergrasping Ring"
+  ],
+  "flow": [
+    [
+      "Esh's Radiance",
+      "<b>+40% Lightning as Extra Chaos</b> + Chaos→Shock!"
+    ],
+    [
+      "Tul's Stillness",
+      "<b>+40% Cold as Extra Chaos</b> + Chaos→Freeze (5× в мете!)"
+    ],
+    [
+      "Solus Ipse",
+      "<b>Слипер 0/161!</b> +2 доп. копии КАЖДОГО Lineage Support в разных скиллах!"
+    ],
+    [
+      "The Unborn Lich",
+      "100–160% inc Chaos + 60–80% Desecrated + [[Original Sin]] (0 Chaos Res)!"
+    ]
+  ],
+  "mechanics": [
+    "Матрица Breach Lineage-саппортов даёт по <b>+40% стихии/физы как Extra Chaos</b> и разрешает этому Chaos-урону накладывать родной статус: [[Esh's Radiance]] (Shock), [[Tul's Stillness]] (Freeze), [[Xoph's Pyre]] (Ignite), [[Uul-Netol's Embrace]] (20% Armour Break)!",
+    "Обычно каждый Lineage ограничен 1 копией, НО шлем [[Solus Ipse]] (<code>Grand Visage</code>, улучшен в <b>1.0.0</b>, <code>0/161</code>!) открывает <b>+2 доп. копии КАЖДОГО Lineage Support</b> в разных скиллах — то есть сразу 3 скилла с [[Esh's Radiance]] / [[Tul's Stillness]] / [[Uhtred's Constellation]] / [[Sione's Temper]]!",
+    "Посох [[The Unborn Lich]] (<b>+100–160% Chaos / Elemental / Spell Phys</b>, +40–60 Spirit, -5..8% Chaos Res проклятым, <code>60–80%</code> Desecrated magn.!) + [[Original Sin]] (1.0.0: 0 Chaos Res) + [[Withering Disintegration]] (<code>d=16</code>)."
+  ],
+  "caveats": [
+    "[[Solus Ipse]] повышает требования к атрибутам на <b>+25%</b> для всей экипировки и гемов! На [[The Unborn Lich]] нет родного <code>+Spell Level</code> — сравнивать с топ-редким посохом в PoB2.",
+    "Если берёте [[Withering Disintegration]] (<code>no DoT</code>), не смешивайте с Ignite от [[Xoph's Pyre]]!"
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 5,
+    "boss": 5,
+    "budget": 2,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

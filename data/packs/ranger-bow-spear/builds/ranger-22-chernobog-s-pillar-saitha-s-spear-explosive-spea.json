@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-22-chernobog-s-pillar-saitha-s-spear-explosive-spea",
+  "legacyId": 22,
+  "kind": "build",
+  "title": "Chernobog's Pillar + Saitha's Spear + Explosive Spear (Block-Ignite)",
+  "short": "1% Extra Fire за 1% Block + 817% баффнутое копьё + двойной Aggravate",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Deadeye"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить 1.0.0 бафф Frenzy-версии Explosive Spear и двойной Aggravate в игре.",
+  "tags": [
+    "1.0.0 Buffed",
+    "Discover #178",
+    "Block",
+    "Ignite",
+    "Spear + Shield"
+  ],
+  "primaryIcons": [
+    "Chernobog's Pillar",
+    "Saitha's Spear",
+    "Explosive Spear"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Chernobog's Pillar",
+    "Saitha's Spear",
+    "Explosive Spear",
+    "Legacy of Chernobog's Pillar",
+    "Solerai's Radiance",
+    "Path Seeker",
+    "Sniper's Mark",
+    "Called Shots",
+    "Aggravated"
+  ],
+  "flow": [
+    [
+      "Chernobog's Pillar",
+      "+1% Extra Fire за 1% Block Chance"
+    ],
+    [
+      "Explosive Spear (Frenzy, 1.0.0)",
+      "200–817% Fire + 100% more Ignite Mag"
+    ],
+    [
+      "Saitha's Spear",
+      "Bleed + Aggravate Bleed → Aggravate IGNITES"
+    ],
+    [
+      "Solerai's Radiance",
+      "+80–100% faster Ignite по Blinded"
+    ]
+  ],
+  "mechanics": [
+    "[[Chernobog's Pillar]] даёт **+1% of damage as Extra Fire за каждый 1% Block Chance** (на танковом Ranger через [[Path Seeker]] → Warrior легко +50–75% Extra Fire). Альтернатива: руна [[Legacy of Chernobog's Pillar]] (1% за 2% Block) в другой щит.",
+    "[[Explosive Spear]] (1.0.0 бафф): Frenzy-версия бьёт **200–817%** и даёт **100% more Ignite Magnitude** (вместо increased!).",
+    "[[Saitha's Spear]] (`discover` #178): 15–25% Bleed on Hit, 25–40% Aggravate Bleed on Hit и строка **Aggravating any Bleeding also Aggravates all Ignites on the target**."
+  ],
+  "caveats": [
+    "Для высокого Block нужен либо путь в Warrior (через [[Path Seeker]]), либо [[Split Personality]] (Ruby Jewel → старт Warrior на Deadeye!)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

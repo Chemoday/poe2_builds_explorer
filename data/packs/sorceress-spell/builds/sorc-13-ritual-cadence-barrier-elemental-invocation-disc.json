@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-13-ritual-cadence-barrier-elemental-invocation-disc",
+  "legacyId": 13,
+  "kind": "build",
+  "title": "Ritual Cadence: авто-Barrier / Elemental Invocation (Discover #18, #38)",
+  "short": "Каждые 2s бесплатный сброс Invocation за 50% меньше Energy!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "trigger",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Топ-гипотезы poe2 discover: #18 (17.80), #38 (14.40), #39 (14.40).",
+  "tags": [
+    "Discover #18 & #38",
+    "Meta Trigger",
+    "Auto-Cast"
+  ],
+  "primaryIcons": [
+    "Ritual Cadence",
+    "Barrier Invocation",
+    "Elemental Invocation"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ritual Cadence",
+    "Barrier Invocation",
+    "Elemental Invocation",
+    "Spellslinger",
+    "Phased Form",
+    "Evocational Practitioner",
+    "Dynamism",
+    "Comet",
+    "Lightning Conduit",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "flow": [
+    [
+      "Ritual Cadence (d=14)",
+      "Триггер каждые 2s + 50% less Energy!"
+    ],
+    [
+      "Chronomancer + Barrier Inv.",
+      "Урон по ES → энергия → авто-каст"
+    ],
+    [
+      "Stormweaver + Elemental Inv.",
+      "Shock/Freeze/Ignite → энергия → Comet"
+    ],
+    [
+      "Dynamism + Evoc. Practitioner",
+      "+40% Dmg + +40% Meta Energy!"
+    ]
+  ],
+  "mechanics": [
+    "Keystone [[Ritual Cadence]] (`d=14`): Invocation-скиллы **автоматически** триггерят спеллы каждые 2s и тратят **50% less Energy** (цена: не копят энергию во время срабатывания).",
+    "**Вариант A (`discover` #18):** [[Chronomancer]] ([[Phased Form]]) + [[Barrier Invocation]] — любой урон по ES конвертится в энергию (1 за 10 потерянного ES) → постоянный авто-сброс [[Comet]] / дебаффов.",
+    "**Вариант B (`discover` #38):** [[Stormweaver]] (1.0.1 `Shaper of Storms`!) + [[Elemental Invocation]] → каждый Shock/Freeze/Ignite заливает [[Comet]] или [[Lightning Conduit]]!"
+  ],
+  "caveats": [
+    "Также работает на [[Spellslinger]] (`discover` #39) — следить за манакостом всех авто-триггеров!"
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

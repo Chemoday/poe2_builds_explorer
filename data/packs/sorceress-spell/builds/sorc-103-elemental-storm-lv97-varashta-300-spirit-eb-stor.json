@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-103-elemental-storm-lv97-varashta-300-spirit-eb-stor",
+  "legacyId": 103,
+  "kind": "build",
+  "title": "Elemental Storm: Lv97 Varashta (300 Spirit!) и EB Stormweaver (4.9k Mana)",
+  "short": "Топ-мета через The Whispering Ice + Morior Invictus / Archmage + Eldritch Battery",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Stormweaver"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "builds.sqlite (n=3): 肥腸的前奏 (Varashta L97: 36,502 EHP, 9,618 ES, 300 Spirit), Yennefer_cow (Stormweaver L97: 4,880 Mana EB), EdDy_Ussypeople_club (L94).",
+  "tags": [
+    "Meta #3",
+    "Lv97 300 Spirit",
+    "EB 4.9k Mana",
+    "Endgame"
+  ],
+  "primaryIcons": [
+    "Elemental Storm",
+    "The Whispering Ice",
+    "Morior Invictus"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Elemental Storm",
+    "Tempest Caller",
+    "Multiplying Squalls",
+    "Refracted Infusion",
+    "Storm's Recollection",
+    "The Whispering Ice",
+    "Morior Invictus",
+    "Kalandra's Touch",
+    "Heart of Ice",
+    "Icestorm",
+    "Zarokh's Refrain",
+    "Arbiter's Ignition",
+    "Vorana's Siege",
+    "Spell Echo",
+    "Dialla's Desire",
+    "Spirits of Solerai",
+    "Lundara's Gale",
+    "Firestorm",
+    "Eldritch Battery",
+    "Indomitable Will",
+    "Chaos Inoculation",
+    "Mystic Avalanche",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Prism of Belief",
+    "Rite of Passage",
+    "The Fall of the Axe",
+    "Lavianga's Spirits"
+  ],
+  "flow": [
+    [
+      "The Whispering Ice",
+      "База Cold Spell + 50–60% Exposure (и у Varashta, и у EB Stormweaver!)"
+    ],
+    [
+      "Elemental Storm",
+      "1.0.0: +20% more dmg от [[Tempest Caller]]!"
+    ],
+    [
+      "Zarokh's Refrain",
+      "Тройное эхо на [[Icestorm]] + [[Arbiter's Ignition]] → Elemental Archon"
+    ],
+    [
+      "Spell Echo",
+      "Дублирование [[Frost Bomb]] / [[Ice Nova]] / [[Frost Wall]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>肥腸的前奏</b> ([[Disciple of Varashta]] Lv97): <b>36,502 EHP, 9,618 ES, 300 Spirit</b>, [[The Whispering Ice]] + [[Morior Invictus]] + [[Kalandra's Touch]] + <code>Darkness Enthroned</code> + [[Mystic Avalanche]] + [[Zarokh's Refrain]] + [[Arbiter's Ignition]] + [[Vorana's Siege]] + [[Spell Echo]].",
+    "<b>Yennefer_cow</b> ([[Stormweaver]] Lv97): 0 ES / <b>4,880 Mana</b> через [[Eldritch Battery]] + [[Indomitable Will]], [[The Whispering Ice]], <code>Archmage</code> с [[Dialla's Desire]] (+1 lvl, +5% Q), <code>Lightning Warp</code> + <code>Ember Fusillade</code>.",
+    "<b>EdDy_Ussypeople_club</b> ([[Stormweaver]] Lv94): 22,047 EHP, 9,085 ES, CI, [[Tempest Caller]] + [[Multiplying Squalls]] (+2 Limit) + [[Spirits of Solerai]] + [[Firestorm]] с [[Lundara's Gale]]!"
+  ],
+  "caveats": [
+    "Версия с [[Morior Invictus]] + [[Kalandra's Touch]] + <code>Darkness Enthroned</code> — ультра-эндгейм бюджет. [[Elemental Storm]] требует много Spirit при подключении мета-баффов (~264–300 Spirit у топов).",
+    "<code>PLAN_START.md</code> отмечает, что бюджетная [[Stormweaver]]-сборка под [[Elemental Storm]] упирается в ~290 Spirit."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": 5,
+    "boss": 5,
+    "budget": 1,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,76 @@
+<script setup lang="ts">
+import type { Messages } from '../i18n/messages'
+import { detailBadgeLabel } from '../i18n/messages'
+import type { BuildCard, EntityEntry, SortMode } from '../types/atlas'
+import { scoreOf } from '../utils/scoring'
+import EntityIcon from './EntityIcon.vue'
+
+const props = defineProps<{
+  builds: BuildCard[]
+  entities: Record<string, EntityEntry>
+  favIds: Set<string>
+  sortMode: SortMode
+  m: Messages
+}>()
+
+const emit = defineEmits<{
+  (e: 'open', id: string): void
+  (e: 'toggleFav', id: string): void
+}>()
+
+function classBadgeClass(cls: string): string {
+  return `b-cls-${cls.toLowerCase()}`
+}
+
+function scoreLabel(b: BuildCard): string {
+  if (props.sortMode === 'default') return ''
+  const v = scoreOf(b, props.sortMode)
+  if (v === null) return '—'
+  return props.sortMode === 'total' ? `★ ${v.toFixed(1)}` : `${v}/5`
+}
+</script>
+
+<template>
+  <div class="grid-layout">
+    <div
+      v-for="b in builds"
+      :key="b.id"
+      class="grid-card"
+      :class="{
+        'is-popular': b.category === 'popular',
+        'is-trap': b.kind === 'trap',
+      }"
+      @click="emit('open', b.id)"
+    >
+      <div class="nav-top">
+        <div class="nav-meta">
+          <span class="badge b-round">{{ b.kind === 'trap' ? '⚠' : b.legacyId ? `#${b.legacyId}` : '•' }}</span>
+          <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreLabel(b) }}</span>
+          <span class="badge" :class="`b-${b.category}`">{{ m.categories[b.category] }}</span>
+          <span class="badge" :class="`b-detail-${b.detailLevel === 'note' ? 'brief' : b.detailLevel}`">
+            {{ detailBadgeLabel(b.detailLevel, b.missingSections.length, m) }}
+          </span>
+          <span v-if="b.isNewPatch" class="badge b-new">1.0</span>
+        </div>
+        <button class="star-btn" :class="{ on: favIds.has(b.id) }" @click.stop="emit('toggleFav', b.id)">
+          {{ favIds.has(b.id) ? '★' : '☆' }}
+        </button>
+      </div>
+      <h3>{{ b.title }}</h3>
+      <p>{{ b.short }}</p>
+      <div class="nav-icons">
+        <EntityIcon
+          v-for="ico in b.primaryIcons.slice(0, 5)"
+          :key="ico"
+          :entity="entities[ico]"
+          :name="ico"
+          cls="mini-ico"
+        />
+        <span style="margin-left:auto;display:flex;gap:3px;flex-wrap:wrap">
+          <span v-for="c in b.classes" :key="c" class="badge b-cls" :class="classBadgeClass(c)">{{ c }}</span>
+          <span v-for="a in b.ascendancies.slice(0, 2)" :key="a" class="badge b-round">{{ a }}</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-15-spinehail-pinning-darktongue-s-reproach-bone-spi",
+  "legacyId": 15,
+  "kind": "build",
+  "title": "Spinehail (Pinning) + Darktongue's Reproach (Bone Spire)",
+  "short": "Жертвенные Pin-стрелы кормят Spell-колья 473–709 Phys с 15% base Crit",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Spinehail и Darktongue's Reproach ещё проверить по точным коэффициентам в игре.",
+  "tags": [
+    "1.0.0 New",
+    "Lineage",
+    "Pin",
+    "Spell-Trigger",
+    "Нужен тест в игре"
+  ],
+  "primaryIcons": [
+    "Spinehail",
+    "Darktongue's Reproach",
+    "Sandstorm Visage"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Spinehail",
+    "Darktongue's Reproach",
+    "Sandstorm Visage",
+    "Bullseye",
+    "Called Shots",
+    "Path Seeker",
+    "Combat Frenzy",
+    "Ossification",
+    "Breaking Pin",
+    "Sitting Duck",
+    "Bone Shrapnel",
+    "Pin"
+  ],
+  "flow": [
+    [
+      "Spinehail + Bow Attack",
+      "Жертва миньона → гарантированный Pin"
+    ],
+    [
+      "Вторичный скилл + Darktongue",
+      "Сжигает Pin → Bone Spire"
+    ],
+    [
+      "Bone Spire (L20)",
+      "473–709 Phys Spell, 15% base Crit!"
+    ],
+    [
+      "Critical Weakness",
+      "От Bullseye / Sandstorm Visage"
+    ]
+  ],
+  "mechanics": [
+    "[[Darktongue's Reproach]] (Lineage Support): запрещает скиллу накладывать [[Pin]], но при попадании по Pinned врагу сжигает Pin и триггерит Bone Spire (L20: **473–709 Phys Spell, 15% base Crit**).",
+    "Стрелы [[Spinehail]] становятся Pinning после жертвы миньона — плюс нотабл [[Ossification]] (+15% Extra Phys по Pinned) и саппорт [[Sitting Duck]] (+inc Phys dmg taken)."
+  ],
+  "caveats": [
+    "Bone Spire — это **Spell**, поэтому оружейный Attack-скейлинг на него не ложится: качать через 15% base Crit + Critical Weakness + (опц.) [[Path Seeker]] → Sorceress."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

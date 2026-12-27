@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-32-idle-hands-1-0-0-puppets-demon-magus-trickster-s",
+  "legacyId": 32,
+  "kind": "build",
+  "title": "Idle Hands (1.0.0 Puppets!) + Demon Magus + Trickster's Shard",
+  "short": "Армия клонов: перчатки-куклы (0/161!) + авто-кастер Demon Magus (6× Lv97!) + Mimics",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "trigger",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Idle Hands (реворк 1.0.0) — 0/161 в builds.sqlite; Demon Magus используют 6 топов Lv97 (GoblinDeez_, 奔波霸的霸 и др.)!",
+  "tags": [
+    "Sleeper 0/161",
+    "1.0.0 Rework",
+    "Clone Army",
+    "Demon Magus"
+  ],
+  "primaryIcons": [
+    "Idle Hands",
+    "Demon Magus",
+    "Trickster's Shard"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver",
+    "Idle Hands",
+    "Demon Magus",
+    "Trickster's Shard",
+    "The Sands of Time",
+    "Abyssal Apparition",
+    "Romira's Requital",
+    "Tecrod's Revenge",
+    "Cursed Ground",
+    "Uhtred's Chalice",
+    "Arc",
+    "Sione's Temper",
+    "Lavianga's Spirits",
+    "Eldritch Battery"
+  ],
+  "flow": [
+    [
+      "Idle Hands",
+      "1.0.0 rework: ≥90% Mana = Full → <b>Puppets кастуют ваши спеллы!</b>"
+    ],
+    [
+      "Demon Magus",
+      "6× Lv97 пруфов: компаньон авто-кастует [[Cursed Ground]] / спеллы!"
+    ],
+    [
+      "The Sands of Time",
+      "4 Sand Mimics при кастах + [[Abyssal Apparition]] (Power Charge)"
+    ],
+    [
+      "Trickster's Shard",
+      "Fractured Mimic сверху на основном [[Arc]] / Projectile-спелле!"
+    ]
+  ],
+  "mechanics": [
+    "Реворк <b>1.0.0</b> [[Idle Hands]] (<code>0/161</code> в снэпшоте!): <b>вы считаетесь на Full Mana при ≥90%</b> (+12% Skill Speed), а встроенный скилл периодически создаёт <b>Puppets</b>, повторяющих один из ваших damaging non-channelling спеллов (и даёт Skill Speed за каждый разный спелл, который куклы могут кастовать!).",
+    "В <code>builds.sqlite</code> <b>6 топов Lv97</b> (напр. <code>GoblinDeez_</code> на [[Arc]] с 5,080 Mana!) ставят [[Demon Magus]] — воскрешаемого компаньона с [[Cursed Ground]] (бесплатное авто-проклятие), [[Romira's Requital]] (перехватывает 10% хитов, 200% Recoup!) или [[Tecrod's Revenge]] (20s Undying Soul Eater!).",
+    "Удержание ≥90% Mana — через [[Lavianga's Spirits]] / [[Uhtred's Chalice]] (Overflow!) / реген."
+  ],
+  "caveats": [
+    "Куклы [[Idle Hands]] не кастуют Channelling/Cooldown/Triggered-спеллы и требуют высокий аптайм ≥90% маны — иначе отключается бонус 12% Skill Speed.",
+    "<code>Idle Hands</code> (skill) имеет <code>is_live_poe2=0</code> в gems — проверить в игре реальную частоту спавна кукол и их скейлинг!"
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 5,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-33-breachlord-s-amalgam-rakiata-s-flow-sin-s-lament",
+  "legacyId": 33,
+  "kind": "build",
+  "title": "Breachlord's Amalgam + Rakiata's Flow + Sin's Lament + Eonyr's Thunder",
+  "short": "Возврат+Pierce на Cold/Lightning снарядах, инверсия Res и 100% Fork от Frozen!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Stormweaver",
+    "Disciple of Varashta"
+  ],
+  "category": "elemental",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Пруф: IzbitMigrantom (Chronomancer L91) с Breachlord's Amalgam на Freezing Shards + LABPEELO (Shaman L97) с Rakiata's Flow на Arc!",
+  "tags": [
+    "Returning Proj",
+    "Pro Proof",
+    "1.0.0 Tech",
+    "Inverted Res"
+  ],
+  "primaryIcons": [
+    "Breachlord's Amalgam",
+    "Rakiata's Flow",
+    "Sin's Lament"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Chronomancer",
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Breachlord's Amalgam",
+    "Freezing Shards",
+    "Ricochet II",
+    "Rakiata's Flow",
+    "Sin's Lament",
+    "Eonyr's Thunder",
+    "Hinekora's Will",
+    "Uhtred's Constellation",
+    "Spark",
+    "Arc",
+    "Frostbolt",
+    "Dominus' Grasp",
+    "Sione's Temper"
+  ],
+  "flow": [
+    [
+      "Breachlord's Amalgam",
+      "Cold/Lightning Projectile спеллы <b>возвращаются и пробивают</b> (даёт CD!)"
+    ],
+    [
+      "Hinekora's Will",
+      "Чинит CD от Amalgam (33% no-CD!) или [[Uhtred's Constellation]]"
+    ],
+    [
+      "Sin's Lament",
+      "1.0.0: <b>100% Fork</b> при попадании в Frozen (+40–60 Cold)!"
+    ],
+    [
+      "Rakiata's Flow",
+      "<b>ТОЛЬКО Empowered Spells в 1.0.0!</b> Инвертирует Ele Res цели!"
+    ]
+  ],
+  "mechanics": [
+    "Живой пруф: <b>IzbitMigrantom</b> ([[Chronomancer]] Lv91) крутит [[Breachlord's Amalgam]] на [[Freezing Shards]] вместе с [[Ricochet II]] (цепляет от стен + возвращается с Pierce = множественные хиты!).",
+    "[[Sin's Lament]] (новый <b>1.0.0</b>) гарантирует <b>100% Fork от Frozen целей</b> (+40–60 flat Cold), если Freeze накладывает <i>другой</i> скилл (сам саппорт запрещает билдить Freeze).",
+    "[[Eonyr's Thunder]] переводит Lightning в чистый Electrocute (без Shock) и <b>взрывает убитых Electrocuted врагов</b> на % max Life. А [[Rakiata's Flow]] (<code>100%</code> inverted Ele Res) рвёт боссов, <b>но в 1.0.0 требует Empowered Spell</b>!"
+  ],
+  "caveats": [
+    "<b>ОСТОРОЖНО [[Rakiata's Flow]] (1.0.0 nerf)!</b> Патч-ноут 1.0.0 ограничил её <i>только Empowered Spells/Attacks</i> (в <code>poe2.sqlite</code> ещё старый текст!). Не путать с [[The Pandemonius]] и не вешать поверх сильного Exposure/Curse (#93).",
+    "[[Breachlord's Amalgam]] добавляет Cooldown — обязательно тестировать тайминги возврата и CDR."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 5,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

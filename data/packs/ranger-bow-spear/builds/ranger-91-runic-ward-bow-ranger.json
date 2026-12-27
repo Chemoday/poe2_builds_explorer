@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-91-runic-ward-bow-ranger",
+  "legacyId": 91,
+  "kind": "trap",
+  "title": "Ловушка: Runic Ward скиллы на чистом Bow Ranger",
+  "short": "Olroth's Resolve не даёт max Runic Ward > 0; щит Svalinn с луком запрещён",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [],
+  "category": "trap",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Зато на одноручном Thrown Spear (см. #21) Svalinn работает легально!",
+  "tags": [
+    "Отсеяно для Bow",
+    "Решено на Spear"
+  ],
+  "primaryIcons": [
+    "Rain of Blades",
+    "Voltaic Barrier",
+    "Svalinn"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Rain of Blades",
+    "Voltaic Barrier",
+    "Animus Splinters",
+    "Olroth's Resolve",
+    "Svalinn"
+  ],
+  "flow": [
+    [
+      "Bow (2H)",
+      "Щит Svalinn нельзя"
+    ],
+    [
+      "Olroth's Resolve",
+      "Лишь % регена от max Ward"
+    ],
+    [
+      "Итог",
+      "Пул ~0 (перейти на Spear #21)"
+    ]
+  ],
+  "mechanics": [
+    "[[Rain of Blades]] (59 Ward), [[Voltaic Barrier]] (108 Ward) и [[Animus Splinters]] требуют реального пула [[Runic Ward]], которого у Ranger с луком почти нет (основной источник — Infiltrator или щит [[Svalinn]])."
+  ],
+  "caveats": [
+    "Для Runic Ward билда на Ranger берите одноручное Spear + [[Svalinn]] (#21)."
+  ],
+  "profile": {
+    "dmg": 0,
+    "surv": 0,
+    "clear": null,
+    "boss": 0,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

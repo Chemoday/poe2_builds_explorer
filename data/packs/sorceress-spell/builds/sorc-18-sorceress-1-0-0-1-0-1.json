@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-18-sorceress-1-0-0-1-0-1",
+  "legacyId": 18,
+  "kind": "build",
+  "title": "Универсальные энэйблеры Sorceress 1.0.0–1.0.1",
+  "short": "Everlasting Gaze (Blessing of Lunaris), Threaded Light, Rathpith, Melting Maelstrom",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [],
+  "category": "tech",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Большинство переработок учтено в poe2.sqlite.",
+  "tags": [
+    "1.0.0 Rework",
+    "Enablers",
+    "Mana-Tank",
+    "Focus",
+    "Flask"
+  ],
+  "primaryIcons": [
+    "The Everlasting Gaze",
+    "Threaded Light",
+    "Melting Maelstrom"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Everlasting Gaze",
+    "Blessing of Lunaris",
+    "Threaded Light",
+    "Rathpith Globe",
+    "Serpent's Lesson",
+    "Seed of Cataclysm",
+    "Atziri's Communion",
+    "Melting Maelstrom",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Indomitable Will",
+    "Varashta's Intuition",
+    "Zealot's Oath",
+    "Effigy of Cruelty",
+    "Doedre's Damning"
+  ],
+  "flow": [
+    [
+      "The Everlasting Gaze (1.0.0)",
+      "Zealot's Oath + Blessing of Lunaris"
+    ],
+    [
+      "Threaded Light (Focus)",
+      "+8–12% Spell Dmg / 10 Spirit"
+    ],
+    [
+      "Melting Maelstrom (Mana Flask)",
+      "100% потраченной маны каждые 3s → Chaos"
+    ],
+    [
+      "Serpent's Lesson / Atziri's",
+      "Фейковый Low Life/Mana + Life→Spirit"
+    ]
+  ],
+  "mechanics": [
+    "**[[The Everlasting Gaze]]** (реворк 1.0.0): `Zealot's Oath` + **[[Blessing of Lunaris]]** (тратит ES ради баффа Cold, а Cold-спеллы вызывают Moonbeams!).",
+    "**[[Threaded Light]]** (Focus): `+8–12% Spell Damage за каждые 10 Spirit` — отлично со Spirit-стеком и [[Atziri's Communion]].",
+    "**[[Melting Maelstrom]]** (Mana Flask): каждые 3s наносит **100% потраченной маны** как Chaos AoE в 3m (осторожно: снимает 25% current Mana в конце!).",
+    "**[[Serpent's Lesson]]** (Focus): всегда Low Life на ≤35% Mana и наоборот. **[[Seed of Cataclysm]]** (Ring): Lucky Spell Crit Dmg! **[[Varashta's Intuition]]** (`1.0.1` Coin: `50%`, Ascendancy: `100%` Ele taken from Mana!)."
+  ],
+  "caveats": [
+    "Не забывать про [[Indomitable Will]] (`d=13`) при связке [[Eldritch Battery]] + [[Mind Over Matter]] — переводит Stun/Ailment Threshold с ES на Mana!"
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

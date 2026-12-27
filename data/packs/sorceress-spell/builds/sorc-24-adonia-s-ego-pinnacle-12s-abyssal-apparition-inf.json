@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-24-adonia-s-ego-pinnacle-12s-abyssal-apparition-inf",
+  "legacyId": 24,
+  "kind": "build",
+  "title": "Adonia's Ego (Pinnacle 12s!) + Abyssal Apparition + Infusion of Power",
+  "short": "Постоянные 12s Pinnacle of Power (1.0.0) + трата Power Charges на теней-копий ваших спеллов!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta"
+  ],
+  "category": "staff",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Adonia's Ego, Pinnacle of Power (12s в 1.0.0), Abyssal Apparition, Power Siphon и Charge Inhibitor проверены в poe2.sqlite; уже тестируется в builds.sqlite (theBAUBAU).",
+  "tags": [
+    "Power Charges",
+    "1.0.0 12s Buff",
+    "Spell Echo-Clone",
+    "Res Penalty"
+  ],
+  "primaryIcons": [
+    "Adonia's Ego",
+    "Pinnacle of Power",
+    "Abyssal Apparition"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Adonia's Ego",
+    "Pinnacle of Power",
+    "Power Siphon",
+    "Abyssal Apparition",
+    "Infusion of Power",
+    "Legacy of Adonia's Ego",
+    "Xopec's Soul Core of Power",
+    "Charge Inhibitor",
+    "Siphon Elements",
+    "Living Bomb",
+    "Spark",
+    "Arc"
+  ],
+  "flow": [
+    [
+      "Infusion of Power",
+      "Расход Infusion → стабильный поток Power Charges!"
+    ],
+    [
+      "Adonia's Ego",
+      "+3 All Spell, 15–30% Cast Speed, ±1 Max Power Charge"
+    ],
+    [
+      "Pinnacle of Power",
+      "1.0.0: фикс <b>12s</b> (Q: <b>+2% more Ele / charge</b>!)"
+    ],
+    [
+      "Abyssal Apparition",
+      "Тратит Power Charge → тень перекастовывает ваш спелл!"
+    ]
+  ],
+  "mechanics": [
+    "[[Adonia's Ego]] (<code>Siphoning Wand</code>): +100–150 Mana, <b>+3 All Spell</b>, 15–30% Cast Speed, грантит [[Power Siphon]] и [[Pinnacle of Power]]. В <b>1.0.0</b> длительность [[Pinnacle of Power]] стала фиксированные <b>12 секунд</b> (вместо 5s за заряд — проще поддерживать!).",
+    "[[Abyssal Apparition]] ест Power Charge при касте любого damaging-спелла (без CD/channel) и спавнит тень, которая <b>повторяет тот же спелл за вас</b>! Заряды добираются через [[Infusion of Power]] (Infusion → Power Charge), [[Power Siphon]] и [[Xopec's Soul Core of Power]] (50% доп. заряд).",
+    "Альтернатива без траты: [[Charge Inhibitor]] (реворк 1.0.0: <code>+15% more</code> при наличии заряда, <b>запрещает тратить</b>) — если нужен постоянный резист/бафф, а не [[Abyssal Apparition]]!"
+  ],
+  "caveats": [
+    "<b>Жёсткий штраф: -10% ко всем Elemental Resistances за каждый Power Charge!</b> При 6 зарядах нужно закрыть лишние <b>-60% Ele Res</b>.",
+    "[[Abyssal Apparition]] не работает со спеллами с Cooldown, Channelling, Triggered, item-granted или уже тратящими Power Charges."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 2,
+    "clear": 4,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-8-1-0-1-spell-totem-flameblast-soul-mantle-warding",
+  "legacyId": 8,
+  "kind": "build",
+  "title": "1.0.1 Spell Totem + Flameblast + Soul Mantle + Warding Fetish",
+  "short": "В 1.0.1 починили Flameblast на тотемах — больше не нужно стоять на месте!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Фикс Spell Totem + Flameblast вышел только в 1.0.1!",
+  "tags": [
+    "1.0.1 Fix",
+    "Totems",
+    "Flameblast",
+    "Self-Curse?"
+  ],
+  "primaryIcons": [
+    "Spell Totem",
+    "Flameblast",
+    "Soul Mantle"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Spell Totem",
+    "Flameblast",
+    "Soul Mantle",
+    "Warding Fetish",
+    "Tawhoa's Tending",
+    "Ancestral Bond",
+    "The Searing Touch",
+    "Blackflame Covenant",
+    "Infusion of Power",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "flow": [
+    [
+      "Infusion of Power (d=16)",
+      "Power Charges для вызова Spell Totem"
+    ],
+    [
+      "Soul Mantle + Ancestral Bond",
+      "+1 Limit / 2× Limit (75 Spirit/тотем)"
+    ],
+    [
+      "Spell Totem + Flameblast (1.0.1 fix)",
+      "Сами заряжают взрыв — вы бегаете!"
+    ],
+    [
+      "Warding Fetish + Tawhoa's Tending",
+      "+30% dmg/Curse на вас + взрыв тотема"
+    ]
+  ],
+  "mechanics": [
+    "**Фикс 1.0.1:** [[Spell Totem]] теперь корректно кастует **[[Flameblast]]** — главная проблема кастеров (стоять и чаннелить) полностью исчезла!",
+    "[[Soul Mantle]] даёт +75 Spirit, +1 Max Totems и вешает на вас случайные проклятия при смерти тотемов — нотабл [[Warding Fetish]] (`d=18`) превращает это в **+30% inc Damage ЗА КАЖДОЕ проклятие на вас** + 60% ES с Focus!",
+    "Добавьте [[Tawhoa's Tending]] (взрыв тотемов при смерти) и [[The Searing Touch]] (или [[Blackflame Covenant]] для Chaos Ignite!)."
+  ],
+  "caveats": [
+    "[[Ancestral Bond]] резервирует **75 Spirit за каждый тотем** — заранее посчитать Spirit-пул (либо играть только через [[Soul Mantle]] без [[Ancestral Bond]]!).",
+    "Подбирать способ чистки/редукции проклятий с [[Soul Mantle]] ([[Warding Fetish]] даёт -30% эффекта)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

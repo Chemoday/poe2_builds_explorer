@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-106-spark-comet-arc-headhunter-100-div-lv98",
+  "legacyId": 106,
+  "kind": "build",
+  "title": "Spark + Comet & Arc (Headhunter 100+ div тир, Lv98!)",
+  "short": "Ультра-клир эндгейма: Spellcasterisdead L98, Syxsta_Spork, Triggerdeezcometnutz, IdoItAllTheTime",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
+  "tags": [
+    "Meta #6",
+    "100+ div HH",
+    "Lv98 Clear",
+    "Arc/Spark"
+  ],
+  "primaryIcons": [
+    "Spark",
+    "Comet",
+    "Headhunter"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver",
+    "Spark",
+    "Arc",
+    "Comet",
+    "Headhunter",
+    "Vilenta's Propulsion",
+    "Embitter",
+    "Pierce III",
+    "Lundara's Gale",
+    "Morgana's Tempest",
+    "Morrigan's Insight",
+    "Vorana's Siege",
+    "Uhtred's Augury",
+    "Zarokh's Refrain",
+    "Zarokh's Revolt",
+    "Splintering Ice",
+    "Doedre's Undoing",
+    "Mana Tempest",
+    "Navira's Well",
+    "Barya of Navira",
+    "Deathrattle",
+    "Blood of the Warrior",
+    "Forsaken Bangle",
+    "Blueflame Bracers",
+    "Byrnabas",
+    "Nascent Hope",
+    "Lavianga's Spirits",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Against the Darkness",
+    "Chaos Inoculation",
+    "Dominion",
+    "Elemental Equilibrium",
+    "Heavy Ammunition"
+  ],
+  "flow": [
+    [
+      "Spark",
+      "[[Vilenta's Propulsion]] + [[Pierce III]] + [[Embitter]] + [[Freeze]]"
+    ],
+    [
+      "Mana Tempest",
+      "[[Lundara's Gale]] + [[Morgana's Tempest]] (летящие штормы + твистеры!)"
+    ],
+    [
+      "Headhunter",
+      "Скейлинг скорости и урона в плотных картах (3/3 топов Spark!)"
+    ],
+    [
+      "Comet",
+      "[[Morrigan's Insight]] / [[Uhtred's Augury]] (или [[Zarokh's Refrain]] на Chronomancer)"
+    ]
+  ],
+  "mechanics": [
+    "<b>Spellcasterisdead</b> ([[Disciple of Varashta]] <b>Lv98</b>): 26,180 EHP, 8,937 ES, CI, [[Headhunter]] + [[Barya of Navira]]/[[Navira's Well]], [[Spark]] (<code>Pierce III + Vilenta's Propulsion + Zenith II + Freeze</code>) + [[Mana Tempest]] (<code>Morgana's Tempest + Lundara's Gale</code>).",
+    "<b>Syxsta_Spork</b> (Lv96): 24,523 EHP, [[Deathrattle]] (20% шанс старта ES Recharge on Kill!) + [[Headhunter]] + [[Uhtred's Augury]] (+2 lvl, если ровно 2 других саппорта!) на [[Comet]]. <b>odehmoney</b> (Lv96): 27,114 EHP, [[Headhunter]] + [[Blood of the Warrior]] + [[Elemental Equilibrium]].",
+    "<b>Triggerdeezcometnutz</b> ([[Arc]] Lv96): 24,649 EHP, 8,528 ES, [[Headhunter]] + [[Lundara's Gale]] + [[Vorana's Siege]]. <b>IdoItAllTheTime</b> ([[Chronomancer]] [[Comet]] Lv92): [[Zarokh's Refrain]] + [[Zarokh's Revolt]] + [[Splintering Ice]] + [[Doedre's Undoing]]."
+  ],
+  "caveats": [
+    "<b>100+ div порог входа</b> ([[Headhunter]] + <code>+All Spell</code> посох — посох <code>+Cold</code> от [[Ice Nova]] НЕ подходит!).",
+    "В <code>RESULT.md</code>: <code>ArcNova</code> (85.5/100) сам автор называет «very piano», а <code>Spark + Comet</code> (83/100) раскрывается именно с [[Headhunter]] и Lineage-гемами."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 5,
+    "boss": 4,
+    "budget": 1,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

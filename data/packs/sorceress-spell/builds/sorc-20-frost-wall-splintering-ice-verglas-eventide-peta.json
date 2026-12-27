@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-20-frost-wall-splintering-ice-verglas-eventide-peta",
+  "legacyId": 20,
+  "kind": "build",
+  "title": "Frost Wall + Splintering Ice + Verglas + Eventide Petals",
+  "short": "Новая 1.0.0 механика Ice Crystals: авто-спавн с критов → осколки и +Cold за 2000 HP кристалла!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Новые 1.0.0 камни (Splintering Ice, Verglas) и уник Eventide Petals проверены в poe2.sqlite; точный ролл (-3..3)% reduced Crystal Life подбирается под стиль!",
+  "tags": [
+    "New 1.0.0",
+    "Ice Crystals",
+    "Double-Roll Tech",
+    "Spell"
+  ],
+  "primaryIcons": [
+    "Eventide Petals",
+    "Splintering Ice",
+    "Verglas"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver",
+    "Frost Wall",
+    "Splintering Ice",
+    "Verglas",
+    "Eventide Petals",
+    "Midnight Zenith",
+    "Uhtred's Constellation",
+    "Spell Cascade",
+    "Cooldown Recovery II",
+    "Ice Nova",
+    "Comet",
+    "Firestorm",
+    "Frost Bomb",
+    "Blueflame Bracers",
+    "Cold Mastery",
+    "Rising Tempest",
+    "Considered Casting",
+    "Short Fuse II",
+    "Snap",
+    "Chaos Inoculation",
+    "Rhythm of Ice",
+    "Thin Ice"
+  ],
+  "flow": [
+    [
+      "Eventide Petals",
+      "[[Midnight Zenith]]: криты копят Arctic Petals → авто-кристаллы!"
+    ],
+    [
+      "Frost Wall",
+      "Стены ([[Uhtred's Constellation]] чинит 1.0.0 1-use/3s CD!)"
+    ],
+    [
+      "Splintering Ice",
+      "При потере HP кристаллы триггерят Ice Fragments!"
+    ],
+    [
+      "Verglas",
+      "Разрушение кристалла даёт % Extra Cold за каждые 2000 Crystal Life (6s)!"
+    ]
+  ],
+  "mechanics": [
+    "[[Eventide Petals]] (<code>Veridical Chain</code>, Lv55): <b>30–50% Crit</b>, +25–35 Int, +30–40 Runic Ward, грантит [[Midnight Zenith]] (крит-убийства или криты по сильным врагам спавнят Ice Crystals).",
+    "Ключевая строка: <b><code>Ice Crystals have (-3 to 3)% reduced maximum Life per 5% Cold Resistance</code></b>! При 75% Cold Res (15×5%): <b>ролл -3% даёт +45% Crystal Life</b> (огромный бафф [[Verglas]]!), а <b>ролл +3% даёт -45% Life</b> (мгновенные взрывы [[Splintering Ice]]!).",
+    "[[Splintering Ice]] (новинка <b>1.0.0</b>) уже используют живые хай-энд игроки (<code>IdoItAllTheTime</code> на [[Comet]] и <code>BeatRox</code> на [[Firestorm]])! [[Verglas]] вешает 6s-бафф Extra Cold за каждые 2000 HP уничтоженного кристалла."
+  ],
+  "caveats": [
+    "Осторожно с роллом [[Eventide Petals]]: на 75%+ Cold Res положительный ролл (+3%) может сделать кристаллы настолько хрупкими, что [[Verglas]] даст меньше Extra Cold; отрицательный (-3%) требует сильного детонатора!",
+    "<code>Frost Wall</code> в 1.0.0 имеет <b>1 use / 3s CD</b> — без [[Uhtred's Constellation]] аптайм кристаллов проседает."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 4,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Frost Wall (Генератор кристаллов)",
+        "role": "CORE",
+        "meta": "1.0.0: 1 use / 3s CD → обязателен Uhtred's Constellation!",
+        "coreGems": [
+          "Frost Wall",
+          "Splintering Ice",
+          "Uhtred's Constellation",
+          "Spell Cascade",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [
+          "Considered Casting",
+          "Rising Tempest"
+        ],
+        "notes": "Наносит урон и от взрыва стен, и от Ice Fragments через <b>Splintering Ice</b> при каждой потере HP кристаллами."
+      },
+      {
+        "name": "Основной детонатор (Comet / Ice Nova / Firestorm)",
+        "role": "MAIN",
+        "meta": "Любой Hit-спелл, который ломает кристаллы и забирает Verglas!",
+        "coreGems": [
+          "Ice Nova",
+          "Verglas",
+          "Considered Casting",
+          "Cold Mastery",
+          "Rising Tempest"
+        ],
+        "altGems": [
+          "Comet",
+          "Firestorm",
+          "Freeze",
+          "Ice Bite II"
+        ],
+        "notes": "<b>Verglas</b> работает на <i>Skills you use yourself which can Hit targets</i> — при разрушении кристалла даёт % Extra Cold за каждые 2000 HP кристалла на 6 секунд."
+      },
+      {
+        "name": "Midnight Zenith (Аура из Eventide Petals)",
+        "role": "BUFF",
+        "meta": "Пассивный спавн кристаллов без каста Frost Wall",
+        "coreGems": [
+          "Midnight Zenith"
+        ],
+        "altGems": [],
+        "notes": "Q: Limit 2 Ice Crystals. На боссах криты стакают Arctic Petals и бесплатно подкидывают кристаллы прямо под цель."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Amulet",
+        "tier": "CORE",
+        "choice": "Eventide Petals (выбирать знак ролла осознанно!)",
+        "alt": "—",
+        "notes": "При 75% Cold Res: <b>-3%</b> = толстые кристаллы (+45% HP → максимум <b>Verglas</b>), <b>+3%</b> = хрупкие (-45% HP → мгновенный прока <b>Splintering Ice</b> и взрывы!)."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "CORE",
+        "choice": "+5 Cold Staff + Focus (Varashta) или The Whispering Ice",
+        "alt": "Редкий +Spell Wand + Focus (высокий Crit под Midnight Zenith)",
+        "notes": "Высокий Crit Rate критичен для стабильного набора Arctic Petals на боссах."
+      },
+      {
+        "slot": "Gloves / Utility",
+        "tier": "BIS",
+        "choice": "Blueflame Bracers (если детонатор — Firestorm) / Rare ES Gloves",
+        "alt": "Nascent Hope + Byrnabas",
+        "notes": "Собирать Cold Res на 75% (или выше с оверкапом? Проверить в игре, считается ли overcap Cold Res в 'Cold Resistance you have'!)."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ядро Cold/Crit",
+        "goal": "Выход на высокий Crit + Cold Damage + CDR",
+        "nodes": [
+          {
+            "name": "Chaos Inoculation",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Rhythm of Ice",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Thin Ice",
+            "distance": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "stage": "Ветка Varashta / Chrono",
+        "goal": "Выживаемость ES и ускорение отката Frost Wall",
+        "nodes": [
+          {
+            "name": "Sacred Rituals",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Instruments of Power",
+            "distance": "",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "1. Проверка концепта",
+        "items": "Eventide Petals (+3% для быстрого клира или -3% для сингл-таргета) + Frost Wall + Splintering Ice + Verglas",
+        "result": "Замерить в игре: засчитывает ли Verglas кристаллы Midnight Zenith и сколько дает при 75% Cold Res"
+      },
+      {
+        "tier": "2. Эндгейм",
+        "items": "Uhtred's Constellation + The Whispering Ice (или +5 Cold Staff) + Heart of the Well",
+        "result": "Долгоживущий 6s-бафф Extra Cold поверх постоянного спама Ice Fragments"
+      }
+    ],
+    "dontTake": [
+      "Не покупать Eventide Petals со случайным роллом вслепую — знак ролла (-3..+3)% полностью меняет поведение кристаллов!",
+      "Не ставить Verglas на триггер-скиллы (Cast on...) — описание требует skills you use yourself.",
+      "Не игнорировать Uhtred's Constellation — после 1.0.0 без неё Frost Wall даёт всего 1 каст раз в 3 секунды."
+    ]
+  }
+}

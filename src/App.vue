@@ -1,0 +1,184 @@
+<script setup lang="ts">
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useAtlasStore } from './composables/useAtlasStore'
+import { useTooltip } from './composables/useTooltip'
+import AtlasHeader from './components/AtlasHeader.vue'
+import FilterBar from './components/FilterBar.vue'
+import BuildSidebar from './components/BuildSidebar.vue'
+import BuildGrid from './components/BuildGrid.vue'
+import BuildShowcase from './components/BuildShowcase.vue'
+import EntityTooltip from './components/EntityTooltip.vue'
+import ImportModal from './components/ImportModal.vue'
+
+const store = useAtlasStore()
+const tip = useTooltip()
+const showImport = ref(false)
+
+function selectBuild(id: string) {
+  store.filters.selectedId = id
+  tip.hide(true)
+  store.pushHash()
+}
+
+function openFromGrid(id: string) {
+  store.filters.selectedId = id
+  store.filters.view = 'focus'
+  store.pushHash()
+  window.scrollTo({ top: 0, behavior: 'smooth' })
+}
+
+function stepBuild(delta: number) {
+  const list = store.filteredBuilds.value
+  const cur = store.selectedBuild.value
+  if (!cur) return
+  const idx = list.findIndex((b) => b.id === cur.id)
+  const next = list[idx + delta]
+  if (next) selectBuild(next.id)
+}
+
+function onKeydown(ev: KeyboardEvent) {
+  if (ev.key === 'Escape') {
+    tip.hide(true)
+    showImport.value = false
+    return
+  }
+  const tag = (document.activeElement as HTMLElement | null)?.tagName
+  if (tag && ['INPUT', 'SELECT', 'TEXTAREA'].includes(tag)) return
+  if (store.filters.view !== 'focus') return
+  if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') {
+    ev.preventDefault()
+    stepBuild(1)
+  } else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') {
+    ev.preventDefault()
+    stepBuild(-1)
+  }
+}
+
+function onGlobalClick() {
+  if (tip.tipState.pinned) tip.hide(true)
+}
+
+watch(
+  () => [
+    store.filters.className,
+    store.filters.ascendancy,
+    store.filters.category,
+    store.filters.detail,
+    store.filters.sort,
+  ],
+  () => store.pushHash(),
+)
+
+onMounted(() => {
+  document.documentElement.lang = store.locale.value
+  store.loadData()
+  document.addEventListener('keydown', onKeydown)
+  document.addEventListener('click', onGlobalClick)
+})
+
+onBeforeUnmount(() => {
+  document.removeEventListener('keydown', onKeydown)
+  document.removeEventListener('click', onGlobalClick)
+})
+</script>
+
+<template>
+  <div>
+    <AtlasHeader
+      :m="store.t.value"
+      :locale="store.locale.value"
+      :stats="store.stats.value"
+      @toggle-locale="store.setLocale"
+      @open-import="showImport = true"
+    />
+
+    <FilterBar
+      :m="store.t.value"
+      :categories="store.availableCategories.value"
+      :classes="store.classes.value"
+      :ascendancies="store.availableAscendancies.value"
+      :rounds="store.availableRounds.value"
+      :packs="store.allPacks.value"
+      :filters="store.filters"
+      @set-category="store.filters.category = $event"
+      @set-class="store.setClassFilter"
+      @set-asc="store.filters.ascendancy = $event"
+      @set-round="store.filters.round = $event"
+      @set-pack="store.filters.packId = $event"
+      @set-detail="store.filters.detail = $event"
+      @set-sort="store.filters.sort = $event"
+      @set-query="store.filters.query = $event"
+      @set-view="store.filters.view = $event"
+    />
+
+    <main class="app">
+      <div v-if="store.loading.value" class="empty">{{ store.t.value.loading }}</div>
+
+      <div v-else-if="store.loadError.value" class="err-box">
+        <b>{{ store.t.value.loadErrorTitle }}:</b> {{ store.loadError.value }}
+        <div style="margin-top:6px;color:var(--txt)">{{ store.t.value.loadErrorHint }}</div>
+      </div>
+
+      <div v-else-if="!store.filteredBuilds.value.length" class="empty">
+        <p>{{ store.t.value.emptyFilter }}</p>
+        <button class="btn primary" @click="store.resetFilters()">{{ store.t.value.resetFilters }}</button>
+      </div>
+
+      <BuildGrid
+        v-else-if="store.filters.view === 'grid'"
+        :builds="store.filteredBuilds.value"
+        :entities="store.entities.value"
+        :fav-ids="store.favIds.value"
+        :sort-mode="store.filters.sort"
+        :m="store.t.value"
+        @open="openFromGrid"
+        @toggle-fav="store.toggleFav"
+      />
+
+      <div v-else class="focus-layout">
+        <BuildSidebar
+          :builds="store.filteredBuilds.value"
+          :selected-id="store.selectedBuild.value?.id || ''"
+          :entities="store.entities.value"
+          :fav-ids="store.favIds.value"
+          :sort-mode="store.filters.sort"
+          :m="store.t.value"
+          @select="selectBuild"
+          @toggle-fav="store.toggleFav"
+        />
+        <BuildShowcase
+          v-if="store.selectedBuild.value"
+          :build="store.selectedBuild.value"
+          :index="store.filteredBuilds.value.findIndex((b) => b.id === store.selectedBuild.value?.id)"
+          :total="store.filteredBuilds.value.length"
+          :entities="store.entities.value"
+          :prices="store.prices.value"
+          :is-fav="store.favIds.value.has(store.selectedBuild.value.id)"
+          :guide-tab="store.filters.guideTab"
+          :sort-mode="store.filters.sort"
+          :m="store.t.value"
+          @prev="stepBuild(-1)"
+          @next="stepBuild(1)"
+          @toggle-fav="store.toggleFav(store.selectedBuild.value!.id)"
+          @set-guide-tab="store.filters.guideTab = $event"
+        />
+      </div>
+    </main>
+
+    <EntityTooltip :entities="store.entities.value" />
+
+    <ImportModal
+      v-if="showImport"
+      :m="store.t.value"
+      :imported-packs="store.importedPacks.value"
+      :on-import="store.addImportedPack"
+      @close="showImport = false"
+      @remove-pack="store.removeImportedPack"
+    />
+
+    <footer class="footer">
+      <span>{{ store.t.value.footerDb }}</span>
+      <span>{{ store.t.value.footerImg }}</span>
+    </footer>
+  </div>
+</template>

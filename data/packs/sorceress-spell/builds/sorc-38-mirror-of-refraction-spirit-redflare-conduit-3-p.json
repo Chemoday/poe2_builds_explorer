@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-38-mirror-of-refraction-spirit-redflare-conduit-3-p",
+  "legacyId": 38,
+  "kind": "build",
+  "title": "Mirror of Refraction (Spirit) + Redflare Conduit (+3 Power) + Serpent's Egg",
+  "short": "Спящие Power-Charge и копирующие снаряды: +3 Max Power, ×2 заряды и Spirit-зеркала (не Atziri's Rule!)",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Chronomancer"
+  ],
+  "category": "staff",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Redflare Conduit (1.0.0: +3 Max Power Charges!), Serpent's Egg, Powertread (1.0.0 Power Leylines) — 0/161 в builds.sqlite; Spirit Mirror of Refraction проверен отдельно от понерфленного Atziri's Rule.",
+  "tags": [
+    "Sleeper 0/161",
+    "1.0.0 Power Stack",
+    "Projectile Nova",
+    "Risky"
+  ],
+  "primaryIcons": [
+    "Mirror of Refraction",
+    "Redflare Conduit",
+    "Serpent's Egg"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Mirror of Refraction",
+    "Redflare Conduit",
+    "Serpent's Egg",
+    "Powertread",
+    "Power Leylines",
+    "Rondel of Fragility",
+    "Empower Medallion",
+    "Byrnabas",
+    "Abyssal Apparition",
+    "Frostbolt",
+    "Spark",
+    "Ball Lightning",
+    "Eye of Winter"
+  ],
+  "flow": [
+    [
+      "Redflare Conduit",
+      "1.0.0: <b>+3 Max Power Charges</b> + 20% Charge on Hit (Shock на капе!)"
+    ],
+    [
+      "Serpent's Egg",
+      "<b>+1 дополнительный Charge</b> при каждом получении заряда!"
+    ],
+    [
+      "Powertread",
+      "1.0.0: +1 Max Power + 20% Power Remnants + [[Power Leylines]]"
+    ],
+    [
+      "Mirror of Refraction",
+      "Spirit-бафф: зеркала в Presence копируют Spell Projectiles в нову!"
+    ]
+  ],
+  "mechanics": [
+    "Отдельный от понерфленного <code>Atziri's Rule</code> Spirit-скилл <b>[[Mirror of Refraction]]</b> периодически создаёт зеркала: попадание Spell Projectile разбивает зеркало, <b>копируя снаряды в нову</b> (отлично с [[Frostbolt]] / [[Spark]] / [[Ball Lightning]] / [[Eye of Winter]]!).",
+    "Реворк <b>1.0.0</b> [[Redflare Conduit]] (<code>0/161</code> слипер!): <b>+3 Max Power Charges</b> + 20% шанс Power Charge on Hit + 80–100% Evasion/ES. В паре с [[Serpent's Egg]] (<code>×2</code> генерация зарядов!) и [[Powertread]] (<code>+1 Max Power</code>, <code>Power Leylines</code>) даёт поток зарядов для [[Abyssal Apparition]].",
+    "Дополнительно [[Rondel of Fragility]] (1.0.0): встроенный [[Empower Medallion]] (канальное усиление статов самого амулета!)."
+  ],
+  "caveats": [
+    "<b>Ловушка [[Redflare Conduit]]:</b> при достижении максимума <b>сбрасывает ВСЕ Power Charges и вешает Shock</b> на вас! Без иммунитета к Shock ([[Byrnabas]]) и ранней траты ([[Abyssal Apparition]]) конфликтует с <code>Pinnacle of Power</code> / <code>Charge Inhibitor</code>.",
+    "Цепное копирование зеркал [[Mirror of Refraction]] проверить в игре на предмет влияния патча 1.0.0 (<code>Atziri's Rule</code> порезали точно, а отдельный Spirit-гем может работать иначе!)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 2,
+    "clear": 5,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-29-opportunity-blood-of-the-warrior-magnum-opus",
+  "legacyId": 29,
+  "kind": "build",
+  "title": "Opportunity, Blood of the Warrior и Magnum Opus (флакон/чарм-тек)",
+  "short": "Авто-окно Perfect Timing, бесконечный max Rage и +425% Charm Effect",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [],
+  "category": "tech",
+  "round": "R4",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить, множит ли Charm Effect статы Spirit Of The Cat и взрыв Beira's Anguish.",
+  "tags": [
+    "Flasks",
+    "Charms",
+    "Rage",
+    "Glory",
+    "Enabler"
+  ],
+  "primaryIcons": [
+    "Opportunity",
+    "Blood of the Warrior",
+    "Bijouborne"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Opportunity",
+    "Meginord's Girdle",
+    "Viridi's Boon",
+    "Strong Brew",
+    "Blood of Rage",
+    "Blood of the Warrior",
+    "Ngamahu's Chosen",
+    "Nighthowl",
+    "Magnum Opus",
+    "Bijouborne",
+    "Woodland Aspect",
+    "Rite of Passage",
+    "Beira's Anguish",
+    "Forsaken Bangle",
+    "For Utopia",
+    "Spirit Of The Cat"
+  ],
+  "flow": [
+    [
+      "Opportunity (Perfect Timing)",
+      "Авто-юз → +80–120% окна (без Assailum!)"
+    ],
+    [
+      "Meginord + Viridi + Strong Brew",
+      "+10 Glory/s, Onslaught, +20% dmg, +8 Rage"
+    ],
+    [
+      "Ngamahu + Blood of the Warrior",
+      "Instant max Rage → без спада + Recoup"
+    ],
+    [
+      "Magnum Opus + Bijouborne",
+      "1 чарм + 4 пустых = +425% Charm Effect!"
+    ]
+  ],
+  "mechanics": [
+    "**[[Opportunity]]** (Ultimate Life Flask): сам прожимается на [[Perfect Timing]], не спадает на Full Life и даёт +80–120% окна — освобождает шлем от [[Assailum]] и триггерит [[Meginord's Girdle]] (+10 Glory/s!).",
+    "**[[Blood of the Warrior]] + [[Ngamahu's Chosen]]:** чарм мгновенно даёт максимум Rage, а флакон убирает естественный спад Rage + 15–30% Recoup → идеально кормит [[Nighthowl]] (+2% Freeze Buildup за Rage!).",
+    "**[[Magnum Opus]] + [[Bijouborne]] (+2 Charm slots) + [[Woodland Aspect]]:** 4 пустых слота дают **+425% Charm Effect (5.25×!)** для [[Rite of Passage]] ([[Spirit Of The Cat]]), [[Beira's Anguish]], [[Forsaken Bangle]] или [[For Utopia]]."
+  ],
+  "caveats": [
+    "Обязательно проверить в игре, скейлит ли `Charm Effect` сами статы баффа [[Spirit Of The Cat]] и 500% max Life у [[Beira's Anguish]]."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

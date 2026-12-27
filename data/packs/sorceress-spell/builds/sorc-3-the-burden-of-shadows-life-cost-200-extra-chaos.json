@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-3-the-burden-of-shadows-life-cost-200-extra-chaos",
+  "legacyId": 3,
+  "kind": "build",
+  "title": "The Burden of Shadows (Life Cost → +200% Extra Chaos) & Atziri's Rule",
+  "short": "Конверт манакоста в Life Cost: 600 HP за каст = +200% Extra Chaos!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "chaos",
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Atziri's Rule понерфлен в 1.0.0 (Mirror of Refraction больше не размножает снаряды цепным взрывом).",
+  "tags": [
+    "Life-Cost",
+    "Chaos",
+    "Original Sin",
+    "Staff"
+  ],
+  "primaryIcons": [
+    "The Burden of Shadows",
+    "The Covenant",
+    "Atziri's Rule"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Burden of Shadows",
+    "The Covenant",
+    "Atziri's Rule",
+    "Original Sin",
+    "Sigil of Power",
+    "Phased Form",
+    "Temporal Rift",
+    "Mirror of Refraction",
+    "Extraction",
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "flow": [
+    [
+      "The Burden of Shadows (Staff)",
+      "Mana Cost → Life Cost"
+    ],
+    [
+      "The Covenant (+100% Life Cost)",
+      "600 Life Cost за спелл!"
+    ],
+    [
+      "Бонус посоха",
+      "1% Extra Chaos / 3 Life = +200% Extra!"
+    ],
+    [
+      "Spell Leech + Original Sin",
+      "10% Spell Life Leech + 0 Chaos Res"
+    ]
+  ],
+  "mechanics": [
+    "[[The Burden of Shadows]] (Chiming Staff, Lv56): конвертит манакост в Life Cost и даёт **+1% Extra Chaos за каждые 3 Life Cost** (чем дороже спелл, тем сильнее бьёт!).",
+    "В паре с [[The Covenant]] (10% Spell Damage Leeched as Life + +100% Mana Cost как Extra Life Cost) и [[Original Sin]] (1.0.0: Chaos Res врагов в Presence = 0!).",
+    "Альтернативный посох: [[Atziri's Rule]] (`+(3–5)` Corrupted Spell Gems + **+80–120% Extra Physical** для спеллов за Life + [[Mirror of Refraction]])."
+  ],
+  "caveats": [
+    "В 1.0.0 [[Mirror of Refraction]] на [[Atziri's Rule]] больше **не создаёт** доп. снаряды при взрыве зеркал.",
+    "Следите за self-damage на [[Chronomancer]] (`Phased Form` + Recoup + [[Temporal Rift]])!"
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

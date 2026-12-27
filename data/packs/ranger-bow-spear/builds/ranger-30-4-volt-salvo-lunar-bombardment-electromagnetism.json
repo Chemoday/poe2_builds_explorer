@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-30-4-volt-salvo-lunar-bombardment-electromagnetism",
+  "legacyId": 30,
+  "kind": "build",
+  "title": "4 скрытых саппорта: Volt, Salvo, Lunar Bombardment, Electromagnetism",
+  "short": "+40% Extra Lightning за 10m бега, +6 стрел, Moonbeam 389% и стяжка",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [],
+  "category": "tech",
+  "round": "R4",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Все 4 саппорта есть в poe2.sqlite; точный шаг Chain у Volt проверить на геме.",
+  "tags": [
+    "Supports",
+    "Clear",
+    "Mobility",
+    "Lightning"
+  ],
+  "primaryIcons": [
+    "Volt",
+    "Salvo",
+    "Lunar Bombardment"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Volt",
+    "Salvo",
+    "Lunar Bombardment",
+    "Electromagnetism",
+    "Running Assault",
+    "Rhoa Mount",
+    "Spiral Volley",
+    "Blazing Vortex",
+    "Tornado Shot",
+    "Lightning Arrow",
+    "Sniper's Mark",
+    "Called Shots",
+    "Combat Frenzy",
+    "Stormcaller Arrow",
+    "Storm Lance"
+  ],
+  "flow": [
+    [
+      "Volt (10m движения = 40 Charge)",
+      "+40% Extra Lightning + доп. Chain'ы"
+    ],
+    [
+      "Salvo (до 6 Seal'ов, 1/s)",
+      "+6 стрел в случайные стороны"
+    ],
+    [
+      "Lunar Bombardment (Frenzy)",
+      "Moonbeam: 389% Attack dmg + 8 лучей"
+    ],
+    [
+      "Electromagnetism (≥3 Shocked)",
+      "Стяжка Shocking Rift (2.5m, лимит 3)"
+    ]
+  ],
+  "mechanics": [
+    "[[Volt]] (T2): копит 4 Voltaic Charge за метр (кап 40 = всего 10m!). Сжигает всё на выстрел ради **+40% Extra Lightning** и доп. Chain'ов — имба с [[Running Assault]] / [[Rhoa Mount]] / [[Spiral Volley]].",
+    "[[Salvo]] (T3): до 6 Seal'ов (по 1/с) → +6 доп. снарядов (случайное направление; пробовать на [[Blazing Vortex]] / [[Tornado Shot]] / [[Lightning Arrow]]).",
+    "[[Lunar Bombardment]] (T2): при генерации Frenzy Charge даёт бафф → следующие атаки триггерят **Moonbeam** (2.0s CD, **389% Attack dmg** на L20, +8 лучей!).",
+    "[[Electromagnetism]] (T3): удар рядом с ≥3 Shocked/Electrocuted врагами (4m) триггерит **Shocking Rift** (стяжка 2.5m, лимит 3)."
+  ],
+  "caveats": [
+    "[[Salvo]] не поддерживает скиллы с Cooldown или встроенными Seal'ами (например, [[Freezing Salvo]])."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

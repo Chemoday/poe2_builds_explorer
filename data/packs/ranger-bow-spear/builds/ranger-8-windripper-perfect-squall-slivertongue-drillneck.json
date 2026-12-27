@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-8-windripper-perfect-squall-slivertongue-drillneck",
+  "legacyId": 8,
+  "kind": "build",
+  "title": "Windripper (Perfect Squall) и Slivertongue + Drillneck",
+  "short": "Бесконечный Pen по Shocked/Chilled ИЛИ каскад Fork → Pierce ALL → Return",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Windripper ещё нет в Data/Uniques/ pinned PoB2; Slivertongue+Drillneck — #36 в discover.",
+  "tags": [
+    "1.0.0 New",
+    "Discover #36",
+    "Ele Pen",
+    "Fork/Pierce",
+    "Clear"
+  ],
+  "primaryIcons": [
+    "Windripper",
+    "Slivertongue",
+    "Drillneck"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Windripper",
+    "Perfect Squall",
+    "Charged Mark",
+    "Called Shots",
+    "Whirlwind Lance",
+    "Fan The Flames II",
+    "Slivertongue",
+    "Drillneck",
+    "Split Shot",
+    "Pierce III"
+  ],
+  "flow": [
+    [
+      "Windripper (Lv54)",
+      "+30% Extra Cold & Light + Infinite Pen"
+    ],
+    [
+      "Perfect Squall (Wind)",
+      "Поглощает Elemental Ground / Whirlwind"
+    ],
+    [
+      "Slivertongue + Drillneck",
+      "Fork → Pierce ALL → Return"
+    ],
+    [
+      "Split Shot (+75%)",
+      "+доп. снаряд на Fork → стек крита/урона"
+    ]
+  ],
+  "mechanics": [
+    "[[Windripper]] (новый 1.0.0 Greatbow, Lv54): **30% Extra Lightning**, **30% Extra Cold**, **infinite Lightning Pen** по Shocked и **infinite Cold Pen** по Chilled, + Level 19 [[Perfect Squall]] (канальный шквал, распадающийся на 5 скваллов; берёт элемент от [[Charged Mark]] или [[Whirlwind Lance]] по свапу).",
+    "[[Slivertongue]] + [[Drillneck]] (`discover` #36): стрелы Fork → Pierce ALL → Return (после 2–4 Pierce), каждый Pierce даёт **+42–64% inc Damage и Crit** + Deflection Rating от 24–32% Evasion. Усиливается нотаблом [[Split Shot]] (+75% доп. снаряд при Fork)."
+  ],
+  "caveats": [
+    "[[Slivertongue]] + [[Drillneck]] слабо работает по голому одиночному боссу без аддов (Fork/Pierce не на чем стакать) — нужна вторая связка или [[Tornado Shot]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

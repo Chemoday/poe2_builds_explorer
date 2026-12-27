@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-4-blazing-vortex-chaining-the-flame-of-hope",
+  "legacyId": 4,
+  "kind": "build",
+  "title": "Blazing Vortex + Chaining: The Flame of Hope",
+  "short": "Каскадное копирование chaining-снарядов между Vortex'ами (откачено в 1.0.1!)",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "The Flame of Hope ещё нет в Data/Uniques/ pinned PoB2.",
+  "tags": [
+    "1.0.0 New",
+    "1.0.1 Verified",
+    "Chaining",
+    "Wind",
+    "Ignite"
+  ],
+  "primaryIcons": [
+    "The Flame of Hope",
+    "Blazing Vortex",
+    "Spiral Volley"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Flame of Hope",
+    "Blazing Vortex",
+    "Spiral Volley",
+    "Avidity",
+    "Thrilling Chase",
+    "Endless Munitions",
+    "Fan The Flames II",
+    "Salvo",
+    "Idol of Uldurn",
+    "Avatar of Fire",
+    "Overabundance II"
+  ],
+  "flow": [
+    [
+      "The Flame of Hope",
+      "Blazing Vortex (Q: +2 Limit)"
+    ],
+    [
+      "Spiral Volley (Frenzy)",
+      "25 стрел, +2 Chains за заряд, +60% more"
+    ],
+    [
+      "Каскад копий",
+      "Копии копируются другими Vortex'ами"
+    ],
+    [
+      "Fan The Flames II",
+      "Wind-взрыв + спред быстрого Ignite"
+    ]
+  ],
+  "mechanics": [
+    "В отличие от [[Tornado Shot]], скопированные снаряды [[Blazing Vortex]] **могут снова копироваться другими Vortex'ами** (Quality: +2 to Limit of Vortices).",
+    "Патч **1.0.1** специально *откатил* случайный запрет на копирование **chaining-снарядов** (запрещены только Returning Projectiles).",
+    "[[Spiral Volley]] в 1.0.0 апнут до **60% more Damage** и **+2 Chains** за каждый Frenzy Charge (25 стрел!) — вместе с [[Avidity]] + [[Thrilling Chase]] и [[Fan The Flames II]] (тег Wind!) получается огненный фейерверк.",
+    "Сам [[The Flame of Hope]] даёт [[Avatar of Fire]], спред Ignite в 2m и Ignites deal dmg 50–100% faster."
+  ],
+  "caveats": [
+    "[[Avatar of Fire]] обнуляет весь non-Fire урон — имплисит базы Tribal Bow на +1 Poison здесь полностью мёртв.",
+    "У [[Blazing Vortex]] cooldown 8.0s — для мульти-Vortex нужен CDR, Second Wind или [[Idol of Uldurn]] / [[Overabundance II]]."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 2,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

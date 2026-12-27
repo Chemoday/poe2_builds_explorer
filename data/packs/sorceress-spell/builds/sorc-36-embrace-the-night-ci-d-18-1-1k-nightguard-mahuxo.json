@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-36-embrace-the-night-ci-d-18-1-1k-nightguard-mahuxo",
+  "legacyId": 36,
+  "kind": "build",
+  "title": "Embrace the Night + CI (d=18, 1.1k Nightguard!) и Mahuxotl's Soul Cores",
+  "short": "Lv99 пруф wudijo_shadowww: 0 Spirit взамен на 1,090 Nightguard поверх 10k ES! Плюс 333% Soul Cores",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "tech",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Embrace the Night — новый 1.0.0 keystone (d=18 от INT старта 54447!). Пруф: wudijo_shadowww L99 Infiltrator (32,225 EHP, 10,095 ES, CI + Embrace the Night).",
+  "tags": [
+    "1.0.0 Keystone",
+    "Lv99 Tank Proof",
+    "No-Spirit",
+    "333% Cores"
+  ],
+  "primaryIcons": [
+    "Embrace the Night",
+    "Mahuxotl's Machination",
+    "Keeper of the Arc"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Chronomancer",
+    "Embrace the Night",
+    "Chaos Inoculation",
+    "Mahuxotl's Machination",
+    "Atziri's Splendour",
+    "Atmohua's Soul Core of Retreat",
+    "Keeper of the Arc",
+    "Shavronne's Satchel",
+    "Aegis Aurora",
+    "Alkem Eira",
+    "The Black Doubt",
+    "Nightscale",
+    "Icetomb"
+  ],
+  "flow": [
+    [
+      "Embrace the Night",
+      "<b>d=18 от INT старта!</b> 0 Spirit → <b>100 + 10/lvl Nightguard</b> (1,000+ буфер!)"
+    ],
+    [
+      "Chaos Inoculation",
+      "Урон резервирует Nightguard на 5s ВМЕСТО снятия ES!"
+    ],
+    [
+      "Mahuxotl's Machination",
+      "Ветка со Spirit: <b>66–333% эффект Soul Cores</b> (до 4.33×!)"
+    ],
+    [
+      "Keeper of the Arc",
+      "1.0.0 <code>Runic Influx</code>: 40%→10% less Hit dmg + 340% Arm/ES!"
+    ]
+  ],
+  "mechanics": [
+    "<b>[[Embrace the Night]]</b> (новинка <b>1.0.0</b>, всего <b><code>d=18</code></b> от INT старта Sorceress!): забирает весь Spirit, но даёт <b>100 + 10/уровень [[Nightguard]]</b> (~1,000 на Lv90!). Любой урон по ES/Life сначала <b>резервирует Nightguard на 5 секунд</b> (как щит-поглотитель ваншотов поверх ES!). Пруф: <b>wudijo_shadowww (Lv99!)</b> с CI = 32,225 EHP / 10,095 ES.",
+    "Если нужен Spirit, есть альтернативный защитный стек: [[Mahuxotl's Machination]] (<b>66–333% increased effect of Socketed Soul Cores</b> → до 4.33× [[Atmohua's Soul Core of Retreat]]!) + [[Atziri's Splendour]] (6× Soul Cores как шлем!) + [[Aegis Aurora]] / [[Alkem Eira]].",
+    "Свежие <b>1.0.0</b> защитные реворки для гибридов: [[Keeper of the Arc]] (<code>Runic Influx</code>), [[Nightscale]] (<code>Siren's Scales</code> режет Phys+Cold хиты за ману), [[Icetomb]] (<code>Arctic Tomb</code> +75% Cold Res), [[Shavronne's Satchel]] (Life Flask → ES!)."
+  ],
+  "caveats": [
+    "<b>[[Embrace the Night]] ставит <code>You have no Spirit</code>!</b> Нельзя включать [[Cast on Elemental Ailment]], [[Siphon Elements]], [[Mana Remnants]], [[Blasphemy]] или [[Demon Magus]].",
+    "Патч <b>1.0.0b</b> починил баг в Trials of the Sekhemas (Honour теперь теряется нормально)."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 5,
+    "clear": 3,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

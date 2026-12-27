@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-6-overgrown-poison-plant-pathfinder-lifesprig-acid",
+  "legacyId": 6,
+  "kind": "build",
+  "title": "Overgrown Poison-Plant Pathfinder: Lifesprig + Acidic + Gas Arrow",
+  "short": "Тотальный 1.0.0 реворк растений, Necrotic Poison и Gas Arrow ×3",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Реворк Acidic Concoction 1.0.0c и Overgrown не полностью считается single-skill FullDPS в PoB2.",
+  "tags": [
+    "Discover #82",
+    "1.0.0 Rework",
+    "1.0.1 Buff",
+    "Poison",
+    "Plant",
+    "Overgrown"
+  ],
+  "primaryIcons": [
+    "Toxic Growth",
+    "Lifesprig",
+    "Acidic Concoction"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Toxic Growth",
+    "Vine Arrow",
+    "Toxic Domain",
+    "Gas Arrow",
+    "Acidic Concoction",
+    "Lifesprig",
+    "Legacy of Lifesprig",
+    "Arcane Archery",
+    "Accelerated Growth",
+    "Malignant Growth",
+    "Poison Spores",
+    "Herald of Plague",
+    "Overwhelming Toxicity",
+    "Sustainable Practices",
+    "Necrotic Poison",
+    "Overgrown",
+    "Detonating Arrow"
+  ],
+  "flow": [
+    [
+      "Toxic Growth + Vine Arrow",
+      "Лимит пустул 12, лозы 12s (67% DPS)"
+    ],
+    [
+      "Toxic Domain / Lifesprig",
+      "Триггер Overgrown (каждые 200 маны)"
+    ],
+    [
+      "Accelerated / Malignant Growth",
+      "Взрывные цветы на Overgrow"
+    ],
+    [
+      "Acidic Concoction (1.0.0c)",
+      "Обычные Poison → Necrotic + Gas Cloud"
+    ]
+  ],
+  "mechanics": [
+    "[[Toxic Growth]] в 1.0.0: лимит пустул **5 → 12**, манакост сильно срезан, Quality теперь 20% more Poison Magnitude. [[Vine Arrow]]: 8s → 12s, до 67% Poison DPS.",
+    "[[Toxic Domain]] делает Plant-скиллы [[Overgrown]] внутри домена; а [[Arcane Archery]] с реворкнутым [[Lifesprig]] (или руна [[Legacy of Lifesprig]]) даёт Overgrown **каждые 200 потраченной маны** даже вне домена.",
+    "[[Acidic Concoction]] (1.0.0c) превращает обычные Poison в [[Necrotic Poison]] (сверх лимита!) с обновлением длительности и создаёт Gas Cloud (+20–30% more dmg и +30% more AoE за снятый Poison).",
+    "[[Gas Arrow]] в 1.0.0 апнут в ~3 раза (Explosion 307–876%, Cloud 273–779%, Necrotic Poison — макс 1 Gas Cloud poison на цель); в 1.0.1 [[Herald of Plague]] спрэдит на **3–5 целей** (было 1)."
+  ],
+  "caveats": [
+    "Gas Cloud НЕ взрывается сам от Ignited врагов — нужен Detonator ([[Detonating Arrow]] или [[Explosive Grenade]] через [[Trarthan Ingenuity]])."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

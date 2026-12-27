@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-21-svalinn-runic-ward-ranged-spear-voltaic-barrier",
+  "legacyId": 21,
+  "kind": "build",
+  "title": "Svalinn + Runic Ward Ranged Spear (Voltaic Barrier + Rain of Blades)",
+  "short": "То, что невозможно на луке: щит Svalinn открывает Runic Ward скиллы!",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Pathfinder"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить реальный пул и регенерацию Runic Ward под Voltaic Barrier / Rain of Blades.",
+  "tags": [
+    "1.0.0 Tech",
+    "Runic Ward",
+    "Spear + Shield",
+    "Нужен тест в игре"
+  ],
+  "primaryIcons": [
+    "Svalinn",
+    "Voltaic Barrier",
+    "Rain of Blades"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Svalinn",
+    "Voltaic Barrier",
+    "Rain of Blades",
+    "Animus Splinters",
+    "Olroth's Resolve",
+    "Lightning Spear",
+    "Storm Lance",
+    "Legacy of Chernobog's Pillar",
+    "Runic Ward",
+    "Warding Rune of Symbiosis"
+  ],
+  "flow": [
+    [
+      "Svalinn (Crucible Tower Shield)",
+      "+(50–100) max Runic Ward + Lucky Block"
+    ],
+    [
+      "Voltaic Barrier (стена)",
+      "Копья сквозь стену триггерят Voltaic Beam"
+    ],
+    [
+      "Rain of Blades (59 Ward)",
+      "232% blades (0.3s CD) на каждый Projectile hit"
+    ],
+    [
+      "Animus Splinters",
+      "Копия бросает сокетнутое копьё"
+    ]
+  ],
+  "mechanics": [
+    "Поскольку Spear — **одноручное** оружие, щит [[Svalinn]] (Lv60: **+(50–100) max Runic Ward**, Lucky Block, 0–20% урона от заблокированных хитов) полностью легален!",
+    "[[Voltaic Barrier]] ставит электрическую стену (6m, 6s): брошенные **сквозь неё копья** триггерят Voltaic Beam on Hit (125% Attack dmg, 3 Chain, +3 цели, 100% Phys → Lightning!).",
+    "[[Rain of Blades]] (59 Ward на L20) обрушивает 232% Attack blades с 0.3s CD на всех врагов, задетых Projectile Attacks (плюс `all_damage_can_pin`)."
+  ],
+  "caveats": [
+    "На L20 [[Voltaic Barrier]] стоит **108 Ward**, а [[Svalinn]] даёт 50–100 — обязательно либо держать гем ниже L20, либо добирать max Runic Ward / Cost Efficiency, и обеспечить реген через [[Olroth's Resolve]].",
+    "Проверить требования по Strength для [[Svalinn]]."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

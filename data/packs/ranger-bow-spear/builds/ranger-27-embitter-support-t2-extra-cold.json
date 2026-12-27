@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-27-embitter-support-t2-extra-cold",
+  "legacyId": 27,
+  "kind": "build",
+  "title": "Embitter (Support, T2) — универсальный Extra Cold конвертер",
+  "short": "Все источники Gain X% as Extra ... превращает в чистый Extra Cold",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [],
+  "category": "tech",
+  "round": "R4",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Проверить, не конвертирует ли Embitter сам бонус Heatshiver.",
+  "tags": [
+    "Enabler",
+    "Extra Cold",
+    "Freeze",
+    "Support T2"
+  ],
+  "primaryIcons": [
+    "Embitter",
+    "The Pandemonius",
+    "Heatshiver"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Embitter",
+    "The Thaumic Draw",
+    "Doomfletch",
+    "Detonating Arrow",
+    "Chernobog's Pillar",
+    "Spinehail",
+    "Ambrosia I",
+    "Volt",
+    "The Pandemonius",
+    "Heatshiver",
+    "Shattered Moon"
+  ],
+  "flow": [
+    [
+      "Любой Extra-источник",
+      "Archmage / Doomfletch / Chernobog / Volt"
+    ],
+    [
+      "Embitter (Support, T2)",
+      "ALL Gain as Extra → Extra Cold"
+    ],
+    [
+      "Freeze + Chill Mag",
+      "Мгновенная заморозка боссов"
+    ],
+    [
+      "Pandemonius + Heatshiver",
+      "Инверсия резистов + Extra Fire"
+    ]
+  ],
+  "mechanics": [
+    "Мод `all_damage_gained_as_cold_instead` переводит **все** бонусы `Gain % as Extra ...` на поддержанном скилле в **Extra Cold**.",
+    "Раскрывает [[The Thaumic Draw]] (Archmage + Mana Tempest), [[Doomfletch]] (+300% Extra Ele), [[Detonating Arrow]] (+600% Extra Fire!), [[Chernobog's Pillar]], [[Spinehail]], [[Ambrosia I]] и [[Volt]]."
+  ],
+  "caveats": [
+    "Проверить в игре порядок расчёта [[Embitter]] и [[Heatshiver]] (конвертит ли он сам Fire-бонус Heatshiver)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

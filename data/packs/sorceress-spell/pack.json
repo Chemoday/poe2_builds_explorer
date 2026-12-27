@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "sorceress-spell",
+  "title": "Sorceress Spell & Meta Atlas",
+  "description": "48 Sorceress spell concepts, live poe.ninja meta archetypes (n=38), and traps (1.0.0–1.0.1).",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-27"
+}

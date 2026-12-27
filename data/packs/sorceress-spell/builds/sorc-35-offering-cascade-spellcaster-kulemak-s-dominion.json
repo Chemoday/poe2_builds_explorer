@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-35-offering-cascade-spellcaster-kulemak-s-dominion",
+  "legacyId": 35,
+  "kind": "build",
+  "title": "Offering-Cascade Spellcaster: Kulemak's Dominion + Guatelitzi's Ablation",
+  "short": "Полный слипер 0/161! Ваши Comet / Ice Nova каскадят в позиции Offerings + Power Charges каждые 4s!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer"
+  ],
+  "category": "staff",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Оба Lineage-саппорта (Kulemak's Dominion, Guatelitzi's Ablation) и все Covenants — 0/161 в builds.sqlite; тексты проверены в poe2.sqlite.",
+  "tags": [
+    "Sleeper 0/161",
+    "Offering Cascade",
+    "Boss Overlap",
+    "Power Charge"
+  ],
+  "primaryIcons": [
+    "Kulemak's Dominion",
+    "Guatelitzi's Ablation",
+    "Covenant of Beidat"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Kulemak's Dominion",
+    "Guatelitzi's Ablation",
+    "Covenant of Beidat",
+    "Covenant of Ghorr",
+    "Covenant of K'Tash",
+    "Pain Offering",
+    "Comet",
+    "Ice Nova",
+    "Firestorm",
+    "Living Bomb",
+    "Unearth",
+    "Abyssal Apparition",
+    "Cirel's Cultivation"
+  ],
+  "flow": [
+    [
+      "Kulemak's Dominion",
+      "Cascadable-спеллы <b>также каскадят в точки ваших Offerings</b>!"
+    ],
+    [
+      "Guatelitzi's Ablation",
+      "Offerings тратят 25% Life → <b>Power Charge каждые 4s</b> + 300%/min реген!"
+    ],
+    [
+      "Covenant of Beidat",
+      "Дренит Mana, жертвует Undead-миньонов → more Spell Dmg + Mana on Kill!"
+    ],
+    [
+      "Comet",
+      "Оверлап каскадных взрывов прямо под ногами босса!"
+    ]
+  ],
+  "mechanics": [
+    "[[Kulemak's Dominion]] (<code>0/161</code> слипер!): вставленный в Offering-скилл, заставляет <b>все ваши Cascadable Spells</b> ([[Comet]], [[Ice Nova]], [[Firestorm]], [[Living Bomb]]) <b>повторяться каскадом в точках установленных Offerings</b> (при -50% уроне на Offering-копиях, но при 2–3 Offerings это жирный множитель оверлапа!).",
+    "[[Guatelitzi's Ablation]] (<code>0/161</code>!) на том же Offering: жертвует 25% Life, даёт <b>Power Charge каждые 4s</b> (питает [[Abyssal Apparition]] / [[Pinnacle of Power]]!) и при смерти шипов заливает 300%/min Life и Mana.",
+    "Дополнительно [[Covenant of Beidat]] (или [[Covenant of Ghorr]] под DoT) превращает жертву миньонов в <code>Tribute of Beidat</code> + more Spell Damage. (Для тотем-версии рядом стоит слипер [[Cirel's Cultivation]]: 1 тотем получает <code>+10% more dmg</code> и <code>+60% regen</code> за каждый соседний тотем!)"
+  ],
+  "caveats": [
+    "[[Guatelitzi's Ablation]] жертвует <b>25% max Life</b> на каст — <b>плохо сочетается с CI</b> (проверить, не убьёт ли / не заблокирует ли каст при 1 HP!).",
+    "Убедитесь в игре, что [[Kulemak's Dominion]] каскадит именно выбранный вами спелл с тегом Cascadable."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 3,
+    "boss": 5,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

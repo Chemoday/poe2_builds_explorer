@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-37-the-pandemonius-1-0-0-the-deepest-tower-blessed",
+  "legacyId": 37,
+  "kind": "build",
+  "title": "The Pandemonius (1.0.0!) + The Deepest Tower + Blessed Bonds",
+  "short": "Инверсия резистов по Frozen + Heart of Ice + все враги в Presence на Low Life (+30% more Execute III!)",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Chronomancer"
+  ],
+  "category": "elemental",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "The Pandemonius (2× в builds.sqlite на Witchhunter!), The Deepest Tower (0/161!), Blessed Bonds и Moment of Vulnerability проверены в poe2.sqlite.",
+  "tags": [
+    "Sleeper 0/161",
+    "Always Low-Life",
+    "1.0.0 Rework",
+    "Execute III"
+  ],
+  "primaryIcons": [
+    "The Pandemonius",
+    "The Deepest Tower",
+    "Blessed Bonds"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Chronomancer",
+    "The Pandemonius",
+    "Heart of Ice",
+    "The Deepest Tower",
+    "Myris Uxor",
+    "Execute III",
+    "Blessed Bonds",
+    "Moment of Vulnerability",
+    "Ice Nova",
+    "Frost Wall",
+    "Wondertrap",
+    "Chaos Inoculation",
+    "His Foul Emergence"
+  ],
+  "flow": [
+    [
+      "The Pandemonius",
+      "1.0.0: [[Heart of Ice]] + 75% Cold Pen + <b>инверсия Res по Frozen!</b>"
+    ],
+    [
+      "The Deepest Tower",
+      "<b>Слипер 0/161!</b> Враги в Presence = <b>Low Life</b> (всегда!)"
+    ],
+    [
+      "Execute III",
+      "+30% more по Low Life (работает с самого первого хита!)"
+    ],
+    [
+      "Moment of Vulnerability",
+      "Временной клон по Frozen/Electrocuted/Primed (+20% доп. урона!)"
+    ]
+  ],
+  "mechanics": [
+    "[[The Pandemonius]] (реворк <b>1.0.0</b>, уже у 2× Lv92–97 Witchhunter с 50–74k EHP!): даёт [[Heart of Ice]] (саппорты урона починили в <b>1.0.1</b>!), <code>50–100% Cold Res</code>, Blind Chilled, <code>Penetrates 75% Cold Res</code> и <b>инвертирует Ele Res у Frozen врагов</b>.",
+    "[[The Deepest Tower]] (<code>0/161</code> слипер!): <b>Enemies in your Presence count as being on Low Life</b> — включает [[Execute III]] (<b>+30% more dmg</b>!) на 100% HP боссах и позволяет играть вплотную с [[Ice Nova]] / [[Frost Wall]]. (Альтернативный шлем: [[Myris Uxor]] с <code>Executioner</code> Buff для настоящего добивания.)",
+    "[[Blessed Bonds]] автоматически накладывают <b>все 3 Exposure</b> (Ignite→Cold, Shock→Fire, Crit→Lightning!), а [[Moment of Vulnerability]] спавнит временной клон цели, переносящий +20% доп. урона."
+  ],
+  "caveats": [
+    "<b>Критично (#93):</b> не совмещайте [[The Pandemonius]] с [[Blessed Bonds]] / Exposure / Hypothermia вслепую — если резист цели уже отрицательный, инверсия способна сыграть <b>против вас</b>! Проверить в PoB2/игре.",
+    "[[The Deepest Tower]] режет Presence AoE на <b>-50%</b> — работает только в ближне-средней дистанции (идеально под [[Ice Nova]], плохо для оффскрин [[Spark]])."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": 4,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-16-disciple-of-varashta-1-0-0c-spell-cascade-ruzhan",
+  "legacyId": 16,
+  "kind": "build",
+  "title": "Disciple of Varashta 1.0.0c: Spell Cascade Ruzhan + CDR Kelari",
+  "short": "Свежий 1.0.0c ап: тройные взрывы Ruzhan's Brand и CDR-скейлинг жуков Kelari!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta"
+  ],
+  "category": "staff",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "1.0.0c апдейт Ruzhan's Brand + Spell Cascade и 1.0.0 CDR-скейлинг Kelari's Malediction.",
+  "tags": [
+    "1.0.0c Buff",
+    "Djinn",
+    "CDR",
+    "Varashta"
+  ],
+  "primaryIcons": [
+    "Kelari's Malediction",
+    "Sands of Silk",
+    "Crest of Ardura"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Kelari's Malediction",
+    "Ruzhan's Gambit",
+    "Spell Cascade",
+    "Sands of Silk",
+    "Crest of Ardura",
+    "Temporal Mastery",
+    "Limitless Pursuit",
+    "Multitasking",
+    "Baryanic Leylines",
+    "Instruments of Power"
+  ],
+  "flow": [
+    [
+      "1.0.0c Ruzhan + Spell Cascade",
+      "Перекрывающиеся взрывы по экрану"
+    ],
+    [
+      "1.0.0 Kelari's Malediction",
+      "Частота жуков теперь от CDR!"
+    ],
+    [
+      "Sands of Silk + Crest of Ardura",
+      "15–30% + 30–50% CDR (+Temporal Mastery)"
+    ],
+    [
+      "Baryanic Leylines",
+      "+40% радиуса Time-Lost джевелов"
+    ]
+  ],
+  "mechanics": [
+    "**В 1.0.0c** командный скилл Ruzhan's Brand получил поддержку **[[Spell Cascade]]** (перекрывающиеся огненные взрывы!), а `Ruzhan's Trap` переименован в [[Ruzhan's Gambit]].",
+    "**В 1.0.0** [[Kelari's Malediction]] перестал штрафоваться длительностью и теперь **скейлит частоту спавна жуков с Cooldown Recovery Rate** (`Sands of Silk` + `Temporal Mastery` `d=18` + `Multitasking` `d=30` + `Crest of Ardura` на свапе/в руке!)."
+  ],
+  "caveats": [
+    "Помнить 1.0.0 фикс [[Instruments of Power]]: теперь **половинит и сокетнутые в Focus аугменты**!"
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-19-spire-of-ire-helix-spear-chaotic-surge",
+  "legacyId": 19,
+  "kind": "build",
+  "title": "Spire of Ire (Helix Spear) + Chaotic Surge",
+  "short": "Lucky Phys + каждый Frenzy-бросок даёт 2 взрывающихся Chaos-снаряда",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Pathfinder"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить новый 1.0.0 implicit Helix Spear и Chaos-скейлинг Chaotic Surge.",
+  "tags": [
+    "1.0.0 New Implicit",
+    "Chaos",
+    "Lucky",
+    "Spear",
+    "Leech"
+  ],
+  "primaryIcons": [
+    "Spire of Ire",
+    "Original Sin",
+    "Lightning Spear"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Spire of Ire",
+    "Chaotic Surge",
+    "Original Sin",
+    "Ming's Heart",
+    "Avidity",
+    "Thrilling Chase",
+    "Called Shots",
+    "Sniper's Mark",
+    "Withering Disintegration",
+    "Withering Presence",
+    "Path Seeker",
+    "Lightning Spear",
+    "Glacial Lance",
+    "Explosive Spear",
+    "Storm Lance",
+    "Whirlwind Lance",
+    "Sunsplinter",
+    "Mahuxotl's Machination"
+  ],
+  "flow": [
+    [
+      "Frenzy-бросок копья",
+      "Lightning / Glacial / Storm / Whirlwind"
+    ],
+    [
+      "Spire of Ire",
+      "Потребление Charge → 2 Chaos Surges"
+    ],
+    [
+      "Chaotic Surge",
+      "Взрыв 1.8m (100% Chaos) на конце полёта"
+    ],
+    [
+      "Original Sin (1.0.0)",
+      "0 Chaos Res у врагов в Presence"
+    ]
+  ],
+  "mechanics": [
+    "В 1.0.0 база Helix Spear (Lv61) получила implicit **Physical Damage with Hits is Lucky**.",
+    "[[Spire of Ire]] добавляет 167–201 to 267–333 flat Chaos, включает **Life Leech с Chaos** и при каждом потреблении Charge триггерит [[Chaotic Surge]] (+2 Surges) — ваши метательные копья **взрываются на конце полёта** (1.8m, 100% Phys → Chaos).",
+    "На [[Deadeye]] — через [[Avidity]] + [[Thrilling Chase]] + [[Sniper's Mark]]; на [[Pathfinder]] — через [[Path Seeker]] → [[Withering Disintegration]] + [[Original Sin]] (1.0.0: Chaos Res врагов в Presence = 0!) + [[Ming's Heart]]."
+  ],
+  "caveats": [
+    "В оффхэнд доступны щиты/баклеры ([[Sunsplinter]], [[Mahuxotl's Machination]], [[Idol of Greust]]), что сильно поднимает выживаемость по сравнению с луком."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

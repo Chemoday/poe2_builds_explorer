@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-1-curse-stacker-liminal-coil-coiling-bolts",
+  "legacyId": 1,
+  "kind": "build",
+  "title": "Curse-Stacker Liminal Coil + Coiling Bolts",
+  "short": "Бесконечный лимит проклятий → +46–62% Extra Chaos+Phys ЗА КАЖДОЕ проклятие!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer"
+  ],
+  "category": "chaos",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Liminal Coil (#1 curse_count_scaler в poe2 discover structural) и 1.0.0 бафф крита Coiling Bolts (7%→9%) проверить в бою на реальном числе проклятий на боссе.",
+  "tags": [
+    "★ Подробный гайд",
+    "Discover Structural #1",
+    "1.0.0 Buffed",
+    "Curse-Stack",
+    "Chaos+Phys"
+  ],
+  "primaryIcons": [
+    "Liminal Coil",
+    "Coiling Bolts",
+    "Effigy of Cruelty",
+    "Despair"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Liminal Coil",
+    "Coiling Bolts",
+    "Effigy of Cruelty",
+    "Withering Disintegration",
+    "Eternal Agony",
+    "Chaos Inoculation",
+    "Whispers of Doom",
+    "Zone of Control",
+    "Master of Hexes",
+    "Impending Doom",
+    "Lingering Whispers",
+    "Pure Chaos",
+    "Despair",
+    "Temporal Chains",
+    "Conductivity",
+    "Elemental Weakness",
+    "Enfeeble",
+    "Vulnerability",
+    "Blasphemy",
+    "Hayoxi's Fulmination",
+    "Doedre's Undoing",
+    "Unleash",
+    "Trickster's Shard",
+    "Chaos Mastery",
+    "Physical Mastery",
+    "Rapid Casting II",
+    "Considered Casting",
+    "Withering Touch",
+    "Pin",
+    "Fork",
+    "Snakepit",
+    "Supercritical",
+    "Sacred Rituals",
+    "The Fourth Teaching",
+    "Time Freeze",
+    "Inevitable Agony",
+    "Doedre's Tenure",
+    "Extraction",
+    "Bone Cage",
+    "Withering Presence",
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Decay",
+    "Wither"
+  ],
+  "flow": [
+    [
+      "Liminal Coil (Wand)",
+      "Игнор Curse limit (+23–31% Chaos + Phys / Curse)"
+    ],
+    [
+      "5–8 Curses + Eternal Agony",
+      "Blasphemy / Hayoxi / Doedre + Pin lock"
+    ],
+    [
+      "Coiling Bolts (1.0.0: 9% Crit)",
+      "Цепляется по ВСЕМ проклятым целям!"
+    ],
+    [
+      "Withering Disintegration",
+      "Withered баффает Chaos HIT урон"
+    ]
+  ],
+  "mechanics": [
+    "[[Liminal Coil]] (#1 в `poe2 discover structural` как `curse_count_scaler`) обнуляет величину проклятий, но снимает **Curse limit** и даёт **+(23–31)% Extra Chaos** И **+(23–31)% Extra Physical** за КАЖДОЕ проклятие на цели (= **+46–62% Extra** за одно проклятие!).",
+    "В 1.0.0 базовый крит [[Coiling Bolts]] апнули `7% → 9%` — скилл одновременно выпускает Physical и Chaos снаряд и **цепляется через любое число проклятых целей**.",
+    "С 6 проклятиями ([[Despair]], [[Temporal Chains]], [[Conductivity]], [[Elemental Weakness]], [[Enfeeble]], [[Vulnerability]]) это уже **+276–372% Extra Chaos+Phys** на чистых хит-спеллах! А [[Withering Disintegration]] (`d=16`) переводит Withered в Chaos Hit Damage Taken.",
+    "[[Eternal Agony]] (`d=19`): проклятия на Pinned-врагах **не истекают** (работает от [[Bone Cage]] или [[Pin]]!)."
+  ],
+  "caveats": [
+    "Сами проклятия на [[Liminal Coil]] имеют нулевой эффект (не режут резисты и не замедляют — они чисто счётчик урона!).",
+    "НЕ брать [[Doedre's Tenure]] (в 1.0.0 добавляет жёсткие +0.1s Total Cast Time) и [[Extraction]] под [[Chaos Inoculation]] (проверить, работает ли жертва от 1 HP)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 4,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Coiling Bolts",
+        "role": "Главный дамагер (Phys + Chaos цепной болт)",
+        "meta": "1.0.0: 9% base Crit · Phys + Chaos projectiles · бесконечный Chain по проклятым",
+        "coreGems": [
+          "Unleash",
+          "Chaos Mastery",
+          "Physical Mastery",
+          "Rapid Casting II",
+          "Supercritical"
+        ],
+        "altGems": [
+          "Trickster's Shard",
+          "Considered Casting",
+          "Withering Touch",
+          "Fork",
+          "Pin"
+        ],
+        "notes": "Все линки проверены через `poe2 wiki supports \"Coiling Bolts\"`. [[Trickster's Shard]] (Lineage) спавнит Fractured Mimic для доп. кастов; [[Withering Touch]] кормит [[Withering Disintegration]] на боссах; [[Pin]] закрепляет проклятия через [[Eternal Agony]]!"
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Авто-аура проклятий (клир)",
+        "meta": "Накладывает проклятия аурой в Presence (считать Spirit!)",
+        "coreGems": [
+          "Despair",
+          "Temporal Chains",
+          "Enfeeble"
+        ],
+        "altGems": [
+          "Conductivity",
+          "Elemental Weakness",
+          "Vulnerability"
+        ],
+        "notes": "Поскольку эффект проклятий всё равно 0 на [[Liminal Coil]], **уровень и Curse Magnitude на самих проклятиях не нужны** — ставьте дешёвые Lv1 ради манакоста/ауры! Следите за Spirit."
+      },
+      {
+        "name": "Hayoxi's Fulmination",
+        "role": "Босс-депо проклятий (5–8 стаков сразу)",
+        "meta": "Зоны проклятий + Annihilation; альтернатива — Doedre's Undoing (жабы!)",
+        "coreGems": [
+          "Elemental Weakness",
+          "Vulnerability",
+          "Conductivity"
+        ],
+        "altGems": [
+          "Doedre's Undoing",
+          "Despair"
+        ],
+        "notes": "Для боссов держите вторую пачку проклятий с [[Hayoxi's Fulmination]] или [[Doedre's Undoing]] — каждое уникальное проклятие добавляет +46–62% Extra Chaos+Phys к [[Coiling Bolts]]."
+      },
+      {
+        "name": "Bone Cage",
+        "role": "Pin-лок проклятий + Wither",
+        "meta": "Q: +50% Pin buildup — держит Eternal Agony на боссе!",
+        "coreGems": [
+          "Pin",
+          "Withering Presence"
+        ],
+        "altGems": [
+          "Withering Touch"
+        ],
+        "notes": "[[Bone Cage]] вешает Pin → [[Eternal Agony]] не даёт проклятиям спасть → все 6–8 стаков висят бесконечно! [[Withering Presence]] пассивно настакивает Withered под [[Withering Disintegration]]."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Wand (обяз.)",
+        "tier": "CORE",
+        "choice": "Liminal Coil (Twisted Wand)",
+        "alt": "['Liminal Coil']",
+        "notes": "Высокий ролл **31% Extra Chaos + 31% Extra Phys** за проклятие! Это **не** Bow-оффхэнд, поэтому работает на полные 100%."
+      },
+      {
+        "slot": "Focus",
+        "tier": "CORE",
+        "choice": "Effigy of Cruelty (Antler Focus)",
+        "alt": "['Effigy of Cruelty']",
+        "notes": "Даёт **1–3 Critical Weakness** при Spell Crit → с 9% базовым критом [[Coiling Bolts]] разгоняет почти 100% крит! Альтернатива: редкий высокий ES Focus под CI."
+      },
+      {
+        "slot": "Rings",
+        "tier": "CORE",
+        "choice": "Snakepit (правый слот) + Rare",
+        "alt": "['Snakepit']",
+        "notes": "[[Snakepit]] справа даёт **Chain +1**, +Spell Dmg и +Cast Speed (не путать с левым слотом — там Fork!). Второе кольцо: ES, Mana, Ele Res."
+      },
+      {
+        "slot": "Amulet + Anoint",
+        "tier": "CORE",
+        "choice": "Rare (+All Spell / Spirit / ES)",
+        "alt": "['Eternal Agony', 'Temporal Mastery']",
+        "notes": "Anoint (порядок Liquid Emotions важен!):\n• **Топ:** [[Eternal Agony]] — Concentrated Liquid Suffering → Diluted Liquid Greed → Liquid Disgust (~`1.61 div`, вечные проклятия на Pinned!)\n• **Бюджет:** [[Temporal Mastery]] — Liquid Paranoia → Concentrated Liquid Fear → Liquid Disgust (~`0.61 div`, +16% CDR)."
+      },
+      {
+        "slot": "Body / Helm / Gloves / Boots",
+        "tier": "CORE",
+        "choice": "Высокий ES (CI!) + Spirit",
+        "alt": "[]",
+        "notes": "Под [[Chaos Inoculation]] **Chaos Res не нужен вообще** — фокус на **Energy Shield**, 75% Fire/Cold/Lightning Res (+ оверкап), **Spirit** (под [[Blasphemy]] + [[Withering Presence]]) и Stun Threshold. НЕ брать [[Doedre's Tenure]]!"
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Старт от INT (node 54447)",
+        "goal": "",
+        "nodes": [
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "+20% AoE проклятий + Hinder"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "Доп. проклятие (на случай свапа); учти Double Delay!"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Max Life = 1, иммунитет к Chaos и Bleeding"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=16",
+            "note": "Withered баффает Chaos HIT урон!"
+          }
+        ]
+      },
+      {
+        "stage": "Эндгейм / Anoint",
+        "goal": "",
+        "nodes": [
+          {
+            "name": "Eternal Agony",
+            "distance": "d=19 (ANOINT)",
+            "note": "Проклятия на Pinned не истекают! (~1.61 div)"
+          },
+          {
+            "name": "Pure Chaos",
+            "distance": "d=21",
+            "note": "+11% Extra Chaos"
+          },
+          {
+            "name": "Night's Bite",
+            "distance": "d=14",
+            "note": "+12% Spells Extra Chaos"
+          },
+          {
+            "name": "Temporal Mastery",
+            "distance": "d=18 (бюдж. Anoint)",
+            "note": "+16% CDR (~0.61 div)"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy: Varashta vs Chronomancer",
+        "goal": "",
+        "nodes": [
+          {
+            "name": "Disciple of Varashta",
+            "distance": "Выбор EHP",
+            "note": "[[Sacred Rituals]] (60% ES → Armour!) + [[The Fourth Teaching]] (-1s задержка речарджа ES!)"
+          },
+          {
+            "name": "Chronomancer",
+            "distance": "Выбор Burst",
+            "note": "[[Time Freeze]] + [[Inevitable Agony]] (+25% от всех хитов!) + [[Apex of the Moment]]"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Этап 1 · Lv 1–45",
+        "items": "Стандартный Chaos/Cold старт",
+        "result": "Проходим кампанию через Essence Drain + Contagion или Ice Nova + Snap, копим очки к [[Zone of Control]] и [[Chaos Inoculation]]."
+      },
+      {
+        "tier": "Этап 2 · Lv 45–65",
+        "items": "Подключение Liminal Coil",
+        "result": "Берём [[Liminal Coil]], ставим [[Coiling Bolts]] (`Unleash` + `Chaos Mastery` + `Physical Mastery`), 3 дешёвых проклятия Lv1 в [[Blasphemy]] и 2–3 в [[Hayoxi's Fulmination]] / [[Doedre's Undoing]]."
+      },
+      {
+        "tier": "Этап 3 · Карты T1–T15",
+        "items": "CI + Withering Disintegration",
+        "result": "При ~4–5k ES включаем [[Chaos Inoculation]] + [[Withering Disintegration]] + [[Effigy of Cruelty]] + [[Snakepit]] справа."
+      },
+      {
+        "tier": "Этап 4 · Эндгейм",
+        "items": "Вечные проклятия и Mimic",
+        "result": "Аноинтим [[Eternal Agony]] (~1.61 div), добавляем [[Bone Cage]] (Pin), [[Trickster's Shard]] и разгоняем 7–8 одновременных проклятий на боссах."
+      }
+    ],
+    "dontTake": [
+      "Не тратьте Currency/ноды на **Curse Magnitude** (например [[Master of Hexes]]): [[Liminal Coil]] принудительно обнуляет величину проклятий!",
+      "НЕ брать [[Doedre's Tenure]] — штраф `+0.1s Total Cast Time` сильно режет спам [[Coiling Bolts]].",
+      "НЕ ставить [[Snakepit]] в **левый** слот, если нужен Chain (левый = Fork, правый = Chain +1).",
+      "НЕ брать [[Extraction]] на [[Chaos Inoculation]] без теста в игре (с 1 HP может не работать или убивать)."
+    ]
+  }
+}

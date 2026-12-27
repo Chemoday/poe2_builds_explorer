@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-22-brotherhood-conversion-heatshiver-polcirkeln-sto",
+  "legacyId": 22,
+  "kind": "build",
+  "title": "Brotherhood Conversion + Heatshiver + Polcirkeln (Stormweaver 1.0.1)",
+  "short": "100% Lightning↔Cold кольца в паре с Heatshiver (+1% Fire за 1% Chill) и объединённым Shaper of Storms",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Call of the Brotherhood уже в мете (MrTitan_Sorc); все моды проверены в poe2.sqlite.",
+  "tags": [
+    "Conversion",
+    "1.0.1 Stormweaver",
+    "Heatshiver",
+    "Shatter"
+  ],
+  "primaryIcons": [
+    "Call of the Brotherhood",
+    "Heatshiver",
+    "Polcirkeln"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Call of the Brotherhood",
+    "Whisper of the Brotherhood",
+    "Heatshiver",
+    "Polcirkeln",
+    "Blueflame Bracers",
+    "Cracklecreep",
+    "Kitoko's Current",
+    "Valako's Vice",
+    "Shaper of Storms",
+    "Heavy Snows",
+    "Strike Twice",
+    "Spark",
+    "Arc",
+    "Ice Nova",
+    "Thunderstorm"
+  ],
+  "flow": [
+    [
+      "Call of the Brotherhood",
+      "<b>100% Lightning → Cold</b> + +20–30% Freeze Buildup"
+    ],
+    [
+      "Heatshiver",
+      "<b>+1% Cold as Extra Fire</b> за каждый 1% Chill Magnitude!"
+    ],
+    [
+      "Shaper of Storms",
+      "1.0.1 объединил Shock+Chill → двойной Chill ([[Heavy Snows]]) + Shock ([[Strike Twice]])!"
+    ],
+    [
+      "Polcirkeln",
+      "Chilled враги <b>шаттерятся как Frozen</b> (клир без макс Freeze)"
+    ]
+  ],
+  "mechanics": [
+    "Один слот кольца полностью меняет стихию спелла: [[Call of the Brotherhood]] (<code>100% Lightning→Cold</code>) превращает [[Spark]]/[[Arc]] в холодные фризеры, а [[Whisper of the Brotherhood]] (<code>100% Cold→Lightning</code> + <code>5–10% Skill Speed</code>) отправляет Cold-спеллы в [[Kitoko's Current]] (Electrocution!).",
+    "[[Heatshiver]] даёт <b>Gain 1% of Cold damage as Extra Fire per 1% Chill Magnitude</b> — в паре с [[Heavy Snows]] (<b>два одновременных Chill</b> до 35% каждый, если стакаются!) даёт жирный Extra Fire сверху.",
+    "Альтернатива по перчаткам: [[Blueflame Bracers]] (<code>100% Fire→Cold</code> + <code>Frostflame</code>), [[Valako's Vice]] (<code>100% Fire→Lightning</code>); для Ignite-цепей — [[Cracklecreep]] (спред Ignite <code>1.5m/1s</code>)."
+  ],
+  "caveats": [
+    "Не путать порядок конверсий: в PoE2 конверсия идёт по этапам, но <code>Extra</code> на [[Heatshiver]] считается от Cold — внимательно к [[Blueflame Bracers]] (не превращайте Fire обратно или проверяйте цикл!).",
+    "В игре проверить, суммирует ли [[Heatshiver]] оба Chill от [[Heavy Snows]] (до ~70% Extra Fire) или берёт только сильнейший."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 5,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

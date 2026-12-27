@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-24-atziri-s-contempt-bloodstone-lance-30-alpha-s-ho",
+  "legacyId": 24,
+  "kind": "build",
+  "title": "Atziri's Contempt (Bloodstone Lance × 30) + Alpha's Howl",
+  "short": "Взрыв до 30 Bloodstone Lances (+600% more) с удвоенной Presence дистанцией",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Pathfinder"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Проверить фактический радиус Presence и точное срабатывание Shattering Spite в игре.",
+  "tags": [
+    "Discover #176",
+    "Boss-Burst",
+    "Presence",
+    "Spear"
+  ],
+  "primaryIcons": [
+    "Atziri's Contempt",
+    "Shattering Spite",
+    "Alpha's Howl"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Atziri's Contempt",
+    "Shattering Spite",
+    "Alpha's Howl",
+    "Lightning Spear",
+    "Storm Lance",
+    "Whirlwind Lance"
+  ],
+  "flow": [
+    [
+      "Ranged Spear спам",
+      "Стаки Bloodstone Lance до 30 на цели"
+    ],
+    [
+      "Alpha's Howl + Contempt",
+      "2× радиус Presence (+60–80% inc AoE)"
+    ],
+    [
+      "Shattering Spite",
+      "Взрыв всех копий в Presence (+600% more!)"
+    ],
+    [
+      "Leech со всех элементов",
+      "Встроен в Shattering Spite от ≥10 стаков"
+    ]
+  ],
+  "mechanics": [
+    "[[Atziri's Contempt]] (Pronged Spear): любой Spear Skill вешает Bloodstone Lance on Hit (до 30 на цель) и уже даёт +60–80% inc Presence AoE.",
+    "[[Shattering Spite]] (`discover` #176) уничтожает все копии на врагах в Presence: **+20% more Damage за штуку** (= **+600% more** на 30 стаках!) + 10% Life Leech от всех элементов.",
+    "[[Alpha's Howl]] удваивает Presence Radius (+60 Spirit), позволяя детонировать с безопасной дистанции."
+  ],
+  "caveats": [
+    "Чтобы оставаться строго ranged, обязательно максить Presence Radius (иначе придётся подходить ближе)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

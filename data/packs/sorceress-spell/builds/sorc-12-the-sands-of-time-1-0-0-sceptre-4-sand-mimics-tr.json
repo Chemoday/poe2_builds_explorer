@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-12-the-sands-of-time-1-0-0-sceptre-4-sand-mimics-tr",
+  "legacyId": 12,
+  "kind": "build",
+  "title": "The Sands of Time (1.0.0 Sceptre!) — 4 Sand Mimics + Transience",
+  "short": "Новый 1.0.0 Sceptre: каждый спелл спавнит Mimic (до 4 = +200% лишних кастов!)",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "trigger",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "The Sands of Time (Sceptre) новый 1.0.0 предмет — проверить взаимодействие с unreserved Spirit и Focus.",
+  "tags": [
+    "1.0.0 New",
+    "Mimics",
+    "Chronomancer",
+    "Echo"
+  ],
+  "primaryIcons": [
+    "The Sands of Time",
+    "Suspend in Time",
+    "Threaded Light"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Sands of Time",
+    "Suspend in Time",
+    "Transience",
+    "Threaded Light",
+    "Chronomancer",
+    "Now and Again",
+    "Time Snap",
+    "Phased Form",
+    "Stormweaver",
+    "Spirits of Solerai",
+    "Spark",
+    "Arc",
+    "Comet"
+  ],
+  "flow": [
+    [
+      "The Sands of Time (Lv58)",
+      "70% reduced Spirit, +10% Spell / 10 Unres."
+    ],
+    [
+      "Каст любого спелла",
+      "Триггер Suspend in Time → Sand Mimic"
+    ],
+    [
+      "Лимит 4 Sand Mimics",
+      "На лимите ВСЕ 4 докастовывают (50% less ×4)!"
+    ],
+    [
+      "Аура Transience",
+      "+Skill Speed & Cooldown Recovery Rate"
+    ]
+  ],
+  "mechanics": [
+    "[[The Sands of Time]] (новый 1.0.0 Chronal Sceptre, Lv58): триггерит [[Suspend in Time]] при касте — создаёт **Sand Mimic** (до 4 шт., 5s). Когда достигнут лимит 4, все они **заканчивают каст своих копий спелла** (по 50% less = **+200% суммарного каст-объёма**!).",
+    "Попутно даёт `+4–6% Cast Speed` за разные non-instant спеллы, `+3–4% Mana Regen` за 10 Reserved Spirit, **+10% Spell Damage за 10 Unreserved Spirit** и ауру [[Transience]] (Skill Speed + CDR).",
+    "На [[Chronomancer]] с [[Now and Again]] (20% Repeat/Echo!) и [[Time Snap]] это превращается в калейдоскоп копий!"
+  ],
+  "caveats": [
+    "Штраф `70% reduced Spirit` — балансировать между Unreserved Spirit (под +10% Spell Dmg) и дешёвыми аурами ([[Threaded Light]] Focus!)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

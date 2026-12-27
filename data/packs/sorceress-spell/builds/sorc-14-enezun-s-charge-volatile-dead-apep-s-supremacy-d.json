@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-14-enezun-s-charge-volatile-dead-apep-s-supremacy-d",
+  "legacyId": 14,
+  "kind": "build",
+  "title": "Enezun's Charge + Volatile Dead + Apep's Supremacy (Discover #92)",
+  "short": "35% шанс не сжигать труп + 100% Poison на Spell Hit от Apep's!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer"
+  ],
+  "category": "trigger",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Проверено по discover #92.",
+  "tags": [
+    "Discover #92",
+    "Corpse",
+    "Poison-Spell"
+  ],
+  "primaryIcons": [
+    "Enezun's Charge",
+    "Volatile Dead",
+    "Apep's Supremacy"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Enezun's Charge",
+    "Volatile Dead",
+    "Apep's Supremacy",
+    "Detonate Dead",
+    "Bitter Dead",
+    "Disciple of Varashta"
+  ],
+  "flow": [
+    [
+      "Enezun's Charge (25%)",
+      "+ Q Volatile Dead (10%) = 35% сохранения"
+    ],
+    [
+      "Volatile Dead / Detonate Dead",
+      "Повторные взрывы одного трупа"
+    ],
+    [
+      "Apep's Supremacy (Focus)",
+      "100% Poison on Spell Hit + 20% Ele→Chaos"
+    ],
+    [
+      "Bitter Dead (опц.)",
+      "Chill + взрывные Runic-сферы"
+    ]
+  ],
+  "mechanics": [
+    "[[Enezun's Charge]] (`discover` #92) даёт 25% шанс не уничтожать трупы (+10% от Q [[Volatile Dead]] = **35%**), превращая один труп в серию самонаводящихся взрывных сфер.",
+    "В оффхэнд [[Apep's Supremacy]] (Focus): **100% Poison on Spell Hit**, 100–200% ES и 20% Elemental taken as Chaos."
+  ],
+  "caveats": [
+    "На голых боссах без аддов нужен генератор трупов ([[Unearth]] / [[Profane Ritual]])."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

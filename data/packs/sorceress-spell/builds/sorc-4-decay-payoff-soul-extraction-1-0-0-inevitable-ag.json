@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-4-decay-payoff-soul-extraction-1-0-0-inevitable-ag",
+  "legacyId": 4,
+  "kind": "build",
+  "title": "Decay Payoff: Soul Extraction (1.0.0!) + Inevitable Agony + Vile Communion",
+  "short": "Новый T11 Occult-нюк снимает Decay ради огромного Chaos burst + Cull Chronomancer",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer"
+  ],
+  "category": "chaos",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Decay и Soul Extraction новые механики 1.0.0 — сверять Burst в игре.",
+  "tags": [
+    "1.0.0 New",
+    "Decay",
+    "Chaos DoT/Burst",
+    "Chronomancer"
+  ],
+  "primaryIcons": [
+    "Soul Extraction",
+    "Inevitable Agony",
+    "Vile Communion"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Soul Extraction",
+    "Essence Drain",
+    "Contagion",
+    "Profane Ritual",
+    "Inevitable Agony",
+    "Time Freeze",
+    "Vile Communion",
+    "Apostle of Decay",
+    "Necrolyte",
+    "Decay",
+    "Chronomancer",
+    "Doedre's Undoing"
+  ],
+  "flow": [
+    [
+      "Essence Drain / Contagion",
+      "Накладывают новый 1.0.0 дебафф Decay"
+    ],
+    [
+      "Vile Communion (Amulet)",
+      "Mana Flask >50%→50% = +2% more Chaos DoT/ch"
+    ],
+    [
+      "Soul Extraction (T11)",
+      "Снимает Decay → массивный Chaos burst"
+    ],
+    [
+      "Inevitable Agony + Time Freeze",
+      "+25% от хитов одним ударом + Cull"
+    ]
+  ],
+  "mechanics": [
+    "В 1.0.0 добавлена механика [[Decay]] на [[Essence Drain]], [[Contagion]] и [[Profane Ritual]], и новый T11 спелл **[[Soul Extraction]]**, который снимает Decay ради гигантского урона!",
+    "На [[Chronomancer]]: [[Inevitable Agony]] записывает 25% Hit dmg и добивает цель (Cull), а [[Vile Communion]] (переработан в 1.0.0!) тратит половину Mana Flask за **+2% more Chaos DoT** за заряд.",
+    "Нотаблы рядом с INT стартом: [[Necrolyte]] (`d=12`, спрэдит 20% Decay при убийстве) и [[Apostle of Decay]] (`d=20`, +41% Decay)."
+  ],
+  "caveats": [
+    "[[Apostle of Decay]] отнимает 10% max Life и 10% max ES — учитывать в EHP-бюджете!"
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

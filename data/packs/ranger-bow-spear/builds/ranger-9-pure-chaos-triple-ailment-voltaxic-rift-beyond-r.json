@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-9-pure-chaos-triple-ailment-voltaxic-rift-beyond-r",
+  "legacyId": 9,
+  "kind": "build",
+  "title": "Pure Chaos Triple-Ailment: Voltaxic Rift + Beyond Reach + Withering",
+  "short": "100% Chaos стрелы, накладывающие Shock + Freeze + Electrocute разом",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Withering Disintegration новый 1.0.0 Keystone — проверить стек с Wither и Eonyr's Thunder.",
+  "tags": [
+    "1.0.0 New",
+    "Pure Chaos",
+    "Triple Ailment",
+    "Wither"
+  ],
+  "primaryIcons": [
+    "Voltaxic Rift",
+    "Beyond Reach",
+    "Yoke of Suffering"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Voltaxic Rift",
+    "Beyond Reach",
+    "Withering Disintegration",
+    "Path Seeker",
+    "Withering Presence",
+    "Yoke of Suffering",
+    "Ming's Heart",
+    "Lightning Arrow",
+    "Stormcaller Arrow",
+    "Electrocuting Arrow",
+    "Shockchain Arrow",
+    "Grounding Rod",
+    "Eonyr's Thunder",
+    "Electromagnetism",
+    "The Spring Hare"
+  ],
+  "flow": [
+    [
+      "Voltaxic Rift",
+      "100% Lightning → Chaos, Chaos → Shock"
+    ],
+    [
+      "Beyond Reach",
+      "Chaos → Freeze + Electrocute"
+    ],
+    [
+      "Withering Disintegration",
+      "Withered баффает Chaos HIT урон"
+    ],
+    [
+      "Yoke + Grounding Rod",
+      "До +60% inc dmg taken + Lightning Burst"
+    ]
+  ],
+  "mechanics": [
+    "[[Voltaxic Rift]] конвертирует весь Lightning в Chaos и позволяет Chaos накладывать Shock; [[Beyond Reach]] (Xesht) добавляет 10–20% Phys → Extra Chaos и включает **Freeze и Electrocute от Chaos**.",
+    "Через [[Path Seeker]] → Sorceress берём новый Keystone [[Withering Disintegration]]: **Withered увеличивает Chaos Hit Damage Taken** (цена: нет DoT) — питаем через [[Withering Presence]] / Despair.",
+    "[[Yoke of Suffering]] видит все 3 элементальных статуса (Shock + Freeze + Chill) → **+45–60% inc damage taken** на чистом Chaos-уроне! Сверху [[Ming's Heart]] (+30–40% Extra Chaos) и [[Grounding Rod]] (Lightning Burst 0.3s CD)."
+  ],
+  "caveats": [
+    "Проверить в игре взаимодействие [[Eonyr's Thunder]] (Lightning damage Electrocutes, cannot Shock) с 100% конверсией [[Voltaxic Rift]] — при [[Beyond Reach]] Electrocute уже идёт от Chaos."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

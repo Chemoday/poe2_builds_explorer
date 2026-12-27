@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-5-fairgraves-curse-phantasmal-arrow-spectral-fire",
+  "legacyId": 5,
+  "kind": "build",
+  "title": "Fairgraves' Curse + Phantasmal Arrow (Spectral Fire)",
+  "short": "Апнутый в 1.0.0 (200–300% Flammability) отложенный взрыв Ignite",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Fairgraves' Curse есть в poe2.sqlite; проверить свежий ролл Flammability/Ignite после 1.0.0.",
+  "tags": [
+    "Discover #99",
+    "1.0.0 Buffed",
+    "Ignite",
+    "Close-Range"
+  ],
+  "primaryIcons": [
+    "Fairgraves' Curse",
+    "Phantasmal Arrow",
+    "Mirage Deadeye"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Fairgraves' Curse",
+    "Phantasmal Arrow",
+    "Spectral Fire",
+    "Mirage Deadeye",
+    "Called Shots",
+    "Bullseye",
+    "Frostfire",
+    "Point Blank",
+    "Solerai's Radiance",
+    "Blackflame Covenant"
+  ],
+  "flow": [
+    [
+      "Phantasmal Arrow",
+      "200% (+100% Q) more Flammability"
+    ],
+    [
+      "Fairgraves' Curse",
+      "Attack Hits вешают Spectral Fire (8s)"
+    ],
+    [
+      "Накопление Ignite",
+      "Весь Ignite копится в дебафф"
+    ],
+    [
+      "Смерть / конец 8s",
+      "Взрыв 1.8m всего накопленного урона"
+    ]
+  ],
+  "mechanics": [
+    "В 1.0.0 [[Fairgraves' Curse]] сильно баффнули: **200–300% inc Flammability Magnitude** (было 30–50%) и **75–100% inc Ignite Magnitude** (было 10–20%).",
+    "Дебафф [[Spectral Fire]] блокирует тики Ignite и копит весь его урон 8 секунд, после чего взрывает всё в радиусе 1.8m (модификаторы урона к самому взрыву не применяются).",
+    "Сигнал `poe2 discover`: #99, #293, #301. В связке с [[Frostfire]] (если заморозить) или [[Solerai's Radiance]] (ускорение Ignite по Blinded)."
+  ],
+  "caveats": [
+    "Hotfix 4 (1.0.0) запретил самому взрыву [[Spectral Fire]] поджигать (анти-луп).",
+    "НЕ брать [[Blackflame Covenant]] — он работает только на Fire Spells, а не на атаки (ловушка `discover`).",
+    "Штраф -50% Projectile Range превращает билд в ближний Point Blank."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

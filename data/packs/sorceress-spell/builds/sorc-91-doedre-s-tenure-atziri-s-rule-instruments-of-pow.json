@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-91-doedre-s-tenure-atziri-s-rule-instruments-of-pow",
+  "legacyId": 91,
+  "kind": "trap",
+  "title": "Ловушка: Doedre's Tenure, Atziri's Rule и Instruments of Power (1.0.0)",
+  "short": "+0.1s Total Cast Time, убран Mirror-chain и половинятся аугменты в Focus",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta"
+  ],
+  "category": "trap",
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Все 3 изменения подтверждены в официальных 1.0.0 patch notes.",
+  "tags": [
+    "1.0.0 Nerf",
+    "Ловушка"
+  ],
+  "primaryIcons": [
+    "Doedre's Tenure",
+    "Atziri's Rule",
+    "Instruments of Power"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Doedre's Tenure",
+    "Atziri's Rule",
+    "Mirror of Refraction",
+    "Instruments of Power",
+    "Rathpith Globe",
+    "Screamcatcher"
+  ],
+  "flow": [
+    [
+      "Doedre's Tenure",
+      "+0.1s Total Cast Time (1.0.0)"
+    ],
+    [
+      "Atziri's Rule",
+      "Mirror больше не цепочит снаряды"
+    ],
+    [
+      "Instruments of Power",
+      "Половинит И сокеты в Focus!"
+    ]
+  ],
+  "mechanics": [
+    "[[Doedre's Tenure]]: вместо -15–25% Cast Speed теперь жёсткие **+0.1s к Total Cast Time** (убивает быстрые спам-спеллы!).",
+    "[[Atziri's Rule]]: [[Mirror of Refraction]] больше не создаёт доп. снаряды при взрыве зеркал.",
+    "[[Instruments of Power]]: в 1.0.0 баг починили — теперь режет на 50% **и все руны/Soul Cores/Idols**, вставленные в Focus!",
+    "Также помнить: [[Rathpith Globe]] потерял старые Vaal-моды на ману, а [[Screamcatcher]] запрещает весь Elemental Damage."
+  ],
+  "caveats": [
+    "Перепроверять старые гайды 0.4–0.5.5 перед покупкой этих уников!"
+  ],
+  "profile": {
+    "dmg": 0,
+    "surv": 0,
+    "clear": null,
+    "boss": 0,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

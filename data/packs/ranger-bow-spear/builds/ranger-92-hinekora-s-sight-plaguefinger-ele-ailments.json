@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-92-hinekora-s-sight-plaguefinger-ele-ailments",
+  "legacyId": 92,
+  "kind": "trap",
+  "title": "Ловушка: Hinekora's Sight при низком крите & Plaguefinger + Ele Ailments",
+  "short": "50% less Crit Dmg Bonus за КАЖДЫЙ реролл; Plaguefinger банит Ignite/Freeze/Shock",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [],
+  "category": "trap",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Проверено по keywords и uniques в poe2.sqlite.",
+  "tags": [
+    "Отсеяно",
+    "Ловушка"
+  ],
+  "primaryIcons": [
+    "Hinekora's Sight",
+    "Plaguefinger",
+    "Iron Reflexes"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Hinekora's Sight",
+    "Plaguefinger",
+    "Iron Reflexes",
+    "Ironbound",
+    "Ryslatha's Coil",
+    "Skysliver"
+  ],
+  "flow": [
+    [
+      "Hinekora (10% crit)",
+      "0.5⁹ Crit Dmg Bonus"
+    ],
+    [
+      "Plaguefinger",
+      "0 Elemental Ailments"
+    ],
+    [
+      "Iron Reflexes / Ryslatha",
+      "Не бустят Item Armour / Lightning"
+    ]
+  ],
+  "mechanics": [
+    "[[Hinekora's Sight]]: по keyword `Inevitable Critical Hits` каждый неудачный реролл даёт **50% less Critical Damage Bonus** — при низком крите множитель крит-урона обнуляется.",
+    "[[Plaguefinger]]: строка `Cannot inflict Elemental Ailments` полностью отключает Ignite/Freeze/Shock.",
+    "[[Iron Reflexes]] не добавляет **Item Armour** для [[Ironbound]], а [[Ryslatha's Coil]] влияет только на Physical (не работает на Lightning [[Skysliver]])."
+  ],
+  "caveats": [
+    "Проверять формулировки локальных/глобальных модов перед покупкой уников."
+  ],
+  "profile": {
+    "dmg": 0,
+    "surv": 0,
+    "clear": null,
+    "boss": 0,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

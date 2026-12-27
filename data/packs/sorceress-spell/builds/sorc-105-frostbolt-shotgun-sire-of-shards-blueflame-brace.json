@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-105-frostbolt-shotgun-sire-of-shards-blueflame-brace",
+  "legacyId": 105,
+  "kind": "build",
+  "title": "Frostbolt Shotgun: Sire of Shards + Blueflame Bracers + Snakepit (4/38)",
+  "short": "Мета-шотган Chronomancer (3/38) и Varashta (28.9k EHP): круг снарядов + Vilenta's + Trickster's Shard",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "builds.sqlite (n=4: Czrekdziej L92 25.3k EHP, gummibaerchenn L92 21.1k EHP, PowerPuffGurl L92, Livingbombbb Varashta L94 28.9k EHP / 9,376 ES).",
+  "tags": [
+    "Meta #5",
+    "Chronomancer",
+    "Projectile Nova",
+    "No-Pierce"
+  ],
+  "primaryIcons": [
+    "Frostbolt",
+    "Sire of Shards",
+    "Snakepit"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Frostbolt",
+    "Sire of Shards",
+    "Blueflame Bracers",
+    "Snakepit",
+    "Vilenta's Propulsion",
+    "Sione's Temper",
+    "Trickster's Shard",
+    "Quicksand Hourglass",
+    "Footprints in the Sand",
+    "Phased Form",
+    "Apex of the Moment",
+    "Now and Again",
+    "Inevitable Agony",
+    "Doedre's Undoing",
+    "Impending Doom",
+    "Living Lightning II",
+    "Atmospheric Mana",
+    "Frost Wall",
+    "Frost Bomb",
+    "Snap",
+    "Comet",
+    "Ice Nova",
+    "Maligaro's Virtuosity",
+    "Nascent Hope",
+    "Beira's Anguish",
+    "Forsaken Bangle",
+    "Arakaali's Gift",
+    "Heart of the Well",
+    "Prism of Belief",
+    "Rhythm of Ice",
+    "The Soul Meridian",
+    "Chaos Inoculation"
+  ],
+  "flow": [
+    [
+      "Sire of Shards",
+      "+4 Projectiles в круг + [[Sigil of Power]]"
+    ],
+    [
+      "Snakepit",
+      "Fork (левый слот) или Chain +1 (правый слот), без Pierce"
+    ],
+    [
+      "Vilenta's Propulsion",
+      "Cast Speed → Projectile Speed (75%) + [[Sione's Temper]] + [[Trickster's Shard]]"
+    ],
+    [
+      "Blueflame Bracers",
+      "100% Fire→Cold + <code>Frostflame</code> (и <code>Living Lightning II</code> на <code>Frostflame</code>!)"
+    ]
+  ],
+  "mechanics": [
+    "Связка <b>[[Frostbolt]] + [[Vilenta's Propulsion]] + [[Sione's Temper]] + [[Trickster's Shard]]</b> стоит сразу у двух топ-[[Chronomancer]] (<code>PowerPuffGurl</code>, <code>Czrekdziej</code>): Cast Speed разгоняет скорость полёта снарядов, [[Sione's Temper]] копит стаки под взрыв +8 снарядов в нову, а мимик [[Trickster's Shard]] повторяет залп!",
+    "<b>Czrekdziej</b> ([[Chronomancer]] Lv92): 25,307 EHP, 6,708 ES, [[Sire of Shards]] + [[Blueflame Bracers]] + [[Snakepit]] + [[Atmospheric Mana]] + [[Rhythm of Ice]].",
+    "<b>Livingbombbb</b> ([[Disciple of Varashta]] Lv94): <b>28,933 EHP, 9,376 ES, CI</b>, [[Maligaro's Virtuosity]] + [[Snakepit]] + [[The Soul Meridian]].",
+    "У [[Chronomancer]] медиана EHP по снэпшоту — 21.1k ([[Frostbolt]]) и 16.7k ([[Ice Nova]]), CI 0/3 (гибрид Life + ES + [[Phased Form]])."
+  ],
+  "caveats": [
+    "[[Snakepit]] запрещает <code>Pierce</code> (родной pierce у [[Frostbolt]] отключается — внимательно к ощущению клира!).",
+    "[[Chronomancer]] без CI уязвима к Chaos (2× по ES в PoE2!) и Bleed — закрывать резистами или идти в CI-версию [[Disciple of Varashta]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 5,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

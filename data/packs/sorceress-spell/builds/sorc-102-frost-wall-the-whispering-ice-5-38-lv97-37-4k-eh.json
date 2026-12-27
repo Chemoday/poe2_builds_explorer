@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-102-frost-wall-the-whispering-ice-5-38-lv97-37-4k-eh",
+  "legacyId": 102,
+  "kind": "build",
+  "title": "Frost Wall + The Whispering Ice (5/38, Lv97, 37.4k EHP!)",
+  "short": "Топ-2 мета-скилл: LmZSorc (11.9k ES, 37.4k EHP) и Dwoxsorc с Uhtred's Constellation под 1.0.0 CD",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Данные из builds.sqlite (n=5: 3 Varashta, 1 Chronomancer, 1 Stormweaver). LmZSorc L97: 37,378 EHP, 11,898 ES, CI.",
+  "tags": [
+    "Meta #2",
+    "Lv97 37.4k EHP",
+    "1.0.0 CD-fix",
+    "CI"
+  ],
+  "primaryIcons": [
+    "Frost Wall",
+    "The Whispering Ice",
+    "Uhtred's Constellation"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stormweaver",
+    "Frost Wall",
+    "The Whispering Ice",
+    "Heart of Ice",
+    "Icestorm",
+    "Uhtred's Constellation",
+    "Spell Cascade",
+    "Vorana's Siege",
+    "Morrigan's Insight",
+    "Blueflame Bracers",
+    "Atmospheric Mana",
+    "Rising Tempest",
+    "Considered Casting",
+    "Cooldown Recovery II",
+    "Short Fuse II",
+    "Overabundance II",
+    "Nascent Hope",
+    "The Fall of the Axe",
+    "Beira's Anguish",
+    "Lavianga's Spirits",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Prism of Belief",
+    "Headhunter",
+    "Chaos Inoculation",
+    "Whispers of Doom",
+    "Rhythm of Ice",
+    "Dominion"
+  ],
+  "flow": [
+    [
+      "Frost Wall",
+      "Патч 1.0.0: 1 use / 3s CD → чинится [[Uhtred's Constellation]] (+2 uses!)"
+    ],
+    [
+      "The Whispering Ice",
+      "+5–7 Cold Spell, 50–60% Exposure, [[Heart of Ice]] (починен 1.0.1!)"
+    ],
+    [
+      "Spell Cascade",
+      "Стакаем стены вокруг цели + взрыв [[Snap]] / [[Ice Nova]] / [[Frost Bomb]]"
+    ],
+    [
+      "Atmospheric Mana",
+      "Спасает манапул на спаме в хай-энд картах"
+    ]
+  ],
+  "mechanics": [
+    "<b>LmZSorc</b> ([[Disciple of Varashta]] Lv97): <b>37,378 EHP, 11,898 ES</b>, CI, [[The Whispering Ice]], [[Frost Wall]] (<code>Rising Tempest + Spell Cascade + Considered Casting + Cooldown Recovery II + Uhtred's Constellation</code>) + [[Icestorm]] (<code>Growing Storm + Potent Exposure</code>).",
+    "<b>Dwoxsorc</b> ([[Disciple of Varashta]] Lv97): 22,636 EHP, [[The Whispering Ice]] + [[Blueflame Bracers]] + <code>Mageblood</code> + [[Vorana's Siege]] + [[Uhtred's Constellation]] + [[Morrigan's Insight]] на [[Snap]].",
+    "<b>Enividivindicta</b> ([[Chronomancer]] Lv92): 19,974 EHP, 8,385 ES, <code>Wand + Focus</code> + [[Whispers of Doom]] + [[Dominion]]. <b>BigPigCoc</b> ([[Stormweaver]] Lv92): <code>Headhunter</code>.",
+    "Сдвиг <b>1.0.0</b>: [[Frost Wall]] сменили с 3 uses / 5s CD на <b>1 use / 3s CD</b> — поэтому [[Uhtred's Constellation]] (+2 CD uses, -50% CD speed, +8% more за другой CD-скилл) стала фактическим стандартом."
+  ],
+  "caveats": [
+    "[[Uhtred's Constellation]] режет базу Cooldown Speed на <b>-50%</b> — компенсируйте через [[Cooldown Recovery II]] и разные CD-скиллы ([[Frost Bomb]], [[Sigil of Power]]).",
+    "В [[Heart of Ice]] саппорты урона починили только в <b>1.0.1</b>; на [[The Whispering Ice]] -10–20% Cast Speed."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": 4,
+    "boss": 5,
+    "budget": 3,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

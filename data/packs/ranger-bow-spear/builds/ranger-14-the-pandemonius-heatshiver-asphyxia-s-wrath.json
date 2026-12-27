@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-14-the-pandemonius-heatshiver-asphyxia-s-wrath",
+  "legacyId": 14,
+  "kind": "build",
+  "title": "The Pandemonius + Heatshiver + Asphyxia's Wrath (Инверсия резистов)",
+  "short": "Чем выше резист босса, тем больнее бьёт инвертированный Cold + Fire",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Все 3 уника базовые; синергия раскрывается на максимуме с Embitter (#27).",
+  "tags": [
+    "Cold/Fire",
+    "Res Inversion",
+    "Freeze",
+    "Bossing"
+  ],
+  "primaryIcons": [
+    "The Pandemonius",
+    "Heatshiver",
+    "Asphyxia's Wrath"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Pandemonius",
+    "Heatshiver",
+    "Asphyxia's Wrath",
+    "Heart of Ice",
+    "Ice Shot",
+    "Freezing Salvo",
+    "Doomfletch",
+    "Periphery",
+    "Embitter",
+    "Climate Change",
+    "Dimensional Weakspot"
+  ],
+  "flow": [
+    [
+      "Freeze + max Chill Mag",
+      "Heart of Ice + Ice Shot / Salvo"
+    ],
+    [
+      "Asphyxia's Wrath",
+      "Враг получает +inc dmg taken = Chill Mag"
+    ],
+    [
+      "Heatshiver",
+      "1% Cold → Extra Fire за 1% Chill Mag"
+    ],
+    [
+      "The Pandemonius",
+      "Инверсия ВСЕХ Ele Res по Frozen!"
+    ]
+  ],
+  "mechanics": [
+    "[[The Pandemonius]] (Lapis Amulet, Lv52): Hits по Frozen врагам **инвертируют элементальные резисты монстра** + 75% Cold Pen + аура [[Heart of Ice]].",
+    "[[Heatshiver]] добавляет 1% Cold как Extra Fire за 1% Chill Magnitude — и этот Fire тоже бьёт по **инвертированному** Fire Res! (Добивается нотаблом [[Climate Change]]: +25% Cold → Extra Fire по Frozen.)",
+    "[[Asphyxia's Wrath]] превращает Chill Magnitude в **increased damage taken** на враге. Работает и на [[Doomfletch]] / [[Periphery]] / [[Embitter]] (#27)."
+  ],
+  "caveats": [
+    "Требует стабильного Freeze/Chill — на фазах/униках с высоким порогом заморозки нужен разгон Freeze Buildup и [[Nighthowl]]/[[Blood of the Warrior]] альтернатива невозможна (занят слот амулета)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

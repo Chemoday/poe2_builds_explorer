@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-18-spear-of-solaris-called-shots-quipolatl-s-thesis",
+  "legacyId": 18,
+  "kind": "build",
+  "title": "Спам Spear of Solaris: Called Shots + Quipolatl's Thesis",
+  "short": "2 активации метки = 100% Glory → бесконечный орбитальный удар",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить реальную частоту прока Quipolatl's Thesis с Eternal Mark в бою.",
+  "tags": [
+    "1.0.0 Meta-Breaker",
+    "Glory Spam",
+    "Spear",
+    "Fire",
+    "Marks"
+  ],
+  "primaryIcons": [
+    "Spear of Solaris",
+    "Quipolatl's Thesis",
+    "Called Shots"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Spear of Solaris",
+    "Quipolatl's Thesis",
+    "Called Shots",
+    "Eternal Mark",
+    "Call Upon the Deep",
+    "Thrill of the Fight",
+    "Everlasting Glory",
+    "Eclipse",
+    "Sniper's Mark",
+    "Glory",
+    "Meginord's Girdle",
+    "Glorious Carnage"
+  ],
+  "flow": [
+    [
+      "Called Shots + Eternal Mark",
+      "Авто-наложение и повторная активация"
+    ],
+    [
+      "Quipolatl's Thesis (Helmet)",
+      "+50% max Glory за активацию метки"
+    ],
+    [
+      "Spear of Solaris (L20: 612%)",
+      "Отпрыгивающий бросок + skybeam"
+    ],
+    [
+      "Call Upon the Deep",
+      "+20% Ele Pen за каждое юзанье (6s)"
+    ]
+  ],
+  "mechanics": [
+    "Soul Core [[Quipolatl's Thesis]] в **Helmet**: **A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate**!",
+    "Всего **2 активации метки = 20/20 Glory** → постоянный спам дистанционного отпрыгивающего [[Spear of Solaris]] (1.0.0: 612% Impact на L20, 75% Phys → Fire, skybeam + Ignited Ground; Q: 25% сохранить 40% Glory).",
+    "Сверху ложатся [[Call Upon the Deep]] (+20% Ele Pen за каждый каст Glory-скилла за 6s!) и [[Thrill of the Fight]] (до +60% inc Attack dmg). *(На луке та же схема бесконечно кормит [[Eclipse]] для Stealth-[[Snipe]]!)*"
+  ],
+  "caveats": [
+    "Держать [[Spear of Solaris]] **единственным** Glory-скиллом на панели, чтобы 50% Glory не улетало случайно в другой скилл."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

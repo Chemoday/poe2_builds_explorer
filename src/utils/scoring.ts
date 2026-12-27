@@ -1,0 +1,49 @@
+import type { BuildCard, DetailLevel, ProfileKey, SortMode } from '../types/atlas'
+
+export const DG_SECTIONS = ['skills', 'gear', 'treeStages', 'progression', 'dontTake'] as const
+export const PROFILE_KEYS: ProfileKey[] = ['dmg', 'surv', 'clear', 'boss', 'budget', 'novelty']
+
+export function computeDetail(card: Pick<BuildCard, 'kind' | 'deepGuide'>): {
+  detailLevel: DetailLevel
+  missingSections: string[]
+} {
+  if (card.kind === 'trap') return { detailLevel: 'trap', missingSections: [] }
+  if (card.kind === 'note') return { detailLevel: 'note', missingSections: [] }
+  const dg = card.deepGuide
+  if (!dg || typeof dg !== 'object') {
+    return { detailLevel: 'brief', missingSections: [...DG_SECTIONS] }
+  }
+  const missing = DG_SECTIONS.filter((sec) => !Array.isArray(dg[sec]) || dg[sec].length === 0)
+  if (missing.length === 0) return { detailLevel: 'full', missingSections: [] }
+  if (missing.length === DG_SECTIONS.length) return { detailLevel: 'brief', missingSections: missing }
+  return { detailLevel: 'partial', missingSections: missing }
+}
+
+export function scoreOf(card: Pick<BuildCard, 'kind' | 'profile'>, mode: SortMode): number | null {
+  if (card.kind !== 'build' || mode === 'default') return null
+  const p = card.profile
+  if (!p) return null
+  if (mode === 'total') {
+    const vals = PROFILE_KEYS.map((k) => p[k]).filter((v): v is number => typeof v === 'number')
+    return vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null
+  }
+  const v = p[mode]
+  return typeof v === 'number' ? v : null
+}
+
+export function sortBuilds(list: BuildCard[], mode: SortMode): BuildCard[] {
+  if (mode === 'default') return list
+  const idx = new Map(list.map((b, i) => [b.id, i]))
+  return [...list].sort((a, b) => {
+    const aNon = a.kind === 'build' ? 0 : 1
+    const bNon = b.kind === 'build' ? 0 : 1
+    if (aNon !== bNon) return aNon - bNon
+    const sa = scoreOf(a, mode) ?? -1
+    const sb = scoreOf(b, mode) ?? -1
+    if (sb !== sa) return sb - sa
+    const ta = scoreOf(a, 'total') ?? -1
+    const tb = scoreOf(b, 'total') ?? -1
+    if (tb !== ta) return tb - ta
+    return (idx.get(a.id) ?? 0) - (idx.get(b.id) ?? 0)
+  })
+}

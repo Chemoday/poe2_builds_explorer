@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-93-spear-riptide-tyranny-s-grip-daevata-s-wind-lorr",
+  "legacyId": 93,
+  "kind": "trap",
+  "title": "Отсеянные Spear-уники: Riptide, Tyranny's Grip, Daevata's Wind, старый Lorrata",
+  "short": "Не подходят под строго ranged или устарели в патче 1.0.0",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Проверено по skill_mechanics и 1.0.0 patch notes.",
+  "tags": [
+    "Отсеяно",
+    "Не Ranged",
+    "1.0.0 Patch"
+  ],
+  "primaryIcons": [
+    "Riptide",
+    "Tyranny's Grip",
+    "Daevata's Wind"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Riptide",
+    "Tasalio's Charge",
+    "Tyranny's Grip",
+    "Daevata's Wind",
+    "Splinter of Lorrata"
+  ],
+  "flow": [
+    [
+      "Riptide",
+      "Tasalio's Charge = melee lunge"
+    ],
+    [
+      "Tyranny's Grip",
+      "Cannot use Projectile Attacks"
+    ],
+    [
+      "Daevata's Wind",
+      "Требует melee + projectile"
+    ]
+  ],
+  "mechanics": [
+    "[[Riptide]] (новый 1.0.0 Seaglass Spear): его фирменный [[Tasalio's Charge]] — это **melee lunge/strike**, не ranged.",
+    "[[Tyranny's Grip]] прямо запрещает Projectile Attacks.",
+    "[[Daevata's Wind]] требует постоянно чередовать melee и projectile удары.",
+    "[[Splinter of Lorrata]] в 1.0.0 переделан: вместо бесконечного *обычного* Poison теперь [[Necrotic Poison]] (без spread, см. #20)."
+  ],
+  "caveats": [
+    "Если нужен чистый melee/гибрид — эти копья хороши, но не для строго дистанционного Ranger."
+  ],
+  "profile": {
+    "dmg": 0,
+    "surv": 0,
+    "clear": null,
+    "boss": 0,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

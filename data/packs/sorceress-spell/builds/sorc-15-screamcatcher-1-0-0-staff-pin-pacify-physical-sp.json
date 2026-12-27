@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-15-screamcatcher-1-0-0-staff-pin-pacify-physical-sp",
+  "legacyId": 15,
+  "kind": "build",
+  "title": "Screamcatcher (1.0.0 Staff!) — Pin-Pacify Physical Spell Sorceress",
+  "short": "83–97% more Spell Dmg, +3 Phys Spell, Pacify на Pin и авто-Eternal Screams!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "staff",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Screamcatcher новый 1.0.0 Roaring Staff (Lv49) — проверить интервал Eternal Screams и Impale extract.",
+  "tags": [
+    "1.0.0 New",
+    "Physical Spell",
+    "Pin / Pacify",
+    "Impale"
+  ],
+  "primaryIcons": [
+    "Screamcatcher",
+    "Bone Cage",
+    "Bonestorm"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Screamcatcher",
+    "Eternal Screams",
+    "Bone Cage",
+    "Bonestorm",
+    "Eternal Agony",
+    "Darktongue's Reproach",
+    "Bone Shrapnel",
+    "Unleash",
+    "Pin",
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "flow": [
+    [
+      "Bone Cage (Q: +50% Pin) + Staff",
+      "+50% Pin Buildup → мгновенный Pin"
+    ],
+    [
+      "Screamcatcher (Lv49)",
+      "Enemies Pinned are Pacified! +83–97% more"
+    ],
+    [
+      "Eternal Screams (auto 0.5s)",
+      "Бьёт Pinned-цели и извлекает Impale!"
+    ],
+    [
+      "Bonestorm + Darktongue",
+      "Impale + Bone Spire (15% base Crit)"
+    ]
+  ],
+  "mechanics": [
+    "[[Screamcatcher]] (новый 1.0.0 Roaring Staff, Lv49): **`(83–97)% more Spell Damage`**, `+3 Physical Spell Skills`, встроенный [[Unleash]], `+50% Pin Buildup`, **Enemies Pinned by you are Pacified** (не могут атаковать!) и **триггерит [[Eternal Screams]]** каждые 0.5s до конца Pin (причём `spells_can_extract_impale`!).",
+    "В паре с [[Bone Cage]] (Q: +50% Pin buildup), [[Bonestorm]] (навешивает Impale!), [[Bone Shrapnel]] и [[Eternal Agony]] (`d=19`, вечные проклятия на Pinned!)."
+  ],
+  "caveats": [
+    "На посохе жёсткая строка `Deal no Elemental Damage` — нельзя смешивать с Ele-конверсиями и [[Embitter]]!"
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

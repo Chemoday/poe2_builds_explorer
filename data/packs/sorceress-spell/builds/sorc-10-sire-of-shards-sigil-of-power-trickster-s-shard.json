@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-10-sire-of-shards-sigil-of-power-trickster-s-shard",
+  "legacyId": 10,
+  "kind": "build",
+  "title": "Sire of Shards + Sigil of Power + Trickster's Shard",
+  "short": "Discover #107: +4 круговых снаряда (8× spread!) + Fractured Mimic копирует спелл",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Ball Lightning / Frostbolt / Fireball помечены unmodeled_spread_projectiles (8.0×) в poe2 discover structural.",
+  "tags": [
+    "Discover #107",
+    "Lineage",
+    "Spread",
+    "Clear"
+  ],
+  "primaryIcons": [
+    "Sire of Shards",
+    "Trickster's Shard",
+    "Ball Lightning"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sire of Shards",
+    "Sigil of Power",
+    "Trickster's Shard",
+    "Ball Lightning",
+    "Frostbolt",
+    "Fireball",
+    "Snakepit",
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "flow": [
+    [
+      "Sire of Shards (Staff)",
+      "Sigil of Power + +4 Projectiles в круг"
+    ],
+    [
+      "Ball Lightning / Frostbolt / Fireball",
+      "8.0× unmodeled spread в discover!"
+    ],
+    [
+      "Snakepit (Ring)",
+      "Fork (левый) или Chain +1 (правый)"
+    ],
+    [
+      "Trickster's Shard (Lineage)",
+      "Fractured Mimic повторяет спелл"
+    ]
+  ],
+  "mechanics": [
+    "Сигнал `poe2 discover` #107: [[Sire of Shards]] (+4 круговых снаряда + [[Sigil of Power]]) в связке со скиллами с `unmodeled_spread_projectiles` ([[Ball Lightning]], [[Frostbolt]], [[Fireball]]).",
+    "Lineage [[Trickster's Shard]] спавнит Fractured Mimic, который дополнительно кастует ваш non-instant спелл!"
+  ],
+  "caveats": [
+    "В PoB2 single-projectile DPS сильно занижен относительно реального shotgun/spread (проверять в игре!)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

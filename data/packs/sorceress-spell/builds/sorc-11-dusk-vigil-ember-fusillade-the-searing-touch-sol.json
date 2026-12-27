@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-11-dusk-vigil-ember-fusillade-the-searing-touch-sol",
+  "legacyId": 11,
+  "kind": "build",
+  "title": "Dusk Vigil (авто-Ember Fusillade) + The Searing Touch + Solerai's Spite",
+  "short": "Каждый спелл бесплатно триггерит Ember Fusillade + спред Ignite 1.5m/1s",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Сигнал discover #123 (Dusk Vigil).",
+  "tags": [
+    "Discover #123",
+    "Fire",
+    "Trigger",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Dusk Vigil",
+    "Ember Fusillade",
+    "The Searing Touch"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Dusk Vigil",
+    "Ember Fusillade",
+    "The Searing Touch",
+    "Solar Orb",
+    "Solerai's Spite",
+    "Spirits of Solerai",
+    "Stormweaver"
+  ],
+  "flow": [
+    [
+      "Dusk Vigil (Staff)",
+      "+30–50% Extra Fire + Trigger Fusillade"
+    ],
+    [
+      "Любой спам-спелл",
+      "Бесплатные самонаводящиеся угли"
+    ],
+    [
+      "Spirits of Solerai",
+      "Ещё и духи кастуют Spiritfire!"
+    ],
+    [
+      "Альт.: The Searing Touch",
+      "100% Flammability/Ignite + спред"
+    ]
+  ],
+  "mechanics": [
+    "[[Dusk Vigil]] (`discover` #123) даёт +30–50% Extra Fire и **триггерит [[Ember Fusillade]] на КАЖДЫЙ каст спелла** (идеально кормится [[Spirits of Solerai]]!).",
+    "[[The Searing Touch]] — альтернатива под чистый Ignite-спред (+100% Flammability, +100% Ignite, [[Solar Orb]], [[Solerai's Spite]])."
+  ],
+  "caveats": [
+    "Если нужен щит/Focus под EHP — проверять, не лучше ли [[Ashcaller]] (#7)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

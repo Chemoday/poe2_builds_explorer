@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "poe2-build-atlas/build-card.schema.json",
+  "title": "PoE2 Build Atlas Card v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "kind",
+    "title",
+    "short",
+    "classes",
+    "ascendancies",
+    "category",
+    "round",
+    "status",
+    "tags",
+    "primaryIcons",
+    "entities",
+    "flow",
+    "mechanics",
+    "caveats",
+    "profile",
+    "provenance"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "legacyId": { "type": ["integer", "null"] },
+    "kind": { "enum": ["build", "trap", "note"] },
+    "title": { "type": "string", "minLength": 1 },
+    "short": { "type": "string" },
+    "classes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "Witch",
+          "Ranger",
+          "Duelist",
+          "Shadow",
+          "Warrior",
+          "Sorceress",
+          "Huntress",
+          "Mercenary",
+          "Monk",
+          "Druid"
+        ]
+      }
+    },
+    "ascendancies": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "category": {
+      "enum": [
+        "popular",
+        "elemental",
+        "chaos",
+        "physical",
+        "bow",
+        "spear",
+        "trigger",
+        "staff",
+        "tech",
+        "trap"
+      ]
+    },
+    "round": { "type": "string" },
+    "isNewPatch": { "type": "boolean" },
+    "status": { "enum": ["verified", "partial", "needs_test", "deprecated"] },
+    "statusNote": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "primaryIcons": { "type": "array", "items": { "type": "string" } },
+    "keyUniques": { "type": "array", "items": { "type": "string" } },
+    "entities": { "type": "array", "items": { "type": "string" } },
+    "flow": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "string" }
+      }
+    },
+    "mechanics": { "type": "array", "items": { "type": "string" } },
+    "caveats": { "type": "array", "items": { "type": "string" } },
+    "profile": {
+      "type": "object",
+      "required": ["dmg", "surv", "clear", "boss", "budget", "novelty"],
+      "additionalProperties": false,
+      "properties": {
+        "dmg": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+        "surv": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+        "clear": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+        "boss": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+        "budget": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+        "novelty": { "type": ["number", "null"], "minimum": 0, "maximum": 5 }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source", "patchVerified", "verifiedInGame", "updatedAt", "updatedBy"],
+      "properties": {
+        "source": { "type": "string" },
+        "patchVerified": { "type": "string" },
+        "verifiedInGame": { "type": "boolean" },
+        "updatedAt": { "type": "string" },
+        "updatedBy": { "type": "string" },
+        "pobCodePath": { "type": ["string", "null"] }
+      }
+    },
+    "deepGuide": {
+      "type": ["object", "null"],
+      "properties": {
+        "skills": { "type": "array" },
+        "gear": { "type": "array" },
+        "treeStages": { "type": "array" },
+        "progression": { "type": "array" },
+        "dontTake": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

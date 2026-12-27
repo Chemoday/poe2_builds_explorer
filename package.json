@@ -1,0 +1,26 @@
+{
+  "name": "poe2-build-atlas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "migrate": "python3 scripts/migrate_legacy.py",
+    "sync": "python3 scripts/sync_entities.py",
+    "dev": "npm run sync && vite",
+    "build": "npm run sync && vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "serve": "python3 scripts/serve.py",
+    "test": "vitest run",
+    "verify": "npm run sync && npm run test && npm run build"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.2.0"
+  }
+}

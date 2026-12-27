@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-101-disciple-of-varashta-ice-nova-snap-shroud-1-10-3",
+  "legacyId": 101,
+  "kind": "build",
+  "title": "Disciple of Varashta: Ice Nova + Snap + Shroud (Топ-1 мета, 10/38)",
+  "short": "Топ-1 мета-маппер (RESULT.md 88/100): медиана 25.4k EHP, 8.4k ES, CI 8/10, 2.3–5 div старт",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta"
+  ],
+  "category": "popular",
+  "round": "Meta",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Проверено в RESULT.md + PLAN_START.md (реальные лоты Trade2 26.12.2026) и builds.sqlite (n=10, medEHP=25,413, medES=8,368, medSpirit=202). Нужен Spirit ≥ 160!",
+  "tags": [
+    "Meta #1",
+    "CI 8/10",
+    "Staff+Focus",
+    "2.3–5 div"
+  ],
+  "primaryIcons": [
+    "Ice Nova",
+    "Snap",
+    "Blueflame Bracers"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Disciple of Varashta",
+    "Ice Nova",
+    "Snap",
+    "Shroud",
+    "Comet",
+    "Cast on Elemental Ailment",
+    "Chaos Inoculation",
+    "Sacred Rituals",
+    "The Fourth Teaching",
+    "Instruments of Power",
+    "Baryanic Leylines",
+    "Astral Projection",
+    "Considered Casting",
+    "Cold Mastery",
+    "Rising Tempest",
+    "Ice Bite II",
+    "Freeze",
+    "Efficiency II",
+    "Siphon Elements",
+    "Mana Remnants",
+    "Atmospheric Mana",
+    "Frost Wall",
+    "Frost Bomb",
+    "Orb of Storms",
+    "Elemental Weakness",
+    "Blueflame Bracers",
+    "Byrnabas",
+    "Nascent Hope",
+    "Beira's Anguish",
+    "Lavianga's Spirits",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Harness the Elements",
+    "Dominion",
+    "Conservative Casting",
+    "Maligaro's Virtuosity",
+    "Spell Cascade",
+    "Cooldown Recovery II",
+    "Short Fuse II",
+    "Overabundance II",
+    "Heightened Curse",
+    "Ritualistic Curse"
+  ],
+  "flow": [
+    [
+      "Ice Nova",
+      "Основной клир (с [[Astral Projection]] без штрафа -25% AoE в 1.0.0!)"
+    ],
+    [
+      "Snap",
+      "Взрыв заморозки/шока → Infusion Remnants (без него темп ×0.5!)"
+    ],
+    [
+      "Cast on Elemental Ailment",
+      "Авто-триггер [[Comet]] (100 Spirit) + [[Siphon Elements]] (30) + [[Mana Remnants]] (30)"
+    ],
+    [
+      "Shroud",
+      "Рывок через Dagger во 2-м сете (иммун к оглушению в спринте)"
+    ]
+  ],
+  "mechanics": [
+    "По снэпшоту <code>builds.sqlite</code> (<code>n=38</code>): <code>Ice Nova</code> — <b>15/38 (39.5%)</b>, а именно связка [[Disciple of Varashta]] + [[Ice Nova]] — <b>10/38 (26.3%)</b>, CI <b>8/10</b>, медиана <b>25,413 EHP / 8,368 ES / 202 Spirit</b>.",
+    "Сравнение из <code>RESULT.md</code> (патч 1.0.1, 1 div = 357 ex): [[Disciple of Varashta]] <b>88/100</b> (22–23k EHP), <code>ArcNova</code> 85.5/100, <code>Spark + Comet</code> 83/100 (100+ div), [[Chronomancer]] <code>Ice Nova + Snap</code> 76.5/100 (14–16k EHP).",
+    "Правка <b>PLAN_START.md</b>: комплекты на 2/3/7 div давали лишь 130 Spirit вместо нужных <b>160</b> ([[Cast on Elemental Ailment]] 100 + [[Siphon Elements]] 30 + [[Mana Remnants]] 30). Реальный старт ~2.3 div: 22.6k EHP / 5.4k ES / 19k [[Ice Nova]] / 67k [[Snap]]; с посохом 3 div (~5 div итог): 33k [[Ice Nova]] / 115k [[Snap]].",
+    "[[Blueflame Bracers]] (<b>36.8%</b> меты!) конвертируют 100% Fire → Cold + дают <code>Frostflame</code>; [[Byrnabas]] (<b>21.1%</b>) даёт +1 Limit Storm Skills и <code>Storm Caster</code>; [[Astral Projection]] в 1.0.0 <b>потерял штраф -25% AoE</b>."
+  ],
+  "caveats": [
+    "<b>Обязательно ≥ 160 Spirit</b> (база 100, остальное с брони и амулета). Пропускать карты с повышенным Ailment Threshold (ломает Freeze и триггеры).",
+    "Посох <code>+5 Cold</code> даёт львиную долю урона (апгрейд до посоха живого игрока поднял [[Ice Nova]] с 21–30k до 49k), но <b>не подходит</b> для [[Arc]]/[[Spark]] — им нужен <code>+All Spell</code>.",
+    "[[Chaos Inoculation]] полностью закрывает Chaos и Bleeding → брать Fire/Cold/Lightning резисты. Время карты по секундомеру в игре не замерено (оценка 2–4 мин)."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 5,
+    "clear": 5,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": "brainstorming/2026-12-26_sorceress/data/pob/real_5div.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Ice Nova (Основной клир)",
+        "role": "MAIN",
+        "meta": "PLAN_START.md + TsoathanPearl / EZMT_Nova / pyrenoxx",
+        "coreGems": [
+          "Ice Nova",
+          "Freeze",
+          "Ice Bite II",
+          "Efficiency II",
+          "Considered Casting",
+          "Cold Mastery"
+        ],
+        "altGems": [
+          "Rising Tempest",
+          "Astral Projection",
+          "Elemental Penetration"
+        ],
+        "notes": "<b>Efficiency II</b> вместо <b>Rising Tempest</b> снижает стоимость маны с 229 до ~105–115. Для безопасного рендж-каста ставьте <b>Astral Projection</b> (в 1.0.0 штраф -25% AoE убран, -17% урона против Deliberation)."
+      },
+      {
+        "name": "Snap (Обязательный взрыв)",
+        "role": "CORE",
+        "meta": "Без Snap модель карты падает с 2.65 до 1.33 моб/с!",
+        "coreGems": [
+          "Snap",
+          "Rising Tempest",
+          "Considered Casting",
+          "Cold Mastery",
+          "Zenith II"
+        ],
+        "altGems": [
+          "Deliberation",
+          "Spell Cascade"
+        ],
+        "notes": "Пожирает Freeze/Shock/Ignite, создаёт волну взрыва и спавнит Infusion Remnants. На старте ~5 div бьёт на <b>115k</b> (против 67k на ~2.3 div)."
+      },
+      {
+        "name": "Cast on Elemental Ailment + Comet",
+        "role": "TRIGGER",
+        "meta": "100 Spirit — включать с ~5000 ES и 130–160+ Spirit",
+        "coreGems": [
+          "Cast on Elemental Ailment",
+          "Comet",
+          "Spell Cascade"
+        ],
+        "altGems": [
+          "Boundless Energy II",
+          "Morrigan's Insight"
+        ],
+        "notes": "<b>Morrigan's Insight</b> (у живого образца ~458 ex) на старте пропускается — не влияет на урон Ice Nova и Snap."
+      },
+      {
+        "name": "Spirit-баффы и утилити",
+        "role": "BUFF",
+        "meta": "60 Spirit (итого 160 Spirit)",
+        "coreGems": [
+          "Siphon Elements",
+          "Mana Remnants",
+          "Harmonic Remnants II",
+          "Abundant Remnants II",
+          "Atmospheric Mana"
+        ],
+        "altGems": [
+          "Frost Wall",
+          "Frost Bomb",
+          "Orb of Storms",
+          "Elemental Weakness"
+        ],
+        "notes": "<b>Atmospheric Mana</b> (1.0.0) спасает при просадке маны. На живых Lv92–94 почти всегда стоят <b>Frost Wall</b> (<b>Spell Cascade + Cooldown Recovery II</b>) + <b>Frost Bomb</b> + <b>Elemental Weakness</b> (<b>Heightened Curse + Ritualistic Curse</b>)."
+      },
+      {
+        "name": "Shroud (Сейф-рывок во 2-м сете)",
+        "role": "MOBILITY",
+        "meta": "Dagger во 2-м комплекте оружия",
+        "coreGems": [
+          "Shroud"
+        ],
+        "altGems": [],
+        "notes": "Патч 1.0.0c убрал сброс CD от удара самого Shroud, но сброс от убийств другими скиллами работает. Закрывает главную смерть маппера — оглушение в спринте."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Staff (Приоритет #1!)",
+        "tier": "CORE",
+        "choice": "+5 Cold Spell, 69% more, 53% Extra Cold, 33% cast (~3 div)",
+        "alt": "Старт 3 chaos: +5 Cold, 50% Extra Cold, 37% cast, +162 Mana",
+        "notes": "Самый важный слот: даёт до +50–100% урона. Не брать +Cold, если планируете переходить в Arc/Spark."
+      },
+      {
+        "slot": "Focus",
+        "tier": "CORE",
+        "choice": "+1 Spell, 19% cast, ES (~10 chaos старт)",
+        "alt": "Топ-ES Focus (~10–14 div) — не спешить (+1–3k EHP)",
+        "notes": "Instruments of Power в 1.0.0 половинит и сокетнутые в Focus аугменты!"
+      },
+      {
+        "slot": "Amulet + Body Armour",
+        "tier": "CORE",
+        "choice": "Spirit ≥ 60 суммарно (+2 Spell/+39 Spirit ~1 div; Body +50 Spirit ~12 chaos)",
+        "alt": "Апгрейд +3 Spell со Spirit (~8 div, +14% урона)",
+        "notes": "Обязательно набрать 160 Spirit суммарно с базовой 100."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "CORE",
+        "choice": "Blueflame Bracers (100% Fire→Cold + Frostflame)",
+        "alt": "Maligaro's Virtuosity (крит-вариант, как MrFitcraft)",
+        "notes": "Blueflame Bracers стоят у 37% всех Sorceress в снэпшоте."
+      },
+      {
+        "slot": "Belt + Charms",
+        "tier": "BIS",
+        "choice": "Byrnabas (+1 Limit Storm + Storm Caster) / Nascent Hope + Beira's Anguish",
+        "alt": "Mageblood (хай-энд, pyrenoxx)",
+        "notes": "Nascent Hope (~29 ex) — анти-Freeze и старт ES Recharge! Lavianga's Spirits решает ману."
+      },
+      {
+        "slot": "Jewels / Rings",
+        "tier": "BIS",
+        "choice": "Heart of the Well (~79 ex) + Pale Sovereign's Demand + кольца с Mana/Cast/Ele Res",
+        "alt": "Rare jewels со Stun Threshold против оглушения",
+        "notes": "Chaos Resistance не нужен из-за Chaos Inoculation!"
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Прокачка 1–90",
+        "goal": "Быстрый старт на Dusk Vigil (1 ex) + Spark → переход в Ice Nova + Snap",
+        "nodes": [
+          {
+            "name": "Spark",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Flame Wall",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Frost Bomb",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Mana Remnants",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Siphon Elements",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Ice Nova",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Snap",
+            "distance": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "stage": "Выход на карты (~2.3 div)",
+        "goal": "Chaos Inoculation + 160 Spirit + 5k+ ES",
+        "nodes": [
+          {
+            "name": "Chaos Inoculation",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Sacred Rituals",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Instruments of Power",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Baryanic Leylines",
+            "distance": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "stage": "Фарм 5–30 div",
+        "goal": "Аноинт + Cluster/Jewel скейлинг + Cast on Elemental Ailment",
+        "nodes": [
+          {
+            "name": "Harness the Elements",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Dominion",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Conservative Casting",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Heart of the Well",
+            "distance": "",
+            "note": ""
+          },
+          {
+            "name": "Pale Sovereign's Demand",
+            "distance": "",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "1. Старт (~2.3 div)",
+        "items": "Посох 3 chaos (+5 Cold), Focus 10 chaos, Body +50 Spirit 12 chaos, Amulet +2/39 Spirit 1 div, Blueflame Bracers, дешёвые кольца/пояс (1 ex)",
+        "result": "22.6k EHP / 5.4k ES, Ice Nova 19k, Snap 67k, ~2.49 моб/с"
+      },
+      {
+        "tier": "2. Мид (~5 div)",
+        "items": "Замена посоха на +5 Cold / 69% more / 53% Extra Cold / 33% cast (~3 div)",
+        "result": "Ice Nova 33k (+74%), Snap 115k (+72%), ~2.76 моб/с"
+      },
+      {
+        "tier": "3. Лейт (10–30 div)",
+        "items": "Heart of the Well, посох 76%+ more / crit, амулет +3 со Spirit, Shroud во 2-м сете",
+        "result": "Живые игроки Lv92–94: медиана 25.4k EHP / 8.4k ES, 47–63k+ Ice Nova"
+      }
+    ],
+    "dontTake": [
+      "Не брать ранний топовый Focus/Body за 10–25 div — даёт лишь +1–3k EHP при нулевом уроне.",
+      "Не брать старые шаблоны plan_2div/plan_7div из 2026-12-26 — в них не хватает Spirit (130 из 160)!",
+      "Не роллить Chaos Resistance — Chaos Inoculation даёт полный иммунитет к Chaos и Bleeding.",
+      "Не собирать посох +Cold, если целитесь в ArcNova или Spark (им нужен +All Spell)."
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-7-path-of-the-warrior-trarthan-bow-grenades-ironbo",
+  "legacyId": 7,
+  "kind": "build",
+  "title": "Path of the Warrior гибриды: Trarthan Bow+Grenades и Ironbound Block-Bow",
+  "short": "Два «перевёрнутых» билда через выход Pathfinder к Warrior (+4 очка)",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "bow",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Trarthan Ingenuity поддержан в CalcSetup.lua; проверить точный прирост Ironbound в игре.",
+  "tags": [
+    "1.0.0 New",
+    "Hybrid",
+    "Block",
+    "Grenade",
+    "Танк"
+  ],
+  "primaryIcons": [
+    "Ironbound",
+    "Rearguard",
+    "Explosive Grenade"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Path Seeker",
+    "Trarthan Ingenuity",
+    "Explosive Grenade",
+    "Oil Grenade",
+    "Gas Arrow",
+    "Toxic Domain",
+    "Ironbound",
+    "Rearguard",
+    "Legacy of Ironbound",
+    "Iron Reflexes"
+  ],
+  "flow": [
+    [
+      "Path Seeker → Warrior",
+      "Доступ к низу-леву + 4 очка"
+    ],
+    [
+      "Ветка A: Trarthan Ingenuity",
+      "Bow + Grenades (10 Mana Flask charges)"
+    ],
+    [
+      "Ветка B: Ironbound + Rearguard",
+      "+Block от Item Armour → Added Phys"
+    ],
+    [
+      "Legacy of Ironbound",
+      "1–3 Added Phys за 1% Block на любом луке"
+    ]
+  ],
+  "mechanics": [
+    "**A. Bow + Grenades:** новый Keystone [[Trarthan Ingenuity]] разрешает кидать Grenade-скиллы с **любым** Martial Weapon (в т.ч. Bow) за **10 Mana Flask charges** — подрыв [[Toxic Domain]] / [[Gas Arrow]] через [[Explosive Grenade]] (расход Heat срезан в 1.0.0) или [[Oil Grenade]] + [[Detonating Arrow]].",
+    "**B. Block-Bow:** [[Ironbound]] (Warden Bow) даёт +12% Block, +(3–5)% Block за 100 Item Armour и **(1–2) to (4–5) Added Phys за 1% Block**, плюс Return стрел после пробития Fully Broken Armour. Добирается колчаном [[Rearguard]] (+15–25% Block) и руной [[Legacy of Ironbound]]."
+  ],
+  "caveats": [
+    "Ловушка: [[Iron Reflexes]] НЕ кормит строку **Item Armour** на [[Ironbound]] — учитывается только базовая броня на вещах."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 5,
+    "clear": null,
+    "boss": 3,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

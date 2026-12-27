@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-16-idol-of-uldurn-1-limit-mirage-deadeye-rain-of-ar",
+  "legacyId": 16,
+  "kind": "build",
+  "title": "Idol of Uldurn (+1 Limit) + Mirage Deadeye + Rain of Arrows",
+  "short": "Удвоение лимита дождей стрел (1 → 2) + починенный в 1.0.0 Mirage",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "bow",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить, снимает ли Idol of Uldurn кап Maximum 1 arrow rain на Rain of Arrows.",
+  "tags": [
+    "1.0.0 Fix",
+    "Limit",
+    "Rain of Arrows",
+    "Mirage"
+  ],
+  "primaryIcons": [
+    "Idol of Uldurn",
+    "Rain of Arrows",
+    "Mirage Deadeye"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Idol of Uldurn",
+    "Rain of Arrows",
+    "Mirage Deadeye",
+    "Overabundance II",
+    "Vine Arrow",
+    "Toxic Growth",
+    "Tornado Shot",
+    "Blazing Vortex",
+    "Sniper's Mark",
+    "Called Shots"
+  ],
+  "flow": [
+    [
+      "Artillery / Obliterator Bow",
+      "1.0.0 implicit: +50% Rain Projectiles"
+    ],
+    [
+      "Idol of Uldurn",
+      "Skills have +1 to Limit (+10–15% Spirit)"
+    ],
+    [
+      "Mirage Deadeye (1.0.0 fix)",
+      "Теперь корректно спамит Rain of Arrows"
+    ],
+    [
+      "Frenzy Charge",
+      "+150% more Arrows и быстрее падение"
+    ]
+  ],
+  "mechanics": [
+    "В 1.0.0 базы Artillery Bow и Obliterator Bow получили implicit **Bow Rain Skills fire 50% increased number of Projectiles**, а [[Mirage Deadeye]] починили — теперь он повторно кастует [[Rain of Arrows]] после приземления стрел.",
+    "[[Idol of Uldurn]] (Lv24: **Skills have +1 to Limit**) потенциально поднимает [[Rain of Arrows]] с 1 → 2, [[Vine Arrow]] с 3 → 4 и [[Toxic Growth]] с 12 → 13."
+  ],
+  "caveats": [
+    "Проверить в игре, действует ли [[Idol of Uldurn]] именно на кап `Maximum 1 arrow rain`."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

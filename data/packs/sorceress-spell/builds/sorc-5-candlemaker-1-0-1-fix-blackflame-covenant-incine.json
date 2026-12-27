@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-5-candlemaker-1-0-1-fix-blackflame-covenant-incine",
+  "legacyId": 5,
+  "kind": "build",
+  "title": "Candlemaker (1.0.1 fix) + Blackflame Covenant + Incinerate + Solerai's Spite",
+  "short": "Починенный 1.0.1 Incinerate: Chaos-поджог, двойной Flammability и Solerai's Sun",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "chaos",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "1.0.1 починил набор стадий у Candlemaker's Incinerate и MS-штраф Incinerate.",
+  "tags": [
+    "1.0.1 Fix",
+    "Discover #7",
+    "Chaos Ignite",
+    "Lineage"
+  ],
+  "primaryIcons": [
+    "Candlemaker",
+    "Incinerate",
+    "Solerai's Spite"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Candlemaker",
+    "Incinerate",
+    "Blackflame Covenant",
+    "Blackflame",
+    "Solerai's Spite",
+    "Withering Disintegration",
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "flow": [
+    [
+      "Candlemaker (1.0.1 fix)",
+      "Двойной Flammability + Incinerate"
+    ],
+    [
+      "Blackflame Covenant (d=13)",
+      "Fire Spells → 100% Chaos + Chaos Ignite!"
+    ],
+    [
+      "Solerai's Spite (Lineage)",
+      "Сжигает Ignite → Solerai's Sun"
+    ],
+    [
+      "1.0.0 пометка по кольцу",
+      "Blackflame ring баффает HIT, не Ignite DoT!"
+    ]
+  ],
+  "mechanics": [
+    "[[Candlemaker]] (реворк 1.0.0, **починен в 1.0.1**: теперь корректно набирает стадии!) удваивает Flammability Magnitude и даёт Candlemaker's Incinerate.",
+    "Keystone [[Blackflame Covenant]] (`d=13`): конвертит Fire Spells в **100% Chaos** и делает их Ignite хаосовым. Сверху [[Solerai's Spite]] (Lineage): сжигает Ignite на ударе и создаёт Solerai's Sun, преследующее врагов и спрэдящее Ignite.",
+    "Сигнал `poe2 discover`: #7 (`Incinerate + Blackflame`)."
+  ],
+  "caveats": [
+    "Кольцо [[Blackflame]] в 1.0.0 понерфлено: Withered теперь усиливает Fire **Hit** Damage Taken (а НЕ Ignite DoT!)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-25-chainsting-bushwhack-pin-combat-frenzy-darktongu",
+  "legacyId": 25,
+  "kind": "build",
+  "title": "Chainsting / Bushwhack (Pin) + Combat Frenzy + Darktongue's Reproach",
+  "short": "Бесконечный Pin → Frenzy для Lance-скиллов + Spell Bone Spire",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить частоту проков Combat Frenzy + Bone Spire на боссах.",
+  "tags": [
+    "Pin",
+    "Frenzy Loop",
+    "Lineage",
+    "Spear"
+  ],
+  "primaryIcons": [
+    "Chainsting",
+    "Combat Frenzy",
+    "Darktongue's Reproach"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Chainsting",
+    "Legacy of Bushwhack",
+    "Combat Frenzy",
+    "Darktongue's Reproach",
+    "Glacial Lance",
+    "Lightning Spear",
+    "Storm Lance",
+    "Avidity",
+    "Thrilling Chase",
+    "Pin",
+    "Ossification",
+    "Sitting Duck"
+  ],
+  "flow": [
+    [
+      "Chainsting / Bushwhack",
+      "Весь урон (или Phys) копит Pin"
+    ],
+    [
+      "Combat Frenzy",
+      "Pin → Frenzy Charge (+Avidity)"
+    ],
+    [
+      "Glacial / Storm / Lightning",
+      "Трата Frenzy (+Thrilling Chase)"
+    ],
+    [
+      "Darktongue's Reproach",
+      "Сжигает Pin → Bone Spire (15% Crit)"
+    ]
+  ],
+  "mechanics": [
+    "[[Chainsting]] (Hunting Spear): весь урон от хитов идёт в [[Pin]] buildup. Универсальная замена для любого физ-копья: руна [[Legacy of Bushwhack]] в ботинки (`Physical Damage is Pinning`).",
+    "Каждый Pin кормит [[Combat Frenzy]] → бесконечные Frenzy Charges для [[Glacial Lance]], [[Storm Lance]] и [[Lightning Spear]] + [[Avidity]] / [[Thrilling Chase]].",
+    "На втором скилле [[Darktongue's Reproach]] сжигает Pin и спамит Bone Spire (L20: 473–709 Phys Spell, 15% base Crit)."
+  ],
+  "caveats": [
+    "Bone Spire не скейлится Attack-уроном; на одиночном боссе учитывать Pin Threshold и кулдаун [[Combat Frenzy]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

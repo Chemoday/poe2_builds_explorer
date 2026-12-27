@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-19-veilpiercer-dark-effigy-soulrend-legacy-of-curse",
+  "legacyId": 19,
+  "kind": "build",
+  "title": "Veilpiercer + Dark Effigy + Soulrend + Legacy of Cursecarver",
+  "short": "Спред проклятий на 3m + обход Hexproof + Dark Whisper + бафф Dark Effigy (-70% маны в 1.0.0)",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "chaos",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Все уники и аугменты проверены в poe2.sqlite; 1.0.0 срез маны Dark Effigy (-70%) и баг-фикс дальнего таргета подтверждены в patch_feed.",
+  "tags": [
+    "Hexproof Bypass",
+    "Curse Spread",
+    "1.0.0 Buff",
+    "Decay"
+  ],
+  "primaryIcons": [
+    "Veilpiercer",
+    "Dark Effigy",
+    "Soulrend"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Veilpiercer",
+    "Dark Effigy",
+    "Soulrend",
+    "Cospri's Will",
+    "Legacy of Cursecarver",
+    "Ancient Rune of Witchcraft",
+    "Tacati's Soul Core of Affliction",
+    "Idol of Egrin",
+    "Jiquani's Soul Core of Malediction",
+    "Despair",
+    "Essence Drain",
+    "Contagion",
+    "Decay",
+    "Inevitable Agony",
+    "Chaos Inoculation",
+    "Whispers of Doom",
+    "Impending Doom"
+  ],
+  "flow": [
+    [
+      "Veilpiercer",
+      "Обход Hexproof + 3m спред проклятий при смерти + 1 [[Dark Whisper]]/s!"
+    ],
+    [
+      "Dark Effigy",
+      "1.0.0: -70% маны + бьёт дальних врагов под Chaos DoT"
+    ],
+    [
+      "Soulrend",
+      "Само-наводящийся снаряд, снимает [[Decay]] ради взрыва!"
+    ],
+    [
+      "Legacy of Cursecarver",
+      "Wand: +3 Curse + [[Tacati's Soul Core of Affliction]] (-5% Chaos Res)"
+    ]
+  ],
+  "mechanics": [
+    "[[Veilpiercer]] (<code>Amethyst Ring</code>): +60–100 Mana, +15–25 Int, проклятия <b>бьют сквозь Hexproof</b>, <b>разлетаются на 3m при смерти</b>, дают <b>1 Dark Whisper/s</b> рядом с проклятым врагом и +20–40% Hit Dmg в Presence.",
+    "[[Cospri's Will]] делает и проклятия, и Withered <b>бесконечными</b> (+ аура [[Withering Presence]]). [[Dark Effigy]] в <b>1.0.0</b> получила <b>-70% манакоста</b> и фикс дальних целей.",
+    "Аугмент-стек: [[Legacy of Cursecarver]] (Wand: <code>+3 Curse Skills</code>), [[Jiquani's Soul Core of Malediction]] (Weapon: <code>+1 Curse</code>), [[Ancient Rune of Witchcraft]] (Focus: <code>+40% Curse AoE</code>), [[Tacati's Soul Core of Affliction]] (Helmet: <code>-5% Chaos Res</code>), [[Idol of Egrin]] (Helmet: <code>+6% dmg taken</code>)."
+  ],
+  "caveats": [
+    "<code>+Curse Level</code> из [[Legacy of Cursecarver]] не нужен <code>Liminal Coil</code> (где эффект проклятий 0) — синергия именно для нормальных проклятий ([[Despair]], DoT/Curse-спред).",
+    "Проверить в игре, стакается ли <code>Dark Whisper</code> на DoT или только на Hit-составляющую (на кольце указано <code>Damage with Hits</code>)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 5,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

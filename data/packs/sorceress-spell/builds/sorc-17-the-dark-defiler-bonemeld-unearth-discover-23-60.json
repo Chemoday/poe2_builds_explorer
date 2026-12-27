@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-17-the-dark-defiler-bonemeld-unearth-discover-23-60",
+  "legacyId": 17,
+  "kind": "build",
+  "title": "The Dark Defiler + Bonemeld + Unearth (Discover #23, #60, #104)",
+  "short": "+5% Extra Chaos за каждого Undead Minion + скелетный спам",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta"
+  ],
+  "category": "staff",
+  "round": "R3",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Сигналы discover: #23, #60, #104, #106.",
+  "tags": [
+    "Discover #60",
+    "Sceptre+Focus",
+    "Minion-Spell",
+    "Chaos"
+  ],
+  "primaryIcons": [
+    "The Dark Defiler",
+    "Unearth",
+    "Carrion Call"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Dark Defiler",
+    "Unearth",
+    "Carrion Call",
+    "Skeletal Warrior",
+    "Bonestorm",
+    "Disciple of Varashta",
+    "Lord of Horrors",
+    "Right Hand of Darkness"
+  ],
+  "flow": [
+    [
+      "Unearth + Skeletal Warriors",
+      "Армия дешёвых Undead Minions"
+    ],
+    [
+      "The Dark Defiler (Sceptre)",
+      "+5% Extra Chaos за КАЖДОГО миньона"
+    ],
+    [
+      "Carrion Call (Focus)",
+      "HP/урон миньонам + твои резисты"
+    ],
+    [
+      "Spell-нюк сверху",
+      "Гигантский Extra Chaos от толпы"
+    ]
+  ],
+  "mechanics": [
+    "[[The Dark Defiler]] даёт **+5% of Damage as Extra Chaos** за каждого живого Undead Minion (`10` миньонов = **+50% Extra Chaos**, `20` = **+100%**!). Отлично сочетается с [[Unearth]] (плодит толпу временных скелетов) и [[Carrion Call]] Focus."
+  ],
+  "caveats": [
+    "Проверить реальный аптайм временных миньонов на затяжных боссах без трупов."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

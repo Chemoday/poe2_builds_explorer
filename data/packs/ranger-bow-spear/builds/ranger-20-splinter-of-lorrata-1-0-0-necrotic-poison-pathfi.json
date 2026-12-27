@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-20-splinter-of-lorrata-1-0-0-necrotic-poison-pathfi",
+  "legacyId": 20,
+  "kind": "build",
+  "title": "Splinter of Lorrata (реворк 1.0.0: Necrotic Poison!) + Pathfinder",
+  "short": "Бесконечные стаки Necrotic Poison с дистанции без Overwhelming Toxicity",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Pathfinder"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Реворк 1.0.0: теперь Necrotic Poison вместо старого infinite regular poison.",
+  "tags": [
+    "1.0.0 Rework",
+    "Necrotic Poison",
+    "Spear",
+    "Kiting"
+  ],
+  "primaryIcons": [
+    "Splinter of Lorrata",
+    "Whirlwind Lance",
+    "Twister"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Splinter of Lorrata",
+    "Whirlwind Lance",
+    "Twister",
+    "Storm Lance",
+    "Lightning Spear",
+    "Necrotic Poison",
+    "Legacy of Bushwhack",
+    "Necrosectomy",
+    "Sustainable Practices",
+    "Running Assault",
+    "Acidic Concoction",
+    "Pathfinder"
+  ],
+  "flow": [
+    [
+      "Whirlwind Lance (1.0.0 Proj!)",
+      "Дистанционный спам Projectile-хитов"
+    ],
+    [
+      "Splinter of Lorrata (1.0.0)",
+      "100% шанс → Necrotic Poison (без капа)"
+    ],
+    [
+      "Бонус Pathfinder",
+      "Свободны 2 очка (не нужен Overwhelming)"
+    ],
+    [
+      "Legacy of Bushwhack + Necrosectomy",
+      "Pin + +45% Impale Mag"
+    ]
+  ],
+  "mechanics": [
+    "Патч 1.0.0 переработал [[Splinter of Lorrata]]: вместо старого бесконечного обычного Poison теперь **любой ваш Poison становится [[Necrotic Poison]]** (также не ограничен капом стаков, но **не может spread'иться**).",
+    "Это освобождает [[Pathfinder]] от обязательного Overwhelming Toxicity — очки уходят в [[Sustainable Practices]], [[Running Assault]] или [[Acidic Concoction]].",
+    "[[Whirlwind Lance]] в 1.0.0 перевели с melee на **Projectile Damage**, а штраф скорости при броске снизили с 70% до 50%!"
+  ],
+  "caveats": [
+    "[[Twister]] в 1.0.0 понерфлен (80–232% → 65–171%, интервал хитов 0.66s → 1s) — лучше использовать его как дополнение к [[Whirlwind Lance]] / [[Storm Lance]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

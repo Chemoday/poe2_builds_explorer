@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-27-stone-of-lazhwar-bitterbloom-atmospheric-mana-ma",
+  "legacyId": 27,
+  "kind": "build",
+  "title": "Stone of Lazhwar + Bitterbloom + Atmospheric Mana + Mana Flare",
+  "short": "Новый 1.0.0 мана-танк/сустейн: Focus→Block от маны, ES Recharge от флакона/траты маны и бесплатные касты!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Chronomancer"
+  ],
+  "category": "tech",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Все уники, саппорты и аугменты проверены в poe2.sqlite; реворк Stone of Lazhwar и новинка Atmospheric Mana подтверждены в patch_feed 1.0.0.",
+  "tags": [
+    "1.0.0 Mana Tech",
+    "ES Recharge",
+    "Block",
+    "Meta Staple"
+  ],
+  "primaryIcons": [
+    "Stone of Lazhwar",
+    "Bitterbloom",
+    "Atmospheric Mana"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Chronomancer",
+    "Stone of Lazhwar",
+    "Bitterbloom",
+    "Atmospheric Mana",
+    "Mana Flare",
+    "Jiquani's Thesis",
+    "Quipolatl's Thesis",
+    "Atmohua's Soul Core of Retreat",
+    "Indigon",
+    "Scold's Bridle",
+    "Demon Stitcher",
+    "Uhtred's Chalice",
+    "Eldritch Battery",
+    "Mind Over Matter"
+  ],
+  "flow": [
+    [
+      "Atmospheric Mana",
+      "<b>1.0.0 маст-хэв:</b> Low Mana → <b>4s кастов/триггеров без маны!</b>"
+    ],
+    [
+      "Bitterbloom",
+      "ES Recharge стартует при нажатии Mana Flask (+50% rate)"
+    ],
+    [
+      "Atmohua's Soul Core of Retreat",
+      "Взаимный бафф Body ↔ Focus: +40% / +30% ES!"
+    ],
+    [
+      "Stone of Lazhwar",
+      "1.0.0: +5% Block за 10% max Mana (-5% Mana на блок)"
+    ]
+  ],
+  "mechanics": [
+    "[[Atmospheric Mana]] (новинка <b>1.0.0</b>, уже стоит у 70%+ топов из <code>builds.sqlite</code>!) ставится в [[Mana Remnants]] / [[Siphon Elements]] / [[Heart of Ice]]: при достижении Low Mana спеллы и триггеры <b>4 секунды работают без проверки маны</b>!",
+    "Три способа мгновенно запускать <b>ES Recharge</b>: [[Bitterbloom]] (от Mana Flask), [[Jiquani's Thesis]] (Gloves: за 2000 потраченной маны, раз в 2s) и [[Quipolatl's Thesis]] (Gloves: при ревайве миньонов). [[Atmohua's Soul Core of Retreat]] взаимно разгоняет ES между Body и Focus.",
+    "Экстремальный разгон: [[Stone of Lazhwar]] (1.0.0: 20–30% Mana Cost Eff., +5% Block за 10% max Mana, -5% Mana при блоке), [[Indigon]] (до безумного Spell Dmg от траты маны), [[Scold's Bridle]] (трата маны бьёт Phys → Recoup/CWDT?), [[Mana Flare]] (крит → Fire-взрыв из маны), [[Demon Stitcher]] (5–15% Life → ES на касте)."
+  ],
+  "caveats": [
+    "[[Stone of Lazhwar]] в <b>1.0.0</b> потерял <code>+15–25% Block while holding a Focus</code>, а потеря 5% max Mana на каждом блоке опасна без [[Atmospheric Mana]] / мощного регена!",
+    "[[Demon Stitcher]] с [[Chaos Inoculation]] (1 HP) бесполезен, а [[Uhtred's Chalice]] снимает 5% Life/s без Runic Ward."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 5,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

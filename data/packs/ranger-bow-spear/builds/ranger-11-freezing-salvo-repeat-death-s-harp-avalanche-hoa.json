@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-11-freezing-salvo-repeat-death-s-harp-avalanche-hoa",
+  "legacyId": 11,
+  "kind": "build",
+  "title": "Freezing Salvo Repeat-машина: Death's Harp + Avalanche / Hoarfrost",
+  "short": "+проектайлы превращаются в повторы + детонацию Ice Fragments",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "bow",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Проверить, конвертируется ли Surpassing chance с Death's Harp в повторы Freezing Salvo.",
+  "tags": [
+    "Fragment",
+    "Cold",
+    "Repeat",
+    "Surpassing",
+    "Нужен тест в игре"
+  ],
+  "primaryIcons": [
+    "Death's Harp",
+    "Freezing Salvo",
+    "Escape Shot"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Death's Harp",
+    "Freezing Salvo",
+    "Escape Shot",
+    "Ice-Tipped Arrows",
+    "Endless Munitions",
+    "Countess Seske's Rune of Archery",
+    "Ancient Rune of Splinters",
+    "Avalanche",
+    "Hoarfrost",
+    "Mirage Deadeye"
+  ],
+  "flow": [
+    [
+      "Endless Munitions + Руны",
+      "Доп. снаряды → авто-повторы Salvo"
+    ],
+    [
+      "Death's Harp (+300–380% Surp.)",
+      "3–4 доп. стрелы (проверить!)"
+    ],
+    [
+      "Escape Shot / Ice-Tipped Arrows",
+      "Генерация Ice Fragments"
+    ],
+    [
+      "Avalanche (+1) + Hoarfrost (+3)",
+      "Шотган + детонация осколков"
+    ]
+  ],
+  "mechanics": [
+    "У [[Freezing Salvo]] встроенный мод `base_modifiers_to_number_of_projectiles_instead_apply_to_repeats`: каждый дополнительный снаряд превращается в **дополнительный повтор**, а каждый повтор дополнительно бьёт в отдельный Ice Fragment, мгновенно его взрывая!",
+    "Нотаблы [[Avalanche]] (-30% Detonation Time, +1 Projectile) и [[Hoarfrost]] (+3 Projectiles если недавно не было триггеров) разгоняют [[Escape Shot]] (7 → 11 осколков!).",
+    "[[Death's Harp]] даёт суммарно **+300–380% [[Surpassing Chance]]** на доп. стрелу (+ [[Ancient Rune of Splinters]], [[Countess Seske's Rune of Archery]])."
+  ],
+  "caveats": [
+    "Обязательно проверить в игре, переводит ли [[Freezing Salvo]] именно **Surpassing Chance** с [[Death's Harp]] в повторы (плоские +projectiles от [[Endless Munitions]] и руны Countess Seske работают точно)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

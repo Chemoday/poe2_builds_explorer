@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-9-the-whispering-ice-heart-of-ice-fixed-1-0-1-tary",
+  "legacyId": 9,
+  "kind": "build",
+  "title": "The Whispering Ice (Heart of Ice fixed 1.0.1!) + Taryn's Shiver",
+  "short": "Int-stack, 50–60% Exposure, Heart of Ice с саппортами и +100% dmg по Frozen",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "1.0.1 починил поддержку damage-саппортов для Heart of Ice на The Whispering Ice.",
+  "tags": [
+    "1.0.1 Fix",
+    "Int-Stack",
+    "Cold",
+    "Exposure"
+  ],
+  "primaryIcons": [
+    "The Whispering Ice",
+    "Taryn's Shiver",
+    "Heart of Ice"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "The Whispering Ice",
+    "Taryn's Shiver",
+    "Heart of Ice",
+    "Comet",
+    "Frost Bomb",
+    "Stormweaver",
+    "Shaper of Storms",
+    "Heavy Snows",
+    "Chronomancer"
+  ],
+  "flow": [
+    [
+      "The Whispering Ice (Int-stack)",
+      "+5–7 Cold lvl, 2% Dmg/10 Int, 50–60% Exposure"
+    ],
+    [
+      "Heart of Ice (1.0.1 fix)",
+      "Теперь работают саппорты урона!"
+    ],
+    [
+      "Icestorm + Comet",
+      "Массовый Freeze по экрану"
+    ],
+    [
+      "Свап → Taryn's Shiver",
+      "Frozen враги получают +100% inc Damage"
+    ]
+  ],
+  "mechanics": [
+    "**Фикс 1.0.1:** [[Heart of Ice]] на [[The Whispering Ice]] (и [[The Pandemonius]]) теперь поддерживает **damage-модифицирующие саппорты**!",
+    "[[The Whispering Ice]] даёт `+(5–7)` Cold Spell levels, `2% inc Spell Damage per 10 Int` и **50–60% Elemental Exposure on Hit**.",
+    "На weapon-swap (или отдельно) [[Taryn's Shiver]] увеличивает урон по Frozen-целям на **+100%**, плюс 1.0.1 [[Stormweaver]] (`Shaper of Storms` + `Heavy Snows`)."
+  ],
+  "caveats": [
+    "Штраф -10–20% Cast Speed на [[The Whispering Ice]] нужно закрывать деревом/кольцами/ассенданси."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

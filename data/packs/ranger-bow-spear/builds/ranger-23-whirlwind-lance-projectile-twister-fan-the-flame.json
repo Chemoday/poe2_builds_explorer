@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "ranger-23-whirlwind-lance-projectile-twister-fan-the-flame",
+  "legacyId": 23,
+  "kind": "build",
+  "title": "Whirlwind Lance (Projectile!) + Twister + Fan The Flames II",
+  "short": "В 1.0.0 Whirlwind Lance перевели на Projectile Damage — идеальный Wind-комбо",
+  "classes": [
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Deadeye"
+  ],
+  "category": "spear",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Проверить фактический DPS Twister после нерфа 1.0.0 (65–171%, 1s интервал).",
+  "tags": [
+    "1.0.0 Rework",
+    "Wind",
+    "Projectile",
+    "Spear + Buckler"
+  ],
+  "primaryIcons": [
+    "Whirlwind Lance",
+    "Twister",
+    "Fan The Flames II"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Whirlwind Lance",
+    "Twister",
+    "Fan The Flames II",
+    "Sunsplinter",
+    "Idol of Greust",
+    "Far Shot",
+    "Endless Munitions",
+    "Avidity",
+    "Rondel de Ezo"
+  ],
+  "flow": [
+    [
+      "Whirlwind Lance (Frenzy)",
+      "3 стадии, в 1.0.0 = Projectile Damage"
+    ],
+    [
+      "Twister (Wind)",
+      "Поглощает Whirlwind → пачка мощных Twister'ов"
+    ],
+    [
+      "Fan The Flames II",
+      "Wind-хиты по Ignited взрывают + спредят"
+    ],
+    [
+      "Sunsplinter / Idol of Greust",
+      "+2/+1/+1 gem lvl ИЛИ 20% Evasion → Deflect"
+    ]
+  ],
+  "mechanics": [
+    "В 1.0.0 **[[Whirlwind Lance]] перевели с Melee на Projectile Damage** — теперь он скейлится всем деревом лучника, [[Far Shot]] и [[Endless Munitions]], плюс штраф MS срезан 70% → 50%.",
+    "Оба скилла ([[Whirlwind Lance]] и [[Twister]]) имеют тег Wind, поэтому поддерживаются [[Fan The Flames II]] (взрыв + спред Ignite при попадании по Ignited).",
+    "В оффхэнд: [[Sunsplinter]] (1.0.0: +2/+1/+1 Fire/Cold/Light + +1/+2/+3 Max Ele Res) или Parrying Shield с [[Idol of Greust]] (Deflection Rating = 20% Evasion)."
+  ],
+  "caveats": [
+    "Сам [[Twister]] в 1.0.0 понерфили (80–232% → 65–171%, 0.66s → 1s между хитами)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": null,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

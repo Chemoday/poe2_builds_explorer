@@ -1,0 +1,180 @@
+export type Locale = 'en' | 'ru'
+
+export type BuildKind = 'build' | 'trap' | 'note'
+export type DetailLevel = 'full' | 'partial' | 'brief' | 'trap' | 'note'
+export type BuildStatus = 'verified' | 'partial' | 'needs_test' | 'deprecated'
+export type BuildCategory =
+  | 'popular'
+  | 'elemental'
+  | 'chaos'
+  | 'physical'
+  | 'bow'
+  | 'spear'
+  | 'trigger'
+  | 'staff'
+  | 'tech'
+  | 'trap'
+
+export type ProfileKey = 'dmg' | 'surv' | 'clear' | 'boss' | 'budget' | 'novelty'
+export type SortMode = 'default' | 'total' | ProfileKey
+export type DetailFilter = 'all' | 'full' | 'partial' | 'brief' | 'incomplete'
+export type GuideTab = 'overview' | 'skills' | 'gear' | 'tree' | 'prog' | 'dont'
+
+export interface BuildProfile {
+  dmg: number | null
+  surv: number | null
+  clear: number | null
+  boss: number | null
+  budget: number | null
+  novelty: number | null
+}
+
+export interface BuildProvenance {
+  source: string
+  patchVerified: string
+  verifiedInGame: boolean
+  updatedAt: string
+  updatedBy: string
+  pobCodePath?: string | null
+}
+
+export interface SkillGuideItem {
+  name: string
+  role: string
+  meta: string
+  coreGems: string[]
+  altGems: string[]
+  notes: string
+}
+
+export interface GearGuideItem {
+  slot: string
+  tier: string
+  choice: string
+  alt: string
+  notes: string
+}
+
+export interface TreeNodeItem {
+  name: string
+  distance: string
+  note: string
+}
+
+export interface TreeStageItem {
+  stage: string
+  goal: string
+  nodes: TreeNodeItem[]
+}
+
+export interface ProgressionItem {
+  tier: string
+  items: string
+  result: string
+}
+
+export interface DeepGuide {
+  skills: SkillGuideItem[]
+  gear: GearGuideItem[]
+  treeStages: TreeStageItem[]
+  progression: ProgressionItem[]
+  dontTake: string[]
+}
+
+export interface BuildCard {
+  schemaVersion: 1
+  id: string
+  packId: string
+  legacyId?: number | null
+  kind: BuildKind
+  title: string
+  short: string
+  classes: string[]
+  ascendancies: string[]
+  category: BuildCategory
+  round: string
+  isNewPatch?: boolean
+  status: BuildStatus
+  statusNote: string
+  tags: string[]
+  primaryIcons: string[]
+  keyUniques: string[]
+  entities: string[]
+  flow: [string, string][]
+  mechanics: string[]
+  caveats: string[]
+  profile: BuildProfile
+  provenance: BuildProvenance
+  deepGuide: DeepGuide | null
+  detailLevel: DetailLevel
+  missingSections: string[]
+  isImported?: boolean
+}
+
+export interface BuildPack {
+  schemaVersion: 1
+  id: string
+  title: string
+  description?: string
+  patch?: string
+  league?: string
+  updatedAt?: string
+  buildCount?: number
+  builds: BuildCard[]
+  isImported?: boolean
+}
+
+export interface ClassMeta {
+  name: string
+  baseStr: number
+  baseDex: number
+  baseInt: number
+  startNodeId: number
+  ascendancies: string[]
+  treeVersion: string
+}
+
+export interface EntityEntry {
+  name: string
+  kind: string
+  slot: string
+  sub: string
+  implicits: string[]
+  lines: string[]
+  dds: string
+  url: string
+  isLive: boolean
+  overrideReason?: string
+  validForPatch?: string
+}
+
+export interface PriceItem {
+  ex: number | null
+  div: number | null
+  priceKind: 'exact' | 'floor_random' | 'missing'
+  date: string
+}
+
+export interface PricesData {
+  league: string
+  exPerDiv: number
+  snapshotDate: string
+  source: string
+  items: Record<string, PriceItem>
+}
+
+export interface ManifestData {
+  schemaVersion: number
+  dbTreeVersion: string
+  generatedAt: string
+  defaultLocale: Locale
+  packCount: number
+  totalCards: number
+  buildCount: number
+  trapCount: number
+  fullCount: number
+  partialCount: number
+  briefCount: number
+  entityCount: number
+  ddsCount: number
+}

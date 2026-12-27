@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-6-stormweaver-1-0-1-shaper-of-storms-wildsurge-lun",
+  "legacyId": 6,
+  "kind": "build",
+  "title": "Stormweaver 1.0.1 (Shaper of Storms!) + Wildsurge + Lundara's Gale",
+  "short": "В 1.0.1 объединили Shaper of Storms + Winter (+2 фри очка!) под Storm/Plant нюк",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "1.0.1 слияние Shaper of Storms + Shaper of Winter может быть ещё не отражено в старых PoB2-деревьях.",
+  "tags": [
+    "1.0.1 HUGE Buff",
+    "Stormweaver",
+    "Storm/Plant",
+    "Lineage"
+  ],
+  "primaryIcons": [
+    "Lundara's Gale",
+    "Thunderstorm",
+    "Byrnabas"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Shaper of Storms",
+    "Heavy Snows",
+    "Strike Twice",
+    "Tempest Caller",
+    "Elemental Storm",
+    "Multiplying Squalls",
+    "Wildsurge Incantation",
+    "Lundara's Gale",
+    "Thunderstorm",
+    "Tornado",
+    "Thrashing Vines",
+    "Entangle",
+    "Byrnabas"
+  ],
+  "flow": [
+    [
+      "Stormweaver 1.0.1",
+      "1 нода Shaper of Storms → Shock + Chill!"
+    ],
+    [
+      "Heavy Snows + Strike Twice",
+      "2× Chill + 2× Shock (+2 фри очка!)"
+    ],
+    [
+      "Wildsurge Incantation (d=14)",
+      "Storm/Plant: +50% more dmg, -50% cost"
+    ],
+    [
+      "Lundara's Gale + Thunderstorm",
+      "Drench + спам твистеров + Overgrow"
+    ]
+  ],
+  "mechanics": [
+    "**Огромный бафф 1.0.1:** [[Shaper of Storms]] и Shaper of Winter объединены в ОДНУ ноду — сразу открыты и [[Heavy Snows]] (2 Chill), и [[Strike Twice]] (2 Shock) с экономией 2 ascendancy-очков!",
+    "Дополнительно [[Tempest Caller]] ([[Elemental Storm]] апнут **+20% more** в 1.0.0!) и [[Multiplying Squalls]] (+2 Limit Elemental Skills).",
+    "Keystone [[Wildsurge Incantation]] (`d=14`): Storm и Plant спеллы получают **+50% more damage**, **50% less cost** (цена: 75% less duration) — идеально к [[Thunderstorm]], [[Tornado]], [[Thrashing Vines]] и Lineage [[Lundara's Gale]] (+ пояс [[Byrnabas]])."
+  ],
+  "caveats": [
+    "Из-за 75% less duration у [[Wildsurge Incantation]] нужен быстрый рекаст (или играть только ради burst + [[Lundara's Gale]])."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": null,
+    "boss": 5,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

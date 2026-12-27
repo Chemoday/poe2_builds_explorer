@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "sorc-25-inhibitor-loop-fire-cold-lightning-inhibitor-ele",
+  "legacyId": 25,
+  "kind": "build",
+  "title": "Inhibitor Loop: Fire/Cold/Lightning Inhibitor + Elemental Equilibrium",
+  "short": "Новые 1.0.0 саппорты: +15% more других стихий БЕЗ расхода Infusions!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Disciple of Varashta"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Все 4 саппорта (Fire/Cold/Lightning/Infusion Inhibitor) добавлены в 1.0.0 и проверены в poe2.sqlite; проверить мультипликативность стаков в PoB2/игре.",
+  "tags": [
+    "New 1.0.0",
+    "Infusions",
+    "Multi-Element",
+    "Tech"
+  ],
+  "primaryIcons": [
+    "Fire Inhibitor",
+    "Cold Inhibitor",
+    "Elemental Equilibrium"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Stormweaver",
+    "Disciple of Varashta",
+    "Fire Inhibitor",
+    "Cold Inhibitor",
+    "Lightning Inhibitor",
+    "Infusion Inhibitor",
+    "Elemental Equilibrium",
+    "Refracted Infusion",
+    "Storm's Recollection",
+    "Siphon Elements",
+    "Frost Bomb",
+    "Living Bomb",
+    "Firestorm",
+    "Arc",
+    "Comet",
+    "Rising Tempest"
+  ],
+  "flow": [
+    [
+      "Elemental Equilibrium",
+      "Инверсия Remnants (Fire→Lightning, Lightning→Cold, Cold→Fire)"
+    ],
+    [
+      "Refracted Infusion",
+      "Двойные Remnants + [[Siphon Elements]] + [[Frost Bomb]]"
+    ],
+    [
+      "Fire Inhibitor",
+      "Пока висит Fire Infusion → <b>+15% more Cold & Lightning</b> (НЕ тратит!)"
+    ],
+    [
+      "Infusion Inhibitor",
+      "Ещё <b>+15% more</b> при любом Infusion без расхода!"
+    ]
+  ],
+  "mechanics": [
+    "Патч <b>1.0.0</b> добавил целое семейство: [[Fire Inhibitor]], [[Cold Inhibitor]], [[Lightning Inhibitor]] и [[Infusion Inhibitor]]. Они блокируют потребление Infusion у <i>Infusible Spells</i>, но дают <b>+15% more</b> урона (стихийные — двум <i>другим</i> элементам!).",
+    "Отлично ложится на мульти-элементные спеллы ([[Firestorm]], [[Comet]] с Fire→Cold, конверсии через [[Call of the Brotherhood]] / [[Blueflame Bracers]] / [[Painter's Servant]]) и на [[Stormweaver]] ([[Refracted Infusion]] + [[Storm's Recollection]]).",
+    "Комбинируется с [[Rising Tempest]] (в 1.0.0 окно расширено до 8s: +12% more за каждый тип стихий использованных скиллов)."
+  ],
+  "caveats": [
+    "Не ставить [[Fire Inhibitor]] на чисто огненный спелл без конверсии (он даёт more только Cold и Lightning!), и помните — спелл <b>теряет бонусную механику потребления Infusion</b> (напр. огромную область [[Firestorm]])."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-27",
+    "updatedBy": "migration",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
