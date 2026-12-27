@@ -37,11 +37,15 @@ export function safeHttpsUrl(url: string | null | undefined): string | null {
   }
 }
 
-export function ddsToPoe2dbIcon(ent: EntityEntry | undefined): string | null {
+export function ddsToPoe2dbIcon(ent: EntityEntry | undefined, ext: 'webp' | 'png' = 'webp'): string | null {
   if (!ent?.dds) return null
-  const clean = ent.dds.replace(/\\/g, '/').replace(/^\/+/, '').replace(/\.dds$/i, '')
+  const clean = ent.dds
+    .replace(/\\/g, '/')
+    .replace(/^\/+/, '')
+    .replace(/\.(dds|webp|png)$/i, '')
   if (!clean || clean.includes('..')) return null
-  const url = `https://cdn.poe2db.tw/image/${clean}.webp`
+  const artPath = /^art\//i.test(clean) ? clean : `Art/${clean}`
+  const url = `https://cdn.poe2db.tw/image/${artPath}.${ext}`
   return safeHttpsUrl(url)
 }
 

@@ -9,15 +9,23 @@ const props = defineProps<{
   cls?: string
 }>()
 
-const failed = ref(false)
-const src = computed(() => (failed.value ? null : ddsToPoe2dbIcon(props.entity)))
+const stage = ref<0 | 1 | 2>(0)
+const src = computed(() => {
+  if (stage.value === 0) return ddsToPoe2dbIcon(props.entity, 'webp')
+  if (stage.value === 1) return ddsToPoe2dbIcon(props.entity, 'png')
+  return null
+})
 
 watch(
   () => props.entity?.dds,
   () => {
-    failed.value = false
+    stage.value = 0
   },
 )
+
+function onError() {
+  stage.value = stage.value === 0 ? 1 : 2
+}
 
 const glyph = computed(() => {
   const s = `${props.entity?.slot ?? ''} ${props.entity?.kind ?? ''} ${props.entity?.name ?? props.name ?? ''}`.toLowerCase()
@@ -40,7 +48,7 @@ const glyph = computed(() => {
       :alt="entity?.name || name || ''"
       loading="lazy"
       referrerpolicy="no-referrer"
-      @error="failed = true"
+      @error="onError"
     />
     <svg v-else viewBox="0 0 24 24" aria-hidden="true">
       <path :d="glyph" />
