@@ -12,7 +12,9 @@
     "Infiltrator"
   ],
   "category": "chaos",
-  "secondaryCategories": ["physical"],
+  "secondaryCategories": [
+    "physical"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -86,7 +88,8 @@
   "mechanics": [
     "1.0.0's [[Ethereal Knives]] behaves completely differently from [[Stealth]]: it <b>does not break Stealth or backflip</b>, throwing a tight fan of spectral knives that deal zero Hit damage but inflict potent [[Spectral Impale]] stacks (safe boss pre-stacking!).",
     "Channel [[Blade Vortex]] (or [[Maligaro's Extraction]]!) with [[Excision]] to rip Impales off every nearby target, keeping orbiting blades spinning after releasing. [[Target: Maligaro's Workshop]] turns <b>all</b> Impales into [[Spectral Impale]] (60% stored Chaos AoE explosion in 1.5m) AND inflicts [[Neurotoxin]] (5s Immobilise + <b>20% increased Chaos damage taken</b>!).",
-    "Stack max Impales with [[Vivisection]] (<code>d=20</code>, +5), [[Shuriken]] (<code>d=15</code>, +2), and [[Lasting Anguish]] (<code>d=10</code>, 25% Surpassing extra extract). Scale Chaos Hit damage via [[Withering Disintegration]] (<code>d=18</code>), [[Chaos Attunement]], and [[Maligaro's Virtuosity]] (~14.8 ex, 250% Crit Bonus) or [[Dreadfist]] (~1 ex, pure stacker)."
+    "Stack max Impales with [[Vivisection]] (<code>d=20</code>, +5), [[Shuriken]] (<code>d=15</code>, +2), and [[Lasting Anguish]] (<code>d=10</code>, 25% Surpassing extra extract). Scale Chaos Hit damage via [[Withering Disintegration]] (<code>d=18</code>), [[Chaos Attunement]], and [[Maligaro's Virtuosity]] (~14.8 ex, 250% Crit Bonus) or [[Dreadfist]] (~1 ex, pure stacker).",
+    "<b>Why the loop works:</b> <i>Hits that can inflict Impale cannot Extract Impale</i>. The Extraction part of [[Blade Vortex]] is flagged <code>cannot_impale</code> in game data, so it should still Extract with [[Dreadfist]] or [[Belmund's Bane]] equipped. The orbiting blades themselves never Extract; only the channel does."
   ],
   "caveats": [
     "Enemies become <b>immune to [[Neurotoxin]] for 12s</b> after its 5s Immobilise ends.",

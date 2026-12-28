@@ -42,7 +42,8 @@
     "Devotion to the King",
     "Blood Boil",
     "Corrupted Lifeforce",
-    "Wildwood Persistence"
+    "Wildwood Persistence",
+    "Impale"
   ],
   "flow": [
     [
@@ -64,7 +65,8 @@
   ],
   "caveats": [
     "<b>DB Drift:</b> <code>poe2.sqlite</code> still displays pre-1.0.1 text (<code>not based on your Weapon's damage</code>). Also <code>1.0.1</code> added <code>300% more Stun buildup</code> on self-hits — stack Stun Threshold / recovery!",
-    "Rare-driven shell (weapon, Life, recovery, stun threshold unpriced); test exact self-damage vs sustain in game."
+    "Rare-driven shell (weapon, Life, recovery, stun threshold unpriced); test exact self-damage vs sustain in game.",
+    "[[Queen's Procession]] loads Impales but cannot use them: <i>Hits that can inflict Impale cannot Extract Impale</i>. [[Blood Boil]] is damage over time and does not Extract either. Stop sprinting and attack with a skill that does not Impale, or the 200% more magnitude is wasted."
   ],
   "profile": {
     "dmg": 3,

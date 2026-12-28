@@ -12,7 +12,9 @@
     "Infiltrator"
   ],
   "category": "trigger",
-  "secondaryCategories": ["staff"],
+  "secondaryCategories": [
+    "staff"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -53,7 +55,9 @@
     "Eonyr's Thunder",
     "Uhtred's Constellation",
     "Atziri's Impatience",
-    "Jiquani's Soul Core of Snares"
+    "Jiquani's Soul Core of Snares",
+    "Impale",
+    "Cluster Trap"
   ],
   "flow": [
     [
@@ -81,7 +85,8 @@
   ],
   "caveats": [
     "[[Izaro's Prototype]] holds Hazards in stasis until its pulse fires, which can feel delayed on fast-clearing packs — swap to normal [[Shrapnel Trap]] / [[Cluster Trap]] throws for trash and drop the Totem on bosses/Rituals.",
-    "Verify whether [[Skitterbots]] pathing stays useful while held in stasis by [[Izaro's Prototype]], and confirm exact pulse interval vs the 4s <code>Heavy Trap</code> Rearm timer."
+    "Verify whether [[Skitterbots]] pathing stays useful while held in stasis by [[Izaro's Prototype]], and confirm exact pulse interval vs the 4s <code>Heavy Trap</code> Rearm timer.",
+    "The Impale part needs two kinds of Traps: [[Shrapnel Trap]] and [[Cluster Trap]] load Impales but cannot Extract them (<i>Hits that can inflict Impale cannot Extract Impale</i>); [[Dart Traps]] and [[Electrocution Trap]] do not Impale, so their hits can Extract."
   ],
   "profile": {
     "dmg": 3,

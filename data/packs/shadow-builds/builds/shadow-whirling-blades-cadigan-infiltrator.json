@@ -12,7 +12,10 @@
     "Infiltrator"
   ],
   "category": "popular",
-  "secondaryCategories": ["chaos", "physical"],
+  "secondaryCategories": [
+    "chaos",
+    "physical"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
@@ -75,7 +78,9 @@
     "Excision",
     "Chaos Attunement",
     "Conceal",
-    "Deatheater"
+    "Deatheater",
+    "Batwing Brume",
+    "Repulsion"
   ],
   "flow": [
     [
@@ -91,15 +96,16 @@
       "Spiral knives + [[Chain III]] + [[Brutality II]] + [[Heft]]"
     ],
     [
-      "[[Target: Maligaro's Workshop]] + [[Withering Disintegration]]",
-      "[[Spectral Impale]] Chaos pops + [[Neurotoxin]] + [[Wither]] Hit scaling"
+      "[[Batwing Brume]] / [[Ravenous Swarm]] + [[Target: Maligaro's Workshop]]",
+      "Other hits Extract: [[Spectral Impale]] Chaos pops + [[Neurotoxin]] + [[Wither]] scaling"
     ]
   ],
   "mechanics": [
     "Verified <code>sc_trade</code> reference (<b>КиётакаАянокоджиДербент</b>, L98, <b>28,721 EHP</b>, 1,485 Life / 2,356 ES, 142 Spirit): the sole live Dagger build in <code>builds.sqlite</code>.",
-    "[[Belmund's Bane]] (~2.9 div, <code>Winged Dagger</code> implicit <code>+1 Chain</code>): 260% inc Physical, +6.51% Crit, and <b>Hits Impale 5 times</b> — paired with [[Target: Maligaro's Workshop]] for instant [[Spectral Impale]] Chaos explosions and [[Neurotoxin]].",
+    "[[Belmund's Bane]] (~2.9 div, <code>Winged Dagger</code> implicit <code>+1 Chain</code>): 260% inc Physical, +6.51% Crit, and <b>Hits Impale 5 times</b> — paired with [[Target: Maligaro's Workshop]] for [[Spectral Impale]] Chaos explosions and [[Neurotoxin]] when another hit Extracts them.",
     "Clever [[Retreat III]] loop: melee hits with [[Blade of Night]] empower the projectile spiral of [[Whirling Blades]] (linked with [[Brutality II]], [[Heft]], [[Retreat III]], [[Dominus' Grasp]] ~62.3 ex, and [[Chain III]]).",
-    "Runs [[Target: Cadigan's Forge]] ([[Remnants of Kalguur]] + [[Verisium Manifestations]] + [[Cadigan's Masterwork]]) alongside [[Ghost Dance]] and anoint [[Dangerous Blossom]] (<code>+10% Extra Physical</code>)."
+    "Runs [[Target: Cadigan's Forge]] ([[Remnants of Kalguur]] + [[Verisium Manifestations]] + [[Cadigan's Masterwork]]) alongside [[Ghost Dance]] and anoint [[Dangerous Blossom]] (<code>+10% Extra Physical</code>).",
+    "<b>Who Extracts:</b> <i>Hits that can inflict Impale cannot Extract Impale</i>, so [[Whirling Blades]] only loads Impales here. [[Batwing Brume]] from the dagger is flagged <code>cannot_impale</code> and can Extract. The reference character also links [[Excision]] to [[Ravenous Swarm]], [[Verisium Manifestations]], [[Rain of Blades]], [[Repulsion]] and [[Blade of Night]], not to [[Whirling Blades]]."
   ],
   "caveats": [
     "High chase budget on the reference character ([[Mageblood]] ~346.51 div, [[Belmund's Bane]] ~2.9 div (poe2scout, 2026-12-28), [[Pale Sovereign's Demand]] floor ~10.28 div, [[The Fall of the Axe]] ~5.88 div); can start on a rare <code>Winged Dagger</code> or <code>Cinquedea</code> before buying [[Belmund's Bane]].",

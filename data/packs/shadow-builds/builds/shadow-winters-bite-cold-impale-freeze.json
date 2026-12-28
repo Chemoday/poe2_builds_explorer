@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Winter's Bite / Legacy Rune Cold-Impale + Freezing Trap Shatter",
-  "short": "Cold counts as Physical for Impale! Better yet: socket Legacy of Winter's Bite into a high-DPS rare dagger + Freezing Trap.",
+  "short": "Cold counts as Physical for Impale! Better yet: socket Legacy of Winter's Bite into a high-DPS rare dagger, Impale with Whirling Blades, Extract with Freezing Trap.",
   "classes": [
     "Shadow"
   ],
@@ -13,7 +13,10 @@
     "Assassin"
   ],
   "category": "elemental",
-  "secondaryCategories": ["physical", "tech"],
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -63,11 +66,11 @@
   "flow": [
     [
       "[[Winter's Bite]] (~80 ex) OR [[Legacy of Winter's Bite]]",
-      "Cold Damage counts as Physical for [[Impale]] Magnitude (+40% Freeze bonded)"
+      "Cold Damage counts as Physical for [[Impale]] Magnitude"
     ],
     [
-      "[[Freezing Trap]] + [[Specialty Sapper]]",
-      "Freeze consumed an extra time + Extracting Impale triggers Ice Fragments!"
+      "[[Whirling Blades]], then [[Freezing Trap]] + [[Specialty Sapper]]",
+      "Knives Impale, the Trap hit Extracts and triggers Ice Fragments; Freeze consumed an extra time"
     ],
     [
       "[[Mórrigan's Insight]] (~0.94 div) + [[Concussive Trap]]",
@@ -79,14 +82,16 @@
     ]
   ],
   "mechanics": [
-    "1.0.0's [[Winter's Bite]] (~80 ex, <code>Glass Shank</code>; <code>1.0.1</code> Verisium Upgrades added!) turns Cold Damage into Physical for [[Impale]] Magnitude and Impales Frozen targets 5 times per Hit — and crucially, the <b>[[Legacy of Winter's Bite]]</b> Dagger Rune extracts that core mod (+ 40% Freeze Buildup bonded!) onto a <b>high-tier rare Dagger</b> with 5× higher flat damage!",
+    "1.0.0's [[Winter's Bite]] (~80 ex, <code>Glass Shank</code>; <code>1.0.1</code> Verisium Upgrades added!) turns Cold Damage into Physical for [[Impale]] Magnitude and Impales Frozen targets 5 times per Hit — and crucially, the <b>[[Legacy of Winter's Bite]]</b> Dagger Rune extracts that core mod onto a <b>high-tier rare Dagger</b> with 5× higher flat damage!",
     "[[Freezing Trap]] (confirmed compatible with [[Freeze]], [[Ice Bite II]], [[Rearm II]], [[Multitrap]], [[Skitterbots]], and [[Mórrigan's Insight]] ~0.94 div) specifically states: <b>Extracting Impale from a target triggers Ice Fragments</b> — and [[Specialty Sapper]] lets Hazards consume Freeze an additional time.",
-    "[[The Pandemonius]] (~8 ex) adds 75% Cold Pen, Blinds Chilled enemies (feeding [[Stolen Sight]] on [[Infiltrator]]!), and inverts Elemental Resistances against Frozen targets."
+    "[[The Pandemonius]] (~8 ex) adds 75% Cold Pen, Blinds Chilled enemies (feeding [[Stolen Sight]] on [[Infiltrator]]!), and inverts Elemental Resistances against Frozen targets.",
+    "<b>Two-hit rule:</b> <i>Hits that can inflict Impale cannot Extract Impale</i>. The rune only changes Impale Magnitude and does not Impale by itself, so it needs a source such as [[Whirling Blades]]. [[Freezing Trap]] never Impales on its own, so it can Extract (2 Impales per primary hit)."
   ],
   "caveats": [
     "<b><code>1.0.1</code> nerf:</b> [[Winter's Bite]]'s guaranteed Freeze on [[Opening Blows]] now works only <b>once per enemy</b> (not repeatable on re-engages), and its base flat damage is only <code>8–10 to 15–18 Cold</code> without Verisium Upgrades.",
     "<code>Legacy of Winter's Bite</code> had no cached <code>poe2scout</code> price feed — check live Trade2 before budgeting.",
-    "Note: [[Mórrigan's Insight]] cannot support skills that natively consume Freeze; keep it on [[Freezing Trap]] / [[Whirling Blades]], not [[Concussive Trap]]."
+    "Note: [[Mórrigan's Insight]] cannot support skills that natively consume Freeze; keep it on [[Freezing Trap]] / [[Whirling Blades]], not [[Concussive Trap]].",
+    "With the unique [[Winter's Bite]], hits with the dagger Impale Frozen enemies, so those hits cannot Extract while the target is Frozen. Whether a [[Freezing Trap]] hit counts as a hit with the dagger is not tested; the rune version avoids the question. The rune's 40% Freeze Buildup is a Bonded modifier and works only for Shaman."
   ],
   "profile": {
     "dmg": 3,

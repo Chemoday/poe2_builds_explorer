@@ -12,7 +12,9 @@
     "Infiltrator"
   ],
   "category": "physical",
-  "secondaryCategories": ["trigger"],
+  "secondaryCategories": [
+    "trigger"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -66,7 +68,8 @@
     "Ambushing",
     "Conceal",
     "Ryslatha's Coil",
-    "Spectral Impale"
+    "Spectral Impale",
+    "Impale"
   ],
   "flow": [
     [
@@ -94,7 +97,8 @@
   "caveats": [
     "[[Detonate]] only accepts <b>13 support gems</b> (no [[Magnified Area II]], no [[Cooldown Recovery II]], no [[Delayed Gratification]], no [[Conceal]]).",
     "While in [[Stealth]], skill cooldowns do <b>not</b> recover (only Traps regain 1 use when entering Stealth), and you have <b>no Presence</b>. Also [[Darkness]] fights Rage if you mix Rage items.",
-    "In <code>1.0.1</code>, Rearmed Traps explode immediately instead of sequencing (only [[Izaro's Prototype]] preserves sequence behavior)."
+    "In <code>1.0.1</code>, Rearmed Traps explode immediately instead of sequencing (only [[Izaro's Prototype]] preserves sequence behavior).",
+    "[[Cluster Trap]] Impales with both the Trap and its bombs, and <i>Hits that can inflict Impale cannot Extract Impale</i>. Its own hits never cash in the stacks: add a hit that does not Impale, such as [[Fire Trap]] or [[Dart Traps]], or ignore Impale scaling."
   ],
   "profile": {
     "dmg": 4,

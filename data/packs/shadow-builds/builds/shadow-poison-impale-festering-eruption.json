@@ -12,7 +12,9 @@
     "Infiltrator"
   ],
   "category": "chaos",
-  "secondaryCategories": ["physical"],
+  "secondaryCategories": [
+    "physical"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -62,7 +64,8 @@
     "Belmund's Bane",
     "Snakebite",
     "Plaguefinger",
-    "Lethal Venom"
+    "Lethal Venom",
+    "Batwing Brume"
   ],
   "flow": [
     [
@@ -70,7 +73,7 @@
       "[[Pestilent Volley]] / [[Ravenous Swarm]] + [[Whirling Blades]] / [[Belmund's Bane]]"
     ],
     [
-      "Extract Impale on Poisoned Foe",
+      "Extract with a different hit: [[Batwing Brume]] or [[Blade Vortex]]",
       "1.0.0b eruption: 20% stored Phys in 1.5m + [[Festering Wounds]] (8s!)"
     ],
     [
@@ -85,7 +88,8 @@
   "mechanics": [
     "PoE2 <code>1.0.0</code>–<code>1.0.0b</code> cross-ailment rule: <b>Extracting [[Impale]] from a Poisoned target</b> erupts in 1.5m for unscalable secondary Physical damage equal to 20% of the Impale's stored damage and applies <b>[[Festering Wounds]]</b> — <b>2% more Poison Effect per stack</b>, up to 20 stacks (<b>+40% more Poison!</b>), buffed from 4s to <b>8s</b> in <code>1.0.0b</code>.",
     "Shadow's tree clusters directly bridge both mechanics: [[Festering Wounds]] notable (<code>d=16</code>: +1% Poison Mag per Impale), [[Necrosectomy]] (<code>d=15</code>: +15% Impale Mag per Necrotic Poison, cap +45%), [[Infused Edge]] (<code>d=16</code>), and [[Instilled Venom]] (<code>d=17</code>: Wither chance per Necrotic Poison).",
-    "Weapon sockets scale hard with [[Idol of Thruldana]] (+1 max Poison, 10% slower Poison) or [[Soul Core of Tacati]] (~72.9 ex, +25% Poison Mag); boots use [[Uromoti's Soul Core of Attenuation]] (~7.7 ex, +20% Poison/Curse Duration). [[Arakaali's Lust]] (~7.5 ex) was bug-fixed in <code>1.0.0</code> to properly cap at 40% more Hit damage."
+    "Weapon sockets scale hard with [[Idol of Thruldana]] (+1 max Poison, 10% slower Poison) or [[Soul Core of Tacati]] (~72.9 ex, +25% Poison Mag); boots use [[Uromoti's Soul Core of Attenuation]] (~7.7 ex, +20% Poison/Curse Duration). [[Arakaali's Lust]] (~7.5 ex) was bug-fixed in <code>1.0.0</code> to properly cap at 40% more Hit damage.",
+    "<b>Two-hit rule:</b> <i>Hits that can inflict Impale cannot Extract Impale</i>. [[Whirling Blades]] always Impales and [[Belmund's Bane]] makes hits with the dagger Impale, so they only load stacks. [[Batwing Brume]] (granted by [[Belmund's Bane]]) and the [[Blade Vortex]] channel are flagged <code>cannot_impale</code>, so they are the ones that Extract and cause the eruption."
   ],
   "caveats": [
     "<b>Do NOT pick [[Lethal Venom]] (Assassin)</b> if stacking multiple regular Poisons via [[Snakebite]] (~1 ex) / [[Idol of Thruldana]] / [[Escalating Poison]] — it forbids inflicting non-Necrotic Poison on targets already affected by one!",
