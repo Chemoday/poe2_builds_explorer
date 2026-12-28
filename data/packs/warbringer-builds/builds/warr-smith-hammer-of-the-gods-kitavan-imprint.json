@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-smith-hammer-of-the-gods-kitavan-imprint",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Smith of Kitava Kitavan Imprint + Meginord's Hammer of the Gods",
+  "short": "10 Glory/s (Meginord's) × 1.60 (Kitavan Imprint +60% Glory!) = 16 Glory/s -> 20-Glory Hammer every ~1.25s during Life Flask!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): 0/1 Smith of Kitava. Cached: Meginord's Girdle 1 ex (poe2scout 2026-12-29); rare mace & flask rares unpriced. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Smith of Kitava",
+    "Glory",
+    "Flask",
+    "Slam"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Hammer of the Gods",
+    "Meginord's Girdle",
+    "Kitavan Imprint",
+    "Everlasting Glory"
+  ],
+  "keyUniques": [
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Hammer of the Gods",
+    "Meginord's Girdle",
+    "Kitavan Imprint",
+    "Everlasting Glory",
+    "Forged in Flame",
+    "Coal Stoker",
+    "Fist of War II",
+    "Aftershock II",
+    "Heft"
+  ],
+  "flow": [
+    [
+      "Life Flask + [[Meginord's Girdle]] (~1 ex)",
+      "10 Glory/s during Life Flask (+50% inc charges used, +100% gained)"
+    ],
+    [
+      "[[Kitavan Imprint]] (+60% Glory gen)",
+      "Scales Glory generation to ~16/s -> 20 Glory in ~1.25s!"
+    ],
+    [
+      "[[Hammer of the Gods]] (1,529% dmg)",
+      "Always-hit slam + [[Everlasting Glory]] 15% free reuse"
+    ]
+  ],
+  "mechanics": [
+    "Cross-class <code>Glory</code> variant using [[Kitavan Imprint]] (Body Armour grants <code>60% increased Glory generation</code>) + [[Meginord's Girdle]] (~1 ex) to push [[Hammer of the Gods]] cadence down to ~1.25s during Life Flask uptime — while keeping [[Coal Stoker]] / [[Forged in Flame]] tankiness."
+  ],
+  "caveats": [
+    "<b>1.0.0 rule:</b> <code>Hammerfall</code> delay (2.5s) is <b>unscalable</b> — moving bosses dodge hits unless stunned.",
+    "Flask charge economy on add-less Pinnacle bosses is the primary bottleneck; verify exact interaction between [[Kitavan Imprint]] and [[Meginord's Girdle]] Glory generation in game."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 2,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

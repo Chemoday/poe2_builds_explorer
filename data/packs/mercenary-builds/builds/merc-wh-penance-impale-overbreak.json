@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Penance (1.0.0 Crossbow): +15 Impales & Corpse Pops",
-  "short": "Not seen in sample (0/13 Mercenary): new 1.0.0 Conscripted Instrument adds +10–15 max Impales, auto-Overloads inactive ammo, pops 1%/Impale.",
+  "short": "Penance (~7 ex, 1.0.0 Crossbow): +10–15 max Impales via Armour Piercing Rounds + Impale, extracted by High Velocity Rounds + Excision.",
   "classes": [
     "Mercenary"
   ],
@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Penance. Live poe.ninja not checked; Penance price missing from local poe2scout cache.",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Penance. Cached price: Penance 7 ex (poe2scout 2026-12-29). Support compatibility checked via poe2 wiki supports (Impale + Excision on both Crossbow skills). Live poe.ninja not checked.",
   "tags": [
     "1.0.0 New",
     "Off-Meta",
@@ -42,6 +42,8 @@
     "Penance",
     "Armour Piercing Rounds",
     "High Velocity Rounds",
+    "Impale",
+    "Excision",
     "Witchbane",
     "Zealous Inquisition",
     "Pitiless Killer",
@@ -49,21 +51,21 @@
   ],
   "flow": [
     [
-      "[[Armour Piercing Rounds]]",
-      "Rapidly shreds Armour & stacks up to +15 extra Impales"
+      "[[Armour Piercing Rounds]] + [[Impale]] (T4)",
+      "Inflicts up to +15 extra Impales & breaks Armour (cannot extract)"
     ],
     [
-      "Inactive ammo Overload ([[Penance]])",
-      "1 bolt Overloaded/sec -> weapon-swap burst"
+      "[[High Velocity Rounds]] + [[Excision]] (T3)",
+      "Extracts stored Impales (separate hit!) + Riven Armour"
     ],
     [
-      "Kill explosion ([[Penance]])",
-      "1% max Life Phys per Impale (2m) + [[Zealous Inquisition]]"
+      "Kill pop ([[Penance]]) + [[Zealous Inquisition]]",
+      "1% max Life Phys per Impale (2m) + 100% Life Phys corpse blast"
     ]
   ],
   "mechanics": [
-    "New <code>1.0.0</code> Crossbow [[Penance]] (`250–300% inc Phys`): raises max Impales by <code>+(10–15)</code>, Overloads an inactive ammo bolt every second, and explodes killed enemies for <code>1% max Life Phys per Impale</code> within 2m.",
-    "Pairs naturally with [[High Velocity Rounds]] (Piercing + Riven Armour on Fully Broken Armour) and Witchhunter's [[Witchbane]] + [[No Mercy]] (up to 40% more dmg vs missing Concentration)."
+    "New <code>1.0.0</code> Crossbow [[Penance]] (~7 ex cached, <code>250–300% inc Phys</code>): raises max Impales by <code>+(10–15)</code>, Overloads an inactive ammo bolt every second, and explodes killed enemies for <code>1% max Life Phys per Impale</code> within 2m.",
+    "<b>Two-hit Impale rule:</b> PoE2 requires separate skills because <i>Hits that can inflict Impale cannot Extract Impale</i>. Link [[Impale]] (T4 support, verified compatible via <code>poe2 wiki supports</code>) to [[Armour Piercing Rounds]] to stack Impales, and fire [[High Velocity Rounds]] (with optional [[Excision]] T3) to extract them alongside Witchhunter's [[Witchbane]] + [[No Mercy]]."
   ],
   "caveats": [
     "<code>20–30% reduced Attack Speed</code> makes base shots sluggish — requires AS/Reload investment.",
@@ -74,7 +76,7 @@
     "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

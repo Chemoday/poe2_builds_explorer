@@ -19,7 +19,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Riptide. Riptide price missing in local poe2scout cache. Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Riptide. Live poe.ninja not checked. Cached: Riptide 2 ex, Kaltenhalt 1.0 ex (poe2scout 2026-12-29); rare defences unpriced. Cached: Riptide 2 ex, Kaltenhalt 1.0 ex (poe2scout 2026-12-29); rare defences unpriced.",
   "tags": [
     "1.0.0 New",
     "Off-Meta",
@@ -69,15 +69,14 @@
     "[[Kaltenhalt]] converts 100% of Parry Phys to Cold and redirects Stun Buildup into Freeze Buildup (+5% max Cold Res!), while [[Arcane Parry]] (new <code>1.0.0</code> Spirit buff) spreads Parried via Arcane Wave."
   ],
   "caveats": [
-    "Parry play demands enemy hits — passive bosses or pure DoT ground phases stall Parried uptime unless [[Calgyra's Arc]] (infinite range) helps.",
-    "No local <code>poe2scout</code> price feed for [[Riptide]] (<code>budget: null</code>)."
+    "Parry play demands enemy hits — passive bosses or pure DoT ground phases stall Parried uptime unless [[Calgyra's Arc]] (infinite range) helps."
   ],
   "profile": {
     "dmg": 3,
     "surv": 4,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

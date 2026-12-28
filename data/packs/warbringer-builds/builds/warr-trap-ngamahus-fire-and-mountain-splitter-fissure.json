@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-trap-ngamahus-fire-and-mountain-splitter-fissure",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Ngamahu's Fire on Triggers & Mountain Splitter With Fissures",
+  "short": "Ngamahu's Fire requires self-cast Fire Spells (skips Fire Spell on Hit); Mountain Splitter explicitly excludes Fissure Slams!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava",
+    "Warbringer"
+  ],
+  "category": "trap",
+  "round": "TRAP",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified verbatim in poe2.sqlite (gems: Ngamahu's Fire, Sunder, Earthshatter, Volcanic Fissure; passive_nodes: Mountain Splitter).",
+  "tags": [
+    "Trap",
+    "Titan",
+    "Smith of Kitava",
+    "Slam",
+    "Lineage Support"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ngamahu's Fire",
+    "Fire Spell on Hit",
+    "Mountain Splitter",
+    "Volcanic Fissure"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ngamahu's Fire",
+    "Fire Spell on Hit",
+    "Mountain Splitter",
+    "Volcanic Fissure",
+    "Sunder",
+    "Earthshatter",
+    "Rolling Slam"
+  ],
+  "flow": [
+    [
+      "[[Ngamahu's Fire]] + [[Fire Spell on Hit]]",
+      "Only supports 'Fire Spells you cast yourself' -> dead trigger link"
+    ],
+    [
+      "[[Mountain Splitter]] + [[Volcanic Fissure]] / [[Sunder]]",
+      "Excludes Slams that create Fissures -> 0 extra Aftershocks!"
+    ]
+  ],
+  "mechanics": [
+    "[[Ngamahu's Fire]] explicitly reads: <code>Supports Fire Spells you cast yourself, causing them to consume an Endurance Charge if possible to provide a powerful Ancestral Boost.</code> Triggered skills like [[Fire Spell on Hit]] do not qualify.",
+    "[[Mountain Splitter]] reads: <code>Every Third Slam skill that doesn't create Fissures...</code> — [[Volcanic Fissure]], [[Sunder]] (creates a roiling fissure), and [[Earthshatter]] (sends out a fissure) all mention fissures; stick to [[Rolling Slam]] or [[Stampede]] (and test [[Sunder]]/[[Earthshatter]] edge cases in game!)."
+  ],
+  "caveats": [
+    "Check exact <code>Fissure</code> tag wording inside the live client before building a 6-link Slam around [[Mountain Splitter]]."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

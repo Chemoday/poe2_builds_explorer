@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-smith-living-weapon-fire-spell-on-hit",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Smith of Kitava Living Weapon + Fire Spell on Hit + Temper Weapon",
+  "short": "Immortal Manifest Weapon Companion + melee hits charge Fire Spell on Hit + Temper Weapon combustion bursts!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger",
+    "staff"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): 0/1 Smith of Kitava. Rare-weapon driven. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Smith of Kitava",
+    "Trigger",
+    "Companion",
+    "Fire"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Living Weapon",
+    "Manifest Weapon",
+    "Fire Spell on Hit",
+    "Temper Weapon"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Living Weapon",
+    "Manifest Weapon",
+    "Heat of the Forge",
+    "Fire Spell on Hit",
+    "Against the Anvil",
+    "Temper Weapon",
+    "Tribute to Utula",
+    "Volcanic Fissure"
+  ],
+  "flow": [
+    [
+      "[[Living Weapon]] -> [[Manifest Weapon]]",
+      "Immortal copy of main-hand melee weapon fights alongside you"
+    ],
+    [
+      "[[Against the Anvil]] -> [[Temper Weapon]]",
+      "Empowers melee hits to Combust on impact"
+    ],
+    [
+      "[[Heat of the Forge]] -> [[Fire Spell on Hit]]",
+      "Melee hits charge Energy to trigger socketed Fire spells"
+    ]
+  ],
+  "mechanics": [
+    "Turns Smith of Kitava into an attack-caster hybrid: [[Manifest Weapon]] clones your rare melee weapon as an immortal Companion while [[Fire Spell on Hit]] (granted by [[Heat of the Forge]]) triggers Fire spells as you swing [[Volcanic Fissure]] / [[Temper Weapon]]."
+  ],
+  "caveats": [
+    "<b>Do NOT link Ngamahu's Fire to Fire Spell on Hit</b> — it explicitly requires <i>Fire Spells you cast yourself</i> (see trap card).",
+    "Splitting scaling between Melee Attack and Triggered Spell damages requires careful PoB2 testing; also confirm whether [[Manifest Weapon]] hits generate Energy for [[Fire Spell on Hit]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

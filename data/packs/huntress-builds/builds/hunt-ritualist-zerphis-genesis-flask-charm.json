@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Zerphi's Genesis. Price missing from local poe2scout cache. Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Zerphi's Genesis. Live poe.ninja not checked. Cached: Zerphi's Genesis 1 ex, Sanguis Heroum 3 ex (poe2scout 2026-12-29); rare defences unpriced. Cached: Zerphi's Genesis 1 ex, Sanguis Heroum 3 ex (poe2scout 2026-12-29); rare defences unpriced.",
   "tags": [
     "Off-Meta",
     "Charms",
@@ -66,14 +66,14 @@
     "Pairs smoothly with Ritualist's [[Intricate Sigils]] and [[Mind Phylacteries]] for constant recovery & [[Cast on Charm Use]] uptime."
   ],
   "caveats": [
-    "No local <code>poe2scout</code> price feed for [[Zerphi's Genesis]] (<code>budget: null</code>); confirm Corrupted Charm rolls and exact rounding of charge reciprocity in game."
+    "Confirm Corrupted Charm rolls and exact rounding of charge reciprocity in game."
   ],
   "profile": {
     "dmg": 2,
     "surv": 4,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

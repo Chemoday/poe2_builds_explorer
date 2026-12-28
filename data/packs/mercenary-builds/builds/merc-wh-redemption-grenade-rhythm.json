@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Redemption. Live poe.ninja not checked; Redemption price missing from local poe2scout cache.",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Redemption. Live poe. Cached: Redemption 15 ex (poe2scout 2026-12-29); rare defences unpriced. Cached: Redemption 15 ex (poe2scout 2026-12-29); rare defences unpriced.",
   "tags": [
     "1.0.0 Buff",
     "Off-Meta",
@@ -67,14 +67,14 @@
   ],
   "caveats": [
     "Hard drawbacks: <code>Hits with this Weapon have no Critical Damage Bonus</code> AND <code>20–40% reduced Cooldown Recovery Rate</code> — see dedicated trap card.",
-    "No local <code>poe2scout</code> price feed for [[Redemption]] (<code>budget: null</code>); confirm exact Explosive Fervour stats in game."
+    "Confirm exact Explosive Fervour stats in game."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
     "clear": 4,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

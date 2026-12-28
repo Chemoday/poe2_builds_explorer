@@ -19,7 +19,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): n=1 Ice Fragments (WEEBAYAYA L92, 39.0k EHP, non-chase). Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): n=1 Ice Fragments (WEEBAYAYA L92, 39.0k EHP, non-chase). Live poe.ninja not checked. Cached: Decree of Acuity 4 ex, Leopold's Applause 50 ex (poe2scout 2026-12-29); rare crossbow/defences unpriced. Cached: Decree of Acuity 4 ex, Leopold's Applause 50 ex (poe2scout 2026-12-29); rare crossbow/defences unpriced.",
   "tags": [
     "Pro Proof",
     "sc_trade",
@@ -84,7 +84,7 @@
     "surv": 4,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 3
   },
   "provenance": {

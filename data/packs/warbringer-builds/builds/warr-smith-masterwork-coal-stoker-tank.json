@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-smith-masterwork-coal-stoker-tank",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Smith of Kitava Normal-Chest Fortress (Masterwork + Coal Stoker)",
+  "short": "Normal Body Armour + +200 Armour/Notable + Coal Stoker/Forged in Flame (share Fire/Max Fire Res!) + Armour vs Chaos & Ele!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): 0/1 Smith of Kitava. Zero mandatory uniques (Normal Body Armour core!). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Smith of Kitava",
+    "Tank",
+    "Max Res",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Smith's Masterwork",
+    "Coal Stoker",
+    "Forged in Flame",
+    "Molten Blast"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Smith's Masterwork",
+    "Coal Stoker",
+    "Forged in Flame",
+    "Dedication to Kitava",
+    "Flowing Metal",
+    "Molten Symbol",
+    "Internal Layer",
+    "Tantalum Alloy",
+    "Tribute to Utula",
+    "Kitavan Engraving",
+    "Molten Blast",
+    "Volcanic Fissure"
+  ],
+  "flow": [
+    [
+      "[[Smith's Masterwork]] + Normal Chest",
+      "+200 Armour per connected Notable + custom Body Armour mods"
+    ],
+    [
+      "[[Tantalum Alloy]] + [[Coal Stoker]] + [[Forged in Flame]]",
+      "+75% Fire Res & Max Fire Res shared to Cold/Lightning"
+    ],
+    [
+      "[[Dedication to Kitava]] + [[Flowing Metal]] + [[Molten Symbol]]",
+      "Armour applies to Chaos (+100%) & Ele (+50%), 25% Phys->Fire"
+    ]
+  ],
+  "mechanics": [
+    "Ultra-forgiving defensive shell built on a <b>Normal Body Armour</b> with zero unique cost: [[Smith's Masterwork]] turns every connected Notable into +200 Armour and unlocks craftable Ascendancy chest implicits ([[Internal Layer]] removes enemy Crit Bonus, [[Leather Bindings]] adds 3% Life regen, [[Kitavan Engraving]] adds 15% Life, [[Tribute to Utula]] adds 30% Spirit).",
+    "Pair with Fire-aligned attacks like [[Molten Blast]] or [[Volcanic Fissure]] once resistances hit 85–90% across all three elements via [[Forged in Flame]]."
+  ],
+  "caveats": [
+    "Giving up a unique/rare Body Armour costs raw Life/ES/Spirit rolls — spending Ascendancy points on defensive mods leaves fewer points for offense.",
+    "Offense needs a strong rare weapon to avoid slow boss kills (<code>dmg: 3</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

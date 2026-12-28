@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-titan-facebreaker-geofris-str-stack",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Titan Facebreaker + Geofri's Sanctuary STR-Stack Unarmed",
+  "short": "1% more Unarmed dmg & +1 Armour per STR + ES = 200–300% STR + Zealot's Oath + Hulking Form (+50% Small Passives)!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): 0/1 Facebreaker. Cached: Facebreaker 9 ex, Geofri's Sanctuary 1 ex (poe2scout 2026-12-29); rare STR/res gear unpriced. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Titan",
+    "STR-Stack",
+    "Unarmed",
+    "ES"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Facebreaker",
+    "Geofri's Sanctuary",
+    "Hulking Form",
+    "Rolling Slam"
+  ],
+  "keyUniques": [
+    "Facebreaker",
+    "Geofri's Sanctuary"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Facebreaker",
+    "Geofri's Sanctuary",
+    "Hulking Form",
+    "Crushing Impacts",
+    "Mysterious Lineage",
+    "Stone Skin",
+    "Rolling Slam",
+    "Stampede",
+    "Zealot's Oath"
+  ],
+  "flow": [
+    [
+      "Stack Strength + [[Hulking Form]]",
+      "+50% Small Passive effect scales STR/Armour/Life clusters"
+    ],
+    [
+      "[[Facebreaker]] (empty hands)",
+      "1% more Unarmed dmg / 5 STR + +1 Armour / STR (acts as 1H Mace)"
+    ],
+    [
+      "[[Geofri's Sanctuary]]",
+      "Max ES = 200–300% STR + [[Zealot's Oath]] + regen per 10 INT"
+    ]
+  ],
+  "mechanics": [
+    "[[Facebreaker]] (~9 ex cached) lets empty hands perform One-Handed Mace Slams ([[Rolling Slam]], [[Stampede]]) with <code>1% more Unarmed Damage per 5 STR</code>, while [[Geofri's Sanctuary]] (~1 ex) converts that same Strength pool into massive ES (<code>200–300% STR</code>).",
+    "Titan's [[Hulking Form]] boosts every small Strength/Armour/Area travel node by 50%, pairing with [[Crushing Impacts]] (<code>25% more</code> vs Heavy Stunned) and [[Mysterious Lineage]] (<code>15% more max Life</code>)."
+  ],
+  "caveats": [
+    "[[Facebreaker]] base flat Phys (<code>8–12</code>) scales with <code>+3 to +4 per Boss's Face Broken</code> — confirm progression mechanic and exact boss scaling in game.",
+    "Remember PoE2: Chaos deals <b>2× damage to ES</b> and Bleed/Poison bypass ES — cap Chaos Res on STR rares!"
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

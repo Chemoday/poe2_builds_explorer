@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Double Vision. Price missing from local poe2scout cache. Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Double Vision. Live poe.ninja not checked. Cached: Double Vision 1 ex (poe2scout 2026-12-29); rare gear unpriced. Cached: Double Vision 1 ex (poe2scout 2026-12-29); rare gear unpriced.",
   "tags": [
     "Off-Meta",
     "Crossbow",
@@ -66,15 +66,14 @@
     "[[Shard Scavenger]] (Spirit buff) Reloads your Crossbow and restores 1 Grenade cooldown use whenever you consume Freeze, Shock, Ignite, or Fully Broken Armour — chaining straight into [[Fragmentation Rounds]]."
   ],
   "caveats": [
-    "Base flat Phys on [[Double Vision]] (`14–21 to 25–37`) is low — check whether flat-added jewellery/gloves or a high-DPS rare Crossbow wins in PoB2.",
-    "No local <code>poe2scout</code> price feed for [[Double Vision]] (<code>budget: null</code>)."
+    "Base flat Phys on [[Double Vision]] (`14–21 to 25–37`) is low — check whether flat-added jewellery/gloves or a high-DPS rare Crossbow wins in PoB2."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

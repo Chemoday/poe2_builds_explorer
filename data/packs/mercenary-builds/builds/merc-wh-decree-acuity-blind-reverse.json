@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 석궁의봄 (L97, 25.1k EHP) runs Myris Uxor + Leopold's Applause; Decree of Acuity used by 2/13. Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 석궁의봄 (L97, 25.1k EHP) runs Myris Uxor + Leopold's Applause; Decree of Acuity used by 2/13. Live poe.ninja not checked. Cached: Decree of Acuity 4 ex, Myris Uxor 4 ex, Leopold's Applause 50 ex (poe2scout 2026-12-29); rare crossbow/defences unpriced. Cached: Decree of Acuity 4 ex, Myris Uxor 4 ex, Leopold's Applause 50 ex (poe2scout 2026-12-29); rare crossbow/defences unpriced.",
   "tags": [
     "Off-Meta",
     "Tech",
@@ -76,7 +76,7 @@
     "surv": 3,
     "clear": 3,
     "boss": 4,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

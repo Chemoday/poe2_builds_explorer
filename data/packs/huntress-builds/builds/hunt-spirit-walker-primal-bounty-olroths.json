@@ -19,7 +19,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Primal Bounty. Note Olroth's Conviction costs +500 Runic Ward (1.0.0) — requires Ward item (e.g. Svalinn). Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Primal Bounty. Note Olroth's Conviction costs +500 Runic Ward (1.0.0) — requires Ward item (e.g. Svalinn). Live poe.ninja not checked. Cached: Svalinn ~1.02 div, Olroth's Conviction 16.2 ex (poe2scout 2026-12-29); rare Ward/defences unpriced. Cached: Svalinn ~1.02 div, Olroth's Conviction 16.2 ex (poe2scout 2026-12-29); rare Ward/defences unpriced.",
   "tags": [
     "1.0.0 Fix",
     "Off-Meta",
@@ -68,14 +68,14 @@
   ],
   "caveats": [
     "<code>1.0.0</code> changed [[Olroth's Conviction]] to cost <b>+500 Runic Ward</b> — you need reliable Runic Ward generation ([[Svalinn]] ~1.02 div + Ward scaling) to trigger it.",
-    "Missing local price feed for [[Olroth's Conviction]] (<code>budget: null</code>); confirm exact Ward cost vs [[Primal Bounty]] in game."
+    "Confirm exact Ward cost vs [[Primal Bounty]] in game."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

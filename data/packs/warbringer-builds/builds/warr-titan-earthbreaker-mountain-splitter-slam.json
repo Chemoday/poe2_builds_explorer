@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-titan-earthbreaker-mountain-splitter-slam",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Titan Non-Fissure Aftershock Engine (Rolling Slam / Stampede)",
+  "short": "Mountain Splitter (+3 Aftershocks every 3rd non-Fissure Slam) + Earthbreaker (35% Surpassing) + Ancestral Empowerment!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): 0/1 pure Slam Titan. Rare-weapon driven (no mandatory uniques). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Titan",
+    "Slam",
+    "Aftershock",
+    "Physical"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Rolling Slam",
+    "Stampede",
+    "Mountain Splitter",
+    "Earthbreaker"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Rolling Slam",
+    "Stampede",
+    "Mountain Splitter",
+    "Earthbreaker",
+    "Ancestral Empowerment",
+    "Crushing Impacts",
+    "Fist of War II",
+    "Aftershock II",
+    "Heft"
+  ],
+  "flow": [
+    [
+      "Use [[Rolling Slam]] / [[Stampede]]",
+      "Strictly non-Fissure Slams so [[Mountain Splitter]] fires"
+    ],
+    [
+      "Every 2nd Slam",
+      "[[Ancestral Empowerment]] grants Ancestral Boost"
+    ],
+    [
+      "Every 3rd Slam + 35% Surpassing",
+      "[[Mountain Splitter]] (+3 Aftershocks) + [[Earthbreaker]] overlap"
+    ]
+  ],
+  "mechanics": [
+    "Classic Titan Slam stack with zero mandatory uniques: every 2nd Slam is Ancestrally Boosted ([[Ancestral Empowerment]]), every 3rd non-Fissure Slam fires <code>3 additional Aftershocks</code> ahead and to each side ([[Mountain Splitter]]), and [[Earthbreaker]] adds a <code>35% Surpassing chance</code> for an extra Aftershock.",
+    "[[Stampede]] (charge + leaping Slam) covers mapping while [[Rolling Slam]] + [[Fist of War II]] + [[Aftershock II]] + [[Heft]] handle boss stuns ([[Crushing Impacts]])."
+  ],
+  "caveats": [
+    "<b>Do NOT substitute Fissure skills</b> (<code>Volcanic Fissure</code>, <code>Sunder</code>, <code>Earthshatter</code>) — [[Mountain Splitter]] explicitly excludes Slams that create Fissures (see trap card).",
+    "Heavy animation lockouts require solid Armour/Block/Life/Chaos Res to survive hits mid-Slam."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

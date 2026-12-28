@@ -19,7 +19,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Amazon. The Ordained price missing from cache. Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Amazon. Live poe.ninja not checked. Cached: The Ordained 6 ex, Chainsting 1 ex (poe2scout 2026-12-29); rare defences unpriced. Cached: The Ordained 6 ex, Chainsting 1 ex (poe2scout 2026-12-29); rare defences unpriced.",
   "tags": [
     "Off-Meta",
     "Amazon",
@@ -70,14 +70,14 @@
   ],
   "caveats": [
     "Explosions happen <b>at the end of flight</b>, so positioning / projectile distance dictates single-target boss overlap.",
-    "No local <code>poe2scout</code> price feed for [[The Ordained]] (<code>budget: null</code>); verify Charge sustain on pure bosses."
+    "Verify Charge sustain on pure bosses."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
     "clear": 4,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

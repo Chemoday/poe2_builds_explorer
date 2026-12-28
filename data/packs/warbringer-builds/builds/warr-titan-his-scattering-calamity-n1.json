@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-titan-his-scattering-calamity-n1",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Titan His Scattering Calamity Hybrid (n=1 Warrior Proof)",
+  "short": "Only Warrior in builds.sqlite (PadsTheMage L92, 12.9k EHP, 3.2k Mana): His Scattering Calamity + The Unborn Lich + Crushing Impacts.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): PadsTheMage (L92 Titan, 12.9k EHP, 1,695 Life / 3,173 Mana / 202 Spirit, non-chase). Cached: The Unborn Lich 1 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Titan",
+    "Hybrid"
+  ],
+  "referenceLinks": [
+    {
+      "label": "PadsTheMage (Titan L92, 12.9k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Pads-1893/PadsTheMage",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "His Scattering Calamity",
+    "The Unborn Lich",
+    "Crushing Impacts",
+    "Stone Skin"
+  ],
+  "keyUniques": [
+    "The Unborn Lich"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "His Scattering Calamity",
+    "The Unborn Lich",
+    "Crushing Impacts",
+    "Stone Skin",
+    "Hulking Form",
+    "Sanguis Heroum"
+  ],
+  "flow": [
+    [
+      "[[His Scattering Calamity]]",
+      "Crackling Wellsprite launches at target for Lightning AoE"
+    ],
+    [
+      "[[The Unborn Lich]] + [[Crushing Impacts]]",
+      "Curse -Chaos Res + Bleed chance + Crushing Blows"
+    ],
+    [
+      "[[Hulking Form]]",
+      "Scales cross-archetype small passives + Mana/Spirit"
+    ]
+  ],
+  "mechanics": [
+    "Proves Titan isn't locked to pure Mace Slams: <code>PadsTheMage</code> (L92, non-chase) runs [[His Scattering Calamity]] (Wellsprite Lightning spell) with <code>3,173 Mana</code>, <code>202 Spirit</code>, and cheap uniques ([[The Unborn Lich]] ~1 ex, [[Sanguis Heroum]] ~3 ex)."
+  ],
+  "caveats": [
+    "<code>12,915 EHP</code> with <code>0 ES</code> sits right at the low end of <code>surv: 3</code> — needs stronger Life/Phys mitigation and Chaos Res before Pinnacle bosses.",
+    "<code>n=1</code> sample without PoB2 DPS check."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

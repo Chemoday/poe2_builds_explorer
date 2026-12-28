@@ -19,7 +19,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Daevata's Wind. Calgyra's Arc ~1 ex cached; Daevata's Wind/Dunkelhalt missing. Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Daevata's Wind. Calgyra's Arc ~1 ex cached; Live poe.ninja not checked. Cached: Daevata's Wind 1 ex, Calgyra's Arc 1 ex (poe2scout 2026-12-29); rare defences unpriced. Cached: Daevata's Wind 1 ex, Calgyra's Arc 1 ex (poe2scout 2026-12-29); rare defences unpriced.",
   "tags": [
     "Off-Meta",
     "Spear",
@@ -64,15 +64,14 @@
     "Off-hand flex: [[Calgyra's Arc]] (~1 ex, Infinite Parry Range + 50% duration), [[Dunkelhalt]] (take only 50% blocked hit dmg + 50% Parried magnitude), or [[Silverthorne]] (10 Critical Weakness on Parry)."
   ],
   "caveats": [
-    "Very low flat Phys on [[Daevata's Wind]] (<code>10–15 to 21–26</code>) — likely outscaled by a mid-tier rare spear unless heavily supported by flat jewellery/[[Penetrate]].",
-    "Missing local price feed for [[Daevata's Wind]] (<code>budget: null</code>)."
+    "Very low flat Phys on [[Daevata's Wind]] (<code>10–15 to 21–26</code>) — likely outscaled by a mid-tier rare spear unless heavily supported by flat jewellery/[[Penetrate]]."
   ],
   "profile": {
     "dmg": 2,
     "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": null,
+    "budget": 4,
     "novelty": 4
   },
   "provenance": {

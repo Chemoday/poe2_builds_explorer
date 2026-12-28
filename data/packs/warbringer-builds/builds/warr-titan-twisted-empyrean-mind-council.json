@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "warr-titan-twisted-empyrean-mind-council",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Titan Twisted Empyrean + Mind of the Council Mana-Slam",
+  "short": "Dual Mana->Flat attack scaling (Cold + Lightning from max Mana) + 100% Mace Fire->Cold conversion + 10–20% MoM!",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Warrior sc_trade, 2026-12-29): 0/1 Twisted Empyrean. Note source divergence: Twisted Empyrean 2.93d (poe2scout) vs 8.0d (poe.ninja n=463, 2026-12-29); Mind of the Council 1 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Titan",
+    "Mana-Stack",
+    "Cold",
+    "Lightning"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Twisted Empyrean",
+    "Mind of the Council",
+    "Rolling Slam",
+    "Hulking Form"
+  ],
+  "keyUniques": [
+    "Twisted Empyrean",
+    "Mind of the Council"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Twisted Empyrean",
+    "Mind of the Council",
+    "Hulking Form",
+    "Crushing Impacts",
+    "Stone Skin",
+    "Rolling Slam",
+    "Hammer of the Gods"
+  ],
+  "flow": [
+    [
+      "Stack max Mana (+300–400 base)",
+      "[[Twisted Empyrean]] adds 6–8% to 10–12% max Mana as Cold"
+    ],
+    [
+      "[[Mind of the Council]]",
+      "Adds 6–9% max Mana as max Lightning + costs 6% max Mana/attack"
+    ],
+    [
+      "[[Rolling Slam]] / [[Hammer of the Gods]]",
+      "100% Fire->Cold Mace conversion + [[Crushing Impacts]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Twisted Empyrean]] converts 100% of Fire damage on Mace skills to Cold and grants massive Mana-scaled Cold damage + 10–20% damage taken from Mana before Life.",
+    "[[Mind of the Council]] (~1 ex) stacks a second Mana->flat multiplier (<code>6–9% max Mana as max Lightning</code>), creating a true Elemental-Mana Titan supported by [[Hulking Form]]."
+  ],
+  "caveats": [
+    "<b>Mana drain:</b> [[Mind of the Council]] adds <code>6% of max Mana</code> to EVERY attack cost — sustain must be solved before bossing.",
+    "<b>Price divergence:</b> [[Twisted Empyrean]] is <code>2.93 div</code> in <code>poe2scout</code> vs <code>8.0 div</code> in cached <code>poe.ninja</code> (<code>n=463</code>) — check Trade2 before committing (<code>budget: 3</code>)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "warrior-titan-smith-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
