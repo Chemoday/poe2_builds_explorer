@@ -13,11 +13,13 @@
     "Chronomancer"
   ],
   "category": "chaos",
-  "secondaryCategories": ["physical"],
+  "secondaryCategories": [
+    "physical"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Test Liminal Coil (#1 curse_count_scaler in poe2 discover structural) and the 1.0.0 Coiling Bolts crit buff (7%→9%) in combat with a real curse count on a boss.",
+  "statusNote": "Evidence: B on Sorceress; the engine itself is proven on Druid. Ladder: Liminal Coil 1/2,281 Chronomancer (plays Fireball) and 0/2,165 Disciple of Varashta (poe.ninja, softcore trade, 2026-12-28). The wand grants Coiling Bolts, so the filter cannot show who uses it as the main skill. PoB2 (rough, Pinnacle boss, adapted Merk_xd): about 32k DPS with 5 curses, about 27k EHP, Chaos Inoculation, Elemental Resistances 69–72% (not capped). Going from 2 to 5 curses raised damage by about 80%. Two live Druids with expensive gear reach about 500–730k in the same PoB2 check, so Druid looks like the better class for this engine. Not verified: 5–6 curses kept up on a boss in game.",
   "tags": [
     "★ Detailed guide",
     "Discover Structural #1",
@@ -31,7 +33,9 @@
     "Effigy of Cruelty",
     "Despair"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Liminal Coil"
+  ],
   "entities": [
     "Liminal Coil",
     "Coiling Bolts",
@@ -104,13 +108,15 @@
   ],
   "caveats": [
     "The curses themselves have zero effect with [[Liminal Coil]] (they do not lower resistances or slow; they are purely a damage counter!).",
-    "Do NOT take [[Doedre's Tenure]] (in 1.0.0 it adds a harsh +0.1s Total Cast Time) or [[Extraction]] with [[Chaos Inoculation]] (verify whether the sacrifice works from 1 HP)."
+    "Do NOT take [[Doedre's Tenure]] (in 1.0.0 it adds a harsh +0.1s Total Cast Time) or [[Extraction]] with [[Chaos Inoculation]] (verify whether the sacrifice works from 1 HP).",
+    "On Sorceress this is still a theory build: PoB2 shows about 32k DPS with 5 curses. The live [[Coiling Bolts]] players found are an Oracle and a Shaman in expensive gear.",
+    "The attached code has 69–72% Elemental Resistances: cap them before maps."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
     "novelty": 4
   },
@@ -118,9 +124,9 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
-    "pobCodePath": null
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-1-curse-stacker-liminal-coil-coiling-bolts.txt"
   },
   "deepGuide": {
     "skills": [
@@ -228,6 +234,17 @@
     ],
     "treeStages": [
       {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 144 nodes at L96",
+        "goal": "Theory build on the tree of Merk_xd (Chronomancer), who plays Fireball with Liminal Coil. Some Fire nodes are still in the tree: replace them with Chaos / Physical / Crit",
+        "nodes": [
+          {
+            "name": "Whispers of Doom",
+            "distance": "PoB2",
+            "note": "Allocated in the attached tree"
+          }
+        ]
+      },
+      {
         "stage": "INT start (node 54447)",
         "goal": "",
         "nodes": [
@@ -324,5 +341,27 @@
       "Do NOT put [[Snakepit]] in the **left** slot if you need Chain (left = Fork, right = Chain +1).",
       "Do NOT take [[Extraction]] on [[Chaos Inoculation]] without an in-game test (at 1 HP it may not work or may kill you)."
     ]
-  }
+  },
+  "referenceLinks": [
+    {
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja)",
+      "url": "https://poe.ninja/poe2/pob/3471d",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: Merk_xd (Chronomancer L96, plays Fireball)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/iloveass8-6315/Merk_xd",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: 焚天烈渊寂灭恐惧魔虎 (Oracle L97, Coiling Bolts, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/EthanzZ-5242/%E7%84%9A%E5%A4%A9%E7%83%88%E6%B8%8A%E5%AF%82%E7%81%AD%E6%81%90%E6%83%A7%E9%AD%94%E8%99%8E",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: 西哥的狗七號 (Shaman L96, Coiling Bolts)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hxebnrrey-9775/%E8%A5%BF%E5%93%A5%E7%9A%84%E7%8B%97%E4%B8%83%E8%99%9F",
+      "kind": "ninja"
+    }
+  ]
 }

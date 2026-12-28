@@ -13,11 +13,14 @@
     "Pathfinder"
   ],
   "category": "bow",
-  "secondaryCategories": ["elemental", "physical"],
+  "secondaryCategories": [
+    "elemental",
+    "physical"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Shattered Moon and Windripper are not yet in Data/Uniques/ of the pinned PoB2 (only FlavourText.lua + poe2.sqlite). Liquid Emotions prices are live economy values from poe2 wiki anoint.",
+  "statusNote": "Evidence: A for the item combo, C for the button plan. Ladder: Shattered Moon + Nighthowl 1/12,720 Deadeye (poe.ninja, softcore trade, 2026-12-28); Pathfinder 0. That one player (L87) links Ice Shot, but PoB2 picks Arohongui's Bloodmoon as the main damage skill; Escape Shot, Rain of Arrows and Haemocrystals from this card are not in that build. PoB2 (rough, Pinnacle boss): about 28k DPS with Arohongui's Bloodmoon, about 6k EHP, 76% Elemental Resistances, 0% Chaos Resistance. Bleed and crystal damage are not in this number. Shattered Moon is now in the pinned PoB2 data; Windripper is still missing. Liquid Emotions prices are from poe2 wiki anoint.",
   "tags": [
     "★ Detailed guide",
     "1.0.0 New",
@@ -31,7 +34,10 @@
     "Ice Shot",
     "Escape Shot"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Shattered Moon",
+    "Nighthowl"
+  ],
   "entities": [
     "Arcane Archery",
     "Shattered Moon",
@@ -137,11 +143,12 @@
   "caveats": [
     "[[Arcane Archery]] takes the Quiver slot and cuts Wand bonuses by `50% less`: check in game whether the penalty breaks the binary/trigger lines of [[Shattered Moon]].",
     "[[Haemocrystals]]: the gem description does not mention consuming Bleed, but the internal stat_id is `consume_bleed_to_create_X_haemocrystals`. A 1-minute in-game check! If it does eat Bleed, keep it on a separate finisher.",
-    "Do NOT take [[Crimson Assault]] (cuts Bleed `8s → 1s`, reducing Blood Moon damage 8 times!), [[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] (`faster`), [[Elemental Focus]] (disables Freeze), [[Plaguefinger]] or [[See Red]] (incompatible with [[Ice Shot]])."
+    "Do NOT take [[Crimson Assault]] (cuts Bleed `8s → 1s`, reducing Blood Moon damage 8 times!), [[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] (`faster`), [[Elemental Focus]] (disables Freeze), [[Plaguefinger]] or [[See Red]] (incompatible with [[Ice Shot]]).",
+    "The only live reference has about 6k EHP and 0% Chaos Resistance. Before red maps the build needs much more Life / Evasion / ES; treat the PoB2 link as proof that the combo can be equipped, not as a finished character."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 3,
+    "dmg": 3,
+    "surv": 2,
     "clear": 3,
     "boss": 3,
     "budget": 4,
@@ -151,9 +158,9 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
-    "pobCodePath": null
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-1-cold-bleed-shattered-moon-nighthowl.txt"
   },
   "deepGuide": {
     "skills": [
@@ -305,6 +312,17 @@
     ],
     "treeStages": [
       {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 134 nodes at L87",
+        "goal": "Real tree of Katdisseverclear, the only Deadeye found with this combo. Cast on Elemental Ailment was removed because the import was 98 Spirit over the limit. This tree takes Barbed Head, which this card advises against: replace it",
+        "nodes": [
+          {
+            "name": "Arcane Archery",
+            "distance": "PoB2",
+            "note": "Allocated in the attached tree"
+          }
+        ]
+      },
+      {
         "stage": "Early path (d = 11–15 from the Ranger start)",
         "goal": "",
         "nodes": [
@@ -435,5 +453,17 @@
       "[[Snipe]] as the main skill: has `never_freeze` on the arrow and consumes Freeze on Perfect Timing (keep it as a finisher at most!).",
       "[[Freezing Salvo]]: removed on request (hits unreliably)."
     ]
-  }
+  },
+  "referenceLinks": [
+    {
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja)",
+      "url": "https://poe.ninja/poe2/pob/34719",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: Katdisseverclear (Deadeye L87)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Agen_Zeno-0514/Katdisseverclear",
+      "kind": "ninja"
+    }
+  ]
 }

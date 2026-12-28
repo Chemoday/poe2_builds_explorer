@@ -9,15 +9,15 @@
     "Sorceress"
   ],
   "ascendancies": [
-    "Disciple of Varashta",
+    "Stormweaver",
     "Chronomancer",
-    "Stormweaver"
+    "Disciple of Varashta"
   ],
   "category": "elemental",
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "The new 1.0.0 gems (Splintering Ice, Verglas) and the Eventide Petals unique are verified in poe2.sqlite; pick the exact (-3..3)% reduced Crystal Life roll to suit your style!",
+  "statusNote": "Evidence: C (the closest live character wears Headhunter and has no Frost Wall or Verglas). Ladder: Eventide Petals + Splintering Ice 2/5,556 Stormweaver, 0/2,281 Chronomancer; Eventide Petals 0/2,165 Disciple of Varashta (poe.ninja, softcore trade, 2026-12-28). PoB2 (rough, Pinnacle boss, rare belt instead of Headhunter): about 46k DPS with Comet, about 15k EHP, 75% Elemental and 43% Chaos Resistance. Not modeled: Ice Crystal explosions, Splintering Ice shards and the Verglas buff, so the real value of the combo is unknown.",
   "tags": [
     "New 1.0.0",
     "Ice Crystals",
@@ -29,7 +29,9 @@
     "Splintering Ice",
     "Verglas"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Eventide Petals"
+  ],
   "entities": [
     "Disciple of Varashta",
     "Chronomancer",
@@ -81,13 +83,14 @@
   ],
   "caveats": [
     "Careful with the [[Eventide Petals]] roll: at 75%+ Cold Res a positive roll (+3%) can make crystals so fragile that [[Verglas]] gives less Extra Cold; a negative one (-3%) needs a strong detonator!",
-    "<code>Frost Wall</code> has <b>1 use / 3s CD</b> in 1.0.0: without [[Uhtred's Constellation]] crystal uptime drops."
+    "<code>Frost Wall</code> has <b>1 use / 3s CD</b> in 1.0.0: without [[Uhtred's Constellation]] crystal uptime drops.",
+    "PoB2 does not model Ice Crystal explosions, so the 46k DPS is only [[Comet]]. To check in game: put [[Verglas]] on the detonator, break one [[Frost Wall]] and look for the Extra Cold buff. No buff means the wall was not destroyed by that skill, and the combo gives only shards."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
     "novelty": 4
   },
@@ -95,9 +98,9 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
-    "pobCodePath": null
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-20-frost-wall-splintering-ice-verglas-eventide-peta.txt"
   },
   "deepGuide": {
     "skills": [
@@ -173,6 +176,17 @@
     ],
     "treeStages": [
       {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 143 nodes at L94",
+        "goal": "Tree of DukeFishMan (Stormweaver) with Headhunter replaced by a rare belt, and Frost Wall + Splintering Ice and Verglas added",
+        "nodes": [
+          {
+            "name": "Shaper of Storms",
+            "distance": "PoB2",
+            "note": "Allocated in the attached tree"
+          }
+        ]
+      },
+      {
         "stage": "Cold/Crit core",
         "goal": "Reach high Crit + Cold Damage + CDR",
         "nodes": [
@@ -232,5 +246,17 @@
       "Do not put Verglas on trigger skills (Cast on...): the description requires skills you use yourself.",
       "Do not ignore Uhtred's Constellation: since 1.0.0, Frost Wall without it gives just 1 cast every 3 seconds."
     ]
-  }
+  },
+  "referenceLinks": [
+    {
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja)",
+      "url": "https://poe.ninja/poe2/pob/3471f",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: DukeFishMan_______ (Stormweaver L94, Headhunter)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Sa1tou-4703/DukeFishMan_______",
+      "kind": "ninja"
+    }
+  ]
 }

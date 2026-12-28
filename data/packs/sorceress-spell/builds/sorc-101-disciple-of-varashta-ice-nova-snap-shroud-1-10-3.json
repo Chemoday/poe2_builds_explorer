@@ -12,11 +12,13 @@
     "Disciple of Varashta"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
-  "statusNote": "Verified in RESULT.md + PLAN_START.md (real Trade2 listings, 26.12.2026) and builds.sqlite (n=10, medEHP=25,413, medES=8,368, medSpirit=202). Requires Spirit ≥ 160!",
+  "statusNote": "Evidence: A. Ladder: Ice Nova + Snap 295/2,165 Disciple of Varashta (13.6%) (poe.ninja, softcore trade, 2026-12-28). builds.sqlite (n=10): median 25,413 EHP, 8,368 ES, 202 Spirit, including characters with chase items. Attached PoB2 starter (L91, rough, Pinnacle boss): about 22k DPS with Ice Nova alone, about 15k EHP, 5.4k ES, 189 Spirit, 75% Elemental Resistances. This is below the 22–23k EHP and 33k Ice Nova quoted from RESULT.md, so use the lower numbers for the starter. Prices: real Trade2 listings from 2026-12-26. Requires Spirit ≥ 160!",
   "tags": [
     "Meta #1",
     "CI 8/10",
@@ -28,7 +30,9 @@
     "Snap",
     "Blueflame Bracers"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Blueflame Bracers"
+  ],
   "entities": [
     "Disciple of Varashta",
     "Ice Nova",
@@ -100,11 +104,12 @@
   "caveats": [
     "<b>At least 160 Spirit is mandatory</b> (100 base, the rest from body armour and amulet). Skip maps with increased Ailment Threshold (breaks Freeze and the triggers).",
     "A <code>+5 Cold</code> staff provides the lion's share of damage (upgrading to a live player's staff raised [[Ice Nova]] from 21–30k to 49k), but it is <b>not suitable</b> for [[Arc]]/[[Spark]], which need <code>+All Spell</code>.",
-    "[[Chaos Inoculation]] fully covers Chaos and Bleeding → get Fire/Cold/Lightning resistances. Map time has not been measured with an in-game stopwatch (estimate 2–4 min)."
+    "[[Chaos Inoculation]] fully covers Chaos and Bleeding → get Fire/Cold/Lightning resistances. Map time has not been measured with an in-game stopwatch (estimate 2–4 min).",
+    "The attached ~5 div starter has only about <b>15k EHP</b> in PoB2. The 25k median comes from better geared players."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 4,
+    "surv": 3,
     "clear": 5,
     "boss": 4,
     "budget": 4,
@@ -114,9 +119,9 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
-    "pobCodePath": "brainstorming/2026-12-26_sorceress/data/pob/real_5div.txt"
+    "updatedAt": "2026-12-28",
+    "updatedBy": "claude",
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-101-disciple-of-varashta-ice-nova-snap-shroud-1-10-3.txt"
   },
   "deepGuide": {
     "skills": [
@@ -247,6 +252,17 @@
     ],
     "treeStages": [
       {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 140 nodes at L91",
+        "goal": "Starter set for about 5 div (real Trade2 rares from 2026-12-26). Two attribute nodes were switched to Strength to meet requirements",
+        "nodes": [
+          {
+            "name": "Chaos Inoculation",
+            "distance": "PoB2",
+            "note": "Allocated in the attached tree"
+          }
+        ]
+      },
+      {
         "stage": "Levelling 1–90",
         "goal": "Fast start on Dusk Vigil (1 ex) + Spark → switch to Ice Nova + Snap",
         "nodes": [
@@ -375,6 +391,16 @@
     ]
   },
   "referenceLinks": [
+    {
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja)",
+      "url": "https://poe.ninja/poe2/pob/3471c",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: AndrEIShogun (Disciple of Varashta L94, no chase)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Mottaka-9230/AndrEIShogun",
+      "kind": "ninja"
+    },
     {
       "label": "poe.ninja: TsoathanPearl (Disciple of Varashta L92)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ApathyXVII-2550/TsoathanPearl",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Dart Traps Cold/Crit Chain Infiltrator",
-  "short": "Pro Proof (sc_trade L96, 32.7k EHP): Dart Traps main trigger engine + Gambleshot + Herald of Ice + Stolen Sight.",
+  "short": "Pro Proof (sc_trade L96): Dart Traps main trigger engine + Gambleshot + Herald of Ice + Stolen Sight. About 20k EHP without Mageblood.",
   "classes": [
     "Shadow"
   ],
@@ -12,11 +12,14 @@
     "Infiltrator"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "trigger"],
+  "secondaryCategories": [
+    "elemental",
+    "trigger"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Pro Proof (sc_trade): ssdd_ (L96, 32,721 EHP, 1,788 Life / 1,437 ES, 139 Spirit). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "statusNote": "Evidence: C for the starter (the main reference wears Mageblood). Ladder: Dart Traps + Gambleshot 51/17,033 Infiltrator (0.3%); with Crest of Ardura 1 (poe.ninja, softcore trade, 2026-12-28). PoB2 (rough): with a rare belt instead of Mageblood about 20k EHP versus about 29k with it, 75% to all Resistances including Chaos, 139 Spirit. Not modeled: Dart Traps trigger rate, so no DPS is given. Without Mageblood the ring, boots and gloves must carry the missing resistances.",
   "tags": [
     "Pro Proof",
     "sc_trade",
@@ -26,8 +29,18 @@
   ],
   "referenceLinks": [
     {
-      "label": "ssdd_ (sc_trade Infiltrator L96)",
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja)",
+      "url": "https://poe.ninja/poe2/pob/34726",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: ssdd_ (Infiltrator L96, Mageblood)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gypgyp-4564/ssdd_",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: KubXS (Infiltrator L91, Shrapnel Trap main, Dart Traps + Gambleshot)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Militoff-8479/KubXS",
       "kind": "ninja"
     }
   ],
@@ -109,10 +122,10 @@
   "caveats": [
     "Reference character uses [[Mageblood]] (~556.54 div in cache) and [[Heart of the Well]] (floor ~46.1 ex) plus [[Lavianga's Spirits]] (~0.98 div / 349.4 ex), [[Nascent Hope]] (~30.4 ex), and [[Beira's Anguish]] (~4 ex); the [[Crest of Ardura]] + [[Dominus' Grasp]] core works on a much smaller budget.",
     "[[Dart Traps]] fires from where the Hazard activates, so positioning and [[Freezing Trap]] / [[Frost Bomb]] overlap dictate single-target uptime.",
-    "Live <code>poe.ninja</code> ladder check was not performed in this offline pass (<code>sample too small: n=5 Shadow, 0 Assassin</code>)."
+    "Losing [[Mageblood]] costs about 30% of EHP in PoB2 and uncaps Elemental Resistances: fill the open suffixes on ring, boots and gloves with Cold, Fire and Lightning Resistance."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 4,
     "boss": 3,
@@ -124,8 +137,8 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-28",
-    "updatedBy": "gemini",
-    "pobCodePath": null
+    "updatedBy": "claude",
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-dart-traps-elemental-infiltrator.txt"
   },
   "deepGuide": {
     "skills": [
@@ -258,9 +271,9 @@
       },
       {
         "slot": "Belt",
-        "tier": "BIS",
-        "choice": "Mageblood (utility/Mage's Legacy scaling; ~556.54 div in 2026-12-27 cache)",
-        "alt": "Rare belt with Life, ES, Elemental Res, and Chaos Res",
+        "tier": "CORE",
+        "choice": "Rare belt with Life, Fire / Cold / Lightning Resistance",
+        "alt": "Mageblood (~557 div in the 2026-12-27 cache): about +9k EHP in PoB2 and frees resistance suffixes",
         "notes": "Pure chase luxury on <code>ssdd_</code> — NOT required for the [[Crest of Ardura]] + [[Dart Traps]] loop to function."
       },
       {
@@ -293,6 +306,17 @@
       }
     ],
     "treeStages": [
+      {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 170 nodes at L96",
+        "goal": "Tree of ssdd_ with Mageblood replaced by a rare belt, plus extra resistances on ring, boots and gloves",
+        "nodes": [
+          {
+            "name": "Stolen Sight",
+            "distance": "PoB2",
+            "note": "Allocated in the attached tree"
+          }
+        ]
+      },
       {
         "stage": "1. Ascendancy & Core Trap Skeleton (from Shadow start 44683)",
         "goal": "Shortest BFS skeleton (~55–65 pts) before Life/ES/attribute/Spirit travel fill",
@@ -389,7 +413,7 @@
     ],
     "progression": [
       {
-        "tier": "1. Budget Start (~0.5–1 div)",
+        "tier": "1. Budget Start (uniques under 1 div, rares not priced)",
         "items": "Crest of Ardura (~3 ex), Dominus' Grasp (~31.7 ex), Nascent Hope (~30.4 ex), Beira's Anguish (~4 ex), hybrid Life/ES/Res rares, Shatter Palm anoint",
         "result": "Core Dart Traps + Freezing Trap + Herald of Ice loop online (no fake DPS claimed)"
       },

@@ -4,7 +4,7 @@
   "legacyId": 29,
   "kind": "build",
   "title": "Shattered Moon (Frigid Wand!): Cold-Bleed Crit Sorceress",
-  "short": "Not in sample (0/38 Sorceress sc_trade)! New 1.0.0 wand (not a bow!): +51–63% more Cold, Bleed on spell crits + Bloodmoon Crystals",
+  "short": "New 1.0.0 wand, played by 10 of 5,556 Stormweaver: +51–63% more Cold, Bleed on spell crits + Bloodmoon Crystals",
   "classes": [
     "Sorceress"
   ],
@@ -13,11 +13,13 @@
     "Disciple of Varashta"
   ],
   "category": "elemental",
-  "secondaryCategories": ["physical"],
+  "secondaryCategories": [
+    "physical"
+  ],
   "round": "R3",
   "isNewPatch": true,
-  "status": "needs_test",
-  "statusNote": "Shattered Moon is a new 1.0.0 Frigid Wand (Not seen in sample: 0/38 Sorceress sc_trade, 2026-12-27). Exact mods verified in poe2.sqlite + patch_feed; verify Bloodmoon Crystals scaling from Spell/Cold in game. Live ladder (item only): Shattered Moon 13/10,241 ascended Sorceress; 159/248,394 total. Combo: Shattered Moon + The Pandemonius 3 total; Shattered Moon + Apron of Emiran 0 (poe.ninja, 2026-12-27).",
+  "status": "partial",
+  "statusNote": "Evidence: A. Ladder: Shattered Moon 10/5,556 Stormweaver (0.2%), 1/2,165 Disciple of Varashta (poe.ninja, softcore trade, 2026-12-28); the two imported Stormweaver, Reikmu_moon and EvanxessXillx, use Arohongui's Bloodmoon as the main skill. PoB2 (rough, Reikmu_moon without chase items, one ring changed): about 300–350k DPS with Arohongui's Bloodmoon on a Pinnacle boss, about 18k EHP, 75% Elemental Resistances, Chaos Inoculation, all 160 Spirit reserved. Not verified: in-game behaviour of Bloodmoon Crystals, starter rare prices.",
   "tags": [
     "Rare on ladder",
     "New 1.0.0 Wand",
@@ -29,7 +31,9 @@
     "Arohongui's Bloodmoon",
     "Bloodmoon Crystals"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Shattered Moon"
+  ],
   "entities": [
     "Stormweaver",
     "Disciple of Varashta",
@@ -79,13 +83,14 @@
     ]
   ],
   "mechanics": [
-    "[[Shattered Moon]] is a <b>Frigid Wand</b> (added in <b>1.0.0</b>, not found in the sample: <b>0/38 Sorceress sc_trade, 2026-12-27</b>): <b>(51–63)% more Spell Cold Damage</b>, 25–50% chance to Bleed on Spell Crit, <b>Cold Damage Contributes to Bleeding Magnitude</b>, <b>Aggravate Bleeding on targets you Freeze</b> and auto-triggered [[Bloodmoon Crystals]] on targets that have both <b>Bleed + Freeze</b>.",
+    "[[Shattered Moon]] is a <b>Frigid Wand</b> (added in <b>1.0.0</b>): <b>(51–63)% more Spell Cold Damage</b>, 25–50% chance to Bleed on Spell Crit, <b>Cold Damage Contributes to Bleeding Magnitude</b>, <b>Aggravate Bleeding on targets you Freeze</b> and auto-triggered [[Bloodmoon Crystals]] on targets that have both <b>Bleed + Freeze</b>.",
     "On a Sorceress it feels more natural than a bow: native crit nodes, and [[Ice Nova]] / [[Frostbolt]] / [[Frost Wall]] freeze and crit instantly, while [[Arohongui's Bloodmoon]] grows with every recast!",
     "On [[Stormweaver]] <b>1.0.1</b> the merged [[Shaper of Storms]] gives a free path straight to [[Heavy Snows]] + [[Strike Twice]]; the alternative is [[Disciple of Varashta]] with CI and an offhand Focus."
   ],
   "caveats": [
     "Remember the <b>resistance inversion trap</b> if you use [[The Pandemonius]] alongside Exposure / Hypothermia (see #93).",
-    "<code>Arohongui's Bloodmoon</code> and <code>Bloodmoon Crystals</code> have <code>is_live_poe2=0</code> in the gems table (as unique-granted skills): verify compatible supports in game (especially non-Cold/Bleed ones!)."
+    "<code>Arohongui's Bloodmoon</code> and <code>Bloodmoon Crystals</code> have <code>is_live_poe2=0</code> in the gems table (as unique-granted skills): verify compatible supports in game (especially non-Cold/Bleed ones!).",
+    "PoB2 numbers are for [[Arohongui's Bloodmoon]] only; [[Bloodmoon Crystals]] damage is not included. The imported players support the Bloodmoon with [[Zenith II]], [[Considered Casting]], [[Cold Mastery]] and [[Compressed Duration II]]."
   ],
   "profile": {
     "dmg": 4,
@@ -99,9 +104,9 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-29-shattered-moon-frigid-wand-cold-bleed-crit-sorce.txt"
   },
   "deepGuide": {
     "skills": [
@@ -182,6 +187,17 @@
     ],
     "treeStages": [
       {
+        "stage": "0. Full tree: import the PoB2 code (link at the top), 161 nodes at L90",
+        "goal": "Real chase-free tree of Reikmu_moon (Stormweaver), with one ring changed to cap Cold Resistance",
+        "nodes": [
+          {
+            "name": "Chaos Inoculation",
+            "distance": "PoB2",
+            "note": "Allocated in the attached tree"
+          }
+        ]
+      },
+      {
         "stage": "1. Crit + Freeze",
         "goal": "High base Spell Crit to trigger the 25–50% Bleed",
         "nodes": [
@@ -241,5 +257,27 @@
       "Do not put Elemental Focus on the trigger skill if it blocks Freeze.",
       "Do not blindly add The Pandemonius on top of Hypothermia + Exposure: check the resistance inversion!"
     ]
-  }
+  },
+  "referenceLinks": [
+    {
+      "label": "Passive tree + gear + gems (PoB2 on poe.ninja)",
+      "url": "https://poe.ninja/poe2/pob/34715",
+      "kind": "pob"
+    },
+    {
+      "label": "poe.ninja tree + gear: Reikmu_moon (Stormweaver L90)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Reikmu-5314/Reikmu_moon",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: EvanxessXillx (Stormweaver L91)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/katariya27-4061/EvanxessXillx",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja tree + gear: Zooneyaa (Disciple of Varashta L88)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zooney88-4070/Zooneyaa",
+      "kind": "ninja"
+    }
+  ]
 }
