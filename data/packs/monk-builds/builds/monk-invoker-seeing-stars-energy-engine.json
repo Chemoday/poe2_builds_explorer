@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-invoker-seeing-stars-energy-engine",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Double Energy: Seeing Stars Next to Mjölner",
+  "short": "One mace casts on hit, the other doubles all Energy. The Invoker adds 35% more on top.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0/1,038 Invokers use Seeing Stars at all, with or without Mjölner; Mjölner alone finds 3 (poe.ninja, 2026-12-29, both filters recognised the names). Not compared with a rare off hand.",
+  "tags": [
+    "True Sleeper",
+    "Trigger",
+    "Energy",
+    "Dual Wield"
+  ],
+  "primaryIcons": [
+    "Seeing Stars",
+    "Mjölner",
+    "The Soul Springs Eternal",
+    "Thundergod's Wrath"
+  ],
+  "keyUniques": [
+    "Seeing Stars",
+    "Mjölner"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Seeing Stars",
+    "Mjölner",
+    "The Soul Springs Eternal",
+    "Thundergod's Wrath",
+    "Arc",
+    "Lightning Conduit",
+    "Boundless Energy II",
+    "Dynamism",
+    "Cast on Shock"
+  ],
+  "flow": [
+    [
+      "[[Mjölner]] main hand",
+      "[[Thundergod's Wrath]] charges on melee hits"
+    ],
+    [
+      "[[Seeing Stars]] off hand",
+      "Energy Generation is doubled"
+    ],
+    [
+      "[[The Soul Springs Eternal]]",
+      "Meta Skills gain 35% more Energy"
+    ],
+    [
+      "[[Arc]] / [[Lightning Conduit]]",
+      "Trigger far more often"
+    ]
+  ],
+  "mechanics": [
+    "Rough math: doubled Energy x 1.35 more = <b>about 2.7 times</b> the trigger rate of a plain [[Mjölner]], before [[Boundless Energy II]] and [[Dynamism]] (<code>d=13</code>, +15% Energy and 40% increased damage after a trigger).",
+    "[[The Soul Springs Eternal]] also gives Meta Skills 50% increased Reservation Efficiency, so a second engine such as [[Cast on Shock]] is affordable.",
+    "[[Seeing Stars]] costs about 1 ex, [[Mjölner]] about 35 ex. Both are one-handed maces, so they can be dual wielded."
+  ],
+  "caveats": [
+    "Check in game that <i>Energy Generation is doubled</i> works from the off hand and applies to [[Thundergod's Wrath]]. The text has no weapon condition, but nobody on the ladder proves it.",
+    "Attribute costs are heavy: +200 Intelligence and +100 Strength for [[Mjölner]].",
+    "Mace skills need Strength gems on a Monk. A fast, wide strike matters more than its own damage."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

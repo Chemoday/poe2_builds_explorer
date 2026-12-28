@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-knight-hammer-of-the-gods-flask",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hammer of the Gods on a Life Flask",
+  "short": "Drink a Life Flask and Meginord's Girdle pours 10 Glory per second into a hammer that needs only 20.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2/20,294 Knights have both Meginord's Girdle and Hammer of the Gods, while 847 wear the belt (poe.ninja, 2026-12-29). Both were opened; their main skills are Volcanic Fissure and Eviscerate, so nobody was seen building around the hammer.",
+  "tags": [
+    "Rare on ladder",
+    "Glory",
+    "Flask",
+    "Slam"
+  ],
+  "primaryIcons": [
+    "Hammer of the Gods",
+    "Meginord's Girdle",
+    "Lead the Crusade",
+    "Everlasting Glory"
+  ],
+  "keyUniques": [
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Hammer of the Gods",
+    "Meginord's Girdle",
+    "Lead the Crusade",
+    "Everlasting Glory",
+    "Honourbound",
+    "Crusade of Justice",
+    "Fist of War II",
+    "Aftershock II",
+    "Heft",
+    "Magnified Area II"
+  ],
+  "flow": [
+    [
+      "[[Meginord's Girdle]]",
+      "10 Glory per second during Life Flasks"
+    ],
+    [
+      "[[Lead the Crusade]]",
+      "+1.5 Glory per second always"
+    ],
+    [
+      "[[Hammer of the Gods]] (20 Glory)",
+      "Ready every ~2 s during the flask"
+    ],
+    [
+      "[[Honourbound]]",
+      "+8 Valour per hammer"
+    ]
+  ],
+  "mechanics": [
+    "[[Hammer of the Gods]] has <b>1,529% attack damage</b> at gem level 20 and always hits. Normally you wait for Heavy Stuns. Here a flask fills it in under 2 seconds.",
+    "The belt costs about 1 ex, adds 40-50 Strength and 100% increased Flask Charges gained. [[Everlasting Glory]] (<code>d=16</code>) gives a 15% chance for a free hammer, and the gem quality adds the same kind of chance.",
+    "[[Crusade of Justice]] adds 15% more damage against a single Rare or Unique, which is exactly when you drop hammers. Supports checked: [[Fist of War II]], [[Aftershock II]], [[Heft]], [[Magnified Area II]]."
+  ],
+  "caveats": [
+    "Flask charges are the limit: the belt also uses 50% more of them, and on a boss without adds you may run dry. Count uptime first.",
+    "The hammer lands after 2.5 seconds in a 2.4 m area. Moving targets get missed unless they are stunned.",
+    "It is a mace skill, so you give up sword skills on that weapon set."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "ShirubaCharioto (Lv93 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lure-0054/ShirubaCharioto",
+      "kind": "ninja"
+    },
+    {
+      "label": "ดาบเล็กแต่หรรมใหญ่ (Lv95 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/JokeSoCool-7001/%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%AB%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

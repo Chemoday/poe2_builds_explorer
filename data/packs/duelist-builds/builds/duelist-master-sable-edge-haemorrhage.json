@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-master-sable-edge-haemorrhage",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sable Edge Haemorrhage",
+  "short": "Stack big Bleeds, then Rupture them all at once. Sable Edge makes the Bleeding itself run twice as fast.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Rare on ladder: 168/56,566 Masters at Arms have Sable Edge + Haemorrhage (0.3%, poe.ninja, 2026-12-29). One was opened (Atziris_First_Cousin, Lv97, 85k EHP): his main skill is Sword Slash, Haemorrhage is his second tool.",
+  "tags": [
+    "Rare on ladder",
+    "Bleed",
+    "Rupture",
+    "Leech"
+  ],
+  "primaryIcons": [
+    "Sable Edge",
+    "Haemorrhage",
+    "Perforate",
+    "Herald of Blood"
+  ],
+  "keyUniques": [
+    "Sable Edge"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Sable Edge",
+    "Haemorrhage",
+    "Perforate",
+    "Herald of Blood",
+    "Voracious",
+    "Bloodletting",
+    "Fortifying Blood",
+    "Staggering Wounds",
+    "Perfectly Placed Knife",
+    "Feasting Blade"
+  ],
+  "flow": [
+    [
+      "[[Perforate]]",
+      "Final Strike inflicts Bleeding"
+    ],
+    [
+      "[[Sable Edge]]",
+      "Bleeding deals damage 100% faster"
+    ],
+    [
+      "[[Haemorrhage]]",
+      "Ruptures 200% of the hit, Final Strike 400%"
+    ],
+    [
+      "[[Herald of Blood]]",
+      "Kills with Blood Loss explode"
+    ]
+  ],
+  "mechanics": [
+    "[[Haemorrhage]] takes a portion of the Bleed (200% of the Physical damage dealt, 400% on the Final Strike) and deals it over 0.1 seconds. From Ready Stance it skips straight to the Final Strike.",
+    "[[Sable Edge]] (about 66 ex) also has 15-20% Life Leech, +2-3 to Melee Skills and 25% Attack Speed while Leeching. [[Voracious]] (<code>d=12</code>) adds another 15%.",
+    "Nearby notables: [[Bloodletting]] (<code>d=11</code>), [[Fortifying Blood]] (<code>d=10</code>), [[Staggering Wounds]] (<code>d=12</code>), [[Perfectly Placed Knife]] (<code>d=15</code>)."
+  ],
+  "caveats": [
+    "[[Haemorrhage]] cannot cause Bleeding itself. Without [[Perforate]] or another source it does nothing special.",
+    "Rupture does not add damage, it only deals it sooner. The Bleed must be big first.",
+    "[[Feasting Blade]] on the sword stops Leech from healing you. See the trap card."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Atziris_First_Cousin (Lv97 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/martindzhonov-5698/Atziris_First_Cousin",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

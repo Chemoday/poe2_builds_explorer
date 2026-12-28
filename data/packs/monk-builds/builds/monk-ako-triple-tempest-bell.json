@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-ako-triple-tempest-bell",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ako's Answer: Three Bells That Do Not Break",
+  "short": "This quarterstaff allows two more Bells, and hitting them with it no longer uses up their durability.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder (item only): 7/2,455 Martial Artists hold Ako's Answer (0.3%, poe.ninja, 2026-12-29). Two were opened; both have Tempest Bell, but their main skill is Oil Barrage and Elemental Expression, not the Bells.",
+  "tags": [
+    "Rare on ladder",
+    "Bells",
+    "Combo",
+    "Starter"
+  ],
+  "primaryIcons": [
+    "Ako's Answer",
+    "Tempest Bell",
+    "Martial Adept",
+    "Hollow Focus Technique"
+  ],
+  "keyUniques": [
+    "Ako's Answer"
+  ],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Ako's Answer",
+    "Tempest Bell",
+    "Martial Adept",
+    "Hollow Focus Technique",
+    "Prolonged Duration II",
+    "Ailith's Chimes"
+  ],
+  "flow": [
+    [
+      "Build 4 Combo",
+      "[[Martial Adept]] halves the work"
+    ],
+    [
+      "[[Tempest Bell]] x3",
+      "[[Ako's Answer]]: +2 Limit"
+    ],
+    [
+      "Hit the Bells",
+      "Weapon hits do not count toward the 10-hit limit"
+    ],
+    [
+      "Shockwaves overlap",
+      "Each Bell answers every 0.3 s at most"
+    ]
+  ],
+  "mechanics": [
+    "A normal [[Tempest Bell]] breaks after 10 Hits. With [[Ako's Answer]], hits from the staff do not count, so only the 6-second duration ends it. [[Prolonged Duration II]] is the key support.",
+    "Bells are also Ancestrally Boosted by the staff, which adds 50% increased Stun buildup and +1 to Melee Skills. Price about 1 ex, level 37.",
+    "[[Hollow Focus Technique]] adds separate ethereal bells, and [[Ailith's Chimes]] on [[Tempest Bell]] returns the spent Combo as Power Charges."
+  ],
+  "caveats": [
+    "Bells become <b>immune to Elemental Ailments</b>, so the usual trick (30% of Physical as extra per Ailment on the Bell) is gone. Scale Physical damage and area instead.",
+    "Shockwaves have a 0.3-second cooldown per Bell. Attack speed above that adds nothing to a single Bell.",
+    "The staff is only 149% increased Physical damage at level 37, so it falls behind late rares."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Konrad_Cyclone (Lv92 Martial Artist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/KonradGodel-3713/Konrad_Cyclone",
+      "kind": "ninja"
+    },
+    {
+      "label": "MIlkomedaa (Lv95 Martial Artist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Vvuonkhongg-7656/MIlkomedaa",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

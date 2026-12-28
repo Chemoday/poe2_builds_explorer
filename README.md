@@ -81,7 +81,7 @@ Because GitHub Actions does not have access to the local `poe2brain` SQLite data
 - **Patch drift warnings (`WARN: Override ...`):** `poe2.sqlite` updated past `1.0.0–1.0.1` — review entries in `data/entity_overrides.json` marked `"reason": "patch_drift"`.
 
 ## Repository Layout
-- `data/packs/` — canonical one-file-per-build packs (`ranger-bow-spear`: 42, `sorceress-spell`: 48, `shadow-builds`: 21, `warbringer-builds`: 21, `druid-builds`: 24, `mercenary-builds`: 20, `huntress-builds`: 19)
+- `data/packs/` — canonical one-file-per-build packs (`ranger-bow-spear`: 42, `sorceress-spell`: 48, `shadow-builds`: 21, `warbringer-builds`: 21, `druid-builds`: 24, `mercenary-builds`: 20, `huntress-builds`: 19, `witch-builds`: 15, `monk-builds`: 14, `duelist-builds`: 15)
 - `data/schema/build-pack.schema.json` — `BuildCard v1` JSON Schema
 - `data/entity_overrides.json` — patch-drift & disambiguation overrides (`reason`, `validForPatch`)
 - `public/data/` — generated runtime JSON (`manifest`, `classes`, `entities`, `packs`, `prices`, `incomplete_queue`)

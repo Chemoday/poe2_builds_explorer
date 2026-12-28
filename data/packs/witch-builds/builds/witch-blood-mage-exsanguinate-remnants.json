@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-blood-mage-exsanguinate-remnants",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Exsanguinate Blood Mage with Life Remnants",
+  "short": "Spells cost Life, Life Remnants pay it back, and chaining blood tendrils leave Corrupted Blood behind.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Blood Mage"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Pro Proof: 2 of 4 sampled Blood Mages play it; sample too small (n=28 Witch sc_trade, 2026-12-27). Live ladder: 8,203 Blood Mages (2026-12-29), skill share not counted.",
+  "tags": [
+    "Pro Proof",
+    "Physical Spell",
+    "Life Cost"
+  ],
+  "primaryIcons": [
+    "Exsanguinate",
+    "Life Remnants",
+    "Sunder the Flesh",
+    "Bonestorm"
+  ],
+  "keyUniques": [
+    "For Utopia"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Exsanguinate",
+    "Life Remnants",
+    "Sunder the Flesh",
+    "Bonestorm",
+    "Vitality Siphon",
+    "Blood Reservoir",
+    "Blood Barbs",
+    "Corrupted Blood",
+    "Sanguimancy",
+    "Dominus' Grasp",
+    "Zenith II",
+    "Heft",
+    "Considered Casting",
+    "Deep Cuts II",
+    "Blasphemy",
+    "Vulnerability",
+    "For Utopia"
+  ],
+  "flow": [
+    [
+      "[[Exsanguinate]]",
+      "Tendrils chain, +20% more damage per chain"
+    ],
+    [
+      "[[Life Remnants]]",
+      "Kills and hits drop Life that can overflow"
+    ],
+    [
+      "[[Vitality Siphon]]",
+      "20% of Spell damage leeched as Life"
+    ],
+    [
+      "[[Bonestorm]] / [[Blood Reservoir]]",
+      "Boss damage between casts"
+    ]
+  ],
+  "mechanics": [
+    "[[Blood Barbs]] grants [[Exsanguinate]] and [[Sunder the Flesh]] sets base Spell crit to 15%. The skill costs 5% of Life per cast and inflicts [[Corrupted Blood]].",
+    "[[Sanguimancy]] gives [[Life Remnants]]: 25% chance on kill, and one every 3 seconds while you hit a target.",
+    "Mochaletsgooo (Lv97) links [[Exsanguinate]] with [[Dominus' Grasp]], [[Zenith II]], [[Heft]], [[Considered Casting]] and [[Deep Cuts II]], next to [[Bonestorm]] and a [[Blasphemy]] + [[Vulnerability]] aura."
+  ],
+  "caveats": [
+    "Every spell costs Life here. If Remnants or Leech stop, your own casts kill you.",
+    "EHP of the two reference characters is 15.0k and 16.3k, which is thin for endgame bosses."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Mochaletsgooo (Lv97 Blood Mage)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/theMackavelii-0885/Mochaletsgooo",
+      "kind": "ninja"
+    },
+    {
+      "label": "bloodrosaria (Lv92 Blood Mage)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Ashurindra-1141/bloodrosaria",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

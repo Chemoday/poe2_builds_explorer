@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-invoker-mjolner-thunderous-impact",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Mjölner Invoker",
+  "short": "A mace Monk. Every melee hit charges Thundergod's Wrath, which throws Lightning spells while Unbound Avatar boosts all Elemental damage.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Rare on ladder: 3/1,038 Invokers wear Mjölner (0.3%, poe.ninja, 2026-12-29). Two of the three were opened and both use Thundergod's Wrath.",
+  "tags": [
+    "Rare on ladder",
+    "Trigger",
+    "Lightning",
+    "Mace"
+  ],
+  "primaryIcons": [
+    "Mjölner",
+    "Thundergod's Wrath",
+    "Unbound Avatar",
+    "Thunderstep"
+  ],
+  "keyUniques": [
+    "Mjölner"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Mjölner",
+    "Thundergod's Wrath",
+    "Unbound Avatar",
+    "Thunderstep",
+    "Lightning Conduit",
+    "Thunderstorm",
+    "I am the Thunder...",
+    "Thunderous Impact",
+    "Lead me through Grace...",
+    "Astramentis"
+  ],
+  "flow": [
+    [
+      "[[Mjölner]]",
+      "Grants [[Thundergod's Wrath]]"
+    ],
+    [
+      "Melee hits",
+      "3 Energy per monster Power"
+    ],
+    [
+      "[[Lightning Conduit]] / [[Thunderstorm]]",
+      "Triggered at full Energy"
+    ],
+    [
+      "[[Unbound Avatar]]",
+      "50% more Elemental damage"
+    ]
+  ],
+  "mechanics": [
+    "[[Thundergod's Wrath]] triggers socketed Lightning spells from any melee Attack hit. [[Mjölner]] adds +2-4 to all Lightning Skills and costs about 35 ex.",
+    "Shocks feed [[Unbound Avatar]] (100 Unbound Fury), and [[I am the Thunder...]] adds 15% of damage as extra Lightning.",
+    "Opened: Grimdawnbetter (Lv97, 5.3k Energy Shield, 21.9k EHP) and Test_Skoczka (Lv86). Both leap in with [[Thunderstep]] boots for [[Thunderous Impact]], and both take [[Lead me through Grace...]]."
+  ],
+  "caveats": [
+    "Requires +200 Intelligence and +100 Strength on top of the base. [[Astramentis]] is the usual fix, about 0.9 div.",
+    "PoB shows [[Thunderous Impact]] as the main skill of both players, so the hammer is a second engine there, not the whole build."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Grimdawnbetter (Lv97 Invoker)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/rafaelk27-7909/Grimdawnbetter",
+      "kind": "ninja"
+    },
+    {
+      "label": "Test_Skoczka (Lv86 Invoker)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/cinski-7557/Test_Skoczka",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

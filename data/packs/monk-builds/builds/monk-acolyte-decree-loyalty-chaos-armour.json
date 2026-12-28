@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-acolyte-decree-loyalty-chaos-armour",
+  "legacyId": null,
+  "kind": "build",
+  "title": "97 Life, 11,500 Armour: Decree of Loyalty",
+  "short": "Chayula's Gift pushes Chaos Resistance to the roof, Decree of Loyalty turns that resistance into Armour, and damage over time cannot slip past your Energy Shield.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Rare on ladder: 28/27,018 Acolytes of Chayula wear Decree of Loyalty (0.1%, poe.ninja, 2026-12-29). One character opened and he matches the idea.",
+  "tags": [
+    "Rare on ladder",
+    "Defence",
+    "Armour",
+    "Energy Shield"
+  ],
+  "primaryIcons": [
+    "Decree of Loyalty",
+    "Chayula's Gift",
+    "Svalinn",
+    "Herald of the Dreamer"
+  ],
+  "keyUniques": [
+    "Decree of Loyalty"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Decree of Loyalty",
+    "Chayula's Gift",
+    "Svalinn",
+    "Herald of the Dreamer",
+    "Rake",
+    "Whirling Slash"
+  ],
+  "flow": [
+    [
+      "[[Chayula's Gift]]",
+      "Chaos Resistance doubled, +10% to its maximum"
+    ],
+    [
+      "[[Decree of Loyalty]]",
+      "1% of Life becomes double Armour per 1% Chaos Resistance"
+    ],
+    [
+      "Energy Shield up",
+      "Defend with 150-200% of Armour"
+    ],
+    [
+      "Bleed and Poison",
+      "Cannot bypass Energy Shield"
+    ]
+  ],
+  "mechanics": [
+    "At 90% or more Chaos Resistance nearly all Life converts, at a 1:2 rate, into Armour. The body armour costs about 1 ex.",
+    "[[Chayula's Gift]] also takes 20% of Physical damage as Chaos, which the huge Chaos Resistance then eats.",
+    "Live proof: one opened Acolyte (Lv99) has <b>97 Life</b>, 11.5k Armour, 5.3k Energy Shield and 54.6k EHP. He plays [[Rake]] and [[Whirling Slash]] with a spear and [[Svalinn]], so the shell does not care which attack you use."
+  ],
+  "caveats": [
+    "With about 100 Life, anything that gets past Energy Shield kills you. Energy Shield recovery is the whole defence.",
+    "Do not add Chaos Inoculation: maximum Life of 1 leaves nothing to convert.",
+    "It is a defence shell. Your damage plan has to come from elsewhere, for example [[Herald of the Dreamer]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "妖僧來也 (Lv99 Acolyte of Chayula)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SeanKirncher-2027/%E5%A6%96%E5%83%A7%E4%BE%86%E4%B9%9F",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-builds",
+  "title": "Monk Atlas (Martial Artist, Invoker & Acolyte of Chayula)",
+  "description": "14 Monk cards grounded in PoE2 1.0.0-1.0.1 game data. The local sample had only n=1 Monk, so the main archetypes were counted on the live poe.ninja ladder on 2026-12-29 and 7 characters were opened: 1 League Meta, 3 with live proof, 7 off-meta combos and 3 traps. No PoB2 runs yet.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}

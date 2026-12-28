@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-abyssal-unwilling-offering-self",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Unwilling Offering: Your Offerings Buff You",
+  "short": "Skewer dying monsters instead of skeletons. Pain Offering speeds up your own casts, Bone Offering shields you.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=28 Witch sc_trade, 2026-12-27), and it had no Abyssal Lich.",
+  "tags": [
+    "Off-Meta",
+    "Offering",
+    "Culling",
+    "Abyssal Lich"
+  ],
+  "primaryIcons": [
+    "Unwilling Offering",
+    "Pain Offering",
+    "Bone Offering",
+    "Soul Offering"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Unwilling Offering",
+    "Pain Offering",
+    "Bone Offering",
+    "Soul Offering",
+    "Prolonged Duration II",
+    "Danse Macabre",
+    "Overabundance II",
+    "Empowering Remains",
+    "Umbral Well",
+    "Abyssal Lich"
+  ],
+  "flow": [
+    [
+      "Enemy enters Culling range",
+      "35% Normal, 20% Magic, 10% Rare, 5% Unique"
+    ],
+    [
+      "Cast an Offering on it",
+      "It dies and becomes the spike"
+    ],
+    [
+      "[[Pain Offering]] on you",
+      "29% speed, 58% damage at gem level 20"
+    ],
+    [
+      "[[Bone Offering]] + [[Soul Offering]]",
+      "25% less damage taken, 77% Spell damage"
+    ]
+  ],
+  "mechanics": [
+    "[[Unwilling Offering]] lets Offerings target enemies in Culling range and makes them affect <b>you</b> instead of your Minions. Killing with one adds 1% effect per Power of the target.",
+    "Each Offering type has its own limit of 1, so three different buffs can run together. [[Prolonged Duration II]], [[Danse Macabre]] and [[Overabundance II]] all fit; durations are 6-8 seconds.",
+    "[[Empowering Remains]] and other minion notables do not matter here. Spend the points on Energy Shield and Spell damage instead."
+  ],
+  "caveats": [
+    "<b>Boss problem:</b> the path goes through [[Umbral Well]], so you have no skeletons, and a lone boss is only a valid target at 5% Life. Without adds you fight unbuffed.",
+    "[[Danse Macabre]] wants an extra skeletal Minion as target. Check in game if a second dying enemy counts. If not, the buff is simply lost, so use another support."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 1,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-invoker-grace-queen-of-the-forest",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Queen of the Forest: Evasion Pays for Speed and Spirit",
+  "short": "Lead me through Grace turns body armour Evasion into Spirit. Queen of the Forest turns the same Evasion into movement speed.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Monk sc_trade, 2026-12-27). Both opened Invokers use Lead me through Grace, but with another chest.",
+  "tags": [
+    "Off-Meta",
+    "Evasion",
+    "Movement Speed",
+    "Spirit"
+  ],
+  "primaryIcons": [
+    "Queen of the Forest",
+    "Lead me through Grace...",
+    "...and Protect me from Harm",
+    "Mindful Awareness"
+  ],
+  "keyUniques": [
+    "Queen of the Forest"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Queen of the Forest",
+    "Lead me through Grace...",
+    "...and Protect me from Harm",
+    "Mindful Awareness"
+  ],
+  "flow": [
+    [
+      "[[Queen of the Forest]]",
+      "250-300% increased Evasion on the armour"
+    ],
+    [
+      "[[Lead me through Grace...]]",
+      "+1 Spirit per 20 Evasion on it"
+    ],
+    [
+      "More Evasion everywhere",
+      "+1% Movement Speed per 600, up to 75%"
+    ],
+    [
+      "[[...and Protect me from Harm]]",
+      "Evasion also reduces Physical damage"
+    ]
+  ],
+  "mechanics": [
+    "The base has 359 Evasion. With 250-300% increased and 20% quality that is about 1,500-1,720, or <b>75-86 Spirit</b> from a unique that costs about 2 ex.",
+    "Movement speed starts at 25% and grows with total Evasion. At 15,000 Evasion it reaches 50%, before you own fast boots.",
+    "Since boots no longer need movement speed, that affix can become more Evasion, Energy Shield or Resistances. [[Mindful Awareness]] is only <code>d=7</code> away."
+  ],
+  "caveats": [
+    "<b>Other movement speed modifiers do not apply</b> (except Sprinting), and [[Lead me through Grace...]] blocks all Spirit from equipment. Remove Spirit rolls from your gear.",
+    "[[...and Protect me from Harm]] costs 25% less Evasion, so it lowers the speed bonus.",
+    "The armour has no Energy Shield. A rare chest with over 600-690 Energy Shield gives the same Spirit plus a real pool."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

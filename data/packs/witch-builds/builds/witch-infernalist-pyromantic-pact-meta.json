@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-infernalist-pyromantic-pact-meta",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Pyromantic Pact + Eldritch Battery Mana Demon",
+  "short": "The standard Infernalist shell: Energy Shield becomes Mana, Mana Over Life protects you, Pyromantic Pact turns the pool into damage.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "League Meta inside the local sample: 16/16 Infernalist sc_trade (fetched 2026-12-25 to 2026-12-27). The live ladder has 15,477 Infernalists (2026-12-29), but this exact shell was not counted there.",
+  "tags": [
+    "League Meta",
+    "Mana",
+    "Caster",
+    "Demon Form"
+  ],
+  "primaryIcons": [
+    "Pyromantic Pact",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Beidat's Gaze"
+  ],
+  "keyUniques": [
+    "Reverie",
+    "Blueflame Bracers"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Pyromantic Pact",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Beidat's Gaze",
+    "Demon Form",
+    "Geyser",
+    "Comet",
+    "Arc",
+    "Bitter Dead",
+    "Elemental Discharge",
+    "Demon Magus",
+    "Frost Bomb",
+    "Elemental Weakness",
+    "Reverie",
+    "Blueflame Bracers"
+  ],
+  "flow": [
+    [
+      "[[Eldritch Battery]]",
+      "All Energy Shield becomes Mana, Mana Costs doubled"
+    ],
+    [
+      "[[Beidat's Gaze]]",
+      "+1 Mana per 6 Life"
+    ],
+    [
+      "[[Mind Over Matter]]",
+      "Damage hits Mana before Life"
+    ],
+    [
+      "[[Pyromantic Pact]] + [[Demon Form]]",
+      "Extra Fire damage and more Spell damage"
+    ]
+  ],
+  "mechanics": [
+    "All 16 Infernalists in the sample take [[Pyromantic Pact]] and [[Eldritch Battery]] (<code>d=14</code> from the Witch start); most add [[Mind Over Matter]] (<code>d=13</code>). Their Mana sits between 3,258 and 5,842.",
+    "[[Pyromantic Pact]] also gives 5% of damage as extra Fire. [[Beidat's Gaze]] feeds the same pool: +1 Mana per 6 maximum Life for a 33% Life reservation.",
+    "Main skills differ a lot: [[Geyser]], [[Comet]], [[Arc]], [[Bitter Dead]]. The shell is the build, the spell is a choice. [[Elemental Discharge]] and a [[Demon Magus]] with [[Frost Bomb]] or [[Elemental Weakness]] are common helpers."
+  ],
+  "caveats": [
+    "EHP in the sample is only about 10.7k-19.4k. This is a damage shell first.",
+    "[[Mind Over Matter]] halves Mana Recovery Rate and [[Eldritch Battery]] doubles Mana Costs, so test sustain on a long boss.",
+    "[[Demon Form]] drains Life faster every second and ends if you use a skill that is not a Spell."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "GoblinDeez_ (Lv97 Infernalist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/bvidac1-3581/GoblinDeez_",
+      "kind": "ninja"
+    },
+    {
+      "label": "fanciw (Lv98 Infernalist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/FanCy-1092/fanciw",
+      "kind": "ninja"
+    },
+    {
+      "label": "PenithInMouf (Lv99 Infernalist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/dtmtcm-0229/PenithInMouf",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-master-empty-roar-always-empowered",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Always Empowered: The Empty Roar",
+  "short": "Empowered bonuses normally last a few hits after a Warcry. This mace makes every attack Empowered, all the time.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder (item only): 8/56,566 Masters at Arms use The Empty Roar (0.01%, poe.ninja, 2026-12-29). Two were opened; their tree notables were not checked.",
+  "tags": [
+    "Rare on ladder",
+    "Empowered",
+    "Mace",
+    "Cheap"
+  ],
+  "primaryIcons": [
+    "The Empty Roar",
+    "Crushing Fear",
+    "Bolstering Yell",
+    "Weapon Mastery: Conviction"
+  ],
+  "keyUniques": [
+    "The Empty Roar"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "The Empty Roar",
+    "Crushing Fear",
+    "Bolstering Yell",
+    "Weapon Mastery: Conviction",
+    "Bravado",
+    "Giant's Blood",
+    "Eviscerate",
+    "Greentusk",
+    "Weapon Mastery: Malice"
+  ],
+  "flow": [
+    [
+      "[[The Empty Roar]]",
+      "All attacks count as Empowered"
+    ],
+    [
+      "[[Crushing Fear]] + [[Bolstering Yell]]",
+      "+65% increased damage, always on"
+    ],
+    [
+      "[[Bravado]]",
+      "+50% Stun buildup, double Stun Threshold"
+    ],
+    [
+      "[[Weapon Mastery: Conviction]]",
+      "Physical hits are Lucky"
+    ]
+  ],
+  "mechanics": [
+    "[[Crushing Fear]] (<code>d=15</code>, 35%) and [[Bolstering Yell]] (<code>d=16</code>, 30%) say <i>Empowered Attacks deal increased Damage</i>. [[Bravado]] (<code>d=17</code>) adds 100% Stun Threshold and 50% Stun buildup during Empowered attacks. Here all three are permanent.",
+    "[[The Empty Roar]] costs about 1 ex, gives Strikes Splash Damage and leeches 10% of Physical damage as Life. [[Giant's Blood]] (<code>d=18</code>) lets you hold it in one hand.",
+    "Any skill works. Two opened owners use [[Eviscerate]], one with [[Greentusk]] in the other hand at 11.5k EHP."
+  ],
+  "caveats": [
+    "You <b>cannot use Warcries</b> while holding it. See the trap card.",
+    "Do not take [[Weapon Mastery: Malice]] with it. It looks perfect and breaks itself, see the other trap card.",
+    "The mace has only 25-35 to 40-50 added Physical damage and no % increase. A rare two-hander hits harder per swing, so compare both in PoB."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "ДункакМакЛауд (Lv97 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nova1302-1718/%D0%94%D1%83%D0%BD%D0%BA%D0%B0%D0%BA%D0%9C%D0%B0%D0%BA%D0%9B%D0%B0%D1%83%D0%B4",
+      "kind": "ninja"
+    },
+    {
+      "label": "ใจฟูววว (Lv93 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/KareeSlayer-1597/%E0%B9%83%E0%B8%88%E0%B8%9F%E0%B8%B9%E0%B8%A7%E0%B8%A7%E0%B8%A7",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

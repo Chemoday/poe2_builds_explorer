@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-martial-artist-ailith-falling-thunder-meta",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ailith's Chimes: Combo In, Power Charges Out",
+  "short": "Martial Adept doubles Combo, Ailith turns every spent Combo into a Power Charge, Falling Thunder or Flicker Strike burns them all.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "League Meta on the live ladder: 536/2,455 Martial Artists have Ailith's Chimes + Falling Thunder (21.8%), 247/2,455 have Ailith's Chimes + Flicker Strike (poe.ninja, 2026-12-29). Two characters opened.",
+  "tags": [
+    "League Meta",
+    "Combo",
+    "Power Charges",
+    "Quarterstaff"
+  ],
+  "primaryIcons": [
+    "Ailith's Chimes",
+    "Falling Thunder",
+    "Flicker Strike",
+    "Martial Adept"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Ailith's Chimes",
+    "Falling Thunder",
+    "Flicker Strike",
+    "Martial Adept",
+    "Tempest Bell",
+    "Overflowing Power",
+    "Disciplined Training",
+    "Martial Master",
+    "Way of the Stonefist",
+    "Runic Meridians"
+  ],
+  "flow": [
+    [
+      "[[Martial Adept]]",
+      "Every Combo gained is doubled"
+    ],
+    [
+      "Combo skill + [[Ailith's Chimes]]",
+      "1 Power Charge per Combo spent"
+    ],
+    [
+      "[[Falling Thunder]]",
+      "+100% damage, then +50% more per charge"
+    ],
+    [
+      "or [[Flicker Strike]]",
+      "+2 teleports per charge"
+    ]
+  ],
+  "mechanics": [
+    "[[Ailith's Chimes]] (about 18 ex) supports skills that expend Combo, for example [[Tempest Bell]] (needs 4 Combo). [[Martial Adept]] halves the time to fill it and speeds up Energy Shield Recharge per Combo spent.",
+    "[[Falling Thunder]] fires 3 projectiles per charge. [[Overflowing Power]] (<code>d=17</code>) adds one maximum charge, [[Disciplined Training]] (<code>d=17</code>) slows Combo loss.",
+    "Opened characters: TankDriverCoW (Lv98 [[Falling Thunder]], 5.7k Energy Shield, 71.7k EHP) and COCAOMONKAO (Lv99 [[Flicker Strike]], Chaos Inoculation, 188k EHP). Both take [[Martial Master]], [[Way of the Stonefist]] and [[Runic Meridians]]."
+  ],
+  "caveats": [
+    "Both opened characters wear Mageblood and a Kalandra's Touch. Expect much lower numbers on a starter budget.",
+    "[[Flicker Strike]] cannot gain Power Charges while it runs. Refill between uses."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "TankDriverCoW (Lv98 Martial Artist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GTX6974-9494/TankDriverCoW",
+      "kind": "ninja"
+    },
+    {
+      "label": "COCAOMONKAO (Lv99 Martial Artist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/FaOMC-3232/COCAOMONKAO",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

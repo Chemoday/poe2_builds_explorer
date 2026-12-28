@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-trap-malice-empty-roar-impale",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Every Hit Impales, No Hit Extracts",
+  "short": "Malice + The Empty Roar puts Impale on every attack. That is exactly why you never get the damage back.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Verified by the Impale keyword, the notable text and the item text in game data.",
+  "tags": [
+    "Trap",
+    "Impale",
+    "Empowered"
+  ],
+  "primaryIcons": [
+    "The Empty Roar",
+    "Weapon Mastery: Malice",
+    "Impale"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "The Empty Roar",
+    "Weapon Mastery: Malice",
+    "Impale"
+  ],
+  "flow": [
+    [
+      "[[The Empty Roar]]",
+      "All attacks count as Empowered"
+    ],
+    [
+      "[[Weapon Mastery: Malice]]",
+      "Empowered hits [[Impale]]"
+    ],
+    [
+      "Game rule",
+      "A hit that can inflict Impale cannot Extract it"
+    ],
+    [
+      "Result",
+      "20 Impales sit on the target unused"
+    ]
+  ],
+  "mechanics": [
+    "Keyword text: <i>Hits that can inflict Impale cannot Extract Impale.</i> With both pieces every attack can Impale, so none of your attacks releases the stored 30% Physical damage.",
+    "[[Weapon Mastery: Malice]] is made for the opposite pattern: a few Empowered hits load Impales, then ordinary hits Extract them one by one."
+  ],
+  "caveats": [
+    "Working use: [[Weapon Mastery: Malice]] with a normal weapon and a Warcry. Empowered hits stack, the following non-Empowered hits Extract.",
+    "Possible rescue, not tested in game: let someone else Extract, for example a Companion with fast Attack hits, or swap to a weapon set without the mace."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

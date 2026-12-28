@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-lich-wardbound-mana-necromancer",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Wardbound Minions Mana Necromancer",
+  "short": "A Lich with no Energy Shield: 6,446 Mana, constant Unholy Might for the whole army, Runic Ward spent on temporary casters.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Pro Proof: 1 of 8 sampled Liches (Zitta_Zdv, Lv100); sample too small (n=28 Witch sc_trade, 2026-12-27).",
+  "tags": [
+    "Pro Proof",
+    "Minions",
+    "Mana",
+    "Unholy Might"
+  ],
+  "primaryIcons": [
+    "Wardbound Minions",
+    "Necromantic Conduit",
+    "Blackened Heart",
+    "Eldritch Battery"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Wardbound Minions",
+    "Necromantic Conduit",
+    "Blackened Heart",
+    "Eldritch Battery",
+    "Unholy Might",
+    "Spellslinger",
+    "Skyfall",
+    "Runic Ward",
+    "Pain Offering",
+    "Eternal March",
+    "Discipline",
+    "Blasphemy",
+    "Temporal Chains",
+    "Despair"
+  ],
+  "flow": [
+    [
+      "[[Eldritch Battery]]",
+      "Energy Shield becomes Mana"
+    ],
+    [
+      "[[Necromantic Conduit]] + [[Blackened Heart]]",
+      "[[Unholy Might]] grows with Mana"
+    ],
+    [
+      "[[Wardbound Minions]]",
+      "Runic Ward becomes Cold casters"
+    ],
+    [
+      "[[Spellslinger]] + [[Skyfall]]",
+      "Spent Ward also builds Glory"
+    ]
+  ],
+  "mechanics": [
+    "[[Necromantic Conduit]] gives you and nearby Allies [[Unholy Might]] (30% of damage as extra Chaos). [[Blackened Heart]] adds 4% magnitude per 100 Mana, so a 6,000 Mana pool means about +240%.",
+    "[[Wardbound Minions]] spends all [[Runic Ward]] to call temporary casters with 6 casts each. [[Skyfall]] gains Glory from the same spent Ward.",
+    "Zitta_Zdv (Lv100, 21.5k EHP) adds [[Pain Offering]], [[Eternal March]], [[Discipline]] and [[Blasphemy]] with [[Temporal Chains]] + [[Despair]]."
+  ],
+  "caveats": [
+    "[[Necromantic Conduit]] burns 5% of maximum Mana per second and switches off on Low Mana.",
+    "[[Blackened Heart]] scales the magnitude of the Buff, not your minions' levels. Minion gem levels are still needed.",
+    "This is one very advanced character, not a cheap starter."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Zitta_Zdv (Lv100 Lich)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zitta-7813/Zitta_Zdv",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

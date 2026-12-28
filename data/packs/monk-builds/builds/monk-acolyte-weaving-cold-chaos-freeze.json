@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-acolyte-weaving-cold-chaos-freeze",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Chaos That Freezes: Weaving Cold",
+  "short": "Threads of Chaos lets Chaos hits build Freeze. Frozen packs shatter through Herald of Ice while your damage stays Chaos.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Monk sc_trade, 2026-12-27).",
+  "tags": [
+    "Off-Meta",
+    "Freeze",
+    "Chaos Hit"
+  ],
+  "primaryIcons": [
+    "Weaving Cold",
+    "Threads of Chaos",
+    "Herald of Ice",
+    "Into the Breach"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Weaving Cold",
+    "Threads of Chaos",
+    "Herald of Ice",
+    "Into the Breach",
+    "Freeze",
+    "Weaving Fire",
+    "Weaving Lightning",
+    "Withering Touch",
+    "Event Horizon",
+    "Waking Dream",
+    "Unravelling"
+  ],
+  "flow": [
+    [
+      "Big Chaos hits",
+      "Purple flames, Chaos gems"
+    ],
+    [
+      "[[Weaving Cold]]",
+      "Chaos damage also builds [[Freeze]]"
+    ],
+    [
+      "Enemy freezes",
+      "It stops acting"
+    ],
+    [
+      "[[Herald of Ice]]",
+      "Shattering explodes the pack"
+    ]
+  ],
+  "mechanics": [
+    "[[Threads of Chaos]] offers three roads: [[Weaving Cold]] (Freeze), [[Weaving Fire]] (Ignite) or [[Weaving Lightning]] (Shock). All three use the full Chaos hit without converting it.",
+    "You keep all Chaos scaling, such as [[Withering Touch]] and [[Event Horizon]] (<code>d=17</code>, 53% increased Chaos damage), and still get crowd control.",
+    "The path runs through [[Waking Dream]], so [[Into the Breach]] flames are already included and make each Chaos hit bigger."
+  ],
+  "caveats": [
+    "[[Weaving Lightning]] is the better boss choice: Shock raises damage, while a boss Freeze is rare and short.",
+    "[[Herald of Ice]] deals Attack damage of its own and wants Cold scaling, so treat it as a clear tool only.",
+    "The notable replaces the [[Unravelling]] option. You cannot have both."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

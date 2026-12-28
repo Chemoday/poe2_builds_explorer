@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-acolyte-hollow-mask-purple-flames",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Purple Flames Only: The Hollow Mask Remnant Engine",
+  "short": "Force every Breach flame to be purple, make them stronger, and halve the Spirit they cost with a 1 ex helmet.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Known on the live ladder: 405/27,018 Acolytes of Chayula wear The Hollow Mask (1.5%, poe.ninja, 2026-12-29). No character opened; the purple-only version was not counted.",
+  "tags": [
+    "Off-Meta",
+    "Remnants",
+    "Extra Chaos",
+    "Cheap"
+  ],
+  "primaryIcons": [
+    "Into the Breach",
+    "The Hollow Mask",
+    "Lucid Dreaming",
+    "Remnant Potency"
+  ],
+  "keyUniques": [
+    "The Hollow Mask"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Into the Breach",
+    "The Hollow Mask",
+    "Lucid Dreaming",
+    "Remnant Potency",
+    "Abundant Remnants II",
+    "Mana Remnants",
+    "Wildwood's Gifts",
+    "Remnant Attraction",
+    "Vigorous Remnants",
+    "Empowering Remnants"
+  ],
+  "flow": [
+    [
+      "[[Into the Breach]]",
+      "Flames appear around you"
+    ],
+    [
+      "[[Lucid Dreaming]]: purple",
+      "All flames give extra Chaos, 50% stronger"
+    ],
+    [
+      "[[The Hollow Mask]]",
+      "80-100% Reservation Efficiency for Remnant skills"
+    ],
+    [
+      "[[Remnant Potency]] + [[Abundant Remnants II]]",
+      "More flames, bigger buff"
+    ]
+  ],
+  "mechanics": [
+    "A purple flame gives 7% of damage as extra Chaos for 8 seconds and stacks 10 times: <b>70% at base</b>, and about 105% with the 50% stronger flames of [[Lucid Dreaming]].",
+    "[[The Hollow Mask]] nearly halves the reservation, so a second Remnant skill such as [[Mana Remnants]] fits. Its own [[Wildwood's Gifts]] is one more option.",
+    "The tree supports it: [[Remnant Attraction]] (<code>d=15</code>), [[Vigorous Remnants]] (<code>d=14</code>), [[Empowering Remnants]] (<code>d=16</code>, 15% chance to grant effects twice)."
+  ],
+  "caveats": [
+    "You must keep walking over flames. On stationary bosses the uptime drops.",
+    "The mask costs 10% to all Elemental Resistances.",
+    "Choosing purple removes the red and blue flames, so Life and Mana recovery needs another source."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

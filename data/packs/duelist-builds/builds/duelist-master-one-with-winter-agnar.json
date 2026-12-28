@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-master-one-with-winter-agnar",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Freeze Twice: Agnar with One with Winter",
+  "short": "Freeze a target, spend the Freeze for a payoff, and still have one more use left in the same Freeze.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Duelist sc_trade, 2026-12-25).",
+  "tags": [
+    "Off-Meta",
+    "Freeze",
+    "Corrupted Blood",
+    "Mutewind"
+  ],
+  "primaryIcons": [
+    "One with Winter",
+    "Agnar",
+    "Sevira's Malice",
+    "Fangs of Agnar"
+  ],
+  "keyUniques": [
+    "Agnar"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "One with Winter",
+    "Agnar",
+    "Sevira's Malice",
+    "Fangs of Agnar",
+    "Corrupted Blood",
+    "Lessons in War",
+    "Cyclone"
+  ],
+  "flow": [
+    [
+      "[[Agnar]]",
+      "Up to 5 Cold damage per level, freezes fast"
+    ],
+    [
+      "Enemy is Frozen",
+      "Agnar penetrates 50% Cold Resistance"
+    ],
+    [
+      "[[One with Winter]]",
+      "Freeze can be Consumed 1 extra time"
+    ],
+    [
+      "[[Sevira's Malice]]",
+      "60% of damage as [[Corrupted Blood]] per Freeze spent"
+    ]
+  ],
+  "mechanics": [
+    "At level 90 [[Agnar]] adds 270 to 450 Cold damage per hit, has 62% increased Immobilisation buildup and its Leech also works from Cold damage.",
+    "[[One with Winter]] is in the Mutewind branch behind [[Lessons in War]]. By default a Freeze can be Consumed once, plus 1 more time on Rare and 2 more on Unique enemies (game keyword). This notable adds one on top, and [[Sevira's Malice]] is the natural spender, since it fits any skill that hits.",
+    "Checked in the support list: [[Cyclone]] accepts [[Sevira's Malice]]. The supported skill must hit and must not Consume Freeze already."
+  ],
+  "caveats": [
+    "No cached price for [[Sevira's Malice]], so the real budget is unknown. [[Agnar]] itself is about 2.2 div.",
+    "While you hold a Freeze to keep the 50% penetration you want <b>not</b> to spend it. Two charges soften that conflict but do not remove it.",
+    "Bosses freeze slowly, so expect one or two payoffs per phase."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

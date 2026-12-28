@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-acolyte-withering-eviscerate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Acolyte Eviscerate with Breach Flames",
+  "short": "A sword Monk: Greentusk makes every hit count as a Parry punish, Eviscerate jumps across the room, Breach flames add Chaos damage.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Pro Proof: the only sampled Monk plays it; sample too small (n=1 Monk sc_trade, 2026-12-27). Live ladder: 27,018 Acolytes of Chayula (2026-12-29), skill share not counted.",
+  "tags": [
+    "Pro Proof",
+    "Sword",
+    "Remnants",
+    "Chaos Inoculation"
+  ],
+  "primaryIcons": [
+    "Eviscerate",
+    "Greentusk",
+    "Into the Breach",
+    "Lucid Dreaming"
+  ],
+  "keyUniques": [
+    "Greentusk"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Eviscerate",
+    "Greentusk",
+    "Into the Breach",
+    "Lucid Dreaming",
+    "Engage",
+    "Rending Dash",
+    "Vorana's Siege",
+    "Close Combat II",
+    "Momentum",
+    "Chaos Attunement",
+    "Withering Touch",
+    "Sap of Nightmares",
+    "Morior Invictus",
+    "Benevolence"
+  ],
+  "flow": [
+    [
+      "[[Engage]] / [[Rending Dash]]",
+      "Frenzy Charges"
+    ],
+    [
+      "[[Eviscerate]]",
+      "3 strikes per charge, more on kills"
+    ],
+    [
+      "[[Greentusk]]",
+      "All hits count as consuming Parried"
+    ],
+    [
+      "[[Into the Breach]]",
+      "Purple flames: 7% extra Chaos each, up to 10"
+    ]
+  ],
+  "mechanics": [
+    "[[Eviscerate]] adds more strikes when it kills (1 Normal, 2 Magic, 3 Rare or Unique), so dense maps feed it. Links seen: [[Vorana's Siege]], [[Close Combat II]], [[Momentum]], [[Chaos Attunement]], [[Withering Touch]].",
+    "[[Lucid Dreaming]] makes Remnants 50% stronger, [[Sap of Nightmares]] lets Leech work from Chaos damage.",
+    "The reference character has Chaos Inoculation, 9.6k Energy Shield and 71.6k EHP at level 98."
+  ],
+  "caveats": [
+    "The reference character wears Mageblood, [[Morior Invictus]] and [[Benevolence]]. Only [[Greentusk]] (about 5 ex) is needed for the mechanic.",
+    "The tree route for a sword Monk was not mapped yet. Check it in PoB before you start."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "림크리트_ (Lv98 Acolyte of Chayula)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EB%85%B8%EC%9D%B8%EC%9D%84%EB%AC%B6%EC%9C%BC%EB%A9%B4%ED%83%80%EC%9D%B4%ED%8B%80-6519/%EB%A6%BC%ED%81%AC%EB%A6%AC%ED%8A%B8_",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

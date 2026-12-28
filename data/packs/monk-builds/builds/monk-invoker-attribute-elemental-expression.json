@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-invoker-attribute-elemental-expression",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Every Attribute Counts: Pillar of the Caged God",
+  "short": "One staff that rewards Strength, Dexterity and Intelligence at once, plus a trigger whose element depends on your attributes.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Monk sc_trade, 2026-12-27). Not compared with a rare quarterstaff.",
+  "tags": [
+    "Off-Meta",
+    "Attribute Stacking",
+    "Critical",
+    "Quarterstaff"
+  ],
+  "primaryIcons": [
+    "Pillar of the Caged God",
+    "Hand of Wisdom and Action",
+    "Elemental Expression",
+    "Astramentis"
+  ],
+  "keyUniques": [
+    "Pillar of the Caged God",
+    "Hand of Wisdom and Action",
+    "Astramentis"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Pillar of the Caged God",
+    "Hand of Wisdom and Action",
+    "Elemental Expression",
+    "Astramentis",
+    "...and Scatter Them to the Winds",
+    "Sunder my Enemies..."
+  ],
+  "flow": [
+    [
+      "[[Astramentis]]",
+      "+50-100 to all Attributes"
+    ],
+    [
+      "[[Pillar of the Caged God]]",
+      "Damage, speed and area per 10"
+    ],
+    [
+      "[[Hand of Wisdom and Action]]",
+      "More speed and flat Lightning"
+    ],
+    [
+      "[[Elemental Expression]]",
+      "Explosion on every melee Critical Hit"
+    ]
+  ],
+  "mechanics": [
+    "[[Pillar of the Caged God]] (about 3 ex): 10% increased Weapon damage per 10 Strength, 1% Attack Speed per 10 Dexterity, 1% Area per 10 Intelligence.",
+    "[[Hand of Wisdom and Action]] (about 17 ex): 1% Attack Speed per 20 Dexterity and 1-10 Lightning damage per 20 Intelligence.",
+    "[[...and Scatter Them to the Winds]] triggers [[Elemental Expression]] on melee crits: Strength leans to fire, Dexterity to lightning, Intelligence to a cold wave. [[Sunder my Enemies...]] lets those crits ignore resistances."
+  ],
+  "caveats": [
+    "The staff has no flat Physical damage of its own beyond the base, so 10% per 10 Strength must be large to matter. Compare it with a good rare in PoB before buying anything else.",
+    "You need crits for [[Elemental Expression]], and none of these uniques gives any. Critical chance has to come from the tree and rares."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

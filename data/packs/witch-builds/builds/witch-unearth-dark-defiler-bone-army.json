@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-unearth-dark-defiler-bone-army",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Unearth: Every Skeleton Scrap Adds 5% Chaos",
+  "short": "Unearth builds up to 20 Bone Constructs, and The Dark Defiler turns each Undead Minion into 5% extra Chaos damage for your spells.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist",
+    "Lich"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "physical",
+    "staff"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=28 Witch sc_trade, 2026-12-27). Not compared with a rare sceptre and amulet.",
+  "tags": [
+    "Off-Meta",
+    "Minions",
+    "Extra Chaos",
+    "Corpses"
+  ],
+  "primaryIcons": [
+    "Unearth",
+    "The Dark Defiler",
+    "Bonemeld",
+    "Empowering Remains"
+  ],
+  "keyUniques": [
+    "The Dark Defiler",
+    "Bonemeld"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Lich",
+    "Unearth",
+    "The Dark Defiler",
+    "Bonemeld",
+    "Empowering Remains",
+    "Detonate Dead",
+    "Meat Shield II"
+  ],
+  "flow": [
+    [
+      "[[Unearth]]",
+      "Corpses become Bone Constructs (15 s)"
+    ],
+    [
+      "[[The Dark Defiler]]",
+      "5% of damage as Chaos per Undead Minion"
+    ],
+    [
+      "[[Bonemeld]]",
+      "+1% Block and +50 Armour per Undead"
+    ],
+    [
+      "[[Detonate Dead]] or [[Unearth]] again",
+      "Your own spells carry the bonus"
+    ]
+  ],
+  "mechanics": [
+    "[[Unearth]] allows 20 Bone Constructs at gem level 20, and they are Undead. With [[The Dark Defiler]] that is up to <b>100% of damage as extra Chaos</b> before any Zombies.",
+    "[[Bonemeld]] adds +1% Block and +50 Armour for each of the same bodies, so one mechanic feeds both damage and defence. Both items cost about 1 ex.",
+    "The Constructs only need to exist. [[Meat Shield II]] style survival matters more than their damage."
+  ],
+  "caveats": [
+    "No corpses means no Constructs. On a lone boss, dead Reviving Minions give only one Construct each, so keep a few cheap skeletons around.",
+    "[[Bonemeld]] makes Minions revive 30-50% slower, which works against that boss plan.",
+    "The bonus drops as Constructs die or time out. Expect an average well below the 100% cap."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

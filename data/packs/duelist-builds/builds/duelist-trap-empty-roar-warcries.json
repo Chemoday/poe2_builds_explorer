@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-trap-empty-roar-warcries",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: The Empty Roar with Warcries",
+  "short": "It makes everything Empowered, and it forbids the skills that players use to Empower.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Knight"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Verified by the item text and the Empowered Skills keyword.",
+  "tags": [
+    "Trap",
+    "Warcry",
+    "Mace"
+  ],
+  "primaryIcons": [
+    "The Empty Roar",
+    "Seismic Cry",
+    "Infernal Cry"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Knight",
+    "The Empty Roar",
+    "Seismic Cry",
+    "Infernal Cry",
+    "Intimidate",
+    "Crushing Fear",
+    "Bolstering Yell",
+    "Weapon Mastery: Ruin"
+  ],
+  "flow": [
+    [
+      "[[The Empty Roar]]",
+      "All attacks count as Empowered"
+    ],
+    [
+      "Same item",
+      "Cannot use Warcries"
+    ],
+    [
+      "Result",
+      "[[Infernal Cry]], [[Seismic Cry]], [[Intimidate]] are dead gems"
+    ]
+  ],
+  "mechanics": [
+    "Empowered has no bonus of its own. Only notables and supports that name Empowered attacks gain from the mace, for example [[Crushing Fear]] and [[Bolstering Yell]].",
+    "The extra effects of a Warcry, such as the additional Aftershock from [[Seismic Cry]], do not come with it. You get the label, not the Warcry."
+  ],
+  "caveats": [
+    "A Warcry on a weapon set without the mace should still work, but its buff then belongs to that Warcry, not to this item. Check in game before you plan around the swap.",
+    "[[Weapon Mastery: Ruin]] (Warcries Empower one more attack) is wasted while you hold it."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

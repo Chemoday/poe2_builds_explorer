@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-knight-squire-eviscerate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Knight and Squire: Eviscerate with a Shock Banner",
+  "short": "The Squire soaks hits, Kalguuran runes shock the pack, Eviscerate finishes it.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Pro Proof: 1 character; sample too small (n=1 Duelist sc_trade, 2026-12-25). Live ladder: 20,294 Knights (2026-12-29), skill share not counted.",
+  "tags": [
+    "Pro Proof",
+    "Companion",
+    "Banner",
+    "Sword"
+  ],
+  "primaryIcons": [
+    "Summon Squire",
+    "Eviscerate",
+    "Kalguuran Standard",
+    "Agnar"
+  ],
+  "keyUniques": [
+    "Agnar",
+    "Greentusk"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Summon Squire",
+    "Eviscerate",
+    "Kalguuran Standard",
+    "Agnar",
+    "Esteemed Mentor",
+    "Bannerlord",
+    "Engage",
+    "Rending Dash",
+    "Greentusk",
+    "Giant's Blood",
+    "Iron Reflexes",
+    "Romira's Requital",
+    "Shock"
+  ],
+  "flow": [
+    [
+      "[[Esteemed Mentor]]",
+      "[[Summon Squire]] fights beside you"
+    ],
+    [
+      "[[Bannerlord]]",
+      "[[Kalguuran Standard]] runes explode"
+    ],
+    [
+      "[[Engage]] / [[Rending Dash]]",
+      "Frenzy Charges"
+    ],
+    [
+      "[[Eviscerate]]",
+      "Strikes jump between enemies"
+    ]
+  ],
+  "mechanics": [
+    "Hiddenpoolchamp (Lv97, 10.6k EHP) dual wields [[Agnar]] and [[Greentusk]] with [[Giant's Blood]] and [[Iron Reflexes]].",
+    "His [[Summon Squire]] uses [[Romira's Requital]], so part of each Hit goes to the companion instead of you. The Squire already takes 80% less damage.",
+    "[[Kalguuran Standard]] does not use your weapon, so it keeps working whatever sword you hold. It builds Electrocution; he adds the [[Shock]] support to it."
+  ],
+  "caveats": [
+    "10.6k EHP at level 97 is low. He also wears Headhunter, which carries his mapping.",
+    "[[Eviscerate]] needs a Frenzy Charge for every use."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Hiddenpoolchamp (Lv97 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/_Marejo_-2203/Hiddenpoolchamp",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

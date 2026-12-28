@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-weeping-black-immortal-zombies",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ten Zombies That Never Leave and Never Die",
+  "short": "Hand of Weeping Black makes every zombie free, Empowered and permanent. Umbilicus Immortalis stops them from being killed.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist",
+    "Lich"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=28 Witch sc_trade, 2026-12-27). Not compared with a rare sceptre.",
+  "tags": [
+    "Off-Meta",
+    "Minions",
+    "Starter",
+    "Cheap"
+  ],
+  "primaryIcons": [
+    "Hand of Weeping Black",
+    "Raise Zombie",
+    "Umbilicus Immortalis",
+    "Restless Dead"
+  ],
+  "keyUniques": [
+    "Hand of Weeping Black",
+    "Umbilicus Immortalis"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Lich",
+    "Hand of Weeping Black",
+    "Raise Zombie",
+    "Umbilicus Immortalis",
+    "Restless Dead",
+    "Feeding Frenzy II",
+    "Minion Mastery",
+    "Heft",
+    "Minion Splash II"
+  ],
+  "flow": [
+    [
+      "[[Hand of Weeping Black]]",
+      "No corpse, no charge, infinite duration"
+    ],
+    [
+      "[[Raise Zombie]] x10",
+      "Always Empowered"
+    ],
+    [
+      "[[Umbilicus Immortalis]]",
+      "Undead Minions cannot be killed"
+    ],
+    [
+      "Life Flask",
+      "Heals the zombies too"
+    ]
+  ],
+  "mechanics": [
+    "An Empowered zombie takes 30% less damage, moves 25% faster and has 253% more Hit damage at gem level 20 (game data). [[Hand of Weeping Black]] gives that to all ten with no Power Charges.",
+    "[[Umbilicus Immortalis]]: Undead cannot be killed but deal 5% less damage per 5% missing Life. Its Life Flask effect also covers Minions, which fixes exactly that penalty.",
+    "Both uniques cost about 1 ex and need only level 24-26, so this also works as a leveling build. Supports checked: [[Feeding Frenzy II]], [[Minion Mastery]], [[Heft]], [[Minion Splash II]]."
+  ],
+  "caveats": [
+    "Every cast hits you for <b>20% of maximum Life plus Energy Shield</b> as Physical damage. Raise the army before a fight, never during one.",
+    "The sceptre has <b>no Spirit</b>, so auras and Spirit minions must come from other gear.",
+    "If a zombie is unkillable at 1 Life it does almost no damage. Zombie Life and flask uptime decide how good this is on bosses."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

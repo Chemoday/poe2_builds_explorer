@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-abyssal-umbral-frost-souls",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Umbral Well: Frost Mages You Never Summon",
+  "short": "Reserve Spirit for Skeletal Frost Mages, get no skeletons, and gain 10% of your damage as extra Cold for each one instead.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Live ladder: 39/427 Abyssal Liches have Skeletal Frost Mage (poe.ninja, 2026-12-29), so the soul trick is known there. One character opened; the Enfolding Dawn version was not seen.",
+  "tags": [
+    "Pro Proof",
+    "Spirit Stacking",
+    "Extra Cold",
+    "Abyssal Lich"
+  ],
+  "primaryIcons": [
+    "Umbral Well",
+    "Skeletal Frost Mage",
+    "Enfolding Dawn",
+    "Bones of Ullr"
+  ],
+  "keyUniques": [
+    "Enfolding Dawn",
+    "Bones of Ullr"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Umbral Well",
+    "Skeletal Frost Mage",
+    "Enfolding Dawn",
+    "Bones of Ullr",
+    "Spirit",
+    "Umbral Souls",
+    "The Watcher in the Dark",
+    "Eviscerate",
+    "Agnar",
+    "Greentusk",
+    "Abyssal Lich"
+  ],
+  "flow": [
+    [
+      "Max [[Spirit]]",
+      "[[Enfolding Dawn]] +100, [[Bones of Ullr]] cheaper Undead"
+    ],
+    [
+      "[[Skeletal Frost Mage]]",
+      "About 39 Spirit each at gem level 20"
+    ],
+    [
+      "[[Umbral Well]]",
+      "Each one is an [[Umbral Souls]] stack"
+    ],
+    [
+      "+10% as extra Cold per soul",
+      "Works for spells and attacks alike"
+    ]
+  ],
+  "mechanics": [
+    "[[Umbral Well]] (Abyssal Lich) replaces every Skeletal Minion with a soul. Frost Mage souls give <b>10% of damage as extra Cold</b>. Other souls: Reaver 20% Impale magnitude, Arsonist 20% Ignite magnitude, Cleric 15% maximum Energy Shield.",
+    "[[Enfolding Dawn]] (+100 Spirit) and [[Bones of Ullr]] (20-30% reservation efficiency for skills that create Undead) both cost about 1 ex. [[The Watcher in the Dark]] is a staff route with +133 Spirit.",
+    "Live proof: __Elfriede__ (Lv96, 8.7k Energy Shield, 27k EHP) runs Frost Mage souls and [[Bones of Ullr]] under an [[Eviscerate]] setup with [[Agnar]] and [[Greentusk]]."
+  ],
+  "caveats": [
+    "[[Enfolding Dawn]] removes the inherent bonus from Intelligence, which hurts a Mana or caster Witch.",
+    "You have no skeletons at all. Offerings lose their skeleton targets and Undead-count items count nothing.",
+    "[[The Watcher in the Dark]] has 18% reduced Cast Speed."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "__Elfriede__ (Lv96 Abyssal Lich)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/zetto46-0080/__Elfriede__",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

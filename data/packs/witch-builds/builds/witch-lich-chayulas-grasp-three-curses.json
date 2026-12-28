@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-lich-chayulas-grasp-three-curses",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Chayula's Grasp: Three Curses, 90% Extra Chaos",
+  "short": "Gloves grant a Breach hand spell that gains 30% extra Chaos per Curse on the target. A Lich keeps three Curses on everything, forever.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live ladder (item only): 52/4,756 Liches wear Dreamer's Benediction (1.1%, poe.ninja, 2026-12-29). No character opened, so it is unknown whether they use the granted skill.",
+  "tags": [
+    "Off-Meta",
+    "Curse",
+    "Hazard",
+    "Cheap"
+  ],
+  "primaryIcons": [
+    "Dreamer's Benediction",
+    "Chayula's Grasp",
+    "Incessant Cacophony",
+    "Whispers of Doom"
+  ],
+  "keyUniques": [
+    "Dreamer's Benediction"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Dreamer's Benediction",
+    "Chayula's Grasp",
+    "Incessant Cacophony",
+    "Whispers of Doom",
+    "Despair",
+    "Zone of Control",
+    "Master of Hexes",
+    "Spell Cascade",
+    "Unleash",
+    "Chaos Mastery",
+    "Withering Touch",
+    "Considered Casting"
+  ],
+  "flow": [
+    [
+      "[[Dreamer's Benediction]]",
+      "Grants [[Chayula's Grasp]]"
+    ],
+    [
+      "[[Incessant Cacophony]]",
+      "+1 Curse, infinite duration"
+    ],
+    [
+      "[[Whispers of Doom]] (<code>d=15</code>)",
+      "+1 more Curse"
+    ],
+    [
+      "3 Curses",
+      "+90% of damage as extra Chaos"
+    ]
+  ],
+  "mechanics": [
+    "[[Chayula's Grasp]] gains <b>30% of damage as extra Chaos per Curse</b> on the target. It already deals Physical and Chaos damage, costs no Mana and places up to 5 hands at skill level 20.",
+    "[[Incessant Cacophony]] makes Curses permanent, so you cast [[Despair]] once. [[Zone of Control]] (<code>d=12</code>) and [[Master of Hexes]] (<code>d=16</code>) add magnitude; the shorter duration of the latter no longer matters.",
+    "The gloves cost about 1 ex. Supports checked: [[Spell Cascade]], [[Unleash]], [[Chaos Mastery]], [[Withering Touch]], [[Considered Casting]]."
+  ],
+  "caveats": [
+    "The gloves grant the skill at level 13. Without + levels the base damage stays low, so [[Chaos Mastery]] and + Chaos Spell levels are important.",
+    "Hands deal 80% less damage if something other than you destroys them within 0.5 seconds.",
+    "[[Whispers of Doom]] doubles Curse activation delay."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-acolyte-keeper-of-the-flame-duo",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Two Monks for One: Keeper of the Flame",
+  "short": "Summon a companion that uses your Quarterstaff skills, train each other with every hit, and swap places when it gets dangerous.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Monk sc_trade, 2026-12-27).",
+  "tags": [
+    "Off-Meta",
+    "Companion",
+    "Quarterstaff"
+  ],
+  "primaryIcons": [
+    "Keeper of the Flame",
+    "Shared Teachings",
+    "Dreamer's Path",
+    "Whirling Assault"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Keeper of the Flame",
+    "Shared Teachings",
+    "Dreamer's Path",
+    "Whirling Assault",
+    "Tempest Flurry",
+    "Flame Training",
+    "Into the Breach"
+  ],
+  "flow": [
+    [
+      "[[Keeper of the Flame]]",
+      "Companion uses socketed Quarterstaff skills"
+    ],
+    [
+      "Socket more skills",
+      "+20% more damage per socketed skill"
+    ],
+    [
+      "[[Shared Teachings]]",
+      "Your hits train the Keeper, his train you"
+    ],
+    [
+      "[[Dreamer's Path]]",
+      "Swap bodies, the old one explodes"
+    ]
+  ],
+  "mechanics": [
+    "[[Keeper of the Flame]] is a Reviving Companion that performs the Quarterstaff skills you give it, and it deals 20% more damage for each one socketed.",
+    "[[Dreamer's Path]] is an escape and an attack: you take the Keeper's position and your old body explodes for Chaos damage.",
+    "Fast hits like [[Tempest Flurry]] or [[Whirling Assault]] keep [[Flame Training]] rolling on both sides."
+  ],
+  "caveats": [
+    "Using [[Dreamer's Path]] sacrifices the Keeper until he revives, so plan it as a panic button.",
+    "The Keeper needs his own damage scaling. Without it he is a helper, not half of your damage.",
+    "It costs a Spirit reservation that competes with [[Into the Breach]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

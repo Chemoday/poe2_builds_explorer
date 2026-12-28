@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-master-berek-cyclone",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Berek's Grip Cyclone",
+  "short": "A ring makes Cyclone act as if it always stood on Shocked Ground: 50% extra Lightning damage and Shock with no setup.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "Known on the live ladder: 1,396/56,566 Masters at Arms have Berek's Grip + Cyclone (2.5%, poe.ninja, 2026-12-29). One character opened (twatteeeyyy), Cyclone is his main skill.",
+  "tags": [
+    "Pro Proof",
+    "Cyclone",
+    "Wind",
+    "Shock"
+  ],
+  "primaryIcons": [
+    "Cyclone",
+    "Berek's Grip",
+    "Wake of Destruction",
+    "Perpetual Motion"
+  ],
+  "keyUniques": [
+    "Berek's Grip"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Cyclone",
+    "Berek's Grip",
+    "Wake of Destruction",
+    "Perpetual Motion",
+    "Berek's Pass",
+    "Greentusk",
+    "Berek's Respite",
+    "Flash Storm",
+    "Blade Conduit",
+    "Catalysing Elements"
+  ],
+  "flow": [
+    [
+      "[[Berek's Grip]]",
+      "Wind skills count as boosted by Shocked Ground"
+    ],
+    [
+      "[[Cyclone]]",
+      "Gains 50% of damage as that element"
+    ],
+    [
+      "[[Berek's Pass]] in the other slot",
+      "Adds the Chilled Ground boost"
+    ],
+    [
+      "[[Greentusk]] + Leech",
+      "Damage and recovery while spinning"
+    ]
+  ],
+  "mechanics": [
+    "[[Cyclone]] is a Wind skill that takes the element of ground it touches. [[Berek's Grip]] (about 77 ex) removes the need for real ground. [[Berek's Pass]] (about 15 ex) and [[Berek's Respite]] (about 30 ex) do the same for Chilled and Ignited Ground.",
+    "[[Perpetual Motion]] (<code>d=15</code>) makes channelling cheaper and halves Stuns, [[Flash Storm]] (<code>d=17</code>) adds 15% Lightning penetration.",
+    "Cheap alternative without the ring: [[Wake of Destruction]] (about 1 ex) drops real Shocked Ground as you move, and [[Blade Conduit]] places it on demand."
+  ],
+  "caveats": [
+    "Two rings should mean two elements, but check in game that [[Cyclone]] takes both boosts at once.",
+    "[[Catalysing Elements]] asks for a boost from an <b>allied Elemental Ground Surface</b>. The rings are not a surface, so use it with [[Wake of Destruction]] instead.",
+    "[[Cyclone]] moves 40% slower and the opened character has only 11.5k EHP."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "twatteeeyyy (Lv99 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/kragoh-0104/twatteeeyyy",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

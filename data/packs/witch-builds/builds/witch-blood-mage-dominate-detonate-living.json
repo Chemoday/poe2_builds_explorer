@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-blood-mage-dominate-detonate-living",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Dominate, Reserve, Detonate",
+  "short": "Curse a pack with Dominate, Whispers of the Flesh locks part of its Life, then Detonate Living blows up whoever falls into Culling range.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Blood Mage"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=28 Witch sc_trade, 2026-12-27), 0/4 Blood Mages used Dominate.",
+  "tags": [
+    "Off-Meta",
+    "Curse",
+    "Culling",
+    "Corpse Explosion"
+  ],
+  "primaryIcons": [
+    "Dominate",
+    "Whispers of the Flesh",
+    "Detonate Living",
+    "Hex Bloom"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Dominate",
+    "Whispers of the Flesh",
+    "Detonate Living",
+    "Hex Bloom",
+    "Dominion of Blood",
+    "Sanguimancy",
+    "Runic Ward",
+    "Exsanguinate"
+  ],
+  "flow": [
+    [
+      "[[Dominate]]",
+      "Area Curse: up to -49% Chaos Resistance"
+    ],
+    [
+      "[[Whispers of the Flesh]]",
+      "Cursed targets have 15% of Life Reserved"
+    ],
+    [
+      "[[Detonate Living]]",
+      "Culls and explodes in 2.6 m"
+    ],
+    [
+      "Slain monsters",
+      "Fight for you for 15 seconds"
+    ]
+  ],
+  "mechanics": [
+    "[[Dominion of Blood]] grants [[Dominate]]. Anything that dies while Cursed is raised on your side for 15 seconds.",
+    "[[Whispers of the Flesh]] also applies 100% reduced Life Regeneration to everything you Curse. Both notables start from [[Sanguimancy]], so they fit in one Ascendancy.",
+    "[[Detonate Living]] only works on enemies under the Culling Strike threshold (35% Normal, 20% Magic, 10% Rare, 5% Unique) and pays with [[Runic Ward]], not Mana. [[Hex Bloom]] on [[Dominate]] spreads the Curse from each death."
+  ],
+  "caveats": [
+    "Check in game whether Reserved Life brings an enemy closer to the Culling threshold. If it does, this is excellent; if not, it is only a comfortable clear combo.",
+    "You need a steady Runic Ward source or [[Detonate Living]] goes silent.",
+    "Do not count on raising bosses, and they only meet the threshold at 5% Life. Bring a separate boss spell such as [[Exsanguinate]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 1,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

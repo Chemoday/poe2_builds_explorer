@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-trap-eternal-life-free-life-costs",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Free Life Costs with Eternal Life",
+  "short": "Old idea: Life cannot change, so skills with a Life cost are free. Patch 1.0.0c closed it.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified by the official 1.0.0c patch note.",
+  "tags": [
+    "Trap",
+    "Patched",
+    "Energy Shield"
+  ],
+  "primaryIcons": [
+    "Eternal Life",
+    "Blood Magic",
+    "Lifetap"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Eternal Life",
+    "Blood Magic",
+    "Lifetap",
+    "Bursting Decay"
+  ],
+  "flow": [
+    [
+      "[[Eternal Life]]",
+      "Life cannot change with Energy Shield up"
+    ],
+    [
+      "Skill with a Life cost",
+      "Before 1.0.0c: cast for nothing"
+    ],
+    [
+      "Since 1.0.0c",
+      "You cannot use a skill you cannot pay for"
+    ]
+  ],
+  "mechanics": [
+    "Patch 1.0.0c: <i>Fixed a bug where you were able to use Skills with Life costs when Lich's Eternal Life was preventing you being able to actually pay the cost.</i>",
+    "So [[Blood Magic]] and [[Lifetap]] do not make casts free on this Lich. They can stop you from casting."
+  ],
+  "caveats": [
+    "Older guides and videos may still show the bug. Check the patch date first.",
+    "Guide idea still open: items that drain Life, such as [[Bursting Decay]] (about 8 div), should be harmless under [[Eternal Life]], but this was not tested in game."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

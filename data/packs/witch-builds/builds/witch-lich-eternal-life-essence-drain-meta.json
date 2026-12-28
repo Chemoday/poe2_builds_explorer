@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-lich-eternal-life-essence-drain-meta",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Eternal Life Essence Drain Lich",
+  "short": "High Energy Shield Lich: Life is frozen while Energy Shield is up, Essence Drain and Contagion kill the screen.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "League Meta inside the local sample: 7/8 Lich sc_trade (fetched 2026-12-25 to 2026-12-27). Live ladder: 4,756 Liches (2026-12-29), archetype share not counted.",
+  "tags": [
+    "League Meta",
+    "Chaos DoT",
+    "Energy Shield"
+  ],
+  "primaryIcons": [
+    "Essence Drain",
+    "Contagion",
+    "Eternal Life",
+    "Crystalline Phylactery"
+  ],
+  "keyUniques": [
+    "Atziri's Disdain",
+    "Nascent Hope"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Essence Drain",
+    "Contagion",
+    "Eternal Life",
+    "Crystalline Phylactery",
+    "Despair",
+    "Whispers of Doom",
+    "Soulrend",
+    "Soulless Form",
+    "Atziri's Disdain",
+    "Nascent Hope"
+  ],
+  "flow": [
+    [
+      "[[Contagion]] + [[Essence Drain]]",
+      "Chaos damage over time spreads through packs"
+    ],
+    [
+      "[[Despair]] + [[Whispers of Doom]]",
+      "Two Curses, lower Chaos Resistance"
+    ],
+    [
+      "[[Eternal Life]]",
+      "Life cannot change while Energy Shield holds"
+    ],
+    [
+      "[[Crystalline Phylactery]]",
+      "Doubles the jewel placed in it"
+    ]
+  ],
+  "mechanics": [
+    "7 of 8 sampled Liches play this: [[Essence Drain]] or [[Soulrend]] with [[Eternal Life]], [[Soulless Form]], [[Crystalline Phylactery]] and [[Whispers of Doom]] (<code>d=15</code>).",
+    "They reach 7.1k-12.3k Energy Shield and about 22k-35k EHP without Mageblood. One character shows 95.8k with it.",
+    "[[Soulless Form]] turns maximum Life into Mana Regeneration (6% per second), which is why a Life pool of 1.3k-1.9k is enough."
+  ],
+  "caveats": [
+    "[[Soulless Form]] also lets 10% of damage bypass Energy Shield, and [[Eternal Life]] stops working once Energy Shield is gone.",
+    "Chaos damage hits Energy Shield twice as hard in PoE2, so Chaos Resistance is not optional.",
+    "Skills with a Life cost are not free under [[Eternal Life]]: see the trap card in this pack."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Laxzethor (Lv97 Lich)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/StephanLogan-6314/Laxzethor",
+      "kind": "ninja"
+    },
+    {
+      "label": "Juan_one (Lv97 Lich)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/juanpereira2-7483/Juan_one",
+      "kind": "ninja"
+    },
+    {
+      "label": "StepLichImStuck (Lv92 Lich)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/HurricaneRunaan-4889/StepLichImStuck",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

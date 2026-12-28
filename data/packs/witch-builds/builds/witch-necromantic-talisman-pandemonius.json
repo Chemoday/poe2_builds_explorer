@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-necromantic-talisman-pandemonius",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Give Your Amulet to the Army",
+  "short": "Necromantic Talisman moves every amulet bonus to your Minions. Hand them The Pandemonius and Cold casters pierce 75% Cold Resistance.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist",
+    "Lich"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=28 Witch sc_trade, 2026-12-27). Not compared with a rare amulet.",
+  "tags": [
+    "Off-Meta",
+    "Minions",
+    "Cold Penetration",
+    "Keystone"
+  ],
+  "primaryIcons": [
+    "Necromantic Talisman",
+    "The Pandemonius",
+    "Skeletal Frost Mage",
+    "Beacon of Azis"
+  ],
+  "keyUniques": [
+    "The Pandemonius"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Lich",
+    "Necromantic Talisman",
+    "The Pandemonius",
+    "Skeletal Frost Mage",
+    "Beacon of Azis",
+    "Wardbound Minions",
+    "Relentless Fallen",
+    "Growing Swarm",
+    "Heart of Ice",
+    "Umbral Well"
+  ],
+  "flow": [
+    [
+      "[[Necromantic Talisman]] (<code>d=16</code>)",
+      "Amulet bonuses go to Minions"
+    ],
+    [
+      "[[The Pandemonius]]",
+      "Minions penetrate 75% Cold Resistance"
+    ],
+    [
+      "[[Skeletal Frost Mage]] / [[Wardbound Minions]]",
+      "Cold damage from many casters"
+    ],
+    [
+      "Frozen enemies",
+      "Elemental Resistances count as inverted"
+    ]
+  ],
+  "mechanics": [
+    "[[The Pandemonius]] (about 5 ex): Damage penetrates 75% Cold Resistance, and hits against Frozen enemies treat Elemental Resistances as inverted. Minions rarely get penetration this large.",
+    "Swap for [[Beacon of Azis]] (about 1 ex) if your Minions crit: their Critical Hits then ignore enemy Elemental Resistances for <b>all</b> elements, not only Cold.",
+    "The keystone is 16 steps from the Witch start, close to [[Relentless Fallen]] (<code>d=13</code>) and [[Growing Swarm]] (<code>d=16</code>)."
+  ],
+  "caveats": [
+    "You lose the whole amulet slot: Life, Spirit, Resistances and attributes on it no longer help you. [[Beacon of Azis]] would give its Spirit to Minions as well.",
+    "[[Heart of Ice]] is a granted skill, not a bonus. Check in game who gets it.",
+    "Do not combine it with [[Umbral Well]]: then there are no Frost Mages to buff."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-makoto-perfect-draw-tasalio",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Perfect Draw: Makoto on a Timer",
+  "short": "A sword that punishes missed timing. Hit every Perfect Draw and Tasalio stacks more damage each time.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Duelist sc_trade, 2026-12-25). Not compared with a rare sword.",
+  "tags": [
+    "Off-Meta",
+    "Perfect Timing",
+    "Chaos Conversion",
+    "High Skill"
+  ],
+  "primaryIcons": [
+    "Makoto",
+    "Perfect Draw",
+    "Tasalio's Rhythm"
+  ],
+  "keyUniques": [
+    "Makoto"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Makoto",
+    "Perfect Draw",
+    "Tasalio's Rhythm",
+    "Greentusk"
+  ],
+  "flow": [
+    [
+      "[[Perfect Draw]]",
+      "Dash, then slash with Perfect Timing"
+    ],
+    [
+      "[[Makoto]]",
+      "73% of Physical becomes Chaos"
+    ],
+    [
+      "[[Tasalio's Rhythm]]",
+      "More damage per successful timing"
+    ],
+    [
+      "Miss once",
+      "All stacks are gone"
+    ]
+  ],
+  "mechanics": [
+    "[[Makoto]] (about 3.9 div) has 300-350% increased Physical damage and converts 73% of it to Chaos for all Sword Skills, so Chaos scaling and Wither start to matter for a sword.",
+    "[[Perfect Draw]] Blocks hits while you channel and applies Parried, so the dangerous part of the animation is covered. [[Greentusk]] is <b>not</b> needed for that.",
+    "[[Tasalio's Rhythm]] (about 5 ex) also doubles the timing window at the start, then shortens it with every stack."
+  ],
+  "caveats": [
+    "Without a Perfect Timing in the recent past you gain Entropic Wasting: <b>100 Chaos damage per second for each stack</b>, one more every second. Do not stand idle in combat.",
+    "Missing the timing on <b>any</b> skill removes all of [[Tasalio's Rhythm]].",
+    "[[Perfect Draw]] ignores Attack Speed: its channel is at most 2.5 seconds. Attack Speed raises the slash's crit bonus instead."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

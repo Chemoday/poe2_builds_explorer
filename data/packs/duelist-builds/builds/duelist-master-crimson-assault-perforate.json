@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-master-crimson-assault-perforate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One-Second Bleeds: Crimson Assault Perforate",
+  "short": "Crimson Assault squeezes a Bleed into one second with 50% more magnitude and always Aggravated. Perforate reapplies it constantly.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Duelist sc_trade, 2026-12-25).",
+  "tags": [
+    "Off-Meta",
+    "Bleed",
+    "Keystone",
+    "Leech"
+  ],
+  "primaryIcons": [
+    "Crimson Assault",
+    "Perforate",
+    "Carnage Heart",
+    "Herald of Blood"
+  ],
+  "keyUniques": [
+    "Carnage Heart"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Crimson Assault",
+    "Perforate",
+    "Carnage Heart",
+    "Herald of Blood",
+    "Vaal Artefacts",
+    "Deep Cuts II",
+    "Magnified Area II",
+    "Close Combat II",
+    "Haemorrhage",
+    "Bleeding Out"
+  ],
+  "flow": [
+    [
+      "[[Perforate]]",
+      "Drill hits inflict Bleeding"
+    ],
+    [
+      "[[Crimson Assault]] (<code>d=12</code>)",
+      "Aggravated, 50% more, 1 second"
+    ],
+    [
+      "[[Vaal Artefacts]] / [[Carnage Heart]]",
+      "Leech while you stay close"
+    ],
+    [
+      "[[Herald of Blood]]",
+      "Clears the pack"
+    ]
+  ],
+  "mechanics": [
+    "[[Crimson Assault]] is only 12 steps from the Duelist start. Aggravated Bleeding always deals 100% extra damage, as if the target were moving.",
+    "The short duration rewards a skill that hits often. The Final Strike of [[Perforate]] is a drill with many hits, and Ready Stance skips straight to it.",
+    "[[Carnage Heart]] (about 2 ex) leeches 25% of Physical Attack damage. Supports checked: [[Deep Cuts II]], [[Magnified Area II]], [[Close Combat II]]."
+  ],
+  "caveats": [
+    "Stop hitting and the damage stops after a second. This is a face-tank style.",
+    "[[Haemorrhage]] gains almost nothing here: a one-second Bleed is already nearly instant. Choose one plan.",
+    "[[Carnage Heart]] has 20% reduced maximum Life, and [[Bleeding Out]] duration is mostly wasted."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

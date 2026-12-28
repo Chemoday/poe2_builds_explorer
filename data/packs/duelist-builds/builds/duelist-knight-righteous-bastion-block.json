@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-knight-righteous-bastion-block",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Blocked Damage Becomes Guard",
+  "short": "A shield Knight: every Block feeds Guard, and Block chance itself is your damage.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Combo not counted on the live ladder; sample too small (n=1 Duelist sc_trade, 2026-12-25).",
+  "tags": [
+    "Off-Meta",
+    "Block",
+    "Guard",
+    "Shield"
+  ],
+  "primaryIcons": [
+    "Righteous Bastion",
+    "Lay Siege",
+    "Shield Wall",
+    "Resonating Shield"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Righteous Bastion",
+    "Lay Siege",
+    "Shield Wall",
+    "Resonating Shield",
+    "Magma Barrier",
+    "Guard",
+    "Defender's Resolve",
+    "Swift Blocking",
+    "Flashy Parrying",
+    "Unstoppable Barrier",
+    "Shield Expertise",
+    "Lycosidae"
+  ],
+  "flow": [
+    [
+      "High Block chance",
+      "Tree, shield, [[Magma Barrier]]"
+    ],
+    [
+      "[[Righteous Bastion]]",
+      "25% of Blocked damage becomes [[Guard]]"
+    ],
+    [
+      "[[Lay Siege]] (<code>d=17</code>)",
+      "1% damage per 1% Block chance"
+    ],
+    [
+      "[[Shield Wall]] / [[Resonating Shield]]",
+      "Damage from shield Armour"
+    ]
+  ],
+  "mechanics": [
+    "Block notables are everywhere near the start: [[Defender's Resolve]] (<code>d=11</code>), [[Swift Blocking]] (<code>d=14</code>), [[Flashy Parrying]] and [[Unstoppable Barrier]] (<code>d=15</code>), [[Shield Expertise]] (<code>d=16</code>).",
+    "[[Shield Wall]] and [[Resonating Shield]] use the Armour on your shield, not your weapon, so one item gives defence and damage. [[Resonating Shield]] Blocks everything blockable while you channel.",
+    "[[Lycosidae]] (about 1 ex) doubles Accuracy and poisons attackers when you Block, a good leveling shield."
+  ],
+  "caveats": [
+    "Guard lasts 4 seconds and only one Guard Buff can exist. It helps against many hits, not against a single huge one.",
+    "The Poison from [[Lycosidae]] always uses 200 base damage, so it does not scale with your build.",
+    "Damage over time and unblockable slams ignore this whole plan."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

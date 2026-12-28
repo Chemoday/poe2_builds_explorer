@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-infernalist-hound-bomb-cast-on-minion-death",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hound Bombs: Order, Explode, Trigger, Repeat",
+  "short": "Command three Infernal Hounds to blow themselves up, let their deaths cast spells, then pay Runic Ward to bring them straight back.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 50/15,477 Infernalists have both Cast on Minion Death and Summon Infernal Hound (poe.ninja, 2026-12-29). One was opened (Aemeathcc): he uses both around a Mana shell, not as this bomb loop.",
+  "tags": [
+    "Rare on ladder",
+    "Minions",
+    "Trigger",
+    "Command"
+  ],
+  "primaryIcons": [
+    "Summon Infernal Hound",
+    "Cast on Minion Death",
+    "Eternal March",
+    "Loyal Pack"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Summon Infernal Hound",
+    "Cast on Minion Death",
+    "Eternal March",
+    "Loyal Pack",
+    "Gravedigger",
+    "Restless Dead",
+    "Empowering Remains",
+    "Mentorship",
+    "Last Gasp",
+    "Infernal Legion II",
+    "Meat Shield II"
+  ],
+  "flow": [
+    [
+      "[[Loyal Pack]]",
+      "Three [[Summon Infernal Hound]] companions"
+    ],
+    [
+      "Command: explode",
+      "Hounds die on the target"
+    ],
+    [
+      "[[Cast on Minion Death]]",
+      "Energy from each death casts Spells"
+    ],
+    [
+      "[[Eternal March]]",
+      "Runic Ward revives them instantly (4 s cooldown)"
+    ]
+  ],
+  "mechanics": [
+    "[[Cast on Minion Death]] gains Energy when <b>Persistent</b> Minions die, scaled by how tough the Minion is. A Hound counts, and with [[Loyal Pack]] there are three.",
+    "[[Eternal March]] is instant, has a 4-second cooldown and revives the strongest Minions first. [[Gravedigger]] (<code>d=11</code>) and [[Restless Dead]] (<code>d=13</code>) shorten the normal timer.",
+    "[[Empowering Remains]] (<code>d=10</code>) gives 40% increased Spell damage after a Minion dies, so your own casts improve too. [[Mentorship]] (<code>d=17</code>) doubles down on Command skills."
+  ],
+  "caveats": [
+    "[[Cast on Minion Death]] cannot hold Spells that create Minions, and weak Minions give an Energy penalty. Keep the Hounds levelled.",
+    "[[Last Gasp]] delays death, which can slow the loop. [[Infernal Legion II]] and [[Meat Shield II]] are compatible.",
+    "Runic Ward per revive is the real limit: 853 maximum cost at skill level 20."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Aemeathcc (Lv98 Infernalist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Vira-7106/Aemeathcc",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

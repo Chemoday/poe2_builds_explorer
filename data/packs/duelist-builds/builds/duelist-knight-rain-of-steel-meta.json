@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "duelist-knight-rain-of-steel-meta",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Rain of Steel Knight",
+  "short": "Heavy Stun enemies, fill Glory, drop fifteen swords from the sky and turn Honourbound while they land.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": false,
+  "status": "partial",
+  "statusNote": "League Meta on the live ladder: 1,776/20,294 Knights have Rain of Steel (8.8%, poe.ninja, 2026-12-29). Two characters opened, it is the main skill of both.",
+  "tags": [
+    "League Meta",
+    "Glory",
+    "Heavy Stun",
+    "Sword"
+  ],
+  "primaryIcons": [
+    "Rain of Steel",
+    "Honourbound",
+    "Lead the Crusade",
+    "Throne of Blades"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Rain of Steel",
+    "Honourbound",
+    "Lead the Crusade",
+    "Throne of Blades",
+    "Honourbound Blade",
+    "Everlasting Glory",
+    "Knight of Tarcus",
+    "Oathsworn",
+    "Rending Dash",
+    "Sandblast",
+    "Perforate"
+  ],
+  "flow": [
+    [
+      "[[Lead the Crusade]]",
+      "3 Glory every 2 s for every Glory skill"
+    ],
+    [
+      "Heavy Stun",
+      "200% of monster Power as Glory"
+    ],
+    [
+      "[[Rain of Steel]] (40 Glory)",
+      "15 swords, each leaves a Buried Blade"
+    ],
+    [
+      "[[Honourbound]]",
+      "4 Valour per 10 Glory spent"
+    ]
+  ],
+  "mechanics": [
+    "Each cast spends 40 Glory and returns 16 Valour, so [[Rain of Steel]] also starts [[Honourbound Blade]] waves on your Strikes.",
+    "The tree is made for it: [[Throne of Blades]] (<code>d=16</code>, 35% damage near 5 Buried Blades), [[Everlasting Glory]] (<code>d=16</code>, 15% free cast), [[Knight of Tarcus]] (<code>d=17</code>, 15% Glory generation).",
+    "Opened: VbuhWithASword (Lv100, 28.8k EHP) and BloodBannerBug (Lv99, 35.9k EHP). Both take [[Honourbound]] and [[Oathsworn]] and fill Glory with [[Rending Dash]], [[Sandblast]] or [[Perforate]]."
+  ],
+  "caveats": [
+    "Glory only comes from Heavy Stuns and the passive trickle. On a single target without stuns one cast needs almost 27 seconds.",
+    "Both opened characters wear chase belts, so do not copy their numbers.",
+    "poe.ninja shows no useful DPS for this skill."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "class-fill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "VbuhWithASword (Lv100 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/danny5907-1872/VbuhWithASword",
+      "kind": "ninja"
+    },
+    {
+      "label": "BloodBannerBug (Lv99 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Shotzzee-6954/BloodBannerBug",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

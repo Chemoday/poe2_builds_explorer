@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "witch-builds",
+  "title": "Witch Atlas (Infernalist, Blood Mage, Lich & Abyssal Lich)",
+  "description": "15 Witch cards grounded in PoE2 1.0.0-1.0.1 game data and a small n=28 sc_trade sample (Infernalist 16, Lich 8, Blood Mage 4): 2 League Meta, 4 Pro Proof, 7 off-meta combos and 2 traps. A few combos were counted on the live poe.ninja ladder on 2026-12-29; no PoB2 runs yet.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}
