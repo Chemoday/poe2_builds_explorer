@@ -28,7 +28,11 @@
     "Snipe",
     "Window of Opportunity II"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Assailum",
+    "Opportunity",
+    "Windripper"
+  ],
   "entities": [
     "Assailum",
     "Opportunity",

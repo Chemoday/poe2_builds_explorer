@@ -30,7 +30,10 @@
     "Widowhail",
     "Skeletal Warrior"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Spinehail",
+    "Widowhail"
+  ],
   "entities": [
     "Spinehail",
     "Widowhail",

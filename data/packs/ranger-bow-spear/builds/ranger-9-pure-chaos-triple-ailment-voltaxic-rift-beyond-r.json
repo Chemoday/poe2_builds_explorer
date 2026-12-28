@@ -28,7 +28,12 @@
     "Beyond Reach",
     "Yoke of Suffering"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Voltaxic Rift",
+    "Beyond Reach",
+    "Yoke of Suffering",
+    "Ming's Heart"
+  ],
   "entities": [
     "Voltaxic Rift",
     "Beyond Reach",

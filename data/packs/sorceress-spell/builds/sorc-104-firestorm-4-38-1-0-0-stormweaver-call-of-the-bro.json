@@ -29,7 +29,15 @@
     "Call of the Brotherhood",
     "Lundara's Gale"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Call of the Brotherhood",
+    "The Whispering Ice",
+    "Zarokh's Refrain",
+    "Zarokh's Revolt",
+    "Uhtred's Constellation",
+    "Byrnabas",
+    "Beira's Anguish"
+  ],
   "entities": [
     "Stormweaver",
     "Disciple of Varashta",

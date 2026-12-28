@@ -29,7 +29,9 @@
     "Bone Cage",
     "Bonestorm"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Screamcatcher"
+  ],
   "entities": [
     "Screamcatcher",
     "Eternal Screams",

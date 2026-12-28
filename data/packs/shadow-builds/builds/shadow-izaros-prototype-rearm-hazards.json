@@ -30,7 +30,10 @@
     "Skitterbots",
     "Electrocution Trap"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Uhtred's Constellation",
+    "Atziri's Impatience"
+  ],
   "entities": [
     "Shadow",
     "Infiltrator",

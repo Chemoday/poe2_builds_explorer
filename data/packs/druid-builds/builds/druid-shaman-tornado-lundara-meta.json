@@ -16,7 +16,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "League Meta in builds.sqlite (14/46 Shaman sc_trade = 30.4%, 10 non-chase; med EHP 23,703, med Spirit 280; live poe.ninja not checked). Lundara's Gale has no poe2scout feed; Dialla's Desire (47.4 div) and Headhunter/Kalandra's Touch excluded as upgrades.",
+  "statusNote": "League Meta in builds.sqlite (14/46 Shaman sc_trade = 30.4%, 10 non-chase; med EHP 23,703, med Spirit 280; live poe.ninja not checked). Lundara's Gale has no poe2scout feed; Dialla's Desire (47.4 div) and Headhunter/Kalandra's Touch excluded as upgrades. Budget not scored: Lundara's Gale is core and has no price in the cached feeds (2026-12-28).",
   "tags": [
     "League Meta",
     "Pro Proof",
@@ -106,7 +106,7 @@
     "surv": 4,
     "clear": 4,
     "boss": 4,
-    "budget": 3,
+    "budget": null,
     "novelty": 1
   },
   "provenance": {

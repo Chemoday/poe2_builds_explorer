@@ -29,7 +29,14 @@
     "Skysliver",
     "Storm Lance"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Tangletongue",
+    "Skysliver",
+    "Sandstorm Visage",
+    "The Pandemonius",
+    "Idol of Uldurn",
+    "Ryslatha's Coil"
+  ],
   "entities": [
     "Tangletongue",
     "Skysliver",
