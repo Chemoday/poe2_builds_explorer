@@ -10,6 +10,7 @@
   ],
   "ascendancies": [],
   "category": "tech",
+  "secondaryCategories": ["elemental"],
   "round": "R4",
   "isNewPatch": false,
   "status": "needs_test",

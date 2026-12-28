@@ -14,6 +14,7 @@
     "Smith of Kitava"
   ],
   "category": "elemental",
+  "secondaryCategories": ["tech"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

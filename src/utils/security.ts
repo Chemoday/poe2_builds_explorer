@@ -90,6 +90,18 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
       return { pack: null, error: `builds[${i}].category "${category}" is invalid.` }
     }
     const kind = r.kind === 'trap' || r.kind === 'note' ? r.kind : category === 'trap' ? 'trap' : 'build'
+    const secondaryCategories: BuildCategory[] =
+      kind === 'trap' || !Array.isArray(r.secondaryCategories)
+        ? []
+        : [...new Set(
+            r.secondaryCategories.filter(
+              (x): x is BuildCategory =>
+                typeof x === 'string' &&
+                VALID_CATEGORIES.has(x as BuildCategory) &&
+                x !== 'trap' &&
+                x !== category,
+            ),
+          )]
     const status = (typeof r.status === 'string' && VALID_STATUS.has(r.status as BuildStatus)
       ? r.status
       : 'needs_test') as BuildStatus
@@ -110,6 +122,7 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
         ? r.ascendancies.filter((x): x is string => typeof x === 'string')
         : [],
       category,
+      ...(secondaryCategories.length ? { secondaryCategories } : {}),
       round: String(r.round || 'Imported'),
       isNewPatch: Boolean(r.isNewPatch),
       status,

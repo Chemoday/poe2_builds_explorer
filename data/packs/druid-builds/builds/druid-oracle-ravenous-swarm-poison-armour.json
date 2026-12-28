@@ -12,6 +12,7 @@
     "Oracle"
   ],
   "category": "chaos",
+  "secondaryCategories": ["physical", "staff"],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",

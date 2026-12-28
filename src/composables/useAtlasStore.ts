@@ -4,20 +4,27 @@ import type {
   BuildCard,
   BuildCategory,
   BuildPack,
+  CategoryMatchMode,
   ClassMeta,
   DetailFilter,
   EntityEntry,
   GuideTab,
-  Locale,
   ManifestData,
   PricesData,
   SortMode,
 } from '../types/atlas'
+import {
+  BUILD_CATEGORY_ORDER,
+  cardCategories,
+  matchesCategories,
+  parseCategoryHash,
+  serializeCategoryHash,
+  toggleCategorySelection,
+} from '../utils/categoryFilter'
 import { sortBuilds } from '../utils/scoring'
 
 const LS_FAV = 'poe2_build_atlas_favs_v1'
 const LS_IMPORTS = 'poe2_build_atlas_imports_v1'
-const LS_LOCALE = 'poe2_build_atlas_locale_v1'
 
 function readStorage<T>(key: string, fallback: T): T {
   try {
@@ -40,7 +47,6 @@ function writeStorage(key: string, val: unknown): string | null {
 export function useAtlasStore() {
   const loading = ref(true)
   const loadError = ref<string | null>(null)
-  const locale = ref<Locale>(readStorage<Locale>(LS_LOCALE, 'en') === 'ru' ? 'ru' : 'en')
 
   const manifest = ref<ManifestData | null>(null)
   const classes = ref<ClassMeta[]>([])
@@ -51,7 +57,10 @@ export function useAtlasStore() {
   const favIds = ref<Set<string>>(new Set(readStorage<string[]>(LS_FAV, [])))
 
   const filters = reactive({
-    category: 'all' as 'all' | 'fav' | BuildCategory,
+    categories: [] as BuildCategory[],
+    categoryMode: 'and' as CategoryMatchMode,
+    favOnly: false,
+    warningsMode: false,
     className: 'all',
     ascendancy: 'all',
     round: 'all',
@@ -64,7 +73,7 @@ export function useAtlasStore() {
     guideTab: 'skills' as GuideTab,
   })
 
-  const t = computed(() => MESSAGES[locale.value])
+  const t = computed(() => MESSAGES)
 
   const allPacks = computed(() => [...builtInPacks.value, ...importedPacks.value])
   const allBuilds = computed<BuildCard[]>(() => allPacks.value.flatMap((p) => p.builds))
@@ -83,23 +92,15 @@ export function useAtlasStore() {
   })
 
   const availableCategories = computed<BuildCategory[]>(() => {
-    const order: BuildCategory[] = [
-      'popular',
-      'elemental',
-      'chaos',
-      'physical',
-      'bow',
-      'spear',
-      'trigger',
-      'staff',
-      'tech',
-    ]
     const scope =
       filters.className === 'all'
         ? allBuilds.value.filter((b) => b.kind !== 'trap')
         : allBuilds.value.filter((b) => b.kind !== 'trap' && b.classes.includes(filters.className))
-    const present = new Set(scope.map((b) => b.category))
-    return order.filter((c) => present.has(c))
+    const present = new Set<BuildCategory>()
+    for (const b of scope) {
+      for (const c of cardCategories(b)) present.add(c)
+    }
+    return BUILD_CATEGORY_ORDER.filter((c) => present.has(c))
   })
 
   const availableWarningsCount = computed<number>(() => {
@@ -108,53 +109,75 @@ export function useAtlasStore() {
     ).length
   })
 
+  function matchesNonCategoryFilters(b: BuildCard, q: string, warningsMode: boolean): boolean {
+    if (filters.className !== 'all' && !b.classes.includes(filters.className)) return false
+    if (filters.ascendancy !== 'all') {
+      const matchesClassWithAnyAsc =
+        b.ascendancies.length === 0 && (filters.className === 'all' || b.classes.includes(filters.className))
+      if (!b.ascendancies.includes(filters.ascendancy) && !matchesClassWithAnyAsc) return false
+    }
+    if (filters.round !== 'all' && b.round !== filters.round) return false
+    if (filters.packId !== 'all' && b.packId !== filters.packId) return false
+    if (!warningsMode) {
+      if (filters.detail === 'incomplete' && b.detailLevel !== 'brief' && b.detailLevel !== 'partial') return false
+      if (
+        filters.detail !== 'all' &&
+        filters.detail !== 'incomplete' &&
+        b.detailLevel !== filters.detail
+      ) {
+        return false
+      }
+    }
+    if (q) {
+      const hay = [
+        b.title,
+        b.short,
+        ...b.classes,
+        ...b.ascendancies,
+        ...b.tags,
+        ...b.entities,
+        ...b.mechanics,
+        ...b.caveats,
+      ]
+        .join(' ')
+        .toLowerCase()
+      if (!hay.includes(q)) return false
+    }
+    return true
+  }
+
   const filteredBuilds = computed(() => {
     const q = filters.query.trim().toLowerCase()
-    const warningsMode = filters.category === 'trap'
+    const warningsMode = filters.warningsMode
     const matched = allBuilds.value.filter((b) => {
       if (warningsMode) {
         if (b.kind !== 'trap') return false
       } else {
         if (b.kind === 'trap') return false
-        if (filters.category === 'fav' && !favIds.value.has(b.id)) return false
-        if (filters.category !== 'all' && filters.category !== 'fav' && b.category !== filters.category) return false
+        if (filters.favOnly && !favIds.value.has(b.id)) return false
+        if (!matchesCategories(b, filters.categories, filters.categoryMode)) return false
       }
-      if (filters.className !== 'all' && !b.classes.includes(filters.className)) return false
-      if (filters.ascendancy !== 'all') {
-        const matchesClassWithAnyAsc =
-          b.ascendancies.length === 0 && (filters.className === 'all' || b.classes.includes(filters.className))
-        if (!b.ascendancies.includes(filters.ascendancy) && !matchesClassWithAnyAsc) return false
-      }
-      if (filters.round !== 'all' && b.round !== filters.round) return false
-      if (filters.packId !== 'all' && b.packId !== filters.packId) return false
-      if (!warningsMode) {
-        if (filters.detail === 'incomplete' && b.detailLevel !== 'brief' && b.detailLevel !== 'partial') return false
-        if (
-          filters.detail !== 'all' &&
-          filters.detail !== 'incomplete' &&
-          b.detailLevel !== filters.detail
-        ) {
-          return false
-        }
-      }
-      if (q) {
-        const hay = [
-          b.title,
-          b.short,
-          ...b.classes,
-          ...b.ascendancies,
-          ...b.tags,
-          ...b.entities,
-          ...b.mechanics,
-          ...b.caveats,
-        ]
-          .join(' ')
-          .toLowerCase()
-        if (!hay.includes(q)) return false
-      }
-      return true
+      return matchesNonCategoryFilters(b, q, warningsMode)
     })
     return sortBuilds(matched, filters.sort)
+  })
+
+  const dimCategories = computed<BuildCategory[]>(() => {
+    if (filters.warningsMode || !filters.categories.length || filters.categoryMode !== 'and') return []
+    const q = filters.query.trim().toLowerCase()
+    const base = allBuilds.value.filter(
+      (b) =>
+        b.kind !== 'trap' &&
+        (!filters.favOnly || favIds.value.has(b.id)) &&
+        matchesNonCategoryFilters(b, q, false),
+    )
+    const dimmed: BuildCategory[] = []
+    for (const cat of availableCategories.value) {
+      if (filters.categories.includes(cat)) continue
+      const candidate = [...filters.categories, cat]
+      if (!base.some((b) => matchesCategories(b, candidate, 'and'))) dimmed.push(cat)
+    }
+    return dimmed
   })
 
   const selectedBuild = computed<BuildCard | null>(() => {
@@ -164,9 +187,9 @@ export function useAtlasStore() {
   })
 
   const activeStat = computed<'all' | 'full' | 'incomplete' | 'trap' | 'fav' | null>(() => {
-    if (filters.category === 'trap') return 'trap'
-    if (filters.category === 'fav') return 'fav'
-    if (filters.category !== 'all') return null
+    if (filters.warningsMode) return 'trap'
+    if (filters.favOnly && !filters.categories.length) return 'fav'
+    if (filters.categories.length || filters.favOnly) return null
     if (filters.detail === 'full') return 'full'
     if (filters.detail === 'incomplete') return 'incomplete'
     if (
@@ -193,17 +216,33 @@ export function useAtlasStore() {
     }
   })
 
-  function setLocale(next: Locale) {
-    locale.value = next
-    if (typeof document !== 'undefined') document.documentElement.lang = next
-    writeStorage(LS_LOCALE, next)
+  function clearCategories() {
+    filters.warningsMode = false
+    filters.favOnly = false
+    filters.categories = []
   }
 
-  function setCategoryFilter(cat: 'all' | 'fav' | BuildCategory) {
-    filters.category = cat
-    if (cat === 'trap') {
+  function toggleCategoryFilter(cat: BuildCategory) {
+    filters.warningsMode = false
+    filters.categories = toggleCategorySelection(filters.categories, cat)
+  }
+
+  function toggleFavFilter() {
+    filters.warningsMode = false
+    filters.favOnly = !filters.favOnly
+  }
+
+  function setWarningsFilter(next = true) {
+    filters.warningsMode = next
+    if (next) {
+      filters.categories = []
+      filters.favOnly = false
       filters.detail = 'all'
     }
+  }
+
+  function setCategoryMode(mode: CategoryMatchMode) {
+    filters.categoryMode = mode
   }
 
   function setClassFilter(cls: string) {
@@ -213,14 +252,17 @@ export function useAtlasStore() {
       if (filters.ascendancy !== 'all' && !meta?.ascendancies.includes(filters.ascendancy)) {
         filters.ascendancy = 'all'
       }
-      if (filters.category === 'trap') {
+      if (filters.warningsMode) {
         const hasWarnings = allBuilds.value.some((b) => b.kind === 'trap' && b.classes.includes(cls))
-        if (!hasWarnings) filters.category = 'all'
-      } else if (filters.category !== 'all' && filters.category !== 'fav') {
-        const allowedCats = new Set(
-          allBuilds.value.filter((b) => b.kind !== 'trap' && b.classes.includes(cls)).map((b) => b.category),
-        )
-        if (!allowedCats.has(filters.category)) filters.category = 'all'
+        if (!hasWarnings) filters.warningsMode = false
+      } else if (filters.categories.length) {
+        const allowedCats = new Set<BuildCategory>()
+        for (const b of allBuilds.value) {
+          if (b.kind !== 'trap' && b.classes.includes(cls)) {
+            for (const c of cardCategories(b)) allowedCats.add(c)
+          }
+        }
+        filters.categories = filters.categories.filter((c) => allowedCats.has(c))
       }
     }
   }
@@ -229,8 +271,8 @@ export function useAtlasStore() {
     resetFilters()
     if (target === 'full') filters.detail = 'full'
     else if (target === 'incomplete') filters.detail = 'incomplete'
-    else if (target === 'trap') filters.category = 'trap'
-    else if (target === 'fav') filters.category = 'fav'
+    else if (target === 'trap') filters.warningsMode = true
+    else if (target === 'fav') filters.favOnly = true
   }
 
   function toggleFav(id: string) {
@@ -242,7 +284,10 @@ export function useAtlasStore() {
   }
 
   function resetFilters() {
-    filters.category = 'all'
+    filters.categories = []
+    filters.categoryMode = 'and'
+    filters.favOnly = false
+    filters.warningsMode = false
     filters.className = 'all'
     filters.ascendancy = 'all'
     filters.round = 'all'
@@ -279,8 +324,12 @@ export function useAtlasStore() {
     if (cls) filters.className = cls
     const asc = params.get('asc')
     if (asc) filters.ascendancy = asc
-    const cat = params.get('cat')
-    if (cat) filters.category = cat as typeof filters.category
+    const parsedCat = parseCategoryHash(params.get('cat'))
+    filters.categories = parsedCat.categories
+    filters.favOnly = parsedCat.favOnly || params.get('fav') === '1'
+    filters.warningsMode = parsedCat.warningsMode
+    const catMode = params.get('catMode')
+    filters.categoryMode = catMode === 'or' ? 'or' : 'and'
     const det = params.get('detail')
     if (det) filters.detail = det as DetailFilter
     const sort = params.get('sort')
@@ -293,7 +342,10 @@ export function useAtlasStore() {
     if (filters.selectedId) params.set('id', filters.selectedId)
     if (filters.className !== 'all') params.set('class', filters.className)
     if (filters.ascendancy !== 'all') params.set('asc', filters.ascendancy)
-    if (filters.category !== 'all') params.set('cat', filters.category)
+    const catStr = serializeCategoryHash(filters.categories, filters.favOnly, filters.warningsMode)
+    if (catStr) params.set('cat', catStr)
+    if (filters.categories.length && filters.favOnly && !filters.warningsMode) params.set('fav', '1')
+    if (filters.categories.length >= 2 && filters.categoryMode === 'or') params.set('catMode', 'or')
     if (filters.detail !== 'all') params.set('detail', filters.detail)
     if (filters.sort !== 'default') params.set('sort', filters.sort)
     const s = params.toString()
@@ -333,7 +385,6 @@ export function useAtlasStore() {
   return {
     loading,
     loadError,
-    locale,
     t,
     manifest,
     classes,
@@ -348,13 +399,17 @@ export function useAtlasStore() {
     availableClasses,
     availableAscendancies,
     availableCategories,
+    dimCategories,
     availableWarningsCount,
     filteredBuilds,
     selectedBuild,
     activeStat,
     stats,
-    setLocale,
-    setCategoryFilter,
+    clearCategories,
+    toggleCategoryFilter,
+    toggleFavFilter,
+    setWarningsFilter,
+    setCategoryMode,
     setClassFilter,
     applyStatFilter,
     toggleFav,

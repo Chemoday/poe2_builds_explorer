@@ -12,6 +12,7 @@
     "Infiltrator"
   ],
   "category": "tech",
+  "secondaryCategories": ["trigger"],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",

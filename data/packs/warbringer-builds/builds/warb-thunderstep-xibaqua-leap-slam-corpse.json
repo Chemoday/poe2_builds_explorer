@@ -13,6 +13,7 @@
     "Titan"
   ],
   "category": "elemental",
+  "secondaryCategories": ["trigger"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

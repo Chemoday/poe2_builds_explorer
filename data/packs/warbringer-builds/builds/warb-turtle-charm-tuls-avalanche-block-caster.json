@@ -12,6 +12,7 @@
     "Warbringer"
   ],
   "category": "trigger",
+  "secondaryCategories": ["elemental", "tech"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

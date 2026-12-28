@@ -12,6 +12,7 @@
     "Pathfinder"
   ],
   "category": "popular",
+  "secondaryCategories": ["elemental"],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",

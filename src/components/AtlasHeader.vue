@@ -1,11 +1,9 @@
 <script setup lang="ts">
 import type { Messages } from '../i18n/messages'
-import type { Locale } from '../types/atlas'
 import UiIcon from './UiIcon.vue'
 
 const props = defineProps<{
   m: Messages
-  locale: Locale
   activeStat: 'all' | 'full' | 'incomplete' | 'trap' | 'fav' | null
   stats: {
     totalBuilds: number
@@ -18,7 +16,6 @@ const props = defineProps<{
 }>()
 
 const emit = defineEmits<{
-  (e: 'toggleLocale', next: Locale): void
   (e: 'openImport'): void
   (e: 'statClick', target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): void
 }>()
@@ -39,10 +36,6 @@ function isSelected(target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): boo
       <div class="hero-actions">
         <div class="hero-btns">
           <button class="btn primary" @click="emit('openImport')">{{ m.importBtn }}</button>
-          <div class="pill-group">
-            <button class="btn" :class="{ active: locale === 'en' }" @click="emit('toggleLocale', 'en')">EN</button>
-            <button class="btn" :class="{ active: locale === 'ru' }" @click="emit('toggleLocale', 'ru')">RU</button>
-          </div>
         </div>
         <div class="stats-row">
           <button

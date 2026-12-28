@@ -13,6 +13,7 @@
     "Chronomancer"
   ],
   "category": "trigger",
+  "secondaryCategories": ["elemental", "chaos"],
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",

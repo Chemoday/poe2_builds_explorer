@@ -13,6 +13,7 @@
     "Stormweaver"
   ],
   "category": "trigger",
+  "secondaryCategories": ["tech"],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",

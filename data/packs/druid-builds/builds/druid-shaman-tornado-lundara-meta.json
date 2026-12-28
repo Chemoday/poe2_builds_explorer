@@ -12,6 +12,7 @@
     "Shaman"
   ],
   "category": "popular",
+  "secondaryCategories": ["elemental"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

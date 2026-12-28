@@ -12,6 +12,7 @@
     "Deadeye"
   ],
   "category": "popular",
+  "secondaryCategories": ["elemental", "bow"],
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",

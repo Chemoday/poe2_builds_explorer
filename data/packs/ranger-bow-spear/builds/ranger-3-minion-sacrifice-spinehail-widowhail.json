@@ -13,6 +13,7 @@
     "Pathfinder"
   ],
   "category": "bow",
+  "secondaryCategories": ["physical", "staff"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

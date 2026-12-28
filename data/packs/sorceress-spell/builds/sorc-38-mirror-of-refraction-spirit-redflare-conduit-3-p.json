@@ -14,6 +14,7 @@
     "Chronomancer"
   ],
   "category": "staff",
+  "secondaryCategories": ["tech"],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",

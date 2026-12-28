@@ -12,6 +12,7 @@
     "Shaman"
   ],
   "category": "elemental",
+  "secondaryCategories": ["physical", "staff"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

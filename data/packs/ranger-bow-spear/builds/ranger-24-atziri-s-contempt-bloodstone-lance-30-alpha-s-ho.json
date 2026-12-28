@@ -13,6 +13,7 @@
     "Pathfinder"
   ],
   "category": "spear",
+  "secondaryCategories": ["physical"],
   "round": "R3",
   "isNewPatch": false,
   "status": "partial",

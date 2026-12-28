@@ -14,6 +14,7 @@
     "Chronomancer"
   ],
   "category": "chaos",
+  "secondaryCategories": ["staff", "tech"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

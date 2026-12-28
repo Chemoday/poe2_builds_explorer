@@ -66,6 +66,23 @@
         "trap"
       ]
     },
+    "secondaryCategories": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "popular",
+          "elemental",
+          "chaos",
+          "physical",
+          "bow",
+          "spear",
+          "trigger",
+          "staff",
+          "tech"
+        ]
+      }
+    },
     "round": { "type": "string" },
     "isNewPatch": { "type": "boolean" },
     "status": { "enum": ["verified", "partial", "needs_test", "deprecated"] },

@@ -2,7 +2,7 @@
 
 Use this playbook when the user asks to **discover new / non-obvious / sleeper / league-meta builds** for a given **class (or ascendancy)** and **rough build idea**, and add the resulting cards into `my_tools/build_atlas/data/packs/`.
 
-> Language rule: Everything written into this repository (code, docs, overrides, new card files) is **English** (only `src/i18n/messages.ts` holds localized UI strings). All PoE2 entity names are strictly English.
+> Language rule: Everything in this repository (UI, code, docs, overrides, new card files) is **English-only** (`lang="en"`). All PoE2 entity names are strictly English.
 
 ---
 
@@ -61,7 +61,7 @@ This playbook is Tier 1. Approval still comes first (Pass 4, step 1).
    - Watch for **DB drift** where `poe2.sqlite` still holds pre-patch wording (e.g., `Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`).
 3. Query `builds.sqlite` filtered by `ascendancy_name` / `class_name`:
    - Summarize ascendancy share, top `main_skill`, medians (`total_ehp`, `energy_shield`, `life`, `mana`, `spirit`, CI rate), top uniques, and real `skill_groups_json` links.
-   - If the user wants **League Meta** cards, group top archetypes into `category: "popular"` and collect real `ninja_url` entries (do not live-check URLs).
+   - If the user wants **League Meta** cards, group top archetypes into `category: "popular"`, tag their core mechanics/weapons in `secondaryCategories` (e.g., `["elemental", "bow"]`), and collect real `ninja_url` entries (do not live-check URLs).
 
 ### Pass 2 — Exhaustive Database Sweep (Non-Obvious & Sleepers)
 Run focused read-only Python sweeps over `poe2.sqlite` to find synergies missed by the ladder:
@@ -108,6 +108,7 @@ Before writing any card, try to **break** every synergy:
 2. For each approved idea (and trap card), write **one file**:
    `data/packs/<packId>/builds/<prefix>-<slug>.json`
    - Must match `data/schema/build-pack.schema.json` strictly (no `#` comments, unique `id`, valid `classes` + `ascendancies`, canonical `category`: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech | trap`).
+   - Add **`secondaryCategories`** on `kind: "build"` cards when the build genuinely spans multiple categories (for `ALL / ANY` multi-category filtering, e.g., `Bow + Elemental`, `Chaos + Physical`, `Trigger + Staff`). Canonical order: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech`. Rules: unique values only, never repeat `category`, never include `"trap"`, keep `"popular"` only on League Meta cards (normally primary), and omit/`[]` on `kind: "trap"` cards. Note: in this atlas, `"staff"` covers Staff / Minion / Totem archetypes and `"bow"` excludes crossbows.
    - Use **`kind: "build"`** for builds and **`kind: "trap"`** for traps (keeps ratings & `incomplete_queue.json` clean!).
    - Use unified **`profile`**: `{ dmg, surv, clear, boss, budget, novelty }` (`1..5 | null` — follow the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md); all `null`s for `kind: "trap"`, `brief` caps `novelty/dmg/boss/clear <= 4` without live/PoB2 proof).
    - Wrap referenced items, skills, supports, notables, keystones, and keywords in `[[Entity Name]]` (no raw unescaped HTML other than `<b>`, `<i>`, `<code>`).
@@ -126,6 +127,9 @@ Before writing any card, try to **break** every synergy:
        if cyr.search(txt): print("CYRILLIC", d["id"], set(cyr.findall(txt)))
        if "True Sleeper" in txt: print("CHECK LIVE LADDER PROOF", d["id"])
        if d["kind"] == "trap" and any(v is not None for v in d["profile"].values()): print("TRAP PROFILE", d["id"])
+       sec = d.get("secondaryCategories") or []
+       if d["kind"] == "trap" and sec: print("TRAP SECONDARY", d["id"], sec)
+       if sec and (len(sec) != len(set(sec)) or "trap" in sec or d["category"] in sec): print("BAD SECONDARY", d["id"], d["category"], sec)
    PY
    ```
    Update the pack count in `README.md` (`data/packs/` line).

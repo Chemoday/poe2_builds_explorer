@@ -14,6 +14,7 @@
     "Stormweaver"
   ],
   "category": "trigger",
+  "secondaryCategories": ["staff", "tech"],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",

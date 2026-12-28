@@ -12,6 +12,7 @@
     "Infiltrator"
   ],
   "category": "popular",
+  "secondaryCategories": ["chaos", "bow", "tech"],
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",

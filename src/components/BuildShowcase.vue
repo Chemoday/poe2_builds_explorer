@@ -4,7 +4,7 @@ import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, EntityEntry, GuideTab, PricesData, SortMode } from '../types/atlas'
 import { formatScoreLabel } from '../utils/scoring'
-import { safeHttpsUrl } from '../utils/security'
+import { groupReferenceLinks } from '../utils/referenceLinks'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
 import RichText from './RichText.vue'
@@ -34,10 +34,9 @@ const tip = useTooltip()
 
 const scoreText = computed(() => formatScoreLabel(props.build, props.sortMode))
 
-const safeLinks = computed(() =>
-  (props.build.referenceLinks || [])
-    .map((ln) => ({ ...ln, safeUrl: safeHttpsUrl(ln.url) }))
-    .filter((ln): ln is { label: string; url: string; kind: 'ninja' | 'pob' | 'guide'; safeUrl: string } => Boolean(ln.safeUrl)),
+const groupedLinks = computed(() => groupReferenceLinks(props.build.referenceLinks))
+const hasHeaderLinks = computed(
+  () => groupedLinks.value.pob.length > 0 || groupedLinks.value.live.length > 0 || groupedLinks.value.guide.length > 0,
 )
 
 const pricedItems = computed(() => {
@@ -66,6 +65,14 @@ function classBadgeClass(cls: string): string {
           <span class="badge b-round">{{ build.kind === 'trap' ? '⚠' : build.legacyId ? `#${build.legacyId}` : '•' }}</span>
           <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreText }}</span>
           <span class="badge" :class="`b-${build.category}`">{{ m.categories[build.category] }}</span>
+          <span
+            v-for="sc in build.secondaryCategories"
+            :key="sc"
+            class="badge badge-sec"
+            :class="`b-${sc}`"
+          >
+            {{ m.categories[sc] }}
+          </span>
           <span class="badge" :class="`b-detail-${build.detailLevel === 'note' ? 'brief' : build.detailLevel}`">
             {{ detailBadgeLabel(build.detailLevel, build.missingSections.length, m) }}
           </span>
@@ -82,18 +89,44 @@ function classBadgeClass(cls: string): string {
           <span>Updated: {{ build.provenance.updatedAt }}</span>
           <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
         </div>
-        <div v-if="safeLinks.length" class="ref-links">
-          <a
-            v-for="ln in safeLinks"
-            :key="ln.safeUrl"
-            :href="ln.safeUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ref-pill"
-            :class="`ref-${ln.kind}`"
-          >
-            {{ ln.label }} ↗
-          </a>
+        <div v-if="hasHeaderLinks" class="ref-links-wrap">
+          <div v-if="groupedLinks.pob.length || groupedLinks.guide.length" class="ref-group">
+            <span v-if="groupedLinks.pob.length" class="ref-group-lbl">{{ m.pobLinksLabel }}</span>
+            <a
+              v-for="ln in groupedLinks.pob"
+              :key="ln.safeUrl"
+              :href="ln.safeUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-pill ref-pob"
+            >
+              {{ ln.displayLabel }} ↗
+            </a>
+            <span v-if="groupedLinks.guide.length" class="ref-group-lbl">{{ m.guideLinksLabel }}</span>
+            <a
+              v-for="ln in groupedLinks.guide"
+              :key="ln.safeUrl"
+              :href="ln.safeUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-pill ref-guide"
+            >
+              {{ ln.displayLabel }} ↗
+            </a>
+          </div>
+          <div v-if="groupedLinks.live.length" class="ref-group ref-group-live">
+            <span class="ref-group-lbl">{{ m.liveBuildsLabel }}</span>
+            <a
+              v-for="ln in groupedLinks.live"
+              :key="ln.safeUrl"
+              :href="ln.safeUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-pill ref-ninja"
+            >
+              {{ ln.displayLabel }} ↗
+            </a>
+          </div>
         </div>
       </div>
 
@@ -119,6 +152,8 @@ function classBadgeClass(cls: string): string {
       :guide="build.deepGuide"
       :tab="guideTab"
       :entities="entities"
+      :pob-links="groupedLinks.pob"
+      :pob-code-path="build.provenance.pobCodePath"
       :m="m"
       @set-tab="emit('setGuideTab', $event)"
     />

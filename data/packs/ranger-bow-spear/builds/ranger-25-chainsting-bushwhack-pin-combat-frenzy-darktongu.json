@@ -12,6 +12,7 @@
     "Deadeye"
   ],
   "category": "spear",
+  "secondaryCategories": ["physical", "trigger"],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",

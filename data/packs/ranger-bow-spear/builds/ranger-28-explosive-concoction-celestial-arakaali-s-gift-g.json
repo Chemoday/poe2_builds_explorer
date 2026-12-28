@@ -12,6 +12,7 @@
     "Pathfinder"
   ],
   "category": "tech",
+  "secondaryCategories": ["elemental"],
   "round": "R4",
   "isNewPatch": true,
   "status": "partial",

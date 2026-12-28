@@ -12,6 +12,7 @@
     "Disciple of Varashta"
   ],
   "category": "popular",
+  "secondaryCategories": ["elemental"],
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",

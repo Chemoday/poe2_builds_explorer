@@ -13,6 +13,7 @@
     "Assassin"
   ],
   "category": "tech",
+  "secondaryCategories": ["chaos"],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",

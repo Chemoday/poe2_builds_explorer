@@ -12,6 +12,7 @@
     "Pathfinder"
   ],
   "category": "popular",
+  "secondaryCategories": ["chaos", "physical"],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",

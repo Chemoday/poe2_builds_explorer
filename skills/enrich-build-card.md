@@ -33,6 +33,7 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 - Wrap entity names in `[[Entity Name]]` (strictly English) so hover tooltips attach cleanly.
 - Inline `<b>`, `<i>`, `<code>`, `**bold**`, and `` `code` `` are rendered safely by `RichText.vue` (no `v-html`).
 - Check `data/entity_overrides.json` for patch-drift items (`Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`, `Mórrigan's Insight`).
+- Review `secondaryCategories` against the enriched `skills`/`gear`/`mechanics` (unique canonical categories excluding `"trap"` and the primary `category`; omit on `kind: "trap"` cards).
 - Re-score `profile` (`dmg/surv/clear/boss/budget/novelty`) using the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md) (all 6 axes on the same working starter version without chase luxuries; unlock `5` only with live ladder / PoB2 proof).
 - Run `npm run verify` — confirm:
   - `SYNC OK` with `0` missing entities/tokens;

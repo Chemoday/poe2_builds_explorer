@@ -12,6 +12,7 @@
     "Pathfinder"
   ],
   "category": "bow",
+  "secondaryCategories": ["elemental", "tech"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

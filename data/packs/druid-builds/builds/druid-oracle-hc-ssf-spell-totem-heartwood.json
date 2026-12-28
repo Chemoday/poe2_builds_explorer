@@ -12,6 +12,7 @@
     "Oracle"
   ],
   "category": "popular",
+  "secondaryCategories": ["elemental", "staff"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

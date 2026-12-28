@@ -13,6 +13,7 @@
     "Chronomancer"
   ],
   "category": "chaos",
+  "secondaryCategories": ["physical"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

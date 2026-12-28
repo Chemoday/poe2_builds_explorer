@@ -13,6 +13,7 @@
     "Stormweaver"
   ],
   "category": "elemental",
+  "secondaryCategories": ["chaos", "staff"],
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",

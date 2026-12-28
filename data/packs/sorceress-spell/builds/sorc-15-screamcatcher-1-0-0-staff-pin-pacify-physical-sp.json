@@ -13,6 +13,7 @@
     "Disciple of Varashta"
   ],
   "category": "staff",
+  "secondaryCategories": ["physical"],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",

@@ -12,6 +12,7 @@
     "Infiltrator"
   ],
   "category": "popular",
+  "secondaryCategories": ["physical", "trigger", "tech"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

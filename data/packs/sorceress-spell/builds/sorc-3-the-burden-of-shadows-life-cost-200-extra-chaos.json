@@ -13,6 +13,7 @@
     "Disciple of Varashta"
   ],
   "category": "chaos",
+  "secondaryCategories": ["staff", "tech"],
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",

@@ -1,4 +1,4 @@
-export type Locale = 'en' | 'ru'
+export type Locale = 'en'
 
 export type BuildKind = 'build' | 'trap' | 'note'
 export type DetailLevel = 'full' | 'partial' | 'brief' | 'trap' | 'note'
@@ -14,6 +14,8 @@ export type BuildCategory =
   | 'staff'
   | 'tech'
   | 'trap'
+
+export type CategoryMatchMode = 'and' | 'or'
 
 export type ProfileKey = 'dmg' | 'surv' | 'clear' | 'boss' | 'budget' | 'novelty'
 export type SortMode = 'default' | 'total' | ProfileKey
@@ -98,6 +100,7 @@ export interface BuildCard {
   classes: string[]
   ascendancies: string[]
   category: BuildCategory
+  secondaryCategories?: BuildCategory[]
   round: string
   isNewPatch?: boolean
   status: BuildStatus

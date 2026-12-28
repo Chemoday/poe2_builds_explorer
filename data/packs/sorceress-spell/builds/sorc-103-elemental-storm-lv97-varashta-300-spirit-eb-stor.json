@@ -13,6 +13,7 @@
     "Stormweaver"
   ],
   "category": "popular",
+  "secondaryCategories": ["elemental", "staff"],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",

@@ -12,6 +12,7 @@
     "Warbringer"
   ],
   "category": "tech",
+  "secondaryCategories": ["physical"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

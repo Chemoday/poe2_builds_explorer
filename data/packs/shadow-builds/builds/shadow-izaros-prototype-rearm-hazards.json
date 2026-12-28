@@ -12,6 +12,7 @@
     "Infiltrator"
   ],
   "category": "trigger",
+  "secondaryCategories": ["staff"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

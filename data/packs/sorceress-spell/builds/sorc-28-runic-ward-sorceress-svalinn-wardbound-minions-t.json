@@ -13,6 +13,7 @@
     "Chronomancer"
   ],
   "category": "staff",
+  "secondaryCategories": ["elemental", "trigger", "tech"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

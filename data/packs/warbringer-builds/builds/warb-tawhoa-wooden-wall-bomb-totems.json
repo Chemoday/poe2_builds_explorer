@@ -12,6 +12,7 @@
     "Warbringer"
   ],
   "category": "physical",
+  "secondaryCategories": ["trigger", "staff"],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

@@ -13,6 +13,7 @@
     "Chronomancer"
   ],
   "category": "trigger",
+  "secondaryCategories": ["elemental", "tech"],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",

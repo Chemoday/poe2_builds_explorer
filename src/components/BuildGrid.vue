@@ -45,6 +45,14 @@ function scoreLabel(b: BuildCard): string {
           <span class="badge b-round">{{ b.kind === 'trap' ? '⚠' : b.legacyId ? `#${b.legacyId}` : '•' }}</span>
           <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreLabel(b) }}</span>
           <span class="badge" :class="`b-${b.category}`">{{ m.categories[b.category] }}</span>
+          <span
+            v-for="sc in (b.secondaryCategories || []).slice(0, 2)"
+            :key="sc"
+            class="badge badge-sec"
+            :class="`b-${sc}`"
+          >
+            {{ m.categories[sc] }}
+          </span>
           <span class="badge" :class="`b-detail-${b.detailLevel === 'note' ? 'brief' : b.detailLevel}`">
             {{ detailBadgeLabel(b.detailLevel, b.missingSections.length, m) }}
           </span>

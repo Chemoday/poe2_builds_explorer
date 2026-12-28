@@ -12,6 +12,7 @@
     "Infiltrator"
   ],
   "category": "popular",
+  "secondaryCategories": ["chaos", "physical"],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

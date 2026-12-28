@@ -309,6 +309,21 @@ a {
   border-color: var(--ele);
   color: var(--txt);
 }
+.btn.cat-dim {
+  opacity: 0.45;
+}
+.btn.btn-sm {
+  padding: 5px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.mode-toggle {
+  gap: 3px;
+}
+.badge-sec {
+  opacity: 0.82;
+}
 .btn.pop-btn.active {
   background: rgba(246, 185, 76, 0.18);
   border-color: var(--popular);
@@ -1088,6 +1103,25 @@ a {
   color: var(--gold);
   margin-left: 8px;
 }
+.dg-pob-card {
+  border-left: 3px solid var(--detail-full);
+}
+.dg-pob-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.dg-pob-empty {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.dg-pob-path {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
 
 /* Tooltip */
 #tooltip {
@@ -1220,11 +1254,25 @@ a {
   gap: 10px;
   margin-top: 8px;
 }
-.ref-links {
+.ref-links-wrap {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 6px;
   margin-top: 9px;
+}
+.ref-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.ref-group-lbl {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-right: 2px;
 }
 .ref-pill {
   font-size: 11.5px;

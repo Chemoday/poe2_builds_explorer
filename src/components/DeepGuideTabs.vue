@@ -1,12 +1,15 @@
 <script setup lang="ts">
 import type { Messages } from '../i18n/messages'
 import type { DeepGuide, EntityEntry, GuideTab } from '../types/atlas'
+import type { DisplayReferenceLink } from '../utils/referenceLinks'
 import RichText from './RichText.vue'
 
 defineProps<{
   guide: DeepGuide
   tab: GuideTab
   entities: Record<string, EntityEntry>
+  pobLinks?: DisplayReferenceLink[]
+  pobCodePath?: string | null
   m: Messages
 }>()
 
@@ -58,6 +61,26 @@ const tabOrder: GuideTab[] = ['overview', 'skills', 'gear', 'tree', 'prog', 'don
     </div>
 
     <div v-else-if="tab === 'tree'" class="dg-panel">
+      <div class="dg-card dg-pob-card">
+        <div class="dg-role">{{ m.pobTreeSectionTitle }}</div>
+        <div v-if="pobLinks && pobLinks.length" class="dg-pob-actions">
+          <a
+            v-for="ln in pobLinks"
+            :key="ln.safeUrl"
+            :href="ln.safeUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ref-pill ref-pob"
+          >
+            {{ ln.displayLabel }} ↗
+          </a>
+        </div>
+        <p v-else class="dg-note dg-pob-empty">{{ m.pobTreeMissing }}</p>
+        <div v-if="pobCodePath" class="dg-pob-path">
+          <span>{{ m.pobLocalCodeLabel }}</span> <code>{{ pobCodePath }}</code>
+        </div>
+      </div>
+
       <div v-for="(st, i) in guide.treeStages" :key="i" class="dg-card">
         <div class="dg-name">{{ st.stage }}</div>
         <div v-if="st.goal" class="dg-meta"><RichText :text="st.goal" :entities="entities" /></div>

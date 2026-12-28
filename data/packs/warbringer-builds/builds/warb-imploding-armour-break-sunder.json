@@ -12,6 +12,7 @@
     "Warbringer"
   ],
   "category": "popular",
+  "secondaryCategories": ["physical"],
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",

@@ -8,7 +8,7 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 - **[Enrich Brief / Partial Card](skills/enrich-build-card.md)** — how to pick a card from `public/data/incomplete_queue.json`, upgrade it from `brief`/`partial` to `full` (all 5 `deepGuide` sections), validate, and commit atomically.
 
 ## Golden Rules
-1. **Default language:** UI labels & skill docs are **English**; all PoE2 entity names are strictly **English** (`lang="en"`). Preserve existing Russian prose when editing migrated cards unless asked to translate.
+1. **Default language:** UI, code, and skill docs are **English-only** (`lang="en"`); all PoE2 entity names are strictly **English**. Preserve existing Russian prose when editing migrated cards unless asked to translate.
 2. **Never fabricate URLs, DPS, or prices.** Only attach `poe.ninja` links extracted from `builds.sqlite` (or explicitly verified sources). Never invent a `poe.ninja` URL for a theory/sleeper build.
 3. **One build per file.** Edit only `data/packs/<packId>/builds/<build-id>.json` for the target card — never rewrite unrelated cards.
 4. **Always verify before finishing:** run `npm run verify` (`sync` + `vitest` + `vue-tsc` + `vite build`).

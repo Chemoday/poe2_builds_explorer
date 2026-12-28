@@ -163,6 +163,22 @@ def validate_card(card: dict, pack_id: str, valid_asc: set[str]) -> list[str]:
         errs.append(f"{cid}: invalid kind {card.get('kind')!r}")
     if card.get("category") not in VALID_CATEGORIES:
         errs.append(f"{cid}: invalid category {card.get('category')!r}")
+    sec_cats = card.get("secondaryCategories")
+    if sec_cats is not None:
+        if not isinstance(sec_cats, list):
+            errs.append(f"{cid}: secondaryCategories must be a list")
+        else:
+            seen_sec: set[str] = set()
+            for sc in sec_cats:
+                if sc not in VALID_CATEGORIES or sc == "trap":
+                    errs.append(f"{cid}: invalid secondaryCategory {sc!r}")
+                if sc == card.get("category"):
+                    errs.append(f"{cid}: secondaryCategory {sc!r} duplicates primary category")
+                if sc in seen_sec:
+                    errs.append(f"{cid}: duplicate secondaryCategory {sc!r}")
+                seen_sec.add(sc)
+            if card.get("kind") == "trap" and sec_cats:
+                errs.append(f"{cid}: trap cards must not have secondaryCategories")
     if card.get("status") not in VALID_STATUS:
         errs.append(f"{cid}: invalid status {card.get('status')!r}")
     classes = card.get("classes") or []

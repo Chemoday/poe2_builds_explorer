@@ -12,6 +12,7 @@
     "Deadeye"
   ],
   "category": "bow",
+  "secondaryCategories": ["trigger", "tech"],
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
