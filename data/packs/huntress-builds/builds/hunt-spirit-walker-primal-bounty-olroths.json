@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-spirit-walker-primal-bounty-olroths",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spirit Walker Primal Bounty + Mhacha's Gift + Olroth's Conviction",
+  "short": "1.0.0 explicitly fixed Mhacha's Gift + Olroth's Conviction tracking per Owl Feather! Dodge -> +100% more Projectile Empowerment.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Spirit Walker"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "trigger",
+    "spear"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Primal Bounty. Note Olroth's Conviction costs +500 Runic Ward (1.0.0) — requires Ward item (e.g. Svalinn). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Fix",
+    "Off-Meta",
+    "Spirit Walker",
+    "Runic Ward",
+    "Projectile"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Primal Bounty",
+    "The Mhacha's Gift",
+    "Olroth's Conviction",
+    "Svalinn"
+  ],
+  "keyUniques": [
+    "Svalinn",
+    "Olroth's Conviction"
+  ],
+  "entities": [
+    "Huntress",
+    "Spirit Walker",
+    "Primal Bounty",
+    "The Mhacha's Gift",
+    "Olroth's Conviction",
+    "Sacred Unity",
+    "Svalinn",
+    "Lightning Spear"
+  ],
+  "flow": [
+    [
+      "Wait/weave ([[The Mhacha's Gift]])",
+      "Gain Owl Feathers 50% faster (every ~2.67s, max 3)"
+    ],
+    [
+      "Dodge Roll (spend 2 Feathers)",
+      "Triggers [[Primal Bounty]] w/ 100% more Empowerment + Soaring Ground"
+    ],
+    [
+      "[[Olroth's Conviction]] + [[Svalinn]]",
+      "Extra empowered skill uses funded by Runic Ward (+500 cost in 1.0.0)"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> patch note specifically upgraded [[Primal Bounty]] + [[The Mhacha's Gift]] + [[Olroth's Conviction]]: it now tracks remaining empowered skill uses <b>separately per Owl Feather expended</b> instead of clearing after 3!",
+    "[[Sacred Unity]] adds a trail of <code>Soaring Ground</code> to the central projectile of Owl Feather-Empowered skills while boosting Bear Spirit & Stags."
+  ],
+  "caveats": [
+    "<code>1.0.0</code> changed [[Olroth's Conviction]] to cost <b>+500 Runic Ward</b> — you need reliable Runic Ward generation ([[Svalinn]] ~1.02 div + Ward scaling) to trigger it.",
+    "Missing local price feed for [[Olroth's Conviction]] (<code>budget: null</code>); confirm exact Ward cost vs [[Primal Bounty]] in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

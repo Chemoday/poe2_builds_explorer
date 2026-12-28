@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-zerphis-genesis-flask-charm",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Zerphi's Genesis Flask↔Charm Perpetual Reciprocity",
+  "short": "50% of Charm charges feed Life Flasks & vice versa + 25–50% Corrupted Charm duration + Bounty.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Zerphi's Genesis. Price missing from local poe2scout cache. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Charms",
+    "Flasks",
+    "Sustain"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Zerphi's Genesis",
+    "Intricate Sigils",
+    "Sanguis Heroum",
+    "Bounty"
+  ],
+  "keyUniques": [
+    "Zerphi's Genesis",
+    "Sanguis Heroum"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Zerphi's Genesis",
+    "Intricate Sigils",
+    "Mind Phylacteries",
+    "Sanguis Heroum",
+    "Bounty",
+    "Nascent Hope",
+    "Cast on Charm Use"
+  ],
+  "flow": [
+    [
+      "Use Life Flask / Charm",
+      "[[Zerphi's Genesis]] transfers 50% consumed charges back & forth"
+    ],
+    [
+      "[[Intricate Sigils]] + [[Bounty]]",
+      "+20% more Charm charges & kill refills"
+    ],
+    [
+      "Corrupted Charms",
+      "25–50% increased duration on [[Sanguis Heroum]] / [[Nascent Hope]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Zerphi's Genesis]] (Heavy Belt, Trialmaster drop) turns Charm triggers and Life Flask taps into a feedback loop: <code>50% of Charges consumed</code> flows both ways, plus <code>25–50% inc Corrupted Charm duration</code>.",
+    "Pairs smoothly with Ritualist's [[Intricate Sigils]] and [[Mind Phylacteries]] for constant recovery & [[Cast on Charm Use]] uptime."
+  ],
+  "caveats": [
+    "No local <code>poe2scout</code> price feed for [[Zerphi's Genesis]] (<code>budget: null</code>); confirm Corrupted Charm rolls and exact rounding of charge reciprocity in game."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-contagion-candlemaker-blackflame",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist Contagion + Candlemaker + Blackflame",
+  "short": "n=1 Huntress sample (LANSAIBtwo L96 non-chase 22.8k EHP): Guiding Palm + Candlemaker (2x Flammability) + Blackflame Chaos Ignite.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "chaos",
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): n=1 Contagion (LANSAIBtwo L96, 22.8k EHP, non-chase). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Chaos Ignite",
+    "3 Rings"
+  ],
+  "referenceLinks": [
+    {
+      "label": "LANSAIBtwo (Ritualist L96, 22.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/osp1992-0329/LANSAIBtwo",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Contagion",
+    "Candlemaker",
+    "Blackflame",
+    "Guiding Palm of the Heart"
+  ],
+  "keyUniques": [
+    "Candlemaker",
+    "Blackflame",
+    "Guiding Palm of the Heart",
+    "Chernobog's Pillar"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Contagion",
+    "Candlemaker",
+    "Blackflame",
+    "Guiding Palm of the Heart",
+    "Chernobog's Pillar",
+    "Solerai's Radiance",
+    "Radiant Grief",
+    "Fireflower",
+    "Unfurled Finger",
+    "Mystic Attunement"
+  ],
+  "flow": [
+    [
+      "[[Candlemaker]] + [[Blackflame]]",
+      "Double Flammability Magnitude -> Chaos Ignite"
+    ],
+    [
+      "[[Guiding Palm of the Heart]] + [[Chernobog's Pillar]]",
+      "+25% Extra Fire + Extra Fire per Block + Meteoric Shrine"
+    ],
+    [
+      "[[Contagion]] + [[Unfurled Finger]]",
+      "Spreads Chaos DoT boosted by 3 amplified rings"
+    ]
+  ],
+  "mechanics": [
+    "<code>LANSAIBtwo</code> (non-chase L96, <code>22.8k EHP</code>) replaces <code>Runeseeker's Call</code> with [[Guiding Palm of the Heart]] (~66.4 ex cached, <code>25% Extra Fire</code> + Meteoric Shrine) and [[Candlemaker]] (~6 ex, doubled Flammability + <code>Candlemaker's Incinerate</code>).",
+    "Cheap unique core (~110 ex total in cache before rares!) with strong [[Chernobog's Pillar]] + [[Blackflame]] Chaos-Ignite synergy."
+  ],
+  "caveats": [
+    "<code>n=1</code> sample without PoB2 DPS/<code>phys_max_hit</code>; [[Guiding Palm of the Heart]] applies <code>50% reduced Spirit</code>, tightening reservation budgets.",
+    "[[Candlemaker]] carries <code>-(20-10)% Cold Resistance</code> — compensate on rares."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-galvanic-rounds-horrors-flight",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Galvanic Rounds + Horror's Flight + Belmund's Bandolier",
+  "short": "5/13 Mercenary sample (ExilexExile L98 non-chase 69.2k EHP): 1.0.0 Shock-enabled chaining bolts + 1.0.1 -62% mana cost.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 5/13 run Galvanic Rounds. ExilexExile (L98, 69.2k EHP) & 석궁의봄 (L97, 25.1k EHP) lack Mageblood/Headhunter; 3 other refs wear Mageblood (excluded as starter proof). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Crossbow",
+    "Lightning",
+    "1.0.1 Buff"
+  ],
+  "referenceLinks": [
+    {
+      "label": "ExilexExile (Witchhunter L98, 69.2k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/darkafu-7153/ExilexExile",
+      "kind": "ninja"
+    },
+    {
+      "label": "석궁의봄 (Witchhunter L97, 25.1k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EC%84%9D%EA%B0%80%EB%AA%AC-6699/%EC%84%9D%EA%B6%81%EC%9D%98%EB%B4%84",
+      "kind": "ninja"
+    },
+    {
+      "label": "Bergiebergs (Witchhunter L97, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Bergie-2518/Bergiebergs",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Galvanic Rounds",
+    "Horror's Flight",
+    "Belmund's Bandolier",
+    "Ratha's Assault"
+  ],
+  "keyUniques": [
+    "Horror's Flight",
+    "Belmund's Bandolier",
+    "Ratha's Assault"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Galvanic Rounds",
+    "Horror's Flight",
+    "Belmund's Bandolier",
+    "Ratha's Assault",
+    "Pitiless Killer",
+    "Judge, Jury, and Executioner",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Sorcery Ward",
+    "Shockburst Shards"
+  ],
+  "flow": [
+    [
+      "[[Galvanic Rounds]]",
+      "Chaining Lightning beams on hit (-62% mana in 1.0.1)"
+    ],
+    [
+      "[[Pitiless Killer]] -> [[Horror's Flight]]",
+      "Culling Strike generates Fear Incarnate + flat Chaos"
+    ],
+    [
+      "[[Belmund's Bandolier]]",
+      "25% empty-clip Reload triggers 4s infinite ammo"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, <code>Shockburst Rounds</code> was renamed to [[Galvanic Rounds]], lost <code>Cannot Shock</code>, and now emits Chaining Lightning beams on Hit; <code>1.0.1</code> cut its mana cost by ~62%.",
+    "[[Horror's Flight]] (~25 ex cached) adds Chaos attack damage and grants <code>1 Fear Incarnate</code> on Cull, pairing straight with [[Pitiless Killer]] (Culling Strike) and [[Judge, Jury, and Executioner]] (Decimating Strike).",
+    "[[Belmund's Bandolier]] (~2 ex) grants 50–75% Reload speed and a 25% chance on empty-clip Reload to fire without spending ammo for 4s. [[Ratha's Assault]] (~7.4 ex) is an optional lineage swap that reloads via Dodge Roll instead."
+  ],
+  "caveats": [
+    "Non-chase refs rely on [[Obsessive Rituals]] + [[Ceremonial Ablution]] (Sorcery Ward takes Phys/Chaos Hits) to offset 50% less Armour/Evasion; rare crossbow & defensive suffixes are unpriced.",
+    "3 of 5 ladder refs use <code>Mageblood</code> / <code>Kalandra's Touch</code> — treat only <code>ExilexExile</code> / <code>석궁의봄</code> as starter-adjacent proof; not verified in PoB2."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-double-vision-gemini-surge",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Double Vision Gemini Surge + Shard Scavenger Loop",
+  "short": "Reload alternates 2–6 Cold/Fire Surges; Shard Scavenger auto-reloads & refreshes Grenade CDs on ailment consumption.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Double Vision. Price missing from local poe2scout cache. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Crossbow",
+    "Elemental",
+    "Reload Loop"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Double Vision",
+    "Shard Scavenger",
+    "Permafrost Bolts",
+    "Incendiary Shot"
+  ],
+  "keyUniques": [
+    "Double Vision"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Double Vision",
+    "Shard Scavenger",
+    "Permafrost Bolts",
+    "Incendiary Shot",
+    "Fragmentation Rounds",
+    "Emergency Reload",
+    "Nimble Reload",
+    "Double Barrel III"
+  ],
+  "flow": [
+    [
+      "Reload [[Double Vision]]",
+      "Triggers Gemini Surge: alternating 2–6 Cold or Fire Surges"
+    ],
+    [
+      "[[Permafrost Bolts]] / [[Incendiary Shot]]",
+      "Freeze/Ignite setup consuming Surges"
+    ],
+    [
+      "[[Shard Scavenger]]",
+      "Consuming Freeze/Ignite/Shock auto-Reloads + restores Grenade CD"
+    ]
+  ],
+  "mechanics": [
+    "[[Double Vision]] (Dyad Crossbow) triggers <code>Gemini Surge</code> on Reload, alternating 2–6 Cold or Fire Surges with built-in +5% Crit and 15–25% Reload Speed.",
+    "[[Shard Scavenger]] (Spirit buff) Reloads your Crossbow and restores 1 Grenade cooldown use whenever you consume Freeze, Shock, Ignite, or Fully Broken Armour — chaining straight into [[Fragmentation Rounds]]."
+  ],
+  "caveats": [
+    "Base flat Phys on [[Double Vision]] (`14–21 to 25–37`) is low — check whether flat-added jewellery/gloves or a high-DPS rare Crossbow wins in PoB2.",
+    "No local <code>poe2scout</code> price feed for [[Double Vision]] (<code>budget: null</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

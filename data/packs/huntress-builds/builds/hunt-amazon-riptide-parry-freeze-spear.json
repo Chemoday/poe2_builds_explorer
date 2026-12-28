@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-amazon-riptide-parry-freeze-spear",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Riptide (1.0.0 Spear) + Kaltenhalt + Arcane Parry Freeze Engine",
+  "short": "New 1.0.0 Seaglass Spear adds 121–237 Cold, +25% Extra vs Frozen, & 246% Freeze Buildup on Parried — Kaltenhalt converts Parry to Cold!",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon"
+  ],
+  "category": "spear",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Riptide. Riptide price missing in local poe2scout cache. Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 New",
+    "Off-Meta",
+    "Spear",
+    "Parry",
+    "Cold"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Riptide",
+    "Kaltenhalt",
+    "Arcane Parry",
+    "Parry"
+  ],
+  "keyUniques": [
+    "Riptide",
+    "Kaltenhalt"
+  ],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Riptide",
+    "Kaltenhalt",
+    "Arcane Parry",
+    "Parry",
+    "Stalwart Ode",
+    "Heatshiver",
+    "The Pandemonius",
+    "Predatory Instinct"
+  ],
+  "flow": [
+    [
+      "[[Parry]] + [[Kaltenhalt]] + [[Arcane Parry]]",
+      "100% Parry Phys->Cold + Stun->Freeze buildup + AoE Arcane Wave"
+    ],
+    [
+      "[[Riptide]] (1.0.0)",
+      "246% inc Freeze Buildup on Parried -> instant Freeze"
+    ],
+    [
+      "Frozen Burst",
+      "+25% Extra Cold vs Frozen + [[Heatshiver]] / [[The Pandemonius]]"
+    ]
+  ],
+  "mechanics": [
+    "New <code>1.0.0</code> Seaglass Spear [[Riptide]] packs <code>121–237 Cold</code>, <code>+5.88% Crit</code>, <code>+25% Extra Cold vs Frozen</code>, and <code>246% inc Freeze Buildup on Parried targets</code>.",
+    "[[Kaltenhalt]] converts 100% of Parry Phys to Cold and redirects Stun Buildup into Freeze Buildup (+5% max Cold Res!), while [[Arcane Parry]] (new <code>1.0.0</code> Spirit buff) spreads Parried via Arcane Wave."
+  ],
+  "caveats": [
+    "Parry play demands enemy hits — passive bosses or pure DoT ground phases stall Parried uptime unless [[Calgyra's Arc]] (infinite range) helps.",
+    "No local <code>poe2scout</code> price feed for [[Riptide]] (<code>budget: null</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

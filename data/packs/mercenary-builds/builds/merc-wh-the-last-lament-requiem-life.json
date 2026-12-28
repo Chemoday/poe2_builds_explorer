@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-the-last-lament-requiem-life",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Last Lament (1.0.1 Fixed): 0-Mana Requiem & Last-Bolt Loop",
+  "short": "1.0.0 removed Requiem's mana cost; 1.0.1 fixed infinite Requiem & premature 300 Life sacrifice bug (~4 ex unique).",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 The Last Lament. Cached price 4 ex (poe2scout 2026-12-28). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Buff",
+    "1.0.1 Fix",
+    "Off-Meta",
+    "Crossbow",
+    "Life Cost"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Last Lament",
+    "Requiem",
+    "Fresh Clip",
+    "Measured Ammo Conservation"
+  ],
+  "keyUniques": [
+    "The Last Lament"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "The Last Lament",
+    "Requiem",
+    "Rapid Shot",
+    "Fresh Clip",
+    "Rapid Clip",
+    "Measured Ammo Conservation",
+    "Nimble Reload",
+    "Pitiless Killer"
+  ],
+  "flow": [
+    [
+      "Last bolt fire ([[The Last Lament]])",
+      "Sacrifice 300 Life to never consume the final bolt"
+    ],
+    [
+      "5–10% Phys Life Leech",
+      "Offsets self-sacrifice while sustaining [[Fresh Clip]]"
+    ],
+    [
+      "Full charge -> [[Requiem]]",
+      "0-mana soul torrent (1.0.0/1.0.1 fixed)"
+    ]
+  ],
+  "mechanics": [
+    "[[The Last Lament]] (~4 ex cached, `250–300% inc Phys`) charges [[Requiem]] (<code>0 mana</code> in <code>1.0.0</code>, infinite-duration bug fixed in <code>1.0.1</code>) and lets you sacrifice <code>300 Life</code> to fire the final bolt endlessly.",
+    "<code>1.0.1</code> fixed the bug where Life sacrifice started on the second-to-last bolt. Built-in <code>5–10% Phys Leech</code> + <code>10–20%</code> bolt-on-kill sustain the loop without Reload downtime."
+  ],
+  "caveats": [
+    "<code>40–60% reduced Reload Speed</code> punishes non-last-bolt skills; heavy self-sacrifice requires big Life pool + Leech uptime against DoT/no-leech pauses.",
+    "Remember PoE2: Bleed/Poison bypass ES, and sacrificing 300 Life rapidly during immunity phases is lethal."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

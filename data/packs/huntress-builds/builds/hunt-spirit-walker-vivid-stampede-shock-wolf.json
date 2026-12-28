@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-spirit-walker-vivid-stampede-shock-wolf",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spirit Walker Vivid Stampede Shock-Stags + Companion Pack",
+  "short": "Move 10m -> Vivid Wisp -> Attack triggers leaping Stags (+20% more dmg & Shock Magnitude per leap) + Wolf Pack / Romira's.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Spirit Walker"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger",
+    "staff"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Vivid Stampede. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Spirit Walker",
+    "Lightning",
+    "Companions",
+    "Mobility"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Vivid Stampede",
+    "The Catha's Guidance",
+    "Wolf Pack",
+    "Tangmazu's Thurible"
+  ],
+  "keyUniques": [
+    "Sylvan's Effigy",
+    "Tangmazu's Thurible"
+  ],
+  "entities": [
+    "Huntress",
+    "Spirit Walker",
+    "Vivid Stampede",
+    "The Catha's Guidance",
+    "Sacred Unity",
+    "Wolf Pack",
+    "Cackling Companions",
+    "Sylvan's Effigy",
+    "Tangmazu's Thurible",
+    "Romira's Requital",
+    "Viridi's Lead",
+    "Starkonja's Head"
+  ],
+  "flow": [
+    [
+      "Move 10m (up to 30m)",
+      "Accumulate up to 3 Vivid Wisps"
+    ],
+    [
+      "Attack -> [[Vivid Stampede]]",
+      "Stags leap at enemies (+20% more dmg & Shock Mag per leap!)"
+    ],
+    [
+      "[[The Catha's Guidance]] + Companions",
+      "Refreshes 1 Wisp when Stampede ends + [[Wolf Pack]] / [[Viridi's Lead]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Vivid Stampede]] summons leaping Stags that emit shockwaves on every landing and leave Shocked Ground at max range. [[The Catha's Guidance]] gives <code>20% more dmg</code> and <code>20% more Shock Magnitude</code> per leap plus returns 1 Wisp at the end!",
+    "Pair with [[Wolf Pack]] / [[Cackling Companions]] + [[Sylvan's Effigy]] (~8 ex) + [[Tangmazu's Thurible]] (gigantic pets sharing your Evasion/Deflection) and [[Romira's Requital]] / [[Starkonja's Head]] hit-redirection."
+  ],
+  "caveats": [
+    "Standing still on bosses stalls 10m Wisp generation — rely on [[The Catha's Guidance]] rebate + active repositioning.",
+    "Missing local price check for [[Tangmazu's Thurible]] / [[Viridi's Lead]] / rares (<code>budget: null</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

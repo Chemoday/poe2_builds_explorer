@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-amazon-accuracy-crit-penetrate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Amazon Accuracy-Crit Tangletongue (Penetrate + Predatory Instinct)",
+  "short": "25% Weapon Accuracy -> flat Phys + 25% excess Hit >100% -> Crit Chance + Bifurcated Crits + Elemental Leech!",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "elemental",
+    "spear"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Amazon. Tangletongue ~1 ex cached. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Amazon",
+    "Spear",
+    "Crit",
+    "Accuracy"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Tangletongue",
+    "Penetrate",
+    "Critical Strike",
+    "Predatory Instinct"
+  ],
+  "keyUniques": [
+    "Tangletongue"
+  ],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Penetrate",
+    "Critical Strike",
+    "Predatory Instinct",
+    "In for the Kill",
+    "Mystic Harvest",
+    "Tangletongue",
+    "Lightning Spear",
+    "Storm Lance"
+  ],
+  "flow": [
+    [
+      "Stack Weapon Accuracy",
+      "[[Penetrate]] adds 25% as flat Physical Damage"
+    ],
+    [
+      "Excess Hit >100%",
+      "[[Critical Strike]] converts 25% -> Crit Chance for [[Tangletongue]] Bifurcation"
+    ],
+    [
+      "Open Weakness ([[Predatory Instinct]])",
+      "25% more dmg + 40% Skill Speed ([[In for the Kill]]) + [[Mystic Harvest]]"
+    ]
+  ],
+  "mechanics": [
+    "Amazon's core offense turns Accuracy into triple scaling: flat Phys ([[Penetrate]]), Crit Chance ([[Critical Strike]]), and high uptime via [[Predatory Instinct]] (<code>25% more dmg</code> vs Rare/Unique Open Weakness) + [[In for the Kill]] (<code>40% Skill Speed</code>, <code>20% MS</code>).",
+    "[[Tangletongue]] (~1 ex!) brings <code>Bifurcates Critical Hits</code> and <code>+4–6% Crit Chance</code>; [[Mystic Harvest]] unlocks Elemental Life Leech on top."
+  ],
+  "caveats": [
+    "Stacking Accuracy on weapon & rings starves resist/Chaos Res suffixes — plan defences early.",
+    "Remember <code>1.0.0</code> fixed UI display of Revealed Weaknesses; verify exact <code>Open Weakness</code> uptime on phasing Pinnacle bosses in game."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

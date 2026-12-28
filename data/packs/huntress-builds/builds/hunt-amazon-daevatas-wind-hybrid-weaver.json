@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-amazon-daevatas-wind-hybrid-weaver",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Daevata's Wind Melee↔Projectile Weave + Dunkelhalt / Calgyra's Arc",
+  "short": "30–60% inc Melee after Projectile hit & vice versa; Silverthorne (10 Critical Weakness) or Calgyra's Arc (infinite Parry range).",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon"
+  ],
+  "category": "spear",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Daevata's Wind. Calgyra's Arc ~1 ex cached; Daevata's Wind/Dunkelhalt missing. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Spear",
+    "Parry",
+    "Hybrid"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Daevata's Wind",
+    "Calgyra's Arc",
+    "Dunkelhalt",
+    "Silverthorne"
+  ],
+  "keyUniques": [
+    "Daevata's Wind",
+    "Calgyra's Arc"
+  ],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Daevata's Wind",
+    "Calgyra's Arc",
+    "Dunkelhalt",
+    "Silverthorne",
+    "Parry",
+    "Arcane Parry",
+    "Critical Strike",
+    "In for the Kill"
+  ],
+  "flow": [
+    [
+      "[[Calgyra's Arc]] / [[Silverthorne]] + [[Parry]]",
+      "Infinite Parry range or 10 Critical Weakness stacks"
+    ],
+    [
+      "Projectile hit -> Melee hit ([[Daevata's Wind]])",
+      "30–60% inc Melee & 30–60% inc Projectile alternating 8s buff"
+    ]
+  ],
+  "mechanics": [
+    "[[Daevata's Wind]] rewards true Huntress hybrid combat: Melee hits buff Projectile damage 30–60% for 8s, and Projectile hits buff Melee damage 30–60% for 8s.",
+    "Off-hand flex: [[Calgyra's Arc]] (~1 ex, Infinite Parry Range + 50% duration), [[Dunkelhalt]] (take only 50% blocked hit dmg + 50% Parried magnitude), or [[Silverthorne]] (10 Critical Weakness on Parry)."
+  ],
+  "caveats": [
+    "Very low flat Phys on [[Daevata's Wind]] (<code>10–15 to 21–26</code>) — likely outscaled by a mid-tier rare spear unless heavily supported by flat jewellery/[[Penetrate]].",
+    "Missing local price feed for [[Daevata's Wind]] (<code>budget: null</code>)."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

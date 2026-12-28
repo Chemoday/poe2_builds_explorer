@@ -610,5 +610,17 @@
     "dds": "",
     "reason": "editorial",
     "validForPatch": "1.0.0-1.0.1"
+  },
+  "Queen's Procession": {
+    "kind": "gem",
+    "title": "Queen's Procession",
+    "sub": "Spirit · Ritualist (1.0.1 rework, DB drift)",
+    "lines": [
+      "While active, Sprinting turns you into a locust swarm dealing Physical Attack damage in a 3.5m radius (previously 3m).",
+      "Patch 1.0.1 (patch_feed): now deals damage based on your Weapon (poe2.sqlite still shows stale 'not based on your Weapon's damage'), inflicts 2 Impales on hit with 200% more magnitude, and self hits inflict 300% more Stun buildup on the player."
+    ],
+    "dds": "2DArt/SkillIcons/RitualistQueenInTheMistsSkill",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.1"
   }
 }

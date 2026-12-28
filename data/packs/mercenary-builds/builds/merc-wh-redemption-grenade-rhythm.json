@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-redemption-grenade-rhythm",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Redemption (1.0.0 Buff) Grenade Rhythm Bomber",
+  "short": "1.0.0 doubled Explosive Rhythm gain (every 1–2 Grenades) -> 10s Explosive Fervour; pair with Cluster Grenade & Oil Grenade.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Redemption. Live poe.ninja not checked; Redemption price missing from local poe2scout cache.",
+  "tags": [
+    "1.0.0 Buff",
+    "Off-Meta",
+    "Grenade",
+    "Fire"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Redemption",
+    "Cluster Grenade",
+    "Oil Grenade",
+    "Payload"
+  ],
+  "keyUniques": [
+    "Redemption"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Redemption",
+    "Cluster Grenade",
+    "Oil Grenade",
+    "Explosive Grenade",
+    "Explosive Shot",
+    "Payload",
+    "Adhesive Grenades II",
+    "Zealous Inquisition"
+  ],
+  "flow": [
+    [
+      "[[Cluster Grenade]] + [[Oil Grenade]]",
+      "Gain 1 Explosive Rhythm every 1–2 Grenades (1.0.0)"
+    ],
+    [
+      "10 Rhythm -> Explosive Fervour",
+      "10s burst window powered by 300–400% Phys base"
+    ],
+    [
+      "[[Explosive Shot]]",
+      "Detonates Oil & Grenade overlaps on bosses"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> buffed [[Redemption]] (<code>Trarthan Cannon</code>, 300–400% inc Phys) to grant <code>1 Explosive Rhythm</code> every <code>1–2</code> Grenade uses (was 2–3), removing 10 stacks for <code>Explosive Fervour</code> (10s).",
+    "Non-crit base frees passive points for Grenade CDR, Fire/Ignite magnitude, AoE, and defences ([[Payload]] + [[Adhesive Grenades II]])."
+  ],
+  "caveats": [
+    "Hard drawbacks: <code>Hits with this Weapon have no Critical Damage Bonus</code> AND <code>20–40% reduced Cooldown Recovery Rate</code> — see dedicated trap card.",
+    "No local <code>poe2scout</code> price feed for [[Redemption]] (<code>budget: null</code>); confirm exact Explosive Fervour stats in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

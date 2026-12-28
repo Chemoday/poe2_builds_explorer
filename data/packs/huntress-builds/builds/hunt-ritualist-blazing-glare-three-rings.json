@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-blazing-glare-three-rings",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist Blazing Glare Autobomber (3 Rings + Mind Phylacteries)",
+  "short": "5/8 Huntress sample (POEZD_IZ_TORCHA L96 non-chase 41.8k EHP): Unfurled Finger + Mystic Attunement + Solerai's Radiance.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 5/8 run Blazing Glare (4 non-chase: 25.1k–41.8k EHP, median 29.3k; DthklRFISBACK wears Kalandra's Touch). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Autobomber",
+    "3 Rings",
+    "Fire"
+  ],
+  "referenceLinks": [
+    {
+      "label": "POEZD_IZ_TORCHA (Ritualist L96, 41.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/braindead14-1495/POEZD_IZ_TORCHA",
+      "kind": "ninja"
+    },
+    {
+      "label": "TwojStaryRadiatorXD (Ritualist L97, 31.9k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/delateral-3308/TwojStaryRadiatorXD",
+      "kind": "ninja"
+    },
+    {
+      "label": "Dee_Dot (Ritualist L96, Chernobog's Pillar)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Deeagle-4062/Dee_Dot",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Blazing Glare",
+    "Solerai's Radiance",
+    "Blackflame",
+    "Unfurled Finger"
+  ],
+  "keyUniques": [
+    "Solerai's Radiance",
+    "Radiant Grief",
+    "Fireflower",
+    "Blackflame"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Blazing Glare",
+    "Solerai's Radiance",
+    "Radiant Grief",
+    "Fireflower",
+    "Blackflame",
+    "Unfurled Finger",
+    "Mystic Attunement",
+    "Intricate Sigils",
+    "Mind Phylacteries",
+    "Svalinn",
+    "Chernobog's Pillar",
+    "Ingenuity"
+  ],
+  "flow": [
+    [
+      "[[Radiant Grief]] + [[Fireflower]]",
+      "Auto-Ignite hits you for 100 Fire"
+    ],
+    [
+      "[[Solerai's Radiance]] -> [[Blazing Glare]]",
+      "Triggers walking nova loop converted via [[Blackflame]]"
+    ],
+    [
+      "[[Unfurled Finger]] + [[Mystic Attunement]]",
+      "3rd ring slot + 25% inc bonuses on Rings & Amulets"
+    ]
+  ],
+  "mechanics": [
+    "Dominant slice of the tiny Huntress sample (5/8): replicates the self-hit [[Blazing Glare]] engine while leveraging [[Unfurled Finger]] (+1 Ring Slot), [[Mystic Attunement]] (+25% Ring/Amulet bonuses), and [[Mind Phylacteries]] (20% max Mana Charm trigger in <code>1.0.0</code>).",
+    "Cheap core uniques (~1 ex [[Radiant Grief]], ~19 ex [[Solerai's Radiance]], ~19 ex [[Blackflame]], ~29 ex [[Fireflower]]) — non-chase refs layer [[Svalinn]] (~1.02 div) or [[Chernobog's Pillar]] (~19 ex) for Block."
+  ],
+  "caveats": [
+    "<code>Runeseeker's Call</code> (~272 div in cache) appears on all 5 refs — treat it as an endgame chase upgrade (compare vs rare wand in PoB2 before calling it required; kept out of <code>keyUniques</code>).",
+    "Self-hit Fire/Chaos damage requires tight Fire/Chaos Res caps and recovery; <code>29.3k</code> non-chase median EHP has no PoB2 <code>phys_max_hit</code> check."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

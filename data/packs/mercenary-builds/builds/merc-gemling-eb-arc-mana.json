@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-gemling-eb-arc-mana",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Gemling Legionnaire EB-Arc Mana Caster (n=1 Chase Ref)",
+  "short": "Only Gemling in sample (sizemog L96, 375 Spirit, 4.7k Mana): Essence of Virtue + Advanced Thaumaturgy + Gem Studded.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Gemling Legionnaire"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): n=1 Gemling (sizemog L96, 15.1k EHP). Reference wears Mageblood + Kalandra's Touch — excluded from starter proof. Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Chase Unique",
+    "Spell",
+    "Lightning"
+  ],
+  "referenceLinks": [
+    {
+      "label": "sizemog (Gemling L96, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/pjs-8533/sizemog",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Arc",
+    "Cloak of Defiance",
+    "Essence of Virtue",
+    "Advanced Thaumaturgy"
+  ],
+  "keyUniques": [
+    "Cloak of Defiance"
+  ],
+  "entities": [
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Arc",
+    "Cloak of Defiance",
+    "Essence of Virtue",
+    "Advanced Thaumaturgy",
+    "Gem Studded",
+    "Implanted Gems",
+    "Eldritch Battery",
+    "Ancestral Bond",
+    "Whispers of Doom"
+  ],
+  "flow": [
+    [
+      "[[Eldritch Battery]] + [[Cloak of Defiance]]",
+      "ES->Mana pool soaking hits (4.7k Mana on ref)"
+    ],
+    [
+      "[[Advanced Thaumaturgy]] + [[Gem Studded]]",
+      "Bonus gem Quality effects + 30% less cost / -Crit"
+    ],
+    [
+      "[[Arc]] + [[Whispers of Doom]]",
+      "Spell-caster Gemling pivoting via 375 Spirit"
+    ]
+  ],
+  "mechanics": [
+    "Shows Gemling isn't locked to Crossbows: <code>sizemog</code> pairs [[Cloak of Defiance]] (~1 ex) with [[Eldritch Battery]], [[Whispers of Doom]], [[Ancestral Bond]], and [[Essence of Virtue]] (grants <code>Virtuous Barrier</code>).",
+    "<code>1.0.0</code> updated [[Advanced Thaumaturgy]] additional Quality effects across skills; [[Gem Studded]] grants <code>30% less cost</code> (Blue), <code>no enemy Crit Bonus</code> (Red), and <code>40% less MS penalty</code> (Green)."
+  ],
+  "caveats": [
+    "Reference wears <code>Mageblood</code> and <code>Kalandra's Touch</code> (chase — NOT starter core) and still shows only <code>15.1k EHP</code> with <code>0 ES</code>.",
+    "Starter Spirit/Mana/Chaos Res budget needs careful PoB2 check before investing."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

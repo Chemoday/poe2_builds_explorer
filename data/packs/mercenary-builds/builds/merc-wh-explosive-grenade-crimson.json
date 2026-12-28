@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-explosive-grenade-crimson",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Explosive Grenade Witchhunter (Heatshiver / Crimson Assault)",
+  "short": "2/13 Mercenary sample (Aerith_Merc L92 non-chase 50.4k EHP): bouncing fiery blasts with Pandemonius + Zealous Inquisition.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 2/13 Explosive Grenade (Aerith_Merc non-chase 50.4k EHP; Stonepet wears Headhunter + Crimson Assault). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Grenade",
+    "Fire"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Aerith_Merc (Witchhunter L92, 50.4k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/D_Renn-5463/Aerith_Merc",
+      "kind": "ninja"
+    },
+    {
+      "label": "Stonepet (Witchhunter L92, Headhunter)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/StonePet-7634/Stonepet",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Explosive Grenade",
+    "Explosive Shot",
+    "Heatshiver",
+    "The Pandemonius"
+  ],
+  "keyUniques": [
+    "Heatshiver",
+    "Hyrri's Ire",
+    "The Pandemonius"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Explosive Grenade",
+    "Explosive Shot",
+    "Heatshiver",
+    "Hyrri's Ire",
+    "The Pandemonius",
+    "Adhesive Grenades II",
+    "Payload",
+    "Zealous Inquisition",
+    "Obsessive Rituals",
+    "Ceremonial Ablution"
+  ],
+  "flow": [
+    [
+      "[[Explosive Grenade]] + [[Adhesive Grenades II]]",
+      "Halt grenades on target for stacked damage"
+    ],
+    [
+      "[[Explosive Shot]]",
+      "Instant-detonates grenades on demand"
+    ],
+    [
+      "[[Zealous Inquisition]] + [[Payload]]",
+      "Repeat grenade procs & 100% Life explosions"
+    ]
+  ],
+  "mechanics": [
+    "<code>Aerith_Merc</code> (non-chase L92, <code>50.4k EHP</code>) pairs cheap uniques — [[Heatshiver]] (~1 ex), [[Hyrri's Ire]] (~13 ex), and [[The Pandemonius]] (~5 ex) — with [[Ceremonial Ablution]] + [[Zealous Inquisition]].",
+    "[[Adhesive Grenades II]] stops grenade bounce for boss overlap, while [[Explosive Shot]] detonates active grenades immediately instead of waiting on fuses."
+  ],
+  "caveats": [
+    "<code>Stonepet</code> wears <code>Headhunter</code> (excluded from starter proof) and runs <code>Crimson Assault</code>; rare Crossbow and resist gear are unpriced.",
+    "Fuse delay hurts fast-moving targets unless triggered with [[Explosive Shot]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

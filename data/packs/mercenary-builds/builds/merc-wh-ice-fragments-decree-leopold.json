@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-ice-fragments-decree-leopold",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ice Fragments + Decree of Acuity + Leopold's Applause",
+  "short": "n=1 Mercenary sample (WEEBAYAYA L92 non-chase 39.0k EHP): -33% mana buff + reversed Blind + negative Ele Pen to -50%.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): n=1 Ice Fragments (WEEBAYAYA L92, 39.0k EHP, non-chase). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Crossbow",
+    "Cold",
+    "1.0.1 Buff",
+    "n=1"
+  ],
+  "referenceLinks": [
+    {
+      "label": "WEEBAYAYA (Witchhunter L92, 39.0k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Beast__666-5085/WEEBAYAYA",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Ice Fragments",
+    "Decree of Acuity",
+    "Leopold's Applause",
+    "Fragmentation Rounds"
+  ],
+  "keyUniques": [
+    "Decree of Acuity",
+    "Leopold's Applause"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Ice Fragments",
+    "Ice Shards",
+    "Decree of Acuity",
+    "Leopold's Applause",
+    "Fragmentation Rounds",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Zealous Inquisition"
+  ],
+  "flow": [
+    [
+      "[[Ice Shards]] / [[Ice Fragments]]",
+      "Ground ice shards detonate (-33% mana in 1.0.1)"
+    ],
+    [
+      "[[Decree of Acuity]]",
+      "Self-Blind reversed into accuracy/evasion bonus + Evasion->Armour"
+    ],
+    [
+      "[[Leopold's Applause]]",
+      "Penetrate Elemental Res down to -50% minimum"
+    ]
+  ],
+  "mechanics": [
+    "<code>WEEBAYAYA</code> (L92, <code>39.0k EHP</code>, non-chase) layers [[Decree of Acuity]] (<code>You are Blind</code> + <code>The Effect of Blind on you is reversed</code> + 15–30% Evasion as extra Armour) with [[Leopold's Applause]] (~50 ex cached, penetrates down to <code>-50%</code> Elemental Res).",
+    "<code>1.0.1</code> reduced <code>Ice Shards</code> mana cost by ~33%, easing rapid ground-shard layering before detonating via [[Fragmentation Rounds]]."
+  ],
+  "caveats": [
+    "<code>n=1</code> sample without PoB2 DPS check; [[Decree of Acuity]] price is missing from the local <code>poe2scout</code> cache — check Trade2 before locking budget.",
+    "Verify exact ground-shard arming time vs mobile Pinnacle bosses."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

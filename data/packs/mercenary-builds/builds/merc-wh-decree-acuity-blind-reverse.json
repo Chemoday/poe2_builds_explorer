@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-decree-acuity-blind-reverse",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Decree of Acuity + Myris Uxor + Leopold's Applause Shell",
+  "short": "Self-Blind reversed into accuracy/evasion boost + 15–30% Evasion->Armour + Executioner Buff + -50% Ele Pen.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 석궁의봄 (L97, 25.1k EHP) runs Myris Uxor + Leopold's Applause; Decree of Acuity used by 2/13. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Tech",
+    "Crossbow",
+    "Blind",
+    "Penetration"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Decree of Acuity",
+    "Myris Uxor",
+    "Leopold's Applause",
+    "Witchbane"
+  ],
+  "keyUniques": [
+    "Decree of Acuity",
+    "Myris Uxor",
+    "Leopold's Applause"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Decree of Acuity",
+    "Myris Uxor",
+    "Leopold's Applause",
+    "Witchbane",
+    "No Mercy",
+    "Pitiless Killer",
+    "Galvanic Rounds"
+  ],
+  "flow": [
+    [
+      "[[Decree of Acuity]]",
+      "Self-Blind reversed -> free Accuracy/Evasion + Evasion->Armour"
+    ],
+    [
+      "[[Myris Uxor]]",
+      "Executioner Buff synergizing with [[Pitiless Killer]]"
+    ],
+    [
+      "[[Leopold's Applause]]",
+      "Elemental Pen down to -50% minimum on bosses"
+    ]
+  ],
+  "mechanics": [
+    "Combines 3 proven non-chase Witchhunter uniques from the sample: [[Decree of Acuity]] (<code>150–250% inc Armour/Evasion</code> + reversed Blind), [[Myris Uxor]] (~4 ex, Executioner Buff), and [[Leopold's Applause]] (~50 ex, negative Ele Pen to <code>-50%</code>).",
+    "Flexible attack shell — runs cleanly under [[Galvanic Rounds]] or [[Fragmentation Rounds]] without needing <code>Obsessive Rituals</code> if stacking hybrid Armour/Evasion."
+  ],
+  "caveats": [
+    "[[Decree of Acuity]] price missing from local cache (<code>budget: null</code>).",
+    "Skipping <code>Obsessive Rituals</code> trades Sorcery Ward's Phys/Chaos barrier for raw Armour/Evasion — double-check Chaos Res and Bleed/Poison."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

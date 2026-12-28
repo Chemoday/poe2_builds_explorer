@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "huntress-builds",
+  "title": "Huntress Atlas (Ritualist, Amazon & Spirit Walker)",
+  "description": "19 Huntress cards grounded in PoE2 1.0.0–1.0.1 and the local n=8 sc_trade builds.sqlite sample (Ritualist 7, Spirit Walker 1, Amazon 0): 3 Pro Proof pillars, 12 off-meta Ring/Charm/Spear/Parry/Companion synergies, and 4 verified trap cards. Live poe.ninja not checked.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}

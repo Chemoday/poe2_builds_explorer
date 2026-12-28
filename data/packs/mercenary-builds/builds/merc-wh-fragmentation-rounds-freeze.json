@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-fragmentation-rounds-freeze",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Fragmentation Rounds Freeze-Shatter + Arjun's Medal",
+  "short": "4/13 Mercenary sample (Pimp_My_Wheelchair L97 non-chase 81.4k EHP): piercing shrapnel consuming Freeze + on-kill reload.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 4/13 run Fragmentation Rounds (3 non-chase: 17.0k–81.4k EHP; SneakySLothh wears Mageblood). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Crossbow",
+    "Cold",
+    "1.0.1 Buff"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Pimp_My_Wheelchair (Witchhunter L97, 81.4k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/akumahoho-5840/Pimp_My_Wheelchair",
+      "kind": "ninja"
+    },
+    {
+      "label": "Permamanj (Witchhunter L92, 61.7k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hubathehut-5052/Permamanj",
+      "kind": "ninja"
+    },
+    {
+      "label": "LazinkPFW (Witchhunter L92, 17.0k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lazink-5469/LazinkPFW",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Fragmentation Rounds",
+    "Heatshiver",
+    "The Pandemonius",
+    "Arjun's Medal"
+  ],
+  "keyUniques": [
+    "Heatshiver",
+    "The Pandemonius",
+    "Arjun's Medal"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Fragmentation Rounds",
+    "Heatshiver",
+    "The Pandemonius",
+    "Arjun's Medal",
+    "Permafrost Bolts",
+    "Glacial Bolt",
+    "Zealous Inquisition",
+    "Obsessive Rituals",
+    "Ceremonial Ablution"
+  ],
+  "flow": [
+    [
+      "[[Permafrost Bolts]] / [[Glacial Bolt]]",
+      "Apply Freeze and spawn Ice Crystals"
+    ],
+    [
+      "[[Fragmentation Rounds]]",
+      "Consumes Freeze / shatters Ice Crystals into shrapnel"
+    ],
+    [
+      "[[Arjun's Medal]] + [[Zealous Inquisition]]",
+      "On-kill bolt reload + 100% Life Phys explosions"
+    ]
+  ],
+  "mechanics": [
+    "[[Fragmentation Rounds]] fires Piercing bolts that fragment in flight, Consuming Freeze or exploding Ice Crystals for shrapnel AoE (<code>1.0.1</code> cut mana cost ~10%).",
+    "[[Heatshiver]] (~1 ex) + [[The Pandemonius]] (~5 ex) scale Cold/Fire payoff on Frozen targets, while [[Arjun's Medal]] (~1 ex lineage) loads a bolt into all Crossbow ammo on kill.",
+    "3 non-chase refs prove the shell maps cleanly (median <code>61.7k EHP</code> on non-chase refs, relying on [[Ceremonial Ablution]] + [[Obsessive Rituals]])."
+  ],
+  "caveats": [
+    "<code>1.0.0</code> removed 50% more explosion damage on Unique enemies and <code>1.0.0b</code> fixed duplicate Freeze explosions — boss DPS needs PoB2 verification.",
+    "[[Arjun's Medal]] is on-kill only, so single-target ammo sustain still needs normal Reload or [[Emergency Reload]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

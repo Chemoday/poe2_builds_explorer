@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-amazon-elemental-surge-charge-spear",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Amazon Elemental Surge + The Ordained (Charge-Explosion Spear)",
+  "short": "Consume Charges -> Fire/Cold/Lightning Surges exploding non-melee Spear projectiles; The Ordained adds Lightning Leech & Divinity!",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "spear",
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Amazon. The Ordained price missing from cache. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Amazon",
+    "Spear",
+    "Charges",
+    "Lightning"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Elemental Surge",
+    "The Ordained",
+    "Chainsting",
+    "Combat Frenzy"
+  ],
+  "keyUniques": [
+    "The Ordained",
+    "Chainsting"
+  ],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Elemental Surge",
+    "Surging Avatar",
+    "The Ordained",
+    "Chainsting",
+    "Combat Frenzy",
+    "Lightning Spear",
+    "Storm Lance",
+    "Mystic Harvest"
+  ],
+  "flow": [
+    [
+      "Pin/Freeze -> [[Combat Frenzy]]",
+      "Generates steady Frenzy Charges"
+    ],
+    [
+      "Consume Charge -> [[Elemental Surge]] / [[Surging Avatar]]",
+      "Grants Fire/Cold/Lightning Surges on weapon"
+    ],
+    [
+      "Thrown [[Lightning Spear]]",
+      "Consumes Surges -> AoE explosions at end of flight"
+    ]
+  ],
+  "mechanics": [
+    "[[Elemental Surge]] + [[Surging Avatar]] grant Fire, Cold, and Lightning Surges whenever you consume a Charge — causing non-melee Spear projectile attacks to explode at the end of their flight.",
+    "[[The Ordained]] (Grand Spear: 100–150% Phys, 1–300 Lightning, +5–8% Crit, Lightning Life Leech, periodic <code>Fragment of Divinity</code>) gives big endgame upside; swap in [[Chainsting]] (~1 ex) for Pin -> [[Combat Frenzy]] charge flow."
+  ],
+  "caveats": [
+    "Explosions happen <b>at the end of flight</b>, so positioning / projectile distance dictates single-target boss overlap.",
+    "No local <code>poe2scout</code> price feed for [[The Ordained]] (<code>budget: null</code>); verify Charge sustain on pure bosses."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

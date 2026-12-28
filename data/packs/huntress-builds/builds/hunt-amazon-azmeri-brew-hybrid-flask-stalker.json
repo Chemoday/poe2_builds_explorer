@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-amazon-azmeri-brew-hybrid-flask-stalker",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Amazon Azmeri Brew + Stalking Panther + Rhoa Mount Skirmisher",
+  "short": "Dual Life↔Mana Flask recovery + 2x Helm/Glove/Boot Evasion (Hyrri's Ire) + mobile mounted Bow/Spear kiting.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "spear",
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Amazon. Hyrri's Ire ~13 ex cached. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Amazon",
+    "Defense",
+    "Flasks",
+    "Mobility"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Azmeri Brew",
+    "Stalking Panther",
+    "Rhoa Mount",
+    "Hyrri's Ire"
+  ],
+  "keyUniques": [
+    "Hyrri's Ire"
+  ],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Azmeri Brew",
+    "Stalking Panther",
+    "Rhoa Mount",
+    "Hyrri's Ire",
+    "Lightning Spear",
+    "Predatory Instinct",
+    "Bounty"
+  ],
+  "flow": [
+    [
+      "[[Stalking Panther]] + high-EV Helm/Gloves/Boots",
+      "2x Evasion on 3 slots outweighs 0.5x Body Armour"
+    ],
+    [
+      "[[Azmeri Brew]] + [[Bounty]]",
+      "Life & Mana Flasks recover both pools simultaneously"
+    ],
+    [
+      "[[Rhoa Mount]]",
+      "Low movement penalty while firing thrown Spears or Bows"
+    ]
+  ],
+  "mechanics": [
+    "[[Stalking Panther]] doubles Evasion Rating from Helmet, Gloves, and Boots while halving Body Armour Evasion — pairing cleanly with uniques whose chest value isn't raw Evasion (like [[Hyrri's Ire]] ~13 ex Phase Acrobatics/flat Cold).",
+    "[[Azmeri Brew]] turns both flasks into dual Life+Mana recovery, while [[Rhoa Mount]] enables full-speed kiting with thrown Spear, Bow, and Mark skills."
+  ],
+  "caveats": [
+    "Evasion alone does NOT solve Chaos hits (2× vs ES), Bleed, or massive Phys slams — cap Chaos Res and verify Rhoa dismount/stun mechanics in game.",
+    "Needs a dedicated main attack skill (e.g. [[Lightning Spear]] or Bow rare) and PoB2 EHP check."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

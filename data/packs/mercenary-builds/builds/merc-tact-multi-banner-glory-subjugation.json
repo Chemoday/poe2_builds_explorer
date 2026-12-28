@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-tact-multi-banner-glory-subjugation",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tactician Multi-Banner Glory & Subjugation Support/Solo",
+  "short": "1.0.0 Whoever Pays Best (5 Glory/s + 2x max Glory) + A Solid Plan (50% less Res) + The Fallen Formation + Subjugation.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "physical"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Tactician. Note The Fallen Formation is ~31.7 div (over budget upgrade — rare chest works). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Rework",
+    "Off-Meta",
+    "Banner",
+    "Glory",
+    "Tactician"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "War Banner",
+    "Defiance Banner",
+    "Whoever Pays Best",
+    "Daresso's Passion"
+  ],
+  "keyUniques": [
+    "Daresso's Passion"
+  ],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Whoever Pays Best",
+    "A Solid Plan",
+    "Watch How I Do It",
+    "War Banner",
+    "Defiance Banner",
+    "Dread Banner",
+    "Daresso's Passion",
+    "Subjugation",
+    "Refraction II",
+    "Ezomyte Standard",
+    "Kalguuran Standard",
+    "The Fallen Formation"
+  ],
+  "flow": [
+    [
+      "[[A Solid Plan]]",
+      "50% less Reservation runs multiple Banners + Standards at once"
+    ],
+    [
+      "[[Whoever Pays Best]] + [[Daresso's Passion]]",
+      "5 Glory/s passive + 2x max Glory + cheaper Banner cost"
+    ],
+    [
+      "Placed Banners + [[Subjugation]] / [[Refraction II]]",
+      "Ele Res shred + Refractive Plating + Runemarks"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, ALL classes run 1 Banner of each type baseline, and [[Whoever Pays Best]] was reworked to grant <code>5 Glory/s</code> + <code>double maximum Glory</code> (greatly boosting [[War Banner]], [[Defiance Banner]], and [[Dread Banner]]).",
+    "Attach [[Ezomyte Standard]] (Banner Curses), [[Kalguuran Standard]] (Runemarks), [[Subjugation]] (Ele Res shred), and [[Refraction II]] (Deflection + Armour vs Ele) — all half-reserved by [[A Solid Plan]]."
+  ],
+  "caveats": [
+    "<code>The Fallen Formation</code> (~31.7 div cached, carries misleading <code>No longer obtainable</code> tag) is a late luxury, NOT core starter gear — kept out of <code>keyUniques</code>.",
+    "<code>1.0.1</code> clarified [[Subjugation]] / [[Refraction II]] only work while the Banner is <b>placed</b>; still needs a main Attack skill (e.g. [[Galvanic Rounds]] or [[Armour Piercing Rounds]])."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

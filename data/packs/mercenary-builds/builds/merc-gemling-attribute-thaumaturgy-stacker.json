@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-gemling-attribute-thaumaturgy-stacker",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Gemling Attribute-Stacker Shockburst Shards (2x Inherent)",
+  "short": "Enhanced Effectiveness doubles Attribute bonuses (-20% less Attrs) + Adaptive Capability + Integrated Efficiency + Max Res.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Gemling Legionnaire"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Attribute Crossbow Gemling. Astramentis ~0.93 div, Morior Invictus ~3.17 div cached. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Attributes",
+    "Crossbow",
+    "Max Res",
+    "Gemling"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Shockburst Shards",
+    "Enhanced Effectiveness",
+    "Integrated Efficiency",
+    "Thaumaturgical Infusion"
+  ],
+  "keyUniques": [
+    "Astramentis",
+    "Morior Invictus"
+  ],
+  "entities": [
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Shockburst Shards",
+    "Galvanic Rounds",
+    "Enhanced Effectiveness",
+    "Adaptive Capability",
+    "Integrated Efficiency",
+    "Thaumaturgical Infusion",
+    "Astramentis",
+    "Morior Invictus"
+  ],
+  "flow": [
+    [
+      "[[Astramentis]] + [[Enhanced Effectiveness]]",
+      "2x inherent Attribute bonuses offset by 20% less Attrs"
+    ],
+    [
+      "[[Adaptive Capability]]",
+      "Highest Attribute satisfies ALL gem requirements"
+    ],
+    [
+      "[[Integrated Efficiency]] + [[Thaumaturgical Infusion]]",
+      "R/G/B supports scale Dmg/Speed/Crit & +Max Res"
+    ]
+  ],
+  "mechanics": [
+    "[[Enhanced Effectiveness]] doubles inherent bonuses from Strength/Dexterity/Intelligence (at the cost of <code>20% less Attributes</code>), while [[Adaptive Capability]] removes off-stat gem bottlenecks.",
+    "Pairing with [[Shockburst Shards]] (<code>1.0.0</code> rework: pulsing hits vs Lightning-ailmented targets) lets [[Integrated Efficiency]] (`+20% dmg/Red`, `+6% Skill Speed/Green`, `+20% Crit/Blue`) and [[Thaumaturgical Infusion]] (`+1% Max Res` per 3 R/G/B) scale both DPS and caps."
+  ],
+  "caveats": [
+    "<code>20% less Attributes</code> squeezes gear requirements early; [[Morior Invictus]] (~3.17 div) + [[Astramentis]] (~0.93 div) + rares push starter cost close to 5–10 div.",
+    "Needs exact PoB2 socket-colour math to confirm whether Red/Green/Blue breakpoints beat generic supports."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

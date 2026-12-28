@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-mace-strike-lowlife-empyrean",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist 1-HP Mana-Stack Mace Strike (Twisted Empyrean, n=1)",
+  "short": "Exotic n=1 glass-cannon (มืดดับ L90, 4.9k EHP, 1.9k Mana): CI + Giant's Blood + MoM/EB + Crown of Eyes + Sacred Flame.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): n=1 exotic ref (มืดดับ L90, 4.9k EHP, 1 Life / 1,940 Mana). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Glass Cannon",
+    "Exotic"
+  ],
+  "referenceLinks": [
+    {
+      "label": "มืดดับ (Ritualist L90, 4.9k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/player001-2661/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%94%E0%B8%B1%E0%B8%9A",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Twisted Empyrean",
+    "Sacred Flame",
+    "Crown of Eyes",
+    "Coward's Legacy"
+  ],
+  "keyUniques": [
+    "Twisted Empyrean",
+    "Sacred Flame",
+    "Crown of Eyes",
+    "Coward's Legacy",
+    "Astramentis"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Twisted Empyrean",
+    "Sacred Flame",
+    "Crown of Eyes",
+    "Coward's Legacy",
+    "Astramentis",
+    "Grasp of Undeath",
+    "Gloomform",
+    "Nightscale",
+    "Giant's Blood",
+    "Mind Over Matter",
+    "Chaos Inoculation",
+    "Eldritch Battery",
+    "As the Whispers Demand",
+    "Devotion to the King"
+  ],
+  "flow": [
+    [
+      "[[Chaos Inoculation]] + [[Eldritch Battery]] + [[Mind Over Matter]]",
+      "1 HP + 1.9k Mana buffer (only 4.9k EHP!)"
+    ],
+    [
+      "[[Crown of Eyes]] + [[Grasp of Undeath]]",
+      "Spell multipliers feed Mace Strike"
+    ],
+    [
+      "[[Sacred Flame]] + [[Twisted Empyrean]]",
+      "Huge flat Ele + Low-Life via [[Coward's Legacy]]"
+    ]
+  ],
+  "mechanics": [
+    "Real <code>n=1</code> experiment combining 4 keystones ([[Giant's Blood]], [[Chaos Inoculation]], [[Eldritch Battery]], [[Mind Over Matter]]) with [[Twisted Empyrean]] (~2.92 div), [[Sacred Flame]] (~0.35 div), [[Crown of Eyes]] (~0.27 div), and [[Astramentis]] (~0.93 div)."
+  ],
+  "caveats": [
+    "<b>Glass cannon (4,915 EHP):</b> MoM+EB at 1,940 Mana folds instantly under heavy Phys/Chaos hits; rated <code>surv: 1</code> honestly until Mana pool scales massively.",
+    "Remember [[Grasp of Undeath]] requires living minions / 1-HP tax, and [[As the Whispers Demand]] steals random Rare modifiers."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 1,
+    "clear": 3,
+    "boss": 2,
+    "budget": 3,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

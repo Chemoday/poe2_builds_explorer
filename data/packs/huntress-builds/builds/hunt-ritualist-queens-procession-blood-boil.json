@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-queens-procession-blood-boil",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist Queen's Procession (1.0.1 Weapon Rework) + Blood Boil",
+  "short": "1.0.1 switched Queen's Procession to Weapon dmg + 2 Impales (200% more!) + 3.5m radius; pairs with Blood Boil & Wildwood Persistence.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "chaos",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Blood Boil / Devotion to the King combos. Patch drift noted: 1.0.1 updated Queen's Procession (poe2.sqlite still has pre-1.0.1 wording). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.1 Rework",
+    "Off-Meta",
+    "Corrupted Blood",
+    "Impale",
+    "DB Drift"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Queen's Procession",
+    "Blood Boil",
+    "Wildwood Persistence",
+    "Corrupted Lifeforce"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Queen's Procession",
+    "Devotion to the King",
+    "Blood Boil",
+    "Corrupted Lifeforce",
+    "Wildwood Persistence"
+  ],
+  "flow": [
+    [
+      "Sprint ([[Queen's Procession]])",
+      "3.5m locust swarm dealing Weapon dmg + 2 Impales (200% more!)"
+    ],
+    [
+      "[[Blood Boil]] + [[Corrupted Lifeforce]]",
+      "Corrupted Blood pops + 15% more dmg vs affected enemies"
+    ],
+    [
+      "[[Wildwood Persistence]]",
+      "Immune to Corrupted Blood + missing-Life recovery scaling"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.1</code> completely changed [[Queen's Procession]] (granted by [[Devotion to the King]]): now scales off <b>your Weapon damage</b> (not unarmed!), inflicts <code>2 Impales</code> on hit with <code>200% more magnitude</code>, and expanded radius to <code>3.5m</code>.",
+    "[[Corrupted Lifeforce]] (<code>1.0.0</code> rework: [[Blood Boil]] deals 0.2–0.3% Corrupted Blood as Phys DoT/s per boil + spreads on death, <code>15% more dmg</code> vs boiled enemies) pairs cleanly with [[Wildwood Persistence]] (CB immunity + Life recovery)."
+  ],
+  "caveats": [
+    "<b>DB Drift:</b> <code>poe2.sqlite</code> still displays pre-1.0.1 text (<code>not based on your Weapon's damage</code>). Also <code>1.0.1</code> added <code>300% more Stun buildup</code> on self-hits — stack Stun Threshold / recovery!",
+    "Rare-driven shell (weapon, Life, recovery, stun threshold unpriced); test exact self-damage vs sustain in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

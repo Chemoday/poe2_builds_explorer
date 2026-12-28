@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-penance-impale-overbreak",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Penance (1.0.0 Crossbow): +15 Impales & Corpse Pops",
+  "short": "Not seen in sample (0/13 Mercenary): new 1.0.0 Conscripted Instrument adds +10–15 max Impales, auto-Overloads inactive ammo, pops 1%/Impale.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Penance. Live poe.ninja not checked; Penance price missing from local poe2scout cache.",
+  "tags": [
+    "1.0.0 New",
+    "Off-Meta",
+    "Crossbow",
+    "Impale",
+    "Physical"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Penance",
+    "High Velocity Rounds",
+    "Armour Piercing Rounds",
+    "Witchbane"
+  ],
+  "keyUniques": [
+    "Penance"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Penance",
+    "Armour Piercing Rounds",
+    "High Velocity Rounds",
+    "Witchbane",
+    "Zealous Inquisition",
+    "Pitiless Killer",
+    "No Mercy"
+  ],
+  "flow": [
+    [
+      "[[Armour Piercing Rounds]]",
+      "Rapidly shreds Armour & stacks up to +15 extra Impales"
+    ],
+    [
+      "Inactive ammo Overload ([[Penance]])",
+      "1 bolt Overloaded/sec -> weapon-swap burst"
+    ],
+    [
+      "Kill explosion ([[Penance]])",
+      "1% max Life Phys per Impale (2m) + [[Zealous Inquisition]]"
+    ]
+  ],
+  "mechanics": [
+    "New <code>1.0.0</code> Crossbow [[Penance]] (`250–300% inc Phys`): raises max Impales by <code>+(10–15)</code>, Overloads an inactive ammo bolt every second, and explodes killed enemies for <code>1% max Life Phys per Impale</code> within 2m.",
+    "Pairs naturally with [[High Velocity Rounds]] (Piercing + Riven Armour on Fully Broken Armour) and Witchhunter's [[Witchbane]] + [[No Mercy]] (up to 40% more dmg vs missing Concentration)."
+  ],
+  "caveats": [
+    "<code>20–30% reduced Attack Speed</code> makes base shots sluggish — requires AS/Reload investment.",
+    "[[Penance]] has no local <code>poe2scout</code> price feed yet (<code>budget: null</code>); check Trade2 and confirm how Overload interacts with [[Rapid Clip]] / [[Fresh Clip]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

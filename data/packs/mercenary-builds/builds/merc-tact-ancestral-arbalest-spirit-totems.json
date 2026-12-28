@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-tact-ancestral-arbalest-spirit-totems",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tactician Ancestral Arbalest Spirit-Stack Ballista Totems",
+  "short": "1.0.1 Verisium Crossbow: flat Phys per 10 Spirit, 100% Totem Res Eff., instant full-limit summon + Cannons, Ready!",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "staff",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Tactician. Ancestral Arbalest price missing in cache; 1.0.1 added Verisium Upgrade. Live poe.ninja not checked.",
+  "tags": [
+    "1.0.1 Buff",
+    "Off-Meta",
+    "Totem",
+    "Spirit",
+    "Tactician"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ancestral Arbalest",
+    "Cannons, Ready!",
+    "A Solid Plan",
+    "Watch How I Do It"
+  ],
+  "keyUniques": [
+    "Ancestral Arbalest"
+  ],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Ancestral Arbalest",
+    "Cannons, Ready!",
+    "A Solid Plan",
+    "Watch How I Do It",
+    "Ancestral Bond",
+    "Morior Invictus",
+    "Armour Piercing Rounds"
+  ],
+  "flow": [
+    [
+      "Stack Spirit ([[A Solid Plan]] + [[Morior Invictus]])",
+      "1–2 to 3–4 flat Phys per 10 Spirit on [[Ancestral Arbalest]]"
+    ],
+    [
+      "Place Ballista ([[Cannons, Ready!]])",
+      "Summons up to Totem Limit at once (+1 max Totem, 30% more Speed)"
+    ],
+    [
+      "Fire Attack Projectiles",
+      "Triggers synchronized Totem volleys + +25% main-hand Ally dmg"
+    ]
+  ],
+  "mechanics": [
+    "[[Ancestral Arbalest]] (<code>1.0.1</code> Verisium Upgrade!) grants +30–50 Spirit, built-in [[Ancestral Bond]], <code>100% inc Reservation Eff. of Totem Skills</code>, places up to Totem Limit in one cast, and adds <code>(1–2) to (3–4) Phys per 10 Spirit</code>.",
+    "[[Cannons, Ready!]] gives <code>+1 max Totem</code> and <code>30% more Skill Speed</code>, while [[Watch How I Do It]] grants Allies 25% of main-hand weapon damage and [[A Solid Plan]] halves Persistent Buff reservation."
+  ],
+  "caveats": [
+    "[[Cannons, Ready!]] makes Totems fire <b>only when you fire an Attack Projectile</b> — dodging constantly pauses Totem uptime.",
+    "No Tactician in <code>builds.sqlite</code> and [[Ancestral Arbalest]] lacks a cached price (<code>budget: null</code>); confirm Verisium upgrade stats in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

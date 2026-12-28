@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-gemling-plasma-blast-black-powder-blitz",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Gemling Plasma Blast + Black Powder Blitz (Low Penalty)",
+  "short": "Gem Studded (40% less MS penalty) + Black Powder Blitz dodge-roll cannon + Advanced Thaumaturgy Quality scaling.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Gemling Legionnaire"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Plasma Blast Gemling. Rare-driven shell. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Crossbow",
+    "Lightning",
+    "Gemling",
+    "1.0.0 Buff"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Plasma Blast",
+    "Black Powder Blitz",
+    "Gem Studded",
+    "Advanced Thaumaturgy"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Plasma Blast",
+    "Black Powder Blitz",
+    "Gem Studded",
+    "Advanced Thaumaturgy",
+    "Adaptive Capability",
+    "Streamlined Rounds",
+    "Stormblast Bolts"
+  ],
+  "flow": [
+    [
+      "Charge [[Plasma Blast]]",
+      "High-impact piercing bolt + terrain explosion"
+    ],
+    [
+      "[[Gem Studded]] (Green)",
+      "40% less Movement Speed penalty while charging/firing"
+    ],
+    [
+      "[[Black Powder Blitz]]",
+      "Explosive Dodge Roll Blinds & Ignites chasing packs"
+    ]
+  ],
+  "mechanics": [
+    "[[Plasma Blast]] hits like a railgun but suffers a brutal charging slow — [[Gem Studded]] (most numerous Green supports) cuts skill Movement Speed penalty by <code>40% less</code>, while Blue cuts cost 30% less and Red removes enemy Crit Bonus.",
+    "[[Black Powder Blitz]] replaces Dodge Roll with a cannon-assisted leap that Blinds and Ignites enemies where you jumped from, solving close-range pressure during charge windows."
+  ],
+  "caveats": [
+    "Bosses moving out of the narrow charge line punish missed shots heavily; verify exact <code>1.0.0</code> [[Advanced Thaumaturgy]] Quality effect on [[Plasma Blast]] in PoB2.",
+    "No live Gemling Crossbow reference in sample; rare weapon & Spirit gear unpriced."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-mind-phylacteries-charm-engine",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist Mind Phylacteries Charm-Trigger Engine",
+  "short": "1.0.0 cut Charm mana cost 25%->20%: 5–6 Charm Slots (Intricate Sigils + Bijouborne + Elevore) fuel Cast on Charm Use!",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Cast on Charm Use Ritualist. Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Buff",
+    "Off-Meta",
+    "Charms",
+    "Trigger"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Mind Phylacteries",
+    "Bijouborne",
+    "Elevore",
+    "Cast on Charm Use"
+  ],
+  "keyUniques": [
+    "Bijouborne",
+    "Elevore",
+    "Sanguis Heroum"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Intricate Sigils",
+    "Mind Phylacteries",
+    "Bijouborne",
+    "Elevore",
+    "Sanguis Heroum",
+    "Cast on Charm Use",
+    "Nascent Hope"
+  ],
+  "flow": [
+    [
+      "[[Intricate Sigils]] + [[Bijouborne]] + [[Elevore]]",
+      "Up to 5–6 Charm Slots + passive charge/s"
+    ],
+    [
+      "[[Mind Phylacteries]] (1.0.0)",
+      "Spends 20% max Mana when Charm charges run dry"
+    ],
+    [
+      "[[Sanguis Heroum]] + [[Cast on Charm Use]]",
+      "Consecrated Ground + ES Recharge ([[Nascent Hope]]) + Spell triggers"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> buffed [[Mind Phylacteries]] from 25% to <code>20% of maximum Mana</code> to trigger Charms with insufficient charges.",
+    "Stacking [[Intricate Sigils]] (+1 slot, 20% more charges), [[Bijouborne]] (~1 ex, +2 slots, 20–30% charges), and [[Elevore]] (~2 ex, +1–2 slots, +1 charge/s) builds nonstop [[Cast on Charm Use]] Energy plus permanent [[Sanguis Heroum]] (~3 ex) Consecrated Ground."
+  ],
+  "caveats": [
+    "Heavy mana drain during rapid hits — requires big Mana Regen or low-mana pool recovery; <b>do NOT equip Pragmatism</b> (disables Charm use!).",
+    "Verify exact Energy per trigger in [[Cast on Charm Use]] and pick an active payload Spell before committing."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

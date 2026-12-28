@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-mist-whisper-chain-freeze",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Mist Whisper +2 Chain Freeze-Crossbow (Leveling / Low-Budget)",
+  "short": "Makeshift Crossbow chains +2 extra times with +30–50% Freeze Buildup — Stormblast Bolts + Glacial Bolt clear engine.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Mist Whisper. Price missing from local poe2scout cache. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Crossbow",
+    "Chain",
+    "Freeze",
+    "Starter?"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Mist Whisper",
+    "Stormblast Bolts",
+    "Glacial Bolt",
+    "Fragmentation Rounds"
+  ],
+  "keyUniques": [
+    "Mist Whisper"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Mist Whisper",
+    "Stormblast Bolts",
+    "Glacial Bolt",
+    "Fragmentation Rounds",
+    "Galvanic Rounds",
+    "Zealous Inquisition"
+  ],
+  "flow": [
+    [
+      "[[Mist Whisper]] (+2 Chain)",
+      "Hits multiple targets & triggers [[Stormblast Bolts]] beams"
+    ],
+    [
+      "[[Glacial Bolt]] + Freeze",
+      "30–50% Freeze Buildup & 30% Chill Duration"
+    ],
+    [
+      "[[Fragmentation Rounds]]",
+      "Shatters chained Freeze packs"
+    ]
+  ],
+  "mechanics": [
+    "[[Mist Whisper]] adds <code>+2 additional Chains</code>, <code>30–50% Freeze Buildup</code>, <code>30% Chill Duration</code>, and <code>5 Mana on kill</code> — giving massive pack coverage on [[Galvanic Rounds]] / [[Stormblast Bolts]].",
+    "Works smoothly as a league-start leveling weapon or utility swap before upgrading to a high-DPS rare Crossbow."
+  ],
+  "caveats": [
+    "Low flat damage (<code>8–10 to 13–15 Cold</code>) strongly limits endgame boss scaling — expect a rare Crossbow swap in maps.",
+    "No local <code>poe2scout</code> price feed; confirm endgame viability only as an off-hand/clear weapon."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

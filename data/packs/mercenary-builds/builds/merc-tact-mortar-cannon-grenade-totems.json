@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-tact-mortar-cannon-grenade-totems",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tactician Mortar Cannon Grenade-Ballista Swarm",
+  "short": "Mortar Cannon meta totem fires socketed Grenades with CDR + Cannons, Ready! + Planned Fuse / Oil / Voltaic overlap.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "staff",
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 0/13 Tactician. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Totem",
+    "Grenade",
+    "Tactician"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Mortar Cannon",
+    "Cannons, Ready!",
+    "Voltaic Grenade",
+    "Gas Grenade"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Mortar Cannon",
+    "Cannons, Ready!",
+    "A Solid Plan",
+    "Voltaic Grenade",
+    "Gas Grenade",
+    "Oil Grenade",
+    "Planned Fuse",
+    "Payload",
+    "Explosive Shot"
+  ],
+  "flow": [
+    [
+      "[[Mortar Cannon]] + [[Oil Grenade]] / [[Voltaic Grenade]]",
+      "Ballista Totems spam CDR-boosted Grenades"
+    ],
+    [
+      "Fire [[Explosive Shot]]",
+      "Satisfies [[Cannons, Ready!]] trigger & detonates [[Planned Fuse]]"
+    ],
+    [
+      "[[A Solid Plan]]",
+      "50% less reservation frees Spirit for extra auras/totems"
+    ]
+  ],
+  "mechanics": [
+    "[[Mortar Cannon]] raises a cannon Ballista Totem that uses socketed Grenade skills ([[Voltaic Grenade]], [[Oil Grenade]], [[Gas Grenade]]) with significantly improved Cooldown Recovery Rate.",
+    "Stacking [[Cannons, Ready!]] (+1 max Totem, 30% more Skill Speed) lets rare-gear Tactician carpet bosses in Electrocuting/Igniting grenades without mandatory uniques."
+  ],
+  "caveats": [
+    "Verify in game whether [[Cannons, Ready!]] synchronizes cleanly with [[Mortar Cannon]]'s Grenade cooldowns and whether [[Planned Fuse]] blocks auto-expiration when totems fire rapidly.",
+    "Rare Crossbow/Spirit/defensive prices are unconfirmed (<code>budget: 4</code> placeholder)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "hunt-ritualist-wildwood-elemental-bleed",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist Elemental-Bleed Spear (Wildwood Persistence + Saitha's)",
+  "short": "1.0.0 Wildwood Persistence lets Elemental damage scale Bleed magnitude — Aggravate both Bleed & Ignite with Saitha's Spear!",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical",
+    "spear"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 0/8 Saitha's Spear Ritualist. Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Buff",
+    "Off-Meta",
+    "Bleed",
+    "Ignite",
+    "Spear"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Wildwood Persistence",
+    "Saitha's Spear",
+    "Chernobog's Pillar",
+    "Explosive Spear"
+  ],
+  "keyUniques": [
+    "Saitha's Spear",
+    "Chernobog's Pillar"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Wildwood Persistence",
+    "Saitha's Spear",
+    "Chernobog's Pillar",
+    "Explosive Spear",
+    "Unfurled Finger",
+    "Mystic Attunement"
+  ],
+  "flow": [
+    [
+      "[[Chernobog's Pillar]] + [[Explosive Spear]]",
+      "Stack Block->Extra Fire + flat Fire Spear hits"
+    ],
+    [
+      "[[Wildwood Persistence]] (1.0.0)",
+      "Elemental dmg ALSO contributes to Bleeding Magnitude"
+    ],
+    [
+      "[[Saitha's Spear]]",
+      "Aggravating Bleed also Aggravates all Ignites"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> added two huge lines to [[Wildwood Persistence]]: <b>Immune to Corrupted Blood</b> AND <b>Elemental Damage also Contributes to Bleeding Magnitude</b> — unlocking pure Fire/Cold/Lightning Bleed builds without Phys conversion tricks.",
+    "[[Saitha's Spear]] (~4 ex) + [[Chernobog's Pillar]] (~19 ex) double-dip Fire & Bleed aggravation simultaneously, while 3 amplified rings ([[Unfurled Finger]] + [[Mystic Attunement]]) stack huge flat Elemental attacks."
+  ],
+  "caveats": [
+    "Verify exact Bleed chance ([[Saitha's Spear]] only rolls 15–25% natively) and confirm [[Explosive Spear]] melee/ranged Aggravate reliability in PoB2.",
+    "Low flat Phys on [[Saitha's Spear]] relies entirely on added Elemental & Block scaling."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "merc-hunt-discovery-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
