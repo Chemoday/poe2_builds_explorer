@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-trap-runeseeker-bonded-fox-idol-zalatl",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Runeseeker's Call (278 div), Fox Idol Nerf & Zalatl's Ire Missing",
+  "short": "Runeseeker's Call accepts Runes ONLY (no Idols!) and costs ~278 div; Fox Idol lost its own Bonded mod; Zalatl's Ire has empty stats & no price feed!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Oracle"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified via poe2scout Conquerors cache (Runeseeker's Call = 278.3 div, Zalatl's Ire = no feed), patch_feed 1.0.0/1.0.1, and poe2 wiki supports Storm Caster.",
+  "tags": [
+    "Trap",
+    "Over budget",
+    "Bonded",
+    "DB Drift",
+    "Missing Data"
+  ],
+  "primaryIcons": [
+    "Runeseeker's Call",
+    "Fox Idol",
+    "Zalatl's Ire",
+    "Byrnabas"
+  ],
+  "keyUniques": [
+    "Runeseeker's Call",
+    "Zalatl's Ire",
+    "Idol of Uldurn",
+    "The Flesh Poppet"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "Runeseeker's Call",
+    "Fox Idol",
+    "Zalatl's Ire",
+    "Byrnabas",
+    "Storm Caster",
+    "Idol of Uldurn",
+    "The Flesh Poppet",
+    "Radiant Grief",
+    "Turning of the Seasons",
+    "Alpha's Howl",
+    "Lightning Mastery",
+    "Cooldown Recovery II",
+    "Overabundance II"
+  ],
+  "flow": [
+    [
+      "[[Runeseeker's Call]] (<b>278.3 div!</b>, <code>1.0.0</code> nerf)",
+      "Rune effect cut 200%→<b>100%</b> (Legacy 75%→65%), <b>Runes ONLY (no Idols/Cores!)</b>"
+    ],
+    [
+      "[[Fox Idol]] (<code>1.0.0</code> DB drift)",
+      "No longer grants its <b>own Bonded mod</b> (+5% Quality) in Body Armour!"
+    ],
+    [
+      "[[Zalatl's Ire]] (<code>1.0.1</code> drop enabled)",
+      "<b>EMPTY stats</b> in <code>poe2.sqlite</code> & <b>no price feed</b> — do not plan around it!"
+    ],
+    [
+      "[[Idol of Uldurn]] / [[The Flesh Poppet]]",
+      "<b>20–40% reduced Presence AoE</b> shrinks [[Radiant Grief]], Exposure & [[Alpha's Howl]]!"
+    ]
+  ],
+  "mechanics": [
+    "<b>Over-budget & socket trap:</b> [[Runeseeker's Call]] costs <b>~278 div</b> cached (never starter core!), was nerfed from 200% → <b>100%</b> Rune effect in <code>1.0.0</code> (Legacy Rune 75% → 65%), and explicitly accepts <b>Runes only</b> — no Idols or Soul Cores.",
+    "<b>[[Fox Idol]] (<code>1.0.0</code> nerf):</b> its Body Armour slot line still enables <i>other</i> socketed Idols' Bonded mods, but patch notes confirm it <b>no longer grants its own Bonded Modifier</b> (<code>+5% Quality of all Skills</code>).",
+    "<b>Missing data & DB drift:</b> [[Zalatl's Ire]] was enabled to drop in <code>1.0.1</code>, but <code>poe2.sqlite</code> has <b>blank</b> implicits/explicits and <code>poe2scout</code> has <b>no feed</b>. [[Byrnabas]] omits its Cold variant & +1 Storm Limit in <code>poe2.sqlite</code>, and Cold [[Storm Caster]] rejects [[Lightning Mastery]], [[Cooldown Recovery II]], and [[Overabundance II]]."
+  ],
+  "caveats": [
+    "Check your Presence radius carefully before combining [[Idol of Uldurn]] or [[The Flesh Poppet]] with Presence-dependent items like [[Radiant Grief]], [[Turning of the Seasons]], or [[Fury of the King]]."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

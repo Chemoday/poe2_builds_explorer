@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-spiteful-floret-recoup-bleed",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spiteful Floret + Sanguine Revelry: 80%+ Rage-Scaled Recoup Tank",
+  "short": "Not seen in sample (0/62 Druid sc_trade): Every 5 Rage grants 5% Life Recoup — stack Primal Hunger + Sacrosanctum (ES!) + Hinekora's Will 1000% speed!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "physical",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28). 1.0.0 added 5 new Recoup Speed passives in the Druid tree. Live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Recoup",
+    "Bleed",
+    "Rage",
+    "1.0.0 Passives"
+  ],
+  "primaryIcons": [
+    "Spiteful Floret",
+    "Sanguine Revelry",
+    "Sacrosanctum",
+    "Hinekora's Will"
+  ],
+  "keyUniques": [
+    "Spiteful Floret",
+    "Sacrosanctum",
+    "Hinekora's Will",
+    "Blood of the Warrior"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Spiteful Floret",
+    "Sanguine Revelry",
+    "Sacrosanctum",
+    "Hinekora's Will",
+    "Blood of the Warrior",
+    "Furious Wellspring",
+    "Primal Hunger",
+    "Heart Tissue",
+    "Left Ventricle",
+    "Taut Flesh",
+    "Battle Trance",
+    "Avatar of Evolution",
+    "Reactive Growth",
+    "Wisdom of the Maji",
+    "Shred",
+    "Maul",
+    "Furious Slam",
+    "Legacy of Spiteful Floret"
+  ],
+  "flow": [
+    [
+      "[[Spiteful Floret]] (1 ex, 11% base Crit Talisman)",
+      "20–30% Bleed on Hit + <b>Every 5 Rage = 5% dmg Recouped as Life!</b>"
+    ],
+    [
+      "[[Furious Wellspring]] + [[Primal Hunger]] (<code>d=17</code>) + [[Battle Trance]]",
+      "80–90 Max Rage → <b>80–90% Recoup as Life!</b> (+ [[Sanguine Revelry]] remnants!)"
+    ],
+    [
+      "[[Sacrosanctum]] (1 ex) + <code>1.0.0</code> Druid Recoup Speed tree",
+      "<b>Life Recoup ALSO Recouped as ES!</b> + [[Heart Tissue]] / [[Left Ventricle]] / [[Taut Flesh]] (<code>d=14</code>)"
+    ],
+    [
+      "[[Hinekora's Will]] (20 ex) + [[Blood of the Warrior]] (1 ex)",
+      "33% chance for <b>1000% Recoup Speed</b> + +20–30% extra Life/Mana Recoup!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> added <b>5 new Recoup Speed passives</b> right in the Druid section (small passives buffed 3% → 4%), turning [[Spiteful Floret]] (1 ex, 11% base Crit Nettle Talisman!) into a wild sustain shell with <code>0/62 Druid sc_trade</code> usage.",
+    "With [[Furious Wellspring]] + [[Primal Hunger]] (<code>d=17</code>, 2× Max Rage — only used for the Rage counter here!) you reach <b>80–90% Damage Recouped as Life</b>, mirrored onto <b>Energy Shield</b> by [[Sacrosanctum]] (1 ex), then accelerated violently by [[Hinekora's Will]] (20 ex, 33% chance for <b>1000% Recoup Speed</b>!) plus [[Heart Tissue]], [[Left Ventricle]], and [[Taut Flesh]] (all <code>d=14</code>).",
+    "[[Sanguine Revelry]] spawns Hateful Remnants from Bleeding hits/kills that restore Rage & Life. Note [[Legacy of Spiteful Floret]]'s Bonded mod was changed in <code>1.0.0</code> to <code>+10 Strength</code> (no longer Bleed chance!)."
+  ],
+  "caveats": [
+    "<b>One-shot rule:</b> Recoup does <b>nothing</b> against hits exceeding your raw Life+ES pool — stack high flat Life/ES, Chaos Res (2× to ES!), and [[Avatar of Evolution]] Ele mitigation.",
+    "<b>Tradeoff:</b> [[Primal Hunger]] disables inherent Attack Rage damage — only take it if your weapon DPS is enough without Rage's Attack <i>more</i> multiplier, otherwise stay at 45–50% Recoup with natural Rage."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

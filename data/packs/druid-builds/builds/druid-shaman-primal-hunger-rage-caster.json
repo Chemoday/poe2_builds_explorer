@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-primal-hunger-rage-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "2× Max Rage Spell Engine: Furious Wellspring + Primal Hunger (n=1)",
+  "short": "1/46 Shaman (SunTtie, 35.2k EHP non-chase) stacks Primal Hunger (100% more Max Rage) + Furious Wellspring + Druidic Champion for huge more Spell Dmg!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "tech",
+  "round": "R2",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Pro Proof: n=1 Shaman sc_trade (SunTtie, L95, non-chase, 35,219 EHP, 5,727 ES, 338 Spirit; exported DPS=0). Verify in-game that Primal Hunger's 'No Rage effect' preserves Druidic Champion's more Spell Damage!",
+  "tags": [
+    "Pro Proof",
+    "Rage",
+    "Spell Scaling",
+    "n=1",
+    "Needs Test"
+  ],
+  "primaryIcons": [
+    "Furious Wellspring",
+    "Primal Hunger",
+    "Druidic Champion",
+    "Battle Trance"
+  ],
+  "keyUniques": [
+    "Byrnabas",
+    "Threaded Light",
+    "The Taming"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Furious Wellspring",
+    "Primal Hunger",
+    "Druidic Champion",
+    "Battle Trance",
+    "Mystical Rage",
+    "Thane Girt's Rune of Wildness",
+    "Blood of the Warrior",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Tornado",
+    "Byrnabas",
+    "Threaded Light",
+    "The Taming",
+    "Wildsurge Incantation",
+    "Lavianga's Spirits",
+    "Morior Invictus"
+  ],
+  "flow": [
+    [
+      "[[Furious Wellspring]] (Shaman)",
+      "Regen 6% Max Rage/s, <b>Mana Regen → Rage Regen</b>, +7 Max Rage, <b>no loss</b>"
+    ],
+    [
+      "[[Primal Hunger]] (<code>d=17</code>) + [[Battle Trance]] anoint (+8 Max)",
+      "<b>100% more Maximum Rage</b> (~80–90+ Rage!) + regen per Rage spent"
+    ],
+    [
+      "[[Druidic Champion]] (Shaman)",
+      "Every 2 Rage grants <b>1% more Spell Damage</b> (<i>40–45%+ more at 80–90 Rage!</i>)"
+    ],
+    [
+      "[[Mystical Rage]] (<code>d=18</code>) + [[Thane Girt's Rune of Wildness]]",
+      "+2% / +1% <i>increased</i> Spell Damage per Rage (double-dip!)"
+    ]
+  ],
+  "mechanics": [
+    "Pure mechanical synergy discovered on non-chase <i>SunTtie</i> (<b>1/46 Shaman <code>sc_trade</code></b>, L95, <b>35,219 EHP</b>, 5,727 ES, 338 Spirit, [[Tornado]]). Base 30 + [[Furious Wellspring]] (+7) + [[Battle Trance]] (+8) = 45 → doubled by [[Primal Hunger]] (<code>d=17</code>) to <b>90 Maximum Rage</b>!",
+    "Because [[Primal Hunger]] removes the inherent Attack-damage Rage effect, <b>verify in-game</b> whether [[Druidic Champion]] (<i>\"Every 2 Rage also grants 1% more Spell damage\"</i>), [[Mystical Rage]] (<code>d=18</code>), and [[Thane Girt's Rune of Wildness]] (5 ex) continue functioning — <i>SunTtie</i> plays all of them together.",
+    "Casting adds <code>+5 Rage cost</code> via [[Furious Wellspring]], which instantly fuels [[Primal Hunger]]'s <i>\"Regenerate 1 Rage/s per 4 Rage spent Recently\"</i> loop alongside Mana Regen scaling. Pair with any hit/DoT spell ([[Tornado]], [[Spark]], [[Flameblast]], [[Geyser]])."
+  ],
+  "caveats": [
+    "<b>Verify in-game:</b> <i>SunTtie</i> exports <code>DPS = 0</code> in <code>builds.sqlite</code> and no <code>phys_max_hit</code> — <code>surv: 4</code> is capped for single-ref <code>n=1</code>, and <code>dmg: 3</code> awaits live confirmation of [[Primal Hunger]] + [[Druidic Champion]].",
+    "[[Furious Wellspring]] + [[Primal Hunger]] disables inherent Attack Rage damage — do <b>not</b> take Primal Hunger on Werewolf/Bear attack builds unless exclusively scaling Rage-count mods (e.g., [[Spiteful Floret]] Recoup)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "SunTtie (Shaman L95, Primal Hunger, 35.2k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Sssun22-2896/SunTtie",
+      "kind": "ninja"
+    }
+  ]
+}

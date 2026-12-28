@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-werewolf-lunar-pack-alphas-howl",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Werewolf Pack + Shred / Lunar Blessing (1.0.0 Alpha's Howl Rework)",
+  "short": "Not seen in sample (0/62 Druid sc_trade): 1.0.0 Alpha's Howl grants Lunar-Blessing-buffed Werewolf Pack + Nighthowl Freeze-Bleed + Shred Ice Fragments!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28) for any Werewolf main skill (4/62 wear Alpha's Howl only as Spirit stick for spells; user WIP Chemoruid excluded!). Live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Werewolf",
+    "Shapeshift",
+    "1.0.0 Rework",
+    "Cold"
+  ],
+  "primaryIcons": [
+    "Alpha's Howl",
+    "Werewolf Pack",
+    "Shred",
+    "Lunar Blessing"
+  ],
+  "keyUniques": [
+    "Alpha's Howl",
+    "Nighthowl"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Alpha's Howl",
+    "Werewolf Pack",
+    "Packleader",
+    "Shred",
+    "Lunar Blessing",
+    "Pounce",
+    "Arctic Howl",
+    "Lunar Assault",
+    "Cross Slash",
+    "Ice Fragments",
+    "Nighthowl",
+    "Sylvan's Effigy",
+    "Azmerian Wolf",
+    "Wolf's Claw",
+    "Swift Claw",
+    "Furious Wellspring",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Turning of the Seasons",
+    "Ice Bite II",
+    "Rapid Attacks II",
+    "Close Combat II",
+    "Crescendo II",
+    "Elemental Armament II",
+    "Helbrym's Hide",
+    "Romira's Requital"
+  ],
+  "flow": [
+    [
+      "[[Alpha's Howl]] (59 ex, <code>1.0.0</code> rework)",
+      "+60 Spirit, 2× Presence, [[Werewolf Pack]] Cold-exploding Companions!"
+    ],
+    [
+      "[[Arctic Howl]] + [[Lunar Assault]] (<code>1.0.0</code>: 20% extra Cold at 20q)",
+      "Freezes targets, Empowers attacks & primes [[Shred]]"
+    ],
+    [
+      "[[Lunar Blessing]] (spend Rage from [[Furious Wellspring]])",
+      "Grants Cold Dmg + Moonbeams on Hit <b>AND buffs Werewolf Pack!</b>"
+    ],
+    [
+      "[[Pounce]] + [[Shred]] + [[Nighthowl]] (1 ex)",
+      "Leaps pack onto Marked boss, triggers [[Ice Fragments]] + Freeze→Bleed!"
+    ]
+  ],
+  "mechanics": [
+    "Zero non-WIP Druid <code>sc_trade</code> characters main any Werewolf skill (<code>0/62</code>), even though <code>1.0.0</code> reworked [[Alpha's Howl]] (59 ex, 0.16 div) into a dedicated pack helmet granting [[Werewolf Pack]] (Cold-exploding wolves buffed by [[Lunar Blessing]]) + [[Packleader]] + doubled Presence Radius.",
+    "Smooth 3-skill loop: [[Pounce]] leaps you and your wolves onto the highest-rarity target and applies <i>Predator's Mark</i>; [[Arctic Howl]] freezes primed packs; [[Shred]] triggers [[Ice Fragments]] on Frozen foes while [[Lunar Blessing]] spends Rage for Cold damage and Moonbeams ([[Nighthowl]], 1 ex, converts Freeze + Rage into <b>guaranteed Bleeding</b> + +2% Freeze Buildup per Rage!).",
+    "Cheap unique core (<code>Alpha's Howl</code> 59 ex + <code>Nighthowl</code> 1 ex + rare physical/cold Talisman). [[Sylvan's Effigy]] (13 ex) weapon-swap adds [[Azmerian Wolf]] (also buffed by [[Lunar Blessing]]!), and [[Romira's Requital]] (12 ex) turns companion damage into 200% Life Recoup. Tree nodes: [[Wolf's Claw]] (<code>d=13</code>), [[Swift Claw]] (<code>d=14</code>)."
+  ],
+  "caveats": [
+    "<code>1.0.0</code> adjusted [[Pounce]] to <b>0.35s Added Attack Time</b> (0.5s minimum use time). Check feel on pack clearing.",
+    "Do <b>not</b> take [[Lord of the Wilds]] just to offhand a Sceptre — <code>50% less Spirit</code> cripples [[Sacred Flow]] and Companion reservation!",
+    "Needs Chaos Res + Bleed/Poison answer on melee-range hybrid Evasion/ES rares."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

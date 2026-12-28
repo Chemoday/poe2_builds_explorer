@@ -403,5 +403,212 @@
     "dds": "",
     "reason": "editorial",
     "validForPatch": "1.0.0-1.0.1"
+  },
+  "Shaman": {
+    "kind": "ascendancy",
+    "title": "Shaman",
+    "sub": "Druid Ascendancy (1.0.0–1.0.1)",
+    "lines": [
+      "Key notables: Wisdom of the Maji (unlocks Bonded modifiers on Runes and Idols), Sacred Flow (+40 Spirit per empty Charm slot), Reactive Growth (10% less Ele dmg + Adaptations), Avatar of Evolution (15% Phys taken as Ele + 5s doubled Adaptations), Turning of the Seasons (Presence Exposure + 10% random extra Ele), Furious Wellspring (Mana Regen -> Rage Regen, +7 Max Rage, no inherent loss), Druidic Champion (1% more Spell dmg per 2 Rage), Bringer of the Apocalypse (grants Apocalypse)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Oracle": {
+    "kind": "ascendancy",
+    "title": "Oracle",
+    "sub": "Druid Ascendancy (1.0.0–1.0.1)",
+    "lines": [
+      "Key notables: The Unseen Path (unlocks 17 Oracle-only Paths Not Taken notables), Entwined Realities (1.0.1: Very Large radius around allocated Keystones), Forced Outcome (Inevitable Critical Hits, 1.0.0: 50% less Crit Dmg Bonus per missed Crit), The Lesser Harm (Unlucky enemy Hit dmg & Crit chance), Unnamed Heartwood (+1 Totem, 6s death delay, 50% Totem Cost Efficiency), Harmony Within (Hit dmg to Mana if Mana > Life, 15% less Life/Mana, 1.0.0: +50% Totem Cost Efficiency), Fateful Vision (Align Fate), Converging Paths (Moment of Vulnerability)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Entwined Realities": {
+    "kind": "asc_notable",
+    "title": "Entwined Realities (1.0.1 buffed)",
+    "sub": "Oracle Notable (DB drift)",
+    "lines": [
+      "Patch 1.0.1 (patch_feed): allocates non-Keystone passives within a Very Large radius of allocated Keystones without connecting to your tree.",
+      "DB drift: poe2.sqlite still lists the old 1.0.0 'Medium Radius' text."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.1"
+  },
+  "Harmony Within": {
+    "kind": "asc_notable",
+    "title": "Harmony Within (1.0.0 buffed)",
+    "sub": "Oracle Notable (DB drift)",
+    "lines": [
+      "Hit damage is taken from Mana before Life if current Mana > current Life; 15% less maximum Life and 15% less maximum Mana.",
+      "Patch 1.0.0 (patch_feed): also grants 50% increased Cost Efficiency of Skills used by Totems (missing from poe2.sqlite node stats)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Forced Outcome": {
+    "kind": "asc_notable",
+    "title": "Forced Outcome (1.0.0 nerfed)",
+    "sub": "Oracle Notable",
+    "lines": [
+      "Grants Inevitable Critical Hits: non-crits re-roll Crit chance until they succeed, but Patch 1.0.0 increased the penalty to 50% less Critical Damage Bonus per missed Critical Hit (previously 30%)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Byrnabas": {
+    "kind": "unique",
+    "title": "Byrnabas (1.0.0 rework)",
+    "sub": "Unique Wide Belt (DB drift)",
+    "lines": [
+      "Patch 1.0.0 (patch_feed): reworked with Cold (30-40% Cold Res) and Lightning (30-40% Lightning Res) variants, +1 to Limit of Storm Skills, Cannot be Shocked, and Grants Skill: Storm Caster.",
+      "DB drift: poe2.sqlite only shows the Lightning Resistance variant and omits '+1 to Limit of Storm Skills'."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Storm Caster": {
+    "kind": "gem",
+    "title": "Storm Caster (1.0.0 rework)",
+    "sub": "Granted Spirit Skill · Byrnabas (DB drift)",
+    "lines": [
+      "Patch 1.0.0 (patch_feed): regularly conjures a Cold Tornado or Lightning Tornado depending on your Byrnabas variant.",
+      "DB drift: poe2.sqlite only lists the Cold variant (SkillGemByrnabasTornadoCold)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "The Taming": {
+    "kind": "unique",
+    "title": "The Taming (1.0.0 rebalanced)",
+    "sub": "Unique Prismatic Ring (DB drift)",
+    "lines": [
+      "Patch 1.0.0 (patch_feed): no longer guarantees Wind Skills count as boosted by Ignited, Shocked, and Chilled Ground; now gives 25-50% chance for each separately (also fixed extra ele dmg on triggered skills).",
+      "DB drift: poe2.sqlite retains a truncated leftover line."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Morgana's Tempest": {
+    "kind": "lineage",
+    "title": "Morgana's Tempest (1.0.0 buffed)",
+    "sub": "Lineage Support · Storm (DB drift)",
+    "lines": [
+      "Supports non-Triggered Storm Skills, granting +1 Limit and moving them quickly toward the target location.",
+      "Patch 1.0.0 (patch_feed): removed '35% less Damage' (poe2.sqlite still carries stale stat support_approaching_storms_damage_+%_final: -35)."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Solerai's Radiance": {
+    "kind": "unique",
+    "title": "Solerai's Radiance (1.0.0c fix)",
+    "sub": "Unique Plate Belt (1.0.0 new)",
+    "lines": [
+      "Grants Level 11 Blazing Glare (triggered Fire Nova + Blind when Hit), +(30-50)% Fire Res, (10-20)% Light Radius, Ignites on Blinded targets deal damage (80-100)% faster, Blinded targets cannot inflict Damaging Ailments.",
+      "Patch 1.0.0c (patch_feed): fixed Blazing Glare dealing identical damage at all levels."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0c-1.0.1"
+  },
+  "Fox Idol": {
+    "kind": "augment",
+    "title": "Fox Idol (1.0.0 nerfed)",
+    "sub": "Idol Augment (DB drift)",
+    "lines": [
+      "Body Armour slot effect grants other socketed Idols their Bonded modifiers; Bonded Body Armour effect is +5% Quality of all Skills.",
+      "Patch 1.0.0 (patch_feed): Fox Idol no longer grants the benefits of its own Bonded Modifier when socketed into Body Armour."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Ravenous Swarm": {
+    "kind": "gem",
+    "title": "Ravenous Swarm (1.0.0–1.0.1 reworked)",
+    "sub": "Persistent Spirit Minion Skill",
+    "lines": [
+      "Patch 1.0.0: attacks 40% faster, permanent (no duration, 3-5 untargetable swarms at gem levels 4-20), and breaks 3-127 Armour per attack in addition to Poison.",
+      "Patch 1.0.0b fixed +weapon gem level freeze bug; Patch 1.0.1 fixed undamageable minion tag for support gems."
+    ],
+    "dds": "",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Zalatl's Ire": {
+    "kind": "unique",
+    "title": "Zalatl's Ire (1.0.1 drop enabled)",
+    "sub": "Unique Talisman (DB missing stats)",
+    "lines": [
+      "Patch 1.0.1 (patch_feed): enabled Zalatl's Ire to drop. poe2.sqlite currently has empty implicits/explicits and poe2scout Conquerors cache has no price feed — verify stats in-game before building around it."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.1"
+  },
+  "Runeseeker's Call": {
+    "kind": "unique",
+    "title": "Runeseeker's Call (1.0.0 nerfed)",
+    "sub": "Unique Runic Fork Wand · 5 Sockets",
+    "lines": [
+      "Grants The Stars Answer; 5 sockets accepting Runes ONLY (no Idols or Soul Cores). Patch 1.0.0 nerfed socketed Rune effect from 200% -> 100% (Legacy Rune 75% -> 65%). Expensive chase item (~278 div cached)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Alpha's Howl": {
+    "kind": "unique",
+    "title": "Alpha's Howl (1.0.0 reworked)",
+    "sub": "Unique Helmet",
+    "lines": [
+      "Patch 1.0.0: +60 Spirit (was +100), doubled Presence Radius, +(50-75)% Cold Res, Packleader, and grants Werewolf Pack (Cold-exploding Companions buffed by Lunar Blessing)."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Keeper of the Arc": {
+    "kind": "unique",
+    "title": "Keeper of the Arc (1.0.0 reworked)",
+    "sub": "Unique Spiritbone Crown",
+    "lines": [
+      "Patch 1.0.0 replaced alternating 40% less Hit/Dmg with Runic Influx: 40%->10% less Hit damage taken and 10%->40% less DoT damage taken cycling smoothly over 10 seconds."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Druidic Prowess": {
+    "kind": "keyword",
+    "title": "Druidic Prowess",
+    "sub": "Buff · Amor Mandragora Talisman",
+    "lines": [
+      "Stacking buff (max 3 stacks, 10s independent duration each): +10% increased Skill Speed and Spell Damage Hits grant 3 Rage per stack (up to +30% Skill Speed and +9 Rage per Spell Hit). Gained per 20 total Rage spent."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Adaptation": {
+    "kind": "keyword",
+    "title": "Adaptation",
+    "sub": "Defensive Buff · Shaman",
+    "lines": [
+      "Gained by taking Elemental Damage from Hits (max 3). With Shaman Reactive Growth: 10% less damage of each matching Elemental type per Adaptation (+10% less all Elemental). Avatar of Evolution doubles Adaptation effect and gives 5s duration."
+    ],
+    "dds": "",
+    "reason": "editorial",
+    "validForPatch": "1.0.0-1.0.1"
   }
 }

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-trap-oracle-forced-outcome-entwined-drift",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Oracle Forced Outcome Nerf, Entwined Realities Drift & Align Fate",
+  "short": "1.0.0 raised Forced Outcome's miss penalty 30%→50%; poe2.sqlite lags on Entwined Realities (1.0.1 Very Large) & Harmony Within; Align Fate bans channels/CDs!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Oracle"
+  ],
+  "category": "trap",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified via patch_feed (1.0.0 & 1.0.1) and poe2.sqlite passive_nodes / gems.",
+  "tags": [
+    "Trap",
+    "Oracle",
+    "DB Drift",
+    "1.0.0 Nerf",
+    "1.0.1 Buff"
+  ],
+  "primaryIcons": [
+    "Forced Outcome",
+    "Entwined Realities",
+    "Harmony Within",
+    "Align Fate"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "Forced Outcome",
+    "Entwined Realities",
+    "Harmony Within",
+    "Unnamed Heartwood",
+    "Fateful Vision",
+    "Align Fate",
+    "Flameblast",
+    "Apocalypse",
+    "Blazing Glare",
+    "Mind Over Matter"
+  ],
+  "flow": [
+    [
+      "[[Forced Outcome]] (<code>1.0.0</code> nerf)",
+      "Inevitable Crits now suffer <b>50% less Crit Dmg Bonus per missed Crit</b> (was 30%)!"
+    ],
+    [
+      "[[Entwined Realities]] (<code>1.0.1</code> DB drift)",
+      "<code>poe2.sqlite</code> says <i>Medium Radius</i> — live <code>1.0.1</code> buffed to <b>Very Large!</b>"
+    ],
+    [
+      "[[Harmony Within]] (<code>1.0.0</code> DB drift)",
+      "Gained <b>+50% Totem Cost Efficiency</b>, BUT imposes <b>15% less Max Life & Max Mana!</b>"
+    ],
+    [
+      "[[Align Fate]] ([[Fateful Vision]])",
+      "<b>Bans</b> Channelling, Buff, & Cooldown spells ([[Flameblast]], [[Apocalypse]], [[Blazing Glare]])!"
+    ]
+  ],
+  "mechanics": [
+    "<b>Low-Crit trap:</b> [[Forced Outcome]]'s <code>1.0.0</code> penalty jumped from 30% → <b>50% less Critical Damage Bonus per missed Crit</b>. A 10%-Crit skill averages ~9 misses — completely gutting Crit Multi unless you stack high base Crit first (e.g., [[Eventide Petals]], <code>Nightscale</code>, or weapon base Crit).",
+    "<b>DB drifts corrected in <code>entity_overrides.json</code>:</b> [[Entwined Realities]] was buffed back to <b>Very Large radius</b> in <code>1.0.1</code> (<code>poe2.sqlite</code> still says <i>Medium</i>). [[Harmony Within]] gained <b>50% increased Cost Efficiency of Skills used by Totems</b> in <code>1.0.0</code> (omitted from <code>poe2.sqlite</code>; remember Hit dmg redirects to Mana only while <i>current Mana > current Life</i>, NOT permanently like [[Mind Over Matter]]!).",
+    "[[Align Fate]] explicitly skips Channelling, Buff, and Cooldown skills — do not take [[Fateful Vision]] expecting extra [[Flameblast]], [[Apocalypse]], or [[Blazing Glare]] casts."
+  ],
+  "caveats": [
+    "Verify [[Harmony Within]]'s <code>15% less max Life</code> and <code>15% less max Mana</code> tax before pairing it with [[Mind Over Matter]] or Life-based builds."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

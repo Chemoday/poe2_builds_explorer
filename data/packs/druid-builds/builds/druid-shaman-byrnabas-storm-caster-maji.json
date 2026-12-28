@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-byrnabas-storm-caster-maji",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Wisdom of the Maji: Bonded Rune/Idol Storm Stacker (Byrnabas + Maxarius)",
+  "short": "Exploit Shaman's Bonded modifiers (Idol of Maxarius +1 Storm Limit, Thane Girt's, Blossom, Reach) around 1.0.0 reworked Byrnabas Storm Caster.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "0/46 Shaman sc_trade main Storm Caster (9/62 Druid run Storm Caster as secondary alongside Tornado; 41/46 take Wisdom of the Maji). Idol prices have no poe2scout feed.",
+  "tags": [
+    "Off-Meta",
+    "Bonded",
+    "Storm",
+    "1.0.0 Rework",
+    "Needs Test"
+  ],
+  "primaryIcons": [
+    "Wisdom of the Maji",
+    "Byrnabas",
+    "Idol of Maxarius",
+    "Thane Girt's Rune of Wildness"
+  ],
+  "keyUniques": [
+    "Byrnabas"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Wisdom of the Maji",
+    "Byrnabas",
+    "Storm Caster",
+    "Idol of Maxarius",
+    "Thane Girt's Rune of Wildness",
+    "Rune of the Blossom",
+    "Saqawal's Rune of the Sky",
+    "Rune of Reach",
+    "Rebirth Rune",
+    "Greater Rune of Nobility",
+    "Morgana's Tempest",
+    "Lundara's Gale",
+    "Thunderstorm",
+    "Tornado",
+    "Sacred Flow",
+    "Furious Wellspring",
+    "Druidic Champion",
+    "Cold Mastery",
+    "Concentrated Area",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Zenith II"
+  ],
+  "flow": [
+    [
+      "[[Wisdom of the Maji]] (Shaman)",
+      "Unlocks <b>Bonded modifiers</b> on every socketed Rune & Idol"
+    ],
+    [
+      "[[Idol of Maxarius]] (Body) + [[Byrnabas]] (1 ex, <code>1.0.0</code>)",
+      "<b>+1 Storm Limit</b> each — Cold or Lightning [[Storm Caster]] variant!"
+    ],
+    [
+      "[[Thane Girt's Rune of Wildness]] (5 ex) + [[Rune of the Blossom]] (16 ex)",
+      "Bonded: +1% Spell Dmg/Rage (Wand/Staff) & 5% Spirit Res Eff (Body)"
+    ],
+    [
+      "[[Rune of Reach]] + [[Saqawal's Rune of the Sky]] + [[Rebirth Rune]]",
+      "Bonded: +20% Exposure Effect, +12% extra Infusion, +8% Recoup Life"
+    ]
+  ],
+  "mechanics": [
+    "Most Shaman grab [[Wisdom of the Maji]] (<b>41/46</b>) for utility, yet <b>0/46</b> build around [[Storm Caster]] + full Bonded stacking (<code>9/62</code> only run Storm Caster as a Tornado add-on).",
+    "High-value Bonded Rune/Idol matrix verified in <code>poe2.sqlite</code>: [[Idol of Maxarius]] (Body Armour: <b>Storm Skills have +1 to Limit</b>), [[Thane Girt's Rune of Wildness]] (Wand/Staff: <i>Every Rage also grants 1% inc Spell Dmg</i>, 5 ex), [[Rune of the Blossom]] (Body: <i>5% Spirit Res Eff</i>, 16 ex), [[Rune of Reach]] (Wand/Staff: <i>20% Exposure Effect</i>), [[Greater Rune of Nobility]] (Weapon: <i>20% Exposure Effect</i>), [[Rebirth Rune]] (Wand/Staff: <i>8% Life Recoup</i>), [[Saqawal's Rune of the Sky]] (Wand/Staff: <i>12% extra Infusion</i>).",
+    "<code>1.0.0</code> reworked [[Byrnabas]] (1 ex) into <b>Cold and Lightning variants</b> with <b>+1 to Limit of Storm Skills</b> — stack with [[Idol of Maxarius]] and [[Morgana's Tempest]] (7 ex) for 3–4 autonomous storms plus [[Thunderstorm]] / [[Tornado]]."
+  ],
+  "caveats": [
+    "<b>DB drift:</b> <code>poe2.sqlite</code> only lists Cold [[Storm Caster]] and omits [[Byrnabas]]'s Lightning variant & +1 Storm Limit.",
+    "<b>Support bans on Cold [[Storm Caster]]:</b> <code>Lightning Mastery</code>, <code>Cooldown Recovery II</code>, <code>Overabundance II</code>, and <code>Wildsurge</code> are all incompatible.",
+    "<code>Fox Idol</code> was nerfed in <code>1.0.0</code> (no longer grants its own Bonded mod in Body Armour). Idols have no <code>poe2scout</code> price feed."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

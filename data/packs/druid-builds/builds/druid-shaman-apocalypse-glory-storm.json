@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-apocalypse-glory-storm",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bringer of the Apocalypse + Hailstorm (Lundara's Gale & Morgana's)",
+  "short": "Only 3/46 Shaman take Bringer of the Apocalypse — Hailstorm carries the Storm tag, unlocking Lundara's Gale & buffed Morgana's Tempest!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Notable taken by 3/46 Shaman sc_trade (6.5%), 0/46 main skill; all 3 refs (ApocalypseLater, SnappyRagerson, Aeschyli) wear Mageblood/Kalandra's Touch and are excluded from starter EHP/DPS proof.",
+  "tags": [
+    "Off-Meta",
+    "Glory",
+    "Storm",
+    "1.0.0 Buff",
+    "Needs Test"
+  ],
+  "primaryIcons": [
+    "Bringer of the Apocalypse",
+    "Apocalypse",
+    "Lundara's Gale",
+    "Morgana's Tempest"
+  ],
+  "keyUniques": [
+    "Byrnabas",
+    "Sunsplinter"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Bringer of the Apocalypse",
+    "Apocalypse",
+    "Turning of the Seasons",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Lundara's Gale",
+    "Morgana's Tempest",
+    "Idol of Grold",
+    "Byrnabas",
+    "Sunsplinter",
+    "Firestorm",
+    "Frost Wall",
+    "Flameblast",
+    "Prolonged Duration II",
+    "Magnified Area II",
+    "Elemental Focus",
+    "Controlled Destruction",
+    "Zenith II",
+    "Searing Flame III",
+    "Elemental Equilibrium",
+    "Idol of Maxarius"
+  ],
+  "flow": [
+    [
+      "Fast Elemental Hits ([[Firestorm]] / [[Frost Wall]] / [[Flameblast]])",
+      "Generate Glory rapidly for [[Bringer of the Apocalypse]]"
+    ],
+    [
+      "[[Apocalypse]] (4 parts: <i>Hailstorm</i>, <i>Meteor</i>, <i>Crash Lightning</i>)",
+      "<i>Hailstorm</i> carries the <b>Storm</b> tag!"
+    ],
+    [
+      "[[Lundara's Gale]] + [[Morgana's Tempest]] (<code>1.0.0</code>, 7 ex)",
+      "Triggers <i>Gale</i> twisters & +1 Limit on <i>Hailstorm</i> (no -35% penalty!)"
+    ],
+    [
+      "[[Turning of the Seasons]] + [[Idol of Grold]] (Boots: +30% Glory)",
+      "Presence Exposure + random extra Ele scales all three Apocalypse payloads"
+    ]
+  ],
+  "mechanics": [
+    "[[Bringer of the Apocalypse]] grants [[Apocalypse]] — a Glory-fueled walking elemental storm with <b>3 triggered sub-skills</b>: <i>Hailstorm</i> (Cold <b>Storm</b>), <i>Meteor</i> (Fire), and <i>Crash Lightning</i> (Lightning).",
+    "<code>poe2 wiki supports</code> confirms [[Lundara's Gale]] and [[Morgana's Tempest]] both support <i>Hailstorm</i>, while [[Elemental Focus]], [[Controlled Destruction]], [[Zenith II]], [[Magnified Area II]], and [[Searing Flame III]] support all three elemental payloads! Pair [[Idol of Grold]] (Boots: <code>30% increased Glory generation</code>) + [[Turning of the Seasons]] (Presence Exposure + 10% random extra Ele).",
+    "Only <b>3/46</b> Shaman <code>sc_trade</code> allocate the notable (none as main skill; paired with [[Flameblast]], [[Firestorm]], or [[Frost Wall]]). All 3 refs carry chase gear, so starter ratings stay conservative at <code>3</code>."
+  ],
+  "caveats": [
+    "<b>Confirmed support bans:</b> [[Cooldown Recovery II]], <code>Uhtred's Constellation</code>, <code>Uhtred's Rite</code>, and <code>Boundless Energy II</code> are ALL <b>incompatible</b> with [[Apocalypse]].",
+    "[[Lundara's Gale]] has no <code>poe2scout</code> price feed. Chase refs (<i>Mageblood</i> / <i>Kalandra's Touch</i>) cannot prove starter tankiness or DPS."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

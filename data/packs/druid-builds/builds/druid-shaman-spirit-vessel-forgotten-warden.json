@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-spirit-vessel-forgotten-warden",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spirit Vessel Companion Army: Forgotten Warden (1.0.0) + Sylvan's Effigy",
+  "short": "Not seen in sample (0/62 Druid sc_trade): 1.0.0 Spirit Vessel minions trigger player-style Slams & Warcries — stack Bonded Idols + Sylvan's Effigy!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "tech",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28). Cross-class overlap with Warbringer (warb-forgotten-warden-spirit-vessel-warcry); Druid adds Wisdom of the Maji Companion Bonded Idols + Sacred Flow Spirit.",
+  "tags": [
+    "Not seen in sample",
+    "Companions",
+    "Minions",
+    "1.0.0 Rework",
+    "Cross-Class"
+  ],
+  "primaryIcons": [
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Sylvan's Effigy",
+    "Romira's Requital"
+  ],
+  "keyUniques": [
+    "Forgotten Warden",
+    "Sylvan's Effigy"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Sylvan's Effigy",
+    "Azmerian Wolf",
+    "Yriel's Fostering",
+    "Alpha's Howl",
+    "Werewolf Pack",
+    "Romira's Requital",
+    "Tangmazu's Thurible",
+    "Viridi's Lead",
+    "Tecrod's Revenge",
+    "Wisdom of the Maji",
+    "Sacred Flow",
+    "Carved Majesty",
+    "Idol of Ralakesh",
+    "Idol of Grold",
+    "Idol of the Pharisee",
+    "Crystalline Flesh",
+    "Restless Dead",
+    "Comradery",
+    "Emboldening Lead",
+    "Minion Mastery",
+    "Meat Shield II",
+    "Fury of the Mountain",
+    "Molten Crash",
+    "Ferocious Roar"
+  ],
+  "flow": [
+    [
+      "[[Forgotten Warden]] (1 ex, <code>1.0.0</code> rework)",
+      "Summons [[Spirit Vessel]] Companion — triggers <b>Slam & Warcry</b> effects!"
+    ],
+    [
+      "[[Sylvan's Effigy]] (13 ex) + [[Alpha's Howl]] (59 ex)",
+      "<b>Unlimited different Companions</b> + [[Azmerian Wolf]] + [[Werewolf Pack]]!"
+    ],
+    [
+      "[[Wisdom of the Maji]] Companion Bonded Idols",
+      "[[Carved Majesty]], [[Idol of Ralakesh]], [[Idol of the Pharisee]] (+2 temp minions!)"
+    ],
+    [
+      "[[Romira's Requital]] (12 ex) + [[Tangmazu's Thurible]] (22 ex)",
+      "Redirect Hit dmg → <b>200% Recoup as Life</b> + Deflection scaling!"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> reworked [[Forgotten Warden]] (1 ex Primal Markings): [[Spirit Vessel]] Companions can now <b>trigger Slam and Warcry effects as if they were a player</b> (such as <i>Molten Fissures</i> and <i>Earthshatter</i>) and absorb <code>10–15%</code> of Deflected Hit damage!",
+    "Compared to Warbringer's Warcry/Vessel variant (<i>cross-class overlap noted</i>), <b>Shaman</b> brings massive free Spirit via [[Sacred Flow]] (+40 per empty Charm slot) plus <b>Bonded Companion Idols</b> via [[Wisdom of the Maji]] ([[Carved Majesty]] +30% Companion dmg / +12% Minion Life, [[Idol of Ralakesh]] +25% Companion Life, [[Idol of Grold]] +15% Res Eff, [[Idol of the Pharisee]] +2 temporary minions).",
+    "Cheap unique kit: [[Forgotten Warden]] (1 ex), [[Sylvan's Effigy]] (13 ex, +50–75% Spirit + any number of different Companions), [[Romira's Requital]] (12 ex), [[Tangmazu's Thurible]] (22 ex), or [[Yriel's Fostering]] (1 ex) while levelling. Passive cluster right at Druid door: [[Crystalline Flesh]], [[Restless Dead]], [[Comradery]], [[Emboldening Lead]] (all <code>d=13</code>!)."
+  ],
+  "caveats": [
+    "<b>Socket check:</b> <code>poe2 wiki supports</code> lists <code>NO</code> for direct Bear/Wolf/Wyvern skills under normal support rules (because [[Spirit Vessel]] uses dedicated Meta skill slots — test exact copyable gems in-game!). <code>Kurgal's Leash</code> is also <code>NO</code>.",
+    "<code>Viridi's Lead</code> has no <code>poe2scout</code> price feed. Avoid stacking too many unmitigated Chaos hits since Companions don't block 2× Chaos-to-ES damage."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

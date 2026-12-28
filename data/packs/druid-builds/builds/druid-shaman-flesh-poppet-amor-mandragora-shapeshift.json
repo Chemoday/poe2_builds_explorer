@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-flesh-poppet-amor-mandragora-shapeshift",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shape-Weaver: The Flesh Poppet + Amor Mandragora + The Unleashed",
+  "short": "Not seen in sample (0/62 Druid sc_trade): 1-ex Druid trifecta cycling Human Spells ↔ Animal Form to steal enemy mods, stack Druidic Prowess & Unbound Potential!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "tech",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28). Surfaced in poe2 discover ranks #184 (Amor Mandragora), #215 (The Flesh Poppet), #240 (Helbrym's Hide). Live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Shapeshift",
+    "Hybrid",
+    "1 ex Core",
+    "Discover"
+  ],
+  "primaryIcons": [
+    "The Flesh Poppet",
+    "Amor Mandragora",
+    "The Unleashed",
+    "Boon of the Beast"
+  ],
+  "keyUniques": [
+    "The Flesh Poppet",
+    "Amor Mandragora",
+    "The Unleashed"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "The Flesh Poppet",
+    "Amor Mandragora",
+    "The Unleashed",
+    "Druidic Prowess",
+    "Helbrym's Hide",
+    "Boon of the Beast",
+    "Wolf's Claw",
+    "Bear's Roar",
+    "Wyvern's Breath",
+    "Swift Claw",
+    "Furious Wellspring",
+    "Druidic Champion",
+    "Wisdom of the Maji",
+    "Pounce",
+    "Wing Blast",
+    "Shred",
+    "Thunderstorm",
+    "Entangle",
+    "Legacy of The Unleashed",
+    "Legacy of Amor Mandragora",
+    "Warding Rune of Stability"
+  ],
+  "flow": [
+    [
+      "Human Spells ([[Thunderstorm]] / [[Entangle]]) + [[The Unleashed]] (1 ex)",
+      "Build <i>Runic Binding</i> on Spell Hit (0.5s ICD) + spend Rage"
+    ],
+    [
+      "Shapeshift to Animal ([[Pounce]] / [[Wing Blast]]) + [[The Flesh Poppet]] (1 ex)",
+      "<b>Copies a random Modifier from each enemy</b> for 30s + converts to <i>Unbound Potential</i>!"
+    ],
+    [
+      "[[Amor Mandragora]] (1 ex, weapon swap / main)",
+      "Every 20 Rage spent → <b>[[Druidic Prowess]]</b> (up to +30% Skill Speed & <b>+9 Rage/Spell Hit!</b>)"
+    ],
+    [
+      "Return to Human + [[Boon of the Beast]] (<code>d=13</code>) + [[Helbrym's Hide]]",
+      "Up to <b>+80% Spell Dmg</b> for 8s + Guard from 50% dmg taken!"
+    ]
+  ],
+  "mechanics": [
+    "Pure Druid-identity weaving combo combining three <b>1 ex</b> uniques ignored by the ladder (<code>0/62 Druid sc_trade</code>) and highlighted by <code>poe2 discover</code> (#184, #215, #240): [[The Flesh Poppet]] (Vicious Talisman), [[Amor Mandragora]] (Changeling Talisman), and [[The Unleashed]] (Body Armour).",
+    "Every Human→Animal swap steals enemy modifiers (up to 30s!) and cashes out <i>Runic Bindings</i> into <i>Unbound Potential</i> while proccing [[Wolf's Claw]], [[Bear's Roar]], and [[Wyvern's Breath]] (all <code>d=13</code>!). Spending Rage triggers [[Druidic Prowess]] (max 3 stacks: <b>+30% Skill Speed + 9 Rage per Spell Hit</b>!), then returning to Human triggers [[Boon of the Beast]] (up to +80% Spell Dmg).",
+    "Bonded Rune bonus: [[Legacy of The Unleashed]] gives +20% Armour while Shapeshifted; [[Legacy of Amor Mandragora]] Hinders enemies in Presence."
+  ],
+  "caveats": [
+    "<b>Anti-synergy watch:</b> [[The Flesh Poppet]] has <b>30–40% reduced Presence Area of Effect</b> — you must shift close to Rares to steal modifiers! Also shifting again clears stolen modifiers early.",
+    "[[Helbrym's Hide]] removes its Guard buff without effect if you swap forms before the 2s soak expires, and has no <code>poe2scout</code> price feed.",
+    "Pure conceptual synergy (<code>brief</code>) — test exact weapon-set snapshotting and <i>Unbound Potential</i> numbers in-game before investing past 1 ex uniques."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

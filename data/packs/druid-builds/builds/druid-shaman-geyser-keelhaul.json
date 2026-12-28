@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-geyser-keelhaul",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Geyser Flask-Trigger: Keelhaul + Blood of the Warrior (Shaman, 4%)",
+  "short": "1.0.0 reworked Keelhaul triggers freezing Geyser on Flask use — 2/46 non-chase Shaman push 166k–175k exported DPS with Maligaro's & Threaded Light.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof in builds.sqlite (2/46 Shaman sc_trade = 4.3%, both non-chase; med EHP 11,866, med Spirit 252, exported DPS 166.2k–174.7k; live poe.ninja not checked).",
+  "tags": [
+    "Pro Proof",
+    "Trigger",
+    "Cold",
+    "Flasks",
+    "1.0.0 Rework"
+  ],
+  "primaryIcons": [
+    "Geyser",
+    "Keelhaul",
+    "Blood of the Warrior",
+    "Maligaro's Virtuosity"
+  ],
+  "keyUniques": [
+    "Keelhaul",
+    "Blood of the Warrior",
+    "Maligaro's Virtuosity",
+    "Threaded Light"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Geyser",
+    "Keelhaul",
+    "Blood of the Warrior",
+    "Maligaro's Virtuosity",
+    "Threaded Light",
+    "Bounty",
+    "Zenith II",
+    "Deliberation",
+    "Concentrated Area",
+    "Cold Mastery",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Sacred Flow",
+    "Furious Wellspring",
+    "Wisdom of the Maji",
+    "Druidic Champion",
+    "Whispers of Doom"
+  ],
+  "flow": [
+    [
+      "[[Keelhaul]] (1 ex, <code>1.0.0</code> rework)",
+      "Triggers [[Geyser]] on nearby enemy every time you use a Flask (passive charge gen!)"
+    ],
+    [
+      "[[Blood of the Warrior]] (1 ex) + [[Bounty]]",
+      "Life Flask never clears at full HP; +Rage on Hit, +15–30% Recoup, endless charges"
+    ],
+    [
+      "[[Maligaro's Virtuosity]] (15 ex) + [[Threaded Light]] (1 ex)",
+      "Crit scaling + massive Spell Dmg per 10 Spirit from [[Sacred Flow]]"
+    ],
+    [
+      "[[Druidic Champion]] + [[Furious Wellspring]]",
+      "Rage-fueled <i>more</i> Spell Damage multiplies rapid Cold Geyser hits"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> reworked [[Keelhaul]] (1 ex) to trigger [[Geyser]] (rapid freezing Cold hits) on nearby enemies whenever you use a Flask, and <code>1.0.1</code> fixed Geyser erroneously showing on the skill bar.",
+    "Both Shaman refs are <b>non-chase</b>: <i>keythujar</i> (L93, <b>13.5k EHP, 174.7k DPS</b>) and <i>DroneLimix</i> (L92, <b>10.2k EHP, 166.2k DPS</b>). They run identical 5-links: [[Bounty]] + [[Zenith II]] + [[Deliberation]] + [[Concentrated Area]] + [[Cold Mastery]].",
+    "[[Blood of the Warrior]] (1 ex) stays active at full Life for constant Rage generation and Recoup; [[Keelhaul]] passively generates 1–2 Life/Mana Flask charges per second to keep triggers humming even in boss arenas."
+  ],
+  "caveats": [
+    "<b>Low EHP:</b> median EHP is <b>11,866</b> (<code>ES = 0</code> under [[Eldritch Battery]], <code>surv: 2</code>) — watch Chaos hits, Bleed/Poison, and Phys max hit.",
+    "[[Geyser]] has <code>InbuiltTrigger</code>: <b>incompatible</b> with <code>Cooldown Recovery II</code>, <code>Spell Echo</code>, and <code>Unleash</code>. Do not rely on <code>Rakiata's Flow</code> (<code>1.0.0</code> nerf: Empowered skills only!).",
+    "[[Keelhaul]] carries <code>50% reduced Mana Flask Recovery Rate</code>, hurting [[Mind Over Matter]] sustain if you drain Mana aggressively."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "keythujar (Shaman L93, 13.5k EHP, 174.7k DPS)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/keytt-7534/keythujar",
+      "kind": "ninja"
+    },
+    {
+      "label": "DroneLimix (Shaman L92, 10.2k EHP, 166.2k DPS)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hongocvu201-8796/DroneLimix",
+      "kind": "ninja"
+    }
+  ]
+}

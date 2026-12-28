@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-plant-overgrow-lifesprig",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Plant Overgrowth Caster: Entangle / Thrashing Vines + Lifesprig",
+  "short": "Not seen as pure Plant (0/62 Druid sc_trade): 1.0.0 fixed Idol of Yeena & Thrashing Vines cast-speed scaling; Lifesprig Overgrows every 200 Mana spent!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "physical",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "0/62 Druid sc_trade play pure Plant Overgrowth or Lifesprig (1/46 Teleminador uses Entangle only inside a Solerai's Radiance Fireflower autobomber shell!). Live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Plant",
+    "Overgrowth",
+    "Physical",
+    "1.0.0 Fix"
+  ],
+  "primaryIcons": [
+    "Entangle",
+    "Thrashing Vines",
+    "Lifesprig",
+    "Thunderstorm"
+  ],
+  "keyUniques": [
+    "Lifesprig"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Entangle",
+    "Thrashing Vines",
+    "Thunderstorm",
+    "Lifesprig",
+    "Idol of Yeena",
+    "Accelerated Growth",
+    "Malignant Growth",
+    "Poison Spores",
+    "Wildsurge Incantation",
+    "Unleash",
+    "Kaom's Madness",
+    "Spell Cascade",
+    "Zarokh's Refrain",
+    "Tul's Avalanche",
+    "Corrosion",
+    "Seismic Upheaval",
+    "Physical Mastery",
+    "Heft",
+    "Brutality II",
+    "Overgrown",
+    "Drenched",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Furious Wellspring",
+    "Druidic Champion",
+    "Ervig's Cane"
+  ],
+  "flow": [
+    [
+      "[[Entangle]] (Fissure + <code>Unleash</code> / [[Kaom's Madness]]) & [[Thrashing Vines]] (<code>1.0.0</code> Cast Speed!)",
+      "Twin Physical Plant engines — boosted <b>+50% more</b> by [[Wildsurge Incantation]]!"
+    ],
+    [
+      "[[Thunderstorm]] + [[Lifesprig]] (1 ex) + [[Idol of Yeena]] (<code>1.0.0</code> fix!)",
+      "Triple [[Overgrown]] triggers: rain, 200 Mana spent, & 25% on entering Presence"
+    ],
+    [
+      "[[Accelerated Growth]] / [[Malignant Growth]] / [[Poison Spores]]",
+      "Detonate Overgrown plants into blooming AoE flowers & Poison Pustules"
+    ],
+    [
+      "[[Corrosion]] + [[Ervig's Cane]] (1 ex, optional swap)",
+      "Physical hit Armour Break + permanent Crushed on Heavy Stun / Dazed on Hinder"
+    ]
+  ],
+  "mechanics": [
+    "Pure Plant Overgrowth is untouched in the snapshot (<code>0/62</code> pure; <i>Teleminador</i> only slots [[Entangle]] inside [[Solerai's Radiance]]). <code>1.0.0</code> fixed two blockers: [[Thrashing Vines]]' lock-on interval now scales with <b>Cast Speed</b>, and [[Idol of Yeena]] (Boots) now properly Overgrows [[Entangle]]'s roots and <i>Briarpatch</i> Thorny Ground!",
+    "<b>Crucial tag split verified by <code>poe2 wiki supports</code>:</b> [[Entangle]] is <code>CreatesFissure</code> + <code>Unleashable</code> (uses [[Unleash]] & [[Kaom's Madness]], <b>NO</b> <code>Spell Cascade</code> / <code>Spell Echo</code>!), whereas [[Thrashing Vines]] is <code>Cascadable</code> (uses [[Spell Cascade]], [[Zarokh's Refrain]] 46 ex, [[Tul's Avalanche]], <b>NO</b> <code>Unleash</code>!).",
+    "[[Wildsurge Incantation]] (<code>d=14</code>) boosts Plant spells by <b>50% more damage & 50% less cost</b> (at 75% less duration — offset with <code>Tides of Change</code> <code>d=13</code>!). [[Lifesprig]] (1 ex) Overgrows your next Plant skill every 200 Mana spent; [[Idol of Yeena]] has no <code>poe2scout</code> price feed."
+  ],
+  "caveats": [
+    "Do <b>not</b> blindly link <code>Spell Cascade</code> on [[Entangle]] or <code>Unleash</code> on [[Thrashing Vines]] — both are invalid per gem tags.",
+    "75% less duration from [[Wildsurge Incantation]] shortens Plant uptime heavily — test boss DPS uptime vs dropping Wildsurge.",
+    "[[Lifesprig]] lacks late-game +5–7 gem levels compared to rare Wands/Staves; plan weapon-swap or rare upgrade after campaign/early maps."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

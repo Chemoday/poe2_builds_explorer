@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-blazing-glare-autobomber",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Blazing Glare Autobomber: Solerai's Radiance + Fireflower (Shaman, 17%)",
+  "short": "Self-hit walking nova loop: Radiant Grief auto-Ignites → Fireflower hits you for 100 Fire → Solerai's Radiance triggers level-fixed 1.0.0c Blazing Glare!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "League Meta in builds.sqlite (8/46 Shaman sc_trade main = 17.4%, ALL 8 non-chase; med EHP 12,373, med Spirit 292; 16/46 = 34.8% wear Solerai's Radiance overall!). Runeseeker's Call (278 div, 2/8) excluded as luxury.",
+  "tags": [
+    "League Meta",
+    "Pro Proof",
+    "Autobomber",
+    "Ignite",
+    "1.0.0c Fix"
+  ],
+  "primaryIcons": [
+    "Blazing Glare",
+    "Solerai's Radiance",
+    "Radiant Grief",
+    "Fireflower"
+  ],
+  "keyUniques": [
+    "Solerai's Radiance",
+    "Radiant Grief",
+    "Fireflower",
+    "Blueflame Bracers",
+    "Sunsplinter"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Blazing Glare",
+    "Solerai's Radiance",
+    "Radiant Grief",
+    "Fireflower",
+    "Blueflame Bracers",
+    "Sunsplinter",
+    "Chakra of Sight",
+    "Mind Over Matter",
+    "Eldritch Battery",
+    "Indomitable Will",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Reactive Growth",
+    "Avatar of Evolution",
+    "Turning of the Seasons",
+    "Cloak of Flame",
+    "Ashcaller",
+    "Collapsing Horizon",
+    "Cracklecreep",
+    "Blackflame",
+    "Runeseeker's Call",
+    "Elemental Focus",
+    "Cooldown Recovery II",
+    "Blinding Potency",
+    "Potent Exposure",
+    "Magnified Area II",
+    "Radiance",
+    "Frostflame",
+    "Vorana's Siege",
+    "Adaptation"
+  ],
+  "flow": [
+    [
+      "[[Radiant Grief]] (1 ex) + [[Chakra of Sight]] anoint",
+      "<i>Radiance</i> auto-Ignites nearby foes; Light Radius scales Ignite Mag + immune to Blind!"
+    ],
+    [
+      "[[Fireflower]] (10 ex)",
+      "<i>Take 100 Fire Damage when you Ignite an Enemy</i> (+1–4 Fire levels!)"
+    ],
+    [
+      "[[Solerai's Radiance]] (30 ex, <code>1.0.0c</code> fix)",
+      "Triggers Level 11 [[Blazing Glare]] Nova on Hit + Ignites on Blinded burn <b>80–100% faster</b>!"
+    ],
+    [
+      "[[Blueflame Bracers]] (1 ex, 5/8) / [[Sunsplinter]] (78 ex, 5/8)",
+      "Optional Fire→Cold conversion (Freeze + Ignite!) + cheap +1 Fire/+3 Max Res"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0c</code> fixed [[Blazing Glare]] dealing identical damage at every level, sparking a full Shaman autobomber shell: <b>8/46</b> Shaman <code>sc_trade</code> main it (<b>all 8 non-chase</b>, median EHP <b>12,373</b>, Spirit <b>292</b>), and <b>16/46 (34.8%)</b> wear [[Solerai's Radiance]] across hybrid setups ([[Entangle]], [[Flame Wall]], [[Burning Effigy]], [[Thunderstorm]]).",
+    "<b>8/8</b> stack [[Solerai's Radiance]] (30 ex) + [[Radiant Grief]] (1 ex) + [[Fireflower]] (10 ex) + [[Mind Over Matter]] (d=13); <code>5/8</code> add [[Eldritch Battery]] (d=21) + [[Blueflame Bracers]] (1 ex) + [[Sunsplinter]] (0.22 div); <code>4/8</code> anoint [[Chakra of Sight]] (immune to Blind + 30% Light Radius).",
+    "Blinded enemies <b>cannot inflict Damaging Ailments</b> via [[Solerai's Radiance]] — a sneaky defensive layer against enemy Bleed/Poison/Ignite! Starter rares are ordinary MoM/Mana/Fire-res pieces; [[Runeseeker's Call]] (278 div, 2/8) and [[Vorana's Siege]] (20.2 div) are luxury upgrades only."
+  ],
+  "caveats": [
+    "<b>Self-damage trap:</b> [[Fireflower]] deals 100 Fire per Ignite directly to you — cap Fire Res (75%+ overcap) and avoid starving Mana under [[Mind Over Matter]] + [[Eldritch Battery]] (median non-chase EHP is only <code>12.4k</code>, range <code>7.2k–20.8k</code>!).",
+    "[[Blazing Glare]] has <code>Cooldown</code> + <code>InbuiltTrigger</code> tags: <b>incompatible</b> with <code>Spell Echo</code>, <code>Unleash</code>, and [[Solerai's Spite]].",
+    "Snapshot exports <code>0</code> DPS for all 8 rows (trigger unmodeled), so <code>dmg</code> stays capped at <code>3</code> on brief."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "Painchan (Shaman L95, 20.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/LESUX-3631/Painchan",
+      "kind": "ninja"
+    },
+    {
+      "label": "ATT_PILA (Shaman L93, 15.6k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DienHiVi-6410/ATT_PILA",
+      "kind": "ninja"
+    },
+    {
+      "label": "RaineColdRadiance (Shaman L95, 14.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dari1ra-5968/RaineColdRadiance",
+      "kind": "ninja"
+    },
+    {
+      "label": "jvizzz (Shaman L93, 12.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Jviz-7110/jvizzz",
+      "kind": "ninja"
+    }
+  ]
+}

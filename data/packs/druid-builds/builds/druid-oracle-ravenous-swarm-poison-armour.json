@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-oracle-ravenous-swarm-poison-armour",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ravenous Swarm (1.0.0–1.0.1 Permanent!) + Oracle First Sting & Armour Break",
+  "short": "Not seen in sample (0/62 Druid sc_trade): 1.0.0 made Swarms permanent, 40% faster, and Armour-Breaking; 1.0.1 fixed undamageable minion tag!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Oracle"
+  ],
+  "category": "chaos",
+  "round": "R3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28). Reworked in 1.0.0 with critical fixes in 1.0.0b and 1.0.1. Live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Poison",
+    "Armour Break",
+    "Minions",
+    "1.0.1 Fix"
+  ],
+  "primaryIcons": [
+    "Ravenous Swarm",
+    "First Sting",
+    "Uruk's Smelting",
+    "Tacati's Ire"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "Ravenous Swarm",
+    "The Unseen Path",
+    "First Sting",
+    "Storm's Rebuke",
+    "Uruk's Smelting",
+    "Tacati's Ire",
+    "Arakaali's Lust",
+    "Entangle",
+    "Poison Spores",
+    "Corrosion",
+    "Fully Broken Armour",
+    "The Lesser Harm",
+    "Entwined Realities",
+    "Unfettered"
+  ],
+  "flow": [
+    [
+      "[[Ravenous Swarm]] (<code>1.0.0–1.0.1</code>: <b>Permanent</b>, 3–5 Swarms, +40% AS)",
+      "Untargetable minions Poison AND <b>Break 3–127 Armour per hit!</b>"
+    ],
+    [
+      "[[First Sting]] (<code>d=15</code>, <code>1.0.0</code> buff) + [[The Unseen Path]]",
+      "<b>50% Poison vs non-Poisoned</b> + 30% inc Poison Mag + [[Storm's Rebuke]]!"
+    ],
+    [
+      "[[Uruk's Smelting]] (36 ex) + [[Tacati's Ire]] (7 ex)",
+      "Permanent Phys dmg taken on Fully Break + Rage speeds up Poison!"
+    ],
+    [
+      "Optional [[Entangle]] + [[Poison Spores]] + [[Arakaali's Lust]]",
+      "Layer Plant fissures & multi-Poison hit scaling on bosses"
+    ]
+  ],
+  "mechanics": [
+    "[[Ravenous Swarm]] received three consecutive patches in <code>1.0.0–1.0.1</code> yet sits at <b>0/62 Druid <code>sc_trade</code></b>: permanent duration (<b>3–5 untargetable swarms</b> at gem levels 4–20), <b>40% faster attacks</b>, <b>3–127 Armour Break per hit</b> alongside Poison, fixed <code>+gem level</code> freeze bug (<code>1.0.0b</code>), and fixed <i>undamageable minion</i> support tag (<code>1.0.1</code>).",
+    "Oracle synergies: [[The Unseen Path]] exposes [[Storm's Rebuke]] (<i>Fully Broken Armour also increases Cold & Lightning Hit damage taken!</i>) and [[Unfettered]] (Bleed immunity), while [[First Sting]] (<code>d=15</code>, buffed in <code>1.0.0</code> from 30% → <b>50% Poison chance</b> vs non-Poisoned + 30% inc Mag) supercharges openers.",
+    "Budget-friendly supports: [[Uruk's Smelting]] (36 ex), [[Tacati's Ire]] (7 ex), [[Corrosion]], and [[Poison Spores]] on [[Entangle]]. Pairs naturally with any Phys/Cold/Lightning hit skill that wants automated Armour Break + Poison."
+  ],
+  "caveats": [
+    "Untargetable minions cannot redirect damage or take <code>Meat Shield</code> / <code>Romira's Requital</code> tank duty.",
+    "Base swarm clear is pack-following rather than screen-wide 1-click — pair with [[Entangle]] or a primary spell/attack for fast mapping."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-oracle-unseen-frostbolt-dd",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Oracle Crit Spell Shell: Entwined Realities (1.0.1) + Frostbolt / DD",
+  "short": "16/16 Oracle sc_trade core: The Unseen Path + Forced Outcome + Entwined Realities (1.0.1 Very Large radius!). Non-chase Frostbolt hits 187k–1.47M DPS.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Oracle"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Dominant Oracle sc_trade shell (n=16 excl. user WIP Chemoruid; 16/16 Unseen Path + Forced Outcome + Lesser Harm, 14/16 Entwined Realities). DD (3/16), Lightning Bolt (2/16), Spark (2/16) are ALL chase-flagged (Mageblood/Temporalis) and excluded from starter proof — starter metrics use the 2 non-chase Frostbolt chars (med EHP 17,961) + 1 Comet (11.0k).",
+  "tags": [
+    "League Meta",
+    "Pro Proof",
+    "Crit",
+    "Chaos",
+    "1.0.1 Buff"
+  ],
+  "primaryIcons": [
+    "Entwined Realities",
+    "Forced Outcome",
+    "Frostbolt",
+    "Snakepit"
+  ],
+  "keyUniques": [
+    "Snakepit",
+    "Eventide Petals",
+    "Nightscale",
+    "Sanguis Heroum"
+  ],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "The Unseen Path",
+    "Entwined Realities",
+    "The Lesser Harm",
+    "Forced Outcome",
+    "Frostbolt",
+    "Detonate Dead",
+    "Comet",
+    "Snakepit",
+    "Eventide Petals",
+    "Nightscale",
+    "Sanguis Heroum",
+    "Blackflame Covenant",
+    "Chaos Inoculation",
+    "Withering Disintegration",
+    "Mind Over Matter",
+    "Eldritch Battery",
+    "Ritual Cadence",
+    "Scarred Faith",
+    "Sione's Temper",
+    "Vilenta's Propulsion",
+    "Cold Mastery",
+    "Zenith II",
+    "Trickster's Shard",
+    "Ice Bite II",
+    "Verglas",
+    "Deliberation",
+    "Hysseg's Claw"
+  ],
+  "flow": [
+    [
+      "[[Entwined Realities]] (<code>1.0.1</code>: <b>Very Large radius!</b>)",
+      "Allocates disconnected clusters around allocated Keystones (14/16 Oracle!)"
+    ],
+    [
+      "[[The Unseen Path]] + [[The Lesser Harm]]",
+      "Unlocks 17 Oracle-only notables + Unlucky enemy Hit dmg & Crit chance"
+    ],
+    [
+      "[[Forced Outcome]] (Inevitable Crits) + [[Eventide Petals]] (15 ex)",
+      "Non-crits reroll until Critting — pair w/ high base Crit to dodge <code>-50%</code> penalty!"
+    ],
+    [
+      "[[Snakepit]] (5 ex) + [[Nightscale]] (1 ex) + [[Frostbolt]]",
+      "Fork/Chain clear + +100% Mana Regen on Crit; optional [[Blackflame Covenant]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>Every single</b> non-WIP Oracle <code>sc_trade</code> build (<b>16/16</b>, excl. <i>Chemoruid</i>) takes [[The Unseen Path]] + [[The Lesser Harm]] + [[Forced Outcome]], and <b>14/16</b> take [[Entwined Realities]] — which <code>1.0.1</code> buffed back from Medium to <b>Very Large radius</b>.",
+    "Non-chase starter proof comes from [[Frostbolt]] (<code>2/3</code> non-chase: <i>eventest</i> <b>23.8k EHP CI, 186.6k DPS</b>; <i>졸귀탱메이</i> <b>12.2k EHP, 1.47M DPS</b>; median EHP <b>17,961</b>) and [[Comet]] (<i>玩啊玩</i>, 11.0k EHP, 887k DPS). High-Crit uniques are dirt cheap: [[Snakepit]] (5 ex), [[Eventide Petals]] (15 ex), [[Nightscale]] (1 ex), [[Sanguis Heroum]] (5 ex).",
+    "<code>Detonate Dead</code> (3/16), <code>Lightning Bolt</code> (2/16, <code>Temporalis</code>), and <code>Spark</code> (2/16) also use this shell — all 7 carry <code>Mageblood</code>/<code>Kalandra's Touch</code>/<code>Temporalis</code> so they are <b>not</b> used for starter EHP/DPS ratings."
+  ],
+  "caveats": [
+    "<code>1.0.0</code> nerfed [[Forced Outcome]] from 30% → <b>50% less Critical Damage Bonus per missed Crit</b>. Do not run it with low base-Crit skills.",
+    "<code>poe2.sqlite</code> still displays old <i>Medium Radius</i> on [[Entwined Realities]] — trust <code>1.0.1</code> patch notes (Very Large).",
+    "Non-CI [[Blackflame Covenant]] + [[Eldritch Battery]] variants drop near 11–12k EHP; prioritize CI or capped Chaos Res."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "eventest (Oracle L95, CI Frostbolt, 23.8k EHP, 187k DPS)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NoIDontThinkSo-6415/eventest",
+      "kind": "ninja"
+    },
+    {
+      "label": "졸귀탱메이 (Oracle L97, Frostbolt, 12.2k EHP, 1.47M DPS)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EA%B6%8C%EC%94%A8-2713/%EC%A1%B8%EA%B7%80%ED%83%B1%EB%A9%94%EC%9D%B4",
+      "kind": "ninja"
+    },
+    {
+      "label": "玩啊玩 (Oracle L96, Comet, 11.0k EHP, 887k DPS)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Cuber321-3011/%E7%8E%A9%E5%95%8A%E7%8E%A9",
+      "kind": "ninja"
+    }
+  ]
+}

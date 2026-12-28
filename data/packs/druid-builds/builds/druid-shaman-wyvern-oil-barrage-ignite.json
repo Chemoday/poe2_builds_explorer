@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-wyvern-oil-barrage-ignite",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Wyvern Oil Barrage + Beira's Anguish Oil-Ground Igniter",
+  "short": "Not seen in sample (0/62 Druid sc_trade), top poe2 discover hit (#4–#12): Oil Ground adds 100% of Attack Fire Dmg to Ignite triggered by Beira's Anguish!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28) for any Wyvern main skill. Surfaced at ranks #4, #6, #8, #12 in poe2 discover; live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Wyvern",
+    "Shapeshift",
+    "Ignite",
+    "Discover Top"
+  ],
+  "primaryIcons": [
+    "Oil Barrage",
+    "Beira's Anguish",
+    "Fellflight",
+    "Wing Blast"
+  ],
+  "keyUniques": [
+    "Beira's Anguish",
+    "Fellflight"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Oil Barrage",
+    "Beira's Anguish",
+    "Fellflight",
+    "Devour",
+    "Wing Blast",
+    "Flame Breath",
+    "Rend",
+    "Rolling Magma",
+    "Fireflower",
+    "Radiant Grief",
+    "Wyvern's Breath",
+    "Swift Claw",
+    "Furious Wellspring",
+    "Avatar of Evolution",
+    "Reactive Growth",
+    "Searing Flame III",
+    "Ignite III",
+    "Multishot II",
+    "Heavy Projectiles II",
+    "Garukhan's Resolve"
+  ],
+  "flow": [
+    [
+      "[[Oil Barrage]] (3 sequential overlapping projectiles)",
+      "Covers bosses in <b>Oil Ground</b> (<i>100% Attack Fire Dmg → unscalable Ignite!</i>)"
+    ],
+    [
+      "[[Beira's Anguish]] (8 ex) + self-Ignite trigger",
+      "Creates Ignited Ground equal to <b>500% Max Life</b> when you become Ignited!"
+    ],
+    [
+      "[[Devour]] + [[Wing Blast]] (<code>1.0.0</code>: +10% dmg) + [[Fellflight]] (1 ex)",
+      "Feed Power Charges for electrified sustained Oil Barrage / [[Flame Breath]]"
+    ],
+    [
+      "[[Wyvern's Breath]] (<code>d=13</code>) + [[Searing Flame III]]",
+      "+40% Elemental Ailment Application + 50% more Ignite Magnitude"
+    ]
+  ],
+  "mechanics": [
+    "Top <code>poe2 discover</code> hit for Druid (<b>ranks #4, #6, #8, #12</b>), completely absent from <code>builds.sqlite</code> (<code>0/62 Druid sc_trade</code>): [[Oil Barrage]] fires 3 sequential projectiles that shotgun bosses and lay <b>Oil Ground</b> — once Ignited, it adds <b>100% of Oil Barrage's Fire Damage as unscalable Ignite damage</b>.",
+    "Trigger instant wide-area Ignition with [[Beira's Anguish]] (8 ex charm: creates 4s Ignited Ground as <b>500% max Life</b> when you get Ignited — pair with self-Ignite or [[Rolling Magma]] Detonator!) and stack [[Fellflight]] (1 ex, +2 Rage/s & 1 Power Charge/3s while Sprinting) to weave Power-Charge-empowered barrages.",
+    "Also unlocks Wyvern's clean rotation: [[Devour]] corpses for Life + Power Charges, [[Wing Blast]] (<code>1.0.0</code>: +10% dmg, 0.3s Added Attack Time) for Heavy Stun knockback + charges, and [[Flame Breath]] prolonged by [[Furious Wellspring]] Rage."
+  ],
+  "caveats": [
+    "<b>1.0.0 trap:</b> Empowered [[Oil Barrage]] now has <i>\"You cannot gain Power Charges while using this Skill\"</i> — build charges <b>between</b> channels via [[Devour]]/[[Wing Blast]]/[[Fellflight]].",
+    "<b>Support bans:</b> <code>Medved's Felling</code> and <code>Prototype Seventeen</code> cannot support [[Oil Barrage]] (channelling!). Costs also scale with Attack Speed since <code>1.0.0</code>.",
+    "Verify self-Ignite source for [[Beira's Anguish]] ([[Fireflower]] hits you for Fire damage, it does <b>not</b> Ignite you — use enemy Fire hits or an explicit self-Ignite item/effect!)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

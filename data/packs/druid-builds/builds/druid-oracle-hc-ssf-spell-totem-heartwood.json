@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-oracle-hc-ssf-spell-totem-heartwood",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Oracle Spell Totem: Unnamed Heartwood + Ancestral Bond (hc_ssf Proof)",
+  "short": "Zero-unique hc_ssf L87 proof (Tati_OOMa, 16.8k EHP, 6k ES): Unnamed Heartwood + 1.0.0 Totem passives + 1.0.1 Flameblast Spell Totem fix!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Oracle"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof: n=1 hc_ssf (Tati_OOMa, Oracle L87 hc_ssf, 0 uniques, 16,850 EHP, 6,968 Phys max hit, 16,644 Chaos max hit, 8.2k SSF DPS). 0/62 Druid sc_trade use Spell Totem or Unnamed Heartwood (sample too small on Oracle sc_trade n=16).",
+  "tags": [
+    "Pro Proof",
+    "hc_ssf",
+    "Totems",
+    "Zero Unique",
+    "1.0.1 Fix"
+  ],
+  "primaryIcons": [
+    "Unnamed Heartwood",
+    "Ancestral Bond",
+    "Spell Totem",
+    "Soul Mantle"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "Unnamed Heartwood",
+    "Harmony Within",
+    "The Unseen Path",
+    "The Lesser Harm",
+    "Ancestral Bond",
+    "Elemental Equilibrium",
+    "Spell Totem",
+    "Ball Lightning",
+    "Spark",
+    "Flameblast",
+    "Soul Mantle",
+    "Torchoak Step",
+    "Cirel's Cultivation",
+    "Tawhoa's Tending",
+    "Tukohama's Fury",
+    "Purity of Lightning",
+    "Convalescence",
+    "Elemental Weakness",
+    "Mana Tempest",
+    "Unleash"
+  ],
+  "flow": [
+    [
+      "[[Unnamed Heartwood]] + [[Ancestral Bond]] (d=17)",
+      "<b>2× Totem Limit</b>, +1 Totem, <b>no Charges needed</b>, Totems live 6s past 0 HP (75 Spirit each!)"
+    ],
+    [
+      "[[Harmony Within]] (<code>1.0.0</code>: +50% Totem Cost Eff.) + 37 new Totem nodes",
+      "Stacking 100% Totem Cost Efficiency kills Spell Totem mana starvation"
+    ],
+    [
+      "[[Spell Totem]] (<code>Spark</code> / <code>Ball Lightning</code> / <code>1.0.1</code> [[Flameblast]]!)",
+      "<code>1.0.1</code> fixed Spell Totems being unable to cast Flameblast!"
+    ],
+    [
+      "Optional trade upgrades: [[Soul Mantle]] (1 ex) / [[Torchoak Step]] (1 ex)",
+      "+75 Spirit (+1 Totem!), Ignite aura & [[Cirel's Cultivation]] (94 ex) / [[Tawhoa's Tending]] (1 ex)"
+    ]
+  ],
+  "mechanics": [
+    "<b>Real <code>hc_ssf</code> proof (<code>n=1</code>):</b> <i>Tati_OOMa</i> (L87 Oracle <code>hc_ssf</code>, <b>0 uniques!</b>) reaches <b>16,850 EHP</b>, <b>6,023 ES</b>, <b>1,354 Life</b>, <b>342 Spirit</b>, <b>6,968 Phys Max Hit</b>, and <b>16,644 Chaos Max Hit</b> using [[Unnamed Heartwood]] + [[The Unseen Path]] + [[The Lesser Harm]] + [[Ancestral Bond]] + [[Elemental Equilibrium]] with [[Ball Lightning]] + [[Spell Totem]] [[Spark]].",
+    "<code>1.0.0–1.0.1</code> supercharged Oracle Totems: <b>37 new Totem passives</b> near Warrior/Druid, [[Harmony Within]] gained <b>50% increased Cost Efficiency of Skills used by Totems</b> (stacks with [[Unnamed Heartwood]]!), and <code>1.0.1</code> fixed <b>[[Spell Totem]] using [[Flameblast]]</b>.",
+    "In <code>sc_trade</code>, cheap uniques accelerate scaling immediately: [[Soul Mantle]] (1 ex, +75 Spirit + +1 Totem — mind random self-Curses on Totem death!), [[Torchoak Step]] (1 ex, 160–200% Max Life Fire Ignite aura), [[Cirel's Cultivation]] (94 ex), [[Tawhoa's Tending]] (1 ex, Totem death Phys blast), and [[Tukohama's Fury]] (<code>d=14</code>)."
+  ],
+  "caveats": [
+    "<b>Mode caveat:</b> <i>Tati_OOMa</i> is <code>hc_ssf</code> (<code>n=1</code>, early SSF DPS 8.2k) — <code>0/62</code> Druid <code>sc_trade</code> run [[Spell Totem]] or [[Unnamed Heartwood]] in this snapshot.",
+    "[[Ancestral Bond]] forces each Totem to reserve <b>75 Spirit</b> — plan heavy Spirit rolls (300–450+ Spirit) to field 4–6 Totems safely.",
+    "If taking [[Harmony Within]] for extra Totem Cost Efficiency, remember its <b>15% less Max Life & 15% less Max Mana</b> penalty!"
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "Tati_OOMa (Oracle L87 hc_ssf, 0 uniques, 16.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/Tatiantel2-6350/Tati_OOMa",
+      "kind": "ninja"
+    }
+  ]
+}

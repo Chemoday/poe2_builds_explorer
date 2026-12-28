@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-tornado-lundara-meta",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tornado + Lundara's Gale + The Taming (Shaman, 30%)",
+  "short": "Dominant Shaman Storm-DoT archetype: 14/46 sc_trade pair Wildsurge Incantation Tornado with Lundara's Gale, Morgana's Tempest, and The Taming.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "popular",
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "League Meta in builds.sqlite (14/46 Shaman sc_trade = 30.4%, 10 non-chase; med EHP 23,703, med Spirit 280; live poe.ninja not checked). Lundara's Gale has no poe2scout feed; Dialla's Desire (47.4 div) and Headhunter/Kalandra's Touch excluded as upgrades.",
+  "tags": [
+    "League Meta",
+    "Pro Proof",
+    "Storm",
+    "DoT",
+    "1.0.0 Buff"
+  ],
+  "primaryIcons": [
+    "Tornado",
+    "Lundara's Gale",
+    "The Taming",
+    "Byrnabas"
+  ],
+  "keyUniques": [
+    "Byrnabas",
+    "The Taming",
+    "Threaded Light",
+    "Sunsplinter",
+    "Keeper of the Arc"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Tornado",
+    "Lundara's Gale",
+    "Morgana's Tempest",
+    "The Taming",
+    "Byrnabas",
+    "Threaded Light",
+    "Sunsplinter",
+    "Keeper of the Arc",
+    "Wildsurge Incantation",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Reactive Growth",
+    "Avatar of Evolution",
+    "Furious Wellspring",
+    "Druidic Champion",
+    "Chaos Inoculation",
+    "Whispers of Doom",
+    "Sione's Temper",
+    "Vilenta's Propulsion",
+    "Swift Affliction II",
+    "Zenith II",
+    "Acrimony",
+    "Rageforged II",
+    "Considered Casting",
+    "Uhtred's Chalice",
+    "Lavianga's Spirits",
+    "Morior Invictus",
+    "Alpha's Howl",
+    "Runic Influx",
+    "Adaptation",
+    "Storm Caster",
+    "Dialla's Desire"
+  ],
+  "flow": [
+    [
+      "[[Tornado]] (<code>1.0.0</code>: +50% Phys, F/C/L tags) + [[Wildsurge Incantation]]",
+      "<code>+50% more dmg</code>, <code>-50% cost</code>, <code>-75% duration</code> (d=14)"
+    ],
+    [
+      "[[Lundara's Gale]] (<code>1.0.0</code>) + [[Morgana's Tempest]] (<code>1.0.0</code>)",
+      "Triggers <i>Gale</i> Projectile twisters + <b>+1 Storm Limit</b> (no -35% penalty!)"
+    ],
+    [
+      "[[The Taming]] (1.61 div) + [[Byrnabas]] (1 ex)",
+      "25–50% chance each Ele ground boost + [[Storm Caster]] & +1 Storm Limit"
+    ],
+    [
+      "[[Sacred Flow]] + [[Threaded Light]] (1 ex) + [[Keeper of the Arc]] (1 ex)",
+      "Empty Charm Spirit fuels Spell Dmg; CI + [[Runic Influx]] hits 23.7k med EHP"
+    ]
+  ],
+  "mechanics": [
+    "Most-played Druid archetype in <code>builds.sqlite</code>: <b>14/46</b> Shaman <code>sc_trade</code> (<b>10 non-chase</b>, median EHP <b>23,703</b>, median Spirit <b>280</b>; <code>8/14</code> [[Chaos Inoculation]], <code>14/14</code> [[Wildsurge Incantation]], <code>13/14</code> [[The Taming]], <code>10/14</code> [[Lundara's Gale]], <code>8/14</code> [[Byrnabas]], <code>8/14</code> [[Morgana's Tempest]], <code>8/14</code> [[Druidic Champion]] + [[Furious Wellspring]]).",
+    "<code>1.0.0</code> supercharged the package: [[Tornado]] gained <b>50% more Physical damage</b> and Fire/Cold/Lightning tags; [[Morgana's Tempest]] (7 ex) lost its 35% less damage penalty; [[Byrnabas]] (1 ex) gained Cold/Lightning variants + <b>+1 Storm Limit</b>; and [[Lundara's Gale]] spawns projectile twisters that scale with [[Sione's Temper]] (65 ex) and [[Vilenta's Propulsion]] (4 ex).",
+    "Defences split between [[Chaos Inoculation]] + [[Avatar of Evolution]] + [[Reactive Growth]] ([[Adaptation]] + Chaos/Bleed immunity — watch Poison!) and high-Spirit hybrid [[Threaded Light]] + [[Alpha's Howl]] (59 ex). Core starter uniques: [[Byrnabas]] (1 ex), [[The Taming]] (1.61 div), [[Threaded Light]] (1 ex), [[Sunsplinter]] (78 ex), [[Keeper of the Arc]] (1 ex). Late upgrades: [[Lavianga's Spirits]] (1.22 div), [[Morior Invictus]] (3.16 div), [[Dialla's Desire]] (47.4 div)."
+  ],
+  "caveats": [
+    "[[Tornado]] itself is <code>DegenOnlySpellDamage</code> (NO Hit tag): [[Sione's Temper]] and [[Vilenta's Propulsion]] do <b>not</b> support Tornado directly — verify in-game that they propagate to [[Lundara's Gale]]'s triggered projectiles.",
+    "<code>1.0.0</code> nerfed [[The Taming]] from guaranteed triple ground boost to <b>25–50% chance each</b>. Also [[Lundara's Gale]] currently has no <code>poe2scout</code> price feed.",
+    "Exported DPS in <code>builds.sqlite</code> is <code>0</code> for 12/14 Tornado rows (DoT/Gale unmodeled in snapshot) and <code>phys_max_hit</code> is absent — capped at <code>4</code> across dmg/surv/clear/boss."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "stormgodlord (Shaman L96, CI, 44.5k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GeneralMort-4274/stormgodlord",
+      "kind": "ninja"
+    },
+    {
+      "label": "JoeBitWindyInnit (Shaman L94, 37.3k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/LvL99KampfKeks-4323/JoeBitWindyInnit",
+      "kind": "ninja"
+    },
+    {
+      "label": "SunTtie (Shaman L95, Primal Hunger, 35.2k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Sssun22-2896/SunTtie",
+      "kind": "ninja"
+    },
+    {
+      "label": "Spd_ShamNado (Shaman L96, CI, 22.7k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Speedpad-3042/Spd_ShamNado",
+      "kind": "ninja"
+    }
+  ]
+}

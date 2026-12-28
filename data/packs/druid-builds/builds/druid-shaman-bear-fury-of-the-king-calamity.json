@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-bear-fury-of-the-king-calamity",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bear Walking Calamity: Fury of the King + Greatwolf's Claws Fissures",
+  "short": "Not seen in sample (0/62 Druid sc_trade): Fury of the King converts Bear to 80% Fire + generates Glory; Greatwolf's Rune adds +2 Fissure Limit via Maji!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "round": "R2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28) for any Bear main skill. Live poe.ninja not checked.",
+  "tags": [
+    "Not seen in sample",
+    "Bear",
+    "Shapeshift",
+    "Glory",
+    "Fissures"
+  ],
+  "primaryIcons": [
+    "Fury of the King",
+    "Walking Calamity",
+    "Fury of the Mountain",
+    "The Greatwolf's Rune of Claws"
+  ],
+  "keyUniques": [
+    "Fury of the King",
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Fury of the King",
+    "Walking Calamity",
+    "Fury of the Mountain",
+    "Rampage",
+    "Molten Crash",
+    "Maul",
+    "Furious Slam",
+    "Ferocious Roar",
+    "The Greatwolf's Rune of Claws",
+    "Wisdom of the Maji",
+    "Furious Wellspring",
+    "Avatar of Evolution",
+    "Reactive Growth",
+    "Meginord's Girdle",
+    "Kaom's Madness",
+    "Bear's Roar",
+    "Swift Claw",
+    "Helbrym's Hide",
+    "Idol of Grold"
+  ],
+  "flow": [
+    [
+      "[[Fury of the King]] (14 ex Ashbark Talisman)",
+      "<b>503–713 flat Fire</b>, Bear <b>80% Phys→Fire</b>, Exposure, 2–5 Glory/2s!"
+    ],
+    [
+      "[[Furious Wellspring]] + [[Maul]] / [[Meginord's Girdle]] (1 ex)",
+      "Overcap Rage to build [[Walking Calamity]] Glory constantly"
+    ],
+    [
+      "[[Walking Calamity]] (meteor rain while in Bear form)",
+      "Extra Fire Dmg + Rage regen; <code>1.0.0</code> fixed Glory-gen modifiers!"
+    ],
+    [
+      "[[Fury of the Mountain]] + [[The Greatwolf's Rune of Claws]] (18 ex)",
+      "Bonded Gloves: <b>Fissure Skills +2 Limit</b> + [[Kaom's Madness]] carpet!"
+    ]
+  ],
+  "mechanics": [
+    "Complete Bear package missed by the snapshot (<code>0/62 Druid sc_trade</code>): [[Fury of the King]] (14 ex) packs huge flat Fire (<code>503–713</code>), converts <b>80% of Bear Physical to Fire</b>, puts Exposure on your Presence, and passively feeds <b>2–5 Glory every 2s</b>.",
+    "<code>1.0.0</code> gave [[Fury of the Mountain]] the <b>Fire tag</b> and <code>-25% Mana cost</code>, buffed [[Rampage]] (4 Rage/s, +6% dmg), and fixed Glory generation modifiers on [[Walking Calamity]]. Unlock [[The Greatwolf's Rune of Claws]] (18 ex) Bonded Glove mod with [[Wisdom of the Maji]] for <b>+2 Fissure Limit</b> (stacks with [[Kaom's Madness]]!).",
+    "Defences rely on [[Reactive Growth]] + [[Avatar of Evolution]] + [[Bear's Roar]] (<code>d=13</code>, +40% Stun buildup) + optional [[Helbrym's Hide]] (no price feed — Shapeshift Guard). [[Meginord's Girdle]] (1 ex) adds 10 Glory/s during Life Flasks."
+  ],
+  "caveats": [
+    "<b>Form lock trap:</b> [[Walking Calamity]] is <b>suppressed immediately</b> if you leave Bear form — do not weave non-Bear skills while it runs!",
+    "<code>1.0.0</code> changed [[Fury of the King]]'s [[Molten Crash]] to <b>0.65s Added Attack Time</b> (was 0.55s Total) and cut [[Ferocious Roar]]'s Armour Break by ~30%.",
+    "Fire-heavy hit build needs Fire Penetration / Exposure + capped Chaos Res / Bleed-Poison defence on melee gear."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "druid-discovery-2026-12-28",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-28",
+    "updatedBy": "druid-discovery-agent",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
