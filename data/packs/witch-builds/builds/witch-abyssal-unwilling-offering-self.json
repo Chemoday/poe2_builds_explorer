@@ -9,7 +9,7 @@
     "Witch"
   ],
   "ascendancies": [
-    "Lich"
+    "Abyssal Lich"
   ],
   "category": "tech",
   "secondaryCategories": [],
@@ -32,7 +32,6 @@
   "keyUniques": [],
   "entities": [
     "Witch",
-    "Lich",
     "Unwilling Offering",
     "Pain Offering",
     "Bone Offering",

@@ -9,7 +9,7 @@
     "Witch"
   ],
   "ascendancies": [
-    "Lich"
+    "Abyssal Lich"
   ],
   "category": "trap",
   "secondaryCategories": [],
@@ -30,7 +30,6 @@
   "keyUniques": [],
   "entities": [
     "Witch",
-    "Lich",
     "Umbral Well",
     "The Dark Defiler",
     "Bonemeld",
