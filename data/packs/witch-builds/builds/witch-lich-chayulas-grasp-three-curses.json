@@ -74,7 +74,8 @@
   "caveats": [
     "The gloves grant the skill at level 13. Without + levels the base damage stays low, so [[Chaos Mastery]] and + Chaos Spell levels are important.",
     "Hands deal 80% less damage if something other than you destroys them within 0.5 seconds.",
-    "[[Whispers of Doom]] doubles Curse activation delay."
+    "[[Whispers of Doom]] doubles Curse activation delay.",
+    "[[Dreamer's Benediction]] has <b>100% increased Attribute Requirements</b>. Check that you can wear it before you plan the rest."
   ],
   "profile": {
     "dmg": 4,
@@ -82,7 +83,7 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "class-fill-2026-12-29",

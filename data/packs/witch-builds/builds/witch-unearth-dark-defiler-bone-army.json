@@ -74,7 +74,8 @@
   "caveats": [
     "No corpses means no Constructs. On a lone boss, dead Reviving Minions give only one Construct each, so keep a few cheap skeletons around.",
     "[[Bonemeld]] makes Minions revive 30-50% slower, which works against that boss plan.",
-    "The bonus drops as Constructs die or time out. Expect an average well below the 100% cap."
+    "The bonus drops as Constructs die or time out. Expect an average well below the 100% cap.",
+    "[[The Dark Defiler]] takes the weapon slot, so you give up a rare weapon with + Spell levels."
   ],
   "profile": {
     "dmg": 4,

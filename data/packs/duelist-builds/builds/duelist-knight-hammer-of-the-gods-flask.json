@@ -70,14 +70,14 @@
     "[[Crusade of Justice]] adds 15% more damage against a single Rare or Unique, which is exactly when you drop hammers. Supports checked: [[Fist of War II]], [[Aftershock II]], [[Heft]], [[Magnified Area II]]."
   ],
   "caveats": [
-    "Flask charges are the limit: the belt also uses 50% more of them, and on a boss without adds you may run dry. Count uptime first.",
-    "The hammer lands after 2.5 seconds in a 2.4 m area. Moving targets get missed unless they are stunned.",
+    "Flask charges are the limit: the belt also has 50% increased Flask Charges used, and on a boss without adds you may run dry. Count uptime first.",
+    "The hammer lands after 2.5 seconds in a 2.4 m area, and no duration modifier shortens that delay. Moving targets get missed unless they are stunned.",
     "It is a mace skill, so you give up sword skills on that weapon set."
   ],
   "profile": {
     "dmg": 4,
     "surv": 3,
-    "clear": 3,
+    "clear": 2,
     "boss": 4,
     "budget": 4,
     "novelty": 4
