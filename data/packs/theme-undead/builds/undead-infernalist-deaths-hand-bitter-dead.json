@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "undead-infernalist-deaths-hand-bitter-dead",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Death's Hand + Bitter Dead Revive-Unholy Might Infernalist",
+  "short": "2 Infernalist refs (L97 13.3k EHP, L92 10.9k EHP, 334–380 Spirit): Death's Hand (1 ex) turns Minion Revives into 10s Unholy Might + Freeze!",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "chaos",
+    "staff"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=28 Witch sc_trade, 2026-12-27): 2 non-chase Infernalists run Bitter Dead (奔波霸的霸 L97 13.3k EHP / 334 Sp; 期待专业剧情 L92 10.9k EHP / 380 Sp). Cached: Death's Hand 1 ex, Keelhaul 1 ex (poe2scout 2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "Undead",
+    "Cold",
+    "Unholy Might"
+  ],
+  "referenceLinks": [
+    {
+      "label": "奔波霸的霸 (Infernalist L97, 13.3k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/13272019960-7531/%E5%A5%94%E6%B3%A2%E9%9C%B8%E7%9A%84%E9%9C%B8",
+      "kind": "ninja"
+    },
+    {
+      "label": "期待专业剧情 (Infernalist L92, 10.9k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%E6%88%91%E6%98%AF%E8%8B%8F%E7%A6%BE-3743/%E6%9C%9F%E5%BE%85%E4%B8%93%E4%B8%9A%E5%89%A7%E6%83%85",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Death's Hand",
+    "Bitter Dead",
+    "Keelhaul",
+    "Sacrifice"
+  ],
+  "keyUniques": [
+    "Death's Hand",
+    "Keelhaul"
+  ],
+  "entities": [
+    "Death's Hand",
+    "Bitter Dead",
+    "Keelhaul",
+    "Sacrifice",
+    "Witch",
+    "Infernalist",
+    "Uhtred's Chalice"
+  ],
+  "flow": [
+    [
+      "[[Sacrifice]] + [[Death's Hand]] (1 ex)",
+      "30–50% inc Spirit + Undead corpses trigger Revives -> 10s Unholy Might"
+    ],
+    [
+      "[[Bitter Dead]] (Spell/Hit/Area/Totemable)",
+      "Spends Runic Ward -> Corpses become chilling seeking cores + Cold DoT runes"
+    ],
+    [
+      "[[Keelhaul]] (1 ex)",
+      "Triggers freezing Geyser on Flask use (+1–2 flask charges/s)"
+    ]
+  ],
+  "mechanics": [
+    "[[Death's Hand]] (~1 ex) packs <code>30–50% increased Spirit</code>, <code>15–25% faster Minion Revive</code>, <code>All Damage dealt by Minions Contributes to Freeze Buildup</code>, and grants <b>Unholy Might for 10s to BOTH you and Minions</b> whenever a Minion revives.",
+    "PoB2 <code>Data/Skills/other.lua</code> confirms [[Bitter Dead]] carries <code>Spell, Hit, Area, Totemable</code> flags — converting corpses (or [[Sacrifice]] minions) into seeking Cold cores."
+  ],
+  "caveats": [
+    "<b>Low EHP on refs:</b> 10.9k–13.3k EHP (<code>surv: 2</code>) with no ES cushion — check Chaos Res (2× vs ES), Phys max hit, and <code>Runic Ward</code> generation before endgame.",
+    "<code>Uhtred's Chalice</code> (~83 ex cached) is an optional upgrade, NOT core starter gear (kept out of <code>keyUniques</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-undead-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

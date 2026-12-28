@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "undead-bind-spectre-spirit-efficiency",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bind Spectre (1.0.0 -35% Spirit) + Bones of Ullr + Kurgal's Leash",
+  "short": "1.0.0 cut Spectre Spirit cost up to 35%! Pair Bones of Ullr + Enfolding Dawn + Necromantle + Kurgal's Leash across Witch/Sorc/Druid.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Disciple of Varashta",
+    "Shaman"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "chaos",
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/137 combined Witch/Sorc/Druid sc_trade, 2026-12-27–29). Cached: Bones of Ullr 1 ex, Enfolding Dawn 1 ex, Necromantle 1 ex, Kurgal's Leash 9.3 ex (2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Buff",
+    "Off-Meta",
+    "Spectre",
+    "Undead",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Bind Spectre",
+    "Bones of Ullr",
+    "Necromantle",
+    "Kurgal's Leash"
+  ],
+  "keyUniques": [
+    "Bones of Ullr",
+    "Enfolding Dawn",
+    "Necromantle",
+    "Kurgal's Leash"
+  ],
+  "entities": [
+    "Witch",
+    "Sorceress",
+    "Druid",
+    "Lich",
+    "Disciple of Varashta",
+    "Shaman",
+    "Bind Spectre",
+    "Bones of Ullr",
+    "Enfolding Dawn",
+    "Necromantle",
+    "Kurgal's Leash"
+  ],
+  "flow": [
+    [
+      "[[Bind Spectre]] (1.0.0 -35% Spirit)",
+      "Lower-HP monster spectres fit far more comfortably"
+    ],
+    [
+      "[[Bones of Ullr]] (1 ex) + [[Enfolding Dawn]] (1 ex)",
+      "20–30% Undead Res Eff. + +100 flat Spirit"
+    ],
+    [
+      "[[Necromantle]] (1 ex) + [[Kurgal's Leash]] (9.3 ex)",
+      "50% faster revive + Chaos Res + Unholy Might on Command"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> cut [[Bind Spectre]] Spirit reservations by <b>up to 35%</b> for lower-life/damage monsters (unchanged for top-end beasts), reopening multi-spectre armies.",
+    "Cheap 1-ex Undead starter shell ([[Bones of Ullr]], [[Enfolding Dawn]], [[Necromantle]]) gives 50% faster revive, 20–30% Minion Life as Extra ES, and +17–23% Chaos Res; [[Kurgal's Leash]] (~9.3 ex) grants Unholy Might on Command."
+  ],
+  "caveats": [
+    "Verify whether your chosen Spectre carries the <code>Commandable</code> tag before linking [[Kurgal's Leash]] (supports Commandable Minions only).",
+    "<code>1.0.0</code> standardized minion damage math — older pre-1.0 Spectre DPS picks must be re-tested in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-undead-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

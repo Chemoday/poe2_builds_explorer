@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "undead-arsonist-explosive-demise-detonator",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Skeletal Arsonist (1.0.0 Detonator!) + Watcher in the Dark + Grim Feast",
+  "short": "1.0.0 made Arsonist Explosive Demise a Detonator! Chain Raging Spirits + 11% Life death blasts + fixed Grim Feast remnants!",
+  "classes": [
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Infernalist",
+    "Disciple of Varashta"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "elemental",
+    "trigger"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/75 combined Witch/Sorc sc_trade). Cached: The Watcher in the Dark 4 ex, Necromantle 1 ex (2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Buff",
+    "Off-Meta",
+    "Arsonist",
+    "Detonator",
+    "Fire"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Skeletal Arsonist",
+    "The Watcher in the Dark",
+    "Grim Feast",
+    "Raging Spirits"
+  ],
+  "keyUniques": [
+    "The Watcher in the Dark",
+    "Necromantle"
+  ],
+  "entities": [
+    "Witch",
+    "Sorceress",
+    "Infernalist",
+    "Disciple of Varashta",
+    "Skeletal Arsonist",
+    "Raging Spirits",
+    "The Watcher in the Dark",
+    "Grim Feast",
+    "Minion Instability",
+    "Necromantle"
+  ],
+  "flow": [
+    [
+      "[[Skeletal Arsonist]] + [[Raging Spirits]]",
+      "Fire spells summon skulls; Arsonists detonate Minions on Command"
+    ],
+    [
+      "[[The Watcher in the Dark]] (4 ex) + [[Minion Instability]]",
+      "+133 Spirit + 11% max Life Phys explosion on death"
+    ],
+    [
+      "[[Grim Feast]] (1.0.0 fix)",
+      "Remnant-effect modifiers properly scale collected Minion Life"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> changed [[Skeletal Arsonist]]'s <i>Explosive Demise</i> Command explosions to count as <b>Detonators</b> — unlocking detonatable mechanics alongside Fire AoE.",
+    "[[The Watcher in the Dark]] (~4 ex) stacks +133 Spirit, +1 Minion Levels, +112% Minion Damage, and <code>11% max Life Phys explosion on death</code>. [[Grim Feast]] (<code>act_int.lua</code>: Persistent Buff) had its Remnant-effect bug fixed in <code>1.0.0</code>."
+  ],
+  "caveats": [
+    "[[The Watcher in the Dark]] carries <code>18% reduced Cast Speed</code> and occupies a 2H weapon slot (skipping rare Sceptre + Focus +levels).",
+    "<code>Grim Feast</code> requires active remnant collection on bosses — check safety in Pinnacle arenas."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-undead-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

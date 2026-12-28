@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "undead-shaman-sacrifice-detonate-dead",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shaman Sacrifice + Detonate Dead (401 Spirit, Liminal Coil)",
+  "short": "Non-chase Druid proof (PooClaude L93, 19.5k EHP, 401 Spirit): Sacrifice feeds Reviving Undead into Detonate Dead + Liminal Coil!",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "chaos",
+    "trigger",
+    "staff"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=62 Druid sc_trade, 2026-12-28): n=1 Shaman Detonate Dead (PooClaude L93, 19.5k EHP, 401 Sp, non-chase). Cached: Liminal Coil 10 ex, Threaded Light 1 ex, Bijouborne 1 ex (2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Undead",
+    "Corpse",
+    "Shaman"
+  ],
+  "referenceLinks": [
+    {
+      "label": "PooClaude (Shaman L93, 19.5k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ZuzuW-4351/PooClaude",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Sacrifice",
+    "Detonate Dead",
+    "Liminal Coil",
+    "Threaded Light"
+  ],
+  "keyUniques": [
+    "Liminal Coil",
+    "Threaded Light",
+    "Bijouborne"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Sacrifice",
+    "Detonate Dead",
+    "Liminal Coil",
+    "Threaded Light",
+    "Bijouborne",
+    "Necromantle"
+  ],
+  "flow": [
+    [
+      "401 Spirit + [[Sacrifice]]",
+      "Undead Reviving Minions substitute for Corpses everywhere"
+    ],
+    [
+      "[[Detonate Dead]] + [[Liminal Coil]] (10 ex)",
+      "Curse-stacked Extra Chaos+Phys scales corpse blasts"
+    ],
+    [
+      "[[Threaded Light]] + [[Bijouborne]]",
+      "Cheap Spirit/Charm sustain (~1 ex each)"
+    ]
+  ],
+  "mechanics": [
+    "Cross-class Undead caster proof: [[Sacrifice]] (PoB2 <code>act_int.lua</code>: <code>OngoingSkill, HasReservation, Buff, Persistent</code>) removes the corpse-starvation wall on [[Detonate Dead]] against solo bosses.",
+    "Core uniques are remarkably cheap ([[Liminal Coil]] ~10 ex, [[Threaded Light]] ~1 ex, [[Bijouborne]] ~1 ex); [[Necromantle]] (~1 ex) can offset [[Sacrifice]]'s slower revive timer if needed."
+  ],
+  "caveats": [
+    "<code>n=1</code> sample without PoB2 DPS/<code>phys_max_hit</code> check; [[Sacrifice]] slows Minion revival, so bosses punish low Spirit/small minion counts.",
+    "Not verified on live <code>poe.ninja</code> ladder."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-undead-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

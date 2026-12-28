@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "undead-trap-umbilicus-kills-death-loops",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Umbilicus Immortalis Breaks Death/Revive Triggers",
+  "short": "'Undead Minions Cannot be Killed' disables Watcher in the Dark, Death's Hand, Grim Feast, Minion Instability, and Heartbound Loop!",
+  "classes": [
+    "Witch",
+    "Druid",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Infernalist",
+    "Shaman",
+    "Disciple of Varashta"
+  ],
+  "category": "trap",
+  "round": "TRAP",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified verbatim in poe2.sqlite (uniques: Umbilicus Immortalis, The Watcher in the Dark, Death's Hand, Heartbound Loop).",
+  "tags": [
+    "Trap",
+    "Undead",
+    "Minions"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Umbilicus Immortalis",
+    "The Watcher in the Dark",
+    "Death's Hand",
+    "Heartbound Loop"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Umbilicus Immortalis",
+    "The Watcher in the Dark",
+    "Death's Hand",
+    "Grim Feast",
+    "Minion Instability",
+    "Heartbound Loop",
+    "Sacrifice",
+    "Bonemeld"
+  ],
+  "flow": [
+    [
+      "Equip [[Umbilicus Immortalis]] (1 ex)",
+      "Undead Minions Cannot be Killed"
+    ],
+    [
+      "Pair with on-death / on-revive items",
+      "Zero deaths, zero revives -> dead Unholy Might / explosions / remnants"
+    ]
+  ],
+  "mechanics": [
+    "[[Umbilicus Immortalis]] reads <code>Undead Minions Cannot be Killed</code> — great for immortal Zombies, but it completely shuts down [[The Watcher in the Dark]] (<code>explode on death</code>), [[Death's Hand]] (<code>when your Minions Revive</code>), [[Grim Feast]] (<code>on death</code>), [[Minion Instability]], and [[Heartbound Loop]] (<code>300 Phys on Minion Death</code>).",
+    "Also watch out for stacking [[Sacrifice]] + [[Bonemeld]]: both apply <b>slower Minion Revival</b>, starving revive-based loops."
+  ],
+  "caveats": [
+    "Only pair [[Umbilicus Immortalis]] with pure persistent buffs/passives (e.g., [[The Dark Defiler]] or [[Bonemeld]])."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-undead-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

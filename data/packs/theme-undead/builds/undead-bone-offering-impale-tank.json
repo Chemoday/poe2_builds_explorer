@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "undead-bone-offering-impale-tank",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bone Offering (1.0.0: 3 Impales + 5% Threshold!) + Unwilling Offering",
+  "short": "1.0.0 rework made Bone Offering explode on any >5% Life hit (was 25%) and inflict 3 Impales! Pair Excision for extraction.",
+  "classes": [
+    "Witch",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Abyssal Lich",
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "staff",
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/29 combined Witch/Duelist sc_trade). Cached: Kulemak's Dominion 1 ex, Guatelitzi's Ablation 4.4 ex (2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Buff",
+    "Off-Meta",
+    "Offering",
+    "Impale",
+    "Defense"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Bone Offering",
+    "Unwilling Offering",
+    "Kulemak's Dominion",
+    "Guatelitzi's Ablation"
+  ],
+  "keyUniques": [
+    "Kulemak's Dominion",
+    "Guatelitzi's Ablation"
+  ],
+  "entities": [
+    "Witch",
+    "Duelist",
+    "Abyssal Lich",
+    "Knight",
+    "Bone Offering",
+    "Unwilling Offering",
+    "Kulemak's Dominion",
+    "Guatelitzi's Ablation",
+    "Excision"
+  ],
+  "flow": [
+    [
+      "[[Bone Offering]] (1.0.0 rework)",
+      "Shield absorbs first >5% Life hit -> explodes for 3 Impales (AoE scaled!)"
+    ],
+    [
+      "[[Unwilling Offering]] / [[Kulemak's Dominion]]",
+      "Self-buff Offering or Offering cascade overlap"
+    ],
+    [
+      "Separate Extractor Hit + [[Excision]] (T3)",
+      "Never extract with the Impale-inflicting explosion itself"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> buffed [[Bone Offering]] massively: shielded targets now absorb the first Hit exceeding <b>5% max Life</b> (previously 25%), and the resulting explosion <b>inflicts 3 Impales</b> and scales properly with Area modifiers.",
+    "Abyssal Lich's [[Unwilling Offering]] applies Offerings to YOU (from enemies in Culling range); [[Kulemak's Dominion]] (~1 ex) + [[Guatelitzi's Ablation]] (~4.4 ex) support Offering overlap."
+  ],
+  "caveats": [
+    "<b>Impale rule:</b> Hits that inflict Impale cannot extract Impale — pair [[Bone Offering]]'s 3-Impale pop with a separate hit (optionally [[Excision]] T3) to cash them out.",
+    "If the bone spike minion dies, shields across all other Minions vanish instantly."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-undead-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
