@@ -351,21 +351,26 @@ def resolve_entity_from_db(conn: sqlite3.Connection, name: str) -> dict | None:
 
 
 def load_prices(wanted_names: set[str], cache_dir: Path, book_path: Path) -> dict:
-    ex_per_div = 357.2
-    snapshot_date = "unknown"
+    book_ex_per_div = 357.2
+    book_date = "unknown"
     book_entries: dict[str, float] = {}
     if book_path.is_file():
         book = json.loads(book_path.read_text(encoding="utf-8"))
         rate = book.get("rate") or {}
         if isinstance(rate.get("div"), (int, float)) and rate["div"] > 0:
-            ex_per_div = float(rate["div"])
+            book_ex_per_div = float(rate["div"])
         if rate.get("when"):
-            snapshot_date = str(rate["when"])[:10]
+            book_date = str(rate["when"])[:10]
         for k, v in (book.get("entries") or {}).items():
             if k.startswith("E|") and isinstance(v, (int, float)):
                 book_entries[k[2:].lower()] = float(v)
 
-    # Read local poe2scout http cache sorted newest first
+    ex_per_div = book_ex_per_div
+    snapshot_date = book_date
+    found_scout_rate = False
+    found_scout_date = False
+
+    # Read local poe2scout http cache sorted newest first (Conquerors league only)
     scout_prices: dict[str, tuple[float, str]] = {}
     http_dir = cache_dir / "http"
     if http_dir.is_dir():
@@ -385,18 +390,30 @@ def load_prices(wanted_names: set[str], cache_dir: Path, book_path: Path) -> dic
             items = data if isinstance(data, list) else (data.get("Items") if isinstance(data, dict) else [])
             if not isinstance(items, list):
                 continue
-            dt = datetime.fromtimestamp(ts).strftime("%Y-%m-%d") if ts else snapshot_date
+            dt = datetime.fromtimestamp(ts).strftime("%Y-%m-%d") if ts else book_date
+            if not found_scout_date and ts:
+                snapshot_date = dt
+                found_scout_date = True
             for it in items:
                 if not isinstance(it, dict):
                     continue
+                if (
+                    not found_scout_rate
+                    and it.get("CategoryApiId") == "currency"
+                    and str(it.get("Text") or "").strip().lower() == "divine orb"
+                ):
+                    div_pr = it.get("CurrentPrice")
+                    if isinstance(div_pr, (int, float)) and div_pr > 0:
+                        ex_per_div = float(div_pr)
+                        snapshot_date = dt
+                        found_scout_rate = True
+                        found_scout_date = True
                 nm = (it.get("Name") or it.get("Text") or "").strip().lower()
                 if not nm or nm in scout_prices:
                     continue
                 pr = it.get("CurrentPrice")
                 if isinstance(pr, (int, float)):
                     scout_prices[nm] = (float(pr), dt)
-                    if snapshot_date == "unknown":
-                        snapshot_date = dt
 
     # Also alias unaccented Morrigan's Insight -> Mórrigan's Insight
     items_out: dict[str, dict] = {}
@@ -407,15 +424,25 @@ def load_prices(wanted_names: set[str], cache_dir: Path, book_path: Path) -> dic
             lookup_keys.append("mórrigan's insight")
         pr_ex: float | None = None
         dt = snapshot_date
+        price_source = "missing"
         for lk in lookup_keys:
             if lk in scout_prices:
                 pr_ex, dt = scout_prices[lk]
+                price_source = "poe2scout"
                 break
             if lk in book_entries:
                 pr_ex = book_entries[lk]
+                dt = book_date
+                price_source = "price_book"
                 break
         if pr_ex is None or pr_ex <= 0:
-            items_out[nm] = {"ex": None, "div": None, "priceKind": "missing", "date": dt}
+            items_out[nm] = {
+                "ex": None,
+                "div": None,
+                "priceKind": "missing",
+                "date": dt,
+                "priceSource": "missing",
+            }
         else:
             pk = "floor_random" if nm in FLOOR_RANDOM_PRICE_ITEMS else "exact"
             items_out[nm] = {
@@ -423,12 +450,14 @@ def load_prices(wanted_names: set[str], cache_dir: Path, book_path: Path) -> dic
                 "div": round(pr_ex / ex_per_div, 2),
                 "priceKind": pk,
                 "date": dt,
+                "priceSource": price_source,
             }
 
     return {
         "league": "Conquerors of Wraeclast",
         "exPerDiv": round(ex_per_div, 2),
         "snapshotDate": snapshot_date,
+        "bookDate": book_date,
         "source": "poe2scout cache + price_book",
         "items": items_out,
     }

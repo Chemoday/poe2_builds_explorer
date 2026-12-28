@@ -11,6 +11,8 @@
     "build:ci": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "serve": "python3 scripts/serve.py",
+    "prices:refresh": "../../poe2brain/.venv/bin/python scripts/refresh_prices.py",
+    "prices:report": "python3 scripts/price_report.py",
     "test": "vitest run",
     "verify": "npm run sync && npm run test && npm run build"
   },

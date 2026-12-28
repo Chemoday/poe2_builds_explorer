@@ -163,12 +163,14 @@ export interface PriceItem {
   div: number | null
   priceKind: 'exact' | 'floor_random' | 'missing'
   date: string
+  priceSource?: 'poe2scout' | 'price_book' | 'missing'
 }
 
 export interface PricesData {
   league: string
   exPerDiv: number
   snapshotDate: string
+  bookDate?: string
   source: string
   items: Record<string, PriceItem>
 }
