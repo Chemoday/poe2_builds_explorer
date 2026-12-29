@@ -18,7 +18,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "True Sleeper: 0 of 1,256 Amazons use Hollow Palm Technique. In the whole league 160 characters do, 95 of them Martial Artists (poe.ninja, 2026-12-29). Not tested in game or in PoB2. PoB Skeleton v2 check (no gear DPS/EHP): unarmed Ice Strike + 5 compatible live supports (Rapid Attacks II, Close Combat II, Elemental Armament II, Freeze, Supercritical; distinct gem families). Empty-slot goal: high Item Evasion on Helmet/Gloves/Boots (doubled by Stalking Panther), high Evasion/ES Body Armour, Life, 75%+ Ele Res, Chaos Res, Spirit. PoB2 attribute/Spirit check (before travel/gear): STR 7/5 (ok), DEX 15/86 (-71), INT 7/86 (-79), Spirit 100/100 free.",
+  "statusNote": "True Sleeper: 0 of 1,256 Amazons use Hollow Palm Technique. In the whole league 160 characters do, 95 of them Martial Artists (poe.ninja, 2026-12-29). Not tested in game or in PoB2. Open slots: look for high Item Evasion on helmet, gloves and boots (doubled by Stalking Panther), Evasion/ES on body armour, Life, resists and Spirit. Needs about 86 DEX and 86 INT from the tree and gear (100 base Spirit free).",
   "tags": [
     "True Sleeper",
     "Huntress",
