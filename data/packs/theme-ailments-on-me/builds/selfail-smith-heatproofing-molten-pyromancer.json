@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Heatproofing + Molten Carapace Self-Ignite Shell",
-  "short": "Smith of Kitava's Heatproofing makes you Unaffected by Damaging Ailments — letting Ignite stay active to unlock Molten Carapace (+2% Max Fire Res, 50% Fire Dmg, 50% Armour), Pyromancer, and Berek's Pass.",
+  "short": "Smith of Kitava's Heatproofing makes you Unaffected by Damaging Ailments while Self Immolation (anoint Suffering + Despair + Fear) reflects your own Ignites back to power Molten Carapace, Pyromancer, and Berek's Pass.",
   "classes": [
     "Warrior",
     "Druid",
@@ -22,7 +22,7 @@
   "round": "TH37",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Berek's Pass 245/248,328 (0.10%). Heatproofing (Smith of Kitava ascendancy), Molten Carapace (d=19 Druid/Warrior), Pyromancer (d=19 Druid/Witch), Flesh Withstands (d=20 Druid/Witch): passive/ascendancy nodes, not checked. Cached price: Berek's Pass 15.4 ex.",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Berek's Pass 245/248,328 (0.10%). Heatproofing (Smith of Kitava ascendancy), Self Immolation (d=21 Warrior/Druid, d=27 Witch; anoint Suffering + Despair + Fear), Molten Carapace (d=19 Druid/Warrior), Pyromancer (d=19 Druid/Witch), Flesh Withstands (d=20 Druid/Witch): passive/ascendancy nodes, not checked. Cached price: Berek's Pass 15.4 ex.",
   "tags": [
     "Off-Meta",
     "Self-Ailment",
@@ -32,6 +32,7 @@
   "referenceLinks": [],
   "primaryIcons": [
     "Heatproofing",
+    "Self Immolation",
     "Molten Carapace",
     "Pyromancer",
     "Berek's Pass"
@@ -47,6 +48,7 @@
     "Witch",
     "Infernalist",
     "Heatproofing",
+    "Self Immolation",
     "Molten Carapace",
     "Pyromancer",
     "Flesh Withstands",
@@ -54,8 +56,8 @@
   ],
   "flow": [
     [
-      "Ignore Ignite damage via [[Heatproofing]]",
-      "[[Smith of Kitava]] ascendancy node: <code>Body Armour grants Unaffected by Damaging Ailments</code> (Ignite still counts as active on you!)"
+      "Self-Ignite via [[Self Immolation]] + [[Heatproofing]]",
+      "[[Self Immolation]] (<code>d=21</code> [[Warrior]]/[[Druid]], anoint <code>Suffering + Despair + Fear</code>) reflects your own Ignites back to you; [[Heatproofing]] makes Body Armour grant <code>Unaffected by Damaging Ailments</code>"
     ],
     [
       "Harvest defensive & Fire payoffs",
@@ -68,10 +70,11 @@
   ],
   "mechanics": [
     "<b>Unaffected ≠ Immune:</b> unlike immunity (which prevents Ignite and shuts off every bonus), [[Heatproofing]] lets the Ignite debuff sit on you harmlessly so [[Molten Carapace]], [[Pyromancer]], [[Flesh Withstands]], and [[Berek's Pass]] stay lit.",
-    "For [[Witch]] / [[Infernalist]] or [[Druid]] / [[Shaman]] casters wanting the same cluster ([[Pyromancer]] + [[Molten Carapace]] + [[Flesh Withstands]] sit right along the upper-left [[Druid]]/[[Witch]] region, <code>d=19–20</code>), you must mitigate Ignite via high Fire Res + [[Berek's Pass]] regen instead of [[Heatproofing]]."
+    "<b>Self-sufficient uptime:</b> [[Self Immolation]] (<code>\"Ignites you cause are reflected back to you\"</code>, <code>\"40% reduced Magnitude of Ignite on you\"</code>) lets you keep the buffs active even against Cold, Lightning, or Physical bosses.",
+    "For [[Witch]] / [[Infernalist]] or [[Druid]] / [[Shaman]] casters wanting the same cluster ([[Pyromancer]] + [[Molten Carapace]] + [[Flesh Withstands]] sit right along the upper-left [[Druid]]/[[Witch]] region, <code>d=19–20</code>), [[Self Immolation]]'s <code>40% reduced Magnitude</code> still helps, though you must mitigate Ignite via high Fire Res + [[Berek's Pass]] regen instead of [[Heatproofing]]."
   ],
   "caveats": [
-    "Passive package only turns on <i>while Ignited</i> — against non-Fire packs and Cold/Lightning bosses it stays dark unless you run a self-Ignite source (verify current self-Ignite uniques in-game).",
+    "Requires reliably inflicting Ignite yourself (otherwise [[Self Immolation]] stays idle against non-Fire enemies) — and never add Ignite immunity such as Shackles of the Wretched or Ashrend, which shuts the buffs off.",
     "Single-item ladder sample only ([[Berek's Pass]] <code>245/248,328</code>); ascendancy and passive nodes were not checkable on poe.ninja."
   ],
   "profile": {
