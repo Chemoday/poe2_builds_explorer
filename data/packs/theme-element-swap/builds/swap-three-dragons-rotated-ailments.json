@@ -24,7 +24,7 @@
   "round": "TH8",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite exact unique text (The Three Dragons + Blessed Bonds). Cached 2026-12-29: The Three Dragons 1.0 ex, Blessed Bonds unpriced/0 ex in cache. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29): 0 Invoker with The Three Dragons, single-item control not done (NOT marked True Sleeper). Cached: The Three Dragons 1.0 ex.",
   "tags": [
     "Off-Meta",
     "Ailment Swap",

@@ -25,7 +25,7 @@
   "round": "TH10",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite exact keyword (Agility grants the benefits of Sprinting until you move 6m!). Archetype ref: Grimdawnbetter (Monk/Invoker L97, 21.9k EHP, uses Surefooted Sigil + Leap Slam; carries non-starter Pale Sovereign's Demand ~4,560 ex, so not budget Pro Proof). Cached 2026-12-29: Surefooted Sigil 1.0 ex, Legionstride 1.0 ex, Gloomform 1.0 ex, Edyrn's Tusks 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29): 0 Invoker with the combo, single-item control not done (NOT marked True Sleeper). Archetype ref in builds.sqlite: Grimdawnbetter (Invoker L97, 21.9k EHP, uses Surefooted Sigil + Leap Slam; carries non-starter Pale Sovereign's Demand ~4,560 ex). Cached: Surefooted Sigil 1.0 ex, Legionstride 1.0 ex, Gloomform 1.0 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 Rework",

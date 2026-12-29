@@ -22,13 +22,14 @@
   "round": "TH6",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (builds.sqlite): wnkjds (Monk/Acolyte of Chayula L96, Spark, 34.1k EHP, 0 T0 chase uniques; carries non-starter Heroic Tragedy/Heart of the Well/Meginord's/Decree of Flight). Cached 2026-12-29: Eyes of the Runefather 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Eyes of the Runefather on Acolyte of Chayula is 2/27,018 (0.007%). Local ref: wnkjds (Acolyte L96, Spark, 34.1k EHP, 0 T0 chase; carries non-starter Heroic Tragedy/Heart of the Well/Meginord's/Decree of Flight). Cached: Eyes of the Runefather 1.0 ex.",
   "tags": [
     "Pro Proof",
     "sc_trade",
     "n=1",
     "Shield",
-    "Scaling"
+    "Scaling",
+    "Rare on ladder"
   ],
   "referenceLinks": [
     {

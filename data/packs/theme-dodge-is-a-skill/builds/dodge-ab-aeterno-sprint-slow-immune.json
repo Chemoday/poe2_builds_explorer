@@ -23,7 +23,7 @@
   "round": "TH10",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Ab Aeterno buffed to 30% ms). Cached 2026-12-29: Ab Aeterno 12.0 ex, Edyrn's Tusks 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29): 0 Pathfinder with the combo, single-item control not done (NOT marked True Sleeper). Cached: Ab Aeterno 12.0 ex, Edyrn's Tusks 1.0 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 Buff",

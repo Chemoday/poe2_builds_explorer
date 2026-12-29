@@ -22,12 +22,13 @@
   "round": "TH7",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (both uniques new in 1.0.0). Cached 2026-12-29: The Honoured Dead 4.0 ex, Oro's Sacrifice 10.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): The Honoured Dead + Oro's Sacrifice on Titan is 1/10,018 (0.01%; note the helm alone is 811/10,018 = 8.1%!). Cached: The Honoured Dead 4.0 ex, Oro's Sacrifice 10.0 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 New",
     "Full Life",
-    "Ignite"
+    "Ignite",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [

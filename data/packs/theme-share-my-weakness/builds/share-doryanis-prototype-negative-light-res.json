@@ -23,12 +23,13 @@
   "round": "TH6",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Doryani's Prototype gained -20 to -40% Lightning Res and lost cultivated Lightning Res mod). Cached 2026-12-29: Doryani's Prototype 1.0 ex, The Black Cat 3.0 ex, Lightning Coil 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Doryani's Prototype is 6/10,018 on Titan (0.06%) and 0 on Smith of Kitava. Grounded in poe2.sqlite + patch_feed 1.0.0 (-20 to -40% Light Res). Cached: Doryani's Prototype 1.0 ex, The Black Cat 3.0 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 Buff",
     "Presence",
-    "Lightning"
+    "Lightning",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [

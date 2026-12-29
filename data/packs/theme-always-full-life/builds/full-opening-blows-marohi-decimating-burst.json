@@ -22,12 +22,13 @@
   "round": "TH7",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in patch_feed 1.0.0 (Opening Blows mechanic: Normal >=65%, Magic >=80%, Rare >=90%; Decimating Strike 5–30% Life cut before hit; Marohi Erqi Heavy Stuns on Opening Blow). Distinct from warb-tidebreaker-marohi. Cached 2026-12-29: Marohi Erqi 18.8 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Marohi Erqi on Titan is 24/10,018 (0.24%). Grounded in patch_feed 1.0.0 Opening Blows. Cached: Marohi Erqi 18.8 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 New",
     "Opening Blows",
-    "One-Shot"
+    "One-Shot",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [
@@ -81,7 +82,7 @@
     "clear": 3,
     "boss": 2,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-always-full-life-2026-12-29",

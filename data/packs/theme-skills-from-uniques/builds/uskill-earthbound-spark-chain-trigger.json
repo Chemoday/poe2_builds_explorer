@@ -23,12 +23,13 @@
   "round": "TH9",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite (Earthbound exact text). Cached 2026-12-29: Earthbound 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Earthbound on Stormweaver is 2/5,517 (0.04%). Grounded in poe2.sqlite. Cached: Earthbound 1.0 ex.",
   "tags": [
     "Off-Meta",
     "Budget",
     "Trigger",
-    "Spark"
+    "Spark",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [

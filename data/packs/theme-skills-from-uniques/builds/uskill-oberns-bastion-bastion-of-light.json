@@ -23,12 +23,13 @@
   "round": "TH9",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 + PoB2 Data/Skills/other.lua (Bastion of Light: OngoingSkill, HasReservation, Buff, Persistent, Area, Duration). Cached 2026-12-29: Obern's Bastion 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Obern's Bastion on Knight is 18/20,486 (0.09%). Grounded in poe2.sqlite + patch_feed 1.0.0 + other.lua. Cached: Obern's Bastion 1.0 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 Rework",
     "Granted Skill",
-    "Defense"
+    "Defense",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [
@@ -75,7 +76,7 @@
     "clear": 2,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-skills-from-uniques-2026-12-29",

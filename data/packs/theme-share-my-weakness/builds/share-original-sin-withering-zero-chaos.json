@@ -25,12 +25,13 @@
   "round": "TH6",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Original Sin now sets Chaos Res of Enemies in Presence to 0). Distinct from sorc-3/sorc-34/ranger-19 as a cross-class Presence shell. Cached 2026-12-29: Original Sin 131.9 ex (~0.34 div). Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Original Sin on Lich is 24/4,756 (0.50%). Grounded in poe2.sqlite + patch_feed 1.0.0. Distinct from sorc-3/sorc-34/ranger-19. Cached: Original Sin 131.9 ex (~0.34 div).",
   "tags": [
     "Off-Meta",
     "1.0.0 Rework",
     "Presence",
-    "Chaos"
+    "Chaos",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [
@@ -83,7 +84,7 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-share-my-weakness-2026-12-29",

@@ -22,12 +22,13 @@
   "round": "TH9",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 + PoB2 Data/Skills/act_dex.lua (Bonespear Field: Attack, Hit, Area, Melee, Sustained, Hazard, Duration, Physical). Cached 2026-12-29: The Infinite Pursuit 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): The Infinite Pursuit on Infiltrator is 25/16,906 (0.15%). Grounded in poe2.sqlite + patch_feed 1.0.0 + act_dex.lua. Cached: The Infinite Pursuit 1.0 ex.",
   "tags": [
     "Off-Meta",
     "1.0.0 Rework",
     "Hazard",
-    "Impale"
+    "Impale",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [
@@ -77,7 +78,7 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-skills-from-uniques-2026-12-29",

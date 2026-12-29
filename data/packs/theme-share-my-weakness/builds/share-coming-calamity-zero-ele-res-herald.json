@@ -24,12 +24,13 @@
   "round": "TH6",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Herald of Ash buffed). Cached 2026-12-29: The Coming Calamity 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): The Coming Calamity on Ritualist is 15/14,486 (0.10%). Grounded in poe2.sqlite + patch_feed 1.0.0. Cached: The Coming Calamity 1.0 ex.",
   "tags": [
     "Off-Meta",
     "Budget",
     "Presence",
-    "Herald"
+    "Herald",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [
@@ -85,7 +86,7 @@
     "clear": 4,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-share-my-weakness-2026-12-29",

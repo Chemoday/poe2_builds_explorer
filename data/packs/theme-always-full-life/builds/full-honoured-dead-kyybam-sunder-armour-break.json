@@ -18,13 +18,14 @@
   "round": "TH7",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (builds.sqlite): Kyybam (Warrior/Titan L93, Sunder, 34.9k EHP, 0 T0 chase uniques; uses The Honoured Dead + Chernobog's Pillar + Sadist's Mercy + Breath of the Mountains + Pillar of the Caged God). Cached 2026-12-29: The Honoured Dead 4.0 ex, Chernobog's Pillar 19.0 ex, Sadist's Mercy 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): The Honoured Dead on Titan is 811/10,018 (8.1% — League Meta, NOT rare!). Local ref: Kyybam (Titan L93, Sunder, 34.9k EHP, 0 T0 chase). Cached: The Honoured Dead 4.0 ex, Chernobog's Pillar 19.0 ex, Sadist's Mercy 1.0 ex.",
   "tags": [
     "Pro Proof",
     "sc_trade",
     "n=1",
     "Full Life",
-    "Armour Break"
+    "Armour Break",
+    "League Meta"
   ],
   "referenceLinks": [
     {
@@ -84,7 +85,7 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 1
   },
   "provenance": {
     "source": "theme-always-full-life-2026-12-29",

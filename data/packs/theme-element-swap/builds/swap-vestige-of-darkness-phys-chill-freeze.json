@@ -22,13 +22,14 @@
   "round": "TH8",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (builds.sqlite): KubXS (Shadow/Infiltrator L91, Shrapnel Trap, 30.2k EHP, 0 T0 chase uniques; wears Vestige of Darkness). Cached 2026-12-29: Vestige of Darkness 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): Vestige of Darkness on Infiltrator is 603/16,906 (3.6% — popular off-top, NOT rare!). Local ref: KubXS (Infiltrator L91, Shrapnel Trap, 30.2k EHP, 0 T0 chase). Cached: Vestige of Darkness 1.0 ex.",
   "tags": [
     "Pro Proof",
     "sc_trade",
     "n=1",
     "Freeze",
-    "Physical"
+    "Physical",
+    "Popular off-top"
   ],
   "referenceLinks": [
     {
@@ -81,7 +82,7 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 2
   },
   "provenance": {
     "source": "theme-element-swap-2026-12-29",

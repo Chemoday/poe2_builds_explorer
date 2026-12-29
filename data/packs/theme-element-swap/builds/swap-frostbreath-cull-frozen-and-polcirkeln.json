@@ -22,7 +22,7 @@
   "round": "TH8",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite (Polcirkeln also appears on RealSoreThumbs L91 Titan in builds.sqlite, 19.5k EHP, 0 T0 chase uniques). Cached 2026-12-29: Frostbreath 1.0 ex, Polcirkeln 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29): 0 Invoker with the combo, single-item control not done (NOT marked True Sleeper). Polcirkeln also appears on RealSoreThumbs (Titan L91, 19.5k EHP) in builds.sqlite. Cached: Frostbreath 1.0 ex, Polcirkeln 1.0 ex.",
   "tags": [
     "Off-Meta",
     "Budget",
