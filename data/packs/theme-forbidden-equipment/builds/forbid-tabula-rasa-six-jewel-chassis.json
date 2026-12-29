@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "forbid-tabula-rasa-six-jewel-chassis",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tabula Rasa: Six Identical Rare Jewels in Your Chest",
+  "short": "Tabula Rasa (150 ex, 91/248,322 live) trades the entire Body Armour slot for 6 Jewel sockets. Opened Knight and CI Lich characters stack 6 identical rare Sapphires for Presence AoE or ES + Curse AoE.",
+  "classes": [
+    "Duelist",
+    "Witch",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Lich",
+    "Gemling Legionnaire"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "TH42",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Live poe.ninja (2026-12-29): Tabula Rasa 91/248,322 (0.037%; 10 also equip The Adorned on the passive tree). Opened 3 characters: Auxiliardoassistente (Knight L98, 27.3k EHP, no HH/MB) and CURSETHEMALLWW (Lich L99 CI, 24.4k EHP, 7,385 ES, no HH/MB) anchor ratings; borovpoe (Gemling L99, 4.0k EHP) noted as glass-cannon speed variant only. PoB2 reports 0 DPS for minion/Werewolf Pack carries.",
+  "tags": [
+    "Off-Meta",
+    "Rule Breaker",
+    "Jewel Stacking",
+    "Chassis"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Auxiliardoassistente (Knight L98, 6x Sapphire)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SavioVinicius-9667/Auxiliardoassistente",
+      "kind": "ninja"
+    },
+    {
+      "label": "CURSETHEMALLWW (Lich L99 CI, 6x Sapphire)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/rainerio90-8944/CURSETHEMALLWW",
+      "kind": "ninja"
+    },
+    {
+      "label": "borovpoe (Gemling L99, 4.0k EHP speed variant)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/993iq-5439/borovpoe",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Tabula Rasa",
+    "The Adorned",
+    "Alpha's Howl",
+    "The Hallowed Monarch"
+  ],
+  "keyUniques": [
+    "Tabula Rasa"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Witch",
+    "Lich",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Tabula Rasa",
+    "The Adorned",
+    "Grand Spectrum",
+    "Alpha's Howl",
+    "Veilpiercer",
+    "Shavronne's Satchel",
+    "Grip of Kulemak",
+    "Blasphemy",
+    "Enfeeble",
+    "Temporal Chains",
+    "Werewolf Pack",
+    "The Hallowed Monarch",
+    "Rathpith Globe",
+    "Defiance of Destiny",
+    "War Banner",
+    "Chaos Inoculation",
+    "Trusted Kinship",
+    "Megalomaniac",
+    "Prism of Belief",
+    "Heart of the Well"
+  ],
+  "flow": [
+    [
+      "Equip [[Tabula Rasa]] (<code>150 ex</code>, <code>Sockets: J J J J J J</code>)",
+      "Gives zero Armour, Evasion, Energy Shield, Life, or Resistances — opens 6 Jewel sockets in Body Armour"
+    ],
+    [
+      "<b>CI [[Lich]] aura-curse</b> (<code>CURSETHEMALLWW</code>, <code>24.4k EHP</code>)",
+      "<b>6× rare Sapphires:</b> each rolls <code>12-18% inc max ES</code> + <code>8-12% inc Curse AoE</code> (<b>+72-108% ES</b> & <b>+48-72% Curse AoE</b>) for [[Blasphemy]] + [[Enfeeble]] + [[Temporal Chains]]"
+    ],
+    [
+      "<b>[[Knight]] banner/minion</b> (<code>Auxiliardoassistente</code>, <code>27.3k EHP</code>)",
+      "<b>6× rare Sapphires:</b> each rolls <code>16-24% inc Presence AoE</code> + Minion Damage & Crit Bonus (<b>+96-144% Presence AoE</b>) for Banners + [[The Hallowed Monarch]]"
+    ],
+    [
+      "Optional tree jewel: [[The Adorned]] (<code>0.47 div</code>)",
+      "<code>Knight</code> keeps 6 Corrupted Magic Sapphires on the <b>tree</b> and 6 Rare Sapphires in the <b>chest</b> — matches <i>\"Jewel Socket Passive Skills\"</i> wording (not tested in game)"
+    ]
+  ],
+  "mechanics": [
+    "All three opened characters fill all 6 chest sockets with <b>identical-base rare jewels</b> targeting one hard-to-get multiplier: <code>Lich</code> stacks 6× Sapphire (<code>max ES</code> + <code>Curse AoE</code> alongside [[Alpha's Howl]] <code>45 ex</code>, [[Veilpiercer]] <code>1 ex</code>, [[Shavronne's Satchel]] <code>10 ex</code>, [[Grip of Kulemak]] <code>1 ex</code>), <code>Knight</code> stacks 6× Sapphire (<code>Presence AoE</code> + Minion stats + desecrated <code>% Strength</code>), and glass-cannon <code>Gemling</code> stacks 6× Emerald (<code>1-2% inc MS</code> + Projectile/Bow mods).",
+    "[[The Adorned]] (<code>1.0.0</code>: <code>13-127%</code> inc effect for Corrupted Magic jewels, <code>3-29%</code> for Corrupted Rare jewels) says <i>\"Jewel Socket Passive Skills\"</i>. By wording only (<b>not tested in game</b>), Body Armour sockets are not passive tree skills — consistent with <code>Knight</code> putting Corrupted Magic jewels on the tree and rare jewels in [[Tabula Rasa]].",
+    "Tree-position jewels (<code>From Nothing</code>, <code>Controlled Metamorphosis</code>, <code>Against the Darkness</code>) have no passive tree radius inside a chest slot. Optional global-jewel variant (<b>0/3 opened refs use it</b>): [[Grand Spectrum]] (<code>Limited to 3</code> -> <code>+54%</code> all Ele Res total), [[Megalomaniac]], [[Prism of Belief]], or [[Heart of the Well]]."
+  ],
+  "caveats": [
+    "<b>Huge slot tax:</b> zero Armour, Evasion, ES, Life, Spirit, or Resistances on the chest itself. Poor rare gear or weak jewel rolls crater survivability — <code>borovpoe</code> (<code>Gemling</code> L99) sits at only <code>4.0k EHP</code> (<code>23%</code> Lightning Res, <code>20%</code> Chaos Res).",
+    "<b>Unfixed resistances on the Lich ref:</b> <code>CURSETHEMALLWW</code> shows <code>66% Fire / 29% Cold / 75% Lightning</code> Res despite <code>7,385 ES</code> and <code>Chaos Inoculation</code> — cap Elemental Resistances properly on rares before red maps.",
+    "<b>Cost beyond the chest:</b> [[Tabula Rasa]] itself is <code>150 ex</code> (<code>~0.4 div</code>), but 6× matched rare/desecrated jewels dominate total budget; <code>Knight</code> also adds [[The Hallowed Monarch]] (<code>~0.97 div</code>), [[Rathpith Globe]] (<code>~1.0 div</code>), and tree jewels (<code>The Adorned</code> <code>~0.47 div</code>, <code>Undying Hate</code> <code>~1.8 div</code>, <code>Pale Sovereign's Demand</code> <code>~12 div</code> optional luxury).",
+    "PoB2 reports <code>0</code> DPS for <code>Werewolf Pack</code> and <code>Knight</code> minion setups (so <code>dmg</code>/<code>clear</code>/<code>boss</code> stay capped at provisional <code>3</code>). Whether [[The Adorned]] affects chest sockets is unverified in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "traps-triage-phase3-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

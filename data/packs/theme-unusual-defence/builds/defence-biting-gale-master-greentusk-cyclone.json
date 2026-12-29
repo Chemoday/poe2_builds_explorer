@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-biting-gale-master-greentusk-cyclone",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Biting Gale: Deflect Every Hit via Charge Profusion",
+  "short": "1.0.0 reworked Kingsguard (1 ex, 35/248,322 live) Deflects all Hits while you hold Endurance Charges. Two Master at Arms Cyclone characters feed it random charges from Greentusk + Charge Profusion II.",
+  "classes": [
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Live poe.ninja (2026-12-29): The Biting Gale 35/248,322 (0.014%; Warbringer 0, Titan 1). Opened 3 characters: Troners (Master at Arms L96, 13.0k EHP, 171.4k Combined DPS, NO Headhunter/Mageblood) anchors ratings; Hemoss (Master at Arms L97, 17.4k EHP, 239.1k Combined DPS) wears Headhunter + Rite of Passage (excluded from starter proof); TDS_Willy (Infiltrator L97, 2.7k EHP) excluded. Warrior variant untested.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Deflection",
+    "Endurance Charges",
+    "Cyclone"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Troners (Master at Arms L96, no HH/MB)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tron2025-4663/Troners",
+      "kind": "ninja"
+    },
+    {
+      "label": "Hemoss (Master at Arms L97, HH chase)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/IF3AR-8427/Hemoss",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "The Biting Gale",
+    "Greentusk",
+    "Charge Profusion II",
+    "Cyclone"
+  ],
+  "keyUniques": [
+    "The Biting Gale",
+    "Greentusk",
+    "Blood Price",
+    "Defiance of Destiny"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Warrior",
+    "Titan",
+    "The Biting Gale",
+    "Greentusk",
+    "Blood Price",
+    "Defiance of Destiny",
+    "Berek's Pass",
+    "Uhtred's Chalice",
+    "Cyclone",
+    "Engage",
+    "Slicing Winds",
+    "Frenzied Riposte",
+    "Charge Profusion II",
+    "Heightened Charges",
+    "Echoing Strikes",
+    "War Banner",
+    "Manifold Master",
+    "Giant's Blood",
+    "Unwavering Stance",
+    "Blood Magic",
+    "Trained Deflection",
+    "Enduring Deflection",
+    "Brush Off",
+    "Stalwart Ode",
+    "Break Endurance",
+    "Enduring Impact I"
+  ],
+  "flow": [
+    [
+      "[[Greentusk]] swap sets ([[Manifold Master]]) + [[Engage]] / [[Slicing Winds]]",
+      "Off-hand applies <code>Parried</code> on Hit; main-hand counts every Hit as consuming <code>Parried</code> without removing it"
+    ],
+    [
+      "[[Charge Profusion II]] on [[Engage]] and [[Slicing Winds]] ([[Frenzied Riposte]])",
+      "Consuming <code>Parried</code> grants Frenzy Charges, and <code>Charge Profusion II</code> rolls extra charges of a <b>random type</b> (feeding Endurance Charges!)"
+    ],
+    [
+      "[[The Biting Gale]] (<code>1 ex</code>, <code>1.0.0</code> rework)",
+      "<code>Deflect all Hits while you have Endurance Charges</code> (<code>-10%</code> prevented = <b>30% base DR</b> on every Hit; lose 1 charge per deflected Hit)"
+    ],
+    [
+      "Dual 2H [[Cyclone]] + [[Blood Price]] + [[Defiance of Destiny]]",
+      "<code>Giant's Blood</code> Blood Magic damage shell (<code>Troners</code>: <code>171.4k</code> Combined DPS, <code>13.0k</code> EHP, <code>75/75/75/69%</code> Res)"
+    ]
+  ],
+  "mechanics": [
+    "Renamed from Kingsguard in <code>1.0.0</code> (<code>1 ex</code> cached): grants <code>70-100% inc Armour</code>, <code>+60-80 Life</code>, <code>10-15% all Ele Res</code>, <b>Deflect all Hits while you have Endurance Charges</b>, <code>-10%</code> to Damage Prevented by Deflection (<b>30%</b> vs base 40%), and loses 1 Endurance Charge when taking damage from a deflected Hit.",
+    "Both opened <code>Master at Arms</code> references (<code>Troners</code> L96, <code>Hemoss</code> L97) hold <code>Greentusk</code> (<code>5 ex</code>) in their secondary weapon sets via [[Manifold Master]]. Rapidly consuming <code>Parried</code> with [[Engage]] and [[Slicing Winds]] + [[Frenzied Riposte]] triggers [[Charge Profusion II]]'s random-charge roll — this is their <b>only</b> skill-based Endurance Charge source (max <b>3</b> on <code>Troners</code>; <b>4</b> on <code>Hemoss</code> via a bonded boots rune giving <code>+1 max Endurance Charge</code> and <code>15%</code> extra Endurance Charge on gain).",
+    "To push prevented damage above 30%, look at [[Trained Deflection]] (<code>+6%</code>), [[Enduring Deflection]] (<code>+3%</code>), [[Brush Off]] (<code>+15%</code> vs Crits), or [[Stalwart Ode]] (<code>+5-10%</code> with Magic Barrier on Parry).",
+    "Untested alternative: <code>Warrior</code> (<code>Titan</code>, 1 live char) can replace the random-charge loop with direct Endurance Charge generation via [[Break Endurance]] or [[Enduring Impact I]]. Do <b>not</b> try pairing <code>Voll's Protector</code> or <code>Redflare Conduit</code> (same Body Armour slot)."
+  ],
+  "caveats": [
+    "<b>Uptime bottleneck:</b> neither <code>Troners</code> nor <code>Hemoss</code> has a dedicated Endurance Charge generator — they rely on [[Charge Profusion II]]'s random-type roll. Max 3–4 Endurance Charges drain fast in rapid multi-hit packs because every deflected Hit consumes 1 charge.",
+    "<b>DB drift:</b> <code>poe2.sqlite</code> still prints old Kingsguard lines (<code>Recover 5% Life per Endurance Charge consumed</code>) — trust the <code>1.0.0</code> rework text and inspect Trade2 listings before buying.",
+    "<code>Troners</code> (non-chase anchor) has <code>13.0k EHP</code>, <code>4,624</code> Physical max hit, <code>0 ES</code>, and <code>69%</code> Chaos Res (<code>surv: 3</code>). <code>Hemoss</code> wears <code>Headhunter</code> + <code>Rite of Passage</code> (excluded from starter ratings). Rare 2H swords and boots runes are unpriced.",
+    "Note: <code>Troners</code> carries <code>Blood Price</code> (<code>7 ex</code>, Blood Magic, <code>Mana: 0</code>) and <code>Defiance of Destiny</code> (<code>98 ex</code>); <code>Uhtred's Chalice</code> (<code>83 ex</code>) drains 5% Life/s without Runic Ward."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "traps-triage-phase3-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
