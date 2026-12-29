@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "fuel-bunkerbuster-minion-death-trigger",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Shot That Loads the Next Gun",
+  "short": "Bunkerbuster removes a minion for damage, and Cast on Minion Death turns lost minions into Energy for a second spell.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Infernalist"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper on Lich: 0 of 4,752 have both gems, while the filter finds 5 Liches with Bunkerbuster. Infernalist: 3 of 15,543. Whole ladder: 4 characters (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "True Sleeper",
+    "Trigger",
+    "Energy",
+    "Minion death"
+  ],
+  "primaryIcons": [
+    "Bunkerbuster",
+    "Cast on Minion Death"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Infernalist",
+    "Bunkerbuster",
+    "Cast on Minion Death"
+  ],
+  "flow": [
+    [
+      "[[Bunkerbuster]]",
+      "Consumes a persistent reviving minion"
+    ],
+    [
+      "[[Cast on Minion Death]]",
+      "Energy when a Persistent Minion is killed"
+    ],
+    [
+      "A heavy spell is triggered",
+      "Free damage on top of the explosion"
+    ],
+    [
+      "Minions revive",
+      "And the magazine is full again"
+    ]
+  ],
+  "mechanics": [
+    "The meta gem reserves only 30 Spirit. Energy depends on how tough the minion is, so big minions load it faster.",
+    "Three stored uses of [[Bunkerbuster]] mean three pieces of Energy in a row: a good opener for a boss.",
+    "Other deaths count as well. When enemies kill your minions, they also load the gem."
+  ],
+  "caveats": [
+    "The key question is not tested: the skill says <i>consume</i>, the gem says <i>Killed</i>. If the game does not treat it as a kill, only normal deaths give Energy.",
+    "Minions far below your level give less Energy.",
+    "Every shot adds up to 8 seconds to the revive timer. Do not empty the whole army at once."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-minion-fuel-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

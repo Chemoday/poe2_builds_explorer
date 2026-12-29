@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "fuel-trap-heartbound-recoil",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: The Ring That Shoots Back",
+  "short": "Heartbound Loop makes minions stronger, but you take 300 Physical damage for each one that dies. In a build that spends minions this is recoil.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist",
+    "Lich",
+    "Abyssal Lich"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Trap from the item text. On the ladder 0 characters wear the ring together with Bunkerbuster (poe.ninja, 2026-12-29). Not tested in game.",
+  "tags": [
+    "Trap",
+    "Self damage",
+    "Ring"
+  ],
+  "primaryIcons": [
+    "Heartbound Loop",
+    "Bunkerbuster",
+    "Umbilicus Immortalis"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Lich",
+    "Abyssal Lich",
+    "Heartbound Loop",
+    "Bunkerbuster",
+    "Umbilicus Immortalis",
+    "Cast on Minion Death"
+  ],
+  "flow": [
+    [
+      "[[Heartbound Loop]]",
+      "Minion Life and faster revive for 1 ex"
+    ],
+    [
+      "You spend three minions",
+      "For example with [[Bunkerbuster]]"
+    ],
+    [
+      "The ring answers",
+      "3 x 300 Physical damage to you"
+    ],
+    [
+      "Fix",
+      "[[Umbilicus Immortalis]], or another ring"
+    ]
+  ],
+  "mechanics": [
+    "The ring fits minions that live long. Here every shot may be a death.",
+    "With [[Umbilicus Immortalis]] Undead Minions cannot be killed, so the ring does not hurt you, but then [[Cast on Minion Death]] gets nothing either."
+  ],
+  "caveats": [
+    "Whether a consumed or sacrificed minion counts as a death was not tested. Try it with one minion and full Life first."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-minion-fuel-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

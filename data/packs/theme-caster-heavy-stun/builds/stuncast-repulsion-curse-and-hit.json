@@ -56,7 +56,7 @@
     ],
     [
       "The blast",
-      "204% of weapon damage and 10% more Stun Buildup per Fragility"
+      "Physical damage of its own, not from your weapon, and 10% more Stun Buildup per Fragility"
     ],
     [
       "Heavy Stun",
@@ -66,10 +66,11 @@
   "mechanics": [
     "20 Fragility means 200% more Stun Buildup on the blast. The numbers are for gem level 20.",
     "Patch 1.0.0 cut the Runic Ward cost by about 66%, but each explosion now costs ward too: 15 at gem level 20.",
-    "On a Titan the blast is a Hit, so it is a Crushing Blow as well."
+    "The blast deals 128-192 x 2.04 Physical damage at gem level 20, whatever weapon you hold. On a Titan it is a Hit, so it is a Crushing Blow as well."
   ],
   "caveats": [
     "You need Runic Ward: a Runeforged armour piece or [[Remnants of Kalguur]] to refill it.",
+    "The skill text gives the Fragility bonus to <i>other targets</i> of the blast. On a single boss the bonus may be missing. Check it before you build around it.",
     "The curse lands after 1.5 seconds, and an exploded enemy cannot be cursed again for 1 second.",
     "The blast knocks enemies back. Keep it for bosses and Rares, or use it with your back to open space."
   ],
@@ -77,7 +78,7 @@
     "dmg": 3,
     "surv": 3,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": null,
     "novelty": 4
   },

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "fuel-bunkerbuster-one-fat-bomb",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Fat Bomb",
+  "short": "Bunkerbuster turns a reviving minion into an explosion with 14% of its maximum Life as Fire damage. So take one huge minion, not ten small ones, and bring it back with Runic Ward.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist",
+    "Lich"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 41 of 15,543 Infernalists have Bunkerbuster, 13 of them with Hulking Minions, and none with Eternal March (1 character on the whole ladder has that pair). Lich: 5 of 4,752 with Bunkerbuster (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Fire",
+    "Runic Ward",
+    "Minion Life"
+  ],
+  "primaryIcons": [
+    "Bunkerbuster",
+    "Hulking Minions",
+    "Eternal March",
+    "Empowering Remains"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Lich",
+    "Bunkerbuster",
+    "Hulking Minions",
+    "Eternal March",
+    "Empowering Remains"
+  ],
+  "flow": [
+    [
+      "A big reviving minion with [[Hulking Minions]]",
+      "More Life means a bigger bomb"
+    ],
+    [
+      "[[Bunkerbuster]]",
+      "It runs to the target and is consumed"
+    ],
+    [
+      "Explosion",
+      "369-554 Physical plus 14% of its Life as Fire"
+    ],
+    [
+      "[[Eternal March]]",
+      "Runic Ward brings the strongest minions back at once"
+    ],
+    [
+      "Next shot",
+      "3 stored uses, 4 second cooldown"
+    ]
+  ],
+  "mechanics": [
+    "On the way the minion takes 75% reduced damage and moves 50% faster, and [[Bunkerbuster]] frees it from Freeze and Pin.",
+    "[[Eternal March]] revives the most powerful minions first. For this build that is the right order.",
+    "[[Empowering Remains]] is only <code>d=10</code> from the Witch start: 40% increased Spell damage if a minion was killed Recently."
+  ],
+  "caveats": [
+    "The explosion can be delayed up to 4 seconds while the minion runs. Fast enemies leave the place.",
+    "Not tested: does a consumed minion count as killed for [[Empowering Remains]]?",
+    "[[Eternal March]] has a 4 second cooldown and needs a real pool of Runic Ward."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-minion-fuel-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

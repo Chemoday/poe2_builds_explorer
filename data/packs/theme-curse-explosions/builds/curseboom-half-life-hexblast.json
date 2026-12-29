@@ -77,7 +77,7 @@
     "[[Windscream]] adds a second Curse and removes the activation delay: detonate one Curse and keep the other working."
   ],
   "caveats": [
-    "[[Hexblast]] hits up to 10 enemies per cast.",
+    "[[Hexblast]] hits up to 10 enemies per cast. Used too early it deals 65% less damage in half of the area.",
     "With two Curses on the target the game text does not say which one [[Hexblast]] takes. Check it.",
     "The pair is popular on Lich, this version is for other ascendancies. Lich with endless Curses breaks it, see the trap card."
   ],

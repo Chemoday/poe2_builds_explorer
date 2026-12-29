@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "fuel-covenant-of-beidat-mass-offering",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ten Zombies for One Speech",
+  "short": "Covenant of Beidat sacrifices all Undead Minions at once. Each one is a stack: your spells can Pin and gain extra Physical damage. Zombies are the cheapest stacks in the game.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 61 of 15,543 Infernalists have the Covenant (0.4%), and only 2 characters use it with Raise Zombie (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Infernalist",
+    "Pin",
+    "Zombies"
+  ],
+  "primaryIcons": [
+    "Covenant of Beidat",
+    "Raise Zombie",
+    "Expendable Army",
+    "Known by All"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Covenant of Beidat",
+    "Raise Zombie",
+    "Expendable Army",
+    "Known by All"
+  ],
+  "flow": [
+    [
+      "[[Raise Zombie]] with Power Charges",
+      "One charge makes three Zombies, 10 can stand"
+    ],
+    [
+      "[[Covenant of Beidat]]",
+      "Sacrifices them all for Tribute of Beidat"
+    ],
+    [
+      "Any spell hit",
+      "All Spell damage builds Pin now"
+    ],
+    [
+      "Enemy Pinned",
+      "Each cast spends a stack: 2% extra Physical damage per stack you have"
+    ],
+    [
+      "Stay inside",
+      "15% more Spell damage in the area"
+    ]
+  ],
+  "mechanics": [
+    "Power Charges are the trick: a Zombie made from a charge brings two more with it, so four charges fill the limit.",
+    "[[Expendable Army]] (<code>d=18</code> from the Witch start) and [[Known by All]] (<code>d=22</code>) give 2 more Zombies each: 14 stacks, 28% extra Physical damage on the first cast.",
+    "Pin holds an enemy for 3 seconds, so the area you must stand in is a safer place."
+  ],
+  "caveats": [
+    "Stacks go down with every cast. Fast small spells waste them, slow heavy spells use them well.",
+    "The Covenant has a 30 second cooldown, costs 25% of your Mana and then drains 5% per second.",
+    "Do not keep your real army with it: <i>all</i> Undead Minions are sacrificed."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 2,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-minion-fuel-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

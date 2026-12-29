@@ -68,7 +68,8 @@
     "[[Windscream]] (3 ex) removes the 1.5 second activation delay and lets you keep a second Curse on the target."
   ],
   "caveats": [
-    "The first explosion scales with weapon damage, so on a caster it is only the igniter. It costs 15 more Runic Ward each time and stores 5 uses with a 0.5 second cooldown.",
+    "The first explosion has its own base damage (128-192 x 2.04 at gem level 20) and does not use your weapon, but it is an Attack, so Spell damage does not help it.",
+    "It costs 15 more Runic Ward each time and stores 5 uses with a 0.5 second cooldown. In a big pack only the first five enemies give both blasts.",
     "You need Runic Ward on gear. Without it the skill does nothing.",
     "A target cannot be cursed with [[Repulsion]] again for 1 second, so on a boss it is one double blast per second at best."
   ],
