@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "blood-rathpith-blood-mage-crimson-power",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Rathpith Globe + Crimson Power Life-Stack Caster",
+  "short": "Convert Body Armour Item ES into max Life with Crimson Power to scale Rathpith Globe's 1.0.0 Crit/Spell Damage (1% Crit & 7% Dmg per 100 max Life), fueled by Vitality Siphon Spell Leech.",
+  "classes": [
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Blood Mage",
+    "Stormweaver"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech",
+    "chaos"
+  ],
+  "round": "TH45",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Rathpith Globe 1,807/248,328 (0.73%; Blood Mage 141/8,220 = 1.7%). Price divergence alert [c]: poe2scout 0.98 div vs cached poe.ninja 2.13 div (n=1,010) — budget=3. Grounded in poe2.sqlite and patch_feed 1.0.0 (Rathpith Globe rebalance).",
+  "tags": [
+    "Off-Meta",
+    "Life Cost",
+    "1.0.0 Rebalance",
+    "Witch"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Rathpith Globe",
+    "Crimson Power",
+    "Vitality Siphon",
+    "Grasping Wounds"
+  ],
+  "keyUniques": [
+    "Rathpith Globe"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Sorceress",
+    "Stormweaver",
+    "Rathpith Globe",
+    "Crimson Power",
+    "Sanguimancy",
+    "Vitality Siphon",
+    "Grasping Wounds"
+  ],
+  "flow": [
+    [
+      "Stack flat ES on Body Armour for [[Crimson Power]]",
+      "Adds max Life equal to <code>100%</code> of the Item ES on your equipped Body Armour"
+    ],
+    [
+      "Scale non-channelling spells with [[Rathpith Globe]]",
+      "<code>1%</code> inc Spell Crit and <code>7%</code> inc Spell Damage per <code>100</code> max Life (for an extra <code>6%</code> max Life cost per cast)"
+    ],
+    [
+      "Sustain self-cost with [[Vitality Siphon]] + [[Grasping Wounds]]",
+      "<code>20%</code> of Spell Damage Leeched as Life; <code>25%</code> of Hit Life Loss staggered over 4s"
+    ]
+  ],
+  "mechanics": [
+    "Every <code>1,000</code> extra max Life from [[Crimson Power]] adds <code>+70%</code> increased Spell Damage and <code>+10%</code> increased Spell Crit from [[Rathpith Globe]] — without forcing you off high-tier rare Body Armour stats.",
+    "[[Sanguimancy]] (adds Base Life Cost equal to Base Mana Cost + Life Remnants) stacks safely with [[Vitality Siphon]] once your hit damage scales above the <code>6%</code> max Life upfront cost."
+  ],
+  "caveats": [
+    "<b>Price divergence:</b> cached `poe2scout` reads <code>0.98 div</code> while cached `poe.ninja` reads <code>2.13 div</code> — budget closer to <code>2 div</code>.",
+    "Patch <code>1.0.0</code> nerfed [[Rathpith Globe]]'s Spell Crit scaling from <code>3%</code> down to <b><code>1%</code> per 100 max Life</b> (Spell Damage edged up from <code>6%</code> to <code>7%</code>).",
+    "Do not use Channelling Spells — [[Rathpith Globe]]'s bonus and extra Life cost apply strictly to Non-Channelling Spells."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-pay-with-blood-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

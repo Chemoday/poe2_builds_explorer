@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "blood-sacrificial-offering-give-up-essence",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sacrificial Offering + Give Up Your Essence",
+  "short": "Pay 15% of your max Life per Offering via Sacrificial Offering (+30% MORE damage, +30% buff effect) while Give Up Your Essence (d=10 Druid, d=14 Witch) turns inflated Life Costs into 2% Life/s Ally regen.",
+  "classes": [
+    "Witch",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Infernalist",
+    "Blood Mage",
+    "Shaman"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH45",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-gem only, NOT combo, chars not opened): Sacrificial Offering 3,724/248,328 (1.5%, EXISTS). Give Up Your Essence is a passive notable (d=10 Druid, d=14 Witch), not checked. Grounded verbatim in PoB2 sup_int.lua (30% more Offering damage, 30% inc buff effect, sacrifice 15% life on use).",
+  "tags": [
+    "Off-Meta",
+    "Life Cost",
+    "Offerings",
+    "Minions & Party"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Sacrificial Offering",
+    "Give Up Your Essence",
+    "Danse Macabre",
+    "Sacrosanctum"
+  ],
+  "keyUniques": [
+    "Sacrosanctum"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Infernalist",
+    "Blood Mage",
+    "Druid",
+    "Shaman",
+    "Sacrificial Offering",
+    "Give Up Your Essence",
+    "Danse Macabre",
+    "Sacrosanctum"
+  ],
+  "flow": [
+    [
+      "Link [[Sacrificial Offering]] (<code>uncut=3</code>) to Offerings",
+      "Sacrifices <b>15% of your Life on use</b> for <b>30% MORE Offering damage</b> and <b>30% increased Offering buff effect</b>"
+    ],
+    [
+      "Stack [[Give Up Your Essence]] (<code>d=10</code> [[Druid]], <code>d=14</code> [[Witch]])",
+      "Adds <code>30% increased Life Cost of Skills</code> and makes <b>Allies in your Presence regenerate 2% of your Max Life/s</b>"
+    ],
+    [
+      "Layer extra target & sustain",
+      "[[Danse Macabre]] (<code>uncut=2</code>) boosts Offering buff effect and damage further by targeting an additional skeletal Minion; [[Sacrosanctum]] (<code>1 ex</code>) adds Life+ES Recoup"
+    ]
+  ],
+  "mechanics": [
+    "PoB2 `sup_int.lua` confirms [[Sacrificial Offering]] delivers three flat modifiers: `support_ablation_offering_skill_damage_+%_final = 30`, `offering_spells_effect_+% = 30`, and `sacrifice_%_life_on_skill_use = 15`.",
+    "Because <b>Sacrifice</b> differs from upfront Skill Cost, [[Give Up Your Essence]] raises only actual Life Costs (not the 15% Sacrifice) while giving your skeletal Minions and party members steady max-Life regen."
+  ],
+  "caveats": [
+    "Double-pressing a [[Sacrificial Offering]] skill under heavy boss damage immediately chunks <code>15–30%</code> of your HP — do not pair carelessly with low-EHP glass setups.",
+    "Verify in-game whether <code>sacrifice_%_life_on_skill_use</code> counts as Damage taken for [[Sacrosanctum]] Recoup (normally Sacrifice does NOT count as damage taken).",
+    "Single-gem ladder sample only (<code>3,724/248,328</code>); [[Give Up Your Essence]] not checkable on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pay-with-blood-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

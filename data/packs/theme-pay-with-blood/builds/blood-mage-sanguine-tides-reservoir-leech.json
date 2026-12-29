@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "blood-mage-sanguine-tides-reservoir-leech",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sanguine Tides Blood Reservoir Overleech Loop",
+  "short": "1.0.0 reworked Blood Mage's Sanguine Tides to grant Overleech + Blood Reservoir (stores Life recovered from Leech and violently expels it as area Physical damage).",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Blood Mage"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH45",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Blood Reservoir 888/248,328 (0.36%, EXISTS), The Burden of Shadows 359/248,328 (Blood Mage 137/8,220 = 1.7%). Grounded in poe2.sqlite, patch_feed 1.0.0 (Sanguine Tides rework), and PoB2 Data/Skills/other.lua.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Life Leech",
+    "Witch"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Blood Reservoir",
+    "Sanguine Tides",
+    "Vitality Siphon",
+    "The Burden of Shadows"
+  ],
+  "keyUniques": [
+    "The Burden of Shadows"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Blood Reservoir",
+    "Sanguine Tides",
+    "Vitality Siphon",
+    "Sanguimancy",
+    "The Burden of Shadows"
+  ],
+  "flow": [
+    [
+      "Run [[Vitality Siphon]] + [[Sanguine Tides]]",
+      "<code>20%</code> Spell Damage Leeched as Life; Leech no longer stops when Unreserved Life is Filled (<code>Overleech</code>)"
+    ],
+    [
+      "Charge [[Blood Reservoir]] passively",
+      "Persistent buff granted by [[Sanguine Tides]] stores a % of Life recovered from Leech (<code>quality</code> adds damage from Life Remnants restored)"
+    ],
+    [
+      "Expel stored blood on cooldown / packs",
+      "Triggering [[Blood Reservoir]] (<code>castTime = 0</code>) violently blasts nearby enemies using your accumulated leeched Life"
+    ]
+  ],
+  "mechanics": [
+    "[[Blood Reservoir]] is <b>not</b> an uncut Spirit gem — it comes directly from [[Blood Mage]]'s reworked <code>1.0.0</code> [[Sanguine Tides]] ascendancy notable (which requires [[Vitality Siphon]]).",
+    "Pairing [[The Burden of Shadows]] (<code>1 ex</code>, converts Mana Cost -> Life Cost and grants <code>+1%</code> Extra Chaos per 3 Life Cost) turns high-cost spells into bigger hits, bigger leech pools, and faster [[Blood Reservoir]] fuel — distinct from <code>sorc-3</code>'s Covenant/Chronomancer shell."
+  ],
+  "caveats": [
+    "Verify exact stored-damage scaling and radius of [[Blood Reservoir]] in-game against Pinnacle bosses — <code>other.lua</code> shows Life-Remnant quality scaling and leech-per-minute alt-quality scaling.",
+    "Needs enemy Hits/targets to leech from; empty phases stall both [[Blood Reservoir]] and self-cost recovery.",
+    "Single-item/gem ladder sample only ([[Blood Reservoir]] <code>888/248,328</code>; [[The Burden of Shadows]] <code>137/8,220</code> on [[Blood Mage]])."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pay-with-blood-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

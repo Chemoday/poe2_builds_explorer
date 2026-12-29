@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "blood-sacrosanctum-recoup-life-cost-sustain",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sacrosanctum Dual Recoup + Rathpith/Burden Shell",
+  "short": "Pair Sacrosanctum (1 ex, 0.29% ladder: Damage Recouped as Life is also Recouped as ES) with Rathpith Globe or The Burden of Shadows on Blood Mage / Chronomancer to turn incoming hits into dual sustain.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Blood Mage",
+    "Chronomancer",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "chaos"
+  ],
+  "round": "TH45",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Sacrosanctum 715/248,328 (0.29%), The Burden of Shadows 359/248,328 (0.14%), Rathpith Globe 1,807/248,328 (0.73%). Cached prices: Sacrosanctum 1 ex, The Burden of Shadows 1 ex, Rathpith Globe 0.98 div scout / 2.13 div ninja.",
+  "tags": [
+    "Off-Meta",
+    "Recoup",
+    "Life Cost",
+    "Hybrid ES/Life"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Sacrosanctum",
+    "The Burden of Shadows",
+    "Rathpith Globe",
+    "Blood Mage"
+  ],
+  "keyUniques": [
+    "Sacrosanctum",
+    "The Burden of Shadows"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Sorceress",
+    "Chronomancer",
+    "Warrior",
+    "Titan",
+    "Sacrosanctum",
+    "The Burden of Shadows",
+    "Rathpith Globe",
+    "Crimson Power",
+    "Grasping Wounds"
+  ],
+  "flow": [
+    [
+      "Equip [[Sacrosanctum]] (<code>1 ex</code>)",
+      "<code>10–20%</code> of Damage taken Recouped as Life, <b>also Recouped as Energy Shield</b>, plus <code>+17–23% Chaos Res</code>"
+    ],
+    [
+      "Power spells with [[The Burden of Shadows]] (<code>1 ex</code>)",
+      "Mana Costs become Life Costs and grant <code>+1%</code> Extra Chaos Damage per <code>3</code> Life Cost (or pair 1H + [[Rathpith Globe]])"
+    ],
+    [
+      "Bridge Life & ES via [[Crimson Power]] / [[Grasping Wounds]]",
+      "[[Blood Mage]] converts [[Sacrosanctum]]'s base ES into max Life while dual Recoup stabilizes incoming hit spikes"
+    ]
+  ],
+  "mechanics": [
+    "In PoE2, Chaos damage deals <code>2×</code> damage to Energy Shield, so [[Sacrosanctum]]'s <code>+17–23% Chaos Resistance</code> and dual Life+ES Recoup directly solve the weakest point of hybrid Life/ES casters.",
+    "At <code>2 ex</code> total for [[Sacrosanctum]] + [[The Burden of Shadows]], this is the cheapest Life-cost caster shell in the pack (upgrade to [[Rathpith Globe]] later at ~<code>1–2 div</code>)."
+  ],
+  "caveats": [
+    "<b>Important PoE2 rule:</b> Life <b>Costs</b> and <b>Sacrifice</b> are NOT \"Damage taken\" — [[Sacrosanctum]] Recoup triggers strictly from incoming enemy damage (still valuable to survive while your own Life Costs keep HP partially lowered!).",
+    "Single-item ladder sample only ([[Sacrosanctum]] <code>715/248,328</code>; [[The Burden of Shadows]] <code>359/248,328</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pay-with-blood-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

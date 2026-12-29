@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "blood-clash-low-life-melee-blood-magic",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Clash + Blood Price / Defiance Missing-Life Melee",
+  "short": "Run Blood Magic / Blood Price (5.9% meta) with Clash (+40% MORE Melee damage when your HP% is lower than the enemy's) and Defiance of Destiny (0.25 div) to stay safely damaged rather than topped off.",
+  "classes": [
+    "Warrior",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer",
+    "Ritualist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH45",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Clash 475/248,328 (0.19%, EXISTS), Blood Price 14,574/248,328 (5.9%, META!). Distinct from warb-blood-price-zerphi-atalui-life-cost (no Atalui's/Zerphi's!). Cached prices: Blood Price 7 ex, Defiance of Destiny 0.25 div.",
+  "tags": [
+    "Off-Meta",
+    "Life Cost",
+    "Melee",
+    "Blood Magic"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Clash",
+    "Blood Price",
+    "Defiance of Destiny",
+    "Blood Magic"
+  ],
+  "keyUniques": [
+    "Blood Price",
+    "Defiance of Destiny"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Huntress",
+    "Ritualist",
+    "Clash",
+    "Blood Price",
+    "Defiance of Destiny",
+    "Blood Magic"
+  ],
+  "flow": [
+    [
+      "Convert attacks to Life with [[Blood Price]] or [[Blood Magic]]",
+      "[[Blood Price]] (<code>7 ex</code>, <code>1.0.0</code> rework) adds <code>25–33%</code> of Life Cost as flat Phys, reserves <code>10%</code> enemy Life, and grants [[Blood Magic]]"
+    ],
+    [
+      "Slot [[Clash]] (<code>uncut=3</code>) on Melee Hits",
+      "<b>+40% MORE Melee damage</b> whenever your remaining Life % is strictly lower than the target's (<code>-20%</code> when higher!)"
+    ],
+    [
+      "Stay cushioned with [[Defiance of Destiny]]",
+      "<code>0.25 div</code> amulet recovers <code>20–30%</code> of Missing Life <i>before</i> each enemy Hit, letting you hover below 90% HP more safely"
+    ]
+  ],
+  "mechanics": [
+    "Unlike `warb-blood-price-zerphi-atalui-life-cost` (~40 div with `Atalui's Bloodletting`), this shell costs under `0.3 div` and focuses purely on maintaining [[Clash]]'s <code>40% MORE</code> bracket via Life-cost spending + `Defiance of Destiny`'s pre-hit recovery.",
+    "Because [[Blood Price]] also reserves <code>10%</code> of nearby enemies' Life (capped at `90%` unreserved — verify in-game whether `Clash` compares unreserved % or total max %!), bosses stay near high Life% slightly longer during opener windows."
+  ],
+  "caveats": [
+    "<b>Huge boss-phase downside:</b> once a boss drops below your own HP% (e.g. execute phase at 20–30%), [[Clash]] flips to <b><code>20% LESS</code> Melee damage</b> — swap gems or keep a finisher skill without [[Clash]].",
+    "<b>DB drift on [[Blood Price]]:</b> `poe2.sqlite` still prints `15–20%`; `1.0.0` patch notes say `25–33%` of Life Cost as added Physical Damage.",
+    "[[Blood Price]] is <b>meta</b> (`5.9%` of ladder); only [[Clash]] (`475/248,328`, `0.19%`) is off-meta here."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pay-with-blood-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
