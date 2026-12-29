@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "burnchg-nebuloch-endurance-chaos-slam",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Nebuloch (1.0.0) Endurance-Burn 150% Extra Chaos",
+  "short": "Only 14 characters on the ladder run Nebuloch (Titan 2/10,018): 1.0.0 reworked it to consume an Endurance Charge for 150% of damage as extra Chaos Damage plus 40–75% inc Crit.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH35",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Nebuloch 14/248,328 (0.006%; Titan 2/10,018 = 0.02%), Heightened Charges 44,141/248,328 (18%, META). Grounded in patch_feed 1.0.0 (reworked Nebuloch; poe2.sqlite still displays old pre-1.0.0 guaranteed-crit line!). Nebuloch has no cached price in prices.json so left out of keyUniques.",
+  "tags": [
+    "Ultra-Rare",
+    "1.0.0 Rework",
+    "Charge Burn",
+    "Chaos"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Nebuloch",
+    "Heightened Charges",
+    "Perpetual Charge",
+    "The Leviathan"
+  ],
+  "keyUniques": [
+    "The Leviathan"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Nebuloch",
+    "Heightened Charges",
+    "Perpetual Charge",
+    "The Leviathan",
+    "The Fabled Stag"
+  ],
+  "flow": [
+    [
+      "Swing a reworked 1.0.0 [[Nebuloch]]",
+      "Consumes <b>1 Endurance Charge</b> per Attack to gain <b>150% of damage as extra Chaos Damage</b> (<code>40–75% inc Crit</code>)"
+    ],
+    [
+      "Extend each charge with retention",
+      "[[Perpetual Charge]] (<code>25%</code> skip consume) and [[The Fabled Stag]] (anointable: <code>10%</code> skip + <code>40%</code> duration) save charges; [[Heightened Charges]] (<code>18%</code> meta) gives <code>25%</code> double effect"
+    ],
+    [
+      "Convert burned charges into Armour/Lightning EHP",
+      "Pair with [[The Leviathan]] (<code>1 ex</code>): every Endurance Charge consumed awards <b>3 Leviathan Scales</b>"
+    ]
+  ],
+  "mechanics": [
+    "Patch <code>1.0.0</code> fundamentally changed [[Nebuloch]] (<code>existing items unaffected</code>): it lost guaranteed Crit on charge consumption and instead gained <b><code>150%</code> of damage as extra Chaos Damage</b> plus <code>40–75%</code> increased Critical Hit Chance.",
+    "Because every single Attack burns an Endurance Charge, [[The Leviathan]] fills to its <code>10-Scale</code> cap (`40% more Armour`, `+250%` of Armour to Lightning!) almost immediately while you fight."
+  ],
+  "caveats": [
+    "<b>DB drift alert:</b> `poe2.sqlite` still prints the old pre-<code>1.0.0</code> guaranteed-crit text on [[Nebuloch]] — check the exact Trade2 roll before buying.",
+    "Holding Endurance Charges still hits you with <code>100 Chaos damage/s per Endurance Charge</code> (`poe2.sqlite` line — verify whether preserved on `1.0.0` copy), and you must supply fast Endurance Charge generation.",
+    "Single-item ladder sample only (`14/248,328`, `Titan 2/10,018`); [[Heightened Charges]] is meta (`18%`)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 2,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-burn-charges-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

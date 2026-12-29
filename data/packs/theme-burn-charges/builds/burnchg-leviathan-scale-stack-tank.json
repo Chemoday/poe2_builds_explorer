@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "burnchg-leviathan-scale-stack-tank",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Leviathan Endurance-Burn Scale Tank",
+  "short": "Spend Endurance Charges through Jagged Ground (190/248,328) or Ancestral Warrior Totem to stack 10 Leviathan Scales on The Leviathan (1 ex): 40% more Armour and +250% of Armour applying to Lightning.",
+  "classes": [
+    "Warrior",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer",
+    "Shaman"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH35",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): The Leviathan 93/248,328 (0.04%; Titan 35/10,018 = 0.35%), Jagged Ground 190/248,328 (0.08%), Kaom's Roots 307/248,328 (0.12%). Grounded in poe2.sqlite (Leviathan Scales keyword) and PoB2 sup_*.lua (Jagged Ground). Cached price: The Leviathan 1 ex.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 New",
+    "Charge Burn",
+    "Armour Tank"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Leviathan",
+    "Jagged Ground",
+    "Ancestral Warrior Totem",
+    "Kaom's Roots"
+  ],
+  "keyUniques": [
+    "The Leviathan"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Druid",
+    "Shaman",
+    "The Leviathan",
+    "Jagged Ground",
+    "Ancestral Warrior Totem",
+    "Spell Totem",
+    "Kaom's Roots"
+  ],
+  "flow": [
+    [
+      "Equip [[The Leviathan]] (<code>1 ex</code>)",
+      "<code>230% Armour</code>, <code>+30 Spirit</code>, <code>+43% Fire/Cold Res</code>, <b>1 Scale / 4s</b>, and <b>3 Scales per Endurance Charge consumed</b> (but <b>no Lightning Res</b>!)"
+    ],
+    [
+      "Burn Endurance Charges on demand",
+      "Link [[Jagged Ground]] (<code>uncut=2</code>, Slam support) or cast [[Ancestral Warrior Totem]] / [[Spell Totem]] (3 charges each = <b>9 Scales in one press</b>!)"
+    ],
+    [
+      "Hold 10 [[Leviathan Scales]]",
+      "Max 10 stacks = <b>40% more Armour</b> + <b>+250% of Armour also applies to Lightning Damage</b>; [[Kaom's Roots]] blocks Light Stuns that peel Scales"
+    ]
+  ],
+  "mechanics": [
+    "Each [[Leviathan Scales]] stack grants <code>4% more Armour</code> and <code>+25% of Armour also applies to Lightning Damage</code> (`poe2.sqlite`), never expires over time, and only drops by <b>1 stack when Stunned</b>.",
+    "One [[Spell Totem]] or [[Ancestral Warrior Totem]] cast consumes <code>3</code> Endurance Charges = <b>9 Scales</b> instantly, solving the ramp time without waiting <code>40 seconds</code> for the passive timer."
+  ],
+  "caveats": [
+    "<b>Zero Lightning Resistance:</b> dropping below ~6–8 Scales against Lightning rares or bosses is lethal because Armour reduction scales down against huge single hits.",
+    "[[Jagged Ground]] cannot support Slams that already consume Endurance Charges — verify the tag before linking.",
+    "Single-item/gem ladder sample only ([[The Leviathan]] <code>93/248,328</code>, [[Jagged Ground]] <code>190/248,328</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-burn-charges-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "burnchg-darkray-vectors-frenzy-burn",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Darkray Vectors +1 Max Frenzy Burst Spenders",
+  "short": "Stack Frenzy cap and +5% MS per Charge on Darkray Vectors (154/248,328; Acolyte of Chayula 5), then burn the whole stack into Wind Serpent's Fury, Slicing Winds, or Eviscerate.",
+  "classes": [
+    "Monk",
+    "Huntress",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula",
+    "Ritualist",
+    "Deadeye"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "spear",
+    "tech"
+  ],
+  "round": "TH35",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Darkray Vectors 154/248,328 (0.06%; Acolyte of Chayula 5), Heightened Charges 44,141/248,328 (18%, META). Darkray Vectors has no cached price in prices.json so left out of keyUniques.",
+  "tags": [
+    "Off-Meta",
+    "Charge Burn",
+    "Frenzy",
+    "Burst"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Darkray Vectors",
+    "Wind Serpent's Fury",
+    "Slicing Winds",
+    "Eviscerate"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Huntress",
+    "Ritualist",
+    "Ranger",
+    "Deadeye",
+    "Darkray Vectors",
+    "Wind Serpent's Fury",
+    "Slicing Winds",
+    "Eviscerate",
+    "Perpetual Charge",
+    "Heightened Charges"
+  ],
+  "flow": [
+    [
+      "Push Frenzy cap with [[Darkray Vectors]]",
+      "<code>+1 to Maximum Frenzy Charges</code>, <code>5% inc Movement Speed per Frenzy Charge</code>, and <code>+20–30% Lightning Res</code> (cost: <code>25% reduced Light Radius</code>)"
+    ],
+    [
+      "Dump every charge into one payoff",
+      "[[Wind Serpent's Fury]] spawns 1 Wind Serpent per charge; [[Slicing Winds]] stacks buff duration/damage; [[Eviscerate]] chains teleports across packs"
+    ],
+    [
+      "Recycle charges on spend",
+      "[[Perpetual Charge]] (<code>25%</code> skip per charge) softens the dry window right after each full-stack dump; [[Heightened Charges]] (<code>18%</code> meta) can double consumption value"
+    ]
+  ],
+  "mechanics": [
+    "Because all three spenders (`Wind Serpent's Fury`, `Slicing Winds`, `Eviscerate`) scale per Frenzy Charge consumed, every `+1 Maximum Frenzy` acts as a direct multiplier on burst count, buff length, and clear radius — while [[Darkray Vectors]] turns the pre-dump stack into raw map speed."
+  ],
+  "caveats": [
+    "Burning all Frenzy Charges instantly removes your Movement Speed bonus until you rebuild the stack.",
+    "Notice [[Darkray Vectors]] has no intrinsic Movement Speed roll — at 0 Frenzy Charges you are noticeably slower than rare boots.",
+    "Single-item ladder sample only (`154/248,328`; `Acolyte of Chayula 5`)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-burn-charges-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

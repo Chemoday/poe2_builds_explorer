@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "burnchg-volls-protector-power-spenders",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Voll's Protector Crit-to-Power Burn Engine",
+  "short": "Only 18 characters wear Voll's Protector (1 ex): 25% Power Charge on Crit feeds Raise Zombie (+2 extra Zombies!), Spell Totem (Lich 1, Stormweaver 3), or Falling Thunder / Oil Barrage bursts.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Monk",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Stormweaver",
+    "Invoker",
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
+  "round": "TH35",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Voll's Protector 18/248,328 (0.007%!), Spell Totem 304/248,328 (Lich 1/4,752, Stormweaver 3/5,535). Distinct from witch-weeping-black-immortal-zombies (no Hand of Weeping Black HP hit!). Cached price: Voll's Protector 1 ex.",
+  "tags": [
+    "Ultra-Rare",
+    "Charge Burn",
+    "Witch",
+    "Crit"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Voll's Protector",
+    "Spell Totem",
+    "Raise Zombie",
+    "Oil Barrage"
+  ],
+  "keyUniques": [
+    "Voll's Protector"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Sorceress",
+    "Stormweaver",
+    "Monk",
+    "Invoker",
+    "Druid",
+    "Shaman",
+    "Voll's Protector",
+    "Spell Totem",
+    "Raise Zombie",
+    "Falling Thunder",
+    "Charged Staff",
+    "Flicker Strike",
+    "Oil Barrage",
+    "Perpetual Charge"
+  ],
+  "flow": [
+    [
+      "Stack multi-hit Crit with [[Voll's Protector]] (<code>1 ex</code>)",
+      "<code>25% chance to gain a Power Charge on Critical Hit</code> (plus <code>+13–17% Chaos Res</code>) with zero self-Shock downside"
+    ],
+    [
+      "Burn 1–3 Power Charges per payoff",
+      "[[Witch]] / [[Sorceress]] cast [[Spell Totem]] (3 charges) or Empowered [[Raise Zombie]] (1 charge = <b>1 Empowered + 2 extra Zombies</b>); [[Monk]] / [[Druid]] burn into [[Falling Thunder]], [[Charged Staff]], [[Flicker Strike]], or [[Oil Barrage]]"
+    ],
+    [
+      "Keep charges circulating with [[Perpetual Charge]]",
+      "<code>25%</code> chance not to remove each consumed Charge while still keeping the full payoff"
+    ]
+  ],
+  "mechanics": [
+    "Unlike [[Redflare Conduit]], [[Voll's Protector]] never wipes your Power Charges or Shocks you at max — it is the cleanest low-budget crit-to-Power generator on the ladder (`18/248,328`, `1 ex`).",
+    "[[Raise Zombie]] consumed from a Power Charge produces an <b>Empowered</b> Zombie plus <b>two extra regular Zombies</b> — without paying `Hand of Weeping Black`'s 20% Life+ES self-hit."
+  ],
+  "caveats": [
+    "<b>Huge slot tax:</b> [[Voll's Protector]] has zero Armour, Evasion, Energy Shield, or Life — casters and ES/Hybrid builds lose massive base EHP compared to a rare Body Armour.",
+    "Do <b>not</b> allocate Resonance with this chest (flips Power gains into Endurance Charges — though [[Spell Totem]] still accepts Endurance Charges!).",
+    "Single-item/gem ladder sample only ([[Voll's Protector]] <code>18/248,328</code>; [[Spell Totem]] <code>1/4,752</code> [[Lich]], <code>3/5,535</code> [[Stormweaver]])."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-burn-charges-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

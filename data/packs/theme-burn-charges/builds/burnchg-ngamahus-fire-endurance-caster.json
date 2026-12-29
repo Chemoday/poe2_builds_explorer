@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "burnchg-ngamahus-fire-endurance-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ngamahu's Fire Self-Cast Endurance Caster",
+  "short": "Only 42 characters use Ngamahu's Fire (lineage support): self-cast Fire Spells consume 1 Endurance Charge for an Ancestral Boost — stacking 3 Leviathan Scales per cast if paired with The Leviathan.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Stormweaver",
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH35",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Ngamahu's Fire 42/248,328 (0.017%, EXISTS!), The Leviathan 93/248,328 (0.04%), Heightened Charges 44,141/248,328 (18%, META). Ngamahu's Fire has priceKind=missing in prices.json so left out of keyUniques. Distinct from warr-trap-ngamahus-fire (self-cast caster engine, not Fire Spell on Hit!).",
+  "tags": [
+    "Ultra-Rare",
+    "Lineage Support",
+    "Charge Burn",
+    "Witch"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ngamahu's Fire",
+    "The Leviathan",
+    "Resonance",
+    "Perpetual Charge"
+  ],
+  "keyUniques": [
+    "The Leviathan"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Sorceress",
+    "Stormweaver",
+    "Druid",
+    "Shaman",
+    "Ngamahu's Fire",
+    "The Leviathan",
+    "Resonance",
+    "Perpetual Charge",
+    "Heightened Charges",
+    "Volcano"
+  ],
+  "flow": [
+    [
+      "Socket [[Ngamahu's Fire]] on a self-cast Fire Spell",
+      "Confirmed live (<code>42/248,328</code>): consumes <b>1 Endurance Charge</b> if possible to give a Hit Fire Spell an Ancestral Boost (e.g. long-duration [[Volcano]])"
+    ],
+    [
+      "Supply Endurance Charges to a caster",
+      "Combine Power Charge generation + [[Resonance]] (<code>d=16</code> [[Witch]]) or Endurance nodes; keep [[Perpetual Charge]] (<code>25%</code> skip) on the skill"
+    ],
+    [
+      "Turn every boosted cast into Armour tankiness",
+      "[[The Leviathan]] (<code>1 ex</code>) grants <b>3 Leviathan Scales per Endurance Charge consumed</b> (max 10 = <code>40% more Armour</code> + <code>+250%</code> to Lightning)"
+    ]
+  ],
+  "mechanics": [
+    "PoB2 `sup_str.lua` specifies `requireSkillTypes = { Hit, Spell, Fire }` and `excludeSkillTypes = { UsedByProxy, Triggered, Persistent }`, setting `spells_consume_x_endurance_charges_to_become_ancestrally_boosted = 1`.",
+    "Because long-duration Fire Spells like [[Volcano]] pay once per cast and pulse repeatedly (up to the `10 Slam` cap), a slow Endurance Charge income still boosts most of your DPS window."
+  ],
+  "caveats": [
+    "<b>Unknown price:</b> [[Ngamahu's Fire]] currently shows `missing` in `prices.json` — verify Trade2 pricing before committing (`budget=3` provisional).",
+    "Must be self-cast: triggers, totems, and persistent skills are hard-blocked (`UsedByProxy/Triggered/Persistent`).",
+    "Single-gem ladder sample only (`42/248,328`); verify in-game Ancestral Boost scaling magnitude on your chosen Fire Spell."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-burn-charges-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

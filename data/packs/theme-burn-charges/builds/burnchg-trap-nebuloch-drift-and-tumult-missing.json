@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "burnchg-trap-nebuloch-drift-and-tumult-missing",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Nebuloch 1.0.0 Drift & Unrecognized Tumult Gem",
+  "short": "poe2.sqlite still displays old pre-1.0.0 guaranteed-crit text on Nebuloch (live 1.0.0 gives 150% extra Chaos + 40–75% inc Crit). Meanwhile Tumult is absent from PoB2 Lua and unrecognized on poe.ninja.",
+  "classes": [
+    "Warrior",
+    "Monk",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer",
+    "Acolyte of Chayula",
+    "Ritualist"
+  ],
+  "category": "trap",
+  "round": "TH35",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified verbatim in patch_feed 1.0.0 (Nebuloch rework; existing items unaffected), PoB2 Data/Skills (Tumult absent), and live poe.ninja (2026-12-29: Tumult returned total 248,328 — not recognized; Heightened Charges 44,141/248,328 = 18% meta).",
+  "tags": [
+    "Trap",
+    "Patch Drift",
+    "Unverified Gem"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Nebuloch",
+    "Tumult",
+    "Heightened Charges"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Monk",
+    "Acolyte of Chayula",
+    "Huntress",
+    "Ritualist",
+    "Nebuloch",
+    "Tumult",
+    "Heightened Charges"
+  ],
+  "flow": [
+    [
+      "Building [[Nebuloch]] around guaranteed Crits",
+      "<code>1.0.0</code> removed <i>Attacks consume an Endurance Charge to Critically Hit</i>; live copies grant <b>150% extra Chaos + 40–75% inc Crit</b>"
+    ],
+    [
+      "Planning Frenzy-to-Armour-Break with [[Tumult]]",
+      "Not found in PoB2 Lua and unrecognized by poe.ninja filter (returned total <code>248,328</code>) — could not be verified live"
+    ],
+    [
+      "Tagging [[Heightened Charges]] as a sleeper gem",
+      "<code>44,141/248,328</code> (<b>18% of the entire ladder</b>) — proven meta support"
+    ]
+  ],
+  "mechanics": [
+    "Old pre-<code>1.0.0</code> [[Nebuloch]] copies are <b>unaffected</b> by the rework, so Trade2 can list two completely different items under the same name."
+  ],
+  "caveats": [
+    "Do not rely on [[Tumult]] until confirmed directly inside the live client gem menu."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-burn-charges-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
