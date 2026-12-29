@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "full-honoured-dead-intense-agony-dot-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Honoured Dead + Intense Agony Re-Cast DoT Caster",
+  "short": "Pair a crit Armour-break with The Honoured Dead (4 ex) so non-Ailment Chaos/DoT spells keep Intense Agony's huge Full-Life DoT bonus on every recast!",
+  "classes": [
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Abyssal Lich",
+    "Chronomancer"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "staff",
+    "tech"
+  ],
+  "round": "TH7",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (The Honoured Dead + Intense Agony + Find Weakness exact wording). Cached 2026-12-29: The Honoured Dead 4.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Full Life",
+    "DoT",
+    "Intense Agony"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Honoured Dead",
+    "Intense Agony",
+    "Find Weakness"
+  ],
+  "keyUniques": [
+    "The Honoured Dead"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Abyssal Lich",
+    "Sorceress",
+    "Chronomancer",
+    "The Honoured Dead",
+    "Intense Agony",
+    "Find Weakness",
+    "Essence Drain",
+    "Contagion"
+  ],
+  "flow": [
+    [
+      "Crit to Fully Armour Break a boss",
+      "[[The Honoured Dead]] keeps the boss flagged as on Full Life"
+    ],
+    [
+      "Cast [[Essence Drain]] + [[Intense Agony]]",
+      "Shorter duration, substantially more non-Ailment DoT on Full-Life targets"
+    ],
+    [
+      "Refresh freely mid-fight",
+      "Every re-application after Armour Break retains the full-life DoT multiplier!"
+    ]
+  ],
+  "mechanics": [
+    "[[Intense Agony]] is normally a one-shot opener support for non-Ailment DoT spells ([[Essence Drain]], [[Contagion]]) because bosses drop below 100% HP immediately. [[The Honoured Dead]] turns that opener multiplier into sustained boss DPS as long as Armour stays Fully Broken.",
+    "On casters, [[The Honoured Dead]] also brings <code>10% Movement Speed</code>, <code>115–155 Life</code>, and <code>11–17% Chaos Res</code> alongside <code>500–750 Armour Break on Critical Hit</code>."
+  ],
+  "caveats": [
+    "Armour Break scales off Critical Hits — casters with low base Spell Crit need crit investment (or a high-crit secondary skill) to break high-Armour Pinnacle bosses first.",
+    "Verify in game that [[Intense Agony]]'s DoT check reads [[The Honoured Dead]]'s Full-Life flag on both application and refreshes."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-always-full-life-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

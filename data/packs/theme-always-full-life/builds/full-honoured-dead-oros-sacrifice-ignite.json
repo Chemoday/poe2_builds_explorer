@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "full-honoured-dead-oros-sacrifice-ignite",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Honoured Dead + Oro's Sacrifice Always-Ignite Loop",
+  "short": "New 1.0.0 helm (4 ex) flags Fully Armour Broken enemies as on Full Life — so Oro's Sacrifice (10 ex) Ignites on EVERY hit and stacks Sacrificial Flame!",
+  "classes": [
+    "Warrior",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava",
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH7",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (both uniques new in 1.0.0). Cached 2026-12-29: The Honoured Dead 4.0 ex, Oro's Sacrifice 10.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 New",
+    "Full Life",
+    "Ignite"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Honoured Dead",
+    "Oro's Sacrifice",
+    "Find Weakness"
+  ],
+  "keyUniques": [
+    "The Honoured Dead",
+    "Oro's Sacrifice"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Smith of Kitava",
+    "Duelist",
+    "Master at Arms",
+    "The Honoured Dead",
+    "Oro's Sacrifice",
+    "Find Weakness",
+    "Exploit Weakness"
+  ],
+  "flow": [
+    [
+      "Crit to Fully Armour Break",
+      "[[The Honoured Dead]] breaks 500–750 Armour on crit and flags broken targets as on Full Life"
+    ],
+    [
+      "Swing [[Oro's Sacrifice]] (10 ex)",
+      "Always Ignites targets on Full Life -> feeds Sacrificial Flame (+12% Extra Fire per flame!)"
+    ],
+    [
+      "Link [[Find Weakness]] (1.0.0 buff)",
+      "Inflicts 5 Critical Weakness on Hit against Full-Life targets + Frenzy Charge/s at max Flame"
+    ]
+  ],
+  "mechanics": [
+    "Normally [[Oro's Sacrifice]]'s guaranteed Ignite only fires on the very first tap of a boss. [[The Honoured Dead]] keeps the boss flagged as <i>on Full Life</i> for the entire Armour Break duration, turning every follow-up hit into a guaranteed Ignite + <code>Critical Weakness</code> stacker.",
+    "<code>1.0.0</code> buffed [[Find Weakness]] to apply <code>5 Critical Weakness</code> per Full-Life hit, creating a tight self-feeding crit-to-Armour-Break loop."
+  ],
+  "caveats": [
+    "[[Oro's Sacrifice]] deals <b>No Physical Damage</b> — break Armour using [[The Honoured Dead]]'s flat crit-break (<code>500–750</code>), Warcries, or a separate Phys skill (never link [[Exploit Weakness]] onto your breaker!).",
+    "Test in game whether [[Oro's Sacrifice]]'s <i>\"always Ignite targets that are on Full Life\"</i> counts the helm's fake Full-Life flag identically across boss phases."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-always-full-life-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

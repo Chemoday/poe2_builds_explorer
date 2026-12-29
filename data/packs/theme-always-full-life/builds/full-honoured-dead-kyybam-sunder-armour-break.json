@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "full-honoured-dead-kyybam-sunder-armour-break",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Titan The Honoured Dead + Sunder Armour-Break (Kyybam L93)",
+  "short": "Non-chase Warrior ref (Kyybam L93, 34.9k EHP): Sunder + Scavenged Plating + Magma Barrier around The Honoured Dead (4 ex) and Chernobog's Pillar.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH7",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (builds.sqlite): Kyybam (Warrior/Titan L93, Sunder, 34.9k EHP, 0 T0 chase uniques; uses The Honoured Dead + Chernobog's Pillar + Sadist's Mercy + Breath of the Mountains + Pillar of the Caged God). Cached 2026-12-29: The Honoured Dead 4.0 ex, Chernobog's Pillar 19.0 ex, Sadist's Mercy 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Full Life",
+    "Armour Break"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Kyybam (Titan L93, 34.9k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/franky2-0227/Kyybam",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "The Honoured Dead",
+    "Chernobog's Pillar",
+    "Sadist's Mercy",
+    "Sunder"
+  ],
+  "keyUniques": [
+    "The Honoured Dead",
+    "Chernobog's Pillar",
+    "Sadist's Mercy"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "The Honoured Dead",
+    "Chernobog's Pillar",
+    "Sadist's Mercy",
+    "Sunder",
+    "Scavenged Plating",
+    "Magma Barrier",
+    "Find Weakness",
+    "Breath of the Mountains"
+  ],
+  "flow": [
+    [
+      "Break Armour with [[Sunder]] / Crits",
+      "[[The Honoured Dead]] adds 10% ms, +115–155 Life, +11–17% Chaos Res, 500–750 Armour Break on crit"
+    ],
+    [
+      "Stack [[Scavenged Plating]] + [[Magma Barrier]]",
+      "Full Armour Break feeds Armour & Thorns stacks + Block charges"
+    ],
+    [
+      "Cash in Full-Life supports",
+      "Add [[Find Weakness]] / [[Heightened Accuracy II]] on a follow-up Hit"
+    ]
+  ],
+  "mechanics": [
+    "Even without [[Oro's Sacrifice]], [[The Honoured Dead]] (4 ex) is a rock-solid defensive/utility helm (<code>10% ms</code>, <code>115–155 Life</code>, <code>11–17% Chaos Res</code>) that upgrades every crit-capable Armour-breaker into a permanent Full-Life enabler.",
+    "<code>Kyybam</code> pushes L93 at <code>34,891 EHP</code> with zero T0 chase uniques, pairing [[Chernobog's Pillar]] (Block -> Extra Fire) with [[Sadist's Mercy]] and [[Scavenged Plating]]."
+  ],
+  "caveats": [
+    "<code>n=1</code> sample without PoB2 DPS check; [[Sadist's Mercy]] increases nearby enemy Power via Gruelling Madness — keep Armour and Block layers active.",
+    "Verify exact weapon swap vs main-hand usage on <code>Kyybam</code> before copying his [[Sunder]] setup."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-always-full-life-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

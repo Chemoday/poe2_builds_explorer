@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "full-opening-blows-marohi-decimating-burst",
+  "legacyId": null,
+  "kind": "build",
+  "title": "1.0.0 Opening Blows Burst: Marohi Erqi, Decimating Strike & First Approach",
+  "short": "Exploit the new 1.0.0 Opening Blows threshold (65%/80%/90% HP) with Marohi Erqi (19 ex), Decimating Strike, First Approach, and Preemptive Strike!",
+  "classes": [
+    "Warrior",
+    "Shadow",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Assassin",
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH7",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in patch_feed 1.0.0 (Opening Blows mechanic: Normal >=65%, Magic >=80%, Rare >=90%; Decimating Strike 5–30% Life cut before hit; Marohi Erqi Heavy Stuns on Opening Blow). Distinct from warb-tidebreaker-marohi. Cached 2026-12-29: Marohi Erqi 18.8 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 New",
+    "Opening Blows",
+    "One-Shot"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Marohi Erqi",
+    "Judge, Jury, and Executioner",
+    "First Approach",
+    "Preemptive Strike"
+  ],
+  "keyUniques": [
+    "Marohi Erqi"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Shadow",
+    "Assassin",
+    "Mercenary",
+    "Witchhunter",
+    "Marohi Erqi",
+    "Judge, Jury, and Executioner",
+    "First Approach",
+    "Preemptive Strike",
+    "Sculpted Suffering",
+    "Find Weakness"
+  ],
+  "flow": [
+    [
+      "Stay above 1.0.0 Opening thresholds",
+      "Normal >=65%, Magic >=80%, Rare >=90% HP triggers Opening Blows BEFORE hit damage"
+    ],
+    [
+      "Remove 5–30% Life up front",
+      "[[Judge, Jury, and Executioner]] (Witchhunter) chunks HP before the hit resolves via Decimating Strike"
+    ],
+    [
+      "Stack [[First Approach]] + [[Preemptive Strike]]",
+      "+60% inc Opening Blows dmg, +45% Crit Bonus, and [[Marohi Erqi]] Heavy Stun!"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, GGG turned fragile <i>\"100% Full Life\"</i> openers into forgiving <b>Opening Blows</b> (so minor poison/chill/dot ticks stop ruining your opener): Normal monsters count down to <code>65%</code> HP, Magic to <code>80%</code>, Rare to <code>90%</code>.",
+    "<code>1.0.0</code> updated [[Marohi Erqi]] (18.8 ex, 600–700% inc Phys!) to Heavy Stun on Opening Blows (<code>poe2.sqlite</code> still prints the legacy Full-Life wording!), and [[Judge, Jury, and Executioner]] (Decimating Strike) removes <code>5–30%</code> of enemy Life <i>before</i> your huge hit lands."
+  ],
+  "caveats": [
+    "[[Marohi Erqi]] has <code>35% reduced Attack Speed</code> and <code>-200 to -300 Accuracy</code> — build slam burst & Stun payoff, never fast Strike DPS!",
+    "Opening Blows stop triggering once a boss falls below its threshold (verify exact Unique threshold in game; see trap card on [[The Honoured Dead]] wording!)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-always-full-life-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

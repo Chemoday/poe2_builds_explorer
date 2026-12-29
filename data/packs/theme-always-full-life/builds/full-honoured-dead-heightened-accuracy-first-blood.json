@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "full-honoured-dead-heightened-accuracy-first-blood",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Zero-Accuracy-Tax Crit/Bleed: Heightened Accuracy II + First Blood",
+  "short": "Break Armour via The Honoured Dead (4 ex) to unlock 'never miss', boosted Bleed, Blind, and Daze from Full-Life supports on every hit!",
+  "classes": [
+    "Huntress",
+    "Shadow",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Ritualist",
+    "Amazon",
+    "Assassin",
+    "Deadeye"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "bow",
+    "spear",
+    "tech"
+  ],
+  "round": "TH7",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite exact support text (Heightened Accuracy II, First Blood, Surprise Attack, Seske's Spoon). Cached 2026-12-29: The Honoured Dead 4.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Full Life",
+    "Accuracy",
+    "Bleed"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Honoured Dead",
+    "Heightened Accuracy II",
+    "First Blood",
+    "Surprise Attack"
+  ],
+  "keyUniques": [
+    "The Honoured Dead"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Amazon",
+    "Shadow",
+    "Assassin",
+    "Ranger",
+    "Deadeye",
+    "The Honoured Dead",
+    "Heightened Accuracy II",
+    "First Blood",
+    "Surprise Attack",
+    "Opening Move",
+    "Seske's Spoon"
+  ],
+  "flow": [
+    [
+      "Fully Armour Break target",
+      "[[The Honoured Dead]] marks enemy as on Full Life (500–750 break on crit)"
+    ],
+    [
+      "Drop Accuracy gears with [[Heightened Accuracy II]]",
+      "Attacks can NEVER miss against Full-Life targets!"
+    ],
+    [
+      "Stack Full-Life debuffs",
+      "[[First Blood]] (Bleed) + [[Surprise Attack]] (Blind) + [[Opening Move]] / [[Seske's Spoon]] (Daze)"
+    ]
+  ],
+  "mechanics": [
+    "Three cheap supports unlock at once on Armour-Broken bosses: [[Heightened Accuracy II]] eliminates miss chance without capping Accuracy, [[First Blood]] sharply lifts Bleed chance, and [[Surprise Attack]] maintains permanent Blind.",
+    "On dagger/ambush setups, [[Seske's Spoon]] adds <code>+8% base Crit</code>, <code>100% inc Crit with Ambushing Skills</code>, and Daze on Full-Life hits."
+  ],
+  "caveats": [
+    "<b>Chicken-and-egg warning:</b> [[Heightened Accuracy II]] only guarantees hits <i>after</i> the target is Full Life / Armour Broken — your initial crit to break Armour still uses real Accuracy!",
+    "<b>Name collision:</b> <code>First Blood</code> exists as both a Support Gem (Bleed on Full Life) and an Assassin ascendancy notable (<code>Grants Skill: Bloodstalker</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-always-full-life-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
