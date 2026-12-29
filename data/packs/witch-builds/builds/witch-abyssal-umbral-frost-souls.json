@@ -47,7 +47,16 @@
     "Eviscerate",
     "Agnar",
     "Greentusk",
-    "Abyssal Lich"
+    "Abyssal Lich",
+    "Pure Energy",
+    "Dampening Shield",
+    "Melding",
+    "Breath of Ice",
+    "Lord of Horrors",
+    "Giant's Blood",
+    "Incessant Cacophony",
+    "Crystalline Phylactery",
+    "Rupture the Flesh"
   ],
   "flow": [
     [
@@ -91,14 +100,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-abyssal-umbral-frost-souls.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: __Elfriede__ (Abyssal Lich L96)",
+      "url": "https://poe.ninja/poe2/pob/34b3d",
+      "kind": "pob"
+    },
     {
       "label": "__Elfriede__ (Lv96 Abyssal Lich)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/zetto46-0080/__Elfriede__",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased maximum Energy Shield / 10% reduced maximum Mana"
+          },
+          {
+            "name": "Breath of Ice",
+            "distance": "d=11",
+            "note": "Damage Penetrates 15% Cold Resistance / +10 to Intelligence"
+          },
+          {
+            "name": "Lord of Horrors",
+            "distance": "d=21 · Anoint",
+            "note": "Anoint: Isolation → Isolation → Ire — 12% increased Reservation Efficiency of Minion Skills"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=28",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (__Elfriede__, Abyssal Lich L96)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b3d): 854,888 Combined DPS, 27,045 EHP (1,569 Life / 8,660 ES, 212 Spirit).",
+        "nodes": [
+          {
+            "name": "Incessant Cacophony",
+            "distance": "Ascendancy",
+            "note": "Allocated on __Elfriede__ (Eviscerate)."
+          },
+          {
+            "name": "Crystalline Phylactery",
+            "distance": "Ascendancy",
+            "note": "Allocated on __Elfriede__ (Eviscerate)."
+          },
+          {
+            "name": "Rupture the Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on __Elfriede__ (Eviscerate)."
+          },
+          {
+            "name": "Umbral Well",
+            "distance": "Ascendancy",
+            "note": "Allocated on __Elfriede__ (Eviscerate)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

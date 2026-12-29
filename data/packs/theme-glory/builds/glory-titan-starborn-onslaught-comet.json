@@ -48,7 +48,15 @@
     "Magnified Area II",
     "Hourglass",
     "Earthbreaker",
-    "Hulking Form"
+    "Hulking Form",
+    "Brutal",
+    "Relentless",
+    "Devastation",
+    "Reverberating Impact",
+    "Smash",
+    "Giant's Blood",
+    "Ancestral Empowerment",
+    "Colossal Capacity"
   ],
   "flow": [
     [
@@ -92,9 +100,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-titan-starborn-onslaught-comet.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: RealSoreThumbs (Titan L91)",
+      "url": "https://poe.ninja/poe2/pob/34b30",
+      "kind": "pob"
+    },
     {
       "label": "RealSoreThumbs (Lv91 Titan)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dycrete-3375/RealSoreThumbs",
@@ -106,5 +119,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          },
+          {
+            "name": "Relentless",
+            "distance": "d=5",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          },
+          {
+            "name": "Devastation",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Reverberating Impact",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks / Break 25% increased Armour"
+          },
+          {
+            "name": "Smash",
+            "distance": "d=7",
+            "note": "20% increased Melee Damage / 40% increased Damage against Heavy Stunned enemies"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=16",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (RealSoreThumbs, Titan L91)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b30): 221,667 Combined DPS, 19,462 EHP (1,930 Life / 387 ES, 184 Spirit).",
+        "nodes": [
+          {
+            "name": "Ancestral Empowerment",
+            "distance": "Ascendancy",
+            "note": "Allocated on RealSoreThumbs (Hammer of the Gods)."
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on RealSoreThumbs (Hammer of the Gods)."
+          },
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "Allocated on RealSoreThumbs (Hammer of the Gods)."
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Allocated on RealSoreThumbs (Hammer of the Gods)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

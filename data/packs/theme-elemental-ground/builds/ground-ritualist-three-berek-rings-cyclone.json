@@ -47,7 +47,13 @@
     "Mystic Attunement",
     "Intricate Sigils",
     "Wildwood Persistence",
-    "Perpetual Motion"
+    "Perpetual Motion",
+    "Eagle Eye",
+    "Harness the Elements",
+    "Intense Dose",
+    "Prolonged Assault",
+    "Crimson Assault",
+    "Ether Flow"
   ],
   "flow": [
     [
@@ -91,9 +97,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-ritualist-three-berek-rings-cyclone.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Hydrocyclonic (Ritualist L91)",
+      "url": "https://poe.ninja/poe2/pob/34b2b",
+      "kind": "pob"
+    },
     {
       "label": "HateThatIloveYOu (Lv92 Ritualist)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tyurrew-3564/HateThatIloveYOu",
@@ -105,5 +116,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Eagle Eye",
+            "distance": "d=7",
+            "note": "10% increased Accuracy Rating / +30 to Accuracy Rating"
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
+          },
+          {
+            "name": "Intense Dose",
+            "distance": "d=11",
+            "note": "20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies"
+          },
+          {
+            "name": "Prolonged Assault",
+            "distance": "d=11",
+            "note": "16% increased Attack Damage / 16% increased Skill Effect Duration / Buffs on you expire 10% slower"
+          },
+          {
+            "name": "Crimson Assault",
+            "distance": "d=12",
+            "note": "Bleeding you inflict is Aggravated; Base Bleeding Duration is 1 second; 50% more Magnitude of Bleeding you inflict"
+          },
+          {
+            "name": "Ether Flow",
+            "distance": "d=23 · Anoint",
+            "note": "Anoint: Envy → Greed → Envy — 25% reduced Mana Regeneration Rate while stationary / 50% increased Mana Regeneration Rate while moving / 5% reduced Movement Speed Penalty …"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Hydrocyclonic, Ritualist L91)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b2b): 13,796 EHP (2,897 Life / 0 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Intricate Sigils",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hydrocyclonic (Rain of Steel)."
+          },
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hydrocyclonic (Rain of Steel)."
+          },
+          {
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hydrocyclonic (Rain of Steel)."
+          },
+          {
+            "name": "Wildwood Persistence",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hydrocyclonic (Rain of Steel)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Eagle Eye",
+            "distance": "d=7",
+            "note": "10% increased Accuracy Rating / +30 to Accuracy Rating"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

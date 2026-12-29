@@ -44,7 +44,15 @@
     "Fist of War II",
     "Aftershock II",
     "Heft",
-    "Magnified Area II"
+    "Magnified Area II",
+    "Hard to Kill",
+    "Backup Plan",
+    "Colossal Weapon",
+    "Iron Reflexes",
+    "Giant's Blood",
+    "Material Solidification",
+    "Glorious Entrance",
+    "Esteemed Mentor"
   ],
   "flow": [
     [
@@ -88,9 +96,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-knight-hammer-of-the-gods-flask.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: ShirubaCharioto (Knight L93)",
+      "url": "https://poe.ninja/poe2/pob/34b07",
+      "kind": "pob"
+    },
     {
       "label": "ShirubaCharioto (Lv93 Knight)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lure-0054/ShirubaCharioto",
@@ -102,5 +115,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+          },
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Material Solidification",
+            "distance": "d=23 · Anoint",
+            "note": "Anoint: Envy → Envy → Isolation — Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (ShirubaCharioto, Knight L93)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b07): 311,379 Combined DPS, 48,280 EHP (3,001 Life / 491 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Glorious Entrance",
+            "distance": "Ascendancy",
+            "note": "Allocated on ShirubaCharioto (Eviscerate)."
+          },
+          {
+            "name": "Honourbound",
+            "distance": "Ascendancy",
+            "note": "Allocated on ShirubaCharioto (Eviscerate)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on ShirubaCharioto (Eviscerate)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on ShirubaCharioto (Eviscerate)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

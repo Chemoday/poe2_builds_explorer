@@ -28,6 +28,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Aerith_Merc (Witchhunter L92)",
+      "url": "https://poe.ninja/poe2/pob/34b0d",
+      "kind": "pob"
+    },
+    {
       "label": "Aerith_Merc (Witchhunter L92, 50.4k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/D_Renn-5463/Aerith_Merc",
       "kind": "ninja"
@@ -61,7 +66,14 @@
     "Payload",
     "Zealous Inquisition",
     "Obsessive Rituals",
-    "Ceremonial Ablution"
+    "Ceremonial Ablution",
+    "Remorseless",
+    "Ricochet",
+    "Specialised Shots",
+    "Heavy Ammunition",
+    "Adrenaline Rush",
+    "Rhythm of Ice",
+    "Pitiless Killer"
   ],
   "flow": [
     [
@@ -99,7 +111,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-explosive-grenade-crimson.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Ricochet",
+            "distance": "d=8",
+            "note": "15% increased Projectile Damage / Projectiles have 10% chance to Chain an additional time from terrain"
+          },
+          {
+            "name": "Specialised Shots",
+            "distance": "d=9",
+            "note": "15% increased Bolt Speed / 20% increased Damage with Crossbows"
+          },
+          {
+            "name": "Heavy Ammunition",
+            "distance": "d=10",
+            "note": "40% increased Projectile Stun Buildup / 5% reduced Attack Speed / 40% increased Projectile Damage"
+          },
+          {
+            "name": "Adrenaline Rush",
+            "distance": "d=11",
+            "note": "4% increased Movement Speed if you've Killed Recently / 8% increased Attack Speed if you've killed Recently"
+          },
+          {
+            "name": "Rhythm of Ice",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Guilt → Ire → Guilt — 20% increased Cold Damage / 5% Surpassing chance per monster Power for Freeze you inflict to be Consumable +1 time before being removed"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Aerith_Merc, Witchhunter L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b0d): 21,342 Combined DPS, 50,436 EHP (1,619 Life / 82 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Ceremonial Ablution",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aerith_Merc (Explosive Grenade)."
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aerith_Merc (Explosive Grenade)."
+          },
+          {
+            "name": "Obsessive Rituals",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aerith_Merc (Explosive Grenade)."
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aerith_Merc (Explosive Grenade)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -43,7 +43,16 @@
     "Fangs of Frost",
     "Whirling Slash",
     "Blood Rage",
-    "Lightning Spear"
+    "Lightning Spear",
+    "Escape Velocity",
+    "Harness the Elements",
+    "Precision Salvo",
+    "Catalysis",
+    "Primal Sundering",
+    "Crystal Elixir",
+    "Critical Strike",
+    "In for the Kill",
+    "Predatory Instinct"
   ],
   "flow": [
     [
@@ -87,14 +96,94 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-amazon-spear-floor-painter.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: NikkiHEAVYfishPetter (Amazon L92)",
+      "url": "https://poe.ninja/poe2/pob/34b29",
+      "kind": "pob"
+    },
     {
       "label": "NikkiHEAVYfishPetter (Lv92 Amazon)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nikki01kat01-1353/NikkiHEAVYfishPetter",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
+          },
+          {
+            "name": "Precision Salvo",
+            "distance": "d=12",
+            "note": "12% increased Accuracy Rating / 6% increased Attack Speed / 8% increased Projectile Speed"
+          },
+          {
+            "name": "Catalysis",
+            "distance": "d=13",
+            "note": "20% increased Elemental Damage with Attacks / 5% of Physical Damage from Hits taken as Damage of a Random Element"
+          },
+          {
+            "name": "Primal Sundering",
+            "distance": "d=13",
+            "note": "Damage Penetrates 12% Elemental Resistances / 8% increased Area of Effect for Attacks"
+          },
+          {
+            "name": "Crystal Elixir",
+            "distance": "d=15",
+            "note": "50% increased Elemental Damage with Attack Skills if you've used a Flask in the past 8 seconds"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (NikkiHEAVYfishPetter, Amazon L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b29): 344,887 Combined DPS, 8,154 EHP (1,764 Life / 889 ES, 194 Spirit).",
+        "nodes": [
+          {
+            "name": "Critical Strike",
+            "distance": "Ascendancy",
+            "note": "Allocated on NikkiHEAVYfishPetter (Lightning Spear)."
+          },
+          {
+            "name": "In for the Kill",
+            "distance": "Ascendancy",
+            "note": "Allocated on NikkiHEAVYfishPetter (Lightning Spear)."
+          },
+          {
+            "name": "Predatory Instinct",
+            "distance": "Ascendancy",
+            "note": "Allocated on NikkiHEAVYfishPetter (Lightning Spear)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

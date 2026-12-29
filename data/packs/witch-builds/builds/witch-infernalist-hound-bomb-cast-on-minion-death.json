@@ -46,7 +46,16 @@
     "Mentorship",
     "Last Gasp",
     "Infernal Legion II",
-    "Meat Shield II"
+    "Meat Shield II",
+    "Critical Overload",
+    "Echoing Flames",
+    "Mind Over Matter",
+    "Eldritch Battery",
+    "Spring Well",
+    "Altered Flesh",
+    "Demonic Possession",
+    "Pyromantic Pact",
+    "Beidat's Gaze"
   ],
   "flow": [
     [
@@ -90,14 +99,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-infernalist-hound-bomb-cast-on-minion-death.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Aemeathcc (Infernalist L98)",
+      "url": "https://poe.ninja/poe2/pob/34b3f",
+      "kind": "pob"
+    },
     {
       "label": "Aemeathcc (Lv98 Infernalist)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Vira-7106/Aemeathcc",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          },
+          {
+            "name": "Empowering Remains",
+            "distance": "d=10",
+            "note": "40% increased Spell Damage if a Minion has been killed Recently"
+          },
+          {
+            "name": "Echoing Flames",
+            "distance": "d=11",
+            "note": "30% increased Elemental Damage if you've Ignited an Enemy Recently"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Spring Well",
+            "distance": "d=28 · Anoint",
+            "note": "Anoint: Guilt → Guilt → Despair — 30% increased Life Recovery from Flasks / 10% of Life Recovery from Flasks also applies to Mana"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Aemeathcc, Infernalist L98)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b3f): 121,174 Combined DPS, 12,660 EHP (1,501 Life / 0 ES, 373 Spirit).",
+        "nodes": [
+          {
+            "name": "Altered Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aemeathcc (Geyser)."
+          },
+          {
+            "name": "Demonic Possession",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aemeathcc (Geyser)."
+          },
+          {
+            "name": "Pyromantic Pact",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aemeathcc (Geyser)."
+          },
+          {
+            "name": "Beidat's Gaze",
+            "distance": "Ascendancy",
+            "note": "Allocated on Aemeathcc (Geyser)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

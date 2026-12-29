@@ -34,6 +34,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Grimdawnbetter (Invoker L97)",
+      "url": "https://poe.ninja/poe2/pob/34b14",
+      "kind": "pob"
+    },
+    {
       "label": "Grimdawnbetter (Invoker L97, ref)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/rafaelk27-7909/Grimdawnbetter",
       "kind": "ninja"
@@ -64,7 +69,17 @@
     "Gloomform",
     "Edyrn's Tusks",
     "Leap Slam",
-    "Running Assault"
+    "Running Assault",
+    "Flow Like Water",
+    "Step Like Mist",
+    "Essence of the Mountain",
+    "Arcane Archery",
+    "Touch the Arcane",
+    "Impact Area",
+    "I am the Thunder...",
+    "Lead me through Grace...",
+    "...and I Shall Rage",
+    "...and Protect me from Harm"
   ],
   "flow": [
     [
@@ -102,7 +117,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/dodge-surefooted-sigil-agility-sprint-buffs.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Essence of the Mountain",
+            "distance": "d=7",
+            "note": "Gain 5% of Damage as Extra Cold Damage / 20% increased Freeze Buildup"
+          },
+          {
+            "name": "Arcane Archery",
+            "distance": "d=11",
+            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
+          },
+          {
+            "name": "Touch the Arcane",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Despair → Isolation → Suffering — 40% increased effect of Arcane Surge on you"
+          },
+          {
+            "name": "Impact Area",
+            "distance": "d=29 · Anoint",
+            "note": "Anoint: Paranoia → Envy → Disgust — 12% increased Area of Effect for Attacks / 12% increased Area of Effect if you have Stunned an Enemy Recently"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Grimdawnbetter, Invoker L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b14): 490,042 Combined DPS, 21,894 EHP (1,930 Life / 5,299 ES, 201 Spirit).",
+        "nodes": [
+          {
+            "name": "I am the Thunder...",
+            "distance": "Ascendancy",
+            "note": "Allocated on Grimdawnbetter (Thunderous Impact)."
+          },
+          {
+            "name": "Lead me through Grace...",
+            "distance": "Ascendancy",
+            "note": "Allocated on Grimdawnbetter (Thunderous Impact)."
+          },
+          {
+            "name": "...and I Shall Rage",
+            "distance": "Ascendancy",
+            "note": "Allocated on Grimdawnbetter (Thunderous Impact)."
+          },
+          {
+            "name": "...and Protect me from Harm",
+            "distance": "Ascendancy",
+            "note": "Allocated on Grimdawnbetter (Thunderous Impact)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

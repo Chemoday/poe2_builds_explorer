@@ -67,7 +67,10 @@
     "Ice Bite II",
     "Verglas",
     "Deliberation",
-    "Hysseg's Claw"
+    "Hysseg's Claw",
+    "Raw Power",
+    "Practiced Signs",
+    "Split Shot"
   ],
   "flow": [
     [
@@ -109,12 +112,102 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-oracle-unseen-frostbolt-dd.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=11",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Blackflame Covenant",
+            "distance": "d=16",
+            "note": "Fire Spells Convert 100% of Fire Damage to Chaos Damage; Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes; Ig…"
+          },
+          {
+            "name": "Ritual Cadence",
+            "distance": "d=18",
+            "note": "Invocation Skills instead Trigger Spells every 2 seconds; Invocation Skills cannot gain Energy while Triggering Spells; Invoked Spells consu…"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=20",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=23",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Split Shot",
+            "distance": "d=32 · Anoint",
+            "note": "Anoint: Ire → Fear → Paranoia — Projectiles have 75% chance for an additional Projectile when Forking"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (eventest, Oracle L95)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b01): 23,772 EHP (1 Life / 10,286 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "The Unseen Path",
+            "distance": "Ascendancy",
+            "note": "Allocated on eventest (Frostbolt)."
+          },
+          {
+            "name": "Entwined Realities",
+            "distance": "Ascendancy",
+            "note": "Allocated on eventest (Frostbolt)."
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Allocated on eventest (Frostbolt)."
+          },
+          {
+            "name": "Forced Outcome",
+            "distance": "Ascendancy",
+            "note": "Allocated on eventest (Frostbolt)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: eventest (Oracle L95)",
+      "url": "https://poe.ninja/poe2/pob/34b01",
+      "kind": "pob"
+    },
     {
       "label": "eventest (Oracle L95, CI Frostbolt, 23.8k EHP, 187k DPS)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NoIDontThinkSo-6415/eventest",

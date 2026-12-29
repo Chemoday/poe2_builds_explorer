@@ -28,6 +28,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: มืดดับ (Ritualist L90)",
+      "url": "https://poe.ninja/poe2/pob/34b0c",
+      "kind": "pob"
+    },
+    {
       "label": "มืดดับ (Ritualist L90, 4.9k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/player001-2661/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%94%E0%B8%B1%E0%B8%9A",
       "kind": "ninja"
@@ -62,7 +67,12 @@
     "Chaos Inoculation",
     "Eldritch Battery",
     "As the Whispers Demand",
-    "Devotion to the King"
+    "Devotion to the King",
+    "Harness the Elements",
+    "Killer Instinct",
+    "Mystical Rage",
+    "Mystic Attunement",
+    "Unfurled Finger"
   ],
   "flow": [
     [
@@ -101,7 +111,92 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-ritualist-mace-strike-lowlife-empyrean.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
+          },
+          {
+            "name": "Killer Instinct",
+            "distance": "d=16",
+            "note": "40% increased Attack Damage while on Full Life / 60% increased Attack Damage while on Low Life"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=21",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=22",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=25",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=28",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Mystical Rage",
+            "distance": "d=37 · Anoint",
+            "note": "Anoint: Isolation → Greed → Envy — Every Rage also grants 2% increased Spell Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (มืดดับ, Ritualist L90)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b0c): 7,792 Combined DPS, 4,915 EHP (1 Life / 0 ES, 161 Spirit).",
+        "nodes": [
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "Allocated on มืดดับ (Mace Strike)."
+          },
+          {
+            "name": "As the Whispers Demand",
+            "distance": "Ascendancy",
+            "note": "Allocated on มืดดับ (Mace Strike)."
+          },
+          {
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "Allocated on มืดดับ (Mace Strike)."
+          },
+          {
+            "name": "Devotion to the King",
+            "distance": "Ascendancy",
+            "note": "Allocated on มืดดับ (Mace Strike)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

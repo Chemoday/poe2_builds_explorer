@@ -48,7 +48,17 @@
     "Ancestral Call II",
     "Burgeon II",
     "Momentum",
-    "Berek's Grip"
+    "Berek's Grip",
+    "Full Counter",
+    "Blistering Sandstorm",
+    "Colossal Weapon",
+    "Unwavering Stance",
+    "Blood Magic",
+    "Bestial Rage",
+    "Weapon Mastery: Conviction",
+    "Weapon Mastery: Consideration",
+    "Formative Years",
+    "Traditions of Combat"
   ],
   "flow": [
     [
@@ -92,14 +102,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-master-wake-of-destruction-cyclone.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: SpinToGamba (Master at Arms L96)",
+      "url": "https://poe.ninja/poe2/pob/34af4",
+      "kind": "pob"
+    },
     {
       "label": "SpinToGamba (Lv96 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Xenorai-7105/SpinToGamba",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Full Counter",
+            "distance": "d=9",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          },
+          {
+            "name": "Blistering Sandstorm",
+            "distance": "d=11",
+            "note": "5% increased Physical Damage per Blinded Enemy in your Presence"
+          },
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          },
+          {
+            "name": "Unwavering Stance",
+            "distance": "d=15",
+            "note": "Cannot be Light Stunned; Hits taken while Sprinting only cause 35% Heavy Stun buildup; Movement Speed bonus from Sprinting is halved"
+          },
+          {
+            "name": "Blood Magic",
+            "distance": "d=21",
+            "note": "You have no Mana; Skill Mana Costs Converted to Life Costs"
+          },
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Ire → Disgust → Fear — Every 10 Rage also grants 12% increased Physical Damage / Gain 1 Rage on Melee Hit"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (SpinToGamba, Master at Arms L96)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34af4): 41,281 Combined DPS, 16,367 EHP (2,851 Life / 728 ES, 114 Spirit).",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Conviction",
+            "distance": "Ascendancy",
+            "note": "Allocated on SpinToGamba (Cyclone)."
+          },
+          {
+            "name": "Weapon Mastery: Consideration",
+            "distance": "Ascendancy",
+            "note": "Allocated on SpinToGamba (Cyclone)."
+          },
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on SpinToGamba (Cyclone)."
+          },
+          {
+            "name": "Traditions of Combat",
+            "distance": "Ascendancy",
+            "note": "Allocated on SpinToGamba (Cyclone)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Full Counter",
+            "distance": "d=9",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

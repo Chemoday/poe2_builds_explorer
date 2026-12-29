@@ -46,7 +46,15 @@
     "Blood of the Arena",
     "Sable Edge",
     "Kaom's Heart",
-    "The Empty Roar"
+    "The Empty Roar",
+    "Devastation",
+    "Heavy Weaponry",
+    "Colossal Weapon",
+    "Iron Reflexes",
+    "Bestial Rage",
+    "Formative Years",
+    "Weapon Mastery: Ruin",
+    "Traditions of Combat"
   ],
   "flow": [
     [
@@ -90,9 +98,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-master-greentusk-eviscerate.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: ใจฟูววว (Master at Arms L93)",
+      "url": "https://poe.ninja/poe2/pob/34b08",
+      "kind": "pob"
+    },
     {
       "label": "ДункакМакЛауд (Lv97 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nova1302-1718/%D0%94%D1%83%D0%BD%D0%BA%D0%B0%D0%BA%D0%9C%D0%B0%D0%BA%D0%9B%D0%B0%D1%83%D0%B4",
@@ -104,5 +117,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Devastation",
+            "distance": "d=9",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Heavy Weaponry",
+            "distance": "d=10",
+            "note": "15% increased Melee Damage / +15 to Strength / 15% increased Stun Buildup with Melee Damage"
+          },
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Ire → Disgust → Fear — Every 10 Rage also grants 12% increased Physical Damage / Gain 1 Rage on Melee Hit"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (ใจฟูววว, Master at Arms L93)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b08): 3,707,315 Combined DPS, 17,303 EHP (5,791 Life / 0 ES, 0 Spirit).",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Conviction",
+            "distance": "Ascendancy",
+            "note": "Allocated on ใจฟูววว (Eviscerate)."
+          },
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on ใจฟูววว (Eviscerate)."
+          },
+          {
+            "name": "Weapon Mastery: Ruin",
+            "distance": "Ascendancy",
+            "note": "Allocated on ใจฟูววว (Eviscerate)."
+          },
+          {
+            "name": "Traditions of Combat",
+            "distance": "Ascendancy",
+            "note": "Allocated on ใจฟูววว (Eviscerate)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Devastation",
+            "distance": "d=9",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

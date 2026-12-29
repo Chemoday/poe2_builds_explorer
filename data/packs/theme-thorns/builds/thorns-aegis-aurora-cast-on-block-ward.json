@@ -32,6 +32,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Manifester (Acolyte of Chayula L96)",
+      "url": "https://poe.ninja/poe2/pob/34b37",
+      "kind": "pob"
+    },
+    {
       "label": "Manifester (Acolyte L96, Cast on Block ref)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/goldhuan-6701/Manifester",
       "kind": "ninja"
@@ -62,7 +67,17 @@
     "Magma Barrier",
     "The Anvil",
     "Hunker Down",
-    "Vigilance"
+    "Vigilance",
+    "Flow Like Water",
+    "Zone of Control",
+    "Eldritch Battery",
+    "Withering Disintegration",
+    "Whispers of Doom",
+    "Dominion",
+    "Archon of Chayula",
+    "Waking Dream",
+    "Lucid Dreaming",
+    "Chayula's Gift"
   ],
   "flow": [
     [
@@ -100,7 +115,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-aegis-aurora-cast-on-block-ward.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "10% increased Curse Magnitudes / 20% increased Area of Effect of Curses / Enemies you Curse are Hindered, with 15% reduced Movement Speed"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          },
+          {
+            "name": "Dominion",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Contempt → Suffering → Isolation — Archon Buffs have no recovery period after you lose one / 66% less effect of Archon Buffs on you"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Manifester, Acolyte of Chayula L96)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b37): 29,624 EHP (2,456 Life / 0 ES, 166 Spirit).",
+        "nodes": [
+          {
+            "name": "Archon of Chayula",
+            "distance": "Ascendancy",
+            "note": "Allocated on Manifester (Thunderstorm)."
+          },
+          {
+            "name": "Waking Dream",
+            "distance": "Ascendancy",
+            "note": "Allocated on Manifester (Thunderstorm)."
+          },
+          {
+            "name": "Lucid Dreaming",
+            "distance": "Ascendancy",
+            "note": "Allocated on Manifester (Thunderstorm)."
+          },
+          {
+            "name": "Chayula's Gift",
+            "distance": "Ascendancy",
+            "note": "Allocated on Manifester (Thunderstorm)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

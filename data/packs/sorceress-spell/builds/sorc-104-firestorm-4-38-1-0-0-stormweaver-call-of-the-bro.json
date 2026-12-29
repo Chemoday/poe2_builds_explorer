@@ -13,7 +13,9 @@
     "Disciple of Varashta"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -69,7 +71,14 @@
     "Nascent Hope",
     "The Fall of the Axe",
     "Lavianga's Spirits",
-    "Pale Sovereign's Demand"
+    "Pale Sovereign's Demand",
+    "Pure Energy",
+    "Raw Power",
+    "Dampening Shield",
+    "Instruments of Power",
+    "Barya of Navira",
+    "Navira's Well",
+    "The Fourth Teaching"
   ],
   "flow": [
     [
@@ -110,12 +119,97 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-104-firestorm-4-38-1-0-0-stormweaver-call-of-the-bro.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Elemental Equilibrium",
+            "distance": "d=16",
+            "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea…"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Thin Ice",
+            "distance": "d=17 · Anoint",
+            "note": "Anoint: Suffering → Ire → Greed — 50% increased Damage with Hits against Frozen Enemies / 20% increased Freeze Buildup"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (MrTitan_Sorc, Disciple of Varashta L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b18): 101,832 Combined DPS, 18,747 EHP (1 Life / 6,702 ES, 166 Spirit).",
+        "nodes": [
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "Allocated on MrTitan_Sorc (Firestorm)."
+          },
+          {
+            "name": "Barya of Navira",
+            "distance": "Ascendancy",
+            "note": "Allocated on MrTitan_Sorc (Firestorm)."
+          },
+          {
+            "name": "Navira's Well",
+            "distance": "Ascendancy",
+            "note": "Allocated on MrTitan_Sorc (Firestorm)."
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "Allocated on MrTitan_Sorc (Firestorm)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: MrTitan_Sorc (Disciple of Varashta L92)",
+      "url": "https://poe.ninja/poe2/pob/34b18",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: 只會玩法師 (Stormweaver L97)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gldmyin-6061/%E5%8F%AA%E6%9C%83%E7%8E%A9%E6%B3%95%E5%B8%AB",

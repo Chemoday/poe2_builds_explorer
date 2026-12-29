@@ -49,7 +49,17 @@
     "Consistent Intake",
     "Reverberating Parry",
     "Infiltrator",
-    "Shadow"
+    "Shadow",
+    "Eye for Trouble",
+    "Staunching",
+    "Briny Carapace",
+    "Concussive Attack",
+    "Withering Disintegration",
+    "Void",
+    "Target: Cadigan's Forge",
+    "Stolen Sight",
+    "Leave No Trace",
+    "Expert Planning"
   ],
   "flow": [
     [
@@ -89,10 +99,95 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-magi",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/parry-infiltrator-silverthorne-crit-weakness.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Eye for Trouble",
+            "distance": "d=9",
+            "note": "30% increased Damage against High Alert Enemies / 30% increased Flask Charges gained on kill from High Alert Enemies"
+          },
+          {
+            "name": "Staunching",
+            "distance": "d=9",
+            "note": "Life Flasks gain 0.25 charges per Second / +10 to Strength"
+          },
+          {
+            "name": "Briny Carapace",
+            "distance": "d=10",
+            "note": "100% increased Stun Threshold for each time you've been Stunned Recently"
+          },
+          {
+            "name": "Concussive Attack",
+            "distance": "d=11",
+            "note": "25% increased Attack Damage / 15% increased Stun Buildup"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Void",
+            "distance": "d=20 · Anoint",
+            "note": "Anoint: Isolation → Ire → Disgust — 29% increased Chaos Damage / Enemies you Curse have -3% to Chaos Resistance"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Mullematsch, Infiltrator L94)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b15): 17,596 EHP (1,550 Life / 0 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Allocated on Mullematsch (Nightmare)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Allocated on Mullematsch (Nightmare)."
+          },
+          {
+            "name": "Leave No Trace",
+            "distance": "Ascendancy",
+            "note": "Allocated on Mullematsch (Nightmare)."
+          },
+          {
+            "name": "Expert Planning",
+            "distance": "Ascendancy",
+            "note": "Allocated on Mullematsch (Nightmare)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Eye for Trouble",
+            "distance": "d=9",
+            "note": "30% increased Damage against High Alert Enemies / 30% increased Flask Charges gained on kill from High Alert Enemies"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mullematsch (Infiltrator L94)",
+      "url": "https://poe.ninja/poe2/pob/34b15",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: Mullematsch (Infiltrator L94)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Mullematsch-1240/Mullematsch",

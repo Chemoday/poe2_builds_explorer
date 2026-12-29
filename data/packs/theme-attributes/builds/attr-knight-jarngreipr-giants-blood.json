@@ -40,7 +40,15 @@
     "Jarngreipr",
     "Giant's Blood",
     "Eviscerate",
-    "Chernobog's Pillar"
+    "Chernobog's Pillar",
+    "Colossal Weapon",
+    "Curved Weapon",
+    "Paranoia",
+    "Blazing Arms",
+    "Bestial Rage",
+    "Bannerlord",
+    "Esteemed Mentor",
+    "Lead the Crusade"
   ],
   "flow": [
     [
@@ -84,9 +92,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-knight-jarngreipr-giants-blood.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Krepel_Cyc (Knight L97)",
+      "url": "https://poe.ninja/poe2/pob/34b23",
+      "kind": "pob"
+    },
     {
       "label": "Krepel_Cyc (Lv97 Knight)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/krepel-1656/Krepel_Cyc",
@@ -98,5 +111,80 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          },
+          {
+            "name": "Curved Weapon",
+            "distance": "d=11",
+            "note": "15% increased Accuracy Rating / +10 to Dexterity"
+          },
+          {
+            "name": "Paranoia",
+            "distance": "d=11",
+            "note": "50% increased Surrounded Area of Effect"
+          },
+          {
+            "name": "Blazing Arms",
+            "distance": "d=12",
+            "note": "16% increased Fire Damage / 16% increased Attack Damage / 30% increased Flammability Magnitude"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Ire → Disgust → Fear — Every 10 Rage also grants 12% increased Physical Damage / Gain 1 Rage on Melee Hit"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Krepel_Cyc, Knight L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b23): 3,129,056 Combined DPS, 22,142 EHP (2,459 Life / 0 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on Krepel_Cyc (Eviscerate)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on Krepel_Cyc (Eviscerate)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on Krepel_Cyc (Eviscerate)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

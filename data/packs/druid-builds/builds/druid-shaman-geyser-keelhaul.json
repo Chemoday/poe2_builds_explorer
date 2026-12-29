@@ -59,7 +59,12 @@
     "Furious Wellspring",
     "Wisdom of the Maji",
     "Druidic Champion",
-    "Whispers of Doom"
+    "Whispers of Doom",
+    "Raw Power",
+    "Lasting Incantations",
+    "Elemental Force",
+    "Mental Perseverance",
+    "Waters of Life"
   ],
   "flow": [
     [
@@ -101,12 +106,97 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-geyser-keelhaul.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Lasting Incantations",
+            "distance": "d=10",
+            "note": "20% increased Spell Damage / 15% increased Skill Effect Duration"
+          },
+          {
+            "name": "Elemental Force",
+            "distance": "d=12",
+            "note": "20% increased Elemental Damage / +3% to all Elemental Resistances"
+          },
+          {
+            "name": "Mental Perseverance",
+            "distance": "d=14",
+            "note": "10% of Damage is taken from Mana before Life / +15 to Intelligence"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=21",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Waters of Life",
+            "distance": "d=33 · Anoint",
+            "note": "Anoint: Greed → Fear → Disgust — Recover 3% of maximum Life when you use a Mana Flask / Mana Flasks gain 0.25 charges per Second"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (keythujar, Shaman L93)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b05): 174,764 Combined DPS, 13,547 EHP (1,366 Life / 0 ES, 220 Spirit).",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "Allocated on keythujar (Geyser)."
+          },
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Allocated on keythujar (Geyser)."
+          },
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "Ascendancy",
+            "note": "Allocated on keythujar (Geyser)."
+          },
+          {
+            "name": "Druidic Champion",
+            "distance": "Ascendancy",
+            "note": "Allocated on keythujar (Geyser)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: keythujar (Shaman L93)",
+      "url": "https://poe.ninja/poe2/pob/34b05",
+      "kind": "pob"
+    },
     {
       "label": "keythujar (Shaman L93, 13.5k EHP, 174.7k DPS)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/keytt-7534/keythujar",

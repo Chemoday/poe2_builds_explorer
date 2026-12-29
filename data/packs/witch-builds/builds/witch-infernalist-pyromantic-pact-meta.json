@@ -52,7 +52,14 @@
     "Frost Bomb",
     "Elemental Weakness",
     "Reverie",
-    "Blueflame Bracers"
+    "Blueflame Bracers",
+    "Open Mind",
+    "Practiced Signs",
+    "Critical Overload",
+    "Potent Incantation",
+    "Wellspring",
+    "Vassal of K'Tash",
+    "Altered Flesh"
   ],
   "flow": [
     [
@@ -96,9 +103,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-infernalist-pyromantic-pact-meta.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: GoblinDeez_ (Infernalist L97)",
+      "url": "https://poe.ninja/poe2/pob/34b1c",
+      "kind": "pob"
+    },
     {
       "label": "GoblinDeez_ (Lv97 Infernalist)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/bvidac1-3581/GoblinDeez_",
@@ -115,5 +127,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Open Mind",
+            "distance": "d=7",
+            "note": "25% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": "d=11",
+            "note": "30% increased Spell Damage / 5% reduced Cast Speed"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Wellspring",
+            "distance": "d=28 · Anoint",
+            "note": "Anoint: Disgust → Greed → Guilt — 40% increased Mana Recovery from Flasks / 30% of Mana Recovery from Flasks also applies to Life"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (GoblinDeez_, Infernalist L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b1c): 247,411 Combined DPS, 15,401 EHP (1,890 Life / 0 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Vassal of K'Tash",
+            "distance": "Ascendancy",
+            "note": "Allocated on GoblinDeez_ (Arc)."
+          },
+          {
+            "name": "Altered Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on GoblinDeez_ (Arc)."
+          },
+          {
+            "name": "Pyromantic Pact",
+            "distance": "Ascendancy",
+            "note": "Allocated on GoblinDeez_ (Arc)."
+          },
+          {
+            "name": "Beidat's Gaze",
+            "distance": "Ascendancy",
+            "note": "Allocated on GoblinDeez_ (Arc)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Open Mind",
+            "distance": "d=7",
+            "note": "25% increased Mana Regeneration Rate"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

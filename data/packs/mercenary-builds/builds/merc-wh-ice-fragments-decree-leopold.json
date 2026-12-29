@@ -30,6 +30,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: WEEBAYAYA (Witchhunter L92)",
+      "url": "https://poe.ninja/poe2/pob/34b10",
+      "kind": "pob"
+    },
+    {
       "label": "WEEBAYAYA (Witchhunter L92, 39.0k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Beast__666-5085/WEEBAYAYA",
       "kind": "ninja"
@@ -55,7 +60,14 @@
     "Fragmentation Rounds",
     "Obsessive Rituals",
     "Ceremonial Ablution",
-    "Zealous Inquisition"
+    "Zealous Inquisition",
+    "Battle-hardened",
+    "Remorseless",
+    "Feel no Pain",
+    "Ricochet",
+    "Saqawal's Hide",
+    "Saqawal's Talon",
+    "Pitiless Killer"
   ],
   "flow": [
     [
@@ -93,7 +105,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-ice-fragments-decree-leopold.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": "d=5",
+            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Feel no Pain",
+            "distance": "d=7",
+            "note": "20% increased Armour and Evasion Rating / 20% increased Stun Threshold"
+          },
+          {
+            "name": "Ricochet",
+            "distance": "d=8",
+            "note": "15% increased Projectile Damage / Projectiles have 10% chance to Chain an additional time from terrain"
+          },
+          {
+            "name": "Saqawal's Hide",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Lightning Resistance"
+          },
+          {
+            "name": "Saqawal's Talon",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Cold Resistance"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (WEEBAYAYA, Witchhunter L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b10): 43,598 Combined DPS, 39,043 EHP (1,614 Life / 114 ES, 203 Spirit).",
+        "nodes": [
+          {
+            "name": "Ceremonial Ablution",
+            "distance": "Ascendancy",
+            "note": "Allocated on WEEBAYAYA (Ice Fragments)."
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "Allocated on WEEBAYAYA (Ice Fragments)."
+          },
+          {
+            "name": "Obsessive Rituals",
+            "distance": "Ascendancy",
+            "note": "Allocated on WEEBAYAYA (Ice Fragments)."
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Allocated on WEEBAYAYA (Ice Fragments)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": "d=5",
+            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -487,7 +487,7 @@ function classBadgeClass(cls: string): string {
     </div>
 
     <DeepGuideTabs
-      v-if="build.deepGuide"
+      v-if="build.deepGuide && build.detailLevel === 'full'"
       :guide="build.deepGuide"
       :tab="guideTab"
       :entities="entities"
@@ -497,7 +497,7 @@ function classBadgeClass(cls: string): string {
       @set-tab="emit('setGuideTab', $event)"
     />
 
-    <template v-if="!build.deepGuide || guideTab === 'overview'">
+    <template v-if="!build.deepGuide || build.detailLevel !== 'full' || guideTab === 'overview'">
       <div v-if="build.flow.length" class="flow">
         <div v-for="(st, i) in build.flow" :key="i" class="flow-step">
           <b><RichText :text="st[0]" :entities="entities" /></b>

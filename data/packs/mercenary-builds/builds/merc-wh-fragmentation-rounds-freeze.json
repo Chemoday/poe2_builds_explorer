@@ -28,6 +28,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Pimp_My_Wheelchair (Witchhunter L97)",
+      "url": "https://poe.ninja/poe2/pob/34b0e",
+      "kind": "pob"
+    },
+    {
       "label": "Pimp_My_Wheelchair (Witchhunter L97, 81.4k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/akumahoho-5840/Pimp_My_Wheelchair",
       "kind": "ninja"
@@ -65,7 +70,14 @@
     "Glacial Bolt",
     "Zealous Inquisition",
     "Obsessive Rituals",
-    "Ceremonial Ablution"
+    "Ceremonial Ablution",
+    "Remorseless",
+    "Ricochet",
+    "Colossal Weapon",
+    "Curved Weapon",
+    "Overwhelm",
+    "Grace of the Ancestors",
+    "Pitiless Killer"
   ],
   "flow": [
     [
@@ -105,7 +117,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-fragmentation-rounds-freeze.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Ricochet",
+            "distance": "d=8",
+            "note": "15% increased Projectile Damage / Projectiles have 10% chance to Chain an additional time from terrain"
+          },
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          },
+          {
+            "name": "Curved Weapon",
+            "distance": "d=11",
+            "note": "15% increased Accuracy Rating / +10 to Dexterity"
+          },
+          {
+            "name": "Overwhelm",
+            "distance": "d=12",
+            "note": "25% increased Damage with Two Handed Weapons / 15% increased Stun Buildup"
+          },
+          {
+            "name": "Grace of the Ancestors",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Envy → Fear — 10% increased Attack Speed / Every Rage also grants 1% increased Evasion Rating"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Pimp_My_Wheelchair, Witchhunter L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b0e): 21,796 Combined DPS, 81,437 EHP (2,531 Life / 0 ES, 204 Spirit).",
+        "nodes": [
+          {
+            "name": "Ceremonial Ablution",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
+          },
+          {
+            "name": "Obsessive Rituals",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

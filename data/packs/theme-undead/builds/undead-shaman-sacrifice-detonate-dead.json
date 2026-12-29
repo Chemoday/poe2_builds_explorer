@@ -30,6 +30,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: PooClaude (Shaman L93)",
+      "url": "https://poe.ninja/poe2/pob/34b39",
+      "kind": "pob"
+    },
+    {
       "label": "PooClaude (Shaman L93, 19.5k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ZuzuW-4351/PooClaude",
       "kind": "ninja"
@@ -54,7 +59,17 @@
     "Liminal Coil",
     "Threaded Light",
     "Bijouborne",
-    "Necromantle"
+    "Necromantle",
+    "Raw Power",
+    "Lasting Incantations",
+    "Practiced Signs",
+    "Sling Shots",
+    "Chaos Inoculation",
+    "Hunter's Talisman",
+    "Sacred Flow",
+    "Reactive Growth",
+    "Avatar of Evolution",
+    "Turning of the Seasons"
   ],
   "flow": [
     [
@@ -92,7 +107,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/undead-shaman-sacrifice-detonate-dead.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Lasting Incantations",
+            "distance": "d=10",
+            "note": "20% increased Spell Damage / 15% increased Skill Effect Duration"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=11",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Sling Shots",
+            "distance": "d=11",
+            "note": "20% increased Projectile Damage / 20% increased chance to inflict Ailments with Projectiles"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=23",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Hunter's Talisman",
+            "distance": "d=32 · Anoint",
+            "note": "Anoint: Paranoia → Paranoia → Paranoia — +1 Charm Slot"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (PooClaude, Shaman L93)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b39): 981,627 Combined DPS, 19,496 EHP (1 Life / 6,809 ES, 401 Spirit).",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "Allocated on PooClaude (Detonate Dead)."
+          },
+          {
+            "name": "Reactive Growth",
+            "distance": "Ascendancy",
+            "note": "Allocated on PooClaude (Detonate Dead)."
+          },
+          {
+            "name": "Avatar of Evolution",
+            "distance": "Ascendancy",
+            "note": "Allocated on PooClaude (Detonate Dead)."
+          },
+          {
+            "name": "Turning of the Seasons",
+            "distance": "Ascendancy",
+            "note": "Allocated on PooClaude (Detonate Dead)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -29,6 +29,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: 석궁의봄 (Witchhunter L97)",
+      "url": "https://poe.ninja/poe2/pob/34b0f",
+      "kind": "pob"
+    },
+    {
       "label": "ExilexExile (Witchhunter L98, 69.2k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/darkafu-7153/ExilexExile",
       "kind": "ninja"
@@ -67,7 +72,16 @@
     "Obsessive Rituals",
     "Ceremonial Ablution",
     "Sorcery Ward",
-    "Shockburst Shards"
+    "Shockburst Shards",
+    "Remorseless",
+    "Feel no Pain",
+    "Blur",
+    "Escape Velocity",
+    "Freedom of Movement",
+    "Battle Dance",
+    "Witchbane",
+    "Zealous Inquisition",
+    "No Mercy"
   ],
   "flow": [
     [
@@ -108,7 +122,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-galvanic-rounds-horrors-flight.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Feel no Pain",
+            "distance": "d=7",
+            "note": "20% increased Armour and Evasion Rating / 20% increased Stun Threshold"
+          },
+          {
+            "name": "Blur",
+            "distance": "d=9",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Escape Velocity",
+            "distance": "d=15",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          },
+          {
+            "name": "Freedom of Movement",
+            "distance": "d=15",
+            "note": "20% increased Evasion Rating / 5% reduced Movement Speed Penalty from using Skills while moving / 10% reduced Slowing Potency of Debuffs on …"
+          },
+          {
+            "name": "Battle Dance",
+            "distance": "d=17 · Anoint",
+            "note": "Anoint: Disgust → Envy → Envy — 5% increased Movement Speed Penalty from using Skills while moving / 35% increased Attack Damage while moving"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (석궁의봄, Witchhunter L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b0f): 273,137 Combined DPS, 25,149 EHP (2,734 Life / 76 ES, 164 Spirit).",
+        "nodes": [
+          {
+            "name": "Witchbane",
+            "distance": "Ascendancy",
+            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+          },
+          {
+            "name": "No Mercy",
+            "distance": "Ascendancy",
+            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Remorseless",
+            "distance": "d=5",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

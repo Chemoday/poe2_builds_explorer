@@ -30,6 +30,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Sonofgodn (Disciple of Varashta L91)",
+      "url": "https://poe.ninja/poe2/pob/34b28",
+      "kind": "pob"
+    },
+    {
       "label": "Sonofgodn (Varashta L91, 9.9k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/sonofgodn-2317/Sonofgodn",
       "kind": "ninja"
@@ -52,7 +57,17 @@
     "Kelari, the Tainted Sands",
     "Navira, the Last Mirage",
     "Spell Cascade",
-    "Grasp of Undeath"
+    "Grasp of Undeath",
+    "Pure Energy",
+    "Dampening Shield",
+    "Rapid Recharge",
+    "Melding",
+    "Whispers of Doom",
+    "Chaos Inoculation",
+    "Navira's Fracturing",
+    "Barya of Kelari",
+    "Kelari's Deception",
+    "Barya of Navira"
   ],
   "flow": [
     [
@@ -91,7 +106,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/comp-varashta-blessing-triple-djinn.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Rapid Recharge",
+            "distance": "d=7",
+            "note": "12% increased Energy Shield Recharge Rate / 12% faster start of Energy Shield Recharge"
+          },
+          {
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased maximum Energy Shield / 10% reduced maximum Mana"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Sonofgodn, Disciple of Varashta L91)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b28): 9,944 EHP (1 Life / 5,917 ES, 330 Spirit).",
+        "nodes": [
+          {
+            "name": "Navira's Fracturing",
+            "distance": "Ascendancy",
+            "note": "Allocated on Sonofgodn (Navira, the Last Mirage)."
+          },
+          {
+            "name": "Barya of Kelari",
+            "distance": "Ascendancy",
+            "note": "Allocated on Sonofgodn (Navira, the Last Mirage)."
+          },
+          {
+            "name": "Kelari's Deception",
+            "distance": "Ascendancy",
+            "note": "Allocated on Sonofgodn (Navira, the Last Mirage)."
+          },
+          {
+            "name": "Barya of Navira",
+            "distance": "Ascendancy",
+            "note": "Allocated on Sonofgodn (Navira, the Last Mirage)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

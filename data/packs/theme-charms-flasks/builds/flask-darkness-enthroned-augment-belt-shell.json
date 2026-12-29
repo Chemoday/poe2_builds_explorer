@@ -33,6 +33,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: goolook (Shaman L94)",
+      "url": "https://poe.ninja/poe2/pob/34b26",
+      "kind": "pob"
+    },
+    {
       "label": "goolook (Shaman L94, 20.3k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TRIDNTT-2799/goolook",
       "kind": "ninja"
@@ -53,7 +58,17 @@
     "Mercenary",
     "Gemling Legionnaire",
     "Darkness Enthroned",
-    "Wisdom of the Maji"
+    "Wisdom of the Maji",
+    "Raw Power",
+    "Open Mind",
+    "Practiced Signs",
+    "Spiral into Insanity",
+    "Mystical Rage",
+    "Whispers of Doom",
+    "Sacred Flow",
+    "Furious Wellspring",
+    "Druidic Champion",
+    "Reactive Growth"
   ],
   "flow": [
     [
@@ -91,7 +106,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/flask-darkness-enthroned-augment-belt-shell.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Open Mind",
+            "distance": "d=11",
+            "note": "25% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=11",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Spiral into Insanity",
+            "distance": "d=11",
+            "note": "29% increased Chaos Damage / 20% increased Armour, Evasion and Energy Shield"
+          },
+          {
+            "name": "Mystical Rage",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Isolation → Greed → Envy — Every Rage also grants 2% increased Spell Damage"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (goolook, Shaman L94)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b26): 20,252 EHP (1,328 Life / 7,806 ES, 260 Spirit).",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "Allocated on goolook (Dark Effigy)."
+          },
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Allocated on goolook (Dark Effigy)."
+          },
+          {
+            "name": "Druidic Champion",
+            "distance": "Ascendancy",
+            "note": "Allocated on goolook (Dark Effigy)."
+          },
+          {
+            "name": "Reactive Growth",
+            "distance": "Ascendancy",
+            "note": "Allocated on goolook (Dark Effigy)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

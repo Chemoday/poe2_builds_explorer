@@ -14,7 +14,10 @@
     "Stormweaver"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "staff"],
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -69,7 +72,16 @@
     "Chaos Inoculation",
     "Whispers of Doom",
     "Rhythm of Ice",
-    "Dominion"
+    "Dominion",
+    "Pure Energy",
+    "Dampening Shield",
+    "Rapid Recharge",
+    "Efficient Casting",
+    "Zarokh's Gift",
+    "Instruments of Power",
+    "Baryanic Leylines",
+    "The Fourth Teaching",
+    "Sacred Rituals"
   ],
   "flow": [
     [
@@ -111,12 +123,97 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-102-frost-wall-the-whispering-ice-5-38-lv97-37-4k-eh.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Rapid Recharge",
+            "distance": "d=7",
+            "note": "12% increased Energy Shield Recharge Rate / 12% faster start of Energy Shield Recharge"
+          },
+          {
+            "name": "Efficient Casting",
+            "distance": "d=10",
+            "note": "20% increased Mana Cost Efficiency / 15% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (LmZSorc, Disciple of Varashta L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b16): 37,378 EHP (1 Life / 11,898 ES, 160 Spirit).",
+        "nodes": [
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "Allocated on LmZSorc (Frost Wall)."
+          },
+          {
+            "name": "Baryanic Leylines",
+            "distance": "Ascendancy",
+            "note": "Allocated on LmZSorc (Frost Wall)."
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "Allocated on LmZSorc (Frost Wall)."
+          },
+          {
+            "name": "Sacred Rituals",
+            "distance": "Ascendancy",
+            "note": "Allocated on LmZSorc (Frost Wall)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: LmZSorc (Disciple of Varashta L97)",
+      "url": "https://poe.ninja/poe2/pob/34b16",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: LmZSorc (Disciple of Varashta L97)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lemosvini-5893/LmZSorc",

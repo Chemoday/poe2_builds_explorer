@@ -46,7 +46,13 @@
     "Soulrend",
     "Soulless Form",
     "Atziri's Disdain",
-    "Nascent Hope"
+    "Nascent Hope",
+    "Pure Energy",
+    "Dampening Shield",
+    "Practiced Signs",
+    "Mana Blessing",
+    "Zarokh's Gift",
+    "Necromantic Conduit"
   ],
   "flow": [
     [
@@ -90,9 +96,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-lich-eternal-life-essence-drain-meta.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Juan_one (Lich L97)",
+      "url": "https://poe.ninja/poe2/pob/34b40",
+      "kind": "pob"
+    },
     {
       "label": "Laxzethor (Lv97 Lich)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/StephanLogan-6314/Laxzethor",
@@ -109,5 +120,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Mana Blessing",
+            "distance": "d=8",
+            "note": "+20 to maximum Mana / 20% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Juan_one, Lich L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b40): 765,545 Combined DPS, 34,951 EHP (1,515 Life / 11,466 ES, 150 Spirit).",
+        "nodes": [
+          {
+            "name": "Crystalline Phylactery",
+            "distance": "Ascendancy",
+            "note": "Allocated on Juan_one (Essence Drain)."
+          },
+          {
+            "name": "Necromantic Conduit",
+            "distance": "Ascendancy",
+            "note": "Allocated on Juan_one (Essence Drain)."
+          },
+          {
+            "name": "Eternal Life",
+            "distance": "Ascendancy",
+            "note": "Allocated on Juan_one (Essence Drain)."
+          },
+          {
+            "name": "Soulless Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on Juan_one (Essence Drain)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

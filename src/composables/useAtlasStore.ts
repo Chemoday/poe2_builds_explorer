@@ -83,7 +83,7 @@ export function useAtlasStore() {
     query: '',
     view: 'focus' as 'focus' | 'grid',
     selectedId: '' as string,
-    guideTab: 'skills' as GuideTab,
+    guideTab: 'overview' as GuideTab,
   })
 
   const t = computed(() => MESSAGES)

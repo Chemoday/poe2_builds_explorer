@@ -13,7 +13,10 @@
     "Disciple of Varashta"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "staff"],
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
@@ -64,7 +67,15 @@
     "Prism of Belief",
     "Rhythm of Ice",
     "The Soul Meridian",
-    "Chaos Inoculation"
+    "Chaos Inoculation",
+    "Pure Energy",
+    "Dampening Shield",
+    "Practiced Signs",
+    "Mana Blessing",
+    "Instruments of Power",
+    "Baryanic Leylines",
+    "The Fourth Teaching",
+    "Sacred Rituals"
   ],
   "flow": [
     [
@@ -106,12 +117,97 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-105-frostbolt-shotgun-sire-of-shards-blueflame-brace.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Mana Blessing",
+            "distance": "d=8",
+            "note": "+20 to maximum Mana / 20% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "The Soul Meridian",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Envy → Disgust → Fear — 8% faster start of Energy Shield Recharge / Gain Deflection Rating equal to 8% of Evasion Rating / 10% increased Mana Cost Efficiency / 10% …"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Livingbombbb, Disciple of Varashta L94)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b19): 53,759 Combined DPS, 28,933 EHP (1 Life / 9,376 ES, 198 Spirit).",
+        "nodes": [
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "Allocated on Livingbombbb (Frostbolt)."
+          },
+          {
+            "name": "Baryanic Leylines",
+            "distance": "Ascendancy",
+            "note": "Allocated on Livingbombbb (Frostbolt)."
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "Allocated on Livingbombbb (Frostbolt)."
+          },
+          {
+            "name": "Sacred Rituals",
+            "distance": "Ascendancy",
+            "note": "Allocated on Livingbombbb (Frostbolt)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Livingbombbb (Disciple of Varashta L94)",
+      "url": "https://poe.ninja/poe2/pob/34b19",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: Livingbombbb (Disciple of Varashta L94)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jakeyone07-6448/Livingbombbb",

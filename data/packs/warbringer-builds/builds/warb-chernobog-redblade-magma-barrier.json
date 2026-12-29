@@ -12,7 +12,9 @@
     "Warbringer"
   ],
   "category": "elemental",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -25,6 +27,11 @@
     "Shield Skill"
   ],
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Dee_Dot (Ritualist L96, cross-class ref)",
+      "url": "https://poe.ninja/poe2/pob/34b3b",
+      "kind": "pob"
+    },
     {
       "label": "Dee_Dot (Huntress/Ritualist sc_trade Magma Barrier + Chernobog's Pillar)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Deeagle-4062/Dee_Dot",
@@ -62,7 +69,17 @@
     "Idol of Greust",
     "Flare",
     "Endurance",
-    "Block"
+    "Block",
+    "Blur",
+    "Intense Dose",
+    "Wasting",
+    "Fast Acting Toxins",
+    "Hunter's Talisman",
+    "Magnum Opus",
+    "Intricate Sigils",
+    "Mystic Attunement",
+    "Mind Phylacteries",
+    "Unfurled Finger"
   ],
   "flow": [
     [
@@ -107,7 +124,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-chernobog-redblade-magma-barrier.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — cross-class item/skill ref; grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Intense Dose",
+            "distance": "d=11",
+            "note": "20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies"
+          },
+          {
+            "name": "Wasting",
+            "distance": "d=14",
+            "note": "15% increased Duration of Damaging Ailments on Enemies / 30% increased Damage with Hits against Enemies affected by Ailments"
+          },
+          {
+            "name": "Fast Acting Toxins",
+            "distance": "d=16",
+            "note": "Damaging Ailments deal damage 12% faster"
+          },
+          {
+            "name": "Hunter's Talisman",
+            "distance": "d=17",
+            "note": "+1 Charm Slot"
+          },
+          {
+            "name": "Magnum Opus",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Ferocity → Despair → Isolation — Charms applied to you have 100% increased Effect per empty Charm slot"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Dee_Dot, Ritualist L96, cross-class ref)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b3b): 605,330 Combined DPS, 26,365 EHP (2,113 Life / 325 ES, 161 Spirit).",
+        "nodes": [
+          {
+            "name": "Intricate Sigils",
+            "distance": "Ascendancy",
+            "note": "Allocated on Dee_Dot (Blazing Glare)."
+          },
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "Allocated on Dee_Dot (Blazing Glare)."
+          },
+          {
+            "name": "Mind Phylacteries",
+            "distance": "Ascendancy",
+            "note": "Allocated on Dee_Dot (Blazing Glare)."
+          },
+          {
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "Allocated on Dee_Dot (Blazing Glare)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

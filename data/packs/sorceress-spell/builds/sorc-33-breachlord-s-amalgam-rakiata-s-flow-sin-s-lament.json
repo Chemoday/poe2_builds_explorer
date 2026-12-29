@@ -14,7 +14,9 @@
     "Disciple of Varashta"
   ],
   "category": "elemental",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -57,7 +59,17 @@
     "Arc",
     "Frostbolt",
     "Dominus' Grasp",
-    "Sione's Temper"
+    "Sione's Temper",
+    "Pure Energy",
+    "Raw Power",
+    "Practiced Signs",
+    "Elemental Force",
+    "Principal Infusion",
+    "Efficient Casting",
+    "Quicksand Hourglass",
+    "Now and Again",
+    "Phased Form",
+    "Apex of the Moment"
   ],
   "flow": [
     [
@@ -100,10 +112,95 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-33-breachlord-s-amalgam-rakiata-s-flow-sin-s-lament.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Elemental Force",
+            "distance": "d=8",
+            "note": "20% increased Elemental Damage / +3% to all Elemental Resistances"
+          },
+          {
+            "name": "Principal Infusion",
+            "distance": "d=8",
+            "note": "30% increased Elemental Infusion duration / Remnants can be collected from 30% further away"
+          },
+          {
+            "name": "Efficient Casting",
+            "distance": "d=10",
+            "note": "20% increased Mana Cost Efficiency / 15% increased Mana Regeneration Rate"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (IzbitMigrantom, Chronomancer L91)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b1d): 16,660 EHP (1,666 Life / 2,675 ES, 288 Spirit).",
+        "nodes": [
+          {
+            "name": "Quicksand Hourglass",
+            "distance": "Ascendancy",
+            "note": "Allocated on IzbitMigrantom (Ice Nova)."
+          },
+          {
+            "name": "Now and Again",
+            "distance": "Ascendancy",
+            "note": "Allocated on IzbitMigrantom (Ice Nova)."
+          },
+          {
+            "name": "Phased Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on IzbitMigrantom (Ice Nova)."
+          },
+          {
+            "name": "Apex of the Moment",
+            "distance": "Ascendancy",
+            "note": "Allocated on IzbitMigrantom (Ice Nova)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: IzbitMigrantom (Chronomancer L91)",
+      "url": "https://poe.ninja/poe2/pob/34b1d",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: IzbitMigrantom (Chronomancer L91)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/withmepain-6615/IzbitMigrantom",

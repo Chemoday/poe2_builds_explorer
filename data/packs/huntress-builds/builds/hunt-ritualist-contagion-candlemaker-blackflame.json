@@ -29,6 +29,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: LANSAIBtwo (Ritualist L96)",
+      "url": "https://poe.ninja/poe2/pob/34b0a",
+      "kind": "pob"
+    },
+    {
       "label": "LANSAIBtwo (Ritualist L96, 22.8k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/osp1992-0329/LANSAIBtwo",
       "kind": "ninja"
@@ -58,7 +63,15 @@
     "Radiant Grief",
     "Fireflower",
     "Unfurled Finger",
-    "Mystic Attunement"
+    "Mystic Attunement",
+    "Blur",
+    "Wasting",
+    "Fast Acting Toxins",
+    "Hunter's Talisman",
+    "Smoke Inhalation",
+    "Magnum Opus",
+    "Intricate Sigils",
+    "Mind Phylacteries"
   ],
   "flow": [
     [
@@ -96,7 +109,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-ritualist-contagion-candlemaker-blackflame.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Wasting",
+            "distance": "d=14",
+            "note": "15% increased Duration of Damaging Ailments on Enemies / 30% increased Damage with Hits against Enemies affected by Ailments"
+          },
+          {
+            "name": "Fast Acting Toxins",
+            "distance": "d=16",
+            "note": "Damaging Ailments deal damage 12% faster"
+          },
+          {
+            "name": "Hunter's Talisman",
+            "distance": "d=17",
+            "note": "+1 Charm Slot"
+          },
+          {
+            "name": "Smoke Inhalation",
+            "distance": "d=17",
+            "note": "Ignites you inflict deal Damage 12% faster / 15% increased Duration of Damaging Ailments on Enemies"
+          },
+          {
+            "name": "Magnum Opus",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Ferocity → Despair → Isolation — Charms applied to you have 100% increased Effect per empty Charm slot"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (LANSAIBtwo, Ritualist L96)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b0a): 22,821 EHP (2,196 Life / 26 ES, 166 Spirit).",
+        "nodes": [
+          {
+            "name": "Intricate Sigils",
+            "distance": "Ascendancy",
+            "note": "Allocated on LANSAIBtwo (Contagion)."
+          },
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "Allocated on LANSAIBtwo (Contagion)."
+          },
+          {
+            "name": "Mind Phylacteries",
+            "distance": "Ascendancy",
+            "note": "Allocated on LANSAIBtwo (Contagion)."
+          },
+          {
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "Allocated on LANSAIBtwo (Contagion)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

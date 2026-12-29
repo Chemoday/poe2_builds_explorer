@@ -31,6 +31,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Auxiliardoassistente (Knight L98)",
+      "url": "https://poe.ninja/poe2/pob/34b2d",
+      "kind": "pob"
+    },
+    {
       "label": "Auxiliardoassistente (Knight L98, 6x Sapphire)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SavioVinicius-9667/Auxiliardoassistente",
       "kind": "ninja"
@@ -81,7 +86,17 @@
     "Trusted Kinship",
     "Megalomaniac",
     "Prism of Belief",
-    "Heart of the Well"
+    "Heart of the Well",
+    "Hard to Kill",
+    "Glancing Blows",
+    "Strong Chin",
+    "Emergency Aid",
+    "Gigantic Following",
+    "Thaumaturgic Generator",
+    "Bannerlord",
+    "Honourbound",
+    "Esteemed Mentor",
+    "Lead the Crusade"
   ],
   "flow": [
     [
@@ -126,7 +141,92 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/forbid-tabula-rasa-six-jewel-chassis.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+          },
+          {
+            "name": "Glancing Blows",
+            "distance": "d=14",
+            "note": "Chance to Evade is Unlucky; Chance to Deflect is Lucky"
+          },
+          {
+            "name": "Strong Chin",
+            "distance": "d=15",
+            "note": "25% increased Armour and Evasion Rating / Gain Stun Threshold equal to the lowest of Evasion and Armour on your Helmet"
+          },
+          {
+            "name": "Emergency Aid",
+            "distance": "d=17",
+            "note": "Your Companions use your Life Flasks when reaching Low Life"
+          },
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=20",
+            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-…"
+          },
+          {
+            "name": "Gigantic Following",
+            "distance": "d=35 · Anoint",
+            "note": "Anoint: Envy → Guilt → Isolation — Your Minions are Gigantic / 25% reduced Reservation Efficiency of Minion Skills"
+          },
+          {
+            "name": "Thaumaturgic Generator",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Disgust → Isolation — Grants Thaumaturgical Dynamism"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Auxiliardoassistente, Knight L98)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b2d): 27,264 EHP (4,802 Life / 416 ES, 200 Spirit).",
+        "nodes": [
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on Auxiliardoassistente (Honourbound Blade)."
+          },
+          {
+            "name": "Honourbound",
+            "distance": "Ascendancy",
+            "note": "Allocated on Auxiliardoassistente (Honourbound Blade)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on Auxiliardoassistente (Honourbound Blade)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on Auxiliardoassistente (Honourbound Blade)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

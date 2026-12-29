@@ -32,6 +32,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: dead_class (Abyssal Lich L100)",
+      "url": "https://poe.ninja/poe2/pob/34b31",
+      "kind": "pob"
+    },
+    {
       "label": "dead_class (Abyssal Lich L100, ref)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tarn_Helm-6980/dead_class",
       "kind": "ninja"
@@ -56,7 +61,17 @@
     "Vaal Pact",
     "Chaos Inoculation",
     "Nascent Hope",
-    "Soul Tether"
+    "Soul Tether",
+    "Pure Energy",
+    "Dampening Shield",
+    "Efficient Casting",
+    "Melding",
+    "Fervour",
+    "Giant's Blood",
+    "Crystalline Phylactery",
+    "Rupture the Flesh",
+    "Eternal Life",
+    "Soulless Form"
   ],
   "flow": [
     [
@@ -93,7 +108,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/rech-essentia-sanguis-es-leech-hybrid.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Efficient Casting",
+            "distance": "d=10",
+            "note": "20% increased Mana Cost Efficiency / 15% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased maximum Energy Shield / 10% reduced maximum Mana"
+          },
+          {
+            "name": "Fervour",
+            "distance": "d=26 · Anoint",
+            "note": "Anoint: Fear → Guilt → Isolation — +1 to Maximum Frenzy Charges"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=28",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (dead_class, Abyssal Lich L100)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b31): 179,321 Combined DPS, 25,685 EHP (1,587 Life / 9,739 ES, 148 Spirit).",
+        "nodes": [
+          {
+            "name": "Crystalline Phylactery",
+            "distance": "Ascendancy",
+            "note": "Allocated on dead_class (Eviscerate)."
+          },
+          {
+            "name": "Rupture the Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on dead_class (Eviscerate)."
+          },
+          {
+            "name": "Eternal Life",
+            "distance": "Ascendancy",
+            "note": "Allocated on dead_class (Eviscerate)."
+          },
+          {
+            "name": "Soulless Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on dead_class (Eviscerate)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

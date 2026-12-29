@@ -32,6 +32,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: msflakkez (Disciple of Varashta L92)",
+      "url": "https://poe.ninja/poe2/pob/34b25",
+      "kind": "pob"
+    },
+    {
       "label": "msflakkez (Varashta L92, 25.8k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/FlakesOfSpam-8042/msflakkez",
       "kind": "ninja"
@@ -61,7 +66,17 @@
     "Ngamahu's Chosen",
     "Forsaken Bangle",
     "Resonance",
-    "Conduit"
+    "Conduit",
+    "Pure Energy",
+    "Dampening Shield",
+    "Melding",
+    "Echoing Flames",
+    "Chaos Inoculation",
+    "Harness the Elements",
+    "Instruments of Power",
+    "Baryanic Leylines",
+    "The Fourth Teaching",
+    "Sacred Rituals"
   ],
   "flow": [
     [
@@ -100,7 +115,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/flask-charm-charge-triad-black-cat-valako-breath.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased maximum Energy Shield / 10% reduced maximum Mana"
+          },
+          {
+            "name": "Echoing Flames",
+            "distance": "d=11",
+            "note": "30% increased Elemental Damage if you've Ignited an Enemy Recently"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=20 · Anoint",
+            "note": "Anoint: Disgust → Disgust → Isolation — 20% increased Damage for each type of Elemental Ailment on Enemy"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (msflakkez, Disciple of Varashta L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b25): 36,821 Combined DPS, 25,763 EHP (1 Life / 8,854 ES, 211 Spirit).",
+        "nodes": [
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "Allocated on msflakkez (Ice Nova)."
+          },
+          {
+            "name": "Baryanic Leylines",
+            "distance": "Ascendancy",
+            "note": "Allocated on msflakkez (Ice Nova)."
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "Allocated on msflakkez (Ice Nova)."
+          },
+          {
+            "name": "Sacred Rituals",
+            "distance": "Ascendancy",
+            "note": "Allocated on msflakkez (Ice Nova)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -30,6 +30,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: 奔波霸的霸 (Infernalist L97)",
+      "url": "https://poe.ninja/poe2/pob/34b38",
+      "kind": "pob"
+    },
+    {
       "label": "奔波霸的霸 (Infernalist L97, 13.3k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/13272019960-7531/%E5%A5%94%E6%B3%A2%E9%9C%B8%E7%9A%84%E9%9C%B8",
       "kind": "ninja"
@@ -57,7 +62,17 @@
     "Sacrifice",
     "Witch",
     "Infernalist",
-    "Uhtred's Chalice"
+    "Uhtred's Chalice",
+    "Critical Overload",
+    "Empowering Remains",
+    "Echoing Flames",
+    "Mind Over Matter",
+    "Eldritch Battery",
+    "Spring Well",
+    "Vassal of K'Tash",
+    "Altered Flesh",
+    "Demonic Possession",
+    "Pyromantic Pact"
   ],
   "flow": [
     [
@@ -97,7 +112,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/undead-infernalist-deaths-hand-bitter-dead.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          },
+          {
+            "name": "Empowering Remains",
+            "distance": "d=10",
+            "note": "40% increased Spell Damage if a Minion has been killed Recently"
+          },
+          {
+            "name": "Echoing Flames",
+            "distance": "d=11",
+            "note": "30% increased Elemental Damage if you've Ignited an Enemy Recently"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Spring Well",
+            "distance": "d=28 · Anoint",
+            "note": "Anoint: Guilt → Guilt → Despair — 30% increased Life Recovery from Flasks / 10% of Life Recovery from Flasks also applies to Mana"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (奔波霸的霸, Infernalist L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b38): 13,340 EHP (1,426 Life / 0 ES, 334 Spirit).",
+        "nodes": [
+          {
+            "name": "Vassal of K'Tash",
+            "distance": "Ascendancy",
+            "note": "Allocated on 奔波霸的霸 (Bitter Dead)."
+          },
+          {
+            "name": "Altered Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on 奔波霸的霸 (Bitter Dead)."
+          },
+          {
+            "name": "Demonic Possession",
+            "distance": "Ascendancy",
+            "note": "Allocated on 奔波霸的霸 (Bitter Dead)."
+          },
+          {
+            "name": "Pyromantic Pact",
+            "distance": "Ascendancy",
+            "note": "Allocated on 奔波霸的霸 (Bitter Dead)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

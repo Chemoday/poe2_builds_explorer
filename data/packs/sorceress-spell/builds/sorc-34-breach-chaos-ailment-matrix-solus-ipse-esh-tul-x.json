@@ -14,7 +14,10 @@
     "Chronomancer"
   ],
   "category": "chaos",
-  "secondaryCategories": ["elemental", "tech"],
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -60,7 +63,17 @@
     "Chaos Inoculation",
     "Sione's Temper",
     "Ming's Heart",
-    "Evergrasping Ring"
+    "Evergrasping Ring",
+    "Near at Hand",
+    "Cruel Fate",
+    "Sigil of Lightning",
+    "Mind Over Matter",
+    "Spiral into Mania",
+    "Eldritch Battery",
+    "Mysterious Lineage",
+    "Hulking Form",
+    "Crushing Impacts",
+    "Colossal Capacity"
   ],
   "flow": [
     [
@@ -104,10 +117,95 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-34-breach-chaos-ailment-matrix-solus-ipse-esh-tul-x.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — cross-class item/skill ref; grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Near at Hand",
+            "distance": "d=10",
+            "note": "16% reduced Skill Effect Duration / 10% reduced Slowing Potency of Debuffs on You"
+          },
+          {
+            "name": "Cruel Fate",
+            "distance": "d=12",
+            "note": "30% increased Critical Damage Bonus / 20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits"
+          },
+          {
+            "name": "Sigil of Lightning",
+            "distance": "d=12",
+            "note": "30% increased Damage with Hits against Shocked Enemies"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=20",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Spiral into Mania",
+            "distance": "d=21 · Anoint",
+            "note": "Anoint: Ire → Envy → Suffering — 10% increased Cast Speed / +13% to Chaos Resistance"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=29",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (PadsTheMage, Titan L92, cross-class ref)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b1e): 343,722 Combined DPS, 12,915 EHP (1,695 Life / 0 ES, 202 Spirit).",
+        "nodes": [
+          {
+            "name": "Mysterious Lineage",
+            "distance": "Ascendancy",
+            "note": "Allocated on PadsTheMage (His Scattering Calamity)."
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on PadsTheMage (His Scattering Calamity)."
+          },
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Allocated on PadsTheMage (His Scattering Calamity)."
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Allocated on PadsTheMage (His Scattering Calamity)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Near at Hand",
+            "distance": "d=10",
+            "note": "16% reduced Skill Effect Duration / 10% reduced Slowing Potency of Debuffs on You"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: PadsTheMage (Titan L92, cross-class ref)",
+      "url": "https://poe.ninja/poe2/pob/34b1e",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: Laxzethor (Lich L97)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/StephanLogan-6314/Laxzethor",

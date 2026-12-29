@@ -44,7 +44,15 @@
     "Whirling Assault",
     "Devour",
     "Vorana's Siege",
-    "Styrn's Ferocity"
+    "Styrn's Ferocity",
+    "Flow Like Water",
+    "Step Like Mist",
+    "Flow State",
+    "Chaos Inoculation",
+    "Hollow Form Technique",
+    "Hollow Focus Technique",
+    "Runic Meridians",
+    "Way of the Stonefist"
   ],
   "flow": [
     [
@@ -93,9 +101,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-hollow-form-shield-wall.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Hyrax_Quake (Martial Artist L97)",
+      "url": "https://poe.ninja/poe2/pob/34b13",
+      "kind": "pob"
+    },
     {
       "label": "foursteps (Lv96 Martial Artist)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Fourlegs-5061/foursteps",
@@ -107,5 +120,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Flow State",
+            "distance": "d=7",
+            "note": "5% increased Skill Speed / 15% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Greatest Defence",
+            "distance": "d=35 · Anoint",
+            "note": "Anoint: Suffering → Fear → Disgust — 4% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield"
+          },
+          {
+            "name": "Colossal Shield",
+            "distance": "d=38 · Anoint",
+            "note": "Anoint: Disgust → Disgust → Suffering — 50% increased Damage with Shield Skills / 50% increased Armour, Evasion and Energy Shield from Equipped Shield / 3% reduced Movement Speed"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Hyrax_Quake, Martial Artist L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b13): 145,909 EHP (1 Life / 9,900 ES, 161 Spirit).",
+        "nodes": [
+          {
+            "name": "Hollow Form Technique",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hyrax_Quake (Volcanic Fissure)."
+          },
+          {
+            "name": "Hollow Focus Technique",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hyrax_Quake (Volcanic Fissure)."
+          },
+          {
+            "name": "Runic Meridians",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hyrax_Quake (Volcanic Fissure)."
+          },
+          {
+            "name": "Way of the Stonefist",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hyrax_Quake (Volcanic Fissure)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

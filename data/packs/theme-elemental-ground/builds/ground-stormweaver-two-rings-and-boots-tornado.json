@@ -47,7 +47,17 @@
     "Berek's Grip",
     "Stormwalker",
     "Sunsplinter",
-    "Byrnabas"
+    "Byrnabas",
+    "Pure Energy",
+    "Raw Power",
+    "Dampening Shield",
+    "Practiced Signs",
+    "Wildsurge Incantation",
+    "Whispers of Doom",
+    "Strike Twice",
+    "Constant Gale",
+    "Tempest Caller",
+    "Multiplying Squalls"
   ],
   "flow": [
     [
@@ -91,14 +101,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-stormweaver-two-rings-and-boots-tornado.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Storm_Mancerka (Stormweaver L89)",
+      "url": "https://poe.ninja/poe2/pob/34b2c",
+      "kind": "pob"
+    },
     {
       "label": "Storm_Mancerka (Lv89 Stormweaver)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Deathrow3456-4029/Storm_Mancerka",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Wildsurge Incantation",
+            "distance": "d=14",
+            "note": "Storm and Plant Spells:; • deal 50% more damage; • cost 50% less; • have 75% less duration"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Storm_Mancerka, Stormweaver L89)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b2c): 18,557 EHP (1,381 Life / 5,262 ES, 192 Spirit).",
+        "nodes": [
+          {
+            "name": "Strike Twice",
+            "distance": "Ascendancy",
+            "note": "Allocated on Storm_Mancerka (Tornado)."
+          },
+          {
+            "name": "Constant Gale",
+            "distance": "Ascendancy",
+            "note": "Allocated on Storm_Mancerka (Tornado)."
+          },
+          {
+            "name": "Tempest Caller",
+            "distance": "Ascendancy",
+            "note": "Allocated on Storm_Mancerka (Tornado)."
+          },
+          {
+            "name": "Multiplying Squalls",
+            "distance": "Ascendancy",
+            "note": "Allocated on Storm_Mancerka (Tornado)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

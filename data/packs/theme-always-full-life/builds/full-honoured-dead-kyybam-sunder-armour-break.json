@@ -29,6 +29,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Kyybam (Titan L93)",
+      "url": "https://poe.ninja/poe2/pob/34b1f",
+      "kind": "pob"
+    },
+    {
       "label": "Kyybam (Titan L93, 34.9k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/franky2-0227/Kyybam",
       "kind": "ninja"
@@ -55,7 +60,17 @@
     "Scavenged Plating",
     "Magma Barrier",
     "Find Weakness",
-    "Breath of the Mountains"
+    "Breath of the Mountains",
+    "Relentless",
+    "Defender's Resolve",
+    "Devastation",
+    "Sturdy Metal",
+    "Blade Catcher",
+    "Honed Blade",
+    "Hulking Form",
+    "Earthbreaker",
+    "Crushing Impacts",
+    "Colossal Capacity"
   ],
   "flow": [
     [
@@ -95,7 +110,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/full-honoured-dead-kyybam-sunder-armour-break.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Relentless",
+            "distance": "d=5",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          },
+          {
+            "name": "Defender's Resolve",
+            "distance": "d=7",
+            "note": "12% increased Block chance / Your Heavy Stun buildup empties 50% faster"
+          },
+          {
+            "name": "Devastation",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=7",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Blade Catcher",
+            "distance": "d=10",
+            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=30 · Anoint",
+            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Kyybam, Titan L93)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b1f): 34,891 EHP (2,566 Life / 0 ES, 148 Spirit).",
+        "nodes": [
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on Kyybam (Sunder)."
+          },
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "Allocated on Kyybam (Sunder)."
+          },
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Allocated on Kyybam (Sunder)."
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Allocated on Kyybam (Sunder)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Relentless",
+            "distance": "d=5",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

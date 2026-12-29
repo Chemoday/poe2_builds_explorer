@@ -29,6 +29,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: ดาบเล็กแต่หรรมใหญ่ (Knight L95)",
+      "url": "https://poe.ninja/poe2/pob/34b27",
+      "kind": "pob"
+    },
+    {
       "label": "VbuhWithASword (Knight L100, Hallowed Monarch)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/danny5907-1872/VbuhWithASword",
       "kind": "ninja"
@@ -56,7 +61,17 @@
     "Watch How I Do It",
     "Viridi's Lead",
     "Honourbound",
-    "Tangmazu's Thurible"
+    "Tangmazu's Thurible",
+    "Saqawal's Hide",
+    "Saqawal's Talon",
+    "Natural Immunity",
+    "Blade Catcher",
+    "Trusted Kinship",
+    "Gigantic Following",
+    "Glorious Entrance",
+    "Bannerlord",
+    "Esteemed Mentor",
+    "Lead the Crusade"
   ],
   "flow": [
     [
@@ -95,7 +110,87 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/comp-knight-squire-hallowed-monarch-aura.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Saqawal's Hide",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Lightning Resistance"
+          },
+          {
+            "name": "Saqawal's Talon",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Cold Resistance"
+          },
+          {
+            "name": "Natural Immunity",
+            "distance": "d=11",
+            "note": "+2 to Ailment Threshold per Dexterity / +2 to Stun Threshold per Strength"
+          },
+          {
+            "name": "Blade Catcher",
+            "distance": "d=14",
+            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
+          },
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=20",
+            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-…"
+          },
+          {
+            "name": "Gigantic Following",
+            "distance": "d=35 · Anoint",
+            "note": "Anoint: Envy → Guilt → Isolation — Your Minions are Gigantic / 25% reduced Reservation Efficiency of Minion Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (ดาบเล็กแต่หรรมใหญ่, Knight L95)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b27): 36,404 EHP (3,025 Life / 1,645 ES, 259 Spirit).",
+        "nodes": [
+          {
+            "name": "Glorious Entrance",
+            "distance": "Ascendancy",
+            "note": "Allocated on ดาบเล็กแต่หรรมใหญ่ (Volcanic Fissure)."
+          },
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on ดาบเล็กแต่หรรมใหญ่ (Volcanic Fissure)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on ดาบเล็กแต่หรรมใหญ่ (Volcanic Fissure)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on ดาบเล็กแต่หรรมใหญ่ (Volcanic Fissure)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Saqawal's Hide",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Lightning Resistance"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

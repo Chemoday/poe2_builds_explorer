@@ -44,7 +44,16 @@
     "Icestorm",
     "Heart of Ice",
     "Tornado",
-    "Svalinn"
+    "Svalinn",
+    "Grounded in the Earth",
+    "Mind Over Matter",
+    "Wildsurge Incantation",
+    "Pain Attunement",
+    "Vigilance",
+    "The Unseen Path",
+    "Entwined Realities",
+    "The Lesser Harm",
+    "Forced Outcome"
   ],
   "flow": [
     [
@@ -88,14 +97,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-shaman-strength-is-spell-power.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: BigWindyBlaster (Oracle L97)",
+      "url": "https://poe.ninja/poe2/pob/34b24",
+      "kind": "pob"
+    },
     {
       "label": "BigWindyBlaster (Lv97 Oracle)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/greenslice-3674/BigWindyBlaster",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Grounded in the Earth",
+            "distance": "d=7",
+            "note": "16% increased Skill Effect Duration / 16% increased Stun Threshold"
+          },
+          {
+            "name": "Powerful Casting",
+            "distance": "d=9",
+            "note": "2% increased Spell Damage per 10 Strength"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Wildsurge Incantation",
+            "distance": "d=14",
+            "note": "Storm and Plant Spells:; • deal 50% more damage; • cost 50% less; • have 75% less duration"
+          },
+          {
+            "name": "Pain Attunement",
+            "distance": "d=15",
+            "note": "Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life; Hits against you have 50% more Critical Damage Bonus"
+          },
+          {
+            "name": "Vigilance",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Guilt → Envy → Guilt — 12% increased Block chance / 10 Life gained when you Block / +2% to maximum Block chance"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (BigWindyBlaster, Oracle L97)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b24): 36,474 Combined DPS, 68,427 EHP (1,197 Life / 9,069 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "The Unseen Path",
+            "distance": "Ascendancy",
+            "note": "Allocated on BigWindyBlaster (Tornado)."
+          },
+          {
+            "name": "Entwined Realities",
+            "distance": "Ascendancy",
+            "note": "Allocated on BigWindyBlaster (Tornado)."
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Allocated on BigWindyBlaster (Tornado)."
+          },
+          {
+            "name": "Forced Outcome",
+            "distance": "Ascendancy",
+            "note": "Allocated on BigWindyBlaster (Tornado)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Grounded in the Earth",
+            "distance": "d=7",
+            "note": "16% increased Skill Effect Duration / 16% increased Stun Threshold"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

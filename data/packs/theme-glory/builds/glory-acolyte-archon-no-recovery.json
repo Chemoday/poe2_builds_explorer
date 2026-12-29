@@ -48,7 +48,15 @@
     "Thunderstorm",
     "Cast on Block",
     "Spark",
-    "Invigorating Archon"
+    "Invigorating Archon",
+    "Flow Like Water",
+    "Step Like Mist",
+    "Chaos Inoculation",
+    "Withering Disintegration",
+    "Mind Over Matter",
+    "Herald of the Dreamer",
+    "Waking Dream",
+    "Lucid Dreaming"
   ],
   "flow": [
     [
@@ -93,9 +101,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-acolyte-archon-no-recovery.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: wnkjds (Acolyte of Chayula L96)",
+      "url": "https://poe.ninja/poe2/pob/34b2e",
+      "kind": "pob"
+    },
     {
       "label": "Manifester (Lv96 Acolyte of Chayula)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/goldhuan-6701/Manifester",
@@ -107,5 +120,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=20",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Dominion",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Contempt → Suffering → Isolation — Archon Buffs have no recovery period after you lose one / 66% less effect of Archon Buffs on you"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (wnkjds, Acolyte of Chayula L96)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b2e): 1,075 Combined DPS, 34,065 EHP (1,286 Life / 7,511 ES, 123 Spirit).",
+        "nodes": [
+          {
+            "name": "Archon of Chayula",
+            "distance": "Ascendancy",
+            "note": "Allocated on wnkjds (Spark)."
+          },
+          {
+            "name": "Herald of the Dreamer",
+            "distance": "Ascendancy",
+            "note": "Allocated on wnkjds (Spark)."
+          },
+          {
+            "name": "Waking Dream",
+            "distance": "Ascendancy",
+            "note": "Allocated on wnkjds (Spark)."
+          },
+          {
+            "name": "Lucid Dreaming",
+            "distance": "Ascendancy",
+            "note": "Allocated on wnkjds (Spark)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

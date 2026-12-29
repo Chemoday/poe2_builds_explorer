@@ -34,7 +34,17 @@
     "Sorceress",
     "Stormweaver",
     "Leylines",
-    "Ice Nova"
+    "Ice Nova",
+    "Pure Energy",
+    "Raw Power",
+    "Open Mind",
+    "Practiced Signs",
+    "Elemental Force",
+    "Mental Perseverance",
+    "Strike Twice",
+    "Constant Gale",
+    "Shaper of Storms",
+    "Refracted Infusion"
   ],
   "flow": [
     [
@@ -78,14 +88,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ward-stormweaver-living-under-35.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: beaufort_iceingfrost (Stormweaver L95)",
+      "url": "https://poe.ninja/poe2/pob/34b33",
+      "kind": "pob"
+    },
     {
       "label": "beaufort_iceingfrost (Lv95 Stormweaver)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tatatomab-6329/beaufort_iceingfrost",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Open Mind",
+            "distance": "d=7",
+            "note": "25% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Elemental Force",
+            "distance": "d=8",
+            "note": "20% increased Elemental Damage / +3% to all Elemental Resistances"
+          },
+          {
+            "name": "Mental Perseverance",
+            "distance": "d=14 · Anoint",
+            "note": "Anoint: Ire → Disgust → Greed — 10% of Damage is taken from Mana before Life / +15 to Intelligence"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (beaufort_iceingfrost, Stormweaver L95)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b33): 29,170 EHP (3,222 Life / 458 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Strike Twice",
+            "distance": "Ascendancy",
+            "note": "Allocated on beaufort_iceingfrost (Ice Nova)."
+          },
+          {
+            "name": "Constant Gale",
+            "distance": "Ascendancy",
+            "note": "Allocated on beaufort_iceingfrost (Ice Nova)."
+          },
+          {
+            "name": "Shaper of Storms",
+            "distance": "Ascendancy",
+            "note": "Allocated on beaufort_iceingfrost (Ice Nova)."
+          },
+          {
+            "name": "Refracted Infusion",
+            "distance": "Ascendancy",
+            "note": "Allocated on beaufort_iceingfrost (Ice Nova)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

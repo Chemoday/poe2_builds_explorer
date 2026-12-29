@@ -50,7 +50,13 @@
     "Astramentis",
     "Advanced Thaumaturgy",
     "Gem Studded",
-    "Implanted Gems"
+    "Implanted Gems",
+    "Battle-hardened",
+    "Feel no Pain",
+    "Backup Plan",
+    "Relentless",
+    "Sturdy Metal",
+    "Blade Catcher"
   ],
   "flow": [
     [
@@ -94,14 +100,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-gemling-strength-triple-dip.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: DeLuIce (Gemling Legionnaire L90)",
+      "url": "https://poe.ninja/poe2/pob/34b21",
+      "kind": "pob"
+    },
     {
       "label": "DeLuIce (Lv90 Gemling Legionnaire)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DeLuIce-3411/DeLuIce",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": "d=5",
+            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Feel no Pain",
+            "distance": "d=7",
+            "note": "20% increased Armour and Evasion Rating / 20% increased Stun Threshold"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+          },
+          {
+            "name": "Relentless",
+            "distance": "d=9",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=11",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Blade Catcher",
+            "distance": "d=14",
+            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (DeLuIce, Gemling Legionnaire L90)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b21): 54,295 EHP (3,217 Life / 2,316 ES, 115 Spirit).",
+        "nodes": [
+          {
+            "name": "Essence of Virtue",
+            "distance": "Ascendancy",
+            "note": "Allocated on DeLuIce (Mace Strike)."
+          },
+          {
+            "name": "Advanced Thaumaturgy",
+            "distance": "Ascendancy",
+            "note": "Allocated on DeLuIce (Mace Strike)."
+          },
+          {
+            "name": "Gem Studded",
+            "distance": "Ascendancy",
+            "note": "Allocated on DeLuIce (Mace Strike)."
+          },
+          {
+            "name": "Implanted Gems",
+            "distance": "Ascendancy",
+            "note": "Allocated on DeLuIce (Mace Strike)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": "d=5",
+            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -14,7 +14,9 @@
     "Stormweaver"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
@@ -73,7 +75,16 @@
     "Chaos Inoculation",
     "Dominion",
     "Elemental Equilibrium",
-    "Heavy Ammunition"
+    "Heavy Ammunition",
+    "Pure Energy",
+    "Raw Power",
+    "Practiced Signs",
+    "Rapid Recharge",
+    "Mana Blessing",
+    "Quicksand Hourglass",
+    "Now and Again",
+    "Footprints in the Sand",
+    "Phased Form"
   ],
   "flow": [
     [
@@ -114,12 +125,97 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-106-spark-comet-arc-headhunter-100-div-lv98.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage / +10 to Intelligence"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Rapid Recharge",
+            "distance": "d=7",
+            "note": "12% increased Energy Shield Recharge Rate / 12% faster start of Energy Shield Recharge"
+          },
+          {
+            "name": "Mana Blessing",
+            "distance": "d=8",
+            "note": "+20 to maximum Mana / 20% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (IdoItAllTheTime, Chronomancer L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b1b): 159,313 Combined DPS, 19,259 EHP (1 Life / 5,659 ES, 147 Spirit).",
+        "nodes": [
+          {
+            "name": "Quicksand Hourglass",
+            "distance": "Ascendancy",
+            "note": "Allocated on IdoItAllTheTime (Comet)."
+          },
+          {
+            "name": "Now and Again",
+            "distance": "Ascendancy",
+            "note": "Allocated on IdoItAllTheTime (Comet)."
+          },
+          {
+            "name": "Footprints in the Sand",
+            "distance": "Ascendancy",
+            "note": "Allocated on IdoItAllTheTime (Comet)."
+          },
+          {
+            "name": "Phased Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on IdoItAllTheTime (Comet)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: IdoItAllTheTime (Chronomancer L92)",
+      "url": "https://poe.ninja/poe2/pob/34b1b",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: Spellcasterisdead (Disciple of Varashta L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tannoobkod-2311/Spellcasterisdead",

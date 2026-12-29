@@ -43,7 +43,17 @@
     "Forge Hammer",
     "Sunder",
     "Ancestral Cry",
-    "Mageblood"
+    "Mageblood",
+    "Brutal",
+    "Relentless",
+    "Defender's Resolve",
+    "Devastation",
+    "Blood Magic",
+    "Clawed Hammer",
+    "Hulking Form",
+    "Earthbreaker",
+    "Crushing Impacts",
+    "Colossal Capacity"
   ],
   "flow": [
     [
@@ -87,9 +97,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ward-titan-two-slams-two-prices.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: _YanamiAnna_ (Titan L98)",
+      "url": "https://poe.ninja/poe2/pob/34b35",
+      "kind": "pob"
+    },
     {
       "label": "Moredmgontitan (Lv96 Titan)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ZzEnvious-3534/Moredmgontitan",
@@ -101,5 +116,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          },
+          {
+            "name": "Relentless",
+            "distance": "d=5",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          },
+          {
+            "name": "Defender's Resolve",
+            "distance": "d=7",
+            "note": "12% increased Block chance / Your Heavy Stun buildup empties 50% faster"
+          },
+          {
+            "name": "Devastation",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Blood Magic",
+            "distance": "d=14",
+            "note": "You have no Mana; Skill Mana Costs Converted to Life Costs"
+          },
+          {
+            "name": "Clawed Hammer",
+            "distance": "d=17 · Anoint",
+            "note": "Anoint: Envy → Greed → Despair — 10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock / 15% Surpassing Chance to create an additional Fissure"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (_YanamiAnna_, Titan L98)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b35): 14,186 EHP (2,789 Life / 0 ES, 185 Spirit).",
+        "nodes": [
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on _YanamiAnna_ (Sunder)."
+          },
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "Allocated on _YanamiAnna_ (Sunder)."
+          },
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Allocated on _YanamiAnna_ (Sunder)."
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Allocated on _YanamiAnna_ (Sunder)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

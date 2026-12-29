@@ -42,7 +42,15 @@
     "Svalinn",
     "Herald of the Dreamer",
     "Rake",
-    "Whirling Slash"
+    "Whirling Slash",
+    "Pure Energy",
+    "Dampening Shield",
+    "Melding",
+    "Remnant Attraction",
+    "Conduit",
+    "Thaumaturgic Generator",
+    "Waking Dream",
+    "Lucid Dreaming"
   ],
   "flow": [
     [
@@ -86,14 +94,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-acolyte-decree-loyalty-chaos-armour.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: 妖僧來也 (Acolyte of Chayula L99)",
+      "url": "https://poe.ninja/poe2/pob/34b11",
+      "kind": "pob"
+    },
     {
       "label": "妖僧來也 (Lv99 Acolyte of Chayula)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SeanKirncher-2027/%E5%A6%96%E5%83%A7%E4%BE%86%E4%B9%9F",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=9",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=11",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Melding",
+            "distance": "d=13",
+            "note": "40% increased maximum Energy Shield / 10% reduced maximum Mana"
+          },
+          {
+            "name": "Remnant Attraction",
+            "distance": "d=15",
+            "note": "Remnants can be collected from 50% further away / 10% chance to create an additional Remnant"
+          },
+          {
+            "name": "Conduit",
+            "distance": "d=18",
+            "note": "If you would gain a Charge, Allies in your Presence gain that Charge instead"
+          },
+          {
+            "name": "Thaumaturgic Generator",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Disgust → Isolation — Grants Thaumaturgical Dynamism"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (妖僧來也, Acolyte of Chayula L99)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b11): 54,626 EHP (97 Life / 5,258 ES, 208 Spirit).",
+        "nodes": [
+          {
+            "name": "Herald of the Dreamer",
+            "distance": "Ascendancy",
+            "note": "Allocated on 妖僧來也 (Rake)."
+          },
+          {
+            "name": "Waking Dream",
+            "distance": "Ascendancy",
+            "note": "Allocated on 妖僧來也 (Rake)."
+          },
+          {
+            "name": "Lucid Dreaming",
+            "distance": "Ascendancy",
+            "note": "Allocated on 妖僧來也 (Rake)."
+          },
+          {
+            "name": "Chayula's Gift",
+            "distance": "Ascendancy",
+            "note": "Allocated on 妖僧來也 (Rake)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=9",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

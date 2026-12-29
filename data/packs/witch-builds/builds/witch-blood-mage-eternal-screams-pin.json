@@ -50,7 +50,17 @@
     "Zenith I",
     "Execute II",
     "Heft",
-    "Pure Brutality"
+    "Pure Brutality",
+    "Pure Energy",
+    "Dampening Shield",
+    "Practiced Signs",
+    "Critical Overload",
+    "Potent Incantation",
+    "Pin and Run",
+    "Sanguimancy",
+    "Blood Barbs",
+    "Whispers of the Flesh",
+    "Crimson Power"
   ],
   "flow": [
     [
@@ -94,9 +104,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-blood-mage-eternal-screams-pin.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: kochikaa (Blood Mage L92)",
+      "url": "https://poe.ninja/poe2/pob/34b3e",
+      "kind": "pob"
+    },
     {
       "label": "kochikaa (Lv92 Blood Mage)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hzylol-1485/kochikaa",
@@ -108,5 +123,85 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": "d=11",
+            "note": "30% increased Spell Damage / 5% reduced Cast Speed"
+          },
+          {
+            "name": "Pin and Run",
+            "distance": "d=15 · Anoint",
+            "note": "Anoint: Disgust → Despair → Disgust — 30% increased Pin Buildup / 5% increased Movement Speed if you've Pinned an Enemy Recently"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (kochikaa, Blood Mage L92)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b3e): 91,954 Combined DPS, 16,656 EHP (3,109 Life / 2,696 ES, 100 Spirit).",
+        "nodes": [
+          {
+            "name": "Sanguimancy",
+            "distance": "Ascendancy",
+            "note": "Allocated on kochikaa (Eternal Screams)."
+          },
+          {
+            "name": "Blood Barbs",
+            "distance": "Ascendancy",
+            "note": "Allocated on kochikaa (Eternal Screams)."
+          },
+          {
+            "name": "Whispers of the Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on kochikaa (Eternal Screams)."
+          },
+          {
+            "name": "Crimson Power",
+            "distance": "Ascendancy",
+            "note": "Allocated on kochikaa (Eternal Screams)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

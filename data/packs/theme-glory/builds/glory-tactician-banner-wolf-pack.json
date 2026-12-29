@@ -52,7 +52,14 @@
     "Elemental Army",
     "Subjugation",
     "Refraction II",
-    "A Solid Plan"
+    "A Solid Plan",
+    "Battle-hardened",
+    "Relentless",
+    "Bannerman",
+    "Giant's Blood",
+    "The Howling Primate",
+    "Whispers of Doom",
+    "Polish That Gear"
   ],
   "flow": [
     [
@@ -96,14 +103,99 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-tactician-banner-wolf-pack.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Pivozavr__ (Tactician L99)",
+      "url": "https://poe.ninja/poe2/pob/34b2f",
+      "kind": "pob"
+    },
     {
       "label": "Pivozavr__ (Lv99 Tactician)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dilice-1248/Pivozavr__",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": "d=5",
+            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Relentless",
+            "distance": "d=9",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          },
+          {
+            "name": "Bannerman",
+            "distance": "d=14",
+            "note": "Banner Buffs linger on you for 2 seconds after you leave the Area"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "The Howling Primate",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Guilt → Despair → Greed — 15% increased Presence Area of Effect / Aura Skills have 10% increased Magnitudes / +10 to Intelligence"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=34",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Pivozavr__, Tactician L99)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b2f): 32,578 EHP (2,122 Life / 16 ES, 281 Spirit).",
+        "nodes": [
+          {
+            "name": "Whoever Pays Best",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+          },
+          {
+            "name": "A Solid Plan",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+          },
+          {
+            "name": "Watch How I Do It",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+          },
+          {
+            "name": "Polish That Gear",
+            "distance": "Ascendancy",
+            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ checklist",
+        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": "d=5",
+            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }
