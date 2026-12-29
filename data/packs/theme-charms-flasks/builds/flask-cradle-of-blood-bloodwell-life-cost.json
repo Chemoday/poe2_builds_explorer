@@ -70,7 +70,7 @@
   ],
   "caveats": [
     "<b>Hidden <code>1.0.0c</code> cap:</b> [[Cradle of Blood]] can only be used <b>once per second</b> — this restriction is <i>not shown</i> on the in-game tooltip yet!",
-    "<code>No Mana Recovery</code> bricks non-Life-cost skills unless you run Blood Magic or pure Life-cost casting. Also verify exact [[Bloodwell]] scaling values inside the game."
+    "<code>No Mana Recovery</code> bricks non-Life-cost skills unless you run Blood Magic or pure Life-cost casting. [[Bloodwell]] grants <code>1% of Damage as Extra Physical damage per 10 Flask charges consumed</code> (lasting 8–12s)."
   ],
   "profile": {
     "dmg": 3,
