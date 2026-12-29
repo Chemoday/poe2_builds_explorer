@@ -79,7 +79,7 @@
     "<b><code>1.0.1</code> Banner clarification:</b> [[Refraction I]], [[Refraction II]], and [[Subjugation]] provide zero effect unless the supported Banner is <b>actually placed</b> on the ground."
   ],
   "caveats": [
-    "Also check <code>Shield Wall</code>: it rejects [[Tectonic Slams]] and [[Kaom's Madness]] (use [[Ahn's Citadel]] instead). Always test new <code>1.0.0</code> gems in <code>poe2 wiki supports</code> before buying expensive Lineage Supports."
+    "Also check <code>Shield Wall</code>: it rejects [[Tectonic Slams]] and rejects [[Kaom's Madness]] on its own — however, [[Ahn's Citadel]] adds <code>CreatesFissure</code>, enabling [[Kaom's Madness]] <b>together with</b> [[Ahn's Citadel]] (1,235 chars run all three on live poe.ninja, 2026-12-29). Always test new <code>1.0.0</code> gems in <code>poe2 wiki supports</code> before buying expensive Lineage Supports."
   ],
   "profile": {
     "dmg": null,
