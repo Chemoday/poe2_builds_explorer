@@ -69,7 +69,8 @@
   "caveats": [
     "<b>Headline risk:</b> [[Combat Frenzy]] yields only 1 Charge every <code>6.4s</code> at L17 (<code>7.3s</code> at L8), so without extra-charge procs or a long-duration prepay spell, <b>40% more Damage</b> covers only one cast every ~6 seconds.",
     "[[Resonance]] turns every Power Charge gain into Endurance — do not add [[Powertread]] or [[Redflare Conduit]] expecting extra Power Charges.",
-    "Single-gem ladder sample only (<code>2/4,752</code> [[Lich]]); actual combo with [[Resonance]] was not checkable on poe.ninja."
+    "Single-gem ladder sample only (<code>2/4,752</code> [[Lich]]); actual combo with [[Resonance]] was not checkable on poe.ninja.",
+    "[[Price of Power]] does nothing for Spells that already consume Power Charges. Use Spells that do not."
   ],
   "profile": {
     "dmg": 3,

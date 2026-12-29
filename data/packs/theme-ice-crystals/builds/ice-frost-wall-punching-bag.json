@@ -68,7 +68,8 @@
   "caveats": [
     "1.0.0 left [[Frost Wall]] with one use and a 3 second cooldown (it was three uses). Older guides with several walls at once are outdated.",
     "Large monsters break crystals by walking through them.",
-    "How much Life is needed per fragment at your level is not checked. Test it with your real spell."
+    "How much Life is needed per fragment at your level is not checked. Test it with your real spell.",
+    "[[Glacier]] makes crystals too tough for plain damage. Keep [[Splintering Ice]], or add a skill that shatters crystals by rule, such as [[Snap]]."
   ],
   "profile": {
     "dmg": 3,

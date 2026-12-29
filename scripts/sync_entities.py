@@ -40,9 +40,9 @@ VALID_CLASSES = {
 }
 VALID_CATEGORIES = {
     "popular", "elemental", "chaos", "physical", "bow",
-    "spear", "trigger", "staff", "tech", "trap",
+    "spear", "trigger", "staff", "tech",
 }
-VALID_KINDS = {"build", "trap", "note"}
+VALID_KINDS = {"build", "note"}
 VALID_STATUS = {"verified", "partial", "needs_test", "deprecated"}
 FLOOR_RANDOM_PRICE_ITEMS = {
     "Prism of Belief",
@@ -93,8 +93,6 @@ def load_json_list(raw: str | None) -> list:
 
 
 def compute_detail(card: dict) -> tuple[str, list[str]]:
-    if card.get("kind") == "trap":
-        return "trap", []
     if card.get("kind") == "note":
         return "note", []
     dg = card.get("deepGuide")
@@ -170,15 +168,13 @@ def validate_card(card: dict, pack_id: str, valid_asc: set[str]) -> list[str]:
         else:
             seen_sec: set[str] = set()
             for sc in sec_cats:
-                if sc not in VALID_CATEGORIES or sc == "trap":
+                if sc not in VALID_CATEGORIES:
                     errs.append(f"{cid}: invalid secondaryCategory {sc!r}")
                 if sc == card.get("category"):
                     errs.append(f"{cid}: secondaryCategory {sc!r} duplicates primary category")
                 if sc in seen_sec:
                     errs.append(f"{cid}: duplicate secondaryCategory {sc!r}")
                 seen_sec.add(sc)
-            if card.get("kind") == "trap" and sec_cats:
-                errs.append(f"{cid}: trap cards must not have secondaryCategories")
     if card.get("status") not in VALID_STATUS:
         errs.append(f"{cid}: invalid status {card.get('status')!r}")
     classes = card.get("classes") or []
@@ -540,10 +536,9 @@ def main() -> None:
                     }
                 )
 
-        # Sort builds nicely inside each pack: popular first, then legacyId, then traps last
+        # Sort builds nicely inside each pack: popular first, then legacyId
         builds.sort(
             key=lambda b: (
-                1 if b.get("kind") == "trap" else 0,
                 0 if b.get("category") == "popular" else 1,
                 b.get("legacyId") if isinstance(b.get("legacyId"), int) else 9999,
                 b["id"],
@@ -650,7 +645,6 @@ def main() -> None:
         "packCount": len(packs_out),
         "totalCards": len(all_builds),
         "buildCount": sum(1 for b in all_builds if b["kind"] == "build"),
-        "trapCount": sum(1 for b in all_builds if b["kind"] == "trap"),
         "fullCount": sum(1 for b in all_builds if b["detailLevel"] == "full"),
         "partialCount": sum(1 for b in all_builds if b["detailLevel"] == "partial"),
         "briefCount": sum(1 for b in all_builds if b["detailLevel"] == "brief"),
@@ -698,7 +692,7 @@ def main() -> None:
 
     print(
         f"SYNC OK: {manifest['packCount']} packs, {manifest['totalCards']} cards "
-        f"(builds={manifest['buildCount']}, traps={manifest['trapCount']}, "
+        f"(builds={manifest['buildCount']}, "
         f"full={manifest['fullCount']}, partial={manifest['partialCount']}, brief={manifest['briefCount']}), "
         f"{manifest['entityCount']} entities ({manifest['ddsCount']} DDS), "
         f"{len(prices_out['items'])} price entries ({prices_out['snapshotDate']}, 1 div={prices_out['exPerDiv']} ex)"

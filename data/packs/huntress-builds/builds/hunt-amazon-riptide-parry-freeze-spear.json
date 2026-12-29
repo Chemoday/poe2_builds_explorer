@@ -69,7 +69,8 @@
     "[[Kaltenhalt]] converts 100% of Parry Phys to Cold and redirects Stun Buildup into Freeze Buildup (+5% max Cold Res!), while [[Arcane Parry]] (new <code>1.0.0</code> Spirit buff) spreads Parried via Arcane Wave."
   ],
   "caveats": [
-    "Parry play demands enemy hits — passive bosses or pure DoT ground phases stall Parried uptime unless [[Calgyra's Arc]] (infinite range) helps."
+    "Parry play demands enemy hits — passive bosses or pure DoT ground phases stall Parried uptime unless [[Calgyra's Arc]] (infinite range) helps.",
+    "Do not parry with [[Nocturne]]: it boosts Spell Damage against Parried enemies instead of Attack Damage."
   ],
   "profile": {
     "dmg": 3,

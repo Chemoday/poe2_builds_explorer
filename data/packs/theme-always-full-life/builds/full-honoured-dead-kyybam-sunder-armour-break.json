@@ -77,7 +77,9 @@
   ],
   "caveats": [
     "<code>n=1</code> sample without PoB2 DPS check; [[Sadist's Mercy]] increases nearby enemy Power via Gruelling Madness — keep Armour and Block layers active.",
-    "Verify exact weapon swap vs main-hand usage on <code>Kyybam</code> before copying his [[Sunder]] setup."
+    "Verify exact weapon swap vs main-hand usage on <code>Kyybam</code> before copying his [[Sunder]] setup.",
+    "Keep [[Exploit Weakness]] off the skill that breaks Armour: it stops that skill from Breaking Armour, and [[The Honoured Dead]] needs the break.",
+    "Do not allocate [[Resolute Technique]]: without Critical Hits the helmet breaks no Armour."
   ],
   "profile": {
     "dmg": 3,

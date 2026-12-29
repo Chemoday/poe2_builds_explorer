@@ -90,7 +90,8 @@
   "caveats": [
     "<b>Verify Fire scaling:</b> [[Chernobog's Pillar]] adds Extra Fire to ALL skills — check whether <code>Magma Barrier</code> requires actively holding [[Raise Shield]] (not passive Block) to expend lava and generate Endurance Charges.",
     "<code>1.0.0</code> <code>Tower Shield</code> base carries an inherent Movement Speed penalty — pair with [[Shield Charge]] or Sprint carefully.",
-    "<b>Cross-class note:</b> <code>Dee_Dot</code> is a <code>Huntress/Ritualist</code> (<code>sc_trade</code>) proving the shield pairing on <code>Blazing Glare</code>, not a Warrior."
+    "<b>Cross-class note:</b> <code>Dee_Dot</code> is a <code>Huntress/Ritualist</code> (<code>sc_trade</code>) proving the shield pairing on <code>Blazing Glare</code>, not a Warrior.",
+    "[[Molten Tenet]] also gives enemies near you 10% of their Physical damage as extra Fire."
   ],
   "profile": {
     "dmg": 3,
@@ -104,7 +105,7 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
     "pobCodePath": null
   },

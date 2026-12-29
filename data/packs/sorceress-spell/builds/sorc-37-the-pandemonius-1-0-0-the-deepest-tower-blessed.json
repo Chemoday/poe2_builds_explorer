@@ -71,7 +71,7 @@
     "[[Blessed Bonds]] automatically apply <b>all 3 Exposures</b> (Ignite→Cold, Shock→Fire, Crit→Lightning!), and [[Moment of Vulnerability]] spawns a temporary clone of the target that transfers +20% extra damage."
   ],
   "caveats": [
-    "<b>Critical (#93):</b> do not blindly combine [[The Pandemonius]] with [[Blessed Bonds]] / Exposure / Hypothermia: if the target's resistance is already negative, the inversion can work <b>against you</b>! Verify in PoB2/in game.",
+    "<b>Critical:</b> do not blindly combine [[The Pandemonius]] with [[Blessed Bonds]] / Exposure / Hypothermia: if the target's resistance is already negative, the inversion can work <b>against you</b>! Verify in PoB2/in game.",
     "[[The Deepest Tower]] cuts Presence AoE by <b>-50%</b>: it only works at close to medium range (ideal for [[Ice Nova]], bad for offscreen [[Spark]])."
   ],
   "profile": {
@@ -86,7 +86,7 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
     "pobCodePath": null
   },

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "duelist-builds",
   "title": "Duelist Atlas (Knight & Master at Arms)",
-  "description": "15 Duelist cards grounded in PoE2 1.0.0-1.0.1 game data. The local sample had only n=1 Duelist, so the main archetypes were counted on the live poe.ninja ladder on 2026-12-29 and 8 characters were opened: 1 League Meta, 3 Pro Proof, 7 off-meta combos and 4 traps. No PoB2 runs yet.",
+  "description": "11 Duelist cards grounded in PoE2 1.0.0-1.0.1 game data. The local sample had only n=1 Duelist, so the main archetypes were counted on the live poe.ninja ladder on 2026-12-29 and 8 characters were opened: 1 League Meta, 3 Pro Proof, 7 off-meta combos. No PoB2 runs yet.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

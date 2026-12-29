@@ -78,7 +78,8 @@
   "caveats": [
     "<b>Trigger caveats:</b> [[Nascent Hope]] is a reactive Thawing Charm (<i>\"Used when you become Frozen\"</i> — not a manual button!), [[Meditate]] cancels as soon as you take <b>any damage</b>, and [[Prayers for Rain]] imposes <b>30% slower start of Energy Shield Recharge</b>.",
     "<b>Same slot!</b> [[Gloamgown]], [[Prayers for Rain]], and [[Bitterbloom]] are ALL Body Armours — pick ONE chest!",
-    "Without a forced-start trigger, [[Gloamgown]]'s 10-second blackout kills you in fast maps (see trap card)."
+    "Without a forced-start trigger, [[Gloamgown]]'s 10-second blackout kills you in fast maps.",
+    "Do not use [[Zealot's Oath]] or [[The Everlasting Gaze]], which grants it: Energy Shield then never Recharges, and this build stops working."
   ],
   "profile": {
     "dmg": 2,

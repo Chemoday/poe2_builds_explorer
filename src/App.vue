@@ -67,7 +67,6 @@ watch(
     store.filters.categories.join(','),
     store.filters.categoryMode,
     store.filters.favOnly,
-    store.filters.warningsMode,
     store.filters.detail,
     store.filters.sort,
   ],
@@ -133,7 +132,6 @@ onBeforeUnmount(() => {
       :m="store.t.value"
       :categories="store.availableCategories.value"
       :dim-categories="store.dimCategories.value"
-      :warnings-count="store.availableWarningsCount.value"
       :classes="store.availableClasses.value"
       :ascendancies="store.availableAscendancies.value"
       :packs="store.allPacks.value"
@@ -141,7 +139,6 @@ onBeforeUnmount(() => {
       @clear-categories="store.clearCategories"
       @toggle-category="store.toggleCategoryFilter"
       @toggle-fav="store.toggleFavFilter"
-      @set-warnings="store.setWarningsFilter"
       @set-category-mode="store.setCategoryMode"
       @set-class="store.setClassFilter"
       @set-asc="store.filters.ascendancy = $event"

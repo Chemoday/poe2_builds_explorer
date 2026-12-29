@@ -144,7 +144,8 @@
     "[[Arcane Archery]] takes the Quiver slot and cuts Wand bonuses by `50% less`: check in game whether the penalty breaks the binary/trigger lines of [[Shattered Moon]].",
     "[[Haemocrystals]]: the gem description does not mention consuming Bleed, but the internal stat_id is `consume_bleed_to_create_X_haemocrystals`. A 1-minute in-game check! If it does eat Bleed, keep it on a separate finisher.",
     "Do NOT take [[Crimson Assault]] (cuts Bleed `8s → 1s`, reducing Blood Moon damage 8 times!), [[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] (`faster`), [[Elemental Focus]] (disables Freeze), [[Plaguefinger]] or [[See Red]] (incompatible with [[Ice Shot]]).",
-    "The only live reference has about 6k EHP and 0% Chaos Resistance. Before red maps the build needs much more Life / Evasion / ES; treat the PoB2 link as proof that the combo can be equipped, not as a finished character."
+    "The only live reference has about 6k EHP and 0% Chaos Resistance. Before red maps the build needs much more Life / Evasion / ES; treat the PoB2 link as proof that the combo can be equipped, not as a finished character.",
+    "[[Venopuncture]] also Chills you when you are hit while Bleeding. Bring a way to handle Chill."
   ],
   "profile": {
     "dmg": 3,
@@ -158,7 +159,7 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
     "pobCodePath": "my_tools/build_atlas/data/pob/ranger-1-cold-bleed-shattered-moon-nighthowl.txt"
   },

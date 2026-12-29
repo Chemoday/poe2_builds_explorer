@@ -2,29 +2,29 @@
 
 **Browse the atlas:** https://chemoday.github.io/poe2_builds_explorer/
 
-**PoE2 Build Atlas** is an idea bank for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)** built to help you discover **distinct off-meta builds, unexpected skill-and-item synergies, and cross-class mechanics** — alongside the **interaction traps** that look good on paper but break in practice.
+**PoE2 Build Atlas** is an idea bank for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)** built to help you discover **distinct off-meta builds, unexpected skill-and-item synergies, and cross-class mechanics** — with a short warning on each card about what breaks the combo.
 
 Instead of repeating the top five ladder builds, the atlas collects working concepts, rare live proofs, patch `1.0.0–1.0.1` reworks, and weird unique/support combinations in one browsable place so you can spark your next character idea fast.
 
 ## What's Inside
 
-- **329 cards** — **274 build concepts** and **55 verified trap cards** covering all **10 PoE2 classes and 27 ascendancies**.
+- **390 build concepts** covering all **10 PoE2 classes and 27 ascendancies**.
 - **9 deep-guide builds** with passive tree skeletons, PoB2 exports, and live build references.
-- **1,681 linked game entities** with hover tooltips, icons, patch-drift notes, and cached daily `poe2scout` prices.
+- **1,833 linked game entities** with hover tooltips, icons, patch-drift notes, and cached daily `poe2scout` prices.
 - **6-axis honest ratings** (`dmg`, `surv`, `clear`, `boss`, `budget`, `novelty`) — theory concepts are clearly capped and separated from live-proven characters.
 
 ### What You Can Explore
 
 - **All 10 classes & 27 ascendancies:** Sorceress, Ranger, Warrior, Druid, Shadow, Mercenary, Huntress, Witch, Duelist, and Monk — from budget starter shells to rare ladder finds.
 - **Cross-class mechanics & clever interactions:** attribute stacking, Glory & Banner loops, Elemental Ground & Wind skills, spendable Runic Ward & Guard banks, Undead/Spectres/Offerings, Mana & Divinity engines, Thorns/Block/Parry retaliation, Charms/Flasks/radical belts, Companions & Djinn Commands, and unusual defensive layers.
-- **Interaction traps:** dedicated Trap cards flagging misleading wording, conflicting keystones/uniques, patch removals, and overpriced items before you spend currency.
+- **Warnings where you need them:** every build lists what breaks it: misleading wording, conflicting keystones or uniques, patch changes, and overpriced items.
 
 ## How to Explore
 
 - **Filter by class or ascendancy** using color-coded class pills.
 - **Combine multiple tags/categories** (`AND / OR`) to hunt for specific intersections — e.g. `bow` + `elemental` across all classes, or `staff` + `chaos`.
 - **Hover any highlighted game term** to read its tooltip, patch `1.0.0–1.0.1` changes, and cached price without leaving the card.
-- **Check the Traps** before buying uniques or allocating keystones — each trap documents the exact wording conflict, patch removal, or budget pitfall.
+- **Read the caveats** of a build before you buy uniques or allocate keystones.
 - **Separate core from luxury:** cards distinguish affordable starter shells from chase upgrades (`Mageblood`, `Headhunter`, etc.), and link directly to verified `poe.ninja` characters or PoB2 exports whenever available.
 - **Import your own pack/card** via **`+ Import JSON`** in the header to test custom build ideas locally.
 

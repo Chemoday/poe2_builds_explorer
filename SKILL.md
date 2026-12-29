@@ -3,7 +3,7 @@
 This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeScript build atlas (`BuildPack v1`, one JSON file per build).
 
 ## Available Playbooks
-- **[Discover New Builds (Multi-Pass)](skills/discover-builds.md)** — given a class/ascendancy and rough idea, run multi-pass discovery across `poe2.sqlite`, `patch_feed`, `builds.sqlite`, and `poe2scout` cache, audit traps, and add validated `BuildCard v1` JSON files.
+- **[Discover New Builds (Multi-Pass)](skills/discover-builds.md)** — given a class/ascendancy and rough idea, run multi-pass discovery across `poe2.sqlite`, `patch_feed`, `builds.sqlite`, and `poe2scout` cache, fact-check every combo, and add validated `BuildCard v1` JSON files.
 - **[Add Passive Tree / PoB2 Export](skills/add-passive-tree-pob.md)** — how to compute a shortest-path passive skeleton (`poe2.sqlite` BFS), verify attribute/Spirit/resist budgets, generate a local PoB2 export (`data/pob/<id>.txt`), and attach real `poe.ninja` / `pob` `referenceLinks`.
 - **[Enrich Brief / Partial Card](skills/enrich-build-card.md)** — how to pick a card from `public/data/incomplete_queue.json`, upgrade it from `brief`/`partial` to `full` (all 5 `deepGuide` sections), validate, and commit atomically.
 
@@ -17,7 +17,7 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 
 ## Unified Qualitative Rating Rubric (`profile`, `1–5` or `null`)
 - **Single-version rule:** all 6 axes evaluate the **same working starter version without chase luxuries** (`Mageblood` and `Headhunter` are never core). If a mandatory item > ~20 div defines the build, mark `Over budget` + `budget: 1`.
-- **`kind: "trap"` cards** always use all `null`s (`dmg/surv/clear/boss/budget/novelty: null`).
+- **No separate warning cards.** Put a warning as one line into `caveats` of the build it affects: what breaks and what to do instead. If the finding leads to something that works, make a build from it.
 - **Two-phase scoring:** rate quickly on `brief` cards using the anchors below, then re-verify on `full` enrichment (with live `poe.ninja`, Trade2, and optional PoB2).
 - **Evidence sets the cap, not the detail level.** `brief` is enough for a provisional score. Text only: `dmg/surv/clear/boss` cap at `4`, default `3`. A live character with the same combo can unlock `5`, but only for the axis it proves. A `full` score is final: re-rate all 6 axes when a card becomes `full`.
 - **A reference in chase gear does not prove the starter.** Check `unique_items_json` for `Mageblood`, `Headhunter`, `Kalandra's Touch` and other items above ~20 div before using its DPS or EHP. Use the median EHP, not the best character; mark `n=1` and `hc_ssf`.

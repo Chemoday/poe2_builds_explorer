@@ -63,7 +63,8 @@
   "caveats": [
     "<b>Can't use Body Armour:</b> you lose a whole chest slot of Life, Spirit, Resistances, and unique chest engines (cannot combine with [[Tabula Rasa]] or chest-based tech).",
     "Do not allocate [[Giant's Blood]] alongside it — you pay triple Attributes and halve Strength Life for a redundant 2H-in-1H flag.",
-    "Single-item ladder sample only (`619/248,328`, `Titan 22/10,018`)."
+    "Single-item ladder sample only (`619/248,328`, `Titan 22/10,018`).",
+    "The 4 sockets of [[The Bringer of Rain]] count as Body Armour sockets. Do not buy Runes for their Helmet bonus."
   ],
   "profile": {
     "dmg": 4,

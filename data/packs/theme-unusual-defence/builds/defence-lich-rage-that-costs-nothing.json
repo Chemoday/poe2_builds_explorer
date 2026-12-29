@@ -66,7 +66,7 @@
   "caveats": [
     "At zero Energy Shield the node stops and the drain is real. Keep recovery ready.",
     "Rage does nothing for spells, and most Lich nodes are for spells.",
-    "Both items are expensive: gloves about 1.9 div, [[Bursting Decay]] about 8 div. Paying Life <b>costs</b> is still not free, see the Eternal Life trap card in the Witch pack."
+    "Both items are expensive: gloves about 1.9 div, [[Bursting Decay]] about 8 div. [[Eternal Life]] does not make Life <b>costs</b> free: since 1.0.0c you cannot use a skill you cannot pay for."
   ],
   "profile": {
     "dmg": 3,

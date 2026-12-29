@@ -70,7 +70,8 @@
   "caveats": [
     "Glass: 8.4k EHP with 4.6k Life on the opened level 98 character.",
     "If you cannot pay the ward, you cannot use the skill. Remnants must keep coming.",
-    "[[Runeforged Blades]] stops the supported skill from breaking Armour, so something else has to break it."
+    "[[Runeforged Blades]] stops the supported skill from breaking Armour, so something else has to break it.",
+    "More maximum Runic Ward raises the damage, not the number of attacks: each costs 20% of the maximum. For more attacks add flat recovery such as [[Remnants of Kalguur]]."
   ],
   "profile": {
     "dmg": 4,

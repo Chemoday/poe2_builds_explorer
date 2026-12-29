@@ -68,7 +68,7 @@
     "In <code>1.0.0</code>, [[Igniferis]] jumped from <code>5×</code> to <b><code>8×</code></b> Life Regen stored into a 4-second recovery pulse (affecting existing items too!), turning 500 Life Regen/s into <b>4,000 Life every 4s vs 2,000 steady over 4s (2× average regeneration)</b> — while free Persistent Aura <code>Warmth</code> (0 Spirit, <code>1.0.0</code>) supplies Life Regen, Life/Mana Recoup, and Recoup Speed to you and nearby allies."
   ],
   "caveats": [
-    "<b>Critical downside:</b> <code>\"Life Recovery from Regeneration is not applied\"</code> — you get <b>zero</b> steady regen between 4s ticks (see trap card!). Never run it without Flasks/Leech/Recoup covering DoTs!"
+    "<b>Critical downside:</b> <code>\"Life Recovery from Regeneration is not applied\"</code> — you get <b>zero</b> steady regen between 4s ticks. Never run it without Flasks/Leech/Recoup covering DoTs!"
   ],
   "profile": {
     "dmg": 2,

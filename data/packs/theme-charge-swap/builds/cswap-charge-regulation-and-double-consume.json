@@ -82,7 +82,8 @@
   "caveats": [
     "<b>Do NOT</b> expect [[Perpetual Charge]] or [[Heightened Charges]] to link to [[Charge Regulation]] — it lacks the <code>ConsumesCharges</code> tag in PoB2.",
     "[[One with the Storm]] (<code>d=21</code> [[Shadow]], <code>d=25</code> [[Witch]]) applies strictly to <b>Quarterstaff Skills</b>; casters using [[Spell Totem]] skip it and lean on [[Thirst for Power]] + [[Serpent's Egg]].",
-    "Not a sleeper on [[Invoker]] (both gems are 27–30% meta there); only the [[Stormweaver]] / [[Shaman]] [[Powertread]] + [[Spell Totem]] angle is rare."
+    "Not a sleeper on [[Invoker]] (both gems are 27–30% meta there); only the [[Stormweaver]] / [[Shaman]] [[Powertread]] + [[Spell Totem]] angle is rare.",
+    "Since 1.0.0 the Power Charge bonus of [[Charge Regulation]] is 27-30% <b>increased</b> Critical Hit Chance, not 24-26% more. Older numbers are too high."
   ],
   "profile": {
     "dmg": 4,

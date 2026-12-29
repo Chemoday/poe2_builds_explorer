@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "theme-eat-the-ailment",
   "title": "Theme: Eat the Ailment (Freeze/Ignite/Shock Consumption)",
-  "description": "7 cross-class ailment-consumption cards across Huntress, Mercenary, Duelist, Witch, Sorceress, Druid, Shadow, Ranger, and Monk: 5 off-meta engines built around Elemental Sundering (1.0.0 80% AS), no-cooldown Snap (1.0.0), Frostfire multi-consume Ignite (1.0.0), Drain Ailments Chaos-DoT (+35% more DoT), and Biting Frost I/II + Elemental Discharge (1.0.0 reworks), plus 2 verified traps. Note: live poe.ninja allskills verification not yet run.",
+  "description": "5 cross-class ailment-consumption cards across Huntress, Mercenary, Duelist, Witch, Sorceress, Druid, Shadow, Ranger, and Monk: 5 off-meta engines built around Elemental Sundering (1.0.0 80% AS), no-cooldown Snap (1.0.0), Frostfire multi-consume Ignite (1.0.0), Drain Ailments Chaos-DoT (+35% more DoT), and Biting Frost I/II + Elemental Discharge (1.0.0 reworks). Note: live poe.ninja allskills verification not yet run.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

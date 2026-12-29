@@ -72,7 +72,8 @@
   "caveats": [
     "The explosion can be delayed up to 4 seconds while the minion runs. Fast enemies leave the place.",
     "Not tested: does a consumed minion count as killed for [[Empowering Remains]]?",
-    "[[Eternal March]] has a 4 second cooldown and needs a real pool of Runic Ward."
+    "[[Eternal March]] has a 4 second cooldown and needs a real pool of Runic Ward.",
+    "Do not wear [[Heartbound Loop]] here: each minion that dies deals 300 Physical damage to you."
   ],
   "profile": {
     "dmg": 3,

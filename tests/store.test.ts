@@ -40,8 +40,8 @@ function makeCard(overrides: Partial<BuildCard>): BuildCard {
 }
 
 describe('scoring and detailLevel', () => {
-  it('computes brief, partial, full, and trap accurately', () => {
-    expect(computeDetail(makeCard({ kind: 'trap' })).detailLevel).toBe('trap')
+  it('computes brief, partial, full, and note accurately', () => {
+    expect(computeDetail(makeCard({ kind: 'note' })).detailLevel).toBe('note')
     const brief = computeDetail(makeCard({ deepGuide: null }))
     expect(brief.detailLevel).toBe('brief')
     expect(brief.missingSections).toHaveLength(5)
@@ -75,16 +75,16 @@ describe('scoring and detailLevel', () => {
     expect(full.missingSections).toEqual([])
   })
 
-  it('averages non-null profile scores and pushes traps last', () => {
+  it('averages non-null profile scores and pushes notes last', () => {
     const a = makeCard({ id: 'a', profile: { dmg: 5, surv: 5, clear: 5, boss: 5, budget: 5, novelty: 5 } })
     const b = makeCard({ id: 'b', profile: { dmg: 5, surv: 4, clear: null, boss: 5, budget: null, novelty: 5 } })
     const c = makeCard({ id: 'c', profile: { dmg: 2, surv: 2, clear: 2, boss: 2, budget: 5, novelty: 2 } })
-    const trap = makeCard({ id: 't', kind: 'trap', category: 'trap' })
+    const note = makeCard({ id: 't', kind: 'note' })
 
     expect(scoreOf(b, 'total')).toBeCloseTo(4.75, 4)
-    expect(scoreOf(trap, 'boss')).toBeNull()
-    expect(sortBuilds([trap, c, b, a], 'boss').map((x) => x.id)).toEqual(['a', 'b', 'c', 't'])
-    expect(sortBuilds([trap, a, b, c], 'budget').map((x) => x.id)).toEqual(['a', 'c', 'b', 't'])
+    expect(scoreOf(note, 'boss')).toBeNull()
+    expect(sortBuilds([note, c, b, a], 'boss').map((x) => x.id)).toEqual(['a', 'b', 'c', 't'])
+    expect(sortBuilds([note, a, b, c], 'budget').map((x) => x.id)).toEqual(['a', 'c', 'b', 't'])
   })
 
   it('validates imported packs and blocks unsafe URLs', () => {
@@ -101,6 +101,17 @@ describe('scoring and detailLevel', () => {
     expect(res.error).toBeNull()
     expect(res.pack?.builds[0].detailLevel).toBe('brief')
     expect(res.pack?.builds[0].profile.clear).toBeNull()
+
+    const old = validateImportedPack({
+      id: 'old-pack',
+      title: 'Old export',
+      builds: [
+        { id: 'old-trap', title: 'Trap', classes: ['Witch'], kind: 'trap', category: 'trap' },
+        { id: 'old-build', title: 'Build', classes: ['Witch'], kind: 'build', category: 'chaos' },
+      ],
+    })
+    expect(old.pack?.builds.map((b) => b.id)).toEqual(['old-build'])
+    expect(validateImportedPack({ id: 'x', title: 'T', classes: ['Witch'], kind: 'trap' }).pack).toBeNull()
 
     const bad = validateImportedPack({ id: 'BAD ID', title: 'X', classes: ['FakeClass'] })
     expect(bad.pack).toBeNull()

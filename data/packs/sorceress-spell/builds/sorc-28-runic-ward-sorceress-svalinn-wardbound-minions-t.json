@@ -63,7 +63,7 @@
   "mechanics": [
     "A Sorceress can equip a <code>Wand/Sceptre</code> + [[Svalinn]] (<code>Crucible Tower Shield</code>): <code>Lucky Block</code>, only 0–20% damage taken from blocked hits, built-in <code>Cast on Block</code> and <b>+(50–100) Runic Ward</b>.",
     "Spending Ward feeds 3 spells at once: [[Wardbound Minions]] (in <b>1.0.0</b> lost Repeatable and gained the <b>Cold</b> tag, so it scales with +Cold!), [[Triskelion Cascade]] (turns your next Cascadable spell into a 6-ray star around you!) and [[Skyfall]] (Glory for Ward spent → Verisium meteor!).",
-    "Ward refill: [[Animus Exchange]] (Overflow!), [[Olroth's Resolve]] (% Runic Ward regen)."
+    "Ward refill: [[Animus Exchange]] (Overflow!). Since 1.0.0 [[Olroth's Resolve]] no longer regenerates Runic Ward."
   ],
   "caveats": [
     "<b>Mandatory pool test!</b> Without [[Runic Ward]] nodes (ascendancy / tree) the 50–100 base from [[Svalinn]] is too small for spamming: you need <code>Animus Exchange</code> + Overflow and plenty of <b>non-CI</b> Life (with CI at 1 HP <code>Animus Exchange</code> is useless!).",
@@ -81,7 +81,7 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
     "pobCodePath": null
   },

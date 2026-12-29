@@ -36,15 +36,13 @@ describe('multi-category filtering', () => {
     expect(parseCategoryHash('bow,elemental,trap,bogus,bow')).toEqual({
       categories: ['bow', 'elemental'],
       favOnly: false,
-      warningsMode: false,
     })
-    expect(parseCategoryHash('fav')).toEqual({ categories: [], favOnly: true, warningsMode: false })
-    expect(parseCategoryHash('trap')).toEqual({ categories: [], favOnly: false, warningsMode: true })
+    expect(parseCategoryHash('fav')).toEqual({ categories: [], favOnly: true })
+    expect(parseCategoryHash('trap')).toEqual({ categories: [], favOnly: false })
 
-    expect(serializeCategoryHash(['bow', 'elemental'], false, false)).toBe('bow,elemental')
-    expect(serializeCategoryHash([], true, false)).toBe('fav')
-    expect(serializeCategoryHash(['bow'], true, true)).toBe('trap')
-    expect(serializeCategoryHash([], false, false)).toBeNull()
+    expect(serializeCategoryHash(['bow', 'elemental'], false)).toBe('bow,elemental')
+    expect(serializeCategoryHash([], true)).toBe('fav')
+    expect(serializeCategoryHash([], false)).toBeNull()
   })
 
   it('sanitizes secondaryCategories on imported packs', () => {
@@ -62,20 +60,13 @@ describe('multi-category filtering', () => {
   it('supports real Bow + Elemental intersections in generated packs.json', () => {
     const packs = JSON.parse(fs.readFileSync(path.join(DATA, 'packs.json'), 'utf-8')) as BuildPack[]
     const builds = packs.flatMap((p) => p.builds)
-    const nonTraps = builds.filter((b) => b.kind !== 'trap')
-    const traps = builds.filter((b) => b.kind === 'trap')
-
-    for (const t of traps) {
-      expect(t.secondaryCategories ?? [], t.id).toEqual([])
-    }
-    for (const b of nonTraps) {
+    for (const b of builds) {
       const sec = b.secondaryCategories ?? []
       expect(sec.includes(b.category), `${b.id} duplicates primary`).toBe(false)
-      expect(sec.includes('trap'), `${b.id} includes trap`).toBe(false)
       expect(new Set(sec).size, `${b.id} duplicate secondary`).toBe(sec.length)
     }
 
-    const bowEle = nonTraps.filter((b) => matchesCategories(b, ['bow', 'elemental'], 'and'))
+    const bowEle = builds.filter((b) => matchesCategories(b, ['bow', 'elemental'], 'and'))
     expect(bowEle.length).toBeGreaterThanOrEqual(10)
   })
 })

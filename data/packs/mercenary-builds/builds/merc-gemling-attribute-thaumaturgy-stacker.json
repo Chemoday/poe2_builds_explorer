@@ -69,7 +69,8 @@
   ],
   "caveats": [
     "<code>20% less Attributes</code> squeezes gear requirements early; [[Morior Invictus]] (~3.17 div) + [[Astramentis]] (~0.93 div) + rares push starter cost close to 5–10 div.",
-    "Needs exact PoB2 socket-colour math to confirm whether Red/Green/Blue breakpoints beat generic supports."
+    "Needs exact PoB2 socket-colour math to confirm whether Red/Green/Blue breakpoints beat generic supports.",
+    "[[Enhanced Effectiveness]] doubles only inherent Life, Mana and Accuracy. Items that count your attributes, such as [[Geofri's Sanctuary]], get 20% less."
   ],
   "profile": {
     "dmg": 3,

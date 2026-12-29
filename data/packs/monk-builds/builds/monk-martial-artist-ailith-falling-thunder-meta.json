@@ -71,7 +71,8 @@
   ],
   "caveats": [
     "Both opened characters wear Mageblood and a Kalandra's Touch. Expect much lower numbers on a starter budget.",
-    "[[Flicker Strike]] cannot gain Power Charges while it runs. Refill between uses."
+    "[[Flicker Strike]] cannot gain Power Charges while it runs. Refill between uses.",
+    "[[Runic Meridians]] takes ordinary Runes only: since 1.0.0 Socket-Bound runes do not fit, and Soul Cores and Idols never did."
   ],
   "profile": {
     "dmg": 4,

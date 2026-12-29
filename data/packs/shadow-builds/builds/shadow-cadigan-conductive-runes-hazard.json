@@ -72,13 +72,13 @@
     ],
     [
       "[[Svalinn]] (~174.6 ex) + [[Olroth's Resolve]] (~22 ex)",
-      "Lucky Block + Runic Ward regen + Guard overflow defense"
+      "Lucky Block + Guard made from Runic Ward"
     ]
   ],
   "mechanics": [
     "[[Target: Cadigan's Forge]] unlocks 4 Runic Ward skills — choosing [[Conductive Runes]] creates a cone of <b>Hazardous Runes</b> with Attack damage independent of your Weapon damage, Electrocution buildup, and 100% increased Runic Ward Cost Efficiency.",
     "Because [[Conductive Runes]] carries the <b>Hazard</b> tag, our <code>poe2 wiki supports</code> check confirms it accepts [[Rearm II]] and [[Esh's Radiance]] (~11.74 div), and benefits from [[Specialty Sapper]] (+10% Surpassing Rearm + extra Electrocute consumption) — while theoretically feeding [[Target: The Lord's Labyrinth]]'s [[Dart Traps]] trigger!",
-    "Defense layer uses a massive ES Body Armour (+2 max [[Runic Ward]] per 5 ES), [[Svalinn]] (~174.6 ex), and [[Olroth's Resolve]] (~22 ex, regenerates Runic Ward and converts excess recovery into Guard)."
+    "Defense layer uses a massive ES Body Armour (+2 max [[Runic Ward]] per 5 ES), [[Svalinn]] (~174.6 ex), and [[Olroth's Resolve]] (~22 ex: when its effect ends, half of your Runic Ward becomes twice as much Guard; since 1.0.0 it no longer regenerates Runic Ward)."
   ],
   "caveats": [
     "<b><code>1.0.1</code> nerf:</b> [[Target: Cadigan's Forge]] now removes only the <b>base</b> Reservation of the chosen skill — socketed support gem Reservation multipliers STILL consume Spirit!",
@@ -97,7 +97,7 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
     "pobCodePath": null
   },

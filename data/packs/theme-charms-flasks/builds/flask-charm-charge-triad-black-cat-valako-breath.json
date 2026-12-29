@@ -83,7 +83,8 @@
   ],
   "caveats": [
     "Charms only trigger when hit by their matching element — do not rely on them for consistent pre-fight Charge generation against pure Physical bosses (use [[Elevore]] / [[Bijouborne]] for charge sustain).",
-    "Do <b>not</b> pair with [[Oasis]] or [[Pragmatism]] (both disable using Charms!)."
+    "Do <b>not</b> pair with [[Oasis]] or [[Pragmatism]] (both disable using Charms!).",
+    "Since 1.0.0 the Legacy of Elevore rune gives no extra Charm Slot and no charges. It uses a random Charm when you Deflect."
   ],
   "profile": {
     "dmg": 3,

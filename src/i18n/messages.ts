@@ -20,7 +20,6 @@ export interface Messages {
   detailPartial: string
   detailBrief: string
   detailIncomplete: string
-  detailTrap: string
   sortLabel: string
   sortModes: Record<SortMode, string>
   searchPlaceholder: string
@@ -29,7 +28,6 @@ export interface Messages {
   statsBuilds: string
   statsFull: string
   statsIncomplete: string
-  statsTraps: string
   statsTooltips: string
   statsFavs: string
   categories: Record<BuildCategory, string>
@@ -81,7 +79,6 @@ export interface Messages {
   exportPack: string
   resetFilters: string
   commentsTitle: string
-  commentsTitleTrap: string
   commentsShow: string
   commentsHide: string
   commentsUnconfigured: string
@@ -133,7 +130,6 @@ export const MESSAGES: Messages = {
   detailPartial: 'Partial',
   detailBrief: 'Brief',
   detailIncomplete: 'Needs enrichment',
-  detailTrap: 'Warning',
   sortLabel: 'Sort',
   sortModes: {
     default: 'Sort: Default',
@@ -154,7 +150,6 @@ export const MESSAGES: Messages = {
   statsBuilds: 'Builds',
   statsFull: 'Full',
   statsIncomplete: 'Partial',
-  statsTraps: 'Warnings',
   statsTooltips: 'Tooltips',
   statsFavs: '★ Fav',
   categories: {
@@ -167,7 +162,6 @@ export const MESSAGES: Messages = {
     trigger: 'Trigger',
     staff: 'Staff / Minion',
     tech: 'Tech / Flasks',
-    trap: 'Warnings',
   },
   matchAll: 'ALL',
   matchAny: 'ANY',
@@ -307,7 +301,6 @@ export const MESSAGES: Messages = {
   exportPack: 'Export JSON',
   resetFilters: 'Reset filters',
   commentsTitle: 'Comments & In-Game Feedback',
-  commentsTitleTrap: 'Comments & Warning Verification',
   commentsShow: 'Show',
   commentsHide: 'Hide',
   commentsUnconfigured: 'Comments are not configured yet (set VITE_FIREBASE_* variables to enable Google Sign-In + Firestore).',
@@ -346,6 +339,5 @@ export const MESSAGES: Messages = {
 export function detailBadgeLabel(level: DetailLevel, missingCount: number, m: Messages): string {
   if (level === 'full') return m.detailFull
   if (level === 'partial') return `${m.detailPartial} ${5 - missingCount}/5`
-  if (level === 'trap') return m.detailTrap
   return m.detailBrief
 }

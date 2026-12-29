@@ -8,7 +8,6 @@ export function computeDetail(card: Pick<BuildCard, 'kind' | 'deepGuide'>): {
   detailLevel: DetailLevel
   missingSections: string[]
 } {
-  if (card.kind === 'trap') return { detailLevel: 'trap', missingSections: [] }
   if (card.kind === 'note') return { detailLevel: 'note', missingSections: [] }
   const dg = card.deepGuide
   if (!dg || typeof dg !== 'object') {

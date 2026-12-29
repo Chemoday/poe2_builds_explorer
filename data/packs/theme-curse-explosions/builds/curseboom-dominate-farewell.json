@@ -67,7 +67,8 @@
   "caveats": [
     "The minions deal half damage. They are a shield and a distraction, not your damage.",
     "[[Dominate]] takes the normal Curse place. A second Curse needs [[Windscream]] or [[Doedre's Damning]].",
-    "Against a boss without adds nothing dies and nothing rises."
+    "Against a boss without adds nothing dies and nothing rises.",
+    "Cast this Curse yourself: both Doom supports refuse Curses inside [[Blasphemy]]."
   ],
   "profile": {
     "dmg": 3,

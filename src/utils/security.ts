@@ -11,7 +11,6 @@ const VALID_CATEGORIES = new Set<BuildCategory>([
   'trigger',
   'staff',
   'tech',
-  'trap',
 ])
 const VALID_CLASSES = new Set([
   'Witch',
@@ -77,6 +76,8 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
       return { pack: null, error: `builds[${i}] must be an object.` }
     }
     const r = b as Record<string, unknown>
+    // Older exports may still contain retired warning cards
+    if (r.kind === 'trap' || r.category === 'trap') continue
     const bid = typeof r.id === 'string' ? r.id.trim() : ''
     if (!/^[a-z0-9][a-z0-9-]*$/.test(bid)) {
       return { pack: null, error: `builds[${i}].id must match /^[a-z0-9][a-z0-9-]*$/` }
@@ -89,16 +90,15 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
     if (!VALID_CATEGORIES.has(category)) {
       return { pack: null, error: `builds[${i}].category "${category}" is invalid.` }
     }
-    const kind = r.kind === 'trap' || r.kind === 'note' ? r.kind : category === 'trap' ? 'trap' : 'build'
+    const kind = r.kind === 'note' ? 'note' : 'build'
     const secondaryCategories: BuildCategory[] =
-      kind === 'trap' || !Array.isArray(r.secondaryCategories)
+      !Array.isArray(r.secondaryCategories)
         ? []
         : [...new Set(
             r.secondaryCategories.filter(
               (x): x is BuildCategory =>
                 typeof x === 'string' &&
                 VALID_CATEGORIES.has(x as BuildCategory) &&
-                x !== 'trap' &&
                 x !== category,
             ),
           )]
@@ -178,6 +178,9 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
     card.detailLevel = detailLevel
     card.missingSections = missingSections
     normalized.push(card)
+  }
+  if (!normalized.length) {
+    return { pack: null, error: 'The pack contains no build cards.' }
   }
 
   return {

@@ -64,7 +64,8 @@
   "caveats": [
     "Not tested: do Hazards in stasis count as armed? If not, the bonus starts only later and the idea is weak.",
     "After a rearm the count probably starts again, so the first pulse is the strong one.",
-    "You need critical chance on the Hazards, otherwise the bonus does nothing."
+    "You need critical chance on the Hazards, otherwise the bonus does nothing.",
+    "Do not add [[Controlled Hazard]] for the bonus: since 1.0.0 a Hazard that cannot trigger is probably not armed, so nothing builds up. Not tested."
   ],
   "profile": {
     "dmg": 4,

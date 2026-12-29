@@ -78,8 +78,9 @@
     "[[The Natural Order]] captures a Unique [[Tame Beast]] possessed by rotating Azmeri Spirits (<code>1.0.0c</code> fixed taming Siro, the Tortured Beast!)."
   ],
   "caveats": [
-    "<code>14.5k EHP</code> is thin (<code>surv: 3</code> -> check Phys max hit & Chaos Res); [[Idolatry]] gives <code>-4% all Ele Res</code> per non-Idol Augment (see trap card!).",
-    "Ref also uses <code>From Nothing</code> / <code>Rite of Passage</code> (~165 div) — treat those as upgrades, NOT starter core."
+    "<code>14.5k EHP</code> is thin (<code>surv: 3</code> -> check Phys max hit & Chaos Res); [[Idolatry]] gives <code>-4% all Ele Res</code> per non-Idol Augment.",
+    "Ref also uses <code>From Nothing</code> / <code>Rite of Passage</code> (~165 div) — treat those as upgrades, NOT starter core.",
+    "[[Trusted Kinship]] gives 20% less Reservation Efficiency to every skill that is not a Companion. Plan extra Spirit for Heralds and other buffs."
   ],
   "profile": {
     "dmg": 3,

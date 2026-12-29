@@ -68,7 +68,8 @@
   "caveats": [
     "The support adds area only, no damage.",
     "While the hammer lies on the ground the cooldown does not recover. Break it or recall it quickly.",
-    "Combo is lost after 6 seconds without a Strike. Keep hitting between packs."
+    "Combo is lost after 6 seconds without a Strike. Keep hitting between packs.",
+    "[[Vruun's Inevitability]] refuses skills that already gain Combo, so do not link it with <code>Culmination</code> or <code>Combo Finisher</code>. Put the second one on another skill."
   ],
   "profile": {
     "dmg": 3,

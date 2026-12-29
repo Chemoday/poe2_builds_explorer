@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "warbringer-builds",
   "title": "Warrior Atlas (Warbringer, Titan & Smith of Kitava)",
-  "description": "29 Warrior cards (21 Warbringer pillars/off-meta/traps + 4 Titan + 3 Smith of Kitava + 1 shared trap). Grounded in PoE2 1.0.0–1.0.1; builds.sqlite has n=1 Warrior (Titan, PadsTheMage). Live poe.ninja not checked.",
+  "description": "23 Warrior cards (Warbringer pillars and off-meta, Titan, Smith of Kitava). Grounded in PoE2 1.0.0–1.0.1; builds.sqlite has n=1 Warrior (Titan, PadsTheMage). Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

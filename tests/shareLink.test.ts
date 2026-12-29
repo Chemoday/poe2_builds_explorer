@@ -35,7 +35,7 @@ describe('share links and bare-slug hash routing', () => {
     )
   })
 
-  it('round-trips every real build and trap ID with zero percent-encoding and zero collisions', () => {
+  it('round-trips every real build ID with zero percent-encoding and zero collisions', () => {
     const packs = JSON.parse(fs.readFileSync(path.join(DATA, 'packs.json'), 'utf-8')) as BuildPack[]
     const ids = packs.flatMap((p) => p.builds.map((b) => b.id))
     const seen = new Set<string>()

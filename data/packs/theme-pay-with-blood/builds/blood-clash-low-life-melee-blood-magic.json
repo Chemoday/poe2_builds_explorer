@@ -71,7 +71,8 @@
   "caveats": [
     "<b>Huge boss-phase downside:</b> once a boss drops below your own HP% (e.g. execute phase at 20–30%), [[Clash]] flips to <b><code>20% LESS</code> Melee damage</b> — swap gems or keep a finisher skill without [[Clash]].",
     "<b>DB drift on [[Blood Price]]:</b> `poe2.sqlite` still prints `15–20%`; `1.0.0` patch notes say `25–33%` of Life Cost as added Physical Damage.",
-    "[[Blood Price]] is <b>meta</b> (`5.9%` of ladder); only [[Clash]] (`475/248,328`, `0.19%`) is off-meta here."
+    "[[Blood Price]] is <b>meta</b> (`5.9%` of ladder); only [[Clash]] (`475/248,328`, `0.19%`) is off-meta here.",
+    "[[Coward's Legacy]] does not help [[Clash]]: it only makes you count as Low Life. Clash compares real Life percentages, and at full Life it gives 20% less damage."
   ],
   "profile": {
     "dmg": 4,

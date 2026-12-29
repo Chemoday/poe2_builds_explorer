@@ -71,7 +71,7 @@
   ],
   "caveats": [
     "<b>Core amulet in 1.0.0:</b> patch <code>1.0.0</code> removed [[Future-Past]] from <i>Hinekora's Sight</i> (legacy copies only); [[Hinekora's Will]] (<code>58.1 ex</code> / ~<code>0.15 div</code>) is now the sole live source, so it is mandatory in <code>keyUniques</code>.",
-    "<b>Strict anti-synergy:</b> NEVER equip [[Ab Aeterno]] with [[Bulwark]] or [[Future-Past]] (see trap card!).",
+    "<b>Strict anti-synergy:</b> NEVER equip [[Ab Aeterno]] with [[Bulwark]] or [[Future-Past]].",
     "Missing the Foresight window means eating an un-avoided slam with only 30% DR — test cooldown pacing before relying on it in Hardcore."
   ],
   "profile": {

@@ -73,8 +73,9 @@
     "Huge safety net on boss mechanics that normally bypass standard Dodge Roll Hit-type filters (verify ground DoTs still hurt — <i>\"avoids all Hits\"</i> does NOT avoid DoTs!)."
   ],
   "caveats": [
-    "<b>Do NOT pair with [[Bulwark]] or [[Future-Past]]</b> — both disable avoiding Hits while Dodge Rolling (see trap card!).",
-    "Repeated rolling stacks and refreshes 4s Overencumbered whenever you stop Sprinting to cast or attack."
+    "<b>Do NOT pair with [[Bulwark]] or [[Future-Past]]</b> — both disable avoiding Hits while Dodge Rolling.",
+    "Repeated rolling stacks and refreshes 4s Overencumbered whenever you stop Sprinting to cast or attack.",
+    "[[Ab Aeterno]] avoids Hits only. Burning ground and other damage over time still hurt you during the roll."
   ],
   "profile": {
     "dmg": 2,

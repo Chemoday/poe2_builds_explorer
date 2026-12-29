@@ -66,7 +66,7 @@
     "[[Rain of Blades]] (59 Ward at L20) drops 232% Attack blades with a 0.3s CD on all enemies hit by Projectile Attacks (plus `all_damage_can_pin`)."
   ],
   "caveats": [
-    "At L20 [[Voltaic Barrier]] costs **108 Ward**, while [[Svalinn]] gives 50–100: either keep the gem below L20 or gain more max Runic Ward / Cost Efficiency, and secure regeneration via [[Olroth's Resolve]].",
+    "At L20 [[Voltaic Barrier]] costs **108 Ward**, while [[Svalinn]] gives 50–100: either keep the gem below L20 or gain more max Runic Ward / Cost Efficiency, and add recovery such as [[Remnants of Kalguur]]. Since 1.0.0 [[Olroth's Resolve]] no longer regenerates Runic Ward.",
     "Check the Strength requirement of [[Svalinn]]."
   ],
   "profile": {
@@ -81,7 +81,7 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
     "pobCodePath": null
   },

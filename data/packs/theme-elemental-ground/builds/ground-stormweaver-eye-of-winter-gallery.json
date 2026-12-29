@@ -71,7 +71,7 @@
   "caveats": [
     "2 second cast time and 195 Mana at gem level 20. The usual answer is a trigger: PokotanFirst puts it in [[Cast on Elemental Ailment]].",
     "Shard damage is low per hit, so flat damage and extra damage matter more than one big multiplier.",
-    "Berek's rings do nothing here: the Eye is not a Wind skill. See the trap card."
+    "Berek's rings do nothing here: they work only for Wind skills, and [[Eye of Winter]] is not one. Make real elemental ground."
   ],
   "profile": {
     "dmg": 3,

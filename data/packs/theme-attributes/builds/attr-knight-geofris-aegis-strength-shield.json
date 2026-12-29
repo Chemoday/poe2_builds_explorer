@@ -71,8 +71,9 @@
   ],
   "caveats": [
     "Chaos damage hits Energy Shield twice as hard, so Chaos Resistance is still needed.",
-    "The maximum is fixed by the item: other Energy Shield modifiers do not add to it. See the trap card.",
-    "[[Astramentis]] is almost 1 div. Start without it."
+    "[[Geofri's Sanctuary]] sets your maximum Energy Shield. PoB2 reads it as an override, so Energy Shield on other slots adds nothing.",
+    "[[Astramentis]] is almost 1 div. Start without it.",
+    "[[Trusted Kinship]] gives 20% less Reservation Efficiency to every skill that is not a Companion. Plan extra Spirit for them."
   ],
   "profile": {
     "dmg": 4,

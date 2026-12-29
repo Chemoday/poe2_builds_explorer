@@ -74,7 +74,8 @@
   "caveats": [
     "Not tested: does the spread copy of the Curse still count as <i>Cursed by Supported Skills</i>? If not, only the 33% explosions continue the chain.",
     "On a single boss nothing dies. Bring a separate skill for bosses.",
-    "When Dark Whispers run out you lose 3% of Life, Mana and Energy Shield for each of them. Keep enemies cursed or leave with care."
+    "When Dark Whispers run out you lose 3% of Life, Mana and Energy Shield for each of them. Keep enemies cursed or leave with care.",
+    "Cast this Curse yourself: both Doom supports refuse Curses inside [[Blasphemy]]."
   ],
   "profile": {
     "dmg": 3,

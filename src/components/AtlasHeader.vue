@@ -1,25 +1,23 @@
 <script setup lang="ts">
 import type { Messages } from '../i18n/messages'
-import UiIcon from './UiIcon.vue'
 
 const props = defineProps<{
   m: Messages
-  activeStat: 'all' | 'full' | 'incomplete' | 'trap' | 'fav' | null
+  activeStat: 'all' | 'full' | 'incomplete' | 'fav' | null
   stats: {
     totalBuilds: number
     full: number
     incomplete: number
-    traps: number
     tooltips: number
     favs: number
   }
 }>()
 
 const emit = defineEmits<{
-  (e: 'statClick', target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): void
+  (e: 'statClick', target: 'all' | 'full' | 'incomplete' | 'fav'): void
 }>()
 
-function isSelected(target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): boolean {
+function isSelected(target: 'all' | 'full' | 'incomplete' | 'fav'): boolean {
   return props.activeStat === target
 }
 </script>
@@ -63,20 +61,6 @@ function isSelected(target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): boo
             @click="emit('statClick', 'incomplete')"
           >
             <b style="color:var(--detail-brief)">{{ stats.incomplete }}</b><span>{{ m.statsIncomplete }}</span>
-          </button>
-          <button
-            type="button"
-            class="stat-pill stat-btn stat-trap"
-            :class="{ selected: isSelected('trap') }"
-            :aria-pressed="isSelected('trap')"
-            :data-selected="isSelected('trap')"
-            @click="emit('statClick', 'trap')"
-          >
-            <div style="display:flex;align-items:center;gap:4px">
-              <UiIcon name="cat:trap" style="color:var(--trap)" />
-              <b style="color:var(--trap)">{{ stats.traps }}</b>
-            </div>
-            <span>{{ m.statsTraps }}</span>
           </button>
           <button
             type="button"

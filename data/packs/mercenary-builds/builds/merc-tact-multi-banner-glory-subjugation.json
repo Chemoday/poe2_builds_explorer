@@ -73,7 +73,8 @@
   ],
   "caveats": [
     "<code>The Fallen Formation</code> (~31.7 div cached, carries misleading <code>No longer obtainable</code> tag) is a late luxury, NOT core starter gear — kept out of <code>keyUniques</code>.",
-    "<code>1.0.1</code> clarified [[Subjugation]] / [[Refraction II]] only work while the Banner is <b>placed</b>; still needs a main Attack skill (e.g. [[Galvanic Rounds]] or [[Armour Piercing Rounds]])."
+    "<code>1.0.1</code> clarified [[Subjugation]] / [[Refraction II]] only work while the Banner is <b>placed</b>; still needs a main Attack skill (e.g. [[Galvanic Rounds]] or [[Armour Piercing Rounds]]).",
+    "Older guides say [[Whoever Pays Best]] allows several Banners. Since 1.0.0 everyone can place several; the notable doubles maximum Glory instead."
   ],
   "profile": {
     "dmg": 3,

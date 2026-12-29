@@ -72,7 +72,7 @@
   "caveats": [
     "[[Haemorrhage]] cannot cause Bleeding itself. Without [[Perforate]] or another source it does nothing special.",
     "Rupture does not add damage, it only deals it sooner. The Bleed must be big first.",
-    "[[Feasting Blade]] on the sword stops Leech from healing you. See the trap card."
+    "Leave [[Feasting Blade]] off until you have another source of recovery: while it is active, Leech does not restore Life."
   ],
   "profile": {
     "dmg": 4,

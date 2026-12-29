@@ -73,7 +73,8 @@
   ],
   "caveats": [
     "[[The Watcher in the Dark]] carries <code>18% reduced Cast Speed</code> and occupies a 2H weapon slot (skipping rare Sceptre + Focus +levels).",
-    "<code>Grim Feast</code> requires active remnant collection on bosses — check safety in Pinnacle arenas."
+    "<code>Grim Feast</code> requires active remnant collection on bosses — check safety in Pinnacle arenas.",
+    "Do not wear [[Umbilicus Immortalis]]: Undead Minions then cannot be killed, so nothing triggers on their death or revival."
   ],
   "profile": {
     "dmg": 3,

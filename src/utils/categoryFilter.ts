@@ -40,25 +40,21 @@ export function toggleCategorySelection(selected: BuildCategory[], cat: BuildCat
 export function parseCategoryHash(raw: string | null): {
   categories: BuildCategory[]
   favOnly: boolean
-  warningsMode: boolean
 } {
-  if (!raw || raw === 'all') return { categories: [], favOnly: false, warningsMode: false }
-  if (raw === 'trap') return { categories: [], favOnly: false, warningsMode: true }
-  if (raw === 'fav') return { categories: [], favOnly: true, warningsMode: false }
+  if (!raw || raw === 'all') return { categories: [], favOnly: false }
+  if (raw === 'fav') return { categories: [], favOnly: true }
   const cats: BuildCategory[] = []
   for (const part of raw.split(',')) {
     const clean = part.trim() as BuildCategory
     if (VALID_BUILD_CATS.has(clean) && !cats.includes(clean)) cats.push(clean)
   }
-  return { categories: cats, favOnly: false, warningsMode: false }
+  return { categories: cats, favOnly: false }
 }
 
 export function serializeCategoryHash(
   categories: BuildCategory[],
   favOnly: boolean,
-  warningsMode: boolean,
 ): string | null {
-  if (warningsMode) return 'trap'
   if (categories.length) return categories.join(',')
   if (favOnly) return 'fav'
   return null

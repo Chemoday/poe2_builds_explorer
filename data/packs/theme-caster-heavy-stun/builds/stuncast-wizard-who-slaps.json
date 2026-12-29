@@ -77,7 +77,8 @@
   "caveats": [
     "Only <i>increased</i> Spell damage is shared. The 15% <i>more</i> from [[Practical Magic]] and gem levels of spells do not help the attack.",
     "A quarterstaff has no Spell damage or spell levels. Keep a caster weapon in the second weapon set for the damage window.",
-    "[[Phased Form]] delays damage, it does not remove it. Do not stand still after a big hit."
+    "[[Phased Form]] delays damage, it does not remove it. Do not stand still after a big hit.",
+    "Put [[Brink II]] only on another attack that fills the stun bar. On the finisher it blocks the Heavy Stun, and [[Practical Magic]] never starts."
   ],
   "profile": {
     "dmg": 3,

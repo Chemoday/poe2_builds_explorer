@@ -69,8 +69,8 @@
     "Any skill works. Two opened owners use [[Eviscerate]], one with [[Greentusk]] in the other hand at 11.5k EHP."
   ],
   "caveats": [
-    "You <b>cannot use Warcries</b> while holding it. See the trap card.",
-    "Do not take [[Weapon Mastery: Malice]] with it. It looks perfect and breaks itself, see the other trap card.",
+    "The mace makes every attack Empowered but <b>forbids Warcries</b>, and Empowered has no bonus of its own. Take notables and supports that name Empowered attacks, such as [[Crushing Fear]] and [[Bolstering Yell]].",
+    "Do not take [[Weapon Mastery: Malice]] with it: a hit that can Impale cannot Extract Impale, so no attack of yours ever cashes them in. Malice needs a normal weapon and a Warcry.",
     "The mace has only 25-35 to 40-50 added Physical damage and no % increase. A rare two-hander hits harder per swing, so compare both in PoB."
   ],
   "profile": {

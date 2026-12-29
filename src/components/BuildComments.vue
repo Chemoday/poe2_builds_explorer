@@ -26,7 +26,6 @@ import {
 
 const props = defineProps<{
   buildId: string
-  isTrap: boolean
   m: Messages
 }>()
 
@@ -202,7 +201,7 @@ onBeforeUnmount(() => {
   <section class="card-box comments-box">
     <div class="comments-head">
       <div class="comments-title-wrap">
-        <h3>{{ isTrap ? m.commentsTitleTrap : m.commentsTitle }}</h3>
+        <h3>{{ m.commentsTitle }}</h3>
         <span v-if="expanded && summary.total > 0" class="badge b-round">{{ summary.total }}</span>
         <span v-if="expanded && summary.works > 0" class="badge cmt-tag-works">{{ m.commentTags.works }}: {{ summary.works }}</span>
         <span v-if="expanded && summary.outdated > 0" class="badge cmt-tag-outdated">{{ m.commentTags.outdated }}: {{ summary.outdated }}</span>

@@ -72,8 +72,9 @@
     "[[Blessed Bonds]] feeds right into the swapped wheel: Igniting with Cold automatically lowers Cold Resistance via Cold Exposure, and Shocking with Fire automatically lowers Fire Resistance!"
   ],
   "caveats": [
-    "Swapping ailments disables default pairings (Cold stops Chilling/Freezing; Fire stops Igniting; Lightning stops Shocking) — check every support and Herald before equipping (see trap card!).",
-    "<b>Availability risk:</b> <code>poe2.sqlite</code> marks [[Blessed Bonds]] <code>drop_source: \"No longer obtainable\"</code> with a cached price of <code>0.0 ex</code> (kept out of <code>keyUniques</code>). It may not be buyable at all — without it, only [[The Three Dragons]]' ailment rotation remains."
+    "Swapping ailments disables default pairings (Cold stops Chilling/Freezing; Fire stops Igniting; Lightning stops Shocking) — check every support and Herald before equipping.",
+    "<b>Availability risk:</b> <code>poe2.sqlite</code> marks [[Blessed Bonds]] <code>drop_source: \"No longer obtainable\"</code> with a cached price of <code>0.0 ex</code> (kept out of <code>keyUniques</code>). It may not be buyable at all — without it, only [[The Three Dragons]]' ailment rotation remains.",
+    "With [[Call of the Brotherhood]] Lightning becomes Cold first, and [[The Three Dragons]] then makes that Cold Ignite. You get Ignite, not Freeze."
   ],
   "profile": {
     "dmg": 3,

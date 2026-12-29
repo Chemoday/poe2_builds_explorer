@@ -25,7 +25,7 @@ describe('public/data integrity', () => {
     expect(classes.some((c) => c.name === 'Ranger')).toBe(true)
   })
 
-  it('contains unique cards across all packs with valid traps, guides, and queue parity', () => {
+  it('contains unique cards across all packs with valid kinds, guides, and queue parity', () => {
     const all = packs.flatMap((p) => p.builds)
     expect(packs.length).toBeGreaterThanOrEqual(3)
     expect(packs.some((p) => p.id === 'ranger-bow-spear')).toBe(true)
@@ -33,7 +33,7 @@ describe('public/data integrity', () => {
     expect(packs.some((p) => p.id === 'shadow-builds')).toBe(true)
     expect(all.length).toBeGreaterThanOrEqual(103)
     expect(new Set(all.map((b) => b.id)).size).toBe(all.length)
-    expect(all.filter((b) => b.kind === 'trap').length).toBeGreaterThanOrEqual(12)
+    expect(all.every((b) => b.kind === 'build' || b.kind === 'note')).toBe(true)
     expect(all.filter((b) => b.detailLevel === 'full').length).toBeGreaterThanOrEqual(6)
     expect(queue.items.every((x) => x.detailLevel === 'brief' || x.detailLevel === 'partial')).toBe(true)
     expect(queue.total).toBe(all.filter((b) => b.detailLevel === 'brief' || b.detailLevel === 'partial').length)

@@ -71,7 +71,8 @@
   "caveats": [
     "[[Avatar of Fire]] means you deal no Non-Fire damage. Play Fire spells or do not wear the amulet.",
     "The sum of 75-85% assumes that the three lines add up; check with the defence panel in PoB2.",
-    "The [[Cloak of Flame]] has only 30-50 Energy Shield, a big loss for an Energy Shield Witch."
+    "The [[Cloak of Flame]] has only 30-50 Energy Shield, a big loss for an Energy Shield Witch.",
+    "[[Molten Tenet]] also gives enemies near you 10% of their Physical damage as extra Fire."
   ],
   "profile": {
     "dmg": 3,

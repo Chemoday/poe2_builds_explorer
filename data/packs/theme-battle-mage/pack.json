@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "theme-battle-mage",
   "title": "Theme: Battle-Mage Alternation & Spell-Attack Weaving",
-  "description": "7 cross-class spell/attack alternation and Martial-Weapon caster cards across Druid, Witch, Sorceress, Shadow, Ranger, Huntress, Duelist, Mercenary, Warrior, and Monk: 5 off-meta engines built around Emboldening Casts / Enhancing Attacks / Equilibrium, Shifting Rapid Casting + 1.0.0-fixed Casting Cascade / Effervescent, Crown of Eyes + Spellblade + Threaded Light, Nocturne + Arcane Parry, and Briarpatch + 1.0.0 Idol of Yeena, plus 2 verified wording traps. Strictly non-Heavy-Stun (Heavy Stun caster loops live in their own pack). Live poe.ninja not checked.",
+  "description": "5 cross-class spell/attack alternation and Martial-Weapon caster cards across Druid, Witch, Sorceress, Shadow, Ranger, Huntress, Duelist, Mercenary, Warrior, and Monk: 5 off-meta engines built around Emboldening Casts / Enhancing Attacks / Equilibrium, Shifting Rapid Casting + 1.0.0-fixed Casting Cascade / Effervescent, Crown of Eyes + Spellblade + Threaded Light, Nocturne + Arcane Parry, and Briarpatch + 1.0.0 Idol of Yeena. Strictly non-Heavy-Stun (Heavy Stun caster loops live in their own pack). Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

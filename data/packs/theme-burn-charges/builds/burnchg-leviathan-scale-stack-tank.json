@@ -71,7 +71,8 @@
   "caveats": [
     "<b>Zero Lightning Resistance:</b> dropping below ~6–8 Scales against Lightning rares or bosses is lethal because Armour reduction scales down against huge single hits.",
     "[[Jagged Ground]] cannot support Slams that already consume Endurance Charges — verify the tag before linking.",
-    "Single-item/gem ladder sample only ([[The Leviathan]] <code>93/248,328</code>, [[Jagged Ground]] <code>190/248,328</code>)."
+    "Single-item/gem ladder sample only ([[The Leviathan]] <code>93/248,328</code>, [[Jagged Ground]] <code>190/248,328</code>).",
+    "Every Stun removes one Leviathan Scale. Add Stun Threshold or [[Kaom's Roots]] (Cannot be Light Stunned)."
   ],
   "profile": {
     "dmg": 3,

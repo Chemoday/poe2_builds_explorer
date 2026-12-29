@@ -73,7 +73,8 @@
   ],
   "caveats": [
     "You need a sword for the cast, and the Glory requirement is 100, not 20. Uniques give only half the Glory per hit.",
-    "The opened characters wear chase gear such as [[Mageblood]] and [[Headhunter]]; their EHP does not describe a starter."
+    "The opened characters wear chase gear such as [[Mageblood]] and [[Headhunter]]; their EHP does not describe a starter.",
+    "Keep [[Zerphi's Infamy]] on [[Sandblast]], not on your main attack: it adds a 50 Glory requirement, so a skill you spam becomes a cooldown."
   ],
   "profile": {
     "dmg": 4,

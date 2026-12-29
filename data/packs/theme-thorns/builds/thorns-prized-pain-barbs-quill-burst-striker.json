@@ -87,7 +87,8 @@
   ],
   "caveats": [
     "<b>Impale trap:</b> [[Dreadfist]]'s <code>Critical Hits inflict Impale</code> automatically forbids those same crits from extracting Impale (<code>1.0.0</code> universal rule) — use a separate non-crit skill if extracting Impale!",
-    "<code>1.0.0</code> removed <code>Barbs III</code> from the drop pool; [[Prized Pain]] adds <code>10% Mana Cost as Extra Life Cost</code>."
+    "<code>1.0.0</code> removed <code>Barbs III</code> from the drop pool; [[Prized Pain]] adds <code>10% Mana Cost as Extra Life Cost</code>.",
+    "[[Barbs II]] and [[Quill Burst]] do nothing until you Retaliate with Thorns. [[Crown of the Pale King]] lets you Retaliate against all hits, not only melee ones."
   ],
   "profile": {
     "dmg": 3,

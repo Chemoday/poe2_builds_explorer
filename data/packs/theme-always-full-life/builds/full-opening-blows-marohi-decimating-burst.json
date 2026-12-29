@@ -75,7 +75,7 @@
   "caveats": [
     "[[Marohi Erqi]] has <code>35% reduced Attack Speed</code> and <code>-200 to -300 Accuracy</code> — build slam burst & Stun payoff, never fast Strike DPS!",
     "<b>Main risk — unconfirmed ordering with Decimating Strike:</b> [[Judge, Jury, and Executioner]] removes <code>5–30%</code> of Life <i>before</i> the hit resolves, while Opening Blows checks the enemy's HP threshold before hit damage — if Decimating Strike resolves first, it can push a Unique boss below <code>95%</code> (or Rare below <code>90%</code>) and cancel [[Marohi Erqi]]'s Opening Blow Heavy Stun! Test in game before combining them.",
-    "Opening Blows stop triggering once a boss falls below <code>95%</code> HP (see trap card on [[The Honoured Dead]] wording!), which keeps <code>boss</code> capped at <code>2</code>."
+    "Opening Blows stop triggering once a boss falls below <code>95%</code> HP ([[The Honoured Dead]] does not help: it counts as Full Life, not as an Opening Blow), which keeps <code>boss</code> capped at <code>2</code>."
   ],
   "profile": {
     "dmg": 4,

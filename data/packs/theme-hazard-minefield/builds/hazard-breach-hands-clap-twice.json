@@ -74,7 +74,8 @@
   "caveats": [
     "Only a few hands can stand at once: 4 at the level 13 from the gloves, 5 with more levels. Placing more removes the old ones.",
     "The gloves double all their Attribute Requirements.",
-    "Lich keeps three endless Curses and gets more from the Curse line, see the card in the Witch pack. This version is about repeats."
+    "Lich keeps three endless Curses and gets more from the Curse line, see the card in the Witch pack. This version is about repeats.",
+    "Do not place hands on top of an enemy: closed by the enemy in the first half second they deal 80% less damage. Place them on the path or use [[Delayed Reaction]]."
   ],
   "profile": {
     "dmg": 4,

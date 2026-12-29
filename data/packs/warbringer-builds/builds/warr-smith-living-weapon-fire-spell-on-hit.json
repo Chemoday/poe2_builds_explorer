@@ -65,7 +65,7 @@
     "Turns Smith of Kitava into an attack-caster hybrid: [[Manifest Weapon]] clones your rare melee weapon as an immortal Companion while [[Fire Spell on Hit]] (granted by [[Heat of the Forge]]) triggers Fire spells as you swing [[Volcanic Fissure]] / [[Temper Weapon]]."
   ],
   "caveats": [
-    "<b>Do NOT link Ngamahu's Fire to Fire Spell on Hit</b> — it explicitly requires <i>Fire Spells you cast yourself</i> (see trap card).",
+    "<b>Do NOT link Ngamahu's Fire to Fire Spell on Hit</b> — it explicitly requires <i>Fire Spells you cast yourself</i>.",
     "Splitting scaling between Melee Attack and Triggered Spell damages requires careful PoB2 testing; also confirm whether [[Manifest Weapon]] hits generate Energy for [[Fire Spell on Hit]]."
   ],
   "profile": {

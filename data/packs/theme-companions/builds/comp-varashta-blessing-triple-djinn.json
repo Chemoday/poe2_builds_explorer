@@ -74,7 +74,7 @@
     "PoB2 <code>Data/Skills/sup_int.lua</code>: [[Varashta's Blessing]] grants <code>10% more damage per different Command used in the last 8 seconds</code> (up to 30% more with 3 Djinn; requires Hit or DamageOverTime)."
   ],
   "caveats": [
-    "<b>Cannot support Minion skills!</b> Link [[Varashta's Blessing]] to your player Spell (see trap card). Also button-heavy rotation on moving Pinnacle bosses.",
+    "<b>Cannot support Minion skills!</b> Link [[Varashta's Blessing]] to your player Spell. Also button-heavy rotation on moving Pinnacle bosses.",
     "<code>Sonofgodn</code> has only <code>9,944 EHP</code> (<code>surv: 2</code>) and wears <code>Grasp of Undeath</code> (1-HP minion tax) — prioritize ES/Chaos Res!"
   ],
   "profile": {

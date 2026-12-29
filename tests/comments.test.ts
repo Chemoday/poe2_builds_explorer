@@ -72,7 +72,7 @@ describe('firebase comments helpers', () => {
     ).toBe(true)
   })
 
-  it('accepts every real build and trap ID as a safe Firestore document ID', () => {
+  it('accepts every real build ID as a safe Firestore document ID', () => {
     const packs = JSON.parse(fs.readFileSync(path.join(DATA, 'packs.json'), 'utf-8')) as BuildPack[]
     for (const id of packs.flatMap((p) => p.builds.map((b) => b.id))) {
       expect(isSafeBuildDocId(id), `unsafe id: ${id}`).toBe(true)

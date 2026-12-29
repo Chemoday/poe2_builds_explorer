@@ -69,7 +69,8 @@
   "caveats": [
     "Only one [[Frozen Locus]] crystal can stand at a time. The buff lasts 6 seconds, so you repeat the pair in every cycle.",
     "[[Verglas]] boosts only the skill it supports, so put it on your main hit.",
-    "You need the final spike on the crystal, not the first waves. Stand at the right distance."
+    "You need the final spike on the crystal, not the first waves. Stand at the right distance.",
+    "Avoid [[Shattered Crystal]] and [[Icicle]]: [[Verglas]] pays per 2,000 crystal Life, and both cut it."
   ],
   "profile": {
     "dmg": 4,

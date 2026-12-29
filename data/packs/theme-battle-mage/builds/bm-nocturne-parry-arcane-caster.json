@@ -81,7 +81,7 @@
     ]
   ],
   "mechanics": [
-    "Atlas trap card <code>hunt-trap-tyrannys-grip-and-nocturne-parry</code> correctly warns Attack builds off [[Nocturne]] — for a <b>battle-mage caster</b>, that exact line (<i>\"Parried enemies take more Spell Damage instead of more Attack Damage\"</i>) turns a 1-ex Wooden Buckler into a huge multiplicative burst debuff.",
+    "[[Nocturne]] is a bad pick for Attack builds. For a <b>battle-mage caster</b>, the same line (<i>\"Parried enemies take more Spell Damage instead of more Attack Damage\"</i>) turns a 1-ex Wooden Buckler into a huge multiplicative burst debuff.",
     "PoE2's <code>Parried</code> keyword gives <b>50% more</b> damage taken for <b>2s</b> base; [[Nocturne]]'s 100% increased Parried Debuff Duration immediately raises it to <b>4s</b> (and <code>1.0.0</code> fixed multiplicative Skill Effect Duration modifiers not applying to Parried).",
     "With [[Arcane Parry]] (30 Spirit, <code>4000 ms</code> repeat interval scaled by Cooldown Recovery Rate in <code>act_str.lua</code>), a single Parry tags an entire pack with <code>Arcane Wave</code> so you can swap to your main Spell burst."
   ],

@@ -77,7 +77,8 @@
   ],
   "caveats": [
     "Reference wears <code>Mageblood</code> and <code>Kalandra's Touch</code> (chase — NOT starter core) and still shows only <code>15.1k EHP</code> with <code>0 ES</code>.",
-    "Starter Spirit/Mana/Chaos Res budget needs careful PoB2 check before investing."
+    "Starter Spirit/Mana/Chaos Res budget needs careful PoB2 check before investing.",
+    "[[Eldritch Battery]] doubles Mana Costs and [[Mind Over Matter]] halves Mana recovery. [[Cloak of Defiance]] with [[Midnight Braid]] moves damage to Mana without that recovery penalty."
   ],
   "profile": {
     "dmg": 3,

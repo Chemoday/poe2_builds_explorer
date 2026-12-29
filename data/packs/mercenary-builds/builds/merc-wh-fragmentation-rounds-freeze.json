@@ -88,7 +88,8 @@
   ],
   "caveats": [
     "<code>1.0.0</code> removed 50% more explosion damage on Unique enemies and <code>1.0.0b</code> fixed duplicate Freeze explosions — boss DPS needs PoB2 verification.",
-    "[[Arjun's Medal]] is on-kill only, so single-target ammo sustain still needs normal Reload or [[Emergency Reload]]."
+    "[[Arjun's Medal]] is on-kill only, so single-target ammo sustain still needs normal Reload or [[Emergency Reload]].",
+    "[[Fragmentation Rounds]] already consumes Freeze, so [[Biting Frost I]] and [[Biting Frost II]] cannot support it."
   ],
   "profile": {
     "dmg": 3,

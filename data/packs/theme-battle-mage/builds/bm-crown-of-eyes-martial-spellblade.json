@@ -86,7 +86,8 @@
   "caveats": [
     "[[Crown of Eyes]] only converts <b>increases and reductions</b> — never <code>more</code> Spell Damage multipliers.",
     "[[Threaded Light]] takes your off-hand slot (no Buckler/Shield/Quiver), so survivability must come from ES, Evasion, or Leech; also gives -10% Fire Res on [[Crown of Eyes]].",
-    "High-Spirit + high-ES rares can push budget past starter tier (1–5 div baseline assumes ordinary rares)."
+    "High-Spirit + high-ES rares can push budget past starter tier (1–5 div baseline assumes ordinary rares).",
+    "[[Spellblade]] and [[Conjurer's Catalyst]] need a Martial Weapon. They give nothing with a Wand, Staff or Sceptre."
   ],
   "profile": {
     "dmg": 3,

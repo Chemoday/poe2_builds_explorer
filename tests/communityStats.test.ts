@@ -8,7 +8,7 @@ import {
 import { formatScoreLabel, sortBuilds } from '../src/utils/scoring'
 import type { BuildCard } from '../src/types/atlas'
 
-function makeCard(id: string, kind: 'build' | 'trap' = 'build'): BuildCard {
+function makeCard(id: string, kind: 'build' | 'note' = 'build'): BuildCard {
   return {
     schemaVersion: 1,
     id,
@@ -18,7 +18,7 @@ function makeCard(id: string, kind: 'build' | 'trap' = 'build'): BuildCard {
     short: '',
     classes: ['Witch'],
     ascendancies: [],
-    category: kind === 'trap' ? 'trap' : 'elemental',
+    category: 'elemental',
     round: 'R1',
     status: 'needs_test',
     statusNote: '',
@@ -32,7 +32,7 @@ function makeCard(id: string, kind: 'build' | 'trap' = 'build'): BuildCard {
     profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
     provenance: { source: 't', patchVerified: '1.0.1', verifiedInGame: false, updatedAt: '2026-12-29', updatedBy: 't' },
     deepGuide: null,
-    detailLevel: kind === 'trap' ? 'trap' : 'brief',
+    detailLevel: kind === 'note' ? 'note' : 'brief',
     missingSections: [],
   }
 }
@@ -66,11 +66,11 @@ describe('community reactions and sorting', () => {
     })
   })
 
-  it('sorts builds and traps by liked, commented, and broken counts with dislike tie-breaker', () => {
+  it('sorts builds and notes by liked, commented, and broken counts with dislike tie-breaker', () => {
     const a = makeCard('a')
     const b = makeCard('b')
     const c = makeCard('c')
-    const t = makeCard('t', 'trap')
+    const t = makeCard('t', 'note')
     const stats = {
       a: { likes: 5, dislikes: 3, broken: 0, comments: 1 },
       b: { likes: 5, dislikes: 1, broken: 0, comments: 4 },

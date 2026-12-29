@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "theme-unusual-defence",
   "title": "Unusual Defence: Do Not Take the Hit, Rewrite It",
-  "description": "8 cards around one idea: instead of more Life, change the rules of damage. Turn it into another type, roll it badly, pass it to someone else or make Life impossible to change. Combos were counted on the live poe.ninja ladder on 2026-12-29; characters were not opened because imports were limited. 7 builds, 1 trap. No PoB2 runs yet.",
+  "description": "7 cards around one idea: instead of more Life, change the rules of damage. Turn it into another type, roll it badly, pass it to someone else or make Life impossible to change. Combos were counted on the live poe.ninja ladder on 2026-12-29; characters were not opened because imports were limited. 7 builds. No PoB2 runs yet.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

@@ -48,13 +48,12 @@ function barWidth(v: number | null): string {
       :class="{
         active: b.id === selectedId,
         'is-popular': b.category === 'popular',
-        'is-trap': b.kind === 'trap',
       }"
       @click="emit('select', b.id)"
     >
       <div class="nav-top">
         <div class="nav-meta">
-          <span class="badge b-round">{{ b.kind === 'trap' ? '⚠' : b.legacyId ? `#${b.legacyId}` : '•' }}</span>
+          <span class="badge b-round">{{ b.legacyId ? `#${b.legacyId}` : '•' }}</span>
           <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreLabel(b) }}</span>
           <span class="badge" :class="`b-${b.category}`">{{ m.categories[b.category] }}</span>
           <span class="badge" :class="`b-detail-${b.detailLevel === 'note' ? 'brief' : b.detailLevel}`">

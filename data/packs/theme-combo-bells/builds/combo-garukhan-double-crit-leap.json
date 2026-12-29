@@ -75,7 +75,8 @@
   "caveats": [
     "12 Combo is a lot. Plan [[Practiced Combo]] on the Strike and [[Disciplined Training]] (<code>d=18</code> from the Ranger start), which slows the Combo loss.",
     "Combo falls to zero after 6 seconds without gaining any. On bosses with long pauses you start again.",
-    "On a Monk this gem is already known: 209 of 2,439 Martial Artists use it."
+    "On a Monk this gem is already known: 209 of 2,439 Martial Artists use it.",
+    "If you already have 100% Critical Hit Chance, [[Garukhan's Resolve]] adds nothing on average. Take another damage support."
   ],
   "profile": {
     "dmg": 4,

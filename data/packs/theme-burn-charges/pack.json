@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "theme-burn-charges",
   "title": "Theme: Burn Charges (One-Shot Charge Spenders)",
-  "description": "7 cross-class charge-consumption cards across Witch, Sorceress, Warrior, Monk, Druid, Huntress, and Ranger: 5 off-meta engines built around Nebuloch (1.0.0 rework, 150% extra Chaos), The Leviathan Scales (+250% Armour to Lightning), Voll's Protector (1 ex) crit Power spenders, Ngamahu's Fire self-cast Fire Spells, and Darkray Vectors Frenzy bursts, plus 2 verified traps. Live poe.ninja single-item/gem checks 2026-12-29. Crater excluded (reserved for theme-fissures).",
+  "description": "5 cross-class charge-consumption cards across Witch, Sorceress, Warrior, Monk, Druid, Huntress, and Ranger: 5 off-meta engines built around Nebuloch (1.0.0 rework, 150% extra Chaos), The Leviathan Scales (+250% Armour to Lightning), Voll's Protector (1 ex) crit Power spenders, Ngamahu's Fire self-cast Fire Spells, and Darkray Vectors Frenzy bursts. Live poe.ninja single-item/gem checks 2026-12-29. Crater excluded (reserved for theme-fissures).",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

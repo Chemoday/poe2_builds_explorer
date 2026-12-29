@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "theme-element-swap",
   "title": "Theme: Element & Ailment Swap",
-  "description": "7 cross-class Element-Conversion & Ailment-Swap cards across Monk, Sorceress, Huntress, Ranger, Shadow, Warrior, and Duelist (distinct from sorc-22/sorc-25/ranger-31): 1 live-sample ref (KubXS L91 Infiltrator, 30.2k EHP), 4 off-meta Three Dragons/Frostbreath/The Sentry/Periphery engines (PoE2 1.0.0–1.0.1), and 2 verified traps. Live poe.ninja not checked.",
+  "description": "5 cross-class Element-Conversion & Ailment-Swap cards across Monk, Sorceress, Huntress, Ranger, Shadow, Warrior, and Duelist (distinct from sorc-22/sorc-25/ranger-31): 1 live-sample ref (KubXS L91 Infiltrator, 30.2k EHP), 4 off-meta Three Dragons/Frostbreath/The Sentry/Periphery engines (PoE2 1.0.0–1.0.1). Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

@@ -64,7 +64,8 @@
   "caveats": [
     "The key question is not tested: the skill says <i>consume</i>, the gem says <i>Killed</i>. If the game does not treat it as a kill, only normal deaths give Energy.",
     "Minions far below your level give less Energy.",
-    "Every shot adds up to 8 seconds to the revive timer. Do not empty the whole army at once."
+    "Every shot adds up to 8 seconds to the revive timer. Do not empty the whole army at once.",
+    "Do not wear [[Heartbound Loop]] here: each minion that dies deals 300 Physical damage to you."
   ],
   "profile": {
     "dmg": 3,

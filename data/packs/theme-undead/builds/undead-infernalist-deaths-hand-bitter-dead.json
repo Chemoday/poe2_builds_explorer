@@ -80,7 +80,8 @@
   "caveats": [
     "<b>[[Death's Hand]] downside:</b> <code>Minions have (15-30)% reduced maximum Life</code> — hurts minion survivability against AoE bosses alongside [[Sacrifice]]'s slower revive timer.",
     "<b>Low EHP on refs:</b> 10.9k–13.3k EHP (<code>surv: 2</code>) with no ES cushion — check Chaos Res (2× vs ES), Phys max hit, and <code>Runic Ward</code> generation before endgame.",
-    "<code>Uhtred's Chalice</code> (~83 ex cached) is an optional upgrade, NOT core starter gear (kept out of <code>keyUniques</code>)."
+    "<code>Uhtred's Chalice</code> (~83 ex cached) is an optional upgrade, NOT core starter gear (kept out of <code>keyUniques</code>).",
+    "Do not wear [[Umbilicus Immortalis]]: Undead Minions then cannot be killed, so nothing triggers on their death or revival."
   ],
   "profile": {
     "dmg": 3,

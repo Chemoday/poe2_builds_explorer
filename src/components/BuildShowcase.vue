@@ -198,14 +198,13 @@ function classBadgeClass(cls: string): string {
     class="showcase"
     :class="{
       'is-popular': build.category === 'popular',
-      'is-trap': build.kind === 'trap',
     }"
   >
     <div class="sc-head">
       <div class="sc-head-top">
         <div class="sc-head-main">
           <div class="sc-meta">
-            <span class="badge b-round">{{ build.kind === 'trap' ? '⚠' : build.legacyId ? `#${build.legacyId}` : '•' }}</span>
+            <span class="badge b-round">{{ build.legacyId ? `#${build.legacyId}` : '•' }}</span>
             <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreText }}</span>
             <span class="badge" :class="`b-${build.category}`">{{ m.categories[build.category] }}</span>
             <span
@@ -507,7 +506,6 @@ function classBadgeClass(cls: string): string {
 
     <BuildComments
       :build-id="build.id"
-      :is-trap="build.kind === 'trap'"
       :m="m"
       @update-stats="(id, st) => emit('updateStats', id, st)"
       @auth-change="onCommentsAuthChange"

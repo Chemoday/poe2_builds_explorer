@@ -88,7 +88,8 @@
   "caveats": [
     "<b>DB drift alert:</b> <code>poe2.sqlite</code> displays <code>15–20%</code> on [[Blood Price]] — verify actual roll (<code>25–33%</code> in <code>1.0.0</code> patch notes) on trade before buying.",
     "<b>Do NOT pair [[Kaom's Heart]]</b> (\"You have no Spirit\") if you need Spirit reservations like <code>Scavenged Plating</code>, <code>Banners</code>, or <code>Ancestral Bond</code>.",
-    "[[Zerphi's Infamy]] adds a Glory requirement to the supported skill — keep at least one non-Glory builder skill to avoid stalling on dry bosses, and test whether [[Atalui's Bloodletting]] stacks cleanly with [[Blood Magic]]."
+    "[[Zerphi's Infamy]] adds a Glory requirement to the supported skill — keep at least one non-Glory builder skill to avoid stalling on dry bosses, and test whether [[Atalui's Bloodletting]] stacks cleanly with [[Blood Magic]].",
+    "[[Atalui's Bloodletting]] costs about 41 div (cached price, 2026-12-29), and its bonus stops at 40% extra Physical damage at 400 Life Cost."
   ],
   "profile": {
     "dmg": 4,
@@ -102,7 +103,7 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
     "pobCodePath": null
   },

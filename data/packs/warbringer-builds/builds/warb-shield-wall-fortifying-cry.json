@@ -85,7 +85,8 @@
   "caveats": [
     "[[Redblade Ferocity]] <b>cannot be refreshed while active</b> — time your Warcry right after the 8s buff expires. Test whether [[Roaring Cries]] (min 10 Power, <code>d=18</code>) + [[Idol of Grold]] (+50% counted Power) hits ≥20 on empty screens.",
     "Do <b>not</b> let enemies break your [[Shield Wall]] within 0.5s — non-player destruction deals <b>80% less damage</b>.",
-    "Combining [[Fortifying Cry]] (grants [[Guard]]) with [[Jade Heritage]] pauses Jade stack generation while Guard is active — pick one Guard engine."
+    "Combining [[Fortifying Cry]] (grants [[Guard]]) with [[Jade Heritage]] pauses Jade stack generation while Guard is active — pick one Guard engine.",
+    "[[Shield Wall]] refuses [[Kaom's Madness]] alone. With [[Ahn's Citadel]] in the same link it fits, because that gem lets the wall create Fissures."
   ],
   "profile": {
     "dmg": 4,
@@ -99,7 +100,7 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
     "pobCodePath": null
   },

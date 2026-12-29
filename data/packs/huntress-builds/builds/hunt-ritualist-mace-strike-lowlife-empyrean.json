@@ -83,7 +83,9 @@
   ],
   "caveats": [
     "<b>Glass cannon (4,915 EHP):</b> MoM+EB at 1,940 Mana folds instantly under heavy Phys/Chaos hits; rated <code>surv: 1</code> honestly until Mana pool scales massively.",
-    "Remember [[Grasp of Undeath]] requires living minions / 1-HP tax, and [[As the Whispers Demand]] steals random Rare modifiers."
+    "Remember [[Grasp of Undeath]] requires living minions / 1-HP tax, and [[As the Whispers Demand]] steals random Rare modifiers.",
+    "[[Eldritch Battery]] doubles Mana Costs and [[Mind Over Matter]] halves Mana recovery. [[Cloak of Defiance]] with [[Midnight Braid]] moves damage to Mana without that recovery penalty.",
+    "Do not add [[Chaos Inoculation]]: with 1 Life and no Energy Shield, an empty Mana pool means the next hit kills you."
   ],
   "profile": {
     "dmg": 3,

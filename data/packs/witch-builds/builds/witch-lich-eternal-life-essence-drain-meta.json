@@ -74,7 +74,7 @@
   "caveats": [
     "[[Soulless Form]] also lets 10% of damage bypass Energy Shield, and [[Eternal Life]] stops working once Energy Shield is gone.",
     "Chaos damage hits Energy Shield twice as hard in PoE2, so Chaos Resistance is not optional.",
-    "Skills with a Life cost are not free under [[Eternal Life]]: see the trap card in this pack."
+    "Life costs are not free under [[Eternal Life]]: since 1.0.0c you cannot use a skill you cannot pay for."
   ],
   "profile": {
     "dmg": 3,

@@ -7,7 +7,6 @@ defineProps<{
   m: Messages
   categories: BuildCategory[]
   dimCategories: BuildCategory[]
-  warningsCount: number
   classes: ClassMeta[]
   ascendancies: string[]
   packs: BuildPack[]
@@ -15,7 +14,6 @@ defineProps<{
     categories: BuildCategory[]
     categoryMode: CategoryMatchMode
     favOnly: boolean
-    warningsMode: boolean
     className: string
     ascendancy: string
     packId: string
@@ -30,7 +28,6 @@ const emit = defineEmits<{
   (e: 'clearCategories'): void
   (e: 'toggleCategory', v: BuildCategory): void
   (e: 'toggleFav'): void
-  (e: 'setWarnings', v: boolean): void
   (e: 'setCategoryMode', v: CategoryMatchMode): void
   (e: 'setClass', v: string): void
   (e: 'setAsc', v: string): void
@@ -106,12 +103,12 @@ function classBtnCls(name: string, activeName: string) {
         </div>
       </div>
 
-      <!-- Secondary row: Categories (multi-select) -> Match mode -> Warnings (separate) -> Detail -> Sort -> View -->
+      <!-- Secondary row: Categories (multi-select) -> Match mode -> Detail -> Sort -> View -->
       <div class="controls-row">
         <div class="pill-group">
           <button
             class="btn"
-            :class="{ active: !filters.warningsMode && !filters.favOnly && filters.categories.length === 0 }"
+            :class="{ active: !filters.favOnly && filters.categories.length === 0 }"
             @click="emit('clearCategories')"
           >
             <UiIcon name="cat:all" />
@@ -122,11 +119,11 @@ function classBtnCls(name: string, activeName: string) {
             :key="cat"
             class="btn"
             :class="{
-              active: !filters.warningsMode && filters.categories.includes(cat),
+              active: filters.categories.includes(cat),
               'pop-btn': cat === 'popular',
-              'cat-dim': !filters.warningsMode && !filters.categories.includes(cat) && dimCategories.includes(cat),
+              'cat-dim': !filters.categories.includes(cat) && dimCategories.includes(cat),
             }"
-            :aria-pressed="!filters.warningsMode && filters.categories.includes(cat)"
+            :aria-pressed="filters.categories.includes(cat)"
             @click="emit('toggleCategory', cat)"
           >
             <UiIcon :name="`cat:${cat}`" />
@@ -134,8 +131,8 @@ function classBtnCls(name: string, activeName: string) {
           </button>
           <button
             class="btn fav-btn"
-            :class="{ active: !filters.warningsMode && filters.favOnly }"
-            :aria-pressed="!filters.warningsMode && filters.favOnly"
+            :class="{ active: filters.favOnly }"
+            :aria-pressed="filters.favOnly"
             @click="emit('toggleFav')"
           >
             <UiIcon name="cat:fav" />
@@ -144,7 +141,7 @@ function classBtnCls(name: string, activeName: string) {
         </div>
 
         <div
-          v-if="!filters.warningsMode && filters.categories.length >= 2"
+          v-if="filters.categories.length >= 2"
           class="pill-group mode-toggle"
           :title="m.matchModeTitle"
         >
@@ -165,18 +162,6 @@ function classBtnCls(name: string, activeName: string) {
             {{ m.matchAny }}
           </button>
         </div>
-
-        <span v-if="warningsCount > 0" class="pill-sep" aria-hidden="true"></span>
-        <button
-          v-if="warningsCount > 0"
-          class="btn trap-btn"
-          :class="{ active: filters.warningsMode }"
-          :aria-pressed="filters.warningsMode"
-          @click="emit('setWarnings', !filters.warningsMode)"
-        >
-          <UiIcon name="cat:trap" />
-          <span>{{ m.statsTraps }} ({{ warningsCount }})</span>
-        </button>
 
         <select class="sel" :value="filters.detail" @change="emit('setDetail', ($event.target as HTMLSelectElement).value as DetailFilter)">
           <option value="all">{{ m.detailAll }}</option>

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "theme-undead",
   "title": "Theme: Undead, Spectres & Offerings",
-  "description": "8 cross-class Undead cards across Witch, Druid, Sorceress, Mercenary, and Duelist (no duplicates of witch-builds): 2 Pro Proofs (builds.sqlite), 4 off-meta Bind Spectre / Arsonist / Reaver / Bone Offering engines grounded in PoE2 1.0.0–1.0.1, and 2 verified traps. Live poe.ninja not checked.",
+  "description": "6 cross-class Undead cards across Witch, Druid, Sorceress, Mercenary, and Duelist (no duplicates of witch-builds): 2 Pro Proofs (builds.sqlite), 4 off-meta Bind Spectre / Arsonist / Reaver / Bone Offering engines grounded in PoE2 1.0.0–1.0.1. Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-29"

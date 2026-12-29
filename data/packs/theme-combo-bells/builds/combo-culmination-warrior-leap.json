@@ -70,7 +70,8 @@
   "caveats": [
     "Combo needs Strikes. Slams do not build it.",
     "In clearing you jump all the time and never reach 10. This is a tool for rares and bosses.",
-    "Combo is lost when you swap weapons."
+    "Combo is lost when you swap weapons.",
+    "<code>Culmination</code> refuses skills that already gain Combo, so do not link it with [[Vruun's Inevitability]] or <code>Combo Finisher</code>. Put the second one on another skill."
   ],
   "profile": {
     "dmg": 4,

@@ -77,7 +77,9 @@
   ],
   "caveats": [
     "<b>Chicken-and-egg warning:</b> [[Heightened Accuracy II]] only guarantees hits <i>after</i> the target is Full Life / Armour Broken — your initial crit to break Armour still uses real Accuracy!",
-    "<b>Name collision:</b> <code>First Blood</code> exists as both a Support Gem (Bleed on Full Life) and an Assassin ascendancy notable (<code>Grants Skill: Bloodstalker</code>)."
+    "<b>Name collision:</b> <code>First Blood</code> exists as both a Support Gem (Bleed on Full Life) and an Assassin ascendancy notable (<code>Grants Skill: Bloodstalker</code>).",
+    "Keep [[Exploit Weakness]] off the skill that breaks Armour: it stops that skill from Breaking Armour, and [[The Honoured Dead]] needs the break.",
+    "Do not allocate [[Resolute Technique]]: without Critical Hits the helmet breaks no Armour."
   ],
   "profile": {
     "dmg": 3,

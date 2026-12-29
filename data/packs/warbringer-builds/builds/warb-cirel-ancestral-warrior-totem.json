@@ -83,7 +83,9 @@
   "caveats": [
     "<b>Verify CD rule:</b> [[Molten Forge]] has a 6s CD in <code>1.0.0</code> preview, so [[Ancestral Warrior Totem]] likely rejects it (use [[Earthshatter]] or [[Sunder]] instead).",
     "<b>1.0.0 Mana rule:</b> while <i>placing</i> [[Ancestral Warrior Totem]] is 0 Mana, you STILL pay the socketed Mace Skill's Mana cost every time a spirit warrior swings!",
-    "<code>Cirel's Cultivation</code> counts allied Totems in radius — check exact damage/regen per Totem tooltip in-game and ensure Totems don't die instantly to boss slams."
+    "<code>Cirel's Cultivation</code> counts allied Totems in radius — check exact damage/regen per Totem tooltip in-game and ensure Totems don't die instantly to boss slams.",
+    "[[Ancestral Warrior Totem]] cannot be supported by [[Uhtred's Constellation]].",
+    "[[Earthshatter]] refuses [[Ahn's Citadel]] and [[Tectonic Slams]]."
   ],
   "profile": {
     "dmg": 3,
@@ -97,7 +99,7 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
     "pobCodePath": null
   },

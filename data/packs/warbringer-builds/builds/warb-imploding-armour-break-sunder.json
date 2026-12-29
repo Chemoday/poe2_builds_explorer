@@ -86,7 +86,7 @@
   "caveats": [
     "<b>Removed in 1.0.0:</b> <code>Armour Break I/II/III</code> were removed and converted to [[Break Endurance]]. Use [[Armour Demolisher II]], [[Uruk's Smelting]], or [[Anvil's Weight]] instead.",
     "[[Sunder]] <b>consumes</b> Broken Armour, so it <b>cannot</b> be supported by [[Armour Implosion]] (verified). Pair [[Armour Implosion]] with [[Resonating Shield]] or [[Shockwave Totem]] instead.",
-    "Because [[Imploding Impacts]] also lets you scale Elemental hits via [[Brittle Armour]] (Cold) or [[The Molten One's Gift]] (Fire), consider a conversion weapon or [[Sunder]] + [[Rakiata's Flow]] later."
+    "[[Imploding Impacts]] also lets you scale Elemental hits via [[Brittle Armour]] (Cold) or [[The Molten One's Gift]] (Fire). [[Rakiata's Flow]] is a late upgrade only: since 1.0.0 it supports only Empowered Attacks or Spells, and it costs about 48.5 div (cached price, 2026-12-29)."
   ],
   "profile": {
     "dmg": 4,
@@ -100,7 +100,7 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
     "pobCodePath": null
   },

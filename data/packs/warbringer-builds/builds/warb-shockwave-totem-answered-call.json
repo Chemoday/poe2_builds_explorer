@@ -83,7 +83,8 @@
   "caveats": [
     "<b>1.0.0 Totem rules:</b> player pays Mana/Life per Totem action, and Totems share your cooldowns. With [[Ancestral Bond]] (<code>d=21</code>), each active Totem reserves <b>75 Spirit</b> — track Spirit tightly.",
     "[[Shockwave Totem]] <b>cannot</b> be supported by <code>Break Endurance</code> or <code>Fist of War III</code> (verified via <code>poe2 wiki supports</code>). Do not expect it to generate Endurance Charges.",
-    "<code>Reinforced Totems I/II</code> and <code>Urgent Totems III</code> were removed in <code>1.0.0</code>. Note [[Ancestral Spirits]] die immediately if the Totem that summoned them dies."
+    "<code>Reinforced Totems I/II</code> and <code>Urgent Totems III</code> were removed in <code>1.0.0</code>. Note [[Ancestral Spirits]] die immediately if the Totem that summoned them dies.",
+    "[[Ancestral Spirits]] cannot be supported by [[Tawhoa's Tending]], [[Tecrod's Revenge]] or [[Kurgal's Leash]]."
   ],
   "profile": {
     "dmg": 3,
@@ -97,7 +98,7 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
     "pobCodePath": null
   },

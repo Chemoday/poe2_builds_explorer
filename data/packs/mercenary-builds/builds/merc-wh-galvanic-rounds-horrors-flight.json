@@ -90,7 +90,9 @@
   ],
   "caveats": [
     "Non-chase refs rely on [[Obsessive Rituals]] + [[Ceremonial Ablution]] (Sorcery Ward takes Phys/Chaos Hits) to offset 50% less Armour/Evasion; rare crossbow & defensive suffixes are unpriced.",
-    "3 of 5 ladder refs use <code>Mageblood</code> / <code>Kalandra's Touch</code> — treat only <code>ExilexExile</code> / <code>석궁의봄</code> as starter-adjacent proof; not verified in PoB2."
+    "3 of 5 ladder refs use <code>Mageblood</code> / <code>Kalandra's Touch</code> — treat only <code>ExilexExile</code> / <code>석궁의봄</code> as starter-adjacent proof; not verified in PoB2.",
+    "Do not take [[Obsessive Rituals]] alone. Wait until you can also take [[Ceremonial Ablution]], or 50% less Armour and Evasion leaves you open to Physical and Chaos hits.",
+    "[[Ratha's Assault]] disables normal Reload: bolts load only when you Dodge Roll. That breaks setups that Reload while standing, such as [[Belmund's Bandolier]] and [[Fresh Clip]]."
   ],
   "profile": {
     "dmg": 4,

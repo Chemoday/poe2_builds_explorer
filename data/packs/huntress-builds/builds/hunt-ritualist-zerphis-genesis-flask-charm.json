@@ -66,7 +66,8 @@
     "Pairs smoothly with Ritualist's [[Intricate Sigils]] and [[Mind Phylacteries]] for constant recovery & [[Cast on Charm Use]] uptime."
   ],
   "caveats": [
-    "Confirm Corrupted Charm rolls and exact rounding of charge reciprocity in game."
+    "Confirm Corrupted Charm rolls and exact rounding of charge reciprocity in game.",
+    "Do not equip [[Pragmatism]] or allocate [[Oasis]]: both forbid Charms, which switches off [[Zerphi's Genesis]] and [[Sanguis Heroum]]."
   ],
   "profile": {
     "dmg": 2,

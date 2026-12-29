@@ -1,7 +1,7 @@
 export type Locale = 'en'
 
-export type BuildKind = 'build' | 'trap' | 'note'
-export type DetailLevel = 'full' | 'partial' | 'brief' | 'trap' | 'note'
+export type BuildKind = 'build' | 'note'
+export type DetailLevel = 'full' | 'partial' | 'brief' | 'note'
 export type BuildStatus = 'verified' | 'partial' | 'needs_test' | 'deprecated'
 export type BuildCategory =
   | 'popular'
@@ -13,7 +13,6 @@ export type BuildCategory =
   | 'trigger'
   | 'staff'
   | 'tech'
-  | 'trap'
 
 export type CategoryMatchMode = 'and' | 'or'
 
@@ -192,7 +191,6 @@ export interface ManifestData {
   packCount: number
   totalCards: number
   buildCount: number
-  trapCount: number
   fullCount: number
   partialCount: number
   briefCount: number

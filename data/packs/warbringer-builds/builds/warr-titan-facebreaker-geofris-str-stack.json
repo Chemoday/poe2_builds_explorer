@@ -70,7 +70,8 @@
   ],
   "caveats": [
     "[[Facebreaker]] base flat Phys (<code>8–12</code>) scales with <code>+3 to +4 per Boss's Face Broken</code> — confirm progression mechanic and exact boss scaling in game.",
-    "Remember PoE2: Chaos deals <b>2× damage to ES</b> and Bleed/Poison bypass ES — cap Chaos Res on STR rares!"
+    "Remember PoE2: Chaos deals <b>2× damage to ES</b> and Bleed/Poison bypass ES — cap Chaos Res on STR rares!",
+    "[[Geofri's Sanctuary]] sets your maximum Energy Shield. PoB2 reads it as an override, so Energy Shield on other slots adds nothing."
   ],
   "profile": {
     "dmg": 3,

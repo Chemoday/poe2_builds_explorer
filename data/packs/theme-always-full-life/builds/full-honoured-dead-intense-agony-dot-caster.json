@@ -70,7 +70,9 @@
   ],
   "caveats": [
     "Armour Break scales off Critical Hits — casters with low base Spell Crit need crit investment (or a high-crit secondary skill) to break high-Armour Pinnacle bosses first.",
-    "Verify in game that [[Intense Agony]]'s DoT check reads [[The Honoured Dead]]'s Full-Life flag on both application and refreshes."
+    "Verify in game that [[Intense Agony]]'s DoT check reads [[The Honoured Dead]]'s Full-Life flag on both application and refreshes.",
+    "Keep [[Exploit Weakness]] off the skill that breaks Armour: it stops that skill from Breaking Armour, and [[The Honoured Dead]] needs the break.",
+    "Do not allocate [[Resolute Technique]]: without Critical Hits the helmet breaks no Armour."
   ],
   "profile": {
     "dmg": 3,

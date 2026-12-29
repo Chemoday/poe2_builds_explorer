@@ -71,7 +71,8 @@
   ],
   "caveats": [
     "[[Oro's Sacrifice]] deals <b>No Physical Damage</b> — break Armour using [[The Honoured Dead]]'s flat crit-break (<code>500–750</code>), Warcries, or a separate Phys skill (never link [[Exploit Weakness]] onto your breaker!).",
-    "Test in game whether [[Oro's Sacrifice]]'s <i>\"always Ignite targets that are on Full Life\"</i> counts the helm's fake Full-Life flag identically across boss phases."
+    "Test in game whether [[Oro's Sacrifice]]'s <i>\"always Ignite targets that are on Full Life\"</i> counts the helm's fake Full-Life flag identically across boss phases.",
+    "Do not allocate [[Resolute Technique]]: without Critical Hits the helmet breaks no Armour."
   ],
   "profile": {
     "dmg": 4,
