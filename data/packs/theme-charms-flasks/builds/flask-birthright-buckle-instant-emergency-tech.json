@@ -73,7 +73,7 @@
     "Works smoothly on MoM casters (instant Mana refill before a follow-up hit lands) and Blood Mage/Witchhunter Life pools without sacrificing a chest slot to [[Belly of the Beast]]."
   ],
   "caveats": [
-    "Cannot stop true one-shots above 35% HP, and does <b>not</b> share the belt slot with [[Coward's Legacy]] (Low Life at 75%) — pick one or the other!",
+    "Cannot stop true one-shots above 35% HP, and does <b>not</b> share the belt slot with [[Coward's Legacy]] (1.0.0: always counts as on Low Life; legacy copies stay at 75%; <code>poe2.sqlite</code> still prints the old line) — pick one or the other!",
     "Avoid pairing with [[Eternal Youth]] (<code>50% less Life Recovery from Flasks</code>) or [[Killjoy]] (<code>Flasks do not recover Life</code>)."
   ],
   "profile": {
