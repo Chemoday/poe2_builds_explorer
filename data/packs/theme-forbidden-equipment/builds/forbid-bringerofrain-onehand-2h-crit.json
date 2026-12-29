@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "forbid-bringerofrain-onehand-2h-crit",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Bringer of Rain 2H-in-1H Without Giant's Blood",
+  "short": "The Bringer of Rain (619/248,328, Titan 22) lets you wield Two-Handed Axes, Maces, and Swords in one hand with +100% Crit and 4 Body-Armour-tier Augment Sockets — skipping Giant's Blood's penalties.",
+  "classes": [
+    "Warrior",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Knight",
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH42",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): The Bringer of Rain 619/248,328 (0.25%; Titan 22/10,018 = 0.22%). Distinct from attr-knight-jarngreipr-giants-blood (uses Bringer of Rain instead of Giant's Blood!). No cached price in prices.json so left out of keyUniques.",
+  "tags": [
+    "Off-Meta",
+    "Rule Breaker",
+    "2H-in-1H",
+    "Crit"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Bringer of Rain",
+    "Giant's Blood"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Duelist",
+    "Knight",
+    "Master at Arms",
+    "The Bringer of Rain",
+    "Giant's Blood"
+  ],
+  "flow": [
+    [
+      "Replace Body Armour + Helm with [[The Bringer of Rain]]",
+      "Grants <code>600–800% Armour/EV</code>, <code>+200–300 Accuracy</code>, <b><code>100% inc Crit Chance</code></b>, and <code>30–60 Life Regen/s</code>"
+    ],
+    [
+      "Equip a Two-Handed Axe, Mace, or Sword in one hand",
+      "Unlock a shield or dual-wield 2H setup <b>without</b> [[Giant's Blood]]'s triple Attribute requirements or halved Strength Life"
+    ],
+    [
+      "Fill its 4 Body-Armour Augment Sockets",
+      "Verbatim mod: <code>This item gains bonuses from Socketed Items as though it was a Body Armour</code> (<code>Has 4 Augment Sockets</code>)"
+    ]
+  ],
+  "mechanics": [
+    "[[The Bringer of Rain]] collapses Helmet + Body Armour into one slot, letting you socket high-value Body Armour Runes/Soul Cores across <code>4</code> Augment Sockets while keeping 100% of your Strength's flat Life."
+  ],
+  "caveats": [
+    "<b>Can't use Body Armour:</b> you lose a whole chest slot of Life, Spirit, Resistances, and unique chest engines (cannot combine with [[Tabula Rasa]] or chest-based tech).",
+    "Do not allocate [[Giant's Blood]] alongside it — you pay triple Attributes and halve Strength Life for a redundant 2H-in-1H flag.",
+    "Single-item ladder sample only (`619/248,328`, `Titan 22/10,018`)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-forbidden-equipment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

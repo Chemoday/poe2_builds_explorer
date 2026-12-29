@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "forbid-trap-bringerofrain-and-giants-blood",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Bringer of Rain Body-Lock & Redundant Giant's Blood",
+  "short": "The Bringer of Rain disables Body Armour entirely (blocking Morior Invictus, Tabula Rasa, The Leviathan, etc.) — and stacking Giant's Blood on top only wastes triple Attributes and half your Strength Life.",
+  "classes": [
+    "Warrior",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Knight",
+    "Master at Arms"
+  ],
+  "category": "trap",
+  "round": "TH42",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Verified verbatim in poe2.sqlite (The Bringer of Rain: Can't use Body Armour, You can wield Two-Handed Axes, Maces and Swords in one hand; Giant's Blood: Triple Attribute requirements of Martial Weapons, Inherent Life granted by Strength is halved).",
+  "tags": [
+    "Trap",
+    "Anti-Synergy",
+    "Slot Conflict"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Bringer of Rain",
+    "Giant's Blood",
+    "Morior Invictus",
+    "Tabula Rasa"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Duelist",
+    "Knight",
+    "Master at Arms",
+    "The Bringer of Rain",
+    "Giant's Blood",
+    "Morior Invictus",
+    "Tabula Rasa",
+    "The Leviathan"
+  ],
+  "flow": [
+    [
+      "Pairing [[The Bringer of Rain]] with a unique chest",
+      "Verbatim mod: <code>Can't use Body Armour</code> — [[Morior Invictus]], [[Tabula Rasa]], and [[The Leviathan]] stay unequipable"
+    ],
+    [
+      "Allocating [[Giant's Blood]] while wearing [[The Bringer of Rain]]",
+      "Gives zero extra weapon flexibility while imposing <b>triple Attribute requirements</b> and <b>halved inherent Strength Life</b>"
+    ]
+  ],
+  "mechanics": [
+    "Remember [[The Bringer of Rain]]'s <code>4</code> Augment Sockets count as <b>Body Armour</b> sockets (`gains bonuses from Socketed Items as though it was a Body Armour`), NOT Helmet sockets — don't socket Helmet-specific Runes expecting Helmet bonuses."
+  ],
+  "caveats": [
+    "Check socket tag rules inside the live client before committing expensive Soul Cores."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-forbidden-equipment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

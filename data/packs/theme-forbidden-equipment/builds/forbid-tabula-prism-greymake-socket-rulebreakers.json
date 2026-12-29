@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "forbid-tabula-prism-greymake-socket-rulebreakers",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tabula Rasa, Prism Guardian & Greymake Socket Shells",
+  "short": "Break gear-stat norms with Tabula Rasa (6 Jewel Sockets, 91/248,328), Prism Guardian (+50 Spirit & Life-scaled Reservation, Blood Mage 10/8,220), or Greymake (4 Augment Sockets, 1/248,328!).",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Blood Mage",
+    "Infernalist",
+    "Stormweaver",
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH42",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Tabula Rasa 91/248,328 (0.04%), Prism Guardian 5,304/248,328 (2.1%; Blood Mage 10/8,220 = 0.12%), Greymake 1/248,328 (0.0004%!), Darkness Enthroned 4,398/248,328 (1.8%). Tabula Rasa, Greymake, Prism Guardian have no cached prices in prices.json so left out of keyUniques. Cached: Astramentis 1.0 div, Darkness Enthroned 1 ex.",
+  "tags": [
+    "Ultra-Rare",
+    "Rule Breaker",
+    "Sockets",
+    "Witch"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Tabula Rasa",
+    "Prism Guardian",
+    "Greymake",
+    "Astramentis"
+  ],
+  "keyUniques": [
+    "Astramentis",
+    "Darkness Enthroned"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Infernalist",
+    "Sorceress",
+    "Stormweaver",
+    "Druid",
+    "Shaman",
+    "Tabula Rasa",
+    "Prism Guardian",
+    "Greymake",
+    "Astramentis",
+    "Darkness Enthroned"
+  ],
+  "flow": [
+    [
+      "Swap Body Armour for 6 Jewels via [[Tabula Rasa]]",
+      "<code>Sockets: J J J J J J</code> — zero armour/ES/resistances, pure Jewel scaling (<code>91/248,328</code> ladder)"
+    ],
+    [
+      "Convert max Life into Spirit with [[Prism Guardian]]",
+      "<code>+50 Spirit</code>, <code>+10–20% all Ele Res</code>, and <b><code>1% inc Spirit Reservation Efficiency of Buff Skills per 100 max Life</code></b> (<code>Blood Mage 10/8,220</code>!)"
+    ],
+    [
+      "Extreme option: [[Greymake]] + [[Astramentis]] (<code>1.0 div</code>)",
+      "<code>4</code> Augment Sockets + <code>+30–50</code> all Attributes, offset against <code>-1 to all Attributes per Level</code> (only <code>1/248,328</code> chars!)"
+    ]
+  ],
+  "mechanics": [
+    "[[Blood Mage]] stacks massive flat Life (e.g. via `Crimson Power`!), turning [[Prism Guardian]] (`0.12%` on [[Blood Mage]] vs `2.1%` global) into dozens of extra percent Spirit Reservation Efficiency for Buff Skills on top of `+50 Spirit`.",
+    "[[Darkness Enthroned]] (`1 ex`, `4,398/248,328`) completes the rule-breaker theme on belts by treating `2` Augment Sockets as **Shield** sockets at `+50–100%` effect (covered in detail in `flask-darkness-enthroned-augment-belt-shell`)."
+  ],
+  "caveats": [
+    "<b>[[Greymake]] math check:</b> at Level 90 it drains <b><code>-90</code> to ALL Attributes</b> (net `-40` to `-60` even with a perfect roll!) — unplayable endgame without heavy Attribute stacking like [[Astramentis]] (`1.0 div`).",
+    "[[Tabula Rasa]] demands expensive 6-Jewel investment plus Resistances/ES elsewhere to beat a rare chest.",
+    "Single-item ladder samples only (`Tabula Rasa 91`, `Greymake 1`, `Prism Guardian 10/8,220` [[Blood Mage]])."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-forbidden-equipment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

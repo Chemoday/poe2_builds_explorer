@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "forbid-lord-of-the-wilds-talisman-sceptre",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Lord of the Wilds: Sceptre + Talisman Summoner",
+  "short": "Allocate Lord of the Wilds (d=15 Druid, d=19 Witch/Warrior) to carry a non-Unique Sceptre alongside a Talisman — unlocking Minion aura stats while dodging its non-Minion reservation penalty.",
+  "classes": [
+    "Druid",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Lich",
+    "Infernalist"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH42",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Lord of the Wilds is a passive keystone (d=15 Druid, d=19 Witch/Warrior), not checkable by item/allskills filters — marked not checked. Distinct from druid-shaman-werewolf-lunar-pack-alphas-howl (focuses on cross-class Minion-only dodging of non-Minion reservation penalty).",
+  "tags": [
+    "Off-Meta",
+    "Rule Breaker",
+    "Minions",
+    "Talisman"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Lord of the Wilds",
+    "Witch",
+    "Druid"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Witch",
+    "Lich",
+    "Infernalist",
+    "Lord of the Wilds"
+  ],
+  "flow": [
+    [
+      "Allocate [[Lord of the Wilds]] (<code>d=15</code> [[Druid]], <code>d=19</code> [[Witch]])",
+      "Verbatim: <code>You can equip a non-Unique Sceptre while wielding a Talisman</code>"
+    ],
+    [
+      "Pair Talisman skills with rare Sceptre mods",
+      "Gain <code>+Level of Minion Skills</code>, Ally Aura stats, and Sceptre-granted skills alongside a two-handed Talisman setup"
+    ],
+    [
+      "Keep Spirit strictly in Minion Skills",
+      "Non-Minion Skills suffer <b><code>50% less Reservation Efficiency</code></b> alongside the keystone's flat <b><code>50% less Spirit</code></b>"
+    ]
+  ],
+  "mechanics": [
+    "Normally a Talisman occupies both hands (blocking Sceptre off-hands). [[Lord of the Wilds]] lets [[Druid]] / [[Witch]] summoners combine Talisman attacks/forms with rare Sceptre scaling — provided they run mostly Minion reservations."
+  ],
+  "caveats": [
+    "<b>Brutal Spirit tax:</b> <code>50% less Spirit</code> cuts <i>every</i> Spirit pool (including Minions and Sceptre Spirit rolls!) in half, and <code>50% less Reservation Efficiency</code> hits Non-Minion buffs twice as hard.",
+    "Forbids <b>Unique</b> Sceptres (strictly non-Unique rare/magic Sceptres only); keystone itself not checkable on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-forbidden-equipment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

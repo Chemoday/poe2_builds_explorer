@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "forbid-arcane-archery-bow-wand-hybrid",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Arcane Archery: Bow + Wand Hybrid Caster-Ranger",
+  "short": "1.0.0 Keystone Arcane Archery (d=11 Ranger/Shadow, d=18 Witch/Sorceress) lets you hold a Wand while wielding a Bow — sacrificing 50% of the Wand's bonuses for caster skills and Spell mods.",
+  "classes": [
+    "Ranger",
+    "Shadow",
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Infiltrator",
+    "Lich",
+    "Stormweaver"
+  ],
+  "category": "bow",
+  "secondaryCategories": [
+    "tech",
+    "elemental"
+  ],
+  "round": "TH42",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Arcane Archery is a passive keystone (1.0.0 new, east of Ranger/Huntress start, d=11 Ranger/Shadow, d=18 Witch/Sorceress), not checkable by item/allskills filters — marked not checked. Grounded in poe2.sqlite and patch_feed 1.0.0.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 New",
+    "Rule Breaker",
+    "Bow + Wand"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Arcane Archery",
+    "Ranger",
+    "Sorceress"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ranger",
+    "Deadeye",
+    "Shadow",
+    "Infiltrator",
+    "Witch",
+    "Lich",
+    "Sorceress",
+    "Stormweaver",
+    "Arcane Archery"
+  ],
+  "flow": [
+    [
+      "Allocate [[Arcane Archery]] (<code>d=11</code> [[Ranger]]/[[Shadow]], <code>d=18</code> [[Witch]]/[[Sorceress]])",
+      "Verbatim: <code>You can equip a Wand while wielding a Bow</code> — breaking the Quiver-only off-hand rule"
+    ],
+    [
+      "Pick a Wand for granted utility or spell scaling",
+      "Gain Wand-granted spells (free single-target/debuff skill slot) and Spell/Chaos/Elemental modifiers even while firing Bow attacks"
+    ],
+    [
+      "Account for the 50% stat halving",
+      "Verbatim penalty: <code>50% less bonuses gained from Equipped Wand</code> — prioritize high-impact mods, granted skills, and integer thresholds over minor flat rolls"
+    ]
+  ],
+  "mechanics": [
+    "Added in <code>1.0.0</code>, [[Arcane Archery]] gives Bow builds direct access to Wand skills and caster modifiers (and gives [[Sorceress]] / [[Witch]] access to Bow skills alongside a Wand) without weapon-swapping."
+  ],
+  "caveats": [
+    "<b>High opportunity cost:</b> giving up a Quiver sacrifices massive Bow Attack Speed, Crit, Projectile Speed, and flat damage — while the Wand's own bonuses are cut in half (<code>50% less</code>).",
+    "Verify in-game whether integer/odd Wand modifiers (like <code>+Level of Spell Skills</code>) round down cleanly under <code>50% less bonuses</code>; keystone not checkable on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-forbidden-equipment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
