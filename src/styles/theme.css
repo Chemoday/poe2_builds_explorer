@@ -218,55 +218,165 @@ a {
   align-items: center;
   gap: 8px;
 }
-.btn.cls-pill-sorceress.active {
-  background: rgba(185, 140, 255, 0.18);
-  border-color: var(--cls-sorc);
+.btn.cls-pill-sorceress {
+  background: rgba(185, 140, 255, 0.06);
+  border-color: rgba(185, 140, 255, 0.24);
+  color: #cbb5ed;
+}
+.btn.cls-pill-sorceress:hover {
+  background: rgba(185, 140, 255, 0.12);
+  border-color: rgba(185, 140, 255, 0.5);
   color: #ebd9ff;
 }
-.btn.cls-pill-ranger.active {
-  background: rgba(94, 216, 138, 0.18);
-  border-color: var(--cls-ranger);
+.btn.cls-pill-sorceress.active {
+  background: rgba(185, 140, 255, 0.2);
+  border-color: var(--cls-sorc);
+  color: #f3e8ff;
+  box-shadow: 0 0 0 1px rgba(185, 140, 255, 0.28);
+}
+.btn.cls-pill-ranger {
+  background: rgba(94, 216, 138, 0.06);
+  border-color: rgba(94, 216, 138, 0.24);
+  color: #9eddb4;
+}
+.btn.cls-pill-ranger:hover {
+  background: rgba(94, 216, 138, 0.12);
+  border-color: rgba(94, 216, 138, 0.5);
   color: #c8fbe0;
 }
-.btn.cls-pill-witch.active {
-  background: rgba(209, 124, 255, 0.18);
-  border-color: var(--cls-witch);
+.btn.cls-pill-ranger.active {
+  background: rgba(94, 216, 138, 0.2);
+  border-color: var(--cls-ranger);
+  color: #dcffec;
+  box-shadow: 0 0 0 1px rgba(94, 216, 138, 0.28);
+}
+.btn.cls-pill-witch {
+  background: rgba(209, 124, 255, 0.06);
+  border-color: rgba(209, 124, 255, 0.24);
+  color: #d6aee8;
+}
+.btn.cls-pill-witch:hover {
+  background: rgba(209, 124, 255, 0.12);
+  border-color: rgba(209, 124, 255, 0.5);
   color: #f0d4ff;
 }
-.btn.cls-pill-druid.active {
-  background: rgba(143, 209, 92, 0.18);
-  border-color: var(--cls-druid);
+.btn.cls-pill-witch.active {
+  background: rgba(209, 124, 255, 0.2);
+  border-color: var(--cls-witch);
+  color: #f6e3ff;
+  box-shadow: 0 0 0 1px rgba(209, 124, 255, 0.28);
+}
+.btn.cls-pill-druid {
+  background: rgba(143, 209, 92, 0.06);
+  border-color: rgba(143, 209, 92, 0.24);
+  color: #b7d996;
+}
+.btn.cls-pill-druid:hover {
+  background: rgba(143, 209, 92, 0.12);
+  border-color: rgba(143, 209, 92, 0.5);
   color: #ddf5c4;
 }
-.btn.cls-pill-monk.active {
-  background: rgba(86, 207, 255, 0.18);
-  border-color: var(--cls-monk);
+.btn.cls-pill-druid.active {
+  background: rgba(143, 209, 92, 0.2);
+  border-color: var(--cls-druid);
+  color: #ebfad9;
+  box-shadow: 0 0 0 1px rgba(143, 209, 92, 0.28);
+}
+.btn.cls-pill-monk {
+  background: rgba(86, 207, 255, 0.06);
+  border-color: rgba(86, 207, 255, 0.24);
+  color: #9bd6ed;
+}
+.btn.cls-pill-monk:hover {
+  background: rgba(86, 207, 255, 0.12);
+  border-color: rgba(86, 207, 255, 0.5);
   color: #cceeff;
 }
-.btn.cls-pill-shadow.active {
-  background: rgba(155, 136, 214, 0.18);
-  border-color: var(--cls-shadow);
+.btn.cls-pill-monk.active {
+  background: rgba(86, 207, 255, 0.2);
+  border-color: var(--cls-monk);
+  color: #e0f5ff;
+  box-shadow: 0 0 0 1px rgba(86, 207, 255, 0.28);
+}
+.btn.cls-pill-shadow {
+  background: rgba(155, 136, 214, 0.06);
+  border-color: rgba(155, 136, 214, 0.24);
+  color: #beb4e0;
+}
+.btn.cls-pill-shadow:hover {
+  background: rgba(155, 136, 214, 0.12);
+  border-color: rgba(155, 136, 214, 0.5);
   color: #e0d9fa;
 }
-.btn.cls-pill-duelist.active {
-  background: rgba(230, 157, 92, 0.18);
-  border-color: var(--cls-duelist);
+.btn.cls-pill-shadow.active {
+  background: rgba(155, 136, 214, 0.2);
+  border-color: var(--cls-shadow);
+  color: #ece8fc;
+  box-shadow: 0 0 0 1px rgba(155, 136, 214, 0.28);
+}
+.btn.cls-pill-duelist {
+  background: rgba(230, 157, 92, 0.06);
+  border-color: rgba(230, 157, 92, 0.24);
+  color: #dec0a2;
+}
+.btn.cls-pill-duelist:hover {
+  background: rgba(230, 157, 92, 0.12);
+  border-color: rgba(230, 157, 92, 0.5);
   color: #ffe0c2;
 }
-.btn.cls-pill-mercenary.active {
-  background: rgba(216, 192, 110, 0.18);
-  border-color: var(--cls-merc);
+.btn.cls-pill-duelist.active {
+  background: rgba(230, 157, 92, 0.2);
+  border-color: var(--cls-duelist);
+  color: #ffebd8;
+  box-shadow: 0 0 0 1px rgba(230, 157, 92, 0.28);
+}
+.btn.cls-pill-mercenary {
+  background: rgba(216, 192, 110, 0.06);
+  border-color: rgba(216, 192, 110, 0.24);
+  color: #d9cfab;
+}
+.btn.cls-pill-mercenary:hover {
+  background: rgba(216, 192, 110, 0.12);
+  border-color: rgba(216, 192, 110, 0.5);
   color: #f7ecc2;
 }
-.btn.cls-pill-huntress.active {
-  background: rgba(240, 149, 116, 0.18);
-  border-color: var(--cls-huntress);
+.btn.cls-pill-mercenary.active {
+  background: rgba(216, 192, 110, 0.2);
+  border-color: var(--cls-merc);
+  color: #fbf3d6;
+  box-shadow: 0 0 0 1px rgba(216, 192, 110, 0.28);
+}
+.btn.cls-pill-huntress {
+  background: rgba(240, 149, 116, 0.06);
+  border-color: rgba(240, 149, 116, 0.24);
+  color: #e3bfb2;
+}
+.btn.cls-pill-huntress:hover {
+  background: rgba(240, 149, 116, 0.12);
+  border-color: rgba(240, 149, 116, 0.5);
   color: #ffdcd0;
 }
-.btn.cls-pill-warrior.active {
-  background: rgba(224, 109, 92, 0.18);
-  border-color: var(--cls-warrior);
+.btn.cls-pill-huntress.active {
+  background: rgba(240, 149, 116, 0.2);
+  border-color: var(--cls-huntress);
+  color: #ffeae2;
+  box-shadow: 0 0 0 1px rgba(240, 149, 116, 0.28);
+}
+.btn.cls-pill-warrior {
+  background: rgba(224, 109, 92, 0.06);
+  border-color: rgba(224, 109, 92, 0.24);
+  color: #dfb0a9;
+}
+.btn.cls-pill-warrior:hover {
+  background: rgba(224, 109, 92, 0.12);
+  border-color: rgba(224, 109, 92, 0.5);
   color: #ffd1cb;
+}
+.btn.cls-pill-warrior.active {
+  background: rgba(224, 109, 92, 0.2);
+  border-color: var(--cls-warrior);
+  color: #ffe2de;
+  box-shadow: 0 0 0 1px rgba(224, 109, 92, 0.28);
 }
 .pill-group {
   display: flex;

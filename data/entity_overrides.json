@@ -622,5 +622,29 @@
     "dds": "2DArt/SkillIcons/RitualistQueenInTheMistsSkill",
     "reason": "patch_drift",
     "validForPatch": "1.0.1"
+  },
+  "Coward's Legacy": {
+    "kind": "unique",
+    "title": "Coward's Legacy",
+    "sub": "Unique Mail Belt (1.0.0 rework, DB drift)",
+    "lines": [
+      "-(20-10) to Strength | +(20-30) to Dexterity | (30-40)% increased Life and Mana Recovery from Flasks | 5% increased Movement Speed | You are Cursed with Despair.",
+      "Patch 1.0.0 (patch_feed): now grants 'You count as on Low Life' permanently (poe2.sqlite still prints the legacy line 'while at 75% of maximum Life or below'). Existing pre-1.0.0 copies are unaffected."
+    ],
+    "dds": "2DItems/Belts/Uniques/CowardsLegacy",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
+  },
+  "Runic Extraction": {
+    "kind": "gem",
+    "title": "Runic Extraction",
+    "sub": "Support · Live (DB flag drift)",
+    "lines": [
+      "Supports any Skill that deals damage. Adds a Runic Ward cost equal to 20% of the supported skill's Life and Mana cost, and gives a 35% chance on kill to drop a Verisium Infusion Remnant.",
+      "DB drift: poe2.sqlite carries a stale is_live_poe2=0 flag even though Runic Extraction is live in 1.0.0–1.0.1 (461 characters on poe.ninja, 2026-12-29)."
+    ],
+    "dds": "2DArt/SkillIcons/Support/ExpeditionRunicExtraction",
+    "reason": "patch_drift",
+    "validForPatch": "1.0.0-1.0.1"
   }
 }

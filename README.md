@@ -1,92 +1,77 @@
-# PoE2 Build Atlas Planner (`my_tools/build_atlas/`)
+# PoE2 Build Atlas
 
-**Live site:** https://chemoday.github.io/poe2_builds_explorer/
+**Browse the atlas:** https://chemoday.github.io/poe2_builds_explorer/
 
-Unified Vue 3 + Vite + TypeScript build atlas and planner for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)**.
-The UI, repository code, docs, and PoE2 game entity names are **English-only (`lang="en"`)**.
+**PoE2 Build Atlas** is an idea bank for **Path of Exile 2 (`1.0.0–1.0.1`, Conquerors of Wraeclast)** built to help you discover **distinct off-meta builds, unexpected skill-and-item synergies, and cross-class mechanics** — alongside the **interaction traps** that look good on paper but break in practice.
 
-## Prerequisites
-- **Node.js** 18+ (tested on `v24.2.0`) and **npm**
-- **Python 3** (stdlib only for `scripts/sync_entities.py` and `scripts/serve.py`)
-- Local `poe2brain` data (read-only defaults; override via env vars if needed):
-  - `POE2BRAIN_DB` → `../../poe2brain/data/poe2.sqlite`
-  - `POE2BRAIN_CACHE` → `~/.cache/poe2brain` (`builds.sqlite`, `http/*poe2scout*.json`)
-  - `POE2_PRICE_BOOK` → `../../brainstorming/2026-12-26_sorceress/prices/book.json`
+Instead of repeating the top five ladder builds, the atlas collects working concepts, rare live proofs, patch `1.0.0–1.0.1` reworks, and weird unique/support combinations in one browsable place so you can spark your next character idea fast.
 
-## Launch Instructions
+## What's Inside
 
-### 1. First-time setup
+- **329 cards across 20 packs** — **274 build concepts** and **55 verified trap cards** covering all **10 PoE2 classes and 27 ascendancies**.
+- **9 deep-guide builds** with passive tree skeletons, PoB2 exports, and live build references.
+- **1,681 linked game entities** with hover tooltips, icons, patch-drift notes, and cached daily `poe2scout` prices.
+- **6-axis honest ratings** (`dmg`, `surv`, `clear`, `boss`, `budget`, `novelty`) — theory concepts are clearly capped and separated from live-proven characters.
+
+### 10 Class Atlases
+
+| Pack | Cards | Focus |
+|---|---:|---|
+| Sorceress Spell & Meta Atlas | 48 | Stormweaver, Chronomancer, Disciple of Varashta |
+| Ranger Atlas: Bow, Ranged Spear & Meta | 42 | Deadeye, Pathfinder — bow & ranged spear |
+| Warrior Atlas | 29 | Warbringer, Titan, Smith of Kitava |
+| Druid Atlas | 24 | Shaman & Oracle — shapeshift, storm, plant, runes |
+| Shadow Atlas | 21 | Assassin & Infiltrator |
+| Mercenary Atlas | 20 | Witchhunter, Tactician, Gemling Legionnaire |
+| Huntress Atlas | 19 | Ritualist, Amazon, Spirit Walker |
+| Witch Atlas | 15 | Infernalist, Blood Mage, Lich, Abyssal Lich |
+| Duelist Atlas | 15 | Knight & Master at Arms |
+| Monk Atlas | 14 | Martial Artist, Invoker, Acolyte of Chayula |
+
+### 10 Cross-Class Theme Packs
+
+- **Attributes: When 300 Strength Is a Weapon** (`8`) — attribute-stacking twists across classes
+- **Glory: Skills That Charge Up** (`9`) — Banner, Chariot, Archon & Glory loops
+- **Elemental Ground: The Floor Is Your Weapon** (`9`) — Wind, Tornado, Berek rings & ground surfaces
+- **Runic Ward: A Shield You Can Spend** (`9`) — spendable Ward, Alloys & Guard banks
+- **Theme: Undead, Spectres & Offerings** (`8`) — cross-class minions, corpses & Offerings
+- **Theme: Mana Engines, Indigon & Divinity** (`8`) — MoM, Divinity, Indigon & Leech shells
+- **Theme: Thorns, Block & Retaliation** (`8`) — Runic Tempering, Torchoak Step, Parry & Block
+- **Theme: Charms, Flasks & Radical Belts** (`8`) — Waistgate, Cradle of Blood, Charm engines & trade-off belts
+- **Unusual Defence: Do Not Take the Hit, Rewrite It** (`8`) — Low Life, Avoid Death, Stitched Demon & Unlucky math
+- **Theme: Companions, Commands & Djinn** (`7`) — Squire, Keeper, Djinn & Command multipliers
+
+## How to Explore
+
+- **Filter by class or ascendancy** using color-coded class pills.
+- **Combine multiple tags/categories** (`AND / OR`) to hunt for specific intersections — e.g. `bow` + `elemental` across all classes, or `staff` + `chaos`.
+- **Hover any highlighted game term** to read its tooltip, patch `1.0.0–1.0.1` changes, and cached price without leaving the card.
+- **Check the Traps** before buying uniques or allocating keystones — each trap documents the exact wording conflict, patch removal, or budget pitfall.
+- **Separate core from luxury:** cards distinguish affordable starter shells from chase upgrades (`Mageblood`, `Headhunter`, etc.), and link directly to verified `poe.ninja` characters or PoB2 exports whenever available.
+- **Import your own pack/card** via **`+ Import JSON`** in the header to test custom build ideas locally.
+
+## Grounding & Limitations
+
+- Every mechanic, unique line, support compatibility, and patch change is checked against local PoE2 game data (`poe2.sqlite`), official `1.0.0–1.0.1` patch notes, and PoB2 `Data/Skills/*.lua` — with known database drifts explicitly noted via `data/entity_overrides.json`.
+- Ladder rarity labels distinguish **full live checks**, **small local snapshots**, and **untested theory ideas** (`needs_test`). No character DPS or prices are fabricated.
+- Displayed prices are **cached daily snapshots** (`poe2scout` / fallback price book) for quick budgeting — always verify live Trade2 listings before crafting or buying.
+
+## Running Locally
+
+Requires **Node.js 18+**, **npm**, and **Python 3** (plus local `poe2brain` data only when running `sync`).
+
 ```bash
-cd /home/chemoday/projects/poe2char/my_tools/build_atlas
+cd my_tools/build_atlas
 npm install
+npm run verify   # sync data + tests + typecheck + production build
+npm run serve    # open http://127.0.0.1:4173/
 ```
 
-### 2. Development mode (hot reload)
-```bash
-npm run dev
-```
-Runs `scripts/sync_entities.py` and starts Vite on `http://localhost:5173/`.
+For development hot reload: `npm run dev`. Always open the built app over HTTP (`serve` / `dev`), not `file://`.
 
-### 3. Production build & local HTTP server (recommended)
-This is a **multi-file** Vite app — always serve `dist/` over HTTP (opening `dist/index.html` directly via `file://` fails due to browser CORS restrictions on `fetch('./data/*.json')` and ES modules).
+## Contributing / Agent Playbooks
 
-```bash
-npm run verify   # sync + vitest + vue-tsc + vite build
-npm run serve    # serves dist/ at http://127.0.0.1:4173/
-```
-
-### 4. Opening from Windows host (WSL2)
-If `127.0.0.1` is not reachable from your Windows browser, bind to `0.0.0.0`:
-```bash
-python3 scripts/serve.py --host 0.0.0.0 --port 4173
-```
-Then open **`http://localhost:4173/`** in Windows (or `http://<WSL-IP>:4173/`, checking `<WSL-IP>` with `hostname -I`).
-
-For Vite dev mode from Windows:
-```bash
-npm run sync && npx vite --host 0.0.0.0 --port 5173
-```
-
-## Available npm Scripts
-| Script | What it does |
-|---|---|
-| `npm run sync` | Validates all `data/packs/*/builds/*.json` cards against `poe2.sqlite` + `entity_overrides.json`, attaches cached prices, and atomically writes `public/data/*.json` |
-| `npm run dev` | Runs `sync`, then starts Vite dev server |
-| `npm run test` | Runs Vitest suites (`richText`, `store`, `cssVars`, `dataIntegrity`) |
-| `npm run build` | Runs `sync`, `vue-tsc --noEmit`, and multi-file `vite build` into `dist/` |
-| `npm run build:ci` | Runs `vue-tsc --noEmit` and `vite build` without `sync` (used by GitHub Actions) |
-| `npm run verify` | Full check: `sync` + `test` + `build` |
-| `npm run preview` | Vite's built-in preview server for `dist/` |
-| `npm run serve` | Zero-dependency Python HTTP server for `dist/` (`scripts/serve.py`) |
-| `npm run migrate` | One-shot read-only migration from archival HTML/JSON atlases |
-
-## Adding, Discovering & Enriching Builds (`one-file-per-build`)
-- Each pack lives at `data/packs/<packId>/pack.json` with one JSON file per card in `data/packs/<packId>/builds/<build-id>.json` (validated against `data/schema/build-pack.schema.json`).
-- After editing or adding cards, run `npm run verify` to refresh `public/data/*.json` and `dist/`.
-- Unfinished cards (`brief` / `partial`) are automatically listed in `public/data/incomplete_queue.json`.
-- Click **`+ Import JSON`** in the header to temporarily load a `BuildPack v1` or single `BuildCard` `.json` file into `localStorage` (with validation, export, and removal).
-
-## GitHub Pages Deployment (CI/CD)
-This app deploys as a static site via [`.github/workflows/pages.yml`](.github/workflows/pages.yml) on every push to `main` (and via manual `workflow_dispatch`).
-
-Because GitHub Actions does not have access to the local `poe2brain` SQLite database or `poe2scout` cache:
-1. Run `npm run verify` locally after editing cards or `data/entity_overrides.json`, and commit the regenerated `public/data/*.json` files.
-2. CI runs `npm ci`, `npm run test`, and `npm run build:ci` (skipping `npm run sync`), then deploys `./dist` to GitHub Pages.
-3. In the GitHub repository settings: **Settings -> Pages -> Build and deployment -> Source -> GitHub Actions**.
-
-## Troubleshooting
-- **Blank screen / "Failed to load atlas data":** make sure you opened the app via HTTP (`npm run dev` / `npm run serve`), not `file://`.
-- **Port 4173 already in use:** pass another port (`python3 scripts/serve.py --host 0.0.0.0 --port 4180`).
-- **Missing prices / `no feed`:** run with `python3 scripts/sync_entities.py --allow-missing-prices` if the local `poe2scout` cache is absent.
-- **Patch drift warnings (`WARN: Override ...`):** `poe2.sqlite` updated past `1.0.0–1.0.1` — review entries in `data/entity_overrides.json` marked `"reason": "patch_drift"`.
-
-## Repository Layout
-- `data/packs/` — canonical one-file-per-build packs (`ranger-bow-spear`: 42, `sorceress-spell`: 48, `shadow-builds`: 21, `warbringer-builds`: 29, `druid-builds`: 24, `mercenary-builds`: 20, `huntress-builds`: 19, `witch-builds`: 15, `monk-builds`: 14, `duelist-builds`: 15, `theme-undead`: 8, `theme-companions`: 7, `theme-mana`: 8, `theme-thorns`: 8, `theme-charms-flasks`: 8, `theme-glory`: 9, `theme-elemental-ground`: 9, `theme-attributes`: 8, `theme-runic-ward`: 9, `theme-unusual-defence`: 8)
-- `data/schema/build-pack.schema.json` — `BuildCard v1` JSON Schema
-- `data/entity_overrides.json` — patch-drift & disambiguation overrides (`reason`, `validForPatch`)
-- `public/data/` — generated runtime JSON (`manifest`, `classes`, `entities`, `packs`, `prices`, `incomplete_queue`)
-- `scripts/` — `sync_entities.py`, `serve.py`, `migrate_legacy.py`
-- `src/` — Vue 3 `<script setup lang="ts">` app (zero `v-html`, all 10 PoE2 classes styled, dynamic sticky filter height)
-- `src/i18n/messages.ts` — UI localization (`en` default, `ru` toggle)
-- `tests/` — Vitest suites (`richText`, `store`, `cssVars`, `dataIntegrity`)
-- `SKILL.md` & `skills/` — agent playbooks (`discover-builds.md`, `add-passive-tree-pob.md`, `enrich-build-card.md`)
+- Cards live one-per-file under `data/packs/<packId>/builds/<id>.json` (schema: `data/schema/build-pack.schema.json`).
+- UI, code, docs, and PoE2 entity names are **English-only**.
+- Contributor and agent workflows live in **[SKILL.md](SKILL.md)** (`skills/discover-builds.md`, `skills/enrich-build-card.md`, `skills/add-passive-tree-pob.md`).
+- Pushes to `main` build and deploy automatically to GitHub Pages via `.github/workflows/pages.yml` (`public/data/*.json` is regenerated by `npm run verify`).
