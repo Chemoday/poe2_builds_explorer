@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-trap-cast-on-melee-stun",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Cast on Melee Stun Is Not in the Game",
+  "short": "The perfect gem for this idea is in every database and in nobody's build.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava",
+    "Warbringer"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Trap from game data and the live ladder (poe.ninja, 2026-12-29): the filter returned the full 248,326 characters, which means it does not recognise the gem.",
+  "tags": [
+    "Trap",
+    "Unobtainable gem",
+    "Trigger"
+  ],
+  "primaryIcons": [
+    "Cast on Melee Stun",
+    "Cast on Critical",
+    "Cast on Elemental Ailment"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Smith of Kitava",
+    "Warbringer",
+    "Cast on Melee Stun",
+    "Cast on Critical",
+    "Cast on Elemental Ailment",
+    "Practical Magic"
+  ],
+  "flow": [
+    [
+      "[[Cast on Melee Stun]]",
+      "10 Energy per Monster Power on a Heavy Stun, 2 on a Light Stun"
+    ],
+    [
+      "On paper",
+      "200 Energy for one boss stun"
+    ],
+    [
+      "On the ladder",
+      "No character among 248,326 has it"
+    ],
+    [
+      "Use instead",
+      "[[Cast on Critical]], [[Cast on Elemental Ailment]] or [[Practical Magic]]"
+    ]
+  ],
+  "mechanics": [
+    "The game data has no uncut gem tier and no Spirit reservation for it. The gems that players really use, like [[Cast on Critical]], have both.",
+    "The ladder filter does not know the name at all. The same is true for Cast on Ignite, Cast on Shock, Cast on Freeze, Cast on Melee Kill, Cast when Stunned, Cast when Damage Taken and Cast while Channelling.",
+    "[[Cast on Elemental Ailment]] exists and covers Freeze, Shock and Ignite in one gem."
+  ],
+  "caveats": [
+    "This is strong evidence, not an official statement: patch notes do not mention the gem.",
+    "PoB2 lets you add it, so a build there can look finished and still be impossible."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-volcano-hammer",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hammer the Volcano",
+  "short": "Volcano is a spell that you hit with a Slam. The Slam Heavy Stuns, the stun gives 15% more Spell damage, and every Slam makes the volcano fire again.",
+  "classes": [
+    "Druid",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Titan",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper with Practical Magic: 0 of 4,955 Shamans have it together with Volcano, while the filter finds 52 with Volcano and 3 with Practical Magic (poe.ninja, 2026-12-29). Volcano with Sunder: 5 Shamans. Volcano on 4 of 10,018 Titans and 3 of 2,907 Smiths. Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Slam",
+    "Fire"
+  ],
+  "primaryIcons": [
+    "Volcano",
+    "Practical Magic",
+    "Flip the Script",
+    "Enhancing Attacks"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Warrior",
+    "Shaman",
+    "Titan",
+    "Smith of Kitava",
+    "Volcano",
+    "Practical Magic",
+    "Flip the Script",
+    "Enhancing Attacks"
+  ],
+  "flow": [
+    [
+      "[[Volcano]] under the enemy",
+      "A spell that stays for 8 seconds, up to 3 at gem level 20"
+    ],
+    [
+      "Slam it with [[Practical Magic]]",
+      "Another spray of 5 projectiles from the volcano"
+    ],
+    [
+      "Heavy Stun",
+      "15% more Spell damage for 8 seconds"
+    ],
+    [
+      "Keep slamming",
+      "The boosted sprays land on a target that cannot move"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0 gave [[Volcano]] a higher limit: +1 at gem level 10 and +2 at gem level 20. One Slam that covers several volcanoes should make each of them fire.",
+    "A spray is 5 projectiles with 99-149 Fire damage each at gem level 20, and the volcano also fires by itself every 0.5 seconds.",
+    "[[Practical Magic]] was changed in 1.0.0 from <i>increased</i> to <i>15% more</i> Spell damage. [[Enhancing Attacks]] (<code>d=15</code> Druid, <code>d=19</code> Warrior) adds 12% Spell damage per different attack.",
+    "[[Flip the Script]] (<code>d=18</code> Druid, <code>d=17</code> Warrior) restores half of your Life when you Heavy Stun a Rare or Unique enemy."
+  ],
+  "caveats": [
+    "You scale two things: the weapon hit for the stun and Spell or Fire damage for the volcano. Put damage into the spell and only Stun Buildup into the Slam.",
+    "The channel makes only the first eruption stronger, not the sprays. Tap the spell and go back to the hammer.",
+    "A boss that leaves the volcanoes takes only the Slam. After a Heavy Stun the next one is harder for a while."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

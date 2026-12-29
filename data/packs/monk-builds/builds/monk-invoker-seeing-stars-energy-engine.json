@@ -46,7 +46,7 @@
     "Lightning Conduit",
     "Boundless Energy II",
     "Dynamism",
-    "Cast on Shock"
+    "Cast on Elemental Ailment"
   ],
   "flow": [
     [
@@ -68,7 +68,7 @@
   ],
   "mechanics": [
     "Rough math: doubled Energy x 1.35 more = <b>about 2.7 times</b> the trigger rate of a plain [[Mjölner]], before [[Boundless Energy II]] and [[Dynamism]] (<code>d=13</code>, +15% Energy and 40% increased damage after a trigger).",
-    "[[The Soul Springs Eternal]] also gives Meta Skills 50% increased Reservation Efficiency, so a second engine such as [[Cast on Shock]] is affordable.",
+    "[[The Soul Springs Eternal]] also gives Meta Skills 50% increased Reservation Efficiency, so a second engine such as [[Cast on Elemental Ailment]] is affordable.",
     "[[Seeing Stars]] costs about 1 ex, [[Mjölner]] about 35 ex. Both are one-handed maces, so they can be dual wielded."
   ],
   "caveats": [

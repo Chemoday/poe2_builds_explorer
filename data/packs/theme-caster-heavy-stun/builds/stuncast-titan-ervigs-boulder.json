@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-titan-ervigs-boulder",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Point-Blank Boulder",
+  "short": "A 1 ex staff gives a caster its own stun spell, and the Titan turns every Hit on a primed enemy into a Heavy Stun.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper on Titan: 0 of 10,018 use Ervig's Cane, the filter finds 6 of 1,662 Oracles with it (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day. Cached price: 1 ex.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Physical",
+    "1 ex unique"
+  ],
+  "primaryIcons": [
+    "Ervig's Cane",
+    "Crushing Earth",
+    "Crushing Impacts",
+    "Concussive Spells"
+  ],
+  "keyUniques": [
+    "Ervig's Cane"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Ervig's Cane",
+    "Crushing Earth",
+    "Crushing Impacts",
+    "Concussive Spells"
+  ],
+  "flow": [
+    [
+      "[[Ervig's Cane]]",
+      "Grants [[Crushing Earth]] and 70-100% Stun Buildup"
+    ],
+    [
+      "Channel to 4 stages",
+      "More damage and 20% more Stun Buildup per stage"
+    ],
+    [
+      "[[Crushing Impacts]]",
+      "Your Hits are Crushing Blows, spells included"
+    ],
+    [
+      "Heavy Stun",
+      "The enemy is Crushed permanently, 25% more damage while stunned"
+    ]
+  ],
+  "mechanics": [
+    "[[Crushing Impacts]] says <i>Your Hits</i>, not attacks. A Crushing Blow Heavy Stuns a Unique at 70% buildup, so the last third of the bar is skipped.",
+    "Physical damage has 50% more Stun Buildup, and the staff adds 49-61% more Spell Physical damage. The boulder deals 391-586 at gem level 20 and 80% more per stage.",
+    "[[Concussive Spells]] adds Daze on Physical critical hits: 50% more Stun Buildup for 8 seconds. The boulder has a high base critical chance of 15%.",
+    "The Crushed debuff lowers Physical Damage Reduction by 15% and from this staff it never ends."
+  ],
+  "caveats": [
+    "The melee 50% bonus to Stun Buildup does not apply: the boulder is a spell projectile.",
+    "Knockback is strongest up close and pushes normal enemies away from you.",
+    "The channel takes at least 1.5 seconds. The staff only protects you from Light Stun."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

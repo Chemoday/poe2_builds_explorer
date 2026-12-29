@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-martial-artist-bell-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ring the Bell with a Nova",
+  "short": "Hollow Focus hangs bells around you. Any Hit pops them, a spell too, and the shockwave Heavy Stuns primed enemies.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 2,439 Martial Artists have Hollow Focus with Ice Nova; 1,736 have Hollow Focus (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "Rare on ladder",
+    "Player request",
+    "Bells",
+    "Cold"
+  ],
+  "primaryIcons": [
+    "Hollow Focus",
+    "Ice Nova"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Hollow Focus",
+    "Ice Nova"
+  ],
+  "flow": [
+    [
+      "[[Hollow Focus]]",
+      "A new bell about every 2 seconds, up to 3"
+    ],
+    [
+      "Melee hits",
+      "Bring the enemy to the primed level"
+    ],
+    [
+      "[[Ice Nova]] around you",
+      "Breaks all bells at once"
+    ],
+    [
+      "Shockwaves",
+      "237% of weapon damage each and a Heavy Stun on primed targets"
+    ]
+  ],
+  "mechanics": [
+    "The skill text says <i>Your Hits immediately destroy the bells</i>. A nova reaches bells on every side, a staff strike only those in front.",
+    "Cooldown Recovery Rate makes bells appear faster.",
+    "Hits against bells are always critical hits. That feeds anything that wants a recent critical hit without investing in it."
+  ],
+  "caveats": [
+    "The shockwave is an attack: it scales with the weapon, not with Spell damage. The spell is only the hammer for the bell.",
+    "Shockwaves have their own cooldown of 0.3 seconds, so three bells in one nova may not all count. Check it in game.",
+    "Whether the bell critical hits count for a given bonus must be tested one by one."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

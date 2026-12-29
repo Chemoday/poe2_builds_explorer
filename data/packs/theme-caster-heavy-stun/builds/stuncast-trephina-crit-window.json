@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-trephina-crit-window",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Stun Is the Trigger",
+  "short": "Trephina always crits a Heavy Stunned enemy, so for the whole stun Cast on Critical gets Energy from every hit.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 10,018 Titans have both, while the filter finds 4 with Trephina and 5 with Cast on Critical (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day. Cached price: 1 ex.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Trigger",
+    "1 ex unique"
+  ],
+  "primaryIcons": [
+    "Trephina",
+    "Cast on Critical",
+    "Crushing Impacts"
+  ],
+  "keyUniques": [
+    "Trephina"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Trephina",
+    "Cast on Critical",
+    "Crushing Impacts"
+  ],
+  "flow": [
+    [
+      "Build the stun bar",
+      "[[Crushing Impacts]] finishes it at 70% on a Unique"
+    ],
+    [
+      "Enemy is Heavy Stunned",
+      "Every hit of [[Trephina]] is now a critical hit"
+    ],
+    [
+      "[[Cast on Critical]]",
+      "Energy on every hit, 20 times more from a Unique than from a normal enemy"
+    ],
+    [
+      "Socketed spells",
+      "Trigger into a target that cannot move"
+    ]
+  ],
+  "mechanics": [
+    "You do not need any critical chance on the tree or gear for this window, which is normally the expensive part of [[Cast on Critical]].",
+    "A Unique always has 20 Monster Power, and [[Cast on Critical]] gains 1 Energy per Power plus 57% at gem level 20: about 31 per hit.",
+    "The Titan bonus of 25% more damage against Heavy Stunned enemies also covers the triggered spells."
+  ],
+  "caveats": [
+    "[[Trephina]] is a weak weapon: 12-15 to 22-25 added Physical damage and no percentage. Low damage means slow Stun Buildup, so bring the stun from the tree or a second weapon set.",
+    "[[Cast on Critical]] reserves 100 Spirit and needs 103 Intelligence.",
+    "1.0.0 removed a hidden multiplier that gave this gem too much Energy. Older videos show higher trigger rates."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 2,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

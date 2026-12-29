@@ -57,7 +57,7 @@
     "Sniper's Mark",
     "Herald of Ice",
     "Combat Frenzy",
-    "Cast on Freeze",
+    "Cast on Elemental Ailment",
     "Windripper",
     "Hyrri's Ire",
     "Sandstorm Visage",
@@ -247,9 +247,9 @@
         "altGems": [
           "Herald of Ice",
           "Combat Frenzy",
-          "Cast on Freeze"
+          "Cast on Elemental Ailment"
         ],
-        "notes": "Also mandatory: [[Herald of Ice]] (30 Spirit, Shatter chain for clear). Optional: [[Combat Frenzy]] (if you do not use [[Sniper's Mark]]) and [[Cast on Freeze]] (support a Cold spell whose Spell crits refresh Bleed through [[Shattered Moon]]!)."
+        "notes": "Also mandatory: [[Herald of Ice]] (30 Spirit, Shatter chain for clear). Optional: [[Combat Frenzy]] (if you do not use [[Sniper's Mark]]) and [[Cast on Elemental Ailment]] (support a Cold spell whose Spell crits refresh Bleed through [[Shattered Moon]]!)."
       }
     ],
     "gear": [
@@ -286,7 +286,7 @@
         "tier": "CORE",
         "choice": "Sandstorm Visage / Heatshiver / Alpha's Howl",
         "alt": "['Sandstorm Visage', 'Heatshiver', \"Alpha's Howl\"]",
-        "notes": "• [[Sandstorm Visage]] — Blind + Critical Weakness every second.\n• [[Heatshiver]] — Cold → Extra Fire vs Chilled.\n• [[Alpha's Howl]] — +60 Spirit for [[Cast on Freeze]] + [[Mirage Deadeye]] + [[Herald of Ice]].\n• Or Rare Evasion/ES (Life + Res + Chaos Res)."
+        "notes": "• [[Sandstorm Visage]] — Blind + Critical Weakness every second.\n• [[Heatshiver]] — Cold → Extra Fire vs Chilled.\n• [[Alpha's Howl]] — +60 Spirit for [[Cast on Elemental Ailment]] + [[Mirage Deadeye]] + [[Herald of Ice]].\n• Or Rare Evasion/ES (Life + Res + Chaos Res)."
       },
       {
         "slot": "Body Armour",
@@ -441,7 +441,7 @@
       {
         "tier": "Stage 4 · Endgame",
         "items": "Pinnacle bosses and min-maxing",
-        "result": "Switch the Anoint to [[Shattering Claws]] (~0.57 div; or [[Heavy Frost]] ~0.72 div if not taken on the tree). Add [[Sandstorm Visage]] or [[Alpha's Howl]] (+ [[Cast on Freeze]] / [[Mirage Deadeye]]), and [[Perfect Glacial Rune]] in [[Shattered Moon]]."
+        "result": "Switch the Anoint to [[Shattering Claws]] (~0.57 div; or [[Heavy Frost]] ~0.72 div if not taken on the tree). Add [[Sandstorm Visage]] or [[Alpha's Howl]] (+ [[Cast on Elemental Ailment]] / [[Mirage Deadeye]]), and [[Perfect Glacial Rune]] in [[Shattered Moon]]."
       }
     ],
     "dontTake": [

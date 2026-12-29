@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-repulsion-curse-and-hit",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Curse First, Then Swing",
+  "short": "Repulsion is a spell that marks enemies. Your next melee hit breaks the curse and the blast fills the stun bar.",
+  "classes": [
+    "Warrior",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava",
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 26 of 10,018 Titans use Repulsion (0.26%) (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "Rare on ladder",
+    "Player request",
+    "Curse",
+    "Runic Ward"
+  ],
+  "primaryIcons": [
+    "Repulsion",
+    "Flip the Script",
+    "Crushing Impacts"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Duelist",
+    "Titan",
+    "Smith of Kitava",
+    "Knight",
+    "Repulsion",
+    "Flip the Script",
+    "Crushing Impacts",
+    "Remnants of Kalguur"
+  ],
+  "flow": [
+    [
+      "Cast [[Repulsion]]",
+      "Costs 32 Runic Ward, curses the area with 20 Fragility"
+    ],
+    [
+      "Hit any cursed enemy",
+      "The curse is removed and explodes"
+    ],
+    [
+      "The blast",
+      "204% of weapon damage and 10% more Stun Buildup per Fragility"
+    ],
+    [
+      "Heavy Stun",
+      "Your payoff skill or [[Flip the Script]]"
+    ]
+  ],
+  "mechanics": [
+    "20 Fragility means 200% more Stun Buildup on the blast. The numbers are for gem level 20.",
+    "Patch 1.0.0 cut the Runic Ward cost by about 66%, but each explosion now costs ward too: 15 at gem level 20.",
+    "On a Titan the blast is a Hit, so it is a Crushing Blow as well."
+  ],
+  "caveats": [
+    "You need Runic Ward: a Runeforged armour piece or [[Remnants of Kalguur]] to refill it.",
+    "The curse lands after 1.5 seconds, and an exploded enemy cannot be cursed again for 1 second.",
+    "The blast knocks enemies back. Keep it for bosses and Rares, or use it with your back to open space."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
