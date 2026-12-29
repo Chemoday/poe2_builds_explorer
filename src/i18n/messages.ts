@@ -348,11 +348,11 @@ export const MESSAGES: Messages = {
   guideRequestSignInHint: 'Sign in with Google to request a full guide (private, never shown)',
   guideRequestCancelHint: 'Click to withdraw your request',
   improveBtn: 'Improve',
-  improveMenuTitle: 'What should be improved? (current revision)',
+  improveMenuTitle: 'What should we improve?',
   improveSignInHint: 'Sign in with Google to flag a card for improvement (private, never shown)',
   improveWithdrawBtn: 'Withdraw request',
   improveRevLabel: 'Rev',
-  improveRulesPendingErr: 'Improve requests are not enabled yet (publish updated firestore.rules in Firebase Console).',
+  improveRulesPendingErr: 'Improve requests are not available yet. Please try again later.',
   improveReasons: {
     weak_damage: 'Weak damage',
     too_expensive: 'Too expensive',
