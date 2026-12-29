@@ -18,12 +18,13 @@
   "round": "TH3",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite. Cached 2026-12-29: Indigon 2.0 ex, Midnight Braid 1.0 ex, Cloak of Defiance 1.0 ex. Note: Soulless Form grants Life-scaled Regeneration (not blocked by Indigon), though exact uptime under ramp needs PoB2/in-game test. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, Soulless Form not filtered, char not opened): 1 of 4,756 Lich equips Indigon. Grounded in poe2.sqlite. Cached 2026-12-29: Indigon 2.0 ex, Midnight Braid 1.0 ex, Cloak of Defiance 1.0 ex. Note: Soulless Form grants Life-scaled Regeneration (not blocked by Indigon); uptime under ramp needs PoB2/in-game test.",
   "tags": [
     "Off-Meta",
     "Mana Regen",
     "Lich",
-    "Indigon"
+    "Indigon",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [

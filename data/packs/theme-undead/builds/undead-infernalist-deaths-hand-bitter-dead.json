@@ -19,13 +19,14 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=28 Witch sc_trade, 2026-12-27): 2 non-chase Infernalists run Bitter Dead (奔波霸的霸 L97 13.3k EHP / 334 Sp; 期待专业剧情 L92 10.9k EHP / 380 Sp). Cached: Death's Hand 1 ex, Keelhaul 1 ex (poe2scout 2026-12-29). Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item+skill filter only, chars not opened): 7 of 15,477 Infernalist equip Death's Hand + Bitter Dead. Local sample (n=28 Witch sc_trade, 2026-12-27): 2 non-chase Infernalists run Bitter Dead (奔波霸的霸 L97 13.3k EHP / 334 Sp; 期待专业剧情 L92 10.9k EHP / 380 Sp). Cached: Death's Hand 1 ex, Keelhaul 1 ex (poe2scout 2026-12-29).",
   "tags": [
     "Pro Proof",
     "sc_trade",
     "Undead",
     "Cold",
-    "Unholy Might"
+    "Unholy Might",
+    "Rare on ladder"
   ],
   "referenceLinks": [
     {

@@ -19,7 +19,7 @@
   "round": "TH2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=1 Duelist sc_trade, 2026-12-29): VbuhWithASword (L100) & ดาบเล็กแต่หรรมใหญ่ (L95) in Knight cross-check wear The Hallowed Monarch (365.9 ex / 0.98 div, 2026-12-29). Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=1 Duelist sc_trade, 2026-12-29): VbuhWithASword (L100) & ดาบเล็กแต่หรรมใหญ่ (L95) in Knight cross-check wear The Hallowed Monarch (365.9 ex / 0.98 div, 2026-12-29). Live poe.ninja not checked. Viridi's Lead (lineage_support gem, requireSkillTypes: Companion) is absent from poe2scout cache (kept out of keyUniques).",
   "tags": [
     "1.0.1 Buff",
     "Off-Meta",
@@ -46,8 +46,7 @@
     "Viridi's Lead"
   ],
   "keyUniques": [
-    "The Hallowed Monarch",
-    "Viridi's Lead"
+    "The Hallowed Monarch"
   ],
   "entities": [
     "Duelist",
@@ -75,7 +74,8 @@
   ],
   "mechanics": [
     "<code>1.0.1</code> upgraded [[Summon Squire]] AI so it uses socketed skills, attacks, and parries more intelligently. Unlike disposable skeletons, your Squire is gearable!",
-    "[[The Hallowed Monarch]] (~366 ex / 0.98 div cached) adds 150–200% Armour/ES, +10–15 all Attributes & all Ele Res, and transfers slain Rare monster modifiers to a linked Minion for mapping snowballs."
+    "[[The Hallowed Monarch]] (~366 ex / 0.98 div cached) adds 150–200% Armour/ES, +10–15 all Attributes & all Ele Res, and transfers slain Rare monster modifiers to a linked Minion for mapping snowballs.",
+    "PoB2 <code>Data/Skills/sup_dex.lua</code>: [[Viridi's Lead]] requires <code>SkillType.Companion</code> and stacks <code>+10% Crit Chance</code> (cap 100%) / <code>+5% Crit Bonus</code> (cap 50%) per recent player Attack crit."
   ],
   "caveats": [
     "Note: <code>VbuhWithASword</code> wears <code>Mageblood</code> and <code>The Fallen Formation</code> (excluded from starter proof). Rare-mod stealing drops off on pure add-less Pinnacle bosses.",

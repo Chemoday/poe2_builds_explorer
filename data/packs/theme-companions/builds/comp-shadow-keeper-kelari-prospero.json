@@ -21,7 +21,7 @@
   "round": "TH2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Sample too small (n=6 Shadow, n=1 Monk sc_trade). Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=6 Shadow, n=1 Monk sc_trade). Live poe.ninja not checked. Prospero's Blade is an Assassin asc_notable (removed from keyUniques).",
   "tags": [
     "1.0.0c Fix",
     "1.0.1 Buff",
@@ -37,7 +37,6 @@
     "Kelari's Judgement"
   ],
   "keyUniques": [
-    "Prospero's Blade",
     "Sylvan's Effigy"
   ],
   "entities": [

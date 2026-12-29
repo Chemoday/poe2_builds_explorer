@@ -72,7 +72,8 @@
   ],
   "caveats": [
     "[[Vis Mortis]] halves Minion max Life — combine with [[Necromantle]] or Life clusters so Reavers don't vanish during boss AoE.",
-    "Verify exact <code>1.0.0</code> [[Advanced Thaumaturgy]] 20% Quality lines on [[Skeletal Reaver]] and [[Skeletal Storm Mage]] in game."
+    "Verify exact <code>1.0.0</code> [[Advanced Thaumaturgy]] 20% Quality lines on [[Skeletal Reaver]] and [[Skeletal Storm Mage]] in game.",
+    "PoB2 <code>Data/Skills/sup_int.lua</code> + <code>poe2 wiki supports</code> confirm [[Kurgal's Leash]] IS compatible with [[Skeletal Reaver]] (175 supports), [[Skeletal Storm Mage]] (147), and [[Skeletal Arsonist]] (177) via their Command sub-skills."
   ],
   "profile": {
     "dmg": 3,

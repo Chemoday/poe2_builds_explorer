@@ -19,12 +19,13 @@
   "round": "TH4",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite. Cached 2026-12-29: Serle's Grit 1.0 ex, Crown of the Pale King 1.0 ex, Briarpatch 1.0 ex (3 ex core + unpriced rares -> budget 4). Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item+skill filter only, chars not opened): 30 Smith of Kitava equip Serle's Grit + Runic Tempering. Grounded in poe2.sqlite. Cached 2026-12-29: Serle's Grit 1.0 ex, Crown of the Pale King 1.0 ex, Briarpatch 1.0 ex (3 ex core + unpriced rares -> budget 4).",
   "tags": [
     "Off-Meta",
     "Thorns",
     "Runic Plates",
-    "Budget"
+    "Budget",
+    "Rare on ladder"
   ],
   "referenceLinks": [],
   "primaryIcons": [
@@ -80,7 +81,7 @@
     "clear": 2,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-thorns-2026-12-29",

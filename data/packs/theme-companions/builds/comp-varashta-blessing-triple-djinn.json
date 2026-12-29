@@ -19,7 +19,7 @@
   "round": "TH2",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=47 Sorceress sc_trade, 2026-12-27): Sonofgodn (L91, 9.9k EHP, 330 Sp) runs Navira, the Last Mirage. Cached: Varashta's Blessing 137.1 ex (~0.37 div, 2026-12-29). Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, char not opened): 1 Disciple of Varashta equips Varashta's Blessing (Vaileryn-4564/Pembral). Local sample (n=47 Sorceress sc_trade, 2026-12-27): Sonofgodn (L91, 9.9k EHP, 330 Sp) runs Navira, the Last Mirage. Cached: Varashta's Blessing 137.1 ex (~0.37 div, 2026-12-29).",
   "tags": [
     "Pro Proof",
     "sc_trade",
@@ -70,7 +70,8 @@
   ],
   "mechanics": [
     "[[Varashta's Blessing]] (~137 ex / 0.37 div cached) supports <b>your own</b> damaging skill to deal more damage for each different Command Skill you used in the past few seconds — turning 3 invulnerable Djinn into a stacking spell multiplier.",
-    "<code>1.0.0c</code> enabled [[Spell Cascade]] on <code>Ruzhan's Brand</code> and renamed <code>Ruzhan's Trap</code> to <code>Ruzhan's Gambit</code>."
+    "<code>1.0.0c</code> enabled [[Spell Cascade]] on <code>Ruzhan's Brand</code> and renamed <code>Ruzhan's Trap</code> to <code>Ruzhan's Gambit</code>.",
+    "PoB2 <code>Data/Skills/sup_int.lua</code>: [[Varashta's Blessing]] grants <code>10% more damage per different Command used in the last 8 seconds</code> (up to 30% more with 3 Djinn; requires Hit or DamageOverTime)."
   ],
   "caveats": [
     "<b>Cannot support Minion skills!</b> Link [[Varashta's Blessing]] to your player Spell (see trap card). Also button-heavy rotation on moving Pinnacle bosses.",

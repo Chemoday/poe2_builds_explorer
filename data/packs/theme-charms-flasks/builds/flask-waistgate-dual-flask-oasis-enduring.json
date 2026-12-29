@@ -22,7 +22,7 @@
   "round": "TH5",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite (distinct from hunt-amazon-azmeri-brew & ranger-28). Cached 2026-12-29: Waistgate 1.0 ex, Revered Resin 1.0 ex. Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, item filter only, NOT True Sleeper — no control check without Waistgate): 0 Shaman equip Waistgate. Grounded in poe2.sqlite (distinct from hunt-amazon-azmeri-brew & ranger-28). Cached 2026-12-29: Waistgate 1.0 ex, Revered Resin 1.0 ex.",
   "tags": [
     "Off-Meta",
     "Flask Engine",

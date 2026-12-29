@@ -82,7 +82,8 @@
   ],
   "mechanics": [
     "Passive Thorns fails against slow attacks — [[Barbs II]] (Strikes) and [[Quill Burst]] (AoE burst on Melee Hit) convert one Retaliation into rapid offensive Thorns procs, boosted by [[Thornskin II]] on a Persistent Buff.",
-    "[[Dreadfist]] (1 ex) adds <code>20–31 to 32–49</code> flat Physical Thorns + <code>20–30% inc Crit Dmg Bonus</code> alongside [[Briarpatch]] (<code>+25% Thorns Crit Chance</code>)."
+    "[[Dreadfist]] (1 ex) adds <code>20–31 to 32–49</code> flat Physical Thorns + <code>20–30% inc Crit Dmg Bonus</code> alongside [[Briarpatch]] (<code>+25% Thorns Crit Chance</code>).",
+    "PoB2 <code>Data/Skills/sup_str.lua</code>: [[Barbs II]] (<code>Strike</code>) applies Thorns for <b>6 hits</b> after a Thorns trigger; [[Quill Burst]] (<code>Melee + Hit</code>) fires for <b>3 hits</b>; [[Thornskin II]] (<code>Persistent + Buff</code>) grants <b>+70% Thorns damage</b>."
   ],
   "caveats": [
     "<b>Impale trap:</b> [[Dreadfist]]'s <code>Critical Hits inflict Impale</code> automatically forbids those same crits from extracting Impale (<code>1.0.0</code> universal rule) — use a separate non-crit skill if extracting Impale!",

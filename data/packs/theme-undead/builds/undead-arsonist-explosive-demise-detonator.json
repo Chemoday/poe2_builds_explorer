@@ -68,7 +68,8 @@
   ],
   "mechanics": [
     "<code>1.0.0</code> changed [[Skeletal Arsonist]]'s <i>Explosive Demise</i> Command explosions to count as <b>Detonators</b> — unlocking detonatable mechanics alongside Fire AoE.",
-    "[[The Watcher in the Dark]] (~4 ex) stacks +133 Spirit, +1 Minion Levels, +112% Minion Damage, and <code>11% max Life Phys explosion on death</code>. [[Grim Feast]] (<code>act_int.lua</code>: Persistent Buff) had its Remnant-effect bug fixed in <code>1.0.0</code>."
+    "[[The Watcher in the Dark]] (~4 ex) stacks +133 Spirit, +1 Minion Levels, +112% Minion Damage, and <code>11% max Life Phys explosion on death</code>. [[Grim Feast]] (<code>act_int.lua</code>: Persistent Buff) had its Remnant-effect bug fixed in <code>1.0.0</code>.",
+    "PoB2 <code>Data/Skills/minion.lua</code> confirms <i>Explosive Demise</i> is an <b>Attack</b> Hit/Area/Fire/Detonator skill (not Spell) that only detonates allied minions <b>below a Life threshold</b> — pair low-HP/sacrificed minions or [[Minion Instability]] accordingly."
   ],
   "caveats": [
     "[[The Watcher in the Dark]] carries <code>18% reduced Cast Speed</code> and occupies a 2H weapon slot (skipping rare Sceptre + Focus +levels).",
