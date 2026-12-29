@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Cirel's Cultivation + Ancestral Warrior Totem (0-Mana Place)",
-  "short": "Surround one Ancestral Warrior Totem with cheap totems that make it stronger and pay for its charges.",
+  "short": "Surround one Ancestral Warrior Totem with cheap totems that make it stronger, while a spirit supplies the charges it needs.",
   "classes": [
     "Warrior"
   ],
