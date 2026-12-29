@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-soulless-form-indigon-life-regen",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Lich Soulless Form + Indigon Life-Scaled Mana Regen",
+  "short": "Bypass Indigon's non-regen lockout with Lich's Soulless Form (6% max Life/s as pure Mana Regeneration) to keep scaling Spell Damage from Life.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite. Cached 2026-12-29: Indigon 2.0 ex, Midnight Braid 1.0 ex, Cloak of Defiance 1.0 ex. Note: Soulless Form grants Life-scaled Regeneration (not blocked by Indigon), though exact uptime under ramp needs PoB2/in-game test. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Mana Regen",
+    "Lich",
+    "Indigon"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Indigon",
+    "Soulless Form",
+    "Cloak of Defiance",
+    "Eternal Life"
+  ],
+  "keyUniques": [
+    "Indigon",
+    "Cloak of Defiance"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Indigon",
+    "Soulless Form",
+    "Cloak of Defiance",
+    "Midnight Braid",
+    "Eternal Life",
+    "Crystalline Phylactery",
+    "Rupture the Soul"
+  ],
+  "flow": [
+    [
+      "Allocate [[Soulless Form]]",
+      "Regenerate Mana equal to 6% of max Life/s (replaces inherent Mana Regen)"
+    ],
+    [
+      "Stack max Life + Mana Regen Rate",
+      "Scales flat Mana Regen directly from Life pool, untouched by [[Indigon]]'s lockout"
+    ],
+    [
+      "Pair with [[Indigon]] + [[Cloak of Defiance]]",
+      "Converts massive Mana spending into escalating Spell Damage + 50% MoM"
+    ]
+  ],
+  "mechanics": [
+    "[[Indigon]] blocks all non-regeneration Mana recovery, making flasks, Leech, and Recoup useless — but [[Soulless Form]] explicitly grants <b>Mana Regeneration</b> (<code>6% of maximum Life per second</code>), which remains active!",
+    "Because [[Soulless Form]] removes inherent Mana Regeneration, you can spend freely into [[Indigon]]'s ramp while still regenerating off your Life investment (and pairing with [[Rupture the Soul]] for Chaos corpse explosions)."
+  ],
+  "caveats": [
+    "Keep Energy Shield active if taking [[Crystalline Phylactery]] (<code>50% more Mana Cost if no ES</code> hurts ramp control) — do NOT blindly add [[Eternal Life]] without solving [[Soulless Form]]'s <code>10% of Damage taken bypasses ES</code>.",
+    "<code>1.0.1</code> only tweaked the <code>Prospero's Coin</code> version of [[Soulless Form]] (0.33% -> 0.5%), leaving the Lich ascendancy node at <code>6%</code>; Mana spend pacing still needs an in-game test to prevent self-lockout."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-immaculate-adherence-divinity-mom",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Immaculate Adherence Divinity Casting + Full MoM Pool",
+  "short": "Convert 100% ES into Divinity so skills never touch Mana — keeping your entire Mana pool purely for 100% MoM without the 50% recovery penalty.",
+  "classes": [
+    "Sorceress",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer",
+    "Oracle"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Divinity regen 25% -> 8% of Base Divinity; 50% reduced max Divinity per Corrupted item). Cached 2026-12-29: Immaculate Adherence 5.0 ex, Midnight Braid 1.0 ex (optional Dream Fragments 75.4 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Divinity",
+    "MoM",
+    "1.0.0 Rework"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Immaculate Adherence",
+    "Midnight Braid",
+    "Force of Will",
+    "Dream Fragments"
+  ],
+  "keyUniques": [
+    "Immaculate Adherence",
+    "Midnight Braid"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Chronomancer",
+    "Druid",
+    "Oracle",
+    "Immaculate Adherence",
+    "Midnight Braid",
+    "Dream Fragments",
+    "Force of Will",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Chaos Inoculation"
+  ],
+  "flow": [
+    [
+      "Equip [[Immaculate Adherence]]",
+      "100% Damage from Mana before Life; ES converted to Divinity; Skills cost Divinity"
+    ],
+    [
+      "Decouple defense from offense",
+      "Mana is never spent by casting — pair with [[Midnight Braid]] (50% dmg Recouped as Mana)"
+    ],
+    [
+      "Scale high ES items (0 Corrupted!)",
+      "Maximizes Divinity pool for sustained casts despite the 1.0.0 8%/s regen nerf"
+    ]
+  ],
+  "mechanics": [
+    "Unlike keystone [[Mind Over Matter]], [[Immaculate Adherence]] grants <code>100% of Damage is taken from Mana before Life</code> with <b>no</b> <code>50% less Mana Recovery Rate</code> penalty — and routes all skill costs to Divinity instead of Mana or Life.",
+    "<code>1.0.0</code> reworked [[Midnight Braid]] onto a <code>Linen Belt</code> granting <code>Arcane Surge</code> on Mana Flask use (existing items unaffected; <code>poe2.sqlite</code> still shows legacy <code>Rawhide Belt</code> base)."
+  ],
+  "caveats": [
+    "<b>Do NOT equip Corrupted items</b> (<code>50% reduced maximum Divinity per Corrupted Item Equipped</code> — two corrupts wipe Divinity to 0!) and <b>do NOT take [[Eldritch Battery]]</b> (converts ES to Mana, leaving 0 ES for Divinity).",
+    "<code>1.0.0</code> cut Divinity Regeneration from <code>25%</code> to <code>8%</code> of Base Divinity, so high-cost spam stalls on bosses without rolling near <code>100% increased maximum Divinity</code> and high base ES gear."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-trap-indigon-black-doubt-recovery",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Indigon Recovery Lockout & The Black Doubt DoT Trap",
+  "short": "Indigon silently bricks Flasks, Leech, and Recoup Mana recovery — while The Black Doubt makes DoTs bypass ES and drains 10% max Mana/s.",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Lich",
+    "Oracle"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic trap from poe2.sqlite exact unique wording (Indigon + The Black Doubt). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Unique Interaction",
+    "Mana"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Indigon",
+    "The Black Doubt",
+    "Melting Maelstrom",
+    "Oisín's Oath"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Witch",
+    "Druid",
+    "Indigon",
+    "The Black Doubt",
+    "Melting Maelstrom",
+    "Oisín's Oath",
+    "Midnight Braid",
+    "Soulless Form",
+    "Chaos Inoculation"
+  ],
+  "flow": [
+    [
+      "Equip [[Indigon]] expecting flasks/Leech",
+      "\"Mana Recovery other than Regeneration cannot Recover Mana\" bricks them"
+    ],
+    [
+      "Equip [[The Black Doubt]] as ES chest",
+      "Damage over Time bypasses Energy Shield completely"
+    ],
+    [
+      "Take Bleed/Poison/Ignite off Full Life",
+      "Sacrifices 10% max Mana/s continuously while ES sits unused"
+    ]
+  ],
+  "mechanics": [
+    "Two separate wording traps catch Mana builders: (1) [[Indigon]] disables <b>all</b> non-regeneration Mana recovery — breaking [[Oisín's Oath]] Leech, [[Midnight Braid]] Recoup, and Mana Flask recovery (use pure Mana Regeneration Rate or [[Soulless Form]] instead).",
+    "(2) [[The Black Doubt]] states <i>\"Damage over Time bypasses your Energy Shield\"</i> and <i>\"While not on Full Life, Sacrifice 10% of maximum Mana per Second to Recover that much Life\"</i> — leaving high-ES casters vulnerable to Bleed/Poison/Ignite while draining their Mana pool."
+  ],
+  "caveats": [
+    "On [[Chaos Inoculation]] (1 HP), [[The Black Doubt]] lets Ignite/non-Bleed/non-Poison DoTs bypass ES straight onto 1 HP — instant death!",
+    "Always read the final downside line on [[Indigon]] and [[The Black Doubt]] before slotting [[Melting Maelstrom]] or ES-MoM shells."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

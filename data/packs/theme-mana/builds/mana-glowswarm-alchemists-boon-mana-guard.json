@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-glowswarm-alchemists-boon-mana-guard",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Glowswarm + Alchemist's Boon Permanent Mana-Flask Guard",
+  "short": "Turn Mana Flask recovery into 4s Guard layers via buffed Glowswarm (1 ex, 0.3–0.5 charges/s), Alchemist's Boon, and Mana Remnants overflow.",
+  "classes": [
+    "Druid",
+    "Ranger",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Pathfinder",
+    "Tactician"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Glowswarm buffed 0.17–0.25 -> 0.3–0.5 charges/s; distinct from ranger-28 Explosive Concoction). Cached 2026-12-29: Glowswarm 1.0 ex, Midnight Braid 1.0 ex (optional upgrade Hinekora's Will 58.1 ex / Uhtred's Chalice 83.3 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Flask Engine",
+    "Guard",
+    "1.0.0 Buff"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Glowswarm",
+    "Alchemist's Boon",
+    "Mana Remnants",
+    "Furious Wellspring"
+  ],
+  "keyUniques": [
+    "Glowswarm",
+    "Midnight Braid"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Ranger",
+    "Pathfinder",
+    "Mercenary",
+    "Tactician",
+    "Glowswarm",
+    "Alchemist's Boon",
+    "Mana Remnants",
+    "Furious Wellspring",
+    "Midnight Braid",
+    "Hinekora's Will",
+    "Uhtred's Chalice"
+  ],
+  "flow": [
+    [
+      "Equip [[Glowswarm]] + [[Alchemist's Boon]]",
+      "Passive flask charges (0.3–0.5/s ring + Spirit aura) fuel constant Mana Flask uptime"
+    ],
+    [
+      "Trigger Guard on every press",
+      "[[Glowswarm]] grants Guard equal to 100% of Flask recovery amount for 4s"
+    ],
+    [
+      "Stack [[Mana Remnants]] (+ [[Furious Wellspring]])",
+      "Overflows Mana pool on Ailment kills/crits; Shaman turns Mana Regen into Rage Regen"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> roughly doubled [[Glowswarm]]'s passive charge generation (<code>0.17–0.25</code> -> <code>0.3–0.5 charges/s</code>), turning a 1 ex ring into a reliable 4-second Guard shield layered over any Mana-hungry build.",
+    "On [[Shaman]], [[Furious Wellspring]] converts Mana Regeneration Rate into Rage Regeneration Rate (removing inherent Rage decay), letting flask/Mana investment drive both Guard defense and caster Rage scaling."
+  ],
+  "caveats": [
+    "Guard is <b>capped by the Flask's recovery amount</b> — verify actual Guard uptime if using [[Lavianga's Spirits]] (which <i>cannot be Used</i>, so it never triggers Glowswarm's <i>\"Using a Mana Flask\"</i> Guard!) or <code>70% reduced recovery rate</code> on [[Uhtred's Chalice]].",
+    "[[Alchemist's Boon]] reserves Spirit and shares flask recovery with allies, but does <b>not</b> share [[Glowswarm]]'s Guard effect."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

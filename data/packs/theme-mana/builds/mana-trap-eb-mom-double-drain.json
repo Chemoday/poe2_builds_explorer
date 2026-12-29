@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-trap-eb-mom-double-drain",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Eldritch Battery + Mind Over Matter Double Drain",
+  "short": "Combining EB (2× Mana Cost, 0 ES) with MoM (50% less Mana Recovery Rate) locks out both casting and survival after a single heavy hit.",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Mercenary",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Infernalist",
+    "Gemling Legionnaire",
+    "Shaman"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic trap from poe2.sqlite exact keystone wording (Eldritch Battery + Mind Over Matter). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Keystone Conflict",
+    "Mana"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Archmage",
+    "Pyromantic Pact"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Witch",
+    "Mercenary",
+    "Druid",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Visage of Ayah",
+    "Archmage",
+    "Pyromantic Pact",
+    "Cloak of Defiance",
+    "Midnight Braid"
+  ],
+  "flow": [
+    [
+      "Take [[Eldritch Battery]] (or [[Visage of Ayah]])",
+      "0 ES remaining + Mana Costs are Doubled across every spell"
+    ],
+    [
+      "Add keystone [[Mind Over Matter]]",
+      "100% of Damage hits Mana + 50% less Mana Recovery Rate"
+    ],
+    [
+      "One big hit empties casting pool",
+      "With [[Archmage]] / [[Pyromantic Pact]] active, you can neither cast nor soak the next hit"
+    ]
+  ],
+  "mechanics": [
+    "[[Eldritch Battery]] doubles Mana costs and removes your ES buffer, while [[Mind Over Matter]] halves Mana Recovery Rate and directs all damage into that same Mana pool — double-taxing your single resource.",
+    "Safe alternative: take [[Cloak of Defiance]] (<code>50% MoM</code> with <b>no</b> recovery penalty) + [[Midnight Braid]] (<code>50% Recouped as Mana</code>) instead of the raw MoM keystone."
+  ],
+  "caveats": [
+    "Never pair EB + raw MoM without a recovery layer that bypasses the 50% penalty or a massive Mana buffer.",
+    "Note that [[Chaos Inoculation]] + EB + MoM leaves you at 1 HP with 0 ES — any Mana depletion is an instant one-shot."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

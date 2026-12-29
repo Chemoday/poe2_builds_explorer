@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-indigon-melting-maelstrom-chaos-burst",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Indigon + Melting Maelstrom Pure-Regen Chaos Burst",
+  "short": "Ramp Spell Damage & Mana Cost via Indigon (2 ex) while Melting Maelstrom (30 ex) detonates 100% of Mana spent every 3s as Chaos AoE.",
+  "classes": [
+    "Sorceress",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Oracle"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0–1.0.0c. Cached 2026-12-29: Indigon 2.0 ex, Melting Maelstrom 30.0 ex, Cloak of Defiance 1.0 ex (optional upgrade Dream Fragments 75.4 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Mana Spend",
+    "Chaos AoE",
+    "Flask Engine"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Indigon",
+    "Melting Maelstrom",
+    "Cloak of Defiance",
+    "Force of Will"
+  ],
+  "keyUniques": [
+    "Indigon",
+    "Melting Maelstrom",
+    "Cloak of Defiance"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Druid",
+    "Oracle",
+    "Indigon",
+    "Melting Maelstrom",
+    "Cloak of Defiance",
+    "Dream Fragments",
+    "Force of Will",
+    "Constant Gale",
+    "Arcane Surge"
+  ],
+  "flow": [
+    [
+      "Ramp costs via [[Indigon]]",
+      "5–10% inc Cost & 10–15% inc Spell Dmg per 200 Mana spent Recently"
+    ],
+    [
+      "Trigger [[Melting Maelstrom]] burst",
+      "Every 3s deal 100% of Mana spent in those seconds as Chaos dmg in 3m"
+    ],
+    [
+      "Sustain strictly via Regeneration",
+      "[[Cloak of Defiance]] + [[Constant Gale]] / [[Force of Will]] [[Arcane Surge]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Indigon]] scales both Spell Damage and Mana Cost together, directly feeding [[Melting Maelstrom]]'s every-3s Chaos AoE detonation (<code>100% of Mana spent</code> in 3m) with a 200–250% longer flask window.",
+    "On [[Stormweaver]], [[Constant Gale]] grants permanent [[Arcane Surge]] and [[Force of Will]] adds <code>20% increased Effect of Arcane Surge per 10% missing Mana</code> plus <code>20% MoM</code> without [[Mind Over Matter]]'s recovery penalty."
+  ],
+  "caveats": [
+    "<b>Crucial limit:</b> [[Indigon]] states <i>\"Mana Recovery other than Regeneration cannot Recover Mana\"</i> — so [[Melting Maelstrom]]'s flask Mana recovery does NOT refill you! Use it strictly for the Chaos burst and invest heavily in Mana Regeneration Rate (optional upgrade: [[Dream Fragments]] at 75.4 ex).",
+    "<code>1.0.0</code> capped [[Melting Maelstrom]] to <b>1 active instance</b>; <code>1.0.0c</code> made its end-of-flask <code>25% current Mana as Chaos self-damage</code> <b>unblockable</b> (cap Chaos Res!)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

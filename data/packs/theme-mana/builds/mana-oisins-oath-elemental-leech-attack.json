@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-oisins-oath-elemental-leech-attack",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Oisín's Oath + Mind of the Council Elemental Attack Leech",
+  "short": "Universal non-Widowhail shell: Oisín's Oath (14 ex) leeches Mana from Elemental hits to pay Mind of the Council's +6% max Mana Attack cost.",
+  "classes": [
+    "Ranger",
+    "Huntress",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Amazon",
+    "Witchhunter"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "bow",
+    "spear",
+    "tech"
+  ],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (distinct from ranger-2 Widowhail quiver stack & warr-titan Twisted Empyrean). Cached 2026-12-29: Oisín's Oath 14.0 ex, Mind of the Council 1.0 ex, Cloak of Defiance 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Lineage Support",
+    "Mana Leech",
+    "Elemental Attack"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Oisín's Oath",
+    "Mind of the Council",
+    "Cloak of Defiance",
+    "Visage of Ayah"
+  ],
+  "keyUniques": [
+    "Oisín's Oath",
+    "Mind of the Council",
+    "Cloak of Defiance"
+  ],
+  "entities": [
+    "Ranger",
+    "Pathfinder",
+    "Huntress",
+    "Amazon",
+    "Mercenary",
+    "Witchhunter",
+    "Oisín's Oath",
+    "Mind of the Council",
+    "Cloak of Defiance",
+    "The Thaumic Draw",
+    "Midnight Braid"
+  ],
+  "flow": [
+    [
+      "Equip [[Mind of the Council]]",
+      "Attacks cost +6% max Mana and gain 6–9% max Mana as added max Lightning"
+    ],
+    [
+      "Link main Attack + [[Oisín's Oath]]",
+      "Lineage support turns Elemental hit damage into Mana Leech (instead of Phys!)"
+    ],
+    [
+      "Backstop with [[Cloak of Defiance]]",
+      "Adds +100–150 Mana, 50–100% Mana Regen, and 50% MoM for non-Bow/Crossbow/Spear users"
+    ]
+  ],
+  "mechanics": [
+    "Most Elemental attackers convert away Physical damage and starve on [[Mind of the Council]]'s <code>6% max Mana</code> Attack cost. [[Oisín's Oath]] solves it in a single support slot for bows, spears, crossbows, and melee alike without requiring quiver-only [[The Thaumic Draw]].",
+    "Works cleanly alongside [[Midnight Braid]] (<code>50% Recouped as Mana</code>) whenever a single hit drains Mana faster than Leech can recover."
+  ],
+  "caveats": [
+    "No [[Mind Over Matter]] keystone without testing recovery: Leech alone cannot out-sustain rapid multi-hit drains under <code>50% less Mana Recovery Rate</code>.",
+    "Cannot bypass [[Indigon]]'s lockout (Leech is non-regen recovery), and flat Lightning roll is <b>maximum</b> Lightning damage only — pair with crit or Lucky damage mechanics for consistency."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

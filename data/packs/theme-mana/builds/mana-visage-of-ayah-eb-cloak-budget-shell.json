@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "mana-visage-of-ayah-eb-cloak-budget-shell",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Visage of Ayah + Cloak of Defiance + Midnight Braid 3-ex Shell",
+  "short": "Ultra-cheap cross-class Mana defense shell: Visage of Ayah grants Eldritch Battery anywhere, Cloak gives penalty-free 50% MoM, Braid recoups 50%.",
+  "classes": [
+    "Sorceress",
+    "Mercenary",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Gemling Legionnaire",
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH3",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0. Cached 2026-12-29: Visage of Ayah 1.0 ex, Cloak of Defiance 1.0 ex, Midnight Braid 1.0 ex (3 ex core total + unpriced rares -> budget 4 per rubric). Distinct from merc-gemling-eb-arc-mana. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "MoM",
+    "Recoup"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Visage of Ayah",
+    "Cloak of Defiance",
+    "Midnight Braid",
+    "Eldritch Battery"
+  ],
+  "keyUniques": [
+    "Visage of Ayah",
+    "Cloak of Defiance",
+    "Midnight Braid"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Druid",
+    "Shaman",
+    "Visage of Ayah",
+    "Cloak of Defiance",
+    "Midnight Braid",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Archmage",
+    "Mana Tempest"
+  ],
+  "flow": [
+    [
+      "Equip [[Visage of Ayah]]",
+      "Grants [[Eldritch Battery]] from the helm slot — converts 100% ES to Mana with zero pathing"
+    ],
+    [
+      "Add [[Cloak of Defiance]]",
+      "50% Damage taken from Mana before Life without [[Mind Over Matter]]'s 50% less recovery"
+    ],
+    [
+      "Lock sustain with [[Midnight Braid]]",
+      "50% of Damage taken Recouped as Mana + 1.0.0 Linen Belt Arcane Surge on Mana Flask"
+    ]
+  ],
+  "mechanics": [
+    "For ~3 ex in core uniques, Mercenary and Druid builds reach top-tree [[Eldritch Battery]] + 50% MoM + 50% Mana Recoup while keeping <code>100%</code> of their Mana Recovery Rate intact (plus <code>20–30% inc Crit Chance</code> and Lightning Res on the helm).",
+    "<code>1.0.0</code> buffed [[Midnight Braid]] to <code>+10–15% all Ele Res</code> (previously 5–10%) and moved new drops to a <code>Linen Belt</code> base granting <code>Arcane Surge</code> on Mana Flask use."
+  ],
+  "caveats": [
+    "[[Visage of Ayah]] applies the full [[Eldritch Battery]] keystone downside: <b>Mana Costs are Doubled</b> and ES becomes 0 (leaving Life exposed to 50% of incoming hits and 2× Chaos scaling absent — stack Life + Chaos Res!).",
+    "On pure [[Archmage]] / [[Mana Tempest]] setups, doubled Mana costs can starve casting if you get hit repeatedly — leave room for high Mana Regen or [[Mana Remnants]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-mana-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

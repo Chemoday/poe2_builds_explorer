@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-mana",
+  "title": "Theme: Mana Engines, Indigon & Divinity",
+  "description": "8 cross-class Mana cards across Sorceress, Witch, Druid, Ranger, Huntress, and Mercenary (no duplicates of existing Mana cards): 6 off-meta Indigon/Divinity/Soulless Form/Oisín's Oath/Visage of Ayah/Glowswarm engines grounded in PoE2 1.0.0–1.0.1, and 2 verified traps. Live poe.ninja not checked.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}
