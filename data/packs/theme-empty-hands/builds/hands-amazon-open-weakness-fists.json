@@ -18,7 +18,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "True Sleeper: 0 of 1,256 Amazons use Hollow Palm Technique. In the whole league 160 characters do, 95 of them Martial Artists (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "statusNote": "True Sleeper: 0 of 1,256 Amazons use Hollow Palm Technique. In the whole league 160 characters do, 95 of them Martial Artists (poe.ninja, 2026-12-29). Not tested in game or in PoB2. PoB Skeleton v2 check (no gear DPS/EHP): unarmed Ice Strike + 5 compatible live supports (Rapid Attacks II, Close Combat II, Elemental Armament II, Freeze, Supercritical; distinct gem families). Empty-slot goal: high Item Evasion on Helmet/Gloves/Boots (doubled by Stalking Panther), high Evasion/ES Body Armour, Life, 75%+ Ele Res, Chaos Res, Spirit. PoB2 attribute/Spirit check (before travel/gear): STR 7/5 (ok), DEX 15/86 (-71), INT 7/86 (-79), Spirit 100/100 free.",
   "tags": [
     "True Sleeper",
     "Huntress",
@@ -39,7 +39,13 @@
     "Predatory Instinct",
     "In for the Kill",
     "Stalking Panther",
-    "Penetrate"
+    "Penetrate",
+    "Ice Strike",
+    "Rapid Attacks II",
+    "Close Combat II",
+    "Elemental Armament II",
+    "Freeze",
+    "Supercritical"
   ],
   "flow": [
     [
@@ -92,8 +98,8 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Huntress / Amazon (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c5a",
+      "label": "Proximate PoB2: Huntress / Amazon (Skeleton v2: Ice Strike, unarmed)",
+      "url": "https://poe.ninja/poe2/pob/34ec1",
       "kind": "pob"
     }
   ],

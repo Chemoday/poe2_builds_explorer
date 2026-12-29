@@ -20,7 +20,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Rare on ladder: 33 characters use Penance. 2 of them have High Velocity Rounds with Fragmentation Rounds and 3 have Siege Cascade (poe.ninja, 2026-12-29). Characters were not opened, so the rotation itself is not confirmed. Not tested in game or in PoB2.",
+  "statusNote": "Rare on ladder: 33 characters use Penance. 2 of them have High Velocity Rounds with Fragmentation Rounds and 3 have Siege Cascade (poe.ninja, 2026-12-29). Characters were not opened, so the rotation itself is not confirmed. Not tested in game or in PoB2. PoB Skeleton v2 check (no gear DPS/EHP): Penance (Conscripted Instrument, mid-rolls, Grants Skill: Graven Stakes implicit) + 4 verified live ammo links (High Velocity Rounds, Fragmentation Rounds, Siege Cascade, Explosive Shot; distinct gem families, no Lineage duplicates). Empty-slot goal: Life, 75%+ Ele Res, Chaos Res, Spirit, STR/DEX, Attack/Reload Speed. PoB2 attribute/Spirit check (before travel/gear): STR 11/89 (-78), DEX 11/89 (-78), INT 7/15 (-8), Spirit 100/100 free.",
   "tags": [
     "Rare on ladder",
     "Crossbow",
@@ -47,7 +47,17 @@
     "Fragmentation Rounds",
     "Siege Cascade",
     "Explosive Shot",
-    "Full Salvo"
+    "Full Salvo",
+    "Graven Stakes",
+    "Impale",
+    "Brutality II",
+    "Heft",
+    "Close Combat II",
+    "Rapid Attacks II",
+    "Freeze",
+    "Concentrated Area",
+    "Magnified Area II",
+    "Elemental Armament II"
   ],
   "flow": [
     [
@@ -103,8 +113,8 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Mercenary / Witchhunter (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c28",
+      "label": "Proximate PoB2: Mercenary / Witchhunter (Skeleton v2: Penance + 4 ammo links)",
+      "url": "https://poe.ninja/poe2/pob/34ec2",
       "kind": "pob"
     }
   ],

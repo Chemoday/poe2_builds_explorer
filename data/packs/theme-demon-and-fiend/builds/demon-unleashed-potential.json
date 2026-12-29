@@ -18,7 +18,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "True Sleeper: 0 of 15,540 Infernalists wear The Unleashed, while 5,911 of them use Demon Form. The whole league has 2 characters with this robe (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "statusNote": "True Sleeper: 0 of 15,540 Infernalists wear The Unleashed, while 5,911 of them use Demon Form. The whole league has 2 characters with this robe (poe.ninja, 2026-12-29). Not tested in game or in PoB2. PoB Skeleton v2 check (no gear DPS/EHP): The Unleashed (Revered Vestments, mid-rolls) + Arc (5 live supports), Spark (2 live supports), and Demon Form (Cooldown Recovery II, Second Wind II; distinct gem families). Empty-slot goal: Life & Life Regen (for Demonflame), Energy Shield, 75%+ Ele Res, Chaos Res (2x vs ES), Spirit, STR/INT. PoB2 attribute/Spirit check (with +15 STR/INT chest roll, before travel/gear): STR 22/62 (-40), DEX 7/5 (ok), INT 30/157 (-127), Spirit 100/100 free.",
   "tags": [
     "True Sleeper",
     "Witch",
@@ -36,7 +36,19 @@
     "Witch",
     "Infernalist",
     "Demon Form",
-    "The Unleashed"
+    "The Unleashed",
+    "Demonic Possession",
+    "Mastered Darkness",
+    "Arc",
+    "Spark",
+    "Considered Casting",
+    "Controlled Destruction",
+    "Elemental Focus",
+    "Lightning Mastery",
+    "Rapid Casting II",
+    "Chain II",
+    "Cooldown Recovery II",
+    "Second Wind II"
   ],
   "flow": [
     [
@@ -72,7 +84,8 @@
     "Turning back into a human removes all Unbound Potential. The form has a 15 second cooldown that does not run while you are a demon.",
     "Demonflame takes more and more Life every second. Plan Life regeneration, or leave the form in time.",
     "If your Energy Shield is below half, 15-25% of each hit goes past it.",
-    "Test first: enter the form with 10 Bindings and look for the Unbound Potential icon."
+    "Test first: enter the form with 10 Bindings and look for the Unbound Potential icon.",
+    "DB mismatch on The Unleashed (Revered Vestments): poe2.sqlite lists \"+1% to all Maximum Elemental Resistances\" implicit, while PoB2 Data/Uniques/body.lua lists \"Immune to Curses\" — confirm live Trade2 implicit before buying."
   ],
   "profile": {
     "dmg": 4,
@@ -88,8 +101,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/demon-unleashed-potential.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Infernalist (Skeleton v2: The Unleashed + Demon Form)",
+      "url": "https://poe.ninja/poe2/pob/34ec3",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Infernalist Ascendancy path only (no full passive tree yet)",
+        "goal": "Shortest-path ascendancy skeleton (4 nodes from Infernalist 32699), not a finished Lv 90 tree — no Life/ES/attribute travel nodes allocated yet.",
+        "nodes": [
+          {
+            "name": "Demonic Possession",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Demon Form (Shapeshift, 15s cooldown)."
+          },
+          {
+            "name": "Mastered Darkness",
+            "distance": "Ascendancy",
+            "note": "Demonflame has no maximum — pair with strong Life Regen."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }
