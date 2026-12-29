@@ -6,6 +6,7 @@ import type { BuildCard, EntityEntry, GuideTab, PricesData, SortMode } from '../
 import { formatScoreLabel } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
+import { logAtlasEvent } from '../services/firebaseAnalytics'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
 import RichText from './RichText.vue'
@@ -53,6 +54,12 @@ async function shareBuild() {
   if (typeof window === 'undefined') return
   const url = buildShareUrl(window.location.href, props.build.id)
   const ok = await copyShareText(url)
+  if (ok) {
+    void logAtlasEvent('share_build', {
+      build_id: props.build.id,
+      build_kind: props.build.kind,
+    })
+  }
   if (shareTimer) clearTimeout(shareTimer)
   shareState.value = ok ? 'copied' : 'error'
   shareTimer = setTimeout(() => {

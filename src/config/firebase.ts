@@ -5,6 +5,7 @@ export interface FirebaseWebConfig {
   storageBucket?: string
   messagingSenderId?: string
   appId: string
+  measurementId?: string
 }
 
 const env = import.meta.env
@@ -16,6 +17,7 @@ export const FIREBASE_CONFIG: FirebaseWebConfig = {
   storageBucket: String(env.VITE_FIREBASE_STORAGE_BUCKET || '').trim() || undefined,
   messagingSenderId: String(env.VITE_FIREBASE_MESSAGING_SENDER_ID || '').trim() || undefined,
   appId: String(env.VITE_FIREBASE_APP_ID || '').trim(),
+  measurementId: String(env.VITE_FIREBASE_MEASUREMENT_ID || '').trim() || undefined,
 }
 
 export const FIREBASE_ADMIN_UID = String(env.VITE_FIREBASE_ADMIN_UID || '').trim()

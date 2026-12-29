@@ -2,6 +2,7 @@
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useAtlasStore } from './composables/useAtlasStore'
 import { useTooltip } from './composables/useTooltip'
+import { initAnalytics, logAtlasEvent } from './services/firebaseAnalytics'
 import AtlasHeader from './components/AtlasHeader.vue'
 import FilterBar from './components/FilterBar.vue'
 import BuildSidebar from './components/BuildSidebar.vue'
@@ -76,6 +77,20 @@ watch(
   () => store.pushHash(),
 )
 
+let lastTrackedBuildId = ''
+watch(
+  () => store.selectedBuild.value,
+  (build) => {
+    if (!build || build.id === lastTrackedBuildId) return
+    lastTrackedBuildId = build.id
+    void logAtlasEvent('view_build', {
+      build_id: build.id,
+      build_kind: build.kind,
+      category: build.category,
+    })
+  },
+)
+
 let controlsObserver: ResizeObserver | null = null
 
 function updateControlsHeight() {
@@ -87,6 +102,7 @@ function updateControlsHeight() {
 onMounted(() => {
   document.documentElement.lang = 'en'
   store.loadData()
+  void initAnalytics()
   document.addEventListener('keydown', onKeydown)
   document.addEventListener('click', onGlobalClick)
   window.addEventListener('hashchange', onHashChange)
