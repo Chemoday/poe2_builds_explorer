@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rech-essentia-sanguis-es-leech-hybrid",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Essentia Sanguis: Life Leech -> ES Leech (dead_class L100 Ref)",
+  "short": "10-ex gloves convert all Life Leech directly into Energy Shield Leech — dead_class (L100 Abyssal Lich, 25.7k EHP, Eviscerate) archetype ref!",
+  "classes": [
+    "Witch",
+    "Monk",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Abyssal Lich",
+    "Invoker",
+    "Infiltrator"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept + archetype ref from builds.sqlite (dead_class L100 Abyssal Lich, 25.7k EHP, wears Essentia Sanguis + Shavronne's Satchel + Nascent Hope; carries non-starter Split Personality ~1,754 ex so not budget Pro Proof). Cached 2026-12-29: Essentia Sanguis 10.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "ES Leech",
+    "Energy Shield",
+    "CI"
+  ],
+  "referenceLinks": [
+    {
+      "label": "dead_class (Abyssal Lich L100, ref)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tarn_Helm-6980/dead_class",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Essentia Sanguis",
+    "Vaal Pact",
+    "Chaos Inoculation"
+  ],
+  "keyUniques": [
+    "Essentia Sanguis"
+  ],
+  "entities": [
+    "Witch",
+    "Abyssal Lich",
+    "Monk",
+    "Invoker",
+    "Shadow",
+    "Infiltrator",
+    "Essentia Sanguis",
+    "Vaal Pact",
+    "Chaos Inoculation",
+    "Nascent Hope",
+    "Soul Tether"
+  ],
+  "flow": [
+    [
+      "Equip [[Essentia Sanguis]] (10 ex)",
+      "Converts Life Leech -> Energy Shield Leech (+1–30–50 Lightning to Attacks, +25–35% Light Res)"
+    ],
+    [
+      "Stack Physical Attack Life Leech",
+      "All weapon/tree Life Leech nodes now actively refill your massive ES bar"
+    ],
+    [
+      "Pair with [[Chaos Inoculation]] (optional)",
+      "Immunity to Chaos (no 2× ES hit!) and Bleeding while ES Leech sustains through fights"
+    ]
+  ],
+  "mechanics": [
+    "In PoE2, native ES Leech is scarce on the tree — [[Essentia Sanguis]] unlocks every abundant Physical/Attack Life Leech source to fuel a giant ES pool (or `CI` tank), adding useful Int and Lightning Resistance in one glove slot.",
+    "<code>dead_class</code> clears L100 on <code>Eviscerate</code> (<code>25,685 EHP</code>) pairing [[Essentia Sanguis]] with [[Nascent Hope]] and `Shavronne's Satchel`."
+  ],
+  "caveats": [
+    "Watch [[Vaal Pact]]: <i>\"Cannot Recover Life other than from Leech\"</i> stops Life Flasks AND converting Life Leech -> ES Leech leaves your HP bar un-recoverable if you aren't `CI`! Verify exact `Vaal Pact` + [[Essentia Sanguis]] interaction in game before allocating."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-recharge-anything-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "rech-tetzlapokal-desire-dual-recharge",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tetzlapokal's Desire: Dual Life + ES Recharge (No Flask Cut!)",
+  "short": "1-ex chest grants 'Life Recharges' WITHOUT Eternal Youth's 50% Life Flask penalty — plus +100–150% ES, +20–30 Str/Int, and +17–23% Chaos Res!",
+  "classes": [
+    "Witch",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Blood Mage",
+    "Lich",
+    "Oracle"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos",
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Tetzlapokal's Desire exact text). Cached 2026-12-29: Tetzlapokal's Desire 1.0 ex (optional Nascent Hope 33.3 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Recharge",
+    "Hybrid"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Tetzlapokal's Desire",
+    "Eternal Youth",
+    "Nascent Hope"
+  ],
+  "keyUniques": [
+    "Tetzlapokal's Desire"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Lich",
+    "Druid",
+    "Oracle",
+    "Tetzlapokal's Desire",
+    "Eternal Youth",
+    "Nascent Hope",
+    "The Fourth Teaching"
+  ],
+  "flow": [
+    [
+      "Equip [[Tetzlapokal's Desire]] (1 ex)",
+      "Grants Life Recharges alongside full Life Flask recovery (unlike [[Eternal Youth]]!)"
+    ],
+    [
+      "Keep ES Recharge alive too",
+      "Hybrid Life + ES pools both recover off Recharge Delay/Rate passives"
+    ],
+    [
+      "Trigger instant starts",
+      "Add [[Nascent Hope]] (33 ex) to kick off Recharge on Charm activation"
+    ]
+  ],
+  "mechanics": [
+    "Keystone [[Eternal Youth]] turns off ES Recharge and cuts Life Flask recovery by <code>50% less</code>. [[Tetzlapokal's Desire]] (1 ex) simply adds <b>Life Recharges</b> with zero flask penalty while bundling <code>+20–30 Str/Int</code> and <code>+17–23% Chaos Res</code> — ideal for Life-cost Blood Mages or hybrid Life/ES casters.",
+    "Verify in game whether ES Recharge modifiers (rate & faster start) apply equally to Life Recharge from [[Tetzlapokal's Desire]]!"
+  ],
+  "caveats": [
+    "Do NOT pair with [[Zealot's Oath]] if you want Energy Shield to keep recharging too; sustained ground DoTs still interrupt Recharge unless bypassed."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-recharge-anything-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

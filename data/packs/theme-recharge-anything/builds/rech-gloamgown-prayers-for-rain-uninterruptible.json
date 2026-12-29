@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rech-gloamgown-prayers-for-rain-uninterruptible",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Gloamgown (1000% Recharge!) & Prayers for Rain Instant-Start Shell",
+  "short": "Bypass Gloamgown's 10s delay via Nascent Hope / Bitterbloom / Meditate to unleash 1000% ES Recharge — or swap Prayers for Rain (1 ex) for uninterruptible Recharge!",
+  "classes": [
+    "Sorceress",
+    "Monk",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Invoker",
+    "Lich"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Gloamgown + Prayers for Rain + Bitterbloom + Meditate + The Fourth Teaching). Cached 2026-12-29: Gloamgown 1.0 ex, Prayers for Rain 1.0 ex, Bitterbloom 1.0 ex (optional Nascent Hope 33.3 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Recharge",
+    "Energy Shield",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Gloamgown",
+    "Prayers for Rain",
+    "Meditate",
+    "The Fourth Teaching"
+  ],
+  "keyUniques": [
+    "Gloamgown",
+    "Prayers for Rain"
+  ],
+  "entities": [
+    "Sorceress",
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Monk",
+    "Invoker",
+    "Witch",
+    "Lich",
+    "Gloamgown",
+    "Prayers for Rain",
+    "Meditate",
+    "The Fourth Teaching",
+    "Bitterbloom",
+    "Nascent Hope"
+  ],
+  "flow": [
+    [
+      "Option A: [[Gloamgown]] (1 ex)",
+      "1000% inc ES Recharge Rate + +30–40 Spirit, penalized by a brutal 10s base delay"
+    ],
+    [
+      "Skip the 10s delay",
+      "Force start via [[Nascent Hope]] (Charm use) or [[Meditate]] (Invoker Overflow channel!)"
+    ],
+    [
+      "Option B: [[Prayers for Rain]] (1 ex)",
+      "Alternative chest: Recharge is NOT interrupted by Damage if it began Recently"
+    ]
+  ],
+  "mechanics": [
+    "[[Gloamgown]] turns any forced-start trigger (like [[Nascent Hope]] on Charm use) into an absurd <b>1000% increased ES Recharge Rate</b> burst that refills your entire ES bar in a fraction of a second — bypassing its 10-second delay completely! [[The Fourth Teaching]] adds <code>40% more Recharge Rate on Low ES</code> and <code>-1s base delay</code>.",
+    "Alternatively, [[Prayers for Rain]] (also a chest slot!) makes ES Recharge uninterruptible by hits right after it starts, turning Recharge into quasi-instant regeneration during heavy hit chains."
+  ],
+  "caveats": [
+    "<b>Same slot!</b> [[Gloamgown]], [[Prayers for Rain]], and [[Bitterbloom]] are ALL Body Armours — pick ONE chest and trigger Recharge via [[Nascent Hope]] (Charm) or [[Meditate]] (Invoker)!",
+    "Without a forced-start trigger, [[Gloamgown]]'s 10-second blackout kills you in fast maps (see trap card)."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-recharge-anything-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "rech-dustbloom-100-fragile-regrowth-engine",
+  "legacyId": null,
+  "kind": "build",
+  "title": "1.0.0 Dustbloom: 100% Life + Mana Fragile Regrowth Burst!",
+  "short": "1-ex chest reworked in 1.0.0 builds 10 Fragile Regrowth stacks — taking a Hit consumes them for 10% max Life & Mana per stack over 4s + 10–50% Recharge/Recoup/Flask!",
+  "classes": [
+    "Ranger",
+    "Monk",
+    "Druid",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Invoker",
+    "Oracle",
+    "Infiltrator"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Dustbloom reworked — existing items unaffected!). Cached 2026-12-29: Dustbloom 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Budget",
+    "Recovery"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Dustbloom",
+    "Ghost Dance",
+    "Sacrosanctum"
+  ],
+  "keyUniques": [
+    "Dustbloom"
+  ],
+  "entities": [
+    "Ranger",
+    "Pathfinder",
+    "Monk",
+    "Invoker",
+    "Druid",
+    "Oracle",
+    "Shadow",
+    "Infiltrator",
+    "Dustbloom",
+    "Ghost Dance",
+    "Sacrosanctum"
+  ],
+  "flow": [
+    [
+      "Equip 1.0.0 [[Dustbloom]] (1 ex)",
+      "100–150% Evasion, +20–30% Cold Res, +10–50% Recoup Speed, Regen, Flask & ES Recharge Rate"
+    ],
+    [
+      "Build up to 10 Fragile Regrowth stacks",
+      "1 stack gained per second while avoiding hits (Evasion / Ghost Dance / kiting)"
+    ],
+    [
+      "Take one big Hit -> full reset!",
+      "Drops all stacks to recover up to 100% max Life AND 100% max Mana over 4s!"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Dustbloom]] exploded into a premier 1-ex universal recovery chest: high Evasion/range builds bank up to 10 stacks between hits, then automatically trigger a massive <b>up to 100% max Life + 100% max Mana recovery over 4s</b> whenever something finally connects — while rolling <code>10–50%</code> increased Recoup Speed, Regen, Flask Recovery, and ES Recharge Rate!"
+  ],
+  "caveats": [
+    "<b>Legacy warning:</b> <code>poe2.sqlite</code> still prints the pre-<code>1.0.0</code> text (<i>\"0.5% Life Regen per stack\"</i>) — existing items were NOT updated! Confirm the <code>1.0.0</code> Fragile Regrowth wording on Trade2.",
+    "Weak against rapid chip hits (resets at 1–2 stacks before reaching meaningful bursts) — pair with high Evasion or [[Ghost Dance]]!"
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-recharge-anything-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

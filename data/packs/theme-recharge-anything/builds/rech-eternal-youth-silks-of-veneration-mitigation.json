@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "rech-eternal-youth-silks-of-veneration-mitigation",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Eternal Youth Life Recharge + Silks of Veneration Static ES DR",
+  "short": "Keep Energy Shield capped purely for Silks of Veneration's (2 ex) Elemental DR while Eternal Youth routes Recharge straight onto your Life bar!",
+  "classes": [
+    "Witch",
+    "Druid",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Blood Mage",
+    "Oracle",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos",
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Eternal Youth + Silks of Veneration + Sacrosanctum/Essentia Sanguis). Cached 2026-12-29: Silks of Veneration 2.0 ex, Sacrosanctum 1.0 ex, Essentia Sanguis 10.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Eternal Youth",
+    "Hybrid"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Eternal Youth",
+    "Silks of Veneration",
+    "Sacrosanctum"
+  ],
+  "keyUniques": [
+    "Silks of Veneration",
+    "Sacrosanctum"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Druid",
+    "Oracle",
+    "Warrior",
+    "Titan",
+    "Eternal Youth",
+    "Silks of Veneration",
+    "Sacrosanctum",
+    "Essentia Sanguis"
+  ],
+  "flow": [
+    [
+      "Allocate [[Eternal Youth]]",
+      "Life Recharges instead of ES (-50% Life Recovery from Flasks)"
+    ],
+    [
+      "Wear [[Silks of Veneration]] (2 ex)",
+      "150–200% ES, +30–50 Spirit, +20–30 Int, Current ES grants Elemental Damage Reduction!"
+    ],
+    [
+      "Refill ES via [[Essentia Sanguis]] / Recoup",
+      "Note: Sacrosanctum is same chest slot — pair [[Essentia Sanguis]] (gloves) or [[Ligurium Talisman]] (amulet) instead!"
+    ]
+  ],
+  "mechanics": [
+    "[[Silks of Veneration]] (2 ex) provides <code>+30–50 Spirit</code> and turns your <b>Current Energy Shield</b> directly into Elemental Damage Reduction — giving Life-based [[Eternal Youth]] builds a dual defensive shell (Life Recharge + Ele DR) as long as another non-Recharge source tops ES up.",
+    "Alternatively, swap to [[Sacrosanctum]] (1 ex chest) if you prefer Life Recoup mirroring straight onto ES over [[Silks of Veneration]]'s Elemental DR."
+  ],
+  "caveats": [
+    "<b>Slot check:</b> [[Silks of Veneration]] and [[Sacrosanctum]] are both Body Armours — refill ES with [[Essentia Sanguis]] (gloves) or Life Regen redirection when wearing Silks.",
+    "[[Eternal Youth]] cuts Life Flask recovery by <code>50% less</code> — rely on Life Recharge & Leech/Regen, not panic Life Flasks."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-recharge-anything-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
