@@ -88,7 +88,7 @@
   "mechanics": [
     "Zero non-WIP Druid <code>sc_trade</code> characters main any Werewolf skill (<code>0/62</code>), even though <code>1.0.0</code> reworked [[Alpha's Howl]] (59 ex, 0.16 div) into a dedicated pack helmet granting [[Werewolf Pack]] (Cold-exploding wolves buffed by [[Lunar Blessing]]) + [[Packleader]] + doubled Presence Radius.",
     "Smooth 3-skill loop: [[Pounce]] leaps you and your wolves onto the highest-rarity target and applies <i>Predator's Mark</i>; [[Arctic Howl]] freezes primed packs; [[Shred]] triggers [[Ice Fragments]] on Frozen foes while [[Lunar Blessing]] spends Rage for Cold damage and Moonbeams ([[Nighthowl]], 1 ex, converts Freeze + Rage into <b>guaranteed Bleeding</b> + +2% Freeze Buildup per Rage!).",
-    "Cheap unique core (<code>Alpha's Howl</code> 59 ex + <code>Nighthowl</code> 1 ex + rare physical/cold Talisman). [[Sylvan's Effigy]] (13 ex) weapon-swap adds [[Azmerian Wolf]] (also buffed by [[Lunar Blessing]]!), and [[Romira's Requital]] (12 ex) turns companion damage into 200% Life Recoup. Tree nodes: [[Wolf's Claw]] (<code>d=13</code>), [[Swift Claw]] (<code>d=14</code>)."
+    "Cheap unique core (<code>Alpha's Howl</code> 59 ex + <code>Nighthowl</code> 1 ex + rare physical/cold Talisman). Do not add [[Azmerian Wolf]] or a tamed beast: [[Alpha's Howl]] allows only packs of Companions. [[Romira's Requital]] (12 ex) turns companion damage into 200% Life Recoup. Tree nodes: [[Wolf's Claw]] (<code>d=13</code>), [[Swift Claw]] (<code>d=14</code>)."
   ],
   "caveats": [
     "<code>1.0.0</code> adjusted [[Pounce]] to <b>0.35s Added Attack Time</b> (0.5s minimum use time). Check feel on pack clearing.",

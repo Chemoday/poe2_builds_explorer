@@ -93,7 +93,8 @@
     "Unspoken Bond",
     "Bond of the Wolf",
     "Lifelong Friend",
-    "Cooldown Recovery II"
+    "Cooldown Recovery II",
+    "Alpha's Howl"
   ],
   "flow": [
     [
@@ -123,7 +124,7 @@
     "[[Romira's Requital]] also heals you: you get back twice the damage that the bear took through this support, spread over 8 seconds. For example, a hit of 1,000 gives back about 200 Life. Damage moved by the helmet and the passive does not count.",
     "Spirit: about 213 of 290 for all five kinds of pets. [[Trusted Kinship]] and [[Easy Going]] make them cheaper, but [[Trusted Kinship]] makes all other Spirit skills more expensive.",
     "What to wear: [[Yriel's Fostering]] (Life, Spirit, 40-60% shorter Bleeding and Poison), then Life and resistances. With level 20 gems you need about 157 Dexterity and 86 Intelligence. A mace with high Physical damage is the best damage upgrade.",
-    "Another body armour for the same price: [[Forgotten Warden]]. It adds one more pet, 30-50% pet Life and moves 10-15% of Deflected hits to pets, but it does not shorten Bleeding and Poison. All three players we opened wear it. [[The Hammer of Faith]] is a stronger mace for later.",
+    "Another good body armour: [[Forgotten Warden]]. It adds one more pet, 30-50% pet Life and moves 10-15% of Deflected hits to pets, but it does not shorten Bleeding and Poison. All three players we opened wear it. [[The Hammer of Faith]] is a stronger mace for later.",
     "Why Spirit Walker: the bear, the 60% weapon damage and cheaper pets with Idols all come from this ascendancy."
   ],
   "caveats": [
@@ -131,7 +132,9 @@
     "[[Idolatry]] takes 4% of all Elemental Resistances for every rune or other augment that is not an Idol. Use only Idols.",
     "Bleeding, Poison and Burning are not shared: only damage from hits goes to the pets.",
     "PoB2 shows a warning about 324 Strength. It does not read the line on [[Treefingers]] that removes this requirement.",
-    "Test first: that the helmet, the support and the passive add up to 30%. PoB2 adds up the same kind of bonuses, but we did not see a player with all three."
+    "Test first: that the helmet, the support and the passive add up to 30%. PoB2 adds up the same kind of bonuses, but we did not see a player with all three.",
+    "Do not wear [[Alpha's Howl]]: it allows only packs, so you lose the bear, the wolf and both beasts.",
+    "Check prices before you buy: on 2026-12-29 the cheapest [[Sylvan's Effigy]] on Trade2 was about 68 ex, much more than in our price list."
   ],
   "profile": {
     "dmg": 3,

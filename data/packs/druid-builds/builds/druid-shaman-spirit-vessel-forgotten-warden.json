@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "druid-shaman-spirit-vessel-forgotten-warden",
+  "revision": 3,
   "legacyId": null,
   "kind": "build",
-  "title": "Three Free Companions and a Skeleton Army",
-  "short": "Your items summon three companions for free, so all your Spirit buys skeletons. They kill, you mark targets and speed them up.",
+  "title": "Two Free Companions and a Five-Type Skeleton Army",
+  "short": "Forgotten Warden and Sylvan's Effigy summon two free companions, leaving 503 Spirit for five types of skeletons that shred packs and bosses.",
   "classes": [
     "Druid"
   ],
@@ -12,14 +13,19 @@
     "Shaman"
   ],
   "category": "staff",
-  "secondaryCategories": [],
+  "secondaryCategories": [
+    "tech",
+    "elemental",
+    "chaos"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Rare on ladder: 4 of 4,982 Shamans use Spirit Vessel, none together with Sylvan's Effigy (poe.ninja, 2026-12-29). Nine characters were opened. The closest one is a level 95 Shaman with Spirit Vessel, Skeletal Storm Mages, Clerics and 603 Spirit. Not tested in game. Spirit was counted in PoB2, damage was not.",
+  "statusNote": "Rare on ladder: 4 of 4,982 Shamans use Spirit Vessel, none together with Sylvan's Effigy (poe.ninja, 2026-12-29). The closest live player we opened, CROWDALF (L95), plays Skeletal Warrior (not Sniper) with 26% Chaos Resistance, so our 12 Skeletal Sniper setup is our own version. We also dropped Alpha's Howl because its Packleader line turns off both Spirit Vessel and Azmerian Wolf. Not tested in game; starter gear totals roughly 1.5–3 div in uniques, and rare item prices were not checked.",
   "tags": [
     "Rare on ladder",
     "Player request",
+    "Full Guide",
     "Minions",
     "Companions",
     "Skeletons"
@@ -33,23 +39,33 @@
   "keyUniques": [
     "Forgotten Warden",
     "Sylvan's Effigy",
-    "Alpha's Howl"
+    "Prism Guardian",
+    "Bones of Ullr"
   ],
   "entities": [
     "Druid",
     "Shaman",
     "Forgotten Warden",
     "Sylvan's Effigy",
+    "Prism Guardian",
+    "Bones of Ullr",
     "Alpha's Howl",
     "Spirit Vessel",
     "Azmerian Wolf",
-    "Werewolf Pack",
     "Wolf Pack",
     "Skeletal Sniper",
     "Skeletal Storm Mage",
+    "Skeletal Frost Mage",
+    "Skeletal Arsonist",
     "Skeletal Cleric",
     "Pain Offering",
     "Freezing Mark",
+    "Convalescence",
+    "Discipline",
+    "Devour",
+    "Oil Barrage",
+    "Walking Calamity",
+    "Lunar Blessing",
     "Sacred Flow",
     "Wisdom of the Maji",
     "Reactive Growth",
@@ -65,60 +81,83 @@
     "Rapid Casting II",
     "Rage III",
     "Romira's Requital",
-    "Walking Calamity",
-    "Lunar Blessing",
+    "Danse Macabre",
+    "Prolonged Duration II",
+    "Eternal Mark",
+    "Cooldown Recovery II",
     "Idol of Maxarius",
     "Idol of the Sycophant",
+    "Idol of Ralakesh",
+    "Devoted Protector",
     "Comradery",
-    "Emboldening Lead",
     "Restless Dead",
     "Crystalline Flesh",
-    "Trusted Partner"
+    "Pure Energy",
+    "Dampening Shield",
+    "Rapid Recharge",
+    "Hallowed",
+    "Profane Commander",
+    "Illuminated Crown",
+    "Melding",
+    "Relentless Fallen",
+    "Insightfulness",
+    "Ancient Aegis",
+    "Fortified Aegis",
+    "Vile Mending",
+    "Trusted Partner",
+    "Enhanced Barrier",
+    "Silent Guardian",
+    "Bringer of Order",
+    "Lord of Horrors",
+    "Entropic Incarnation",
+    "Eldritch Battery",
+    "Chaos Inoculation"
   ],
   "flow": [
     [
-      "1. Put on three uniques",
-      "[[Forgotten Warden]], [[Sylvan's Effigy]] and [[Alpha's Howl]]. Each one summons a companion and none of them takes Spirit"
+      "1. Equip the core uniques (skip [[Alpha's Howl]])",
+      "[[Forgotten Warden]] summons [[Spirit Vessel]] and [[Sylvan's Effigy]] summons [[Azmerian Wolf]] + [[Discipline]] at 0 Spirit. [[Bones of Ullr]] and [[Prism Guardian]] stretch your Spirit past 500"
     ],
     [
-      "2. Leave all Charm slots empty",
-      "[[Sacred Flow]] gives 40 Spirit for each empty slot. With three slots you have 443 Spirit"
+      "2. Leave all 3 Charm slots empty",
+      "A 2-slot Belt plus [[Idol of Maxarius]] in [[Forgotten Warden]] give 3 empty slots, which turns into +120 flat Spirit from [[Sacred Flow]]"
     ],
     [
-      "3. Spend the Spirit on skeletons",
-      "6 [[Skeletal Sniper]], 3 [[Skeletal Storm Mage]], 2 [[Skeletal Cleric]] and one [[Wolf Pack]]: 395 Spirit"
+      "3. Summon 5 kinds of skeletons + wolves",
+      "12 [[Skeletal Sniper]], 3 [[Skeletal Storm Mage]], 1 [[Skeletal Frost Mage]], 1 [[Skeletal Arsonist]], 2 [[Skeletal Cleric]], plus [[Wolf Pack]] and [[Convalescence]] = 500 of 503 Spirit"
     ],
     [
-      "4. In a fight",
-      "Cast [[Pain Offering]]: minions deal 58% more and act 29% faster. Put [[Freezing Mark]] on the strongest enemy"
+      "4. Mark, Offer, and trigger [[Convalescence]]",
+      "Drop [[Freezing Mark]] on Rares and bosses (triggers [[Sylvan's Effigy]]'s +50-100% Companion damage), keep [[Pain Offering]] active, and tap [[Convalescence]] when ES drops"
     ],
     [
-      "5. Stay close",
-      "Bonuses work only near you. [[Alpha's Howl]] doubles that area"
+      "5. Stay inside Presence range",
+      "[[Idol of the Sycophant]] (+20% extra Chaos to allies) and [[Sylvan's Effigy]] Life regen only affect minions inside your Presence (~5.2m with [[Profane Commander]])"
     ]
   ],
   "mechanics": [
-    "Your damage: Snipers and Storm Mages shoot from behind, the wolves and the [[Spirit Vessel]] hold enemies in front. [[Sylvan's Effigy]] gives companions 50-100% increased damage against the target you marked.",
-    "Links: [[Skeletal Sniper]] + [[Muster]], [[Feeding Frenzy II]], [[Multishot II]], [[Rapid Attacks II]]. [[Skeletal Storm Mage]] + [[Muster]], [[Feeding Frenzy II]], [[Magnified Area II]], [[Shock]]. [[Skeletal Cleric]] + [[Meat Shield II]], [[Minion Mastery]], [[Rapid Casting II]]. [[Wolf Pack]] + [[Romira's Requital]], [[Feeding Frenzy II]], [[Rage III]], [[Rapid Attacks II]].",
-    "Put [[Walking Calamity]] and [[Lunar Blessing]] into [[Spirit Vessel]]: each different skill inside gives it 20% more damage. Two of the best companion players use this pair.",
-    "Why three kinds of skeletons: [[Muster]] grows with every different kind of undead you have.",
-    "Why Shaman: [[Sacred Flow]] gives up to 120 Spirit, and [[Wisdom of the Maji]] turns on the Bonded part of idols. [[Idol of the Sycophant]] in the sceptre then gives 20% extra Chaos damage to all your minions, not only to companions.",
-    "What to wear: [[Sylvan's Effigy]] and a shield, [[Idol of Maxarius]] in the body armour (it adds the third Charm slot) and a belt with two slots. On the other pieces look for Life, Energy Shield, resistances and minion levels.",
-    "With level 20 gems you need about 157 Intelligence, 86 Strength and 86 Dexterity."
+    "Why 5 skeleton types and two main multipliers: [[Muster]] grants 35% more damage (7% per distinct Reviving Undead type × 5) alongside [[Feeding Frenzy II]] (35% more damage on your main attackers), plus [[Pain Offering]] on top. Companions ([[Spirit Vessel]], [[Azmerian Wolf]], [[Wolf Pack]]) do not count toward [[Muster]].",
+    "Calculated L90 PoB2 army DPS (35198, sum of separate per-skill checks assuming all hit one target — without [[Freezing Mark]], [[Pain Offering]], extra wolves, or [[Spirit Vessel]]): ~69,331 total — [[Azmerian Wolf]] 30,404; [[Skeletal Sniper]] 2,212 × 12 (26,543); [[Skeletal Storm Mage]] 2,500 × 3 (7,500); [[Skeletal Frost Mage]] 2,147; [[Skeletal Arsonist]] 1,347; [[Wolf Pack]] 1,390 per wolf (counted as 1). [[Skeletal Frost Mage]] also Freezes targets to activate [[Freezing Mark]] (+30% extra Cold).",
+    "Exact Spirit math (500/503 reserved, 3 free): sources are 100 campaign + 120 [[Sacred Flow]] + 50 [[Prism Guardian]] + 49 Solar Amulet, scaled by 65% [[Sylvan's Effigy]] + 4% [[Profane Commander]]. Costs with [[Bones of Ullr]] (25%) + [[Lord of Horrors]] (12%) + [[Prism Guardian]] (~17% Buff Eff): 12 [[Skeletal Sniper]] 252 (21 ea), 3 [[Skeletal Storm Mage]] 84 (28 ea), 1 [[Skeletal Frost Mage]] 28, 1 [[Skeletal Arsonist]] 28, 2 [[Skeletal Cleric]] 28 (14 ea), [[Wolf Pack]] 54, [[Convalescence]] 26.",
+    "With vs without [[Idol of the Sycophant]] in [[Sylvan's Effigy]] ([[Wisdom of the Maji]] active): +19.2% [[Azmerian Wolf]], +24.1% [[Skeletal Sniper]], +34.0% [[Wolf Pack]], +40.0% [[Skeletal Storm Mage]], and +40.7% [[Skeletal Arsonist]] DPS — at the cost of -20% Ele/Chaos Res to Companions.",
+    "Defense & zero-Charm solution (PoB2, Pinnacle baseline): 29,993 EHP (1,781 Life / 5,090 ES), 75/75/75/75% res (+12/+24/+20/+5% overcap), 9,175 Phys / 32,085 Ele / 20,358 Chaos max hits, 25% Block, 713 ES recharge/s + [[Convalescence]], [[Dampening Shield]] + [[Hallowed]] (+32% ES to Stun/Ailment threshold), and a Staunch Life Flask for Bleed/Corrupted Blood.",
+    "[[Spirit Vessel]] links: [[Devour]] + [[Oil Barrage]] (used by CROWDALF and Femboimonke — reliable with no Glory gate). [[Walking Calamity]] + [[Lunar Blessing]] is an alternative used by pure Companion builds.",
+    "Requirements met in PoB2: 102 STR / 88 DEX / 161 INT vs 86 / 86 / 157 required. Damage redirection: 10% [[Romira's Requital]] (200% Recoup = 20% of Hit over 8s) + 5% [[Trusted Partner]] from Hits + 13% of Deflected Hits via [[Forgotten Warden]]."
   ],
   "caveats": [
-    "Do not fill this build with tamed beasts. One beast takes 42-56% of your whole Spirit, so extra Spirit does not help.",
-    "If you want only companions and no skeletons, play Spirit Walker: 1,982 of the 2,117 characters with [[Spirit Vessel]] are Spirit Walkers.",
-    "You have no Charms, so nothing protects you from Freeze or Stun automatically. Cover that with gear.",
-    "[[Idol of the Sycophant]] also takes 20% Elemental and Chaos Resistance from your companions, and they take a part of your damage. If they die too often, leave it out.",
-    "Test first: that [[Alpha's Howl]] wolves take no Spirit in game (PoB2 shows zero), and that [[Spirit Vessel]] really uses [[Walking Calamity]], because that skill must be charged first."
+    "NEVER equip [[Alpha's Howl]]: its 1.0.0 modifier Packleader ('You cannot have Non-Pack Companions') disables both [[Spirit Vessel]] and [[Azmerian Wolf]], and stops Companions attacking without a Command or recent Melee Attack.",
+    "Do not fill the build with Tamed Beasts — each reserves 42-56% of your total Spirit; use Spirit Walker if you want pure beasts.",
+    "Zero Charms means no automatic Freeze/Stun charm saves: rely on [[Dampening Shield]] + [[Hallowed]] ES thresholds, [[Convalescence]], and a Bleed/Corrupted Blood Life Flask.",
+    "[[Idol of the Sycophant]] lowers Companion Elemental and Chaos resistances by 20% while Companions absorb part of your incoming Hits; pull it out if wolves start dying.",
+    "PoB2 does not model [[Spirit Vessel]] DPS, [[Pain Offering]] aura math, extra [[Wolf Pack]] wolves, or [[Romira's Requital]] Recoup — expect real combat DPS and recovery to differ from the 69.3k baseline.",
+    "Verify in game: whether [[Sylvan's Effigy]]'s Discipline grants 0 Spirit cost in maps (PoB2 shows 0) and whether [[Devour]] + [[Oil Barrage]] beats [[Walking Calamity]] + [[Lunar Blessing]] on your [[Spirit Vessel]]."
   ],
   "profile": {
-    "dmg": 3,
-    "surv": 3,
-    "clear": 3,
-    "boss": 3,
-    "budget": 4,
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 3,
     "novelty": 4
   },
   "provenance": {
@@ -126,15 +165,32 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "zira",
+    "updatedBy": "atlas-magi",
     "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-spirit-vessel-forgotten-warden.txt"
   },
+  "referenceLinks": [
+    {
+      "label": "Starter L90 PoB2 (35198): legal starter gear, 118 nodes, 500/503 Spirit, 30k EHP",
+      "url": "https://poe.ninja/poe2/pob/35198",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: CROWDALF (Shaman L95, 27.2k EHP, Spirit Vessel + skeletons)",
+      "url": "https://poe.ninja/poe2/profile/viosensei-3193/conquerorsofwraeclast/character/CROWDALF",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: LordofTenThousandBones (Shaman L95, Spirit Vessel + 5 skeleton types)",
+      "url": "https://poe.ninja/poe2/profile/jimmytsoi123-0054/conquerorsofwraeclast/character/LordofTenThousandBones",
+      "kind": "ninja"
+    }
+  ],
   "deepGuide": {
     "skills": [
       {
         "name": "Skeletal Sniper",
-        "role": "Main damage from range",
-        "meta": "Gem level 20",
+        "role": "Primary ranged DPS (12×)",
+        "meta": "252 Spirit (21 each) · 2,212 DPS/unit",
         "coreGems": [
           "Muster",
           "Feeding Frenzy II",
@@ -142,12 +198,12 @@
           "Rapid Attacks II"
         ],
         "altGems": [],
-        "notes": "6 of them, 30 Spirit each."
+        "notes": "12 Snipers = 26,543 PoB2 DPS before Pain Offering. Muster gives 35% more damage with 5 distinct Reviving Undead types."
       },
       {
         "name": "Skeletal Storm Mage",
-        "role": "Area damage and Shock",
-        "meta": "Gem level 20",
+        "role": "AoE lightning & Shock (3×)",
+        "meta": "84 Spirit (28 each) · 2,500 DPS/unit",
         "coreGems": [
           "Muster",
           "Feeding Frenzy II",
@@ -155,112 +211,219 @@
           "Shock"
         ],
         "altGems": [],
-        "notes": "3 of them, 39 Spirit each."
+        "notes": "Applies Shock to boost the whole army and commands lightning strikes onto dead skeletons."
+      },
+      {
+        "name": "Skeletal Frost Mage",
+        "role": "Freeze enabler & 5th Muster type (1×)",
+        "meta": "28 Spirit · 2,147 DPS",
+        "coreGems": [
+          "Muster",
+          "Feeding Frenzy II",
+          "Magnified Area II",
+          "Rapid Casting II"
+        ],
+        "altGems": [],
+        "notes": "Helps Freeze Rares/bosses to activate Freezing Mark (+30% extra Cold) while pushing Muster from 28% to 35% more."
+      },
+      {
+        "name": "Skeletal Arsonist",
+        "role": "Fire AoE & 4th Muster type (1×)",
+        "meta": "28 Spirit · 1,347 DPS",
+        "coreGems": [
+          "Muster",
+          "Feeding Frenzy II",
+          "Multishot II",
+          "Rapid Attacks II"
+        ],
+        "altGems": [],
+        "notes": "Cheap single slot for +7% more Muster scaling across all skeletons."
       },
       {
         "name": "Skeletal Cleric",
-        "role": "Heals and revives skeletons",
-        "meta": "Gem level 20",
+        "role": "Healer & reviver (2×)",
+        "meta": "28 Spirit (14 each)",
         "coreGems": [
           "Meat Shield II",
           "Minion Mastery",
           "Rapid Casting II"
         ],
         "altGems": [],
-        "notes": "2 of them, 38 Spirit in total."
-      },
-      {
-        "name": "Wolf Pack",
-        "role": "Front line, takes a part of your damage",
-        "meta": "Gem level 20",
-        "coreGems": [
-          "Romira's Requital",
-          "Feeding Frenzy II",
-          "Rage III",
-          "Rapid Attacks II"
-        ],
-        "altGems": [],
-        "notes": "60 Spirit."
+        "notes": "Keeps skeletons standing and revives fallen targets after Pain Offering."
       },
       {
         "name": "Spirit Vessel",
-        "role": "Free companion from Forgotten Warden",
-        "meta": "Gem level 20",
+        "role": "Free shapeshifting Companion (Forgotten Warden)",
+        "meta": "0 Spirit · Not calculated in PoB2",
         "coreGems": [
+          "Devour",
+          "Oil Barrage",
+          "Rage III",
+          "Rapid Attacks II",
+          "Minion Mastery"
+        ],
+        "altGems": [
           "Walking Calamity",
-          "Lunar Blessing",
+          "Lunar Blessing"
+        ],
+        "notes": "20% more damage per different socketed skill. Devour + Oil Barrage avoids Walking Calamity's Glory condition (matches CROWDALF)."
+      },
+      {
+        "name": "Azmerian Wolf",
+        "role": "Free single-target Companion (Sylvan's Effigy)",
+        "meta": "0 Spirit · 30,404 DPS",
+        "coreGems": [
+          "Feeding Frenzy II",
           "Rage III",
           "Rapid Attacks II",
           "Minion Mastery"
         ],
         "altGems": [],
-        "notes": "No Spirit."
+        "notes": "Highest single PoB2 unit DPS; Maims, Bleeds, and scales strongly with Freezing Mark + Sylvan's Effigy."
+      },
+      {
+        "name": "Wolf Pack",
+        "role": "Front-line damage sponges (Romira's carrier)",
+        "meta": "54 Spirit · 1,390 DPS/wolf",
+        "coreGems": [
+          "Romira's Requital",
+          "Meat Shield II",
+          "Rage III",
+          "Rapid Attacks II"
+        ],
+        "altGems": [
+          "Feeding Frenzy II"
+        ],
+        "notes": "Redirects 10% of Hit damage (200% Recoup = 20% of Hit over 8s). Use Meat Shield II instead of Feeding Frenzy II so they do not melt."
       },
       {
         "name": "Pain Offering",
-        "role": "Speeds up all minions",
-        "meta": "Gem level 20",
+        "role": "Main minion DPS buff button",
+        "meta": "Cooldown skill",
         "coreGems": [
           "Danse Macabre",
           "Prolonged Duration II",
           "Magnified Area II"
         ],
         "altGems": [],
-        "notes": "Needs two skeletons nearby because of Danse Macabre."
-      },
-      {
-        "name": "Azmerian Wolf",
-        "role": "Free companion from Sylvan's Effigy",
-        "meta": "Gem level 20",
-        "coreGems": [
-          "Feeding Frenzy II",
-          "Rage III",
-          "Rapid Attacks II",
-          "Minion Mastery"
-        ],
-        "altGems": [],
-        "notes": "No Spirit."
-      },
-      {
-        "name": "Werewolf Pack",
-        "role": "Free companion from Alpha's Howl",
-        "meta": "Gem level 20",
-        "coreGems": [
-          "Feeding Frenzy II",
-          "Rage III",
-          "Rapid Attacks II",
-          "Minion Mastery"
-        ],
-        "altGems": [],
-        "notes": "No Spirit in PoB2."
+        "notes": "Danse Macabre requires 2 skeletons nearby to grant its buff bonus — keep it near Snipers/Clerics."
       },
       {
         "name": "Freezing Mark",
-        "role": "Your button: companions hit the marked enemy harder",
-        "meta": "Gem level 20",
+        "role": "Boss Mark (triggers Sylvan's Effigy)",
+        "meta": "Cooldown skill",
         "coreGems": [
           "Eternal Mark",
           "Cooldown Recovery II"
         ],
         "altGems": [],
-        "notes": "Put it on Rares and bosses."
+        "notes": "Gives Companions +50-100% increased damage vs Marked targets; Eternal Mark prevents instant consumption on Freeze."
+      },
+      {
+        "name": "Convalescence",
+        "role": "Emergency ES recharge",
+        "meta": "26 Spirit",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Starts uninterruptible ES recharge (713 ES/s) on demand. Matches CROWDALF's defensive setup."
       }
     ],
-    "gear": [],
+    "gear": [
+      {
+        "slot": "Body Armour",
+        "tier": "Core Unique",
+        "choice": "[[Forgotten Warden]] (Primal Markings, 2 sockets: [[Idol of Maxarius]] + Greater Desert Rune)",
+        "alt": "1-socket corrupted copy temporarily while farming [[Idol of Maxarius]]",
+        "notes": "Live Trade2 floor ~23 ex (1 chaos, 2-socket corrupted) on 2026-12-29; ~68 ex (3 chaos) with [[Idol of Maxarius]] already socketed. Grants L19 [[Spirit Vessel]], +30-50% Companion Life, and 3rd empty Charm slot via [[Idol of Maxarius]] (+40 Spirit)."
+      },
+      {
+        "slot": "Weapon 1 (Sceptre)",
+        "tier": "Core Unique",
+        "choice": "[[Sylvan's Effigy]] (Stoic Sceptre, 65%+ inc Spirit, +10-12 All Attrs, 1 socket: [[Idol of the Sycophant]])",
+        "alt": "Empty socket if Companions die; rare +3-4 Minion Rattling Sceptre (like CROWDALF) only if dropping Companion synergies",
+        "notes": "Live Trade2 floor ~68 ex (3 chaos), median ~114 ex (5 chaos) on 2026-12-29. Grants [[Discipline]], [[Azmerian Wolf]], and unlimited distinct Companions. [[Idol of the Sycophant]] adds +19-41% PoB2 DPS but -20% Companion Ele/Chaos Res."
+      },
+      {
+        "slot": "Weapon 2 (Shield)",
+        "tier": "Core Unique",
+        "choice": "[[Prism Guardian]] (Sectarian Crest Shield, +50 Spirit, +15%+ All Ele Res, Greater Storm Rune)",
+        "alt": "Rare Intricate Crest Shield (at L90: -52 Spirit, drop 2 Snipers or Frost Mage, +2,602 EHP to 32,595 total; saves ~70-220 ex vs unique)",
+        "notes": "Live Trade2 floor ~91 ex, median ~244 ex (0.65 div) on 2026-12-29. Gives +50 flat Spirit + ~17% Buff Reservation Efficiency from 1,781 Life."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter Rare",
+        "choice": "Rare Twilight Tiara (+2 to Level of all Minion Skills, 100%+ ES, +55 ES, +34 INT, +30% Cold Res, Greater Glacial Rune)",
+        "alt": "Late upgrade: +3 Minion Skills high-ES Twilight Tiara. Do NOT use [[Alpha's Howl]]!",
+        "notes": "Replaces bricked [[Alpha's Howl]] (Packleader disables [[Spirit Vessel]] & [[Azmerian Wolf]]). Adds huge ES via [[Illuminated Crown]] (+70% Helmet ES) and closes the 157 INT requirement (3 prefixes / 2 suffixes — legal rare)."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core Unique",
+        "choice": "[[Bones of Ullr]] (Lattice Sandals, 12-15% MS, 21-30% Undead Reservation Efficiency, Greater Desert Rune)",
+        "alt": "High-MS rare ES boots only at low Spirit before you can field 12+ skeletons",
+        "notes": "Live Trade2 floor ~23 ex (1 chaos, 15% MS / 21% Eff) on 2026-12-29. Core Spirit saver — drops [[Skeletal Sniper]] from 30 to 21 Spirit each."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Starter Rare",
+        "choice": "Rare Solar Amulet (+14-15 Spirit implicit, +2 Minion Skills, +35 Spirit, +65 Life, +18 All Attrs, +18% All Ele Res) — Anoint [[Entropic Incarnation]]",
+        "alt": "Budget entry: +1 Minion Skills or +Spirit only Solar Amulet; Anoint: Suffering -> Suffering -> Envy (+10% Phys as Chaos, +13% Chaos Res for minions)",
+        "notes": "Adds 49 flat Spirit before [[Sylvan's Effigy]] scaling (~81 effective Spirit!). Check [[Lord of Horrors]] anoint only while leveling before pathing to it."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter Rare",
+        "choice": "Rare Sirenscale Gloves (Lv 80 base: +65 Life, +45 ES, +32 INT, Cold/Lightning Res)",
+        "alt": "Lower-level ES/Evasion gloves while leveling from Lv 68 to 80",
+        "notes": "2 prefixes / 3 suffixes (legal rare). Closes the 157 INT requirement; DEX (88/86) comes from [[Forgotten Warden]] + [[Prism Guardian]] + [[Sylvan's Effigy]] + Amulet."
+      },
+      {
+        "slot": "Ring 1 & Ring 2",
+        "tier": "Starter Rare",
+        "choice": "2× Amethyst Ring (+20% Chaos Res implicit, +70 Life; Ring 1: +ES, +STR, Fire/Chaos Res; Ring 2: +32 INT, Cold/Lightning Res)",
+        "alt": "Prismatic Ring if short on Elemental overcap",
+        "notes": "Both strictly <=3 suffixes. Caps Chaos Resistance (75%, +5% overcap) because Chaos deals 2× damage to your 5,090 ES pool in PoE2."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Starter Rare",
+        "choice": "Rare Ornate Belt with 2 Charm Slots (+85 Life, +30 STR, Fire/Lightning Res) — LEAVE BOTH SLOTS EMPTY",
+        "alt": "Long Belt or Double Belt with 2 Charm Slots",
+        "notes": "Critical constraint: 2 empty belt slots + 1 empty slot from [[Idol of Maxarius]] = +120 flat Spirit from [[Sacred Flow]]."
+      },
+      {
+        "slot": "Flasks",
+        "tier": "Starter Magic",
+        "choice": "Bubbling Ultimate Life Flask of the Staunch (Bleed + Corrupted Blood removal) + Ultimate Mana Flask",
+        "alt": "Instant/hybrid Life Flask for mapping emergencies",
+        "notes": "Since you wear zero Charms, your Life Flask is your primary Bleed and Corrupted Blood answer."
+      },
+      {
+        "slot": "Jewels (3×)",
+        "tier": "Starter Rare",
+        "choice": "3× Sapphire (Minions deal 12% inc Damage, 9% inc max ES, +10% Minion Ele Res / 6% Minion IAS / +12% Chaos Res)",
+        "alt": "Socket [[Idol of Ralakesh]] only if testing Companion Life vs Spirit (keep [[Idol of Maxarius]] in Body Armour)",
+        "notes": "Socketed in nodes 7960, 29123, and 28544. Huge EHP + minion scaling for minimal cost."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "Shortest path from the Druid start",
-        "goal": "38 points, not a finished level 90 tree.",
+        "stage": "Stage 1: Core minion & ES start (Lv 1-55)",
+        "goal": "Grab early ES recharge and the closest Minion damage/resistance cluster above Druid start (61525).",
         "nodes": [
+          {
+            "name": "Devoted Protector",
+            "distance": "d=5",
+            "note": "10% faster ES recharge start, +15% Armour as Ele, +5 STR/INT"
+          },
           {
             "name": "Comradery",
             "distance": "d=13",
             "note": "Minions deal 30% increased Damage"
-          },
-          {
-            "name": "Emboldening Lead",
-            "distance": "d=13",
-            "note": "Minions deal 30% increased Damage if you've Hit Recently"
           },
           {
             "name": "Restless Dead",
@@ -270,61 +433,168 @@
           {
             "name": "Crystalline Flesh",
             "distance": "d=13",
-            "note": "Minions have +20% to all Elemental Resistances"
+            "note": "Minions +20% Ele Res and +5% Max Ele Res"
           },
           {
-            "name": "Trusted Partner",
-            "distance": "d=18",
-            "note": "5% of Damage from Hits is taken from your Damageable Companion's Life before you"
+            "name": "Pure Energy",
+            "distance": "d=13",
+            "note": "30% inc max ES, +10 INT"
           }
         ]
       },
       {
-        "stage": "Ascendancy nodes (Shaman)",
-        "goal": "Take the first two first.",
+        "stage": "Stage 2: Spirit, Presence & thresholds (Lv 56-75)",
+        "goal": "Add Spirit scaling, Helmet ES scaling, and Stun/Ailment threshold (covers 0 Charms).",
+        "nodes": [
+          {
+            "name": "Dampening Shield",
+            "distance": "d=14",
+            "note": "28% inc ES; +12% max ES to Stun and Ailment Threshold"
+          },
+          {
+            "name": "Rapid Recharge",
+            "distance": "d=14",
+            "note": "12% inc ES Recharge Rate & 12% faster start"
+          },
+          {
+            "name": "Hallowed",
+            "distance": "d=14",
+            "note": "+20% max ES to Stun and Ailment Threshold (+32% total w/ Dampening Shield)"
+          },
+          {
+            "name": "Profane Commander",
+            "distance": "d=15",
+            "note": "4% increased Spirit, 30% increased Presence AoE"
+          },
+          {
+            "name": "Illuminated Crown",
+            "distance": "d=15",
+            "note": "70% inc ES from Equipped Helmet (boosts Twilight Tiara)"
+          },
+          {
+            "name": "Melding",
+            "distance": "d=16",
+            "note": "40% inc max ES (-10% max Mana)"
+          },
+          {
+            "name": "Relentless Fallen",
+            "distance": "d=17",
+            "note": "Minions 8% inc Attack/Cast Speed, 20% MS"
+          },
+          {
+            "name": "Insightfulness",
+            "distance": "d=17",
+            "note": "6% inc INT, 12% Mana Regen, 18% inc max ES"
+          }
+        ]
+      },
+      {
+        "stage": "Stage 3: Finished Lv 90 starter tree (110 main + 8 asc)",
+        "goal": "Complete Body/Shield ES, Reservation Efficiency, Companion hit redirect, and 3 Jewel Sockets (7960, 29123, 28544). Anoint [[Entropic Incarnation]].",
+        "nodes": [
+          {
+            "name": "Ancient Aegis",
+            "distance": "d=18",
+            "note": "60% inc Armour/ES from Body Armour"
+          },
+          {
+            "name": "Fortified Aegis",
+            "distance": "d=18",
+            "note": "100% inc Armour/Evasion/ES from Shield"
+          },
+          {
+            "name": "Vile Mending",
+            "distance": "d=18",
+            "note": "Minions +20% Life, 3% Life regen, +13% Chaos Res"
+          },
+          {
+            "name": "Trusted Partner",
+            "distance": "d=18",
+            "note": "5% Hit damage redirected to Companions; Companions +20% Life"
+          },
+          {
+            "name": "Enhanced Barrier",
+            "distance": "d=19",
+            "note": "5% max Life converted to ES, 25% inc max ES"
+          },
+          {
+            "name": "Silent Guardian",
+            "distance": "d=19",
+            "note": "Minions +20% Ele Res, +20% Ailment Threshold"
+          },
+          {
+            "name": "Bringer of Order",
+            "distance": "d=20",
+            "note": "Minions deal 20% inc Damage"
+          },
+          {
+            "name": "Lord of Horrors",
+            "distance": "d=21",
+            "note": "12% inc Reservation Efficiency of Minion Skills"
+          },
+          {
+            "name": "Entropic Incarnation",
+            "distance": "Anoint (d=19)",
+            "note": "Suffering -> Suffering -> Envy: Minions +10% Phys as Chaos, +13% Chaos Res"
+          }
+        ]
+      },
+      {
+        "stage": "Stage 4: Shaman ascendancy order (8 pts)",
+        "goal": "Unlock Spirit first, then Bonded Idols, then Elemental mitigation.",
         "nodes": [
           {
             "name": "Sacred Flow",
-            "distance": "Ascendancy",
-            "note": "+40 to Spirit for each of your empty Charm slots"
+            "distance": "Asc 1",
+            "note": "+40 Spirit per empty Charm slot (+120 total with 3 empty slots)"
           },
           {
             "name": "Wisdom of the Maji",
-            "distance": "Ascendancy",
-            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+            "distance": "Asc 2",
+            "note": "Unlocks Bonded modifiers on [[Idol of Maxarius]] and [[Idol of the Sycophant]]"
           },
           {
             "name": "Reactive Growth",
-            "distance": "Ascendancy",
-            "note": "10% less Elemental Damage taken"
+            "distance": "Asc 3",
+            "note": "10% less Elemental Damage taken + hit Adaptations"
           },
           {
             "name": "Avatar of Evolution",
-            "distance": "Ascendancy",
-            "note": "Double Adaptation Effect"
+            "distance": "Asc 4",
+            "note": "15% Phys taken as Ele + doubled 5s Adaptations"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
-  },
-  "referenceLinks": [
-    {
-      "label": "Proximate PoB2: Druid / Shaman (tree, gems and three uniques)",
-      "url": "https://poe.ninja/poe2/pob/3513f",
-      "kind": "pob"
-    },
-    {
-      "label": "Live: CROWDALF (Shaman L95, Spirit Vessel and skeletons)",
-      "url": "https://poe.ninja/poe2/profile/viosensei-3193/conquerorsofwraeclast/character/CROWDALF",
-      "kind": "ninja"
-    },
-    {
-      "label": "Live: LordofTenThousandBones (Shaman L95)",
-      "url": "https://poe.ninja/poe2/profile/jimmytsoi123-0054/conquerorsofwraeclast/character/LordofTenThousandBones",
-      "kind": "ninja"
-    }
-  ],
-  "revision": 2
+    "progression": [
+      {
+        "tier": "Campaign (Lv 1-67)",
+        "items": "Level with [[Skeletal Sniper]] + [[Skeletal Storm Mage]] + [[Skeletal Cleric]], any Spirit sceptre, [[Bones of Ullr]] (Lv 16+), and a 2-Charm-Slot belt kept empty after Normal Lab ([[Sacred Flow]]).",
+        "result": "Early multi-skeleton clear with ~180-240 Spirit and zero unique dependency."
+      },
+      {
+        "tier": "Map Entry (Lv 68-75)",
+        "items": "Equip [[Forgotten Warden]] (~23 ex, 2 sockets), [[Sylvan's Effigy]] (~68-114 ex), [[Bones of Ullr]] (~23 ex), rare ES Shield, +2 Minion Twilight Tiara, 2× Amethyst Ring, lower-level ES gloves (Sirenscale requires Lv 80), and a Staunch Life Flask.",
+        "result": "Core companion + skeleton engine comes online while filling the ES tree toward L90. Numbers were not calculated separately for Lv 68-75."
+      },
+      {
+        "tier": "Core Lv 90 Starter (~1.5-3 div uniques; rare prices not checked)",
+        "items": "Add [[Prism Guardian]] (~91-244 ex), [[Idol of Maxarius]] in Body Armour, [[Idol of the Sycophant]] in [[Sylvan's Effigy]], [[Romira's Requital]] (~7.3 ex) on [[Wolf Pack]], Solar Amulet (+2 Minion, +Spirit, [[Entropic Incarnation]] anoint), Sirenscale Gloves (Lv 80), and 3× rare Sapphire jewels.",
+        "result": "PoB2 verified (35198): 500/503 Spirit, 102/88/161 attrs (met), 29,993 EHP (1,781 Life / 5,090 ES), 75/75/75/75% res, ~69,331 summed base army DPS (separate per-skill checks, without [[Pain Offering]], [[Freezing Mark]], extra wolves, or [[Spirit Vessel]])."
+      },
+      {
+        "tier": "Optional Late Upgrades",
+        "items": "+3 Minion Skills high-ES Twilight Tiara, higher-roll [[Sylvan's Effigy]] (70-75% inc Spirit, 95%+ Marked dmg), corrupted +Spirit [[Prism Guardian]], or testing [[Walking Calamity]] + [[Lunar Blessing]] inside [[Spirit Vessel]].",
+        "result": "Pushes Spirit toward 540-600+ (like CROWDALF) for 2-3 more Snipers/Storm Mages and higher ES (6,000+)."
+      }
+    ],
+    "dontTake": [
+      "[[Alpha's Howl]] — its 1.0.0 modifier Packleader ('You cannot have Non-Pack Companions') disables both [[Spirit Vessel]] and [[Azmerian Wolf]], and blocks Companions from attacking without a Command or recent Melee Attack.",
+      "Equipping any Charm in your belt — [[Sacred Flow]] grants +40 Spirit per empty Charm slot (+120 total). Filling Charm slots collapses your skeleton count.",
+      "Tamed Beasts — each reserves 42-56% of your total Spirit, making Spirit scaling useless; play Spirit Walker instead if you want pure beasts.",
+      "[[Feeding Frenzy II]] on [[Wolf Pack]] with [[Romira's Requital]] — stacking 30% less Life with 30% more Damage taken kills the wolves redirecting your hits; use [[Meat Shield II]].",
+      "[[Eldritch Battery]] or [[Chaos Inoculation]] without regearing — EB deletes your 5,090 ES pool and doubles Mana costs; CI strips 1,781 Life without enough ES recovery.",
+      "[[Idol of the Sycophant]] if Companions keep dying — adds +19-41% PoB2 DPS, but subtracts 20% Elemental and 20% Chaos Resistance from Companions while they take redirected Hits."
+    ]
+  }
 }
