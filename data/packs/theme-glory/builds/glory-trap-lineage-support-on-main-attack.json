@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-trap-lineage-support-on-main-attack",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Glory Supports on Your Main Attack",
+  "short": "Zerphi's Infamy says 50% more damage. On a skill you spam, it mostly says: you cannot attack now.",
+  "classes": [
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Knight",
+    "Titan"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified by gem data; ladder counts from poe.ninja, 2026-12-29; 6 of 6 opened users have the support on Sandblast.",
+  "tags": [
+    "Trap",
+    "Glory",
+    "Lineage Support"
+  ],
+  "primaryIcons": [
+    "Zerphi's Infamy",
+    "Meginord's Pride",
+    "Sandblast",
+    "Cyclone"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Warrior",
+    "Master at Arms",
+    "Knight",
+    "Titan",
+    "Zerphi's Infamy",
+    "Meginord's Pride",
+    "Sandblast",
+    "Cyclone",
+    "Ancestral Cry"
+  ],
+  "flow": [
+    [
+      "[[Zerphi's Infamy]]",
+      "Adds a 50 Glory requirement"
+    ],
+    [
+      "It builds from Life spent on Skills",
+      "5% of it: 1,000 Life for one use"
+    ],
+    [
+      "[[Meginord's Pride]]",
+      "30 Glory for 20% more damage"
+    ],
+    [
+      "Result",
+      "Your spam attack becomes a cooldown"
+    ]
+  ],
+  "mechanics": [
+    "Glory from hits is limited to once every 0.5 seconds per monster and scales with monster Power, so against one boss a fast attack cannot pay for each swing.",
+    "Where these supports belong: skills you press rarely and that last. All six opened Masters at Arms and Pathfinders with [[Zerphi's Infamy]] keep it on [[Sandblast]], and a Titan keeps it on [[Ancestral Cry]].",
+    "Do not trust the ladder count alone: 1,206 Masters at Arms have [[Cyclone]] and [[Zerphi's Infamy]], but nobody we opened had them linked together."
+  ],
+  "caveats": [
+    "[[Zerphi's Infamy]] costs about 6.5 div in the cache, so test the idea on paper first.",
+    "Untested idea: a channelled skill might pay the Glory once and keep the bonus for the whole channel. We found no player doing it.",
+    "[[Meginord's Pride]] cannot support skills that already require Glory."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "SKEETERJEANs (Lv99 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TakeUrL-6531/SKEETERJEANs",
+      "kind": "ninja"
+    },
+    {
+      "label": "TexCyclone (Lv98 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Toxic_Tex-7886/TexCyclone",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

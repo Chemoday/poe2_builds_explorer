@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-titan-starborn-onslaught-comet",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Starborn Onslaught: Twenty Falling Stars",
+  "short": "Twisted Empyrean grants a leap that drops 20 stars at 319% each, and it asks for only 20 Glory.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 16 of 10,018 Titans use Starborn Onslaught, 1 of them with Meginord's Girdle (poe.ninja, 2026-12-29). 2 opened: main skills are Sunder and Hammer of the Gods, the storm is their second button. Cached price: Twisted Empyrean 2.9 div, belt 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Glory",
+    "Cold",
+    "Two-handed Mace"
+  ],
+  "primaryIcons": [
+    "Twisted Empyrean",
+    "Starborn Onslaught",
+    "Meginord's Girdle",
+    "Hammer of the Gods"
+  ],
+  "keyUniques": [
+    "Twisted Empyrean",
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Twisted Empyrean",
+    "Starborn Onslaught",
+    "Meginord's Girdle",
+    "Hammer of the Gods",
+    "Sunder",
+    "Rageforged II",
+    "Elemental Armament II",
+    "Magnified Area II",
+    "Hourglass",
+    "Earthbreaker",
+    "Hulking Form"
+  ],
+  "flow": [
+    [
+      "[[Meginord's Girdle]] + Life Flask",
+      "10 Glory per second"
+    ],
+    [
+      "[[Starborn Onslaught]] (20 Glory)",
+      "Leap back, throw the mace as a comet"
+    ],
+    [
+      "20 star falls over 6 s",
+      "<b>319%</b> each, all Cold"
+    ],
+    [
+      "[[Sunder]] / [[Hammer of the Gods]]",
+      "Fill the gap between storms"
+    ]
+  ],
+  "mechanics": [
+    "[[Twisted Empyrean]] is a two-handed mace that also adds Cold damage equal to 6-12% of maximum Mana and gives 300-400 Mana. Fire from mace skills becomes Cold.",
+    "Normally you build Glory by Freezing. The belt removes that step: about 2 seconds of flask for each cast after the previous storm has ended.",
+    "Links seen: [[Rageforged II]], [[Elemental Armament II]], [[Magnified Area II]], and [[Hourglass]] on RealSoreThumbs, the only character with both the mace and the belt. [[Hammer of the Gods]] also costs 20 Glory and uses the same belt."
+  ],
+  "caveats": [
+    "The stars land at random in a 2-6 m ring. A small boss will not take all 20.",
+    "You cannot gain Glory for the skill while the storm is active, so one storm at a time.",
+    "Aftershocks of this skill deal 70% less damage, so [[Earthbreaker]] helps your other slams more."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "RealSoreThumbs (Lv91 Titan)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dycrete-3375/RealSoreThumbs",
+      "kind": "ninja"
+    },
+    {
+      "label": "BoogieSlam (Lv97 Titan)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/abergil-6868/BoogieSlam",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

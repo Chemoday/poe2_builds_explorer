@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-master-sandblast-sand-disk-meta",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sandblast: The Sand Disk Everyone Wears",
+  "short": "A sword skill that wraps a Sand Disk around you for 10 seconds and keeps hitting while you do something else.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "League Meta: 44,340 of 56,566 Masters at Arms have Sandblast linked (poe.ninja, 2026-12-29). The count shows who uses the skill, not who calls it the main skill. Cached price: Greentusk 5 ex (poe2scout, 2026-12-29).",
+  "tags": [
+    "League Meta",
+    "Glory",
+    "Sword",
+    "Sand Disk"
+  ],
+  "primaryIcons": [
+    "Sandblast",
+    "Eroding Sands",
+    "Zerphi's Infamy",
+    "Greentusk"
+  ],
+  "keyUniques": [
+    "Greentusk"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Sandblast",
+    "Eroding Sands",
+    "Zerphi's Infamy",
+    "Greentusk",
+    "Prolonged Duration II",
+    "Eviscerate",
+    "Cyclone",
+    "Infernal Step",
+    "Mageblood",
+    "Headhunter"
+  ],
+  "flow": [
+    [
+      "Any attack that hits",
+      "Fills 100 Glory"
+    ],
+    [
+      "[[Sandblast]]",
+      "Sand Disk sticks to you for 10 s"
+    ],
+    [
+      "Disk hits every 0.15 s",
+      "Breaks Armour with [[Eroding Sands]]"
+    ],
+    [
+      "Main skill",
+      "You keep attacking inside your own storm"
+    ]
+  ],
+  "mechanics": [
+    "The disk hits about 6.7 times per second for 36% attack damage at gem level 20, so roughly <b>240% per second</b> on top of your main skill. New Sand Disks made while it is attached extend it, up to double duration.",
+    "Common links on opened characters: [[Prolonged Duration II]], [[Eroding Sands]] and the Lineage support [[Zerphi's Infamy]] (50% more damage, 50% increased area), each on 5 of 6 Masters at Arms.",
+    "Main skills around it differ: [[Eviscerate]], [[Cyclone]], [[Infernal Step]]. Think of [[Sandblast]] as a layer, not as the whole build."
+  ],
+  "caveats": [
+    "You need a sword for the cast, and the Glory requirement is 100, not 20. Uniques give only half the Glory per hit.",
+    "The opened characters wear chase gear such as [[Mageblood]] and [[Headhunter]]; their EHP does not describe a starter."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "SKEETERJEANs (Lv99 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TakeUrL-6531/SKEETERJEANs",
+      "kind": "ninja"
+    },
+    {
+      "label": "____Ryosuke____ (Lv98 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/p_Ryo_suke_q-0116/____Ryosuke____",
+      "kind": "ninja"
+    },
+    {
+      "label": "TexCyclone (Lv98 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Toxic_Tex-7886/TexCyclone",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

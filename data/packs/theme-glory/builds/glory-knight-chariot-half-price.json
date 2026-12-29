@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-knight-chariot-half-price",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Liberator's Chariot at Half Price",
+  "short": "The Chariot counts as a Banner skill, so a banner support cuts its cost from 100 Glory to 50.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Liberator's Chariot is common (2,730 of 20,294 Knights), with Meginord's Girdle it is rare: 79 (poe.ninja, 2026-12-29). The Daresso's Passion link was not counted, the site cannot filter it. Cached price: Daresso's Passion 12 ex, belt 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Glory",
+    "Banner",
+    "Stun"
+  ],
+  "primaryIcons": [
+    "Liberator's Chariot",
+    "Daresso's Passion",
+    "Meginord's Girdle",
+    "Lead the Crusade"
+  ],
+  "keyUniques": [
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Liberator's Chariot",
+    "Daresso's Passion",
+    "Meginord's Girdle",
+    "Lead the Crusade",
+    "Rain of Steel",
+    "Hammer of the Gods",
+    "Shield Wall",
+    "Brutality II",
+    "Heavy Swing",
+    "Momentum",
+    "Overpowering Fury",
+    "War Banner"
+  ],
+  "flow": [
+    [
+      "[[Liberator's Chariot]] + [[Daresso's Passion]]",
+      "100 Glory becomes 50"
+    ],
+    [
+      "[[Lead the Crusade]] + [[Meginord's Girdle]]",
+      "11.5 Glory per second in a flask"
+    ],
+    [
+      "Ride: 876%, then crash: 1,168%",
+      "400% more Stun buildup"
+    ],
+    [
+      "Banner aura stays behind",
+      "Stun, speed and Stun Threshold"
+    ]
+  ],
+  "mechanics": [
+    "[[Daresso's Passion]] supports only skills with the Banner tag. The support list contains exactly four: three Banners and [[Liberator's Chariot]]. It halves the Glory requirement.",
+    "That turns one ride per 9 seconds of flask into one per 4-5. The crash alone deals <b>1,168% attack damage</b> at gem level 20.",
+    "Its 400% more Stun buildup also feeds [[Rain of Steel]] and [[Hammer of the Gods]], which build Glory from Heavy Stuns. Sir_Tomnus rides it next to [[Shield Wall]] with [[Brutality II]], [[Heavy Swing]], [[Momentum]] and [[Overpowering Fury]]."
+  ],
+  "caveats": [
+    "The explosion needs an obstacle or the end of the ride. In open arenas you control it less.",
+    "You cannot steer and attack at once, so this is an engage and stun tool with a big number, not a smooth main skill.",
+    "The opened Knight puts [[Daresso's Passion]] on [[War Banner]], not on the Chariot. The match comes from game data only."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Sir_Tomnus (Lv100 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tomnus-1549/Sir_Tomnus",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

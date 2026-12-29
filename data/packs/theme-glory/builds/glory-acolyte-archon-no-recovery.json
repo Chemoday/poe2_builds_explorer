@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-acolyte-archon-no-recovery",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Archon of Chayula Without the Cooldown",
+  "short": "One anoint removes the recovery period of Archon Buffs. The buff gets weaker, but its immunities do not.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 16 of 27,018 Acolytes combine Archon of Chayula with Meginord's Girdle, while 6,134 have the Archon (poe.ninja, 2026-12-29). 2 opened (29.6k and 34.1k EHP); both anoint Dominion.",
+  "tags": [
+    "Rare on ladder",
+    "Glory",
+    "Archon",
+    "Defence"
+  ],
+  "primaryIcons": [
+    "Archon of Chayula",
+    "Meginord's Girdle",
+    "Dominion",
+    "Embodiment of Frost"
+  ],
+  "keyUniques": [
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Archon of Chayula",
+    "Meginord's Girdle",
+    "Dominion",
+    "Embodiment of Frost",
+    "Embodiment of Lightning",
+    "Embodiment of Death",
+    "Energising Archon",
+    "Enduring Archon",
+    "Thunderstorm",
+    "Cast on Block",
+    "Spark",
+    "Invigorating Archon"
+  ],
+  "flow": [
+    [
+      "Chaos hits or [[Meginord's Girdle]]",
+      "Fill 100 Glory"
+    ],
+    [
+      "[[Archon of Chayula]]",
+      "More Chaos and Physical damage, a Chaos tornado every 3 s"
+    ],
+    [
+      "Anoint [[Dominion]]",
+      "No recovery period, 66% less effect"
+    ],
+    [
+      "Archon notables",
+      "Immunities while the buff lasts"
+    ]
+  ],
+  "mechanics": [
+    "Archon Buffs last 10 seconds and then lock you out for 20. [[Dominion]] (anoint: Contempt, Suffering, Isolation) removes the lockout. Both opened characters with the belt use it.",
+    "What survives the 66% penalty in principle are the on/off lines: [[Embodiment of Frost]] (immune to Freeze and Chill), [[Embodiment of Lightning]] (immune to Shock) and [[Embodiment of Death]] (immune to Bleeding), all about <code>d=25</code> from the Monk start.",
+    "[[Energising Archon]] and [[Enduring Archon]] add 30% duration each, so one buff lasts about 16 seconds. With the belt refilling 10 Glory per second during a flask, most of a fight is covered.",
+    "The damage half is free to choose: Manifester casts [[Thunderstorm]] through [[Cast on Block]], wnkjds plays [[Spark]]."
+  ],
+  "caveats": [
+    "While the buff is active the skill gains no Glory, so a gap of several seconds remains. Do not rely on the immunities as your only answer to Freeze.",
+    "With [[Dominion]] the 20% more damage shrinks to roughly 7%. Take this for defence and tornadoes, not for the multiplier.",
+    "Whether [[Invigorating Archon]]'s 20% Resistances are reduced by the 66% penalty is not tested."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Manifester (Lv96 Acolyte of Chayula)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/goldhuan-6701/Manifester",
+      "kind": "ninja"
+    },
+    {
+      "label": "wnkjds (Lv96 Acolyte of Chayula)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/miao123321-7039/wnkjds",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

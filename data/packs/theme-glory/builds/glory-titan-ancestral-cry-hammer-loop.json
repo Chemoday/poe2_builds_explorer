@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-titan-ancestral-cry-hammer-loop",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ancestral Cry Feeds the Hammer",
+  "short": "Become Kaom for 8 seconds: every melee swing is Boosted, and every Boosted skill pays Glory into the next hammer.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "192 of 10,018 Titans (1.9%) link both Ancestral Cry and Hammer of the Gods (poe.ninja, 2026-12-29). 1 opened (17.3k EHP, wears Mageblood). The For Honour part was not seen there.",
+  "tags": [
+    "Glory",
+    "Warcry",
+    "Slam",
+    "Endurance Charges"
+  ],
+  "primaryIcons": [
+    "Ancestral Cry",
+    "Hammer of the Gods",
+    "For Honour",
+    "Fist of War III"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Ancestral Cry",
+    "Hammer of the Gods",
+    "For Honour",
+    "Fist of War III",
+    "Ancestral Empowerment",
+    "Heavy Swing",
+    "Heft",
+    "Aftershock II",
+    "Stoicism II",
+    "Herald of Ash"
+  ],
+  "flow": [
+    [
+      "Ignite enemies",
+      "Glory for [[Ancestral Cry]]"
+    ],
+    [
+      "[[Ancestral Cry]]",
+      "Your Strikes and Slams are Ancestrally Boosted"
+    ],
+    [
+      "[[For Honour]]",
+      "1 Glory per Boosted skill used"
+    ],
+    [
+      "[[Hammer of the Gods]] (20 Glory)",
+      "A Slam, so it is Boosted too: 30% more damage"
+    ]
+  ],
+  "mechanics": [
+    "[[For Honour]] (<code>d=19</code> from the Warrior start) says: Skills gain 1 Glory when you use a Boosted Skill. During [[Ancestral Cry]] that is every melee attack. A Titan also gets it from [[Ancestral Empowerment]] on every second Slam.",
+    "Each removable Endurance Charge makes [[Ancestral Cry]] last 50% longer, so three charges mean about 20 seconds instead of 8.",
+    "OKOSWAR plays [[Hammer of the Gods]] as the main skill with [[Heavy Swing]], [[Fist of War III]], [[Heft]], [[Aftershock II]] and [[Stoicism II]], and adds an expensive Lineage support to [[Ancestral Cry]] that you can skip at first."
+  ],
+  "caveats": [
+    "[[Ancestral Cry]] itself needs 100 Glory from Ignites, so your weapon or a [[Herald of Ash]] has to Ignite reliably.",
+    "The hammer lands 2.5 seconds after the cast and nothing shortens that.",
+    "OKOSWAR does not take [[For Honour]]; the loop is assembled from game data and is not tested as a whole."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "OKOSWAR (Lv98 Titan)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/OKOOlsen-7032/OKOSWAR",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

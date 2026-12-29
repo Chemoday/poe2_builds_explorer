@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-master-cyclone-shock-and-awe",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cyclone Under Shock and Awe",
+  "short": "Spin fast, and every melee hit can throw Charged Bolts: many small hits are exactly what this buff wants.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 481 of 56,566 Masters at Arms link both Cyclone and Shock and Awe; Shock and Awe alone is common there (12,896) (poe.ninja, 2026-12-29). 3 opened, 1 of them has Cyclone as main skill.",
+  "tags": [
+    "Rare on ladder",
+    "Glory",
+    "Lightning",
+    "Cyclone"
+  ],
+  "primaryIcons": [
+    "Shock and Awe",
+    "Cyclone",
+    "Glorious Carnage",
+    "Greentusk"
+  ],
+  "keyUniques": [
+    "Greentusk"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Shock and Awe",
+    "Cyclone",
+    "Glorious Carnage",
+    "Greentusk",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Retreat III",
+    "Ricochet II",
+    "Mageblood"
+  ],
+  "flow": [
+    [
+      "Shock enemies",
+      "5 Glory per Shock, 50 needed"
+    ],
+    [
+      "[[Shock and Awe]]",
+      "10 s weapon buff"
+    ],
+    [
+      "[[Cyclone]]",
+      "Very fast melee hits"
+    ],
+    [
+      "Charged Bolts",
+      "Up to about 10 per second, chain 3 times"
+    ]
+  ],
+  "mechanics": [
+    "Charged Bolts deal <b>94% attack damage</b> at gem level 20, convert fully to Lightning, chain 3 times and have a 0.1 s cooldown with 3 stored uses. A slow slam wastes that cooldown; [[Cyclone]] does not.",
+    "Conquerors_Kongyue plays [[Cyclone]] as the main skill with [[Shock and Awe]] on [[Elemental Armament II]], [[Elemental Focus]], [[Retreat III]], [[Ricochet II]] and [[Glorious Carnage]].",
+    "[[Glorious Carnage]] adds 1 Glory per kill, which keeps the buff rolling in packs."
+  ],
+  "caveats": [
+    "Charged Bolts <b>never Shock</b>, so they cannot refill the skill. You need another source of Shock, for example Lightning damage on the weapon.",
+    "The skill cannot gain Glory while its buff is active, so there is a gap between buffs on a boss without adds.",
+    "The Kongyue character has [[Mageblood]]; its 57k EHP is not a starter figure."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Conquerors_Kongyue (Lv98 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hwesm30216-4119/Conquerors_Kongyue",
+      "kind": "ninja"
+    },
+    {
+      "label": "____Ryosuke____ (Lv98 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/p_Ryo_suke_q-0116/____Ryosuke____",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

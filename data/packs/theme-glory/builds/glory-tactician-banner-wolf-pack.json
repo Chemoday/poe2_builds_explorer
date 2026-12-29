@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "glory-tactician-banner-wolf-pack",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Three Banners for a Wolf Pack",
+  "short": "Alpha's Howl gives you a Werewolf Pack, and a Tactician plants banners that make the wolves hit harder.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Werewolf Pack is League Meta for Tactician (881 of 2,830). With Meginord's Girdle: 29, about 1% (poe.ninja, 2026-12-29). 1 opened (32.6k EHP, no Mageblood or Headhunter). Cached price: Alpha's Howl 45 ex, belt 1 ex.",
+  "tags": [
+    "Glory",
+    "Banner",
+    "Companion",
+    "Pro Proof"
+  ],
+  "primaryIcons": [
+    "Alpha's Howl",
+    "Werewolf Pack",
+    "Whoever Pays Best",
+    "Meginord's Girdle"
+  ],
+  "keyUniques": [
+    "Alpha's Howl",
+    "Meginord's Girdle"
+  ],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Alpha's Howl",
+    "Werewolf Pack",
+    "Whoever Pays Best",
+    "Meginord's Girdle",
+    "War Banner",
+    "Defiance Banner",
+    "Dread Banner",
+    "Watch How I Do It",
+    "Daresso's Passion",
+    "Romira's Requital",
+    "Meat Shield II",
+    "Elemental Army",
+    "Subjugation",
+    "Refraction II",
+    "A Solid Plan"
+  ],
+  "flow": [
+    [
+      "[[Alpha's Howl]]",
+      "Grants [[Werewolf Pack]], +60 Spirit, double Presence"
+    ],
+    [
+      "[[Whoever Pays Best]]",
+      "Banners gain 5 Glory per second"
+    ],
+    [
+      "[[Meginord's Girdle]]",
+      "+10 more during Life Flasks"
+    ],
+    [
+      "[[War Banner]], [[Defiance Banner]], [[Dread Banner]]",
+      "All three planted together"
+    ]
+  ],
+  "mechanics": [
+    "Banner Skills buff nearby Allies, and wolves are Allies. [[Watch How I Do It]] adds attack damage equal to 25% of your main hand weapon to Allies in your Presence, which the helmet doubles.",
+    "Banners need 100 Glory each. At 15 Glory per second in a flask, or with [[Daresso's Passion]] halving one of them, all three stay up through a map.",
+    "Pivozavr__ runs this with 281 Spirit: [[Romira's Requital]], [[Meat Shield II]] and [[Elemental Army]] on the pack, [[Subjugation]] on [[Defiance Banner]], [[Refraction II]] on [[War Banner]]."
+  ],
+  "caveats": [
+    "You carry several Spirit skills at once. Without [[A Solid Plan]] the reservations do not fit.",
+    "The wolves explode when they die, so high-damage bosses thin the pack.",
+    "The wolf part alone is popular on Tactician. What is new here is feeding the banners with a flask."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-glory-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Pivozavr__ (Lv99 Tactician)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dilice-1248/Pivozavr__",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}
