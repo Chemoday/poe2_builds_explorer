@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-vestige-of-darkness-phys-chill-freeze",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Vestige of Darkness: Phys Hits -> Chill/Freeze (KubXS L91 Ref)",
+  "short": "1-ex helm turns Physical Hits into Chill & Freeze + blinds enemies in Presence — KubXS (L91 Infiltrator, 30.2k EHP, Shrapnel Trap) non-chase ref!",
+  "classes": [
+    "Shadow",
+    "Monk"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Martial Artist",
+    "Acolyte of Chayula"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (builds.sqlite): KubXS (Shadow/Infiltrator L91, Shrapnel Trap, 30.2k EHP, 0 T0 chase uniques; wears Vestige of Darkness). Cached 2026-12-29: Vestige of Darkness 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Freeze",
+    "Physical"
+  ],
+  "referenceLinks": [
+    {
+      "label": "KubXS (Infiltrator L91, 30.2k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Militoff-8479/KubXS",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Vestige of Darkness",
+    "Polcirkeln"
+  ],
+  "keyUniques": [
+    "Vestige of Darkness"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Monk",
+    "Martial Artist",
+    "Acolyte of Chayula",
+    "Vestige of Darkness",
+    "Polcirkeln",
+    "Shrapnel Trap"
+  ],
+  "flow": [
+    [
+      "Equip [[Vestige of Darkness]] (1 ex)",
+      "Physical Hits contribute to Chill Magnitude and Freeze Buildup + Blind enemies in Presence"
+    ],
+    [
+      "Scale high-Phys Traps / Strikes",
+      "Keep pure Physical scaling (Armour Break / Bleed / Impale) while crowd-controlling screens"
+    ],
+    [
+      "Optional [[Polcirkeln]] (1 ex)",
+      "Lets Chilled enemies Shatter as though Frozen for faster clear!"
+    ]
+  ],
+  "mechanics": [
+    "For <code>1 ex</code>, [[Vestige of Darkness]] packs <code>150–200% inc Armour/ES</code>, <code>+20–30 Str/Int</code>, Presence Blind, AND lets pure Physical skills Chill & Freeze without converting away a single point of Physical damage.",
+    "<code>KubXS</code> clears L91 on <code>Shrapnel Trap</code> with <code>30,228 EHP</code> and zero T0 chase uniques (also fits Martial Artist & Acolyte of Chayula!)."
+  ],
+  "caveats": [
+    "<code>n=1</code> sample without PoB2 DPS check; note <i>\"The Bodach haunts your Presence\"</i> downside/effect — verify its exact arena behavior in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

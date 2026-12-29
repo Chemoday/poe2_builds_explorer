@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-trap-three-dragons-breaks-heralds",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: The Three Dragons Breaks Default Heralds & Plaguefinger Wipes Swaps",
+  "short": "The Three Dragons stops Fire->Ignite, Cold->Freeze, and Lightning->Shock — silently breaking Herald of Ash/Ice/Thunder! Plaguefinger disables ALL Ele ailments!",
+  "classes": [
+    "Monk",
+    "Sorceress",
+    "Huntress",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Stormweaver",
+    "Amazon",
+    "Smith of Kitava"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic trap from poe2.sqlite exact unique text (The Three Dragons + Plaguefinger + Herald of Ice/Thunder/Ash). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Ailment Swap",
+    "Herald"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Three Dragons",
+    "Plaguefinger",
+    "Herald of Ice",
+    "Herald of Thunder"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Sorceress",
+    "Huntress",
+    "Warrior",
+    "The Three Dragons",
+    "Plaguefinger",
+    "Herald of Ice",
+    "Herald of Thunder",
+    "Herald of Ash"
+  ],
+  "flow": [
+    [
+      "Equip [[The Three Dragons]] with default Heralds",
+      "Pure Cold hits stop Freezing (no [[Herald of Ice]] shatter); pure Lightning stops Shocking (no [[Herald of Thunder]])"
+    ],
+    [
+      "Pair [[Plaguefinger]] with any Ele-ailment swap",
+      "\"Cannot inflict Elemental Ailments\" wipes Ignite, Freeze, Chill, and Shock at once!"
+    ],
+    [
+      "Match the NEW element to the Herald",
+      "Use Lightning hits to Freeze for [[Herald of Ice]], or Fire hits to Shock for [[Herald of Thunder]]"
+    ]
+  ],
+  "mechanics": [
+    "[[The Three Dragons]] uses <b>\"instead of\"</b> wording on every line — so a pure Cold attacker loses all Freeze/Chill and stops triggering [[Herald of Ice]], and a pure Lightning attacker loses Shock for [[Herald of Thunder]].",
+    "[[Plaguefinger]] (all Damage -> Poison Magnitude) explicitly says <i>\"Cannot inflict Elemental Ailments\"</i>, turning every swap helm/ring into dead stats."
+  ],
+  "caveats": [
+    "Always match your payoff ([[Herald of Ice]] / [[Herald of Thunder]] / [[Blessed Bonds]]) to the <b>post-swap</b> ailment, not the skill's printed damage color."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

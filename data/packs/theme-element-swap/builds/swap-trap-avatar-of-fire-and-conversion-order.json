@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-trap-avatar-of-fire-and-conversion-order",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Avatar of Fire Zeroes Non-Fire & Conversion Order Surprises",
+  "short": "Avatar of Fire deletes ALL non-Fire damage (bricking Original Sin & Blueflame Bracers!) — and Call of the Brotherhood + Three Dragons turns Lightning into Ignite!",
+  "classes": [
+    "Warrior",
+    "Sorceress",
+    "Monk",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Stormweaver",
+    "Invoker",
+    "Lich"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic trap from poe2.sqlite exact wording (Avatar of Fire, Blueflame Bracers, Call of the Brotherhood, The Three Dragons, Original Sin). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Conversion",
+    "Keystone Conflict"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Avatar of Fire",
+    "Blueflame Bracers",
+    "Call of the Brotherhood",
+    "Original Sin"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Sorceress",
+    "Monk",
+    "Witch",
+    "Avatar of Fire",
+    "Blueflame Bracers",
+    "Call of the Brotherhood",
+    "The Three Dragons",
+    "Original Sin"
+  ],
+  "flow": [
+    [
+      "Take [[Avatar of Fire]] with [[Blueflame Bracers]] / [[Original Sin]]",
+      "Converts 75% to Fire then deals NO Non-Fire Damage — 100% Fire->Cold or Ele->Chaos = ZERO DPS!"
+    ],
+    [
+      "Equip [[Call of the Brotherhood]] + [[The Three Dragons]]",
+      "100% Lightning converts to Cold FIRST, then Cold applies Ignite instead of Freeze!"
+    ],
+    [
+      "25% Phys/Cold/Light left un-converted",
+      "[[Avatar of Fire]] silently deletes the unconverted 25% of every non-Fire skill"
+    ]
+  ],
+  "mechanics": [
+    "[[Avatar of Fire]] states <i>\"75% of Damage Converted to Fire Damage / Deal no Non-Fire Damage\"</i> — combining it with downstream converters like [[Blueflame Bracers]] (<code>100% Fire->Cold</code>) or [[Original Sin]] (<code>100% Ele->Chaos</code>) leaves you dealing literally <b>0 damage</b>.",
+    "Remember damage conversion runs before ailment evaluation: [[Call of the Brotherhood]] turns Lightning into Cold, so [[The Three Dragons]] makes that Lightning hit <b>Ignite</b> rather than Freeze."
+  ],
+  "caveats": [
+    "Never take [[Avatar of Fire]] unless your build keeps its final damage 100% Fire (or test conversion chain totals in PoB2 before switching!)."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

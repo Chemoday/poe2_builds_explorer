@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-periphery-valakos-vice-triple-ailment",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Periphery + Valako's Vice / Whisper of the Brotherhood Conversion",
+  "short": "Unify Elemental conversion into Lightning (Valako's Vice 100% Fire->Light, Whisper 100% Cold->Light) while Periphery keeps ALL 3 ailments active!",
+  "classes": [
+    "Huntress",
+    "Ranger",
+    "Sorceress",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Amazon",
+    "Deadeye",
+    "Stormweaver",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "bow",
+    "tech"
+  ],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (distinct from sorc-22/sorc-25). Cached 2026-12-29: Periphery 63.0 ex, Valako's Vice 1.0 ex, Whisper of the Brotherhood 1.0 ex, Kitoko's Current 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Conversion",
+    "Triple Ailment",
+    "Bow"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Periphery",
+    "Valako's Vice",
+    "Whisper of the Brotherhood",
+    "Kitoko's Current"
+  ],
+  "keyUniques": [
+    "Periphery",
+    "Valako's Vice",
+    "Whisper of the Brotherhood",
+    "Kitoko's Current"
+  ],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Ranger",
+    "Deadeye",
+    "Sorceress",
+    "Stormweaver",
+    "Warrior",
+    "Smith of Kitava",
+    "Periphery",
+    "Valako's Vice",
+    "Whisper of the Brotherhood",
+    "Kitoko's Current",
+    "Call of the Brotherhood"
+  ],
+  "flow": [
+    [
+      "Funnel Fire & Cold -> Lightning",
+      "[[Valako's Vice]] (100% Fire->Light) + [[Whisper of the Brotherhood]] (100% Cold->Light)"
+    ],
+    [
+      "Optional [[Kitoko's Current]] (1 ex)",
+      "All that Lightning damage also builds Electrocution!"
+    ],
+    [
+      "Preserve all Elemental ailments",
+      "[[Periphery]] bow lets Elemental damage inflict Flammability, Ignite, Chill, Freeze & Shock simultaneously"
+    ]
+  ],
+  "mechanics": [
+    "Stacking Fire and Cold conversion into a single Lightning bucket simplifies penetration, Exposure, and tree scaling — while [[Kitoko's Current]] adds Electrocution and [[Periphery]] prevents losing Chill/Freeze/Ignite on bow setups.",
+    "Swap [[Call of the Brotherhood]] (1 ex, 100% Lightning->Cold) if you want the exact mirror build scaling pure Cold instead!"
+  ],
+  "caveats": [
+    "Check exact conversion order and whether [[Periphery]] works smoothly with full 100% Fire/Cold->Lightning conversion inside PoB2/in-game.",
+    "[[Kitoko's Current]] imposes <code>10–15% reduced Attack and Cast Speed</code>."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

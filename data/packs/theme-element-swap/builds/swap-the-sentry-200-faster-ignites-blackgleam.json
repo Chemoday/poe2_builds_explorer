@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-the-sentry-200-faster-ignites-blackgleam",
+  "legacyId": null,
+  "kind": "build",
+  "title": "1.0.0 The Sentry (200% Faster Ignites!) & Blackgleam Pierce",
+  "short": "1.0.0 reworked The Sentry (1 ex): zero Phys, 100% Flammability, and Ignites deal damage 10% faster per recent Ignite (up to 200%) — Blackgleam pierces Ignited!",
+  "classes": [
+    "Monk",
+    "Warrior",
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Smith of Kitava",
+    "Pathfinder",
+    "Amazon"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "bow",
+    "staff"
+  ],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (The Sentry reworked — legacy items unaffected). Cached 2026-12-29: The Sentry 1.0 ex, Blackgleam 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Ignite",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Sentry",
+    "Blackgleam",
+    "The Searing Touch"
+  ],
+  "keyUniques": [
+    "The Sentry",
+    "Blackgleam"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Warrior",
+    "Smith of Kitava",
+    "Ranger",
+    "Pathfinder",
+    "Huntress",
+    "Amazon",
+    "The Sentry",
+    "Blackgleam",
+    "The Searing Touch"
+  ],
+  "flow": [
+    [
+      "Equip 1.0.0 [[The Sentry]] (1 ex)",
+      "100% Flammability Magnitude + +20–30% Fire Res (no Physical damage)"
+    ],
+    [
+      "Rapidly apply Ignites",
+      "Each Ignite inflicted Recently makes your Ignites deal damage 10% faster (up to 200%!)"
+    ],
+    [
+      "Bow alternative: [[Blackgleam]] (1 ex)",
+      "5–10% Extra Fire, 50% Flammability Magnitude, Projectiles Pierce all Ignited enemies"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[The Sentry]] dropped Accuracy Rating and gained <b>up to 200% faster Ignite damage</b> (20 Ignites Recently) — tripling effective Ignite burn DPS on rapid-hitting Quarterstaff attacks!",
+    "For Bow/ranged attackers, [[Blackgleam]] (1 ex) turns any Ignited pack into a free full-pierce corridor without burning passive points on Pierce."
+  ],
+  "caveats": [
+    "<b>Buy the <code>1.0.0</code> copy of [[The Sentry]]</b> — existing pre-1.0 copies were <i>not</i> updated to the 200% faster Ignite line!",
+    "[[The Sentry]] deals <code>No Physical Damage</code> and low flat Fire (<code>25–32 to 40–50</code>) — stack flat Fire/added attack damage on rings, gloves, and heralds."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

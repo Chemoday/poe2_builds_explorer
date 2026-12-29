@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-frostbreath-cull-frozen-and-polcirkeln",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Frostbreath + Polcirkeln: All-Damage Freeze Mace & Frozen Cull",
+  "short": "1-ex mace lets all Hit damage contribute to Freeze and Culls Frozen enemies — pair Polcirkeln (1 ex) so Chilled packs Shatter without full Freeze!",
+  "classes": [
+    "Warrior",
+    "Monk",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Invoker",
+    "Knight"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Polcirkeln also appears on RealSoreThumbs L91 Titan in builds.sqlite, 19.5k EHP, 0 T0 chase uniques). Cached 2026-12-29: Frostbreath 1.0 ex, Polcirkeln 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Freeze",
+    "Cull"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Frostbreath",
+    "Polcirkeln",
+    "Herald of Ice"
+  ],
+  "keyUniques": [
+    "Frostbreath",
+    "Polcirkeln"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Monk",
+    "Invoker",
+    "Duelist",
+    "Knight",
+    "Frostbreath",
+    "Polcirkeln",
+    "Herald of Ice"
+  ],
+  "flow": [
+    [
+      "Wield [[Frostbreath]] (1 ex)",
+      "All Damage from Hits with this Weapon contributes to Freeze Buildup + Culling Strike vs Frozen"
+    ],
+    [
+      "Add [[Polcirkeln]] (1 ex)",
+      "Enemies Chilled by your Hits Shatter as though Frozen (chains [[Herald of Ice]]!)"
+    ],
+    [
+      "Feed slams / big single-target hits",
+      "Combines Fire/Phys/Lightning scaling with Freeze lock + automatic Frozen Cull"
+    ]
+  ],
+  "mechanics": [
+    "[[Frostbreath]] ignores the usual Cold-only requirement for Freeze Buildup, letting a Mace attacker stack pure Physical/Fire/Lightning flat damage and still freeze-lock elites straight into its built-in <b>Culling Strike against Frozen Enemies</b>.",
+    "Adding [[Polcirkeln]] (1 ex) turns minor Chills into chain-shatter pops on packs without waiting to fill the Freeze bar."
+  ],
+  "caveats": [
+    "[[Frostbreath]] has tiny base weapon damage (<code>8–12 to 16–20 Phys</code> + <code>Cold</code>) — use it as a utility/dual-wield/stat-scaling/off-hand enabler or leveling/swap weapon, NOT a pure late-game raw-PDPS 2H carry!"
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

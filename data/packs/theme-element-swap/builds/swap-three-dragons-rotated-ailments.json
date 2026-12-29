@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "swap-three-dragons-rotated-ailments",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Three Dragons + Blessed Bonds Rotated-Ailment Wheel",
+  "short": "1-ex mask rotates Fire->Shock, Cold->Ignite, Lightning->Freeze — Blessed Bonds cross-wires Exposures right behind it (Ignite->Cold Exp, Shock->Fire Exp).",
+  "classes": [
+    "Monk",
+    "Sorceress",
+    "Huntress",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Stormweaver",
+    "Amazon",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH8",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite exact unique text (The Three Dragons + Blessed Bonds). Cached 2026-12-29: The Three Dragons 1.0 ex, Blessed Bonds unpriced/0 ex in cache. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Ailment Swap",
+    "Exposure",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Three Dragons",
+    "Blessed Bonds",
+    "Elemental Equilibrium"
+  ],
+  "keyUniques": [
+    "The Three Dragons"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Sorceress",
+    "Stormweaver",
+    "Huntress",
+    "Amazon",
+    "Warrior",
+    "Smith of Kitava",
+    "The Three Dragons",
+    "Blessed Bonds",
+    "Elemental Equilibrium"
+  ],
+  "flow": [
+    [
+      "Equip [[The Three Dragons]] (1 ex)",
+      "Fire->Shock, Cold->Flammability/Ignite, Lightning->Freeze (+10–20% all Ele Res)"
+    ],
+    [
+      "Add [[Blessed Bonds]] gloves",
+      "Ignite inflicts Cold Exposure; Shock inflicts Fire Exposure; Crit inflicts Lightning Exposure"
+    ],
+    [
+      "Optional [[Elemental Equilibrium]]",
+      "Rotates Infusion Remnants in reverse (Fire->Light, Light->Cold, Cold->Fire)"
+    ]
+  ],
+  "mechanics": [
+    "High-base-hit Cold skills become monster Ignite applicators, fast Fire hits become Shock engines, and wide Lightning rolls (1–max) turn into reliable Freeze — letting you scale a single element's flat damage while unlocking a completely different ailment.",
+    "[[Blessed Bonds]] feeds right into the swapped wheel: Igniting with Cold automatically lowers Cold Resistance via Cold Exposure, and Shocking with Fire automatically lowers Fire Resistance!"
+  ],
+  "caveats": [
+    "Swapping ailments disables default pairings (Cold stops Chilling/Freezing; Fire stops Igniting; Lightning stops Shocking) — check every support and Herald before equipping (see trap card!).",
+    "Verify [[Blessed Bonds]] live Trade2 price (cached slice shows <code>0.0 ex</code>; kept out of <code>keyUniques</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-element-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
