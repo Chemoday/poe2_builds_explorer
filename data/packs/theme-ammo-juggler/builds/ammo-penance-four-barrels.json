@@ -83,7 +83,7 @@
   "caveats": [
     "It is a rotation of four buttons. If you like one-button builds, take another card.",
     "The crossbow has 20-30% reduced Attack Speed, so each shot is slow.",
-    "Not tested: whether a clip with one bolt can hold more than one through Overload."
+    "Overload allows up to 1.5 times the normal clip. Not tested: whether a clip of one bolt then holds one or two."
   ],
   "profile": {
     "dmg": 4,

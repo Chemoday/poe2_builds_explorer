@@ -71,14 +71,15 @@
     ]
   ],
   "mechanics": [
-    "The gem data shows no upper limit for [[Rapid Clip]]. With 1.6 attacks per second you shoot about 9 bolts per second, so steady reloading gives about 70% more damage on average.",
+    "The gem data shows no upper limit for [[Rapid Clip]]. With 1.6 attacks per second you shoot about 9 bolts per second, so steady reloading gives roughly 60-70% more damage on average, with the reload time counted.",
     "More attack speed counts twice: you shoot faster, and you reload more bolts.",
     "If you save the reload for a boss, a full clip of 100 gives 200% more damage for 4 seconds.",
     "[[Belmund's Bandolier]] also has 50-75% increased Reload speed and costs about 2 ex."
   ],
   "caveats": [
     "[[Rapid Clip]] and [[Fresh Clip]] belong to one family. Use only one of them.",
-    "[[Rapid Shot]] costs Mana for every bolt. Plan Mana leech or a lower cost first.",
+    "The belt has a 25% chance for 4 seconds of free shots after an empty clip. That is good damage, but you reload nothing in this time, so the bonus drops.",
+    "[[Rapid Shot]] costs Mana for every bolt. 1.0.1 cut the cost by about half, but at this speed it still adds up.",
     "Not tested: whether bolts from [[Emergency Reload]] count for the bonus."
   ],
   "profile": {

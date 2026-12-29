@@ -67,7 +67,7 @@
     "Recently means the last 4 seconds. For that time the Totem takes 38% of each hit and cannot die from it.",
     "[[Tawhoa's Cultivation]] gives +10% to all Elemental Resistances, +1% to their maximum and 1% Life per second.",
     "[[Rongokurai's Grace]] (<code>d=18</code>) lets 25% of your Armour work against Elemental damage while you have a Totem.",
-    "[[Urgent Totems II]] makes the placing fast. [[Shockwave Totem]] costs 30 Mana since 1.0.0."
+    "[[Urgent Totems II]] makes the placing fast. [[Shockwave Totem]] became 70% cheaper in 1.0.0: 30 Mana at gem level 20."
   ],
   "caveats": [
     "Test first: whether a Totem that is already at its last Life still takes the full 38%, or the rest comes back to you.",

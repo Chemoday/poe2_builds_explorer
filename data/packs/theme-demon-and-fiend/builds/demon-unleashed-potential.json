@@ -45,7 +45,7 @@
     ],
     [
       "Cast for about 5 seconds",
-      "10 Runic Bindings"
+      "10 Runic Bindings, your spells are weak now"
     ],
     [
       "[[Demon Form]]",
@@ -67,6 +67,8 @@
     "The robe costs about 1 ex."
   ],
   "caveats": [
+    "While you collect them, each Runic Binding gives 10% reduced Spell Damage and 2% reduced cost efficiency. Collect them with a fast cheap spell and keep the big one for the demon.",
+    "Runic Bindings last 10 seconds and you cannot gain them as a demon. So it is one burst per form, not a permanent buff.",
     "Turning back into a human removes all Unbound Potential. The form has a 15 second cooldown that does not run while you are a demon.",
     "Demonflame takes more and more Life every second. Plan Life regeneration, or leave the form in time.",
     "If your Energy Shield is below half, 15-25% of each hit goes past it.",
