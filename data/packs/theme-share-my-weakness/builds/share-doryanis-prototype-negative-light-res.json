@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "share-doryanis-prototype-negative-light-res",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Doryani's Prototype (1.0.0: -20 to -40% Light Res) Armour Tank",
+  "short": "1-ex chest pushes your Lightning Res deep negative, copies it onto every enemy in Presence, and uses Armour + The Black Cat to soak Lightning hits.",
+  "classes": [
+    "Warrior",
+    "Mercenary",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava",
+    "Witchhunter",
+    "Knight"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH6",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Doryani's Prototype gained -20 to -40% Lightning Res and lost cultivated Lightning Res mod). Cached 2026-12-29: Doryani's Prototype 1.0 ex, The Black Cat 3.0 ex, Lightning Coil 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "Presence",
+    "Lightning"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Doryani's Prototype",
+    "The Black Cat",
+    "Flowing Metal"
+  ],
+  "keyUniques": [
+    "Doryani's Prototype",
+    "The Black Cat"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Titan",
+    "Mercenary",
+    "Witchhunter",
+    "Duelist",
+    "Knight",
+    "Doryani's Prototype",
+    "The Black Cat",
+    "Flowing Metal",
+    "The Leviathan",
+    "Lightning Coil"
+  ],
+  "flow": [
+    [
+      "Equip [[Doryani's Prototype]] (1 ex)",
+      "Enemies in Presence inherit YOUR Lightning Resistance (1.0.0 roll: -20 to -40% baked in!)"
+    ],
+    [
+      "Replace Lightning Res with Armour",
+      "+100% of Armour applies to Lightning Hits; stack [[Flowing Metal]] / Armour-to-Ele nodes"
+    ],
+    [
+      "Hedge spikes with [[The Black Cat]] (3 ex)",
+      "Enemy Lightning hit damage is Unlucky (huge vs wide Lightning ranges!)"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Doryani's Prototype]] gained an inherent <code>-20 to -40% Lightning Resistance</code> (existing copies unaffected) and states <i>\"Lightning Resistance does not affect Lightning damage taken\"</i> — turning negative Lightning Resistance into massive free Lightning penetration inside your Presence.",
+    "Unlike Physical attacks with narrow spreads, Lightning damage has wide min–max ranges, so [[The Black Cat]] (<code>Unlucky</code> Lightning hits) shaves far more average damage than usual against Lightning monsters."
+  ],
+  "caveats": [
+    "<b>Danger:</b> Armour mitigates <b>Hits</b> only — Lightning <b>DoTs</b> (ground/beams) bypass Armour completely and kill you if unprepared! Also never pair with [[The Leviathan]] (sets Lightning Res to 0, ruining the multiplier) or [[Lightning Coil]] (converts Phys hits straight into your un-resisted Lightning line)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-share-my-weakness-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

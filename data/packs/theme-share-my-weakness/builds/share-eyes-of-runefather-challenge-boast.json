@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "share-eyes-of-runefather-challenge-boast",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Eyes of the Runefather: +10,000 Armour/Evasion/Stun Boast",
+  "short": "1-ex shield inflicts Runefather's Challenge (+5 enemy Power!) on raise/off-hand hits — every kill banks permanent Armour, Evasion & Stun until zone exit.",
+  "classes": [
+    "Monk",
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula",
+    "Knight",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH6",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (builds.sqlite): wnkjds (Monk/Acolyte of Chayula L96, Spark, 34.1k EHP, 0 T0 chase uniques; carries non-starter Heroic Tragedy/Heart of the Well/Meginord's/Decree of Flight). Cached 2026-12-29: Eyes of the Runefather 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Shield",
+    "Scaling"
+  ],
+  "referenceLinks": [
+    {
+      "label": "wnkjds (Acolyte L96, 34.1k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/miao123321-7039/wnkjds",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Eyes of the Runefather",
+    "Blackbraid",
+    "Redblade Banner"
+  ],
+  "keyUniques": [
+    "Eyes of the Runefather"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Duelist",
+    "Knight",
+    "Warrior",
+    "Titan",
+    "Eyes of the Runefather",
+    "Blackbraid",
+    "Redblade Banner",
+    "Resonating Shield"
+  ],
+  "flow": [
+    [
+      "Raise shield or off-hand hit",
+      "Inflicts Runefather's Challenge in 6m ahead (2s cooldown): +5 Power per target"
+    ],
+    [
+      "Kill Challenged packs",
+      "Grants 1 Runefather's Boast per Power of slain enemy (max 10,000 stacks!)"
+    ],
+    [
+      "Snowball flat defenses",
+      "Each Boast = +1 Armour, +1 Evasion, +1 Stun Threshold until death or zone change"
+    ]
+  ],
+  "mechanics": [
+    "For <code>1 ex</code>, [[Eyes of the Runefather]] ships <code>300–400% increased Armour and Evasion</code>, <code>+40–50% Cold Res</code>, and a mapping snowball up to <b>+10,000 flat Armour, Evasion, and Stun Threshold</b> (verified verbatim in <code>poe2.sqlite</code> keywords).",
+    "<b>Secret Warcry twist:</b> because Runefather's Challenge raises target <b>Power by +5</b>, it also feeds Power-counting Warcries (or [[Redblade Banner]]) before you execute the pack!"
+  ],
+  "caveats": [
+    "<b>Lost on death or changing areas</b> — zero ramp on fresh boss-room portals with no trash mobs (<code>boss</code> relies on base shield stats only).",
+    "Note: <code>1.0.0</code> renamed the Rune version to <code>Legacy of Eyes of the Runefather</code>; raising Power makes dangerous Rares count as tougher for Warcry/explode scaling."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-share-my-weakness-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "share-original-sin-withering-zero-chaos",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Original Sin (1.0.0) + Withering Presence Zero-Chaos Shell",
+  "short": "Convert 100% Elemental to Chaos via Original Sin (~0.34 div, 1.0.0 sets enemy Chaos Res to 0) so Withered pushes bosses straight below zero.",
+  "classes": [
+    "Witch",
+    "Monk",
+    "Shadow",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Acolyte of Chayula",
+    "Infiltrator",
+    "Stormweaver"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "TH6",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Original Sin now sets Chaos Res of Enemies in Presence to 0). Distinct from sorc-3/sorc-34/ranger-19 as a cross-class Presence shell. Cached 2026-12-29: Original Sin 131.9 ex (~0.34 div). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Presence",
+    "Chaos"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Original Sin",
+    "Withering Presence",
+    "Herald of Chayula"
+  ],
+  "keyUniques": [
+    "Original Sin"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Monk",
+    "Acolyte of Chayula",
+    "Shadow",
+    "Infiltrator",
+    "Sorceress",
+    "Stormweaver",
+    "Original Sin",
+    "Withering Presence",
+    "Herald of Chayula",
+    "Despair"
+  ],
+  "flow": [
+    [
+      "Equip [[Original Sin]] (~132 ex)",
+      "100% Elemental -> Chaos conversion + Chaos Res of enemies in Presence is 0 (1.0.0)"
+    ],
+    [
+      "Layer [[Withering Presence]]",
+      "Auto-applies Withered (increased Chaos damage taken) to everything inside Presence"
+    ],
+    [
+      "Add Chaos pay-offs (e.g. [[Herald of Chayula]])",
+      "Attack hits inflict Decay -> Killing Blows pop Chaos explosions (no Ele Reflect worries!)"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Original Sin]] gives <code>Chaos Resistance of Enemies in your Presence is 0</code> (legacy copies unaffected!) alongside <code>100% Elemental -> Chaos</code> conversion and <code>+17–23% Chaos Res</code> — erasing monster Elemental Resistances and Chaos Resistances simultaneously for ~0.34 div.",
+    "Pair with [[Withering Presence]] and high Presence AoE to multiply every Elemental-scaling weapon/spell through Chaos-taken debuffs."
+  ],
+  "caveats": [
+    "Check in game whether [[Despair]] lowers enemy Chaos Resistance below the fixed <code>0</code> line on [[Original Sin]] before reserving Curse slots for it!",
+    "Conversion strips Elemental Ailment application unless another item restores it (Ignite/Freeze/Shock triggers shut off)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-share-my-weakness-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "share-coming-calamity-zero-ele-res-herald",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Coming Calamity: Zero Enemy Ele Res + Triple Herald",
+  "short": "1-ex chest wipes all enemy Elemental Resistances inside your Presence, adds +30–40% all Ele Res, and boosts Herald skills by 50–100% increased damage.",
+  "classes": [
+    "Monk",
+    "Huntress",
+    "Mercenary",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Ritualist",
+    "Witchhunter",
+    "Assassin"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH6",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Herald of Ash buffed). Cached 2026-12-29: The Coming Calamity 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Presence",
+    "Herald"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Coming Calamity",
+    "Deadly Herald",
+    "Herald of Ash",
+    "Herald of Ice"
+  ],
+  "keyUniques": [
+    "The Coming Calamity"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Huntress",
+    "Ritualist",
+    "Mercenary",
+    "Witchhunter",
+    "Shadow",
+    "Assassin",
+    "The Coming Calamity",
+    "Deadly Herald",
+    "Herald of Ash",
+    "Herald of Ice",
+    "Herald of Thunder",
+    "Overwhelming Presence"
+  ],
+  "flow": [
+    [
+      "Equip [[The Coming Calamity]] (1 ex)",
+      "Enemies in Presence have NO Elemental Resistances + you gain +30–40% all Ele Res"
+    ],
+    [
+      "Stack Herald chain explosions",
+      "[[Herald of Ice]] + [[Herald of Thunder]] + [[Herald of Ash]] (50–100% inc dmg + [[Deadly Herald]])"
+    ],
+    [
+      "Reinvest Pen/Curse points elsewhere",
+      "Scale Presence AoE, flat Elemental damage, and EHP instead of Exposure/Penetration"
+    ]
+  ],
+  "mechanics": [
+    "Skip every Elemental Penetration node, Curse slot, and Exposure skill on close-range attackers: [[The Coming Calamity]] resets enemy resistances to zero inside your Presence while also fixing <code>+30–40% all Ele Res</code> on a single 1-ex chest.",
+    "<code>1.0.0</code> reworked [[Herald of Ash]] to ignite using <code>30–49% of overkill Damage as Fire</code> (at gem levels 4–20) — feeding clean multi-Herald map clears."
+  ],
+  "caveats": [
+    "Test in game whether Exposure / Elemental Curses lower enemy resistances below <code>0</code> inside [[The Coming Calamity]] — PoE2 wording says <i>\"have no Elemental Resistances\"</i> (do not double-invest in Curses until verified!).",
+    "Melee/close-range only: ranged projectiles flying past your Presence radius lose the bonus; zero inherent Armour/Evasion/ES on the chest."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-share-my-weakness-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

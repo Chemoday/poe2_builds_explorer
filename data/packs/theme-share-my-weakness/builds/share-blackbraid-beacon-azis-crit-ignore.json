@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "share-blackbraid-beacon-azis-crit-ignore",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Blackbraid + Beacon of Azis: Ele-Armour & Res-Ignoring Crits",
+  "short": "11-ex cross-class combo: Blackbraid applies 100–150% of Armour to Elemental hits while Beacon of Azis (1 ex) makes Crits ignore enemy Ele Res + Malice aura.",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Knight",
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH6",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (distinct from witch-necromantic-talisman-pandemonius). Cached 2026-12-29: Blackbraid 10.0 ex, Beacon of Azis 1.0 ex (optional Sandstorm Visage). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Crit",
+    "Armour"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Blackbraid",
+    "Beacon of Azis",
+    "Malice",
+    "Flowing Metal"
+  ],
+  "keyUniques": [
+    "Blackbraid",
+    "Beacon of Azis"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Duelist",
+    "Knight",
+    "Sorceress",
+    "Stormweaver",
+    "Blackbraid",
+    "Beacon of Azis",
+    "Malice",
+    "Flowing Metal",
+    "Sandstorm Visage"
+  ],
+  "flow": [
+    [
+      "Equip [[Beacon of Azis]] (1 ex)",
+      "+30 Spirit, +60–100 Mana, Critical Hits ignore Enemy Monster Elemental Resistances"
+    ],
+    [
+      "Emit [[Malice]] (or [[Sandstorm Visage]])",
+      "Continuously applies Critical Weakness to enemies in Presence for reliable crits"
+    ],
+    [
+      "Wear [[Blackbraid]] (10 ex)",
+      "+100–150% of Armour applies to Elemental Damage + +10% all Ele Res (stacks with [[Flowing Metal]])"
+    ]
+  ],
+  "mechanics": [
+    "[[Beacon of Azis]] ignores <b>positive</b> monster Elemental Resistances on Crits without requiring you to tank your own resistances (unlike [[Doryani's Prototype]]) or stay locked inside close Presence radius (unlike [[The Coming Calamity]]).",
+    "Pairing [[Blackbraid]] with [[Flowing Metal]] / Armour-to-Ele passives solves Elemental hit mitigation on Armour/hybrid characters — an easy upgrade path from budget starters."
+  ],
+  "caveats": [
+    "Ignore-resistances on Crits means <b>negative</b> enemy resistances (Curses/Exposure) are also ignored on critical hits — never waste gem links lowering Elemental Resistance below 0!",
+    "<code>Blackbraid</code> has very low flat Armour (<code>+40–60</code>) itself, so you must stack Armour on Helm, Gloves, Boots, Shield, and tree nodes."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-share-my-weakness-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
