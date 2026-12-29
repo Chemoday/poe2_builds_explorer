@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "stolen-einhars-beastrite-lowlife-execution",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Einhar's Beastrite (9 ex) Low-Life Rare Finisher",
+  "short": "9-ex Lineage Support steals a Rare modifier for a lengthy duration on Melee Strike kills — but deals ZERO damage unless the target is on Low Life!",
+  "classes": [
+    "Huntress",
+    "Warrior",
+    "Duelist",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Ritualist",
+    "Titan",
+    "Master at Arms",
+    "Assassin"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + PoB2 Data/Skills/sup_str.lua (Einhar's Beastrite: gemFamily=Behead, requireSkillTypes=Strike, ignoreMinionTypes=true). Cached 2026-12-29: Einhar's Beastrite 8.9 ex (The Deepest Tower unpriced 0.0 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Lineage Support",
+    "Low Life",
+    "Rare Mods"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Einhar's Beastrite",
+    "Behead I",
+    "The Deepest Tower"
+  ],
+  "keyUniques": [
+    "Einhar's Beastrite"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Warrior",
+    "Titan",
+    "Duelist",
+    "Master at Arms",
+    "Shadow",
+    "Assassin",
+    "Einhar's Beastrite",
+    "The Deepest Tower",
+    "Behead I"
+  ],
+  "flow": [
+    [
+      "Chunk Rares below 35% HP",
+      "Use your primary mapping/bossing skill (do NOT put [[Einhar's Beastrite]] on it!)"
+    ],
+    [
+      "Execute with secondary Strike + [[Einhar's Beastrite]] (9 ex)",
+      "Steals a Rare mod for a lengthy duration — works strictly as a Low-Life finisher"
+    ],
+    [
+      "Optional [[The Deepest Tower]] (check Trade2)",
+      "Marks enemies in Presence as Low Life (WARNING: 0.0 ex dead-drop in cache, -50% Presence AoE!)"
+    ]
+  ],
+  "mechanics": [
+    "[[Einhar's Beastrite]] (<code>8.9 ex</code>) trades convenience for duration: treating it as a dedicated execute button lets you snatch Rare monster modifiers consistently while mapping on any Strike-capable class."
+  ],
+  "caveats": [
+    "<b>Critical restrictions:</b> cannot damage targets <i>above</i> Low Life, shares <code>gemFamily = Behead</code> (cannot pair with [[Behead I]]/[[Behead II]] on the same skill!), and <b>cannot support Minions</b>.",
+    "Check live Trade2 for [[The Deepest Tower]] — shows <code>0.0 ex</code> in cache (kept out of <code>keyUniques</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-stolen-modifiers-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

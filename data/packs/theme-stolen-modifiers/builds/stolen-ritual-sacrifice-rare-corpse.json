@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "stolen-ritual-sacrifice-rare-corpse",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ritualist Ritual Sacrifice: Rare Corpses & Boss Self-Roll",
+  "short": "As the Whispers Demand grants Ritual Sacrifice — absorb ALL mods from a Rare corpse, or pay life force for a random Rare mod even on solo bosses!",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + PoB2 Data/Skills/other.lua (Ritual Sacrifice: Buff, Duration, TargetsDestructibleRareCorpses; granted by Ritualist's As the Whispers Demand). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Ritualist",
+    "Rare Mods",
+    "Corpse"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ritual Sacrifice",
+    "As the Whispers Demand",
+    "Headhunter"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Ritual Sacrifice",
+    "As the Whispers Demand",
+    "Behead I"
+  ],
+  "flow": [
+    [
+      "Allocate [[As the Whispers Demand]]",
+      "Grants [[Ritual Sacrifice]] (no belt slot spent on 286-div Headhunter!)"
+    ],
+    [
+      "Map: sacrifice Rare Corpses",
+      "Absorbs a slain Rare monster's modifiers for a duration"
+    ],
+    [
+      "Solo boss: sacrifice own life force",
+      "Grants a single random Rare modifier even when zero Rare corpses exist!"
+    ]
+  ],
+  "mechanics": [
+    "Unlike [[Behead I]]/[[Behead II]] or [[Einhar's Beastrite]] (which vanish completely on add-less bosses), [[Ritual Sacrifice]] includes a built-in fallback: pay your own life force to gamble a random Rare modifier right before engaging a Pinnacle phase."
+  ],
+  "caveats": [
+    "Requires a corpse target or life-force window during fights — do not shatter/destroy every Rare corpse before stabbing it!",
+    "Single-ascendancy mechanic (<code>Ritualist</code> only)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-stolen-modifiers-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

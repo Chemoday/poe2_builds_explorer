@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "stolen-behead-strike-snowball",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Behead I (1.0.0: 30s!) & Behead II Strike Snowball",
+  "short": "Budget Headhunter in one support socket: Behead I steals 1 Rare mod for 30s (was 20s!), Behead II steals 2 Rare mods for 20s on any Strike skill.",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Monk",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Master at Arms",
+    "Martial Artist",
+    "Assassin"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 + PoB2 Data/Skills/sup_str.lua (Behead I = 30,000 ms, Behead II = 20,000 ms; both require SkillType.Strike). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "Budget",
+    "Rare Mods"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Behead I",
+    "Behead II",
+    "Boneshatter",
+    "Gladiator's Prowess"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Duelist",
+    "Master at Arms",
+    "Monk",
+    "Martial Artist",
+    "Shadow",
+    "Assassin",
+    "Behead I",
+    "Behead II",
+    "Boneshatter",
+    "Gladiator's Prowess"
+  ],
+  "flow": [
+    [
+      "Link a finishing Strike to [[Behead I]] / [[Behead II]]",
+      "Requires SkillType.Strike ([[Behead II]] also requires Hit)"
+    ],
+    [
+      "Score Killing Blows on Rare monsters",
+      "[[Behead I]] steals 1 mod for 30s (1.0.0 buff); [[Behead II]] steals 2 mods for 20s"
+    ],
+    [
+      "Ride momentum into the next pack",
+      "Replaces 286-div Headhunter on starter mapping setups!"
+    ]
+  ],
+  "mechanics": [
+    "PoB2 <code>Data/Skills/sup_str.lua</code> confirms the exact trade-off after <code>1.0.0</code>: [[Behead I]] lasts <b>30 seconds</b> (buffed from 20s!) for 1 modifier, while [[Behead II]] steals <b>2 modifiers</b> for <b>20 seconds</b> — pick <code>I</code> for steady pacing or <code>II</code> for hyper-fast mapping."
+  ],
+  "caveats": [
+    "Only Killing Blows from the <b>supported Strike skill</b> steal modifiers (DoTs, explosions, or Heralds won't trigger it!).",
+    "Falls off completely against pure add-less Pinnacle bosses."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-stolen-modifiers-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "stolen-unborn-lich-his-grave-command",
+  "legacyId": null,
+  "kind": "build",
+  "title": "1.0.0 His Grave Command (The Unborn Lich) & Primal Avatar Captures",
+  "short": "Capture Rare Undead into Soul Crystals via The Unborn Lich (1 ex, 1.0.0 buffed!) — or Rare Beasts via Primal Avatar — as permanent Reviving Companions!",
+  "classes": [
+    "Witch",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Abyssal Lich",
+    "Shaman"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (The Unborn Lich & His Grave Command buffed). Cached 2026-12-29: The Unborn Lich 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "Undead",
+    "Companion"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Unborn Lich",
+    "His Grave Command",
+    "Primal Avatar"
+  ],
+  "keyUniques": [
+    "The Unborn Lich"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Abyssal Lich",
+    "Druid",
+    "Shaman",
+    "The Unborn Lich",
+    "His Grave Command",
+    "Primal Avatar"
+  ],
+  "flow": [
+    [
+      "Trap a Rare Undead with [[His Grave Command]]",
+      "Hinders & captures it into a Soul Crystal gem when slain during the window"
+    ],
+    [
+      "Summon beside an Undead army (1.0.0!)",
+      "Bound monster counts as an Undead Minion and gains more Damage per Undead Minion you control"
+    ],
+    [
+      "Beast parallel: [[Primal Avatar]]",
+      "Captures any Rare Beast with Azmeri wisps into a Reviving Companion"
+    ]
+  ],
+  "mechanics": [
+    "Instead of borrowing temporary Rare buffs for 20–30s, [[His Grave Command]] ([[The Unborn Lich]], 1 ex) and [[Primal Avatar]] literally <b>keep</b> the Rare monster's body as a Reviving Companion!",
+    "<code>1.0.0</code> buffed [[His Grave Command]] so Soul-Crystal bound Undead count as Undead Minions and scale with <b>more Damage per Undead Minion you control</b> (and swapped the staff's desecrated prefix from Bleed to <code>40–50% increased Pin Buildup</code>)."
+  ],
+  "caveats": [
+    "Capture quality depends completely on finding a high-mod Rare Undead (or Beast for [[Primal Avatar]]) — test Spirit cost & AI uptime in game!",
+    "Remember [[The Unborn Lich]] uses a 2H <code>Ravenous Staff</code> slot (giving up Sceptre + Focus +levels)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-stolen-modifiers-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

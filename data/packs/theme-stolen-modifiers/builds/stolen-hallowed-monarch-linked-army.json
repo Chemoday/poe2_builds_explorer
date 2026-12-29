@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "stolen-hallowed-monarch-linked-army",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Hallowed Monarch (~1 div): Rare-Mod Transfer to Any Linked Minion",
+  "short": "On Rare kill, transfer ALL modifiers onto a random Linked Minion for 60s via Holyflame Link — scales non-Squire Witch/Tactician armies too!",
+  "classes": [
+    "Witch",
+    "Mercenary",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Tactician",
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "physical"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (distinct from comp-knight-squire-hallowed-monarch-aura by targeting general Linked Minions via Holyflame Link across Witch/Merc/Duelist). Cached 2026-12-29: The Hallowed Monarch 365.9 ex (~0.95 div). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Minion",
+    "Link",
+    "Rare Mods"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Hallowed Monarch",
+    "Holyflame Link",
+    "Behead I"
+  ],
+  "keyUniques": [
+    "The Hallowed Monarch"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Mercenary",
+    "Tactician",
+    "Duelist",
+    "Knight",
+    "The Hallowed Monarch",
+    "Holyflame Link",
+    "Behead I"
+  ],
+  "flow": [
+    [
+      "Equip [[The Hallowed Monarch]] (~366 ex)",
+      "150–200% Armour/ES, +10–15 all Attributes/Ele Res, Grants [[Holyflame Link]]"
+    ],
+    [
+      "Link your carry Minion(s)",
+      "Killing a Rare transfers ALL of its modifiers to a random Linked Minion for 60 seconds!"
+    ],
+    [
+      "Stack with [[Behead I]] on melee supports",
+      "Buffs both player AND minion army simultaneously during fast maps"
+    ]
+  ],
+  "mechanics": [
+    "Even if you never play Knight's Squire, [[The Hallowed Monarch]] (~0.95 div) acts as a mini-Headhunter exclusively for your <b>Linked Minions</b> — giving Spectres, Reavers, or Companions 60 seconds of stolen haste, aura, and damage modifiers."
+  ],
+  "caveats": [
+    "<b>Random target:</b> link only your single strongest carry minion if you want consistent transfers (linking 10 skeletons dilutes the roll!).",
+    "Drops off on pure add-less Pinnacle bosses; check Link death/range rules in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-stolen-modifiers-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
