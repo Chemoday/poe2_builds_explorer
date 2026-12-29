@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "parry-amazon-calgyras-arc-infinite-range",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Calgyra's Arc: Infinite-Range Parry & Counterstancing",
+  "short": "Parry distant attackers with infinite range, then flip between melee and projectile bursts for bonus damage.",
+  "classes": [
+    "Huntress",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Amazon",
+    "Deadeye"
+  ],
+  "category": "spear",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=14 Huntress sc_trade in builds.sqlite, 2026-12-29; 0/305 overall run Calgyra's Arc, Disengage, or Counterstancing). Cached 2026-12-29: Calgyra's Arc 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "parry",
+    "ranged",
+    "counterstancing",
+    "frenzy-charge",
+    "spear",
+    "theme-pack"
+  ],
+  "primaryIcons": [
+    "Calgyra's Arc",
+    "Disengage",
+    "Counterstancing"
+  ],
+  "keyUniques": [
+    "Calgyra's Arc"
+  ],
+  "entities": [
+    "Calgyra's Arc",
+    "Parry",
+    "Disengage",
+    "Engage",
+    "Counterstancing",
+    "Full Counter",
+    "Reverberating Parry",
+    "Resolute Reprisal",
+    "Swift Interruption",
+    "Shattering Parry",
+    "Ancestral Advantage",
+    "Frenzied Riposte",
+    "Amazon",
+    "Deadeye",
+    "Huntress",
+    "Ranger"
+  ],
+  "flow": [
+    [
+      "Equip [[Calgyra's Arc]] (1 ex)",
+      "Grants <b>Infinite [[Parry]] Range</b> and <code>50% inc Parried Debuff Duration</code>, catching shooters across the screen"
+    ],
+    [
+      "Weave [[Counterstancing]] (<code>d=10</code> Huntress)",
+      "Parrying a Melee Hit boosts your next Projectile Attack by <code>40%</code>; Parrying a Projectile boosts your next Melee Attack by <code>40%</code>"
+    ],
+    [
+      "Cash out with [[Disengage]] or [[Engage]]",
+      "Both consume Parried for a shockwave/explosion and a Frenzy Charge, while [[Ancestral Advantage]] boosts the next Strike or Slam"
+    ]
+  ],
+  "mechanics": [
+    "Every single Parry wheel sits right beside the [[Huntress]]/[[Ranger]] start: [[Counterstancing]] (<code>d=10</code>), [[Full Counter]] (<code>d=13</code>), [[Reverberating Parry]] (<code>d=14</code>), [[Resolute Reprisal]] (<code>d=15</code>, cuts your Heavy Stun buildup decay time in half after parrying), and [[Swift Interruption]] (<code>d=16</code>, <code>12% AS / 6% MS</code>).",
+    "[[Calgyra's Arc]] (<code>1 ex</code>) solves normal Parry's biggest weakness — shooters and kiting mobs — while adding <code>60–100% inc Evasion</code>, <code>60–100 Mana</code>, and <code>10–20 INT</code>.",
+    "[[Disengage]] (confirmed compatible with [[Ancestral Advantage]]) jumps back while making Strikes and Projectiles miss you mid-leap, creating safe parry-reset rhythm."
+  ],
+  "caveats": [
+    "You cannot Evade a Hit you could [[Parry]] — Evasion instead gives an equal chance to avoid Parry's Heavy Stun buildup, so low-Evasion setups risk getting Heavy Stunned during rapid ranged barrages.",
+    "Keep [[Frenzied Riposte]] off [[Parry]], [[Disengage]], and [[Engage]] (cannot support Parried-consumers and <code>1.0.0</code> stops supported skills from applying Parried).",
+    "Ground DoTs and unparryable boss slams bypass [[Parry]] entirely — maintain real Life/Chaos Res/Flask layers."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pack-batch5-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-magi",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": []
+}

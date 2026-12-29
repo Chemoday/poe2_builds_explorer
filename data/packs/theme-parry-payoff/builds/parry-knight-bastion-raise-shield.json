@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "parry-knight-bastion-raise-shield",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bastion of Light: Raise Shield Inflicts Parried",
+  "short": "Anoint Bastion of Light so Raise Shield blinds foes and inflicts Parried, priming Engage and boosted Slams.",
+  "classes": [
+    "Warrior",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Oracle"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/305 builds.sqlite anoint or allocate Bastion of Light, 2026-12-29). Disconnected Oracle notable anointable on any class (Contempt → Fear → Despair). Cached 2026-12-29: Obern's Bastion 1.0 ex (optional alternative granting Bastion of Light on shield). Live poe.ninja not checked.",
+  "tags": [
+    "parry",
+    "raise-shield",
+    "anoint",
+    "blind",
+    "ancestral-boost",
+    "theme-pack"
+  ],
+  "primaryIcons": [
+    "Raise Shield",
+    "Engage",
+    "Ancestral Advantage"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Bastion of Light",
+    "Raise Shield",
+    "Engage",
+    "Ancestral Advantage",
+    "Frenzied Riposte",
+    "Shattering Parry",
+    "Knight of Chitus",
+    "Full Counter",
+    "Obern's Bastion",
+    "Knight",
+    "Oracle",
+    "Warrior",
+    "Druid"
+  ],
+  "flow": [
+    [
+      "Anoint [[Bastion of Light]] (<code>Contempt → Fear → Despair</code>)",
+      "Makes [[Raise Shield]] inflict Parried on Hit and Blinds enemies within 3m every 0.25s while Blocking"
+    ],
+    [
+      "Follow with [[Engage]] + [[Ancestral Advantage]]",
+      "Consumes Parried for an AoE explosion, grants a Frenzy Charge, and Ancestrally Boosts your next Strike or Slam"
+    ],
+    [
+      "Layer shield & Parry scaling",
+      "[[Knight of Chitus]] (<code>d=17</code> Warrior/Duelist) adds Deflection, <code>15% Block</code>, and <code>15% Parried Magnitude</code>; [[Full Counter]] (<code>d=13</code> Warrior) adds duration and AoE"
+    ]
+  ],
+  "mechanics": [
+    "[[Bastion of Light]] is a disconnected [[Oracle]] notable (not reachable by normal pathing from any class start in <code>poe2.sqlite</code>), so any shield build can anoint it via <code>Contempt → Fear → Despair</code> — or equip [[Obern's Bastion]] (<code>1 ex</code> cached) to skip the anoint slot.",
+    "Turns standard [[Raise Shield]] Blocking into a zero-Buckler Parried generator, opening [[Engage]] (confirmed compatible with [[Ancestral Advantage]] via <code>poe2 wiki supports</code>) and [[Frenzied Riposte]] on a follow-up Attack for steady Frenzy Charges and Ancestrally Boosted Slams.",
+    "Note: [[Knight]]/[[Warrior]] start stays far closer to [[Full Counter]] (<code>d=13</code>) and [[Knight of Chitus]] (<code>d=17</code>) than [[Oracle]] (<code>d=21–24</code>)."
+  ],
+  "caveats": [
+    "[[Shattering Parry]] does not appear as compatible with [[Raise Shield]] in static <code>poe2 wiki supports</code> — test in-game whether [[Bastion of Light]] enables it before planning around Armour Break on Raise Shield.",
+    "Patch <code>1.0.0</code> added <i>Supported Skills cannot apply Parried</i> to [[Frenzied Riposte]] — keep it off [[Raise Shield]] and link it only to a separate follow-up Attack.",
+    "Compare with <code>uskill-oberns-bastion-bastion-of-light</code> if you prefer using the shield unique directly instead of spending your amulet anoint."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pack-batch5-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-magi",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": []
+}

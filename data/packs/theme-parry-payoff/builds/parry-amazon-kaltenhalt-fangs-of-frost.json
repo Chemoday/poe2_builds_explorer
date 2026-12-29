@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "parry-amazon-kaltenhalt-fangs-of-frost",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Kaltenhalt Parry: Cold Freeze & Fangs of Frost Burst",
+  "short": "Convert Parry into Cold Freeze buildup, then stab frozen packs with Fangs of Frost for icy explosions.",
+  "classes": [
+    "Huntress",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Amazon",
+    "Pathfinder"
+  ],
+  "category": "spear",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=14 Huntress sc_trade in builds.sqlite, 2026-12-29; 0/305 overall run Fangs of Frost). Cached 2026-12-29: Kaltenhalt 1.0 ex. Live poe.ninja not checked. Distinct from thorns-kaltenhalt-parry-freeze-rondel-enfeeble (shield utility summary) and ground-amazon-spear-floor-painter (ground surfaces).",
+  "tags": [
+    "parry",
+    "cold",
+    "freeze",
+    "spear",
+    "buckler",
+    "theme-pack"
+  ],
+  "primaryIcons": [
+    "Kaltenhalt",
+    "Fangs of Frost",
+    "Consistent Intake"
+  ],
+  "keyUniques": [
+    "Kaltenhalt"
+  ],
+  "entities": [
+    "Kaltenhalt",
+    "Parry",
+    "Fangs of Frost",
+    "Shattering Parry",
+    "Ancestral Advantage",
+    "Frenzied Riposte",
+    "Flashy Parrying",
+    "Consistent Intake",
+    "Full Counter",
+    "Reverberating Parry",
+    "Amazon",
+    "Pathfinder",
+    "Huntress",
+    "Ranger"
+  ],
+  "flow": [
+    [
+      "Equip [[Kaltenhalt]] (1 ex)",
+      "Converts <code>100%</code> of Parry Physical damage to Cold, applies Stun Buildup as Freeze Buildup for Parry, and adds <code>+5% Max Cold Res</code>"
+    ],
+    [
+      "Stack nearby Parry notables",
+      "[[Flashy Parrying]] and [[Consistent Intake]] sit at <code>d=9</code> from [[Huntress]] — no crits while Parrying, more Block, duration, and debuff magnitude"
+    ],
+    [
+      "Shatter with [[Fangs of Frost]]",
+      "Consumes Parried for a frost explosion and Chilled Ground (Quality adds <code>15%</code> chance not to consume Parried) and triggers [[Ancestral Advantage]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Kaltenhalt]] (<code>1 ex</code> cached) turns defensive [[Parry]] into a Cold Freeze primer with <code>80–120% inc Evasion</code>, <code>+40% Cold Res</code>, <code>+5% Max Cold Res</code>, and <code>25–35 Cold Thorns</code>.",
+    "Pairing with [[Fangs of Frost]] (confirmed compatible with [[Ancestral Advantage]] via <code>poe2 wiki supports</code>) creates a self-contained Cold spear loop: Parry → Freeze → frost explosion + Chilled Ground → Ancestrally Boosted follow-up, with <code>15%</code> retention at 20q.",
+    "[[Shattering Parry]] on [[Parry]] adds Armour Break directly into the opening block without spending another button."
+  ],
+  "caveats": [
+    "Verify in-game whether Parry's Freeze buildup reliably Freezes map rares and bosses (boss Freeze thresholds rise after each Freeze).",
+    "Do not put [[Frenzied Riposte]] on [[Fangs of Frost]] (already consumes Parried) or [[Parry]] (<code>1.0.0</code> prevents supported skills from applying Parried)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-pack-batch5-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-magi",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": []
+}

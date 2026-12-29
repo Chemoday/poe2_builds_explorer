@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "parry-master-gladiator-bloodied-stance",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Targe Parry Gladiator: Arcane Wave & Gore Explosions",
+  "short": "Parry with a Targe to trigger Arcane Wave, then spend Parried with Bloodied Blade for gore bursts and stances.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof in builds.sqlite (Duelist sc_trade n=28): SpinToGamba (Master at Arms L96, non-chase, 16,367 EHP, 2,851 Life / 728 ES, 114 Spirit) runs Gladiator's Prowess + Engage + Parry; ShirubaCharioto (Knight L93, non-chase, 48,279 EHP) runs Bloodied Blade + Engage. Arcane Parry itself is 0/305 in builds.sqlite (not yet checked live). Cached 2026-12-29: Sable Edge 66.4 ex, Greentusk 5.0 ex, Ryslatha's Coil 3.0 ex, Beira's Anguish 2.0 ex, The Surrender 1.0 ex.",
+  "tags": [
+    "parry",
+    "targe",
+    "stance",
+    "bleed",
+    "arcane-parry",
+    "theme-pack"
+  ],
+  "primaryIcons": [
+    "Bloodied Blade",
+    "Gladiator's Prowess",
+    "Arcane Parry"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Bloodied Blade",
+    "Gladiator's Prowess",
+    "Arcane Parry",
+    "Parry",
+    "Engage",
+    "Shattering Parry",
+    "Ancestral Advantage",
+    "Frenzied Riposte",
+    "Weapon Mastery: Determination",
+    "Full Counter",
+    "Counterstancing",
+    "Sable Edge",
+    "Greentusk",
+    "Master at Arms",
+    "Knight",
+    "Duelist"
+  ],
+  "flow": [
+    [
+      "Equip a Targe + [[Arcane Parry]]",
+      "Patch <code>1.0.0</code> Targes grant [[Parry]] natively; imbued [[Arcane Parry]] triggers an AoE Arcane Wave that applies Parried and grants Mana Leech"
+    ],
+    [
+      "Extend Parried with [[Master at Arms]]",
+      "[[Weapon Mastery: Determination]] adds <code>+1s</code> Parried duration; [[Full Counter]] (<code>d=9</code> Duelist) adds <code>30%</code> more duration and <code>20%</code> Parry AoE"
+    ],
+    [
+      "Detonate into Blood & Sand Stance",
+      "[[Bloodied Blade]] and [[Gladiator's Prowess]] consume Parried (or Frenzy Charges from [[Engage]]) for Bleeding gore explosions and Sand Disks"
+    ],
+    [
+      "Chain [[Ancestral Advantage]]",
+      "Confirmed compatible with [[Bloodied Blade]], [[Gladiator's Prowess]], and [[Engage]] — boosts your next Strike or Slam after consuming Parried"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0</code> fundamentally upgraded Parry melee builds: <b>Targes now grant [[Parry]] instead of Raise Shield</b>, and Duelist's new [[Arcane Parry]] Spirit skill spreads Parried in an AoE wave while imbuing weapons with Mana Leech.",
+    "Non-chase refs prove the stance/Parry core works without T0 chase items: <i>SpinToGamba</i> (L96 [[Master at Arms]], <code>16,367 EHP</code>) pairs [[Gladiator's Prowess]] with [[Engage]] and [[Parry]] using cheap uniques ([[Sable Edge]] 66.4 ex, [[Greentusk]] 5 ex), while <i>ShirubaCharioto</i> (L93 [[Knight]], <code>48,279 EHP</code>) links [[Bloodied Blade]] + [[Engage]].",
+    "[[Frenzied Riposte]] on a filler Attack provides extra Frenzy Charges to keep [[Bloodied Blade]] and [[Gladiator's Prowess]] exploding during unparryable boss phases."
+  ],
+  "caveats": [
+    "[[Bloodied Blade]] and [[Gladiator's Prowess]] already consume Parried, so [[Frenzied Riposte]] cannot support them (and <code>1.0.0</code> blocks it from applying Parried if socketed on [[Parry]]).",
+    "[[Arcane Parry]] shows <code>0/305</code> in <code>builds.sqlite</code> — verify its imbue charge time and AoE wave reach in-game before dropping backup Frenzy Charge generation.",
+    "<i>Atziris_First_Cousin</i> (85k EHP) is excluded from starter ratings because it wears <code>Rite of Passage</code> (~164 div cached)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-pack-batch5-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-magi",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: SpinToGamba (Master at Arms L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Xenorai-7105/SpinToGamba",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: ShirubaCharioto (Knight L93)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lure-0054/ShirubaCharioto",
+      "kind": "ninja"
+    }
+  ]
+}

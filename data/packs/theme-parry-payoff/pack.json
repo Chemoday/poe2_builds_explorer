@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-parry-payoff",
+  "title": "Theme: Parry as an Offense Button",
+  "description": "5 cross-class Parry-payoff builds across Infiltrator, Knight/Oracle, Master at Arms, and Amazon: Silverthorne Critical Weakness (n=1 Mullematsch proof), Bastion of Light Raise Shield anoint, Bloodied Blade & Gladiator's Prowess on 1.0.0 Targes with Arcane Parry (SpinToGamba proof), Calgyra's Arc infinite-range Counterstancing, and Kaltenhalt Freeze-Parry with Fangs of Frost.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}

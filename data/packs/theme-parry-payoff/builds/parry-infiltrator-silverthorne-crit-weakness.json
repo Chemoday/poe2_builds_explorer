@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "parry-infiltrator-silverthorne-crit-weakness",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Silverthorne Parry: 10 Critical Weakness Stacks & Armour Break",
+  "short": "Parry attacks to pile 10 Critical Weakness stacks and break Armour, priming targets for heavy follow-up crits.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "R1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Pro Proof in builds.sqlite: n=1 Shadow sc_trade (Mullematsch, Infiltrator L94, 17,596 EHP, 1,550 Life / 0 ES, 100 Spirit, non-chase). Cached 2026-12-29: Silverthorne 1.0 ex (optional upgrade Pale Sovereign's Demand 12.12 div floor, The Fall of the Axe 0.95 div). Live poe.ninja combo not checked.",
+  "tags": [
+    "parry",
+    "critical-weakness",
+    "armour-break",
+    "buckler",
+    "budget-core",
+    "theme-pack"
+  ],
+  "primaryIcons": [
+    "Silverthorne",
+    "Parry",
+    "Shattering Parry"
+  ],
+  "keyUniques": [
+    "Silverthorne"
+  ],
+  "entities": [
+    "Silverthorne",
+    "Parry",
+    "Shattering Parry",
+    "Outmaneuver",
+    "Frenzied Riposte",
+    "Deadly Resolve",
+    "Steadfast II",
+    "Surprise Attack",
+    "Reprieve",
+    "Critical Weakness",
+    "Consistent Intake",
+    "Reverberating Parry",
+    "Infiltrator",
+    "Shadow"
+  ],
+  "flow": [
+    [
+      "Equip [[Silverthorne]] (1 ex)",
+      "Parrying applies <b>10 stacks of [[Critical Weakness]]</b> and grants <code>100% inc Parry Damage</code>"
+    ],
+    [
+      "Link [[Parry]] for setup & defence",
+      "[[Shattering Parry]] breaks Armour on Parried; [[Steadfast II]] and [[Deadly Resolve]] reward channelling"
+    ],
+    [
+      "Cash out on a follow-up Attack",
+      "Attack into Parried + Broken Armour + 10 [[Critical Weakness]] stacks; put [[Frenzied Riposte]] on this separate Attack for Frenzy Charges"
+    ]
+  ],
+  "mechanics": [
+    "[[Silverthorne]] (<code>1 ex</code> cached) turns every successful [[Parry]] into an offensive primer: <code>10 stacks</code> of [[Critical Weakness]], <code>100% increased Parry Damage</code>, <code>60–100% inc Evasion</code>, and <code>+(10–15)% all Elemental Resistances</code>.",
+    "Confirmed via <code>poe2 wiki supports</code>: [[Parry]] accepts [[Shattering Parry]] (Breaks Armour when inflicting Parried), [[Deadly Resolve]], [[Steadfast II]], [[Surprise Attack]], and [[Reprieve]] — all used live by <i>Mullematsch</i> (L94 [[Infiltrator]], <code>17,596 EHP</code>).",
+    "[[Consistent Intake]] (<code>d=13</code> from [[Shadow]]) prevents Critical Hits against you while Parrying and adds <code>15% inc Parried Debuff Magnitude</code>; [[Reverberating Parry]] (<code>d=21</code>) widens Parry AoE by <code>20%</code>."
+  ],
+  "caveats": [
+    "Patch <code>1.0.0</code> added <i>Supported Skills cannot apply Parried</i> to [[Frenzied Riposte]] — never socket it into [[Parry]] itself; put it on a separate follow-up Attack instead.",
+    "<i>Mullematsch</i> relies on optional upgrades (<code>Pale Sovereign's Demand</code> 12.12 div floor, <code>The Fall of the Axe</code> 0.95 div, <code>Prism of Belief</code>, <code>Heart of the Well</code>) kept out of <code>keyUniques</code>; rare weapon not compared in PoB2.",
+    "Pure spell/ground-DoT bosses leave few parryable Hits — verify alternate crit/Armour Break uptime for Pinnacle phases."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-pack-batch5-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-magi",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Mullematsch (Infiltrator L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Mullematsch-1240/Mullematsch",
+      "kind": "ninja"
+    }
+  ]
+}
