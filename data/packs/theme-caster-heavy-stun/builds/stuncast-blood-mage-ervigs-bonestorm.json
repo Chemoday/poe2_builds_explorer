@@ -18,7 +18,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Rare on ladder (poe.ninja, 2026-12-29, chars not opened): Ervig's Cane + Bonestorm on Blood Mage is 1/8,220 (Bonestorm alone is 2,053/8,220 = 25%; Ervig's Cane alone 1/8,220; Practical Magic 21/8,220; global counts: Relentless Stun 27, Stun II 77, Overpowering Fury 2). Cached price: Ervig's Cane 1.0 ex (poe2scout 2026-12-29).",
+  "statusNote": "Rare on ladder (poe.ninja, 2026-12-29, chars not opened): Ervig's Cane + Bonestorm on Blood Mage is 1/8,220 (Bonestorm alone is 2,053/8,220 = 25%; Ervig's Cane alone 1/8,220; Practical Magic 21/8,220; Blood Mage counts: Relentless Stun 27/8,220, Stun II 77/8,220, Overpowering Fury 2/8,220). Cached price: Ervig's Cane 1.0 ex (poe2scout 2026-12-29).",
   "tags": [
     "Rare on ladder",
     "Player request",
@@ -50,6 +50,7 @@
     "Crimson Power",
     "Whispers of the Flesh",
     "Sunder the Flesh",
+    "Temporal Chains",
     "Zone of Control",
     "Perfect Opportunity"
   ],
@@ -63,8 +64,8 @@
       "Physical damage grants <b>50% more</b> Heavy Stun buildup natively; 15% base Crit already built in (no need for [[Sunder the Flesh]] on it)"
     ],
     [
-      "Prime Daze via [[Whispers of the Flesh]] + [[Zone of Control]]",
-      "<code>d=12</code> from Witch start: Curses Hinder -> [[Ervig's Cane]] turns Hinder into <b>Daze (+50% more Stun Buildup for 8s)</b>"
+      "Prime Daze with any Curse (e.g. [[Temporal Chains]]) + [[Zone of Control]]",
+      "<code>d=12</code> from Witch start: Curses Hinder -> [[Ervig's Cane]] turns Hinder into <b>Daze (+50% more Stun Buildup for 8s)</b>; [[Whispers of the Flesh]] then adds >=15% Life Reserved on those cursed targets"
     ],
     [
       "Pay off the Heavy Stun",

@@ -69,7 +69,7 @@
     ]
   ],
   "mechanics": [
-    "Both Lich nodes charge per cast. A normal spell pays for one hit, a volcano pays for up to 16 of its own sprays plus one for every Slam.",
+    "Both Lich nodes charge per cast. A normal spell pays for one hit, a volcano pays for up to 16 of its own sprays plus one for each Slam, up to 10 Slams.",
     "Together the two nodes are 1.30 x 1.40 = <b>82% more damage</b>, before the 15% from [[Practical Magic]].",
     "[[Furious Slam]] has 60% more Stun Buildup built in. Going between human and bear also keeps [[Bear's Roar]] active: 40% Stun Buildup after a Shapeshift, <code>d=17</code> from the Witch start.",
     "[[Mauling Stuns]] is also <code>d=17</code>: 40% Stun Buildup within 2 metres."
@@ -77,7 +77,7 @@
   "caveats": [
     "The main risk: it is not tested that the sprays keep the bonus paid at the cast. If only the first eruption gets it, the idea loses most of its damage.",
     "Do not replace the bear with [[Falling Thunder]]: that Slam consumes your Power Charges, and [[Price of Power]] needs them.",
-    "Casting returns you to human form, and the Slam needs 0.4 seconds more after each change. Place all volcanoes first, then stay a bear."
+    "A volcano is destroyed after 10 Slams. Casting returns you to human form, and the Slam needs 0.4 seconds more after each change. Place all volcanoes first, then stay a bear."
   ],
   "profile": {
     "dmg": 4,

@@ -72,9 +72,9 @@
     "On the way from the Sorceress start: [[Concussive Attack]] (<code>d=15</code>, 15% Stun Buildup) and [[Enhancing Attacks]] (<code>d=19</code>, 12% Spell damage per different attack)."
   ],
   "caveats": [
-    "The key point is not tested: does the node really raise the [[Volcano]] limit? Check it first, the skill tooltip shows the limit.",
+    "The key point is not tested: does the node really raise the [[Volcano]] limit? Check it first, the skill tooltip shows the limit. PoB2 does not add the volcanoes for you.",
     "The Slam uses weapon damage. A caster hits weakly and fills the stun bar slowly, so look for Stun Buildup on the quarterstaff.",
-    "Placing 5 volcanoes takes time. This is a boss and Rare setup, on normal packs place one or two.",
+    "Each volcano is destroyed after 10 Slams. Placing 5 of them takes time. This is a boss and Rare setup, on normal packs place one or two.",
     "[[Volcano]] is a Strength gem. Plan the attribute on gear."
   ],
   "profile": {

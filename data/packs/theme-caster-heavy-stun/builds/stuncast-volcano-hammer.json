@@ -73,7 +73,8 @@
   "caveats": [
     "You scale two things: the weapon hit for the stun and Spell or Fire damage for the volcano. Put damage into the spell and only Stun Buildup into the Slam.",
     "The channel makes only the first eruption stronger, not the sprays. Tap the spell and go back to the hammer.",
-    "A boss that leaves the volcanoes takes only the Slam. After a Heavy Stun the next one is harder for a while."
+    "A volcano is destroyed after 10 Slams. A boss that leaves the volcanoes takes only the Slam.",
+    "After a Heavy Stun the next one is harder for a while."
   ],
   "profile": {
     "dmg": 4,
