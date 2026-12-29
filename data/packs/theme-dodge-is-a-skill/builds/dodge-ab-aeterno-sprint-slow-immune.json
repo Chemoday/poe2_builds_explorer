@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-ab-aeterno-sprint-slow-immune",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ab Aeterno: Avoid-All-Hits Dodge & Slow-Immune Sprint",
+  "short": "12-ex boots (30% ms, 200–250% def) make Dodge Roll avoid ALL Hits and Sprint immune to Slows — trade-off is 4s Overencumbered after rolling!",
+  "classes": [
+    "Ranger",
+    "Shadow",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Infiltrator",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "physical"
+  ],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Ab Aeterno buffed to 30% ms). Cached 2026-12-29: Ab Aeterno 12.0 ex, Edyrn's Tusks 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "Dodge Roll",
+    "Sprint"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ab Aeterno",
+    "Running Assault",
+    "Edyrn's Tusks",
+    "Unwavering Stance"
+  ],
+  "keyUniques": [
+    "Ab Aeterno",
+    "Edyrn's Tusks"
+  ],
+  "entities": [
+    "Ranger",
+    "Pathfinder",
+    "Shadow",
+    "Infiltrator",
+    "Warrior",
+    "Titan",
+    "Ab Aeterno",
+    "Running Assault",
+    "Edyrn's Tusks",
+    "Unwavering Stance",
+    "Legionstride"
+  ],
+  "flow": [
+    [
+      "Equip 1.0.0 [[Ab Aeterno]] (12 ex)",
+      "30% ms, 200–250% inc Armour/Evasion/ES, Dodge Roll avoids ALL Hits"
+    ],
+    [
+      "Sprint cleanly through slows",
+      "Speed is Unaffected by Slows while Sprinting (cancels Overencumbered during Sprint!)"
+    ],
+    [
+      "Add Heavy-Stun safety",
+      "[[Running Assault]] (Pathfinder) or [[Edyrn's Tusks]] (1 ex): Cannot be Heavy Stunned while Sprinting"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Ab Aeterno]] became flat <code>30% ms</code> (divineable on old copies!). Because Overencumbered applies a stacking <code>10% Slow</code> (<code>poe2.sqlite</code> keywords), staying in Sprint completely ignores that self-slow while [[Running Assault]] or [[Edyrn's Tusks]] blocks Sprint Heavy Stuns.",
+    "Huge safety net on boss mechanics that normally bypass standard Dodge Roll Hit-type filters (verify ground DoTs still hurt — <i>\"avoids all Hits\"</i> does NOT avoid DoTs!)."
+  ],
+  "caveats": [
+    "<b>Do NOT pair with [[Bulwark]] or [[Future-Past]]</b> — both disable avoiding Hits while Dodge Rolling (see trap card!).",
+    "Repeated rolling stacks and refreshes 4s Overencumbered whenever you stop Sprinting to cast or attack."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-decree-of-flight-es-guard-bank",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Decree of Flight: Dodge-Roll Missing-ES Guard Bank",
+  "short": "4-ex boots (30% ms, 20–30% faster Dodge Roll) grant Guard = 10–20% of missing ES on every Dodge Roll — max Guard scales off max ES instead of Life!",
+  "classes": [
+    "Sorceress",
+    "Druid",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Oracle",
+    "Deadeye"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (also worn by Poppsies L96 Oracle, 9.8k EHP, and wnkjds L96 Acolyte, 34.1k EHP in builds.sqlite). Cached 2026-12-29: Decree of Flight 4.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Dodge Roll",
+    "Guard"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Decree of Flight",
+    "Ghost Dance",
+    "Ghostmarch"
+  ],
+  "keyUniques": [
+    "Decree of Flight"
+  ],
+  "entities": [
+    "Sorceress",
+    "Disciple of Varashta",
+    "Druid",
+    "Oracle",
+    "Ranger",
+    "Deadeye",
+    "Decree of Flight",
+    "Ghost Dance",
+    "Ghostmarch"
+  ],
+  "flow": [
+    [
+      "Stack high maximum Energy Shield",
+      "Raises [[Decree of Flight]]'s Guard cap from Life to maximum ES!"
+    ],
+    [
+      "Take a chunk -> Dodge Roll",
+      "20–30% faster roll converts 10–20% of missing ES into 4s Guard buffer"
+    ],
+    [
+      "Layer [[Ghost Dance]]",
+      "Consumes Ghost Shrouds on Hit to refill real ES behind the Guard shield"
+    ]
+  ],
+  "mechanics": [
+    "For <code>4 ex</code>, [[Decree of Flight]] packs <code>30% ms</code>, <code>150–200% Armour/ES</code>, <code>20–30% faster Dodge Roll</code>, AND solves the biggest weakness of low-Life ES builds (Guard normally caps off max Life — these boots flip the cap to <b>maximum ES</b>!).",
+    "On <code>CI</code> (1 HP) ES casters, normal Guard items are unusable; [[Decree of Flight]] turns Dodge Roll into a genuine thousands-HP Guard button."
+  ],
+  "caveats": [
+    "Only converts <b>missing</b> ES — rolling at full ES generates 0 Guard, and DoT ticks bypass ES recharge unless mitigated.",
+    "Only one Guard buff is active at a time (the strongest stays)."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

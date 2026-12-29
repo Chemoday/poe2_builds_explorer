@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-trap-sprint-heavy-stun-and-legacy-boots",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Sprint Heavy-Stun One-Shots & Legacy 1.0.0 Sprint Boots",
+  "short": "Sprinting without Running Assault / Edyrn's Tusks opens you to instant Heavy Stuns — and pre-1.0.0 Gloomform/Legionstride lack their Sprint bonuses!",
+  "classes": [
+    "Ranger",
+    "Monk",
+    "Shadow",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Invoker",
+    "Infiltrator",
+    "Titan"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic & patch trap from poe2.sqlite + patch_feed 1.0.0 (Gloomform, Legionstride, Edyrn's Tusks, Unwavering Stance). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Sprint",
+    "Legacy Item",
+    "Stun"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Legionstride",
+    "Gloomform",
+    "Edyrn's Tusks",
+    "Unwavering Stance"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ranger",
+    "Monk",
+    "Shadow",
+    "Warrior",
+    "Legionstride",
+    "Gloomform",
+    "Edyrn's Tusks",
+    "Unwavering Stance",
+    "Running Assault"
+  ],
+  "flow": [
+    [
+      "Sprint into ranged packs bare",
+      "Hits during Sprint inflict Heavy Stun buildup and knock you flat"
+    ],
+    [
+      "Take [[Unwavering Stance]] on a Sprint speed build",
+      "Halves Sprint Movement Speed bonus (reduces Heavy Stun buildup to 35%)"
+    ],
+    [
+      "Buy pre-1.0.0 [[Legionstride]] / [[Gloomform]]",
+      "Patch 1.0.0: Existing items were NOT updated with Sprint bonuses!"
+    ]
+  ],
+  "mechanics": [
+    "Always pair Sprint-scaling setups with [[Running Assault]] (Pathfinder) or [[Edyrn's Tusks]] (1 ex: <code>Cannot be Heavy Stunned While Sprinting</code>) rather than relying purely on [[Unwavering Stance]] (which halves your Sprint speed bonus and still lets big multi-hits build 35% Heavy Stun).",
+    "Both [[Legionstride]] (<code>+20% ms, +100% Block while Sprinting</code>) and [[Gloomform]] (<code>Double Evasion while Sprinting</code>) are non-retroactive <code>1.0.0</code> reworks."
+  ],
+  "caveats": [
+    "Check the exact Trade2 wording before buying [[Gloomform]] or [[Legionstride]], and verify how <code>Agility</code> interacts with incoming Sprint Heavy Stun buildup in game."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-trap-ab-aeterno-vs-bulwark-future-past",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Ab Aeterno Conflicts With Bulwark & Future-Past",
+  "short": "Ab Aeterno says 'Dodge Roll avoids all Hits', while Bulwark & Future-Past prevent avoiding damage/Hits — wasting your 12-ex boots or keystone!",
+  "classes": [
+    "Ranger",
+    "Shadow",
+    "Warrior",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Infiltrator",
+    "Titan",
+    "Chronomancer"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic conflict from poe2.sqlite exact wording (Ab Aeterno vs Bulwark vs Future-Past). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Keystone Conflict",
+    "Dodge Roll"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ab Aeterno",
+    "Bulwark",
+    "Future-Past"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ranger",
+    "Shadow",
+    "Warrior",
+    "Sorceress",
+    "Ab Aeterno",
+    "Bulwark",
+    "Future-Past"
+  ],
+  "flow": [
+    [
+      "Equip [[Ab Aeterno]] (12 ex)",
+      "Grants: Dodge Roll avoids all Hits"
+    ],
+    [
+      "Take [[Bulwark]] or reserve [[Future-Past]]",
+      "Both explicitly state Dodge Roll CANNOT avoid Damage / Hits!"
+    ],
+    [
+      "Pick ONE philosophy",
+      "Pure avoidance ([[Ab Aeterno]]) OR deliberate soak ([[Bulwark]] + [[Future-Past]])"
+    ]
+  ],
+  "mechanics": [
+    "[[Ab Aeterno]] relies on Dodge Roll avoiding all Hits, while [[Bulwark]] (<i>\"Dodge Roll cannot Avoid Damage\"</i>) and [[Future-Past]] (<i>\"prevents you from avoiding Hits while Dodge Rolling\"</i>) explicitly override avoidance to trigger on-Hit effects — never stack them expecting free avoidance plus 30% DR."
+  ],
+  "caveats": [
+    "Also remember: [[Ab Aeterno]] only avoids <b>Hits</b> — ground DoTs, Ignited Ground, and Chaos beams still damage you mid-roll."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

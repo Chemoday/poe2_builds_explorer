@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-surefooted-sigil-agility-sprint-buffs",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Surefooted Sigil Leap -> Agility + Sprint-Only Defences!",
+  "short": "1-ex amulet grants Agility on landing from any Leap — activating Sprint bonuses IN COMBAT: Double Evasion (Gloomform), +100% Block (Legionstride), +20% ms!",
+  "classes": [
+    "Monk",
+    "Ranger",
+    "Shadow",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Pathfinder",
+    "Infiltrator",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite exact keyword (Agility grants the benefits of Sprinting until you move 6m!). Archetype ref: Grimdawnbetter (Monk/Invoker L97, 21.9k EHP, uses Surefooted Sigil + Leap Slam; carries non-starter Pale Sovereign's Demand ~4,560 ex, so not budget Pro Proof). Cached 2026-12-29: Surefooted Sigil 1.0 ex, Legionstride 1.0 ex, Gloomform 1.0 ex, Edyrn's Tusks 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Agility",
+    "Sprint"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Grimdawnbetter (Invoker L97, ref)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/rafaelk27-7909/Grimdawnbetter",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Surefooted Sigil",
+    "Legionstride",
+    "Gloomform",
+    "Edyrn's Tusks"
+  ],
+  "keyUniques": [
+    "Surefooted Sigil",
+    "Legionstride",
+    "Gloomform"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Ranger",
+    "Pathfinder",
+    "Shadow",
+    "Infiltrator",
+    "Warrior",
+    "Titan",
+    "Surefooted Sigil",
+    "Legionstride",
+    "Gloomform",
+    "Edyrn's Tusks",
+    "Leap Slam",
+    "Running Assault"
+  ],
+  "flow": [
+    [
+      "Leap with [[Surefooted Sigil]] (1 ex)",
+      "Landing grants Agility (counts as Sprinting until you move 6m!) + +1m Dodge Roll"
+    ],
+    [
+      "Trigger Sprint-only uniques in combat",
+      "[[Gloomform]] (1.0.0): Double Evasion + Blind + Shadow Illusion; [[Legionstride]] (1.0.0): +100% Block & +20% ms"
+    ],
+    [
+      "Layer Heavy-Stun protection",
+      "[[Edyrn's Tusks]] or [[Running Assault]] prevents Heavy Stun while Sprinting/Agility is active"
+    ]
+  ],
+  "mechanics": [
+    "<code>poe2.sqlite</code> keywords confirm: <b>Agility</b> <i>\"grants you the benefits of Sprinting while active... lasts until you move 6 metres\"</i>. That turns [[Surefooted Sigil]] (1 ex) + [[Leap Slam]] into an in-combat switch for every <code>1.0.0</code> Sprint-buff rework ([[Gloomform]] Double Evasion, [[Legionstride]] +100% Block & +20% ms)!",
+    "You also gain <code>+50% increased Evasion Rating if you've Dodge Rolled Recently</code> right out of the same amulet slot."
+  ],
+  "caveats": [
+    "Buy <b><code>1.0.0</code> copies</b> of [[Gloomform]] and [[Legionstride]] — existing pre-1.0 versions do not carry the Sprint modifiers.",
+    "Verify in game whether Agility inherits the <i>penalty</i> of Sprinting (Heavy Stun vulnerability) — add [[Edyrn's Tusks]] / [[Running Assault]] just in case!"
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-cast-on-dodge-lingering-illusion-loop",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cast on Dodge + Lingering Illusion + Ghostmarch Trigger Loop",
+  "short": "Every Dodge Roll drops a Power-Charge decoy (Lingering Illusion), charges Cast on Dodge Energy, and Ghostmarch (1 ex) lets you phase right through packs!",
+  "classes": [
+    "Sorceress",
+    "Shadow",
+    "Ranger",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Infiltrator",
+    "Deadeye",
+    "Gemling Legionnaire"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + PoB2 Data/Skills/act_int.lua (Cast on Dodge: Meta, Persistent, Buff, GeneratesEnergy, TriggersOtherSkill). Cached 2026-12-29: Ghostmarch 1.0 ex, Surefooted Sigil 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Meta Gem",
+    "Dodge Roll",
+    "Power Charge"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Cast on Dodge",
+    "Lingering Illusion",
+    "Ghostmarch",
+    "Surefooted Sigil"
+  ],
+  "keyUniques": [
+    "Ghostmarch",
+    "Surefooted Sigil"
+  ],
+  "entities": [
+    "Sorceress",
+    "Chronomancer",
+    "Shadow",
+    "Infiltrator",
+    "Ranger",
+    "Deadeye",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Cast on Dodge",
+    "Lingering Illusion",
+    "Ghostmarch",
+    "Surefooted Sigil",
+    "Decree of Flight"
+  ],
+  "flow": [
+    [
+      "Roll through enemies via [[Ghostmarch]] (1 ex)",
+      "15% ms, +17–23% Chaos Res, Dodge Roll passes straight through monsters"
+    ],
+    [
+      "Generate decoy + Energy",
+      "[[Lingering Illusion]] drops a killable decoy (-> Power Charge Remnant); [[Cast on Dodge]] gains Energy"
+    ],
+    [
+      "Auto-fire socketed Spells",
+      "Full Energy triggers curses, Frost Bomb, Snap, or utility spells with zero cast animation"
+    ]
+  ],
+  "mechanics": [
+    "Rolling stops being dead movement time: [[Ghostmarch]] prevents body-block deaths in dense rituals/breaches, [[Lingering Illusion]] taunts damage and feeds free Power Charges, and [[Cast on Dodge]] (<code>act_int.lua</code>: <code>Meta, GeneratesEnergy, TriggersOtherSkill</code>) turns those rolls straight into triggered Spells.",
+    "Pair with [[Surefooted Sigil]] (<code>+1m Dodge Roll</code>, <code>50% inc Evasion</code>) or [[Decree of Flight]] (<code>20–30% faster roll</code>) if you prefer Guard over phasing."
+  ],
+  "caveats": [
+    "Confirm in game how much Energy per roll [[Cast on Dodge]] grants — heavy high-cooldown spells will trigger slowly without extra Energy/CDR investment.",
+    "Pure boss DPS drops off if you have to spam rolls purely to cast."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

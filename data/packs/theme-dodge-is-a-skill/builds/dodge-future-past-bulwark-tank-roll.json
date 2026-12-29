@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge-future-past-bulwark-tank-roll",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hinekora's Future-Past + Bulwark: Deliberate Hit-Soaking Roll",
+  "short": "Flip Dodge Roll from avoiding into soaking: Bulwark gives 30% less Hit damage while rolling, and Future-Past restores Full Life + prevents death on roll hits!",
+  "classes": [
+    "Warrior",
+    "Druid",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Oracle",
+    "Chronomancer"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH10",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite exact keystone/gem wording (Bulwark + Future-Past). Note: Future-Past is also referenced on sorc-21 Chronomancer. Cached 2026-12-29: Hinekora's Will 58.1 ex optional upgrade. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Keystone",
+    "Dodge Roll",
+    "Cheat Death"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Bulwark",
+    "Future-Past",
+    "Hinekora's Will"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Druid",
+    "Oracle",
+    "Sorceress",
+    "Chronomancer",
+    "Bulwark",
+    "Future-Past",
+    "Hinekora's Will",
+    "Decree of Flight"
+  ],
+  "flow": [
+    [
+      "Allocate [[Bulwark]] keystone",
+      "Dodge Roll cannot avoid damage, but grants 30% LESS damage taken from Hits while rolling"
+    ],
+    [
+      "Reserve [[Future-Past]]",
+      "During Foresight, getting Hit while Dodge Rolling restores you to Full Life BEFORE hit + Sight Beyond Sight!"
+    ],
+    [
+      "Optional [[Hinekora's Will]] (58 ex)",
+      "33% chance to keep cooldowns + 1000% Recoup Speed on soaked hits"
+    ]
+  ],
+  "mechanics": [
+    "Normally [[Bulwark]] feels dangerous (losing hit avoidance on Dodge Roll) — [[Future-Past]] turns that exact drawback into a cheat-death window: roll <i>into</i> telegraphed boss slams during Foresight to heal to Full Life right before impact and take <code>30% less</code> hit damage!",
+    "Even between Foresight windows, [[Bulwark]] protects against otherwise unblockable/unavoidable AoE hits during rolls."
+  ],
+  "caveats": [
+    "<b>Strict anti-synergy:</b> NEVER equip [[Ab Aeterno]] with [[Bulwark]] or [[Future-Past]] (see trap card!).",
+    "Missing the Foresight window means eating an un-avoided slam with only 30% DR — test cooldown pacing before relying on it in Hardcore."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-dodge-is-a-skill-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
