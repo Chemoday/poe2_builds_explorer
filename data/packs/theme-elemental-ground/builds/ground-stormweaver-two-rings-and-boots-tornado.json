@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-stormweaver-two-rings-and-boots-tornado",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Two Rings and a Pair of Boots",
+  "short": "You have two ring slots and need three elements. The third one falls out of 1 ex boots.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 4 of 5,517 Stormweavers wear Wake of Destruction (poe.ninja, 2026-12-29). 1 opened, main skill Tornado. Cached prices: Pass 15 ex, Respite 30 ex, boots 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Wind",
+    "Storm",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Tornado",
+    "Wake of Destruction",
+    "Berek's Respite",
+    "Berek's Pass"
+  ],
+  "keyUniques": [
+    "Wake of Destruction",
+    "Berek's Respite",
+    "Berek's Pass"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Tornado",
+    "Wake of Destruction",
+    "Berek's Respite",
+    "Berek's Pass",
+    "Lundara's Gale",
+    "Berek's Grip",
+    "Stormwalker",
+    "Sunsplinter",
+    "Byrnabas"
+  ],
+  "flow": [
+    [
+      "[[Berek's Respite]] + [[Berek's Pass]]",
+      "Ignited and Chilled count as always on"
+    ],
+    [
+      "[[Wake of Destruction]]",
+      "You drop real Shocked Ground while moving"
+    ],
+    [
+      "[[Tornado]]",
+      "Absorbs all three elements"
+    ],
+    [
+      "[[Lundara's Gale]]",
+      "Extra twisters that also use the ground"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0: all Wind skills that benefit from Elemental Ground can now use all three elements at once. The boots replace the expensive [[Berek's Grip]] (77 ex), so the whole element package costs about 46 ex.",
+    "Real Shocked Ground does something the ring cannot: you can stand on it. [[Stormwalker]] (<code>d=18</code> from the Sorceress start) gives 15% of damage as extra Lightning while you do.",
+    "Storm_Mancerka plays exactly this with [[Sunsplinter]] and [[Byrnabas]]: 5.3k Energy Shield and 18.6k EHP at level 89, no Mageblood."
+  ],
+  "caveats": [
+    "The trail appears only while you move. Cast, step, cast; standing still for 8 seconds loses the third element.",
+    "The boots roll no Life and only 10% Movement Speed.",
+    "[[Tornado]] is limited to one at a time without extra limit, so the elements matter more than cast speed."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Storm_Mancerka (Lv89 Stormweaver)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Deathrow3456-4029/Storm_Mancerka",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

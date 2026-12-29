@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-master-fire-trail-fan-the-flames",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Walk Fire, Spin Fire",
+  "short": "Birth of Fury leaves burning ground behind every step. Cyclone burns in it and every hit on an Ignited enemy explodes.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "76 of 56,566 Masters at Arms wear Birth of Fury with Cyclone, and 615 characters of all classes link Cyclone and Fan The Flames II (poe.ninja, 2026-12-29). 1 opened. Not tested in game as a whole.",
+  "tags": [
+    "Rare on ladder",
+    "Wind",
+    "Fire",
+    "Ignite"
+  ],
+  "primaryIcons": [
+    "Birth of Fury",
+    "Cyclone",
+    "Fan The Flames II",
+    "Flamewalker"
+  ],
+  "keyUniques": [
+    "Birth of Fury"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Birth of Fury",
+    "Cyclone",
+    "Fan The Flames II",
+    "Flamewalker",
+    "Wake of Destruction"
+  ],
+  "flow": [
+    [
+      "[[Birth of Fury]]",
+      "Grants [[Flamewalker]]: Ignited Ground with every step"
+    ],
+    [
+      "[[Cyclone]]",
+      "Takes the Fire element, +50% as Fire"
+    ],
+    [
+      "Ground Ignites enemies",
+      "Ignites from the trail can Spread"
+    ],
+    [
+      "[[Fan The Flames II]]",
+      "Hits on Ignited targets explode in a cone"
+    ]
+  ],
+  "mechanics": [
+    "[[Birth of Fury]] was reworked in 1.0.0 and now grants the skill for free. At gem level 20 the trail alone is based on 1,172-1,758 Fire damage.",
+    "[[Fan The Flames II]] supports Wind skills that Hit. It wants enemies that already burn, which is exactly what the ground does before your blade arrives.",
+    "The boots also give 20% Movement Speed, Life, Fire Resistance and immunity to Flammability, so they are a real pair of boots and not only a trick."
+  ],
+  "caveats": [
+    "Bosses walk or teleport out of the fire. Bring a second source of Ignite.",
+    "You cannot wear [[Wake of Destruction]] at the same time: both are boots.",
+    "Links on the opened character differ from this list; the explosion part comes from gem data."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Spinandwinning (Lv98 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DavidsHepp-5925/Spinandwinning",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

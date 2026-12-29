@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-ritualist-three-berek-rings-cyclone",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Three Rings, Three Elements: Berek Cyclone",
+  "short": "Only a Ritualist has a third ring slot, and there are exactly three Berek rings. Cyclone is boosted by all three grounds without any ground.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 14,486 Ritualists wear all three Berek rings (poe.ninja, 2026-12-29). Both opened, both have Cyclone linked; one shows Rain of Steel as main skill. Cached prices: Grip 77 ex, Pass 15 ex, Respite 30 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Wind",
+    "Three Rings",
+    "Elemental"
+  ],
+  "primaryIcons": [
+    "Berek's Grip",
+    "Berek's Pass",
+    "Berek's Respite",
+    "Cyclone"
+  ],
+  "keyUniques": [
+    "Berek's Grip",
+    "Berek's Pass",
+    "Berek's Respite"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Berek's Grip",
+    "Berek's Pass",
+    "Berek's Respite",
+    "Cyclone",
+    "Unfurled Finger",
+    "Mystic Attunement",
+    "Intricate Sigils",
+    "Wildwood Persistence",
+    "Perpetual Motion"
+  ],
+  "flow": [
+    [
+      "[[Unfurled Finger]]",
+      "+1 Ring Slot"
+    ],
+    [
+      "[[Berek's Grip]] + [[Berek's Pass]] + [[Berek's Respite]]",
+      "Counts as Shocked, Chilled and Ignited Ground"
+    ],
+    [
+      "[[Cyclone]]",
+      "+50% extra damage per element, 150% in total"
+    ],
+    [
+      "[[Mystic Attunement]]",
+      "25% more from the rings themselves"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0: all Wind skills that benefit from Elemental Ground can now use all three elements at once. Before that patch three rings made little sense; now every ring is another 50% of damage gained as extra Lightning, Cold or Fire.",
+    "[[Mystic Attunement]] gives 25% increased bonuses from rings and amulets, so the Resistances and attributes on the rings grow too: each ring carries two Resistances in the implicit and again in the explicit.",
+    "Both live owners took the same ascendancy path: [[Intricate Sigils]], [[Mystic Attunement]], [[Unfurled Finger]], [[Wildwood Persistence]]. The three rings cost about 122 ex together, roughly a third of a Divine."
+  ],
+  "caveats": [
+    "EHP is modest: 12.7k and 13.8k on the two opened characters, both without Energy Shield.",
+    "All three ring slots are gone, so Life, flat damage and Chaos Resistance must come from elsewhere.",
+    "A Ritualist starts far from the sword clusters; [[Perpetual Motion]] is still worth the trip for a channelled skill."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "HateThatIloveYOu (Lv92 Ritualist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tyurrew-3564/HateThatIloveYOu",
+      "kind": "ninja"
+    },
+    {
+      "label": "Hydrocyclonic (Lv91 Ritualist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Brakmek-2387/Hydrocyclonic",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

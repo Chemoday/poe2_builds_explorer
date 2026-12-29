@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-stormweaver-eye-of-winter-gallery",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shoot the Eye Through Everything",
+  "short": "Eye of Winter gains 50% of damage per ground type it flies over. A Stormweaver can lay all three with infusions.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 15 of 5,517 Stormweavers use Eye of Winter (poe.ninja, 2026-12-29). 1 opened; it triggers the Eye and does not build around ground. The ground part is not tested in game.",
+  "tags": [
+    "Rare on ladder",
+    "Cold",
+    "Infusion",
+    "Projectile"
+  ],
+  "primaryIcons": [
+    "Eye of Winter",
+    "Ice Nova",
+    "Persistent Ground II",
+    "Frostwalker"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Eye of Winter",
+    "Ice Nova",
+    "Persistent Ground II",
+    "Frostwalker",
+    "Ball Lightning",
+    "Lightning Warp",
+    "Stormwalker",
+    "Flamewalker",
+    "Cast on Elemental Ailment"
+  ],
+  "flow": [
+    [
+      "[[Ice Nova]] + Cold Infusion",
+      "Chilled Ground"
+    ],
+    [
+      "[[Ball Lightning]] + Fire Infusion",
+      "Ignited Ground"
+    ],
+    [
+      "[[Lightning Warp]] on an enemy",
+      "Shocked Ground"
+    ],
+    [
+      "[[Eye of Winter]]",
+      "Shards gain up to 150% extra damage"
+    ]
+  ],
+  "mechanics": [
+    "The Eye does not hit by itself; it sprays shards in a spiral, and the first shard hit on a target deals 400% more damage. Base crit chance is 12%.",
+    "[[Persistent Ground II]] keeps the floor alive much longer and makes it end only by its timer, so you paint first and shoot several Eyes.",
+    "Standing in your own paint pays too: [[Frostwalker]], [[Stormwalker]] and [[Flamewalker]] give 15% of damage as extra each, all <code>d=18</code> from the Sorceress start."
+  ],
+  "caveats": [
+    "2 second cast time and 195 Mana at gem level 20. The usual answer is a trigger: PokotanFirst puts it in [[Cast on Elemental Ailment]].",
+    "Shard damage is low per hit, so flat damage and extra damage matter more than one big multiplier.",
+    "Berek's rings do nothing here: the Eye is not a Wind skill. See the trap card."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "PokotanFirst (Lv97 Stormweaver)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/pokotarun-3402/PokotanFirst",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

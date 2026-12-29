@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-ritualist-three-berek-rings-twister",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Three Rings, Spear Version: Triple-Element Twister",
+  "short": "The same three rings on the spear skill that was made for elemental ground. Nobody on the ladder plays it.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "spear",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 characters. Only 2 of 14,486 Ritualists own the three rings, both were opened and neither has Twister; 197 Ritualists use Twister without them (poe.ninja, 2026-12-29). Not tested in game.",
+  "tags": [
+    "True Sleeper",
+    "Wind",
+    "Three Rings",
+    "Spear"
+  ],
+  "primaryIcons": [
+    "Twister",
+    "Whirling Slash",
+    "Berek's Grip",
+    "Berek's Respite"
+  ],
+  "keyUniques": [
+    "Berek's Grip",
+    "Berek's Pass",
+    "Berek's Respite"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Twister",
+    "Whirling Slash",
+    "Berek's Grip",
+    "Berek's Respite",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Fan The Flames II",
+    "Trinity"
+  ],
+  "flow": [
+    [
+      "Three Berek rings",
+      "All three ground boosts, always on"
+    ],
+    [
+      "[[Whirling Slash]] x3",
+      "Builds a stage 3 Whirlwind"
+    ],
+    [
+      "[[Twister]]",
+      "Consumes it: more Twisters, 80% more damage per stage"
+    ],
+    [
+      "Every Twister",
+      "+150% of damage as extra elements"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0: all Wind skills that benefit from Elemental Ground can now use all three elements at once. [[Twister]] has the Wind tag and the elemental ground interaction, so the ring line applies to it word for word.",
+    "The Whirlwind left by [[Whirling Slash]] also takes the elements, and [[Twister]] consumes it. Both halves of the combo are boosted by the same rings.",
+    "Elemental support links that fit in game data: [[Elemental Armament II]], [[Elemental Focus]], [[Fan The Flames II]]. [[Trinity]] is easy to keep up when all three elements are present."
+  ],
+  "caveats": [
+    "1.0.0 nerfed [[Twister]]: 171% attack damage at gem level 20 (was 232%), and Twisters fired together hit the same target only once per second. This is why few people play it.",
+    "Three setup hits before each big volley. On a moving boss that is the real cost.",
+    "[[Elemental Focus]] stops you from inflicting Elemental Ailments, so do not pair it with plans that need Ignite."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

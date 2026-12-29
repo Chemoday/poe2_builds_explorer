@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-invoker-makes-his-own-floor",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Invoker Who Brings His Own Floor",
+  "short": "Freeze something and Chilled Ground appears; activate a Mark and Shocked Ground appears. Then spin through both.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "66 of 1,038 Invokers (6.4%) have both Cyclone and Charged Mark; 177 use Cyclone (poe.ninja, 2026-12-29). So it is a known build on a small ascendancy. 1 opened.",
+  "tags": [
+    "Pro Proof",
+    "Wind",
+    "Mark",
+    "Crit"
+  ],
+  "primaryIcons": [
+    "Cyclone",
+    "I am the Blizzard...",
+    "Charged Mark",
+    "Elemental Expression"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Cyclone",
+    "I am the Blizzard...",
+    "Charged Mark",
+    "Elemental Expression",
+    "Freezing Mark",
+    "...and Scatter Them to the Winds",
+    "Magnified Area II",
+    "Rage III",
+    "Close Combat II",
+    "Elemental Armament II",
+    "Eternal Mark",
+    "Mageblood"
+  ],
+  "flow": [
+    [
+      "[[I am the Blizzard...]]",
+      "Chilled Ground whenever you Freeze"
+    ],
+    [
+      "[[Freezing Mark]] + [[Charged Mark]]",
+      "Shocked Ground when the Mark activates"
+    ],
+    [
+      "[[Cyclone]]",
+      "Picks up both elements"
+    ],
+    [
+      "[[...and Scatter Them to the Winds]]",
+      "Melee crits trigger [[Elemental Expression]]"
+    ]
+  ],
+  "mechanics": [
+    "No Berek rings and no special boots: the ascendancy and one support gem create the ground, so all gear slots stay free.",
+    "[[I am the Blizzard...]] also gives 15% of damage as extra Cold. Fast Cyclone crits then fire [[Elemental Expression]] on top.",
+    "Karkus shows the finished form: 6.5k Energy Shield and 59.2k EHP, with [[Magnified Area II]], [[Rage III]], [[Close Combat II]] and [[Elemental Armament II]] on [[Cyclone]], and [[Eternal Mark]] on the Mark."
+  ],
+  "caveats": [
+    "Everything starts with a Freeze. Bosses resist it longer, so expect to open without the Cold ground.",
+    "The 59k EHP includes [[Mageblood]]; do not expect it on a starter.",
+    "A Monk needs Strength for the sword and for [[Cyclone]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Karkus (Lv97 Invoker)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/karkuspl-1092/Karkus",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

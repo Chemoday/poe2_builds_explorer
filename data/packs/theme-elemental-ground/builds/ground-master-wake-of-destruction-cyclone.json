@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-master-wake-of-destruction-cyclone",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cyclone in 1 Exalted Boots",
+  "short": "Cyclone moves you, the boots drop Shocked Ground when you move, and the ground boosts Cyclone.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 68 characters of all classes combine Wake of Destruction and Cyclone, against 6,314 Masters at Arms with Cyclone (poe.ninja, 2026-12-29). 1 opened, Cyclone is his main skill.",
+  "tags": [
+    "Rare on ladder",
+    "Wind",
+    "Budget",
+    "Starter"
+  ],
+  "primaryIcons": [
+    "Wake of Destruction",
+    "Cyclone",
+    "Greentusk",
+    "Perpetual Motion"
+  ],
+  "keyUniques": [
+    "Wake of Destruction",
+    "Greentusk"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Wake of Destruction",
+    "Cyclone",
+    "Greentusk",
+    "Perpetual Motion",
+    "Sable Edge",
+    "Rapid Attacks II",
+    "Close Combat II",
+    "Ancestral Call II",
+    "Burgeon II",
+    "Momentum",
+    "Berek's Grip"
+  ],
+  "flow": [
+    [
+      "[[Cyclone]]",
+      "You are always moving"
+    ],
+    [
+      "[[Wake of Destruction]]",
+      "Shocked Ground for 8 s under your feet"
+    ],
+    [
+      "[[Cyclone]] overlaps it",
+      "+50% of damage as Lightning, and it Shocks"
+    ],
+    [
+      "[[Greentusk]] + Leech",
+      "Sustain while spinning"
+    ]
+  ],
+  "mechanics": [
+    "The loop feeds itself: the skill that needs the ground is the skill that lays it. The boots also add up to 30-50 Lightning damage to Attacks.",
+    "This is the starter version of the Berek ring build. Ring slots stay free for Life, Resistances and damage.",
+    "SpinToGamba plays it without Mageblood: [[Greentusk]], [[Sable Edge]], 16.4k EHP, with [[Rapid Attacks II]], [[Close Combat II]], [[Ancestral Call II]], [[Burgeon II]] and [[Momentum]] on [[Cyclone]]."
+  ],
+  "caveats": [
+    "Only 10% Movement Speed on the boots.",
+    "Spinning in place on a boss may not refresh the trail everywhere; circle instead.",
+    "[[Berek's Grip]] gives the same element without losing the boot slot, so plan the swap once you can pay 77 ex."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "SpinToGamba (Lv96 Master at Arms)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Xenorai-7105/SpinToGamba",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

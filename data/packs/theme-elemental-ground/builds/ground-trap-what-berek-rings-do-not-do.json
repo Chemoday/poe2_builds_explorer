@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "ground-trap-what-berek-rings-do-not-do",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: What Berek's Rings Do Not Do",
+  "short": "The rings pretend that ground is there. Three follow-up ideas need ground that really is there.",
+  "classes": [
+    "Huntress",
+    "Sorceress",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Ritualist",
+    "Stormweaver",
+    "Master at Arms"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Eye of Winter and The Taming: verified in game data and 1.0.0 notes. Catalysing Elements: reading of the text, not tested. Ladder counts (poe.ninja, 2026-12-29).",
+  "tags": [
+    "Trap",
+    "Wind",
+    "Rings"
+  ],
+  "primaryIcons": [
+    "Berek's Grip",
+    "Eye of Winter",
+    "Catalysing Elements",
+    "The Taming"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Sorceress",
+    "Duelist",
+    "Ritualist",
+    "Stormweaver",
+    "Master at Arms",
+    "Berek's Grip",
+    "Eye of Winter",
+    "Catalysing Elements",
+    "The Taming",
+    "Stormwalker",
+    "Wake of Destruction",
+    "Birth of Fury",
+    "Blade Conduit",
+    "Ice Nova"
+  ],
+  "flow": [
+    [
+      "[[Berek's Grip]] and friends",
+      "Only Wind skills that can be boosted"
+    ],
+    [
+      "[[Eye of Winter]]",
+      "Not a Wind skill: no effect"
+    ],
+    [
+      "[[Catalysing Elements]]",
+      "Asks for an allied ground surface"
+    ],
+    [
+      "[[Stormwalker]] and similar",
+      "You must stand on real ground"
+    ]
+  ],
+  "mechanics": [
+    "[[Eye of Winter]] interacts with elemental ground but carries no Wind tag in the game data, so the ring line cannot apply.",
+    "[[Catalysing Elements]] triggers when a skill is boosted <i>by an allied Elemental Ground Surface</i>. The rings say <i>count as being boosted</i>. By the text there is no surface, so expect no discharge.",
+    "[[The Taming]] is no longer a shortcut: 1.0.0 changed it from always to a 25-50% chance per element, and it costs about 2.8 div."
+  ],
+  "caveats": [
+    "Real ground for these ideas: [[Wake of Destruction]], [[Birth of Fury]] (both are boots, choose one), [[Blade Conduit]], [[Ice Nova]] with a Cold Infusion.",
+    "3 Masters at Arms link [[Catalysing Elements]] while wearing [[Berek's Grip]]. We did not open them, so the no-discharge reading still needs an in-game test."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-elemental-ground-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
