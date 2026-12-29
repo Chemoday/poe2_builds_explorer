@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-aegis-aurora-cast-on-block-ward",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Aegis Aurora / The Surrender + Cast on Block + Iron Ward",
+  "short": "Channel Resonating Shield to Block all blockable hits — triggering Cast on Block, Iron Ward spike novas, and 2% Armour as ES (or 4% Life on Block).",
+  "classes": [
+    "Duelist",
+    "Monk",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Acolyte of Chayula",
+    "Warbringer"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite; Cast on Block + Magma Barrier archetype seen in builds.sqlite (Manifester L96 Acolyte, 29.6k EHP — wears non-starter Pale Sovereign's Demand ~4,560 ex, so not a budget Pro Proof). Cached 2026-12-29: Aegis Aurora 30.0 ex, The Surrender 1.0 ex, The Anvil 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Block",
+    "Cast on Block",
+    "Trigger"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Manifester (Acolyte L96, Cast on Block ref)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/goldhuan-6701/Manifester",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Aegis Aurora",
+    "The Surrender",
+    "Cast on Block",
+    "Iron Ward"
+  ],
+  "keyUniques": [
+    "Aegis Aurora",
+    "The Surrender"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Monk",
+    "Acolyte of Chayula",
+    "Warrior",
+    "Warbringer",
+    "Aegis Aurora",
+    "The Surrender",
+    "Cast on Block",
+    "Iron Ward",
+    "Resonating Shield",
+    "Magma Barrier",
+    "The Anvil",
+    "Hunker Down",
+    "Vigilance"
+  ],
+  "flow": [
+    [
+      "Channel [[Resonating Shield]]",
+      "Keeps Shield raised to Block all blockable hits and strips enemy Armour"
+    ],
+    [
+      "Recover on every Block",
+      "[[Aegis Aurora]] (30 ex): 2% Armour as ES over 4s + 5% max Cold Res; budget [[The Surrender]] (1 ex): 4% max Life instantly"
+    ],
+    [
+      "Fire counters automatically",
+      "[[Cast on Block]] triggers socketed Spells; [[Iron Ward]] fires stored prevented Phys dmg as a spike nova"
+    ]
+  ],
+  "mechanics": [
+    "[[Aegis Aurora]] (30 ex) turns high Armour + ES into regenerating Block sustain alongside <code>+15–25% all Ele Res</code> and <code>+5% max Cold Res</code>; on Life builds, [[The Surrender]] (1 ex) delivers instant <code>4% max Life per Block</code>.",
+    "Layering [[Magma Barrier]] (`1.0.0`: fixed as a Shield Skill, CDR scales imbuement) grants passive Block Chance, Endurance Charges, and lava sprays while [[Iron Ward]] punishes heavy Physical hits."
+  ],
+  "caveats": [
+    "Note that [[Aegis Aurora]] recovers ES <b>over 4 seconds</b> (not instant like PoE1!) — watch burst chains and unblockable ground DoTs.",
+    "[[The Anvil]] (<code>+5–10% max Block</code>) costs <code>10% reduced Movement Speed & Skill Speed</code> — skip if you prefer fluid clear."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

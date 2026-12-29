@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-torchoak-step-totem-ignite-bomber",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Torchoak Step Totem-Life Fire Thorns & Ignite Bomber",
+  "short": "New 1.0.0 boots (1 ex): Totems gain 80–100% of max Life as Fire Thorns and Ignite enemies in 2m using 160–200% of Totem max Life as Base Fire.",
+  "classes": [
+    "Warrior",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Titan",
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (New Unique item: Torchoak Step). Cached 2026-12-29: Torchoak Step 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 New",
+    "Totem",
+    "Ignite",
+    "Thorns"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Torchoak Step",
+    "Crown of the Pale King",
+    "Briarpatch"
+  ],
+  "keyUniques": [
+    "Torchoak Step"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Titan",
+    "Druid",
+    "Shaman",
+    "Torchoak Step",
+    "Retaliation",
+    "Spiked Armour"
+  ],
+  "flow": [
+    [
+      "Equip [[Torchoak Step]] (1 ex)",
+      "20–30% faster Totem Placement + Fire Resistance + Armour"
+    ],
+    [
+      "Stack Totem maximum Life",
+      "Totems gain 80–100% max Life as Fire Thorns damage automatically"
+    ],
+    [
+      "Drop Totems into packs",
+      "2m pulsing Ignite aura calculated from 160–200% of Totem max Life as Base Fire damage"
+    ]
+  ],
+  "mechanics": [
+    "Added in <code>1.0.0</code>, [[Torchoak Step]] bypasses weapon and spell flat damage completely — scaling **Ignite Magnitude** and **Totem maximum Life** turns every placed Totem into a Fire Thorns decoy that Ignites within 2m.",
+    "Warbringer/Titan/Shaman all bring strong Totem and defensive passive access around the bottom-left tree, leaving your own character free to kite and dodge."
+  ],
+  "caveats": [
+    "Check in game whether player Thorns modifiers (like [[Briarpatch]] crit or [[Spiked Armour]]) apply to <i>Totem</i> Fire Thorns — tooltip explicitly says <i>\"Totems gain Fire Thorns\"</i>, so do not assume player-only Thorns nodes scale the Ignite aura.",
+    "2m Ignite radius is tight against mobile bosses; resummon Totems aggressively on top of stationary targets."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

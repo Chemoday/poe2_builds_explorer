@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-trap-cat-o-nine-tails-and-dreadfist-impale",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Cat O' Nine Tails Non-Flask Cap & Dreadfist Impale Lock",
+  "short": "Cat O' Nine Tails blocks Leech/Regen/Block recovery above Low Life — and Dreadfist crits cannot Extract Impale (1.0.0 universal rule).",
+  "classes": [
+    "Warrior",
+    "Druid",
+    "Monk",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Shaman",
+    "Martial Artist",
+    "Master at Arms"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified mechanic traps from poe2.sqlite exact unique text + patch_feed 1.0.0 (Dreadfist Impale rule). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Thorns",
+    "Impale",
+    "Recovery"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Cat O' Nine Tails",
+    "Dreadfist",
+    "The Surrender",
+    "Vengeance"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Druid",
+    "Monk",
+    "Duelist",
+    "Cat O' Nine Tails",
+    "Dreadfist",
+    "The Surrender",
+    "Vengeance",
+    "Belly of the Beast"
+  ],
+  "flow": [
+    [
+      "Equip [[Cat O' Nine Tails]] for 8–12% Life Thorns",
+      "Its mod locks ALL non-Flask Life recovery at Low Life (35% HP)"
+    ],
+    [
+      "Watch [[Vengeance]] & [[The Surrender]] stall",
+      "Thorns Leech, Life Regen, and Block Life recovery stop working above 35% HP"
+    ],
+    [
+      "Crit with [[Dreadfist]] on Impale builds",
+      "1.0.0 rule: Critical Hits inflict Impale -> those same crits CANNOT Extract Impale"
+    ]
+  ],
+  "mechanics": [
+    "[[Cat O' Nine Tails]] silently bricks sustain layers like [[Vengeance]] (10% Thorns leeched as Life), [[The Surrender]] (4% Life on Block), and passive Life Regen above Low Life — only <b>Flasks</b> (e.g. [[Belly of the Beast]]) bypass it.",
+    "In <code>1.0.0</code>, GGG removed the explicit <i>\"Critical Hits cannot Extract Impale\"</i> line from new [[Dreadfist]] drops because it is now a universal Impale rule (<code>poe2.sqlite</code> still prints the legacy line)."
+  ],
+  "caveats": [
+    "Never assume high flat Thorns from [[Cat O' Nine Tails]] pays for itself if a single hit chunks past your 35% Low-Life ceiling.",
+    "If using [[Dreadfist]], extract Impales with a separate non-crit skill (never rely on crits to consume their own Impale)."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-smith-serles-grit-runic-tempering",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Smith of Kitava Serle's Grit + Runic Tempering Thorns",
+  "short": "Channel Runic Tempering plates to feed Serle's Grit (+40–50 to 80–100 Phys Thorns per plate), Spiked Plates (100% inc), and Crown of the Pale King.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite. Cached 2026-12-29: Serle's Grit 1.0 ex, Crown of the Pale King 1.0 ex, Briarpatch 1.0 ex (3 ex core + unpriced rares -> budget 4). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Thorns",
+    "Runic Plates",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Serle's Grit",
+    "Runic Tempering",
+    "Crown of the Pale King",
+    "Spiked Plates"
+  ],
+  "keyUniques": [
+    "Serle's Grit",
+    "Crown of the Pale King",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Warbringer",
+    "Serle's Grit",
+    "Runic Tempering",
+    "Spiked Plates",
+    "Revenge",
+    "Crown of the Pale King",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Spiked Armour",
+    "Iron Ward"
+  ],
+  "flow": [
+    [
+      "Channel [[Runic Tempering]]",
+      "Imbues Armour with Runic Plates that prevent damage and deal AoE Thorns backlash on Hit"
+    ],
+    [
+      "Scale flat Thorns with [[Serle's Grit]]",
+      "Adds (40–50) to (80–100) Physical Thorns per Runic Plate + 40% max quality"
+    ],
+    [
+      "Multiply via [[Spiked Plates]] + [[Revenge]]",
+      "Body Armour grants 100% inc Thorns + 10% Item Armour as Phys Thorns; [[Crown of the Pale King]] hits all Hit types"
+    ]
+  ],
+  "mechanics": [
+    "[[Crown of the Pale King]] (1 ex) unlocks Thorns retaliation against <b>all Hits</b> (projectiles and spells, not just melee), while [[Briarpatch]] (1 ex) adds <code>+25% to Thorns Critical Hit Chance</code> alongside [[Spiked Armour]] (50% chance to ignore enemy Armour).",
+    "Add [[Iron Ward]] to store prevented Physical damage and release a spike nova, plus [[Scavenged Plating]] when breaking enemy Armour for extra Armour and Thorns stacks."
+  ],
+  "caveats": [
+    "[[Runic Tempering]] is a Channelling skill (interruptible and slow clear while standing still) — test whether Runic Plate count + Empower chance on [[Serle's Grit]] feel smooth against fast ranged packs.",
+    "Do not confuse with pure [[Thorns]]-free Armour stacking: [[Spiked Plates]] requires high-Armour Body Armour + [[Revenge]] to pay off."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

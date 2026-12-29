@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-prized-pain-barbs-quill-burst-striker",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Active Thorns Striker: Prized Pain + Barbs II + Quill Burst",
+  "short": "Retaliate once via Crown of the Pale King, then trigger Barbs II + Quill Burst + Prized Pain on every melee Strike — Konrad_Cyclone L92 ref gear.",
+  "classes": [
+    "Monk",
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Martial Artist",
+    "Master at Arms",
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept + gear inspiration from builds.sqlite (Konrad_Cyclone L92 Monk/Martial Artist, 29.0k EHP, wears Dreadfist + Briarpatch + Scavenged Plating; carries non-starter Split Personality ~1,754 ex, so not a budget Pro Proof). Cached 2026-12-29: Prized Pain 2.0 ex, Dreadfist 1.0 ex, Briarpatch 1.0 ex, Crown of the Pale King 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Thorns",
+    "Melee Strike",
+    "Quill Burst"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Konrad_Cyclone (Martial Artist L92, ref gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/KonradGodel-3713/Konrad_Cyclone",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Prized Pain",
+    "Dreadfist",
+    "Briarpatch",
+    "Quill Burst"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "Dreadfist",
+    "Briarpatch",
+    "Crown of the Pale King"
+  ],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Duelist",
+    "Master at Arms",
+    "Warrior",
+    "Titan",
+    "Prized Pain",
+    "Dreadfist",
+    "Briarpatch",
+    "Crown of the Pale King",
+    "Barbs II",
+    "Quill Burst",
+    "Thornskin II",
+    "Scavenged Plating",
+    "Spiked Armour",
+    "Vengeance"
+  ],
+  "flow": [
+    [
+      "Trigger a Thorns Retaliation",
+      "[[Crown of the Pale King]] retaliates against any Hit (spells/projectiles included)"
+    ],
+    [
+      "Spam melee Strikes with [[Barbs II]] + [[Quill Burst]]",
+      "Applies Thorns directly to struck targets and bursts Thorns in an AoE"
+    ],
+    [
+      "Layer [[Prized Pain]] + [[Scavenged Plating]]",
+      "15–25% Thorns-on-hit + Armour-Break Thorns stacks + [[Dreadfist]] flat Thorns & Crit Impale"
+    ]
+  ],
+  "mechanics": [
+    "Passive Thorns fails against slow attacks — [[Barbs II]] (Strikes) and [[Quill Burst]] (AoE burst on Melee Hit) convert one Retaliation into rapid offensive Thorns procs, boosted by [[Thornskin II]] on a Persistent Buff.",
+    "[[Dreadfist]] (1 ex) adds <code>20–31 to 32–49</code> flat Physical Thorns + <code>20–30% inc Crit Dmg Bonus</code> alongside [[Briarpatch]] (<code>+25% Thorns Crit Chance</code>)."
+  ],
+  "caveats": [
+    "<b>Impale trap:</b> [[Dreadfist]]'s <code>Critical Hits inflict Impale</code> automatically forbids those same crits from extracting Impale (<code>1.0.0</code> universal rule) — use a separate non-crit skill if extracting Impale!",
+    "<code>1.0.0</code> removed <code>Barbs III</code> from the drop pool; [[Prized Pain]] adds <code>10% Mana Cost as Extra Life Cost</code>."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-druid-rough-carapace-cat-o-nine-tails",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shapeshifted Druid Rough Carapace + Cat O' Nine Tails",
+  "short": "Stack max Life into 16–20% flat Physical Thorns (Rough Carapace 8% + Cat O' Nine Tails 8–12%) while Shapeshifted — huge Low-Life recovery caveat.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Oracle"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite. Cached 2026-12-29: Cat O' Nine Tails 1.0 ex, Crown of the Pale King 1.0 ex, Briarpatch 1.0 ex, Belly of the Beast 2.0 ex (5 ex core + unpriced rares -> budget 4). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Thorns",
+    "Shapeshift",
+    "Max Life"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Cat O' Nine Tails",
+    "Rough Carapace",
+    "Belly of the Beast",
+    "Briarpatch"
+  ],
+  "keyUniques": [
+    "Cat O' Nine Tails",
+    "Crown of the Pale King",
+    "Briarpatch",
+    "Belly of the Beast"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "Cat O' Nine Tails",
+    "Rough Carapace",
+    "Crown of the Pale King",
+    "Briarpatch",
+    "Belly of the Beast",
+    "Spiked Armour",
+    "Thornhide"
+  ],
+  "flow": [
+    [
+      "Shapeshift with [[Rough Carapace]]",
+      "Passive notable adds Physical Thorns equal to 8% of maximum Life while Shapeshifted"
+    ],
+    [
+      "Equip [[Cat O' Nine Tails]]",
+      "Adds +120–200 Life and 8–12% of max Life as Phys Thorns (16–20% combined!)"
+    ],
+    [
+      "Cover hits & Flask sustain",
+      "[[Crown of the Pale King]] (all Hits) + [[Belly of the Beast]] (instant/Overflow Life Flasks) bypass belt cap"
+    ]
+  ],
+  "mechanics": [
+    "Combining [[Rough Carapace]] (<code>8% max Life</code>) with [[Cat O' Nine Tails]] (<code>8–12% max Life</code>) turns pure Life stacking into massive flat Physical Thorns without needing Armour or Runic Plates.",
+    "[[Belly of the Beast]] (2 ex) directly patches [[Cat O' Nine Tails]]'s downside: its <code>Life Recovery from Flasks is instant</code> + <code>Overflow</code> explicitly works past Low Life because the belt only blocks <i>non-Flask</i> recovery above Low Life!"
+  ],
+  "caveats": [
+    "<b>Major survivability risk:</b> [[Cat O' Nine Tails]] blocks Leech, Regen, and Recoup above Low Life (35% HP) — relying solely on Life Flasks above 35% leaves you vulnerable to Chaos hits and Bleed/Poison spikes (<code>surv: 2</code>).",
+    "Drop [[Cat O' Nine Tails]] if you prefer full-HP recovery with [[Vengeance]] (10% Thorns leeched as Life), keeping only [[Rough Carapace]] + rare Life belt."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

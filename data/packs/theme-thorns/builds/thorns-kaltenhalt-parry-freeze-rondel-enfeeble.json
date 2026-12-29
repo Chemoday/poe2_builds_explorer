@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-kaltenhalt-parry-freeze-rondel-enfeeble",
+  "legacyId": null,
+  "kind": "build",
+  "title": "1-ex Parry/Block Utility: Kaltenhalt, Rondel de Ezo & Alkem Eira",
+  "short": "Ultra-budget buckler/shield engine: Kaltenhalt freezes on Parry (+5% max Cold Res), Rondel de Ezo applies Enfeeble on Block, Alkem Eira recoups Mana.",
+  "classes": [
+    "Huntress",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Ritualist",
+    "Amazon",
+    "Pathfinder"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "spear",
+    "tech"
+  ],
+  "round": "TH4",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite. Cached 2026-12-29: Kaltenhalt 1.0 ex, Rondel de Ezo 1.0 ex, Alkem Eira 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Parry",
+    "Block",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Kaltenhalt",
+    "Rondel de Ezo",
+    "Alkem Eira",
+    "Arcane Parry"
+  ],
+  "keyUniques": [
+    "Kaltenhalt",
+    "Rondel de Ezo",
+    "Alkem Eira"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Amazon",
+    "Ranger",
+    "Pathfinder",
+    "Kaltenhalt",
+    "Rondel de Ezo",
+    "Alkem Eira",
+    "Parry",
+    "Arcane Parry",
+    "Curse on Block",
+    "Retaliation",
+    "Vigilance"
+  ],
+  "flow": [
+    [
+      "Equip [[Kaltenhalt]] (+ [[Arcane Parry]])",
+      "Converts 100% Parry Phys to Cold and Stun Buildup to Freeze Buildup (+5% max Cold Res, Cold Thorns)"
+    ],
+    [
+      "Swap/choose [[Rondel de Ezo]]",
+      "100% increased Block vs Projectiles + automatic Enfeeble Curse on Block"
+    ],
+    [
+      "Alternative: [[Alkem Eira]] + [[Curse on Block]]",
+      "Damage Blocked Recouped as Mana while Block energy fires socketed Curses"
+    ]
+  ],
+  "mechanics": [
+    "Three 1-ex unique shields solve entirely different defensive holes without heavy Armour: [[Kaltenhalt]] turns Stun-scaling [[Parry]] into Cold Freeze procs (plus <code>Arcane Wave</code> from [[Arcane Parry]] applying Parried + Mana Leech!), [[Rondel de Ezo]] shuts down ranged packs with projectile Block + free Enfeeble, and [[Alkem Eira]] sustains high-cost skills via Blocked-damage Mana Recoup.",
+    "On [[Curse on Block]] meta-gem setups, blocking generates Energy to auto-curse packs with zero button presses."
+  ],
+  "caveats": [
+    "Active [[Parry]] still builds <b>Heavy Stun</b> on you and prevents Evading blockable hits — never rely on it alone against unblockable AoE slams.",
+    "[[Kaltenhalt]]'s <code>25 to 35 Cold Thorns</code> is tiny late-game; pick it for Freeze-on-Parry and <code>+5% max Cold Res</code>, not flat Thorns DPS."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
