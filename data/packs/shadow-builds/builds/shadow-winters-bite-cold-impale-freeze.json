@@ -61,7 +61,8 @@
     "Skitterbots",
     "Vivisection",
     "Shuriken",
-    "Opening Blows"
+    "Opening Blows",
+    "Stolen Sight"
   ],
   "flow": [
     [
@@ -105,9 +106,60 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-winters-bite-cold-impale-freeze.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (38 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Specialty Sapper",
+            "distance": "d=15",
+            "note": "Hazards have 10% Surpassing Chance to Rearm / Electrocute you inflict with Hazards can be Consumed an additional time / Freeze you inflict w..."
+          },
+          {
+            "name": "Shuriken",
+            "distance": "d=15",
+            "note": "You can apply +2 Maximum Impales on targets / 25% Surpassing chance to extract an additional Impale"
+          },
+          {
+            "name": "Vivisection",
+            "distance": "d=20 · Anoint alt",
+            "note": "Anoint: Disgust -> Fear -> Paranoia — You can apply +5 Maximum Impales on targets"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c0d) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "You have Stolen Sight while a Blinded enemy is in your Presence / Enemies Blinded by you have 30% reduced Critical Hit Chance"
+          },
+          {
+            "name": "Target: Maligaro's Workshop",
+            "distance": "Ascendancy",
+            "note": "• Impales inflicted are Spectral / • Chaos area damage dealt when Extracting Impales inflicts Neurotoxin / You discovered Maligaro's Worksho..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c0d",
+      "kind": "pob"
+    }
+  ]
 }

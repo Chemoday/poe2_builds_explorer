@@ -12,7 +12,9 @@
     "Deadeye"
   ],
   "category": "bow",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
@@ -83,9 +85,55 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-4-blazing-vortex-chaining-the-flame-of-hope.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (36 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Avatar of Fire",
+            "distance": "d=28",
+            "note": "75% of Damage Converted to Fire Damage; Deal no Non-Fire Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bf9) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Avidity",
+            "distance": "Ascendancy",
+            "note": "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+          },
+          {
+            "name": "Thrilling Chase",
+            "distance": "Ascendancy",
+            "note": "Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled"
+          },
+          {
+            "name": "Endless Munitions",
+            "distance": "Ascendancy",
+            "note": "Skills fire an additional Projectile"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf9",
+      "kind": "pob"
+    }
+  ]
 }

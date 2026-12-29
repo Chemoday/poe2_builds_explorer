@@ -91,8 +91,53 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-lich-chayulas-grasp-three-curses.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34cab",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (33 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "10% increased Curse Magnitudes / 20% increased Area of Effect of Curses / Enemies you Curse are Hindered, with 15% reduced Movement Speed"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          },
+          {
+            "name": "Master of Hexes",
+            "distance": "d=16",
+            "note": "18% increased Curse Magnitudes / 25% reduced Curse Duration"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Lich)",
+        "goal": "Allocated in Proximate PoB (34cab) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Incessant Cacophony",
+            "distance": "Ascendancy",
+            "note": "You can apply an additional Curse / Curses you inflict have infinite Duration"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

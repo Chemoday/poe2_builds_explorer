@@ -12,7 +12,9 @@
     "Deadeye"
   ],
   "category": "spear",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -82,9 +84,50 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-18-spear-of-solaris-called-shots-quipolatl-s-thesis.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (35 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Everlasting Glory",
+            "distance": "d=23 · Anoint alt",
+            "note": "Anoint: Disgust -> Ire -> Suffering — Skills have a 15% chance to not consume Glory"
+          },
+          {
+            "name": "Thrill of the Fight",
+            "distance": "d=28 · Anoint alt",
+            "note": "Anoint: Despair -> Envy -> Suffering — Consuming Glory grants you 3% increased Attack damage per Glory consumed for 6 seconds, up to 60%"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bee) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Called Shots"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bee",
+      "kind": "pob"
+    }
+  ]
 }

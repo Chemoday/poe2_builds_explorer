@@ -26,7 +26,13 @@
     "Cold",
     "Lightning"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca8",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Twisted Empyrean",
     "Mind of the Council",
@@ -84,7 +90,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warr-titan-twisted-empyrean-mind-council.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Allocated in Proximate PoB (34ca8) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Your Hits are Crushing Blows / 25% more Damage against Heavy Stunned Enemies"
+          },
+          {
+            "name": "Stone Skin",
+            "distance": "Ascendancy",
+            "note": "50% more Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

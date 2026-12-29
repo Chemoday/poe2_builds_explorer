@@ -31,7 +31,13 @@
     "Energy Shield",
     "Budget"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Disciple of Varashta (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c7e",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Gloamgown",
     "Prayers for Rain",
@@ -95,7 +101,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/rech-gloamgown-prayers-for-rain-uninterruptible.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Disciple of Varashta)",
+        "goal": "Allocated in Proximate PoB (34c7e) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "40% more Energy Shield Recharge Rate while on Low Energy Shield / -1 second to base Energy Shield Recharge delay"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

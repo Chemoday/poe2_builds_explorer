@@ -12,7 +12,9 @@
     "Deadeye"
   ],
   "category": "bow",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R1",
   "isNewPatch": false,
   "status": "needs_test",
@@ -81,9 +83,55 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-5-fairgraves-curse-phantasmal-arrow-spectral-fire.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (31 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Blackflame Covenant",
+            "distance": "d=25",
+            "note": "Fire Spells Convert 100% of Fire Damage to Chaos Damage; Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes; Ig..."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bfb) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Mirage Deadeye",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Mirage Deadeye"
+          },
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Called Shots"
+          },
+          {
+            "name": "Bullseye",
+            "distance": "Ascendancy",
+            "note": "Apply 10 Critical Weakness to Enemies when Consuming a Mark on them"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bfb",
+      "kind": "pob"
+    }
+  ]
 }

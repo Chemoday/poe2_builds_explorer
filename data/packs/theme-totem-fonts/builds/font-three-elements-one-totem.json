@@ -97,8 +97,42 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/font-three-elements-one-totem.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c8b",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (23 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Tasalio's Torrent",
+            "distance": "d=11",
+            "note": "Gain 10% of Damage as Extra Cold Damage while you have a Totem / 50% reduced duration of Chill inflicted on you while you have a Totem"
+          },
+          {
+            "name": "Valako's Tempest",
+            "distance": "d=13",
+            "note": "Gain 10% of Damage as Extra Lightning Damage while you have a Totem / 50% reduced duration of Shock inflicted on you while you have a Totem"
+          },
+          {
+            "name": "Ngamahu's Scorching",
+            "distance": "d=12",
+            "note": "Gain 10% of Damage as Extra Fire Damage while you have a Totem / 50% reduced duration of Ignites inflicted on you while you have a Totem / T..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -93,8 +93,32 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/combo-duality-last-words.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Martial Artist (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c48",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Martial Artist)",
+        "goal": "Allocated in Proximate PoB (34c48) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Martial Adept",
+            "distance": "Ascendancy",
+            "note": "When you gain Combo, gain an additional Combo / -0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

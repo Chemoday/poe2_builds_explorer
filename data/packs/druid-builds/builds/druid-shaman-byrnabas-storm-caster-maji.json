@@ -101,9 +101,49 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-byrnabas-storm-caster-maji.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Allocated in Proximate PoB (34bbd) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "+40 to Spirit for each of your empty Charm slots"
+          },
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "Ascendancy",
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+          },
+          {
+            "name": "Druidic Champion",
+            "distance": "Ascendancy",
+            "note": "Every 2 Rage also grants 1% more Spell damage"
+          },
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Regenerate 6% of your maximum Rage per second / Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate / Sk..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bbd",
+      "kind": "pob"
+    }
+  ]
 }

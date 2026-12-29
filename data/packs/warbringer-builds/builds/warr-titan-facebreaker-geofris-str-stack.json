@@ -26,7 +26,13 @@
     "Unarmed",
     "ES"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca7",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Facebreaker",
     "Geofri's Sanctuary",
@@ -87,7 +93,51 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warr-titan-facebreaker-geofris-str-stack.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (27 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Zealot's Oath",
+            "distance": "d=17",
+            "note": "Excess Life Recovery from Regeneration is applied to Energy Shield; Energy Shield does not Recharge"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Allocated in Proximate PoB (34ca7) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Your Hits are Crushing Blows / 25% more Damage against Heavy Stunned Enemies"
+          },
+          {
+            "name": "Stone Skin",
+            "distance": "Ascendancy",
+            "note": "50% more Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Mysterious Lineage",
+            "distance": "Ascendancy",
+            "note": "15% more Maximum Life"
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

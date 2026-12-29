@@ -91,9 +91,65 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-oracle-ravenous-swarm-poison-armour.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (21 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "First Sting",
+            "distance": "d=15",
+            "note": "30% increased Magnitude of Poison you inflict on targets that are not Poisoned / 50% chance to Poison on Hit against Enemies that are not Po..."
+          },
+          {
+            "name": "Storm's Rebuke",
+            "distance": "Anoint only",
+            "note": "Anoint: Melancholy -> Suffering -> Suffering"
+          },
+          {
+            "name": "Unfettered",
+            "distance": "Anoint only",
+            "note": "Anoint: Contempt -> Envy -> Despair"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Oracle)",
+        "goal": "Allocated in Proximate PoB (34baf) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "The Unseen Path",
+            "distance": "Ascendancy",
+            "note": "Walk the Paths Not Taken"
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Damage of Enemies Hitting you is Unlucky / Enemy Critical Hit Chance against you is Unlucky"
+          },
+          {
+            "name": "Entwined Realities",
+            "distance": "Ascendancy",
+            "note": "Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Oracle (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34baf",
+      "kind": "pob"
+    }
+  ]
 }

@@ -27,7 +27,13 @@
     "Impale",
     "DB Drift"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Ritualist (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bd1",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Queen's Procession",
     "Blood Boil",
@@ -82,7 +88,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-ritualist-queens-procession-blood-boil.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Ritualist)",
+        "goal": "Allocated in Proximate PoB (34bd1) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Corrupted Lifeforce",
+            "distance": "Ascendancy",
+            "note": "15% more Damage against Enemies affected by Blood Boils / Grants Skill: Blood Boil"
+          },
+          {
+            "name": "Wildwood Persistence",
+            "distance": "Ascendancy",
+            "note": "10% increased Life Recovery rate per 5% missing Unreserved Life / Immune to Corrupted Blood / Elemental Damage also Contributes to Bleeding ..."
+          },
+          {
+            "name": "Devotion to the King",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Queen's Procession"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

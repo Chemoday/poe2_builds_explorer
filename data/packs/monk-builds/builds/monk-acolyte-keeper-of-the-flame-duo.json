@@ -84,8 +84,43 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-acolyte-keeper-of-the-flame-duo.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Acolyte of Chayula (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be2",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (22 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Whirling Assault",
+            "distance": "d=18",
+            "note": "8% increased Attack Speed with Quarterstaves / Knocks Back Enemies if you get a Critical Hit with a Quarterstaff"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Acolyte of Chayula)",
+        "goal": "Allocated in Proximate PoB (34be2) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Shared Teachings",
+            "distance": "Ascendancy",
+            "note": "You and your Keeper of the Flame Melee Hits grant the other Flame Training / Grants Skill: Dreamer's Path"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

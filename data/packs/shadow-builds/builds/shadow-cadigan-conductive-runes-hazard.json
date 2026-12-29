@@ -12,7 +12,10 @@
     "Infiltrator"
   ],
   "category": "elemental",
-  "secondaryCategories": ["trigger", "tech"],
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -99,7 +102,58 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-cadigan-conductive-runes-hazard.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (28 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Embrace the Night",
+            "distance": "d=14",
+            "note": "You have no Spirit; Base Maximum Nightguard is 100; +10 to Maximum Nightguard per Level; If you would lose Energy Shield or Life from taking..."
+          },
+          {
+            "name": "Specialty Sapper",
+            "distance": "d=15",
+            "note": "Hazards have 10% Surpassing Chance to Rearm / Electrocute you inflict with Hazards can be Consumed an additional time / Freeze you inflict w..."
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c01) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour / • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Bod..."
+          },
+          {
+            "name": "Target: The Lord's Labyrinth",
+            "distance": "Ascendancy",
+            "note": "You secretly entered the Lord's Labyrinth, taking its defences for your own:; • Trigger Dart Traps when one of your Hazards detonate / Grant..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c01",
+      "kind": "pob"
+    }
+  ]
 }

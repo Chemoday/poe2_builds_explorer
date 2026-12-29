@@ -29,7 +29,13 @@
     "MoM",
     "Recoup"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c70",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Visage of Ayah",
     "Cloak of Defiance",
@@ -92,7 +98,30 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/mana-visage-of-ayah-eb-cloak-budget-shell.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (26 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

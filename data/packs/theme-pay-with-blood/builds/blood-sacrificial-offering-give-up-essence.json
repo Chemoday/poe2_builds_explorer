@@ -29,7 +29,13 @@
     "Offerings",
     "Minions & Party"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c7b",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Sacrificial Offering",
     "Give Up Your Essence",
@@ -88,7 +94,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/blood-sacrificial-offering-give-up-essence.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (14 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Give Up Your Essence",
+            "distance": "d=14",
+            "note": "30% increased Life Cost of Skills / Allies in your Presence Regenerate 2% of your Maximum Life per second"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

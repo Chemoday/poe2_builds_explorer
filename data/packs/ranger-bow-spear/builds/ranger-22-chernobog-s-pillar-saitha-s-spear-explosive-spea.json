@@ -13,7 +13,10 @@
     "Deadeye"
   ],
   "category": "spear",
-  "secondaryCategories": ["elemental", "tech"],
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -80,9 +83,34 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-22-chernobog-s-pillar-saitha-s-spear-explosive-spea.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Pathfinder)",
+        "goal": "Allocated in Proximate PoB (34bf2) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Path Seeker",
+            "distance": "Ascendancy",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Pathfinder (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf2",
+      "kind": "pob"
+    }
+  ]
 }

@@ -31,7 +31,13 @@
     "Parry",
     "Burst"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Master at Arms (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c2f",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Nocturne",
     "Parry",
@@ -104,7 +110,61 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/bm-nocturne-parry-arcane-caster.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton (47 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Full Counter",
+            "distance": "d=9",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          },
+          {
+            "name": "Knight of Chitus",
+            "distance": "d=17",
+            "note": "Gain Deflection Rating equal to 12% of Evasion Rating / 15% increased Block chance / 15% increased Parried Debuff Magnitude"
+          },
+          {
+            "name": "Consistent Intake",
+            "distance": "d=15",
+            "note": "Cannot be Critically Hit while Parrying / 15% increased Parried Debuff Magnitude"
+          },
+          {
+            "name": "Off-Balancing Retort",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Greed -> Fear -> Suffering — 30% increased Parried Debuff Duration"
+          },
+          {
+            "name": "Reprisal",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Ire -> Despair -> Despair — 25% increased Parried Debuff Magnitude"
+          },
+          {
+            "name": "Bastion of Light",
+            "distance": "Anoint only",
+            "note": "Anoint: Contempt -> Fear -> Despair"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Master at Arms)",
+        "goal": "Allocated in Proximate PoB (34c2f) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Determination",
+            "distance": "Ascendancy",
+            "note": "Your Strikes are Vampirically Boosted once every 6 seconds / Intimidate enemies in your Presence on kill / Parried Debuff lasts for an addit..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

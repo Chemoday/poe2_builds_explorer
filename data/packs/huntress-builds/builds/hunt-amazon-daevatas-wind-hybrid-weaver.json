@@ -26,7 +26,13 @@
     "Parry",
     "Hybrid"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bcd",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Daevata's Wind",
     "Calgyra's Arc",
@@ -80,7 +86,30 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-amazon-daevatas-wind-hybrid-weaver.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Amazon)",
+        "goal": "Allocated in Proximate PoB (34bcd) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Critical Strike",
+            "distance": "Ascendancy",
+            "note": "Chance to Hit with Attacks can exceed 100%; Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks"
+          },
+          {
+            "name": "In for the Kill",
+            "distance": "Ascendancy",
+            "note": "20% increased Movement Speed while an enemy with an Open Weakness is in your Presence / 40% increased Skill Speed while an enemy with an Ope..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

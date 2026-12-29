@@ -25,7 +25,13 @@
     "Life Leech",
     "Witch"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c78",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Blood Reservoir",
     "Sanguine Tides",
@@ -81,7 +87,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/blood-mage-sanguine-tides-reservoir-leech.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Blood Mage)",
+        "goal": "Allocated in Proximate PoB (34c78) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sanguimancy",
+            "distance": "Ascendancy",
+            "note": "Skills gain a Base Life Cost equal to Base Mana Cost / Grants Skill: Life Remnants"
+          },
+          {
+            "name": "Vitality Siphon",
+            "distance": "Ascendancy",
+            "note": "20% of Spell Damage Leeched as Life"
+          },
+          {
+            "name": "Sanguine Tides",
+            "distance": "Ascendancy",
+            "note": "Life Leech effects are not removed when Unreserved Life is Filled / Grants Skill: Blood Reservoir"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

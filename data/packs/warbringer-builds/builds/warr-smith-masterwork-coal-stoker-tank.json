@@ -27,7 +27,13 @@
     "Max Res",
     "Budget"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca5",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Smith's Masterwork",
     "Coal Stoker",
@@ -87,7 +93,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warr-smith-masterwork-coal-stoker-tank.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34ca5) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Smith's Masterwork",
+            "distance": "Ascendancy",
+            "note": "Can only use a Normal Body Armour / +200 to Armour for each Connected Notable Passive Skill Allocated"
+          },
+          {
+            "name": "Dedication to Kitava",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants +100% of Armour also applies to Chaos Damage"
+          },
+          {
+            "name": "Coal Stoker",
+            "distance": "Ascendancy",
+            "note": "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value"
+          },
+          {
+            "name": "Forged in Flame",
+            "distance": "Ascendancy",
+            "note": "Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

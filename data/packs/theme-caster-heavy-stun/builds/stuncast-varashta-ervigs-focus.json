@@ -26,7 +26,13 @@
     "Spell Stun",
     "Focus + Staff"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Disciple of Varashta (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c3d",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Ervig's Cane",
     "Instruments of Power",
@@ -98,7 +104,61 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stuncast-varashta-ervigs-focus.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (52 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "10% increased Curse Magnitudes / 20% increased Area of Effect of Curses / Enemies you Curse are Hindered, with 15% reduced Movement Speed"
+          },
+          {
+            "name": "Hindered Capabilities",
+            "distance": "d=13",
+            "note": "30% increased Damage with Hits against Hindered Enemies / Debuffs you inflict have 10% increased Slow Magnitude"
+          },
+          {
+            "name": "Wasting Casts",
+            "distance": "d=14",
+            "note": "15% chance to Hinder Enemies on Hit with Spells / 25% increased Damage with Hits against Hindered Enemies"
+          },
+          {
+            "name": "Perfect Opportunity",
+            "distance": "d=26 · Anoint alt",
+            "note": "Anoint: Ire -> Suffering -> Suffering — 30% increased Stun Buildup / Damage with Hits is Lucky against Heavy Stunned Enemies"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Disciple of Varashta)",
+        "goal": "Allocated in Proximate PoB (34c3d) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "40% more Energy Shield Recharge Rate while on Low Energy Shield / -1 second to base Energy Shield Recharge delay"
+          },
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "You can equip a Focus while wielding a Staff / 50% reduced bonuses gained from Equipped Focus"
+          },
+          {
+            "name": "Sacred Rituals",
+            "distance": "Ascendancy",
+            "note": "60% of your current Energy Shield is added to your Armour for; determining your Physical Damage Reduction from Armour"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

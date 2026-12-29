@@ -29,7 +29,13 @@
     "1.0.0 Rework",
     "Minions & Party"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c42",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Conduit",
     "Powertread",
@@ -96,7 +102,36 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/cswap-conduit-ally-minion-battery.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (13 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Conduit",
+            "distance": "d=11",
+            "note": "If you would gain a Charge, Allies in your Presence gain that Charge instead"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Lich)",
+        "goal": "Allocated in Proximate PoB (34c42) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Price of Power",
+            "distance": "Ascendancy",
+            "note": "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

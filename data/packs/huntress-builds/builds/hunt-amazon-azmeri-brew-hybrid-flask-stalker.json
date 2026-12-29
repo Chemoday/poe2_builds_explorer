@@ -27,7 +27,13 @@
     "Flasks",
     "Mobility"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bcc",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Azmeri Brew",
     "Stalking Panther",
@@ -84,7 +90,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-amazon-azmeri-brew-hybrid-flask-stalker.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Amazon)",
+        "goal": "Allocated in Proximate PoB (34bcc) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Predatory Instinct",
+            "distance": "Ascendancy",
+            "note": "Reveal Weaknesses against Rare and Unique enemies / 25% more damage against enemies with an Open Weakness"
+          },
+          {
+            "name": "Azmeri Brew",
+            "distance": "Ascendancy",
+            "note": "Life Flasks also recover Mana; Mana Flasks also recover Life"
+          },
+          {
+            "name": "Stalking Panther",
+            "distance": "Ascendancy",
+            "note": "Evasion Rating from Equipped Helmet, Gloves and Boots is doubled / Evasion Rating from Equipped Body Armour is halved"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

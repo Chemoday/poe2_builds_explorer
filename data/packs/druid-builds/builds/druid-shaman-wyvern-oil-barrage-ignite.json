@@ -100,9 +100,60 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-wyvern-oil-barrage-ignite.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (25 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Wyvern's Breath",
+            "distance": "d=13",
+            "note": "40% increased Elemental Ailment Application if you have Shapeshifted to an Animal form Recently"
+          },
+          {
+            "name": "Swift Claw",
+            "distance": "d=14",
+            "note": "8% increased Skill Speed while Shapeshifted"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Allocated in Proximate PoB (34bc7) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Reactive Growth",
+            "distance": "Ascendancy",
+            "note": "Adapt to the highest Elemental Damage Type of each Hit you take / 10% less Damage taken of each Elemental Damage Type per matching Adaptatio..."
+          },
+          {
+            "name": "Avatar of Evolution",
+            "distance": "Ascendancy",
+            "note": "Adaptations have a duration of 5 seconds / 5% of Physical Damage taken as Lightning Damage / 5% of Physical Damage taken as Cold Damage / 5%..."
+          },
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Regenerate 6% of your maximum Rage per second / Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate / Sk..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bc7",
+      "kind": "pob"
+    }
+  ]
 }

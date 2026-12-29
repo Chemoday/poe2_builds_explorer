@@ -12,7 +12,9 @@
     "Deadeye"
   ],
   "category": "bow",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R2",
   "isNewPatch": false,
   "status": "partial",
@@ -80,9 +82,55 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-11-freezing-salvo-repeat-death-s-harp-avalanche-hoa.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (29 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Avalanche",
+            "distance": "d=20 · Anoint alt",
+            "note": "Anoint: Envy -> Disgust -> Ire — Fragment Skills have 30% reduced Detonation Time / Fragment Skills fire 1 additional Projectiles"
+          },
+          {
+            "name": "Hoarfrost",
+            "distance": "d=20 · Anoint alt",
+            "note": "Anoint: Guilt -> Despair -> Ire — Fragment Skills fire 3 additional Projectiles if no Fragments have been triggered Recently / Fragment Skills have 25% increased Freeze Build..."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34be8) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Mirage Deadeye",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Mirage Deadeye"
+          },
+          {
+            "name": "Endless Munitions",
+            "distance": "Ascendancy",
+            "note": "Skills fire an additional Projectile"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be8",
+      "kind": "pob"
+    }
+  ]
 }

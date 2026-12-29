@@ -13,7 +13,9 @@
     "Titan"
   ],
   "category": "physical",
-  "secondaryCategories": ["trigger"],
+  "secondaryCategories": [
+    "trigger"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -101,9 +103,70 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-tidebreaker-marohi-heavy-stun-anchor.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (39 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Aftershocks",
+            "distance": "d=12",
+            "note": "Slam Skills you use yourself have 30% increased Aftershock Area of Effect"
+          },
+          {
+            "name": "Cranial Impact",
+            "distance": "d=14",
+            "note": "30% increased Stun Buildup / Gain an Endurance Charge when you Heavy Stun a Rare or Unique Enemy"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=16",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre..."
+          },
+          {
+            "name": "Split the Earth",
+            "distance": "d=17",
+            "note": "20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+          },
+          {
+            "name": "Guided Hand",
+            "distance": "d=18",
+            "note": "The next Attack you use within 4 seconds after Heavy Stunning a Rare or Unique Enemy is Ancestrally Boosted / Ancestrally Boosted Attacks de..."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34ca2) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Anvil's Weight",
+            "distance": "Ascendancy",
+            "note": "Break Armour equal to 10% of Hit Damage dealt"
+          },
+          {
+            "name": "Imploding Impacts",
+            "distance": "Ascendancy",
+            "note": "You can Break Enemy Armour to below 0 / Fully Broken Armour you inflict increases all Damage Taken from Hits instead"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca2",
+      "kind": "pob"
+    }
+  ]
 }

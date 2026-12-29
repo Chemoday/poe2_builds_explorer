@@ -30,7 +30,13 @@
     "Dodge Roll",
     "Cheat Death"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c54",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Bulwark",
     "Future-Past",
@@ -88,7 +94,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/dodge-future-past-bulwark-tank-roll.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (12 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Bulwark",
+            "distance": "d=12",
+            "note": "Dodge Roll cannot Avoid Damage; Take 30% less Damage from Hits while Dodge Rolling"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

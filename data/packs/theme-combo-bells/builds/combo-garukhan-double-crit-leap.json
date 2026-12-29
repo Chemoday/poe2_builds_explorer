@@ -92,8 +92,32 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/combo-garukhan-double-crit-leap.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c49",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton (18 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Disciplined Training",
+            "distance": "d=18",
+            "note": "Skills lose Combo 20% slower / 10% increased Area of Effect for Attacks / 10% increased Skill Effect Duration"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

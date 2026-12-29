@@ -80,8 +80,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/defence-blood-mage-stitched-blood.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c8e",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Blood Mage)",
+        "goal": "Allocated in Proximate PoB (34c8e) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sanguimancy",
+            "distance": "Ascendancy",
+            "note": "Skills gain a Base Life Cost equal to Base Mana Cost / Grants Skill: Life Remnants"
+          },
+          {
+            "name": "Crimson Power",
+            "distance": "Ascendancy",
+            "note": "Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

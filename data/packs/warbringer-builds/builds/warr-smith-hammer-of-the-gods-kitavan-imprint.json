@@ -27,7 +27,13 @@
     "Flask",
     "Slam"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca3",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Hammer of the Gods",
     "Meginord's Girdle",
@@ -85,7 +91,46 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warr-smith-hammer-of-the-gods-kitavan-imprint.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (22 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Everlasting Glory",
+            "distance": "d=16",
+            "note": "Skills have a 15% chance to not consume Glory"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34ca3) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Coal Stoker",
+            "distance": "Ascendancy",
+            "note": "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value"
+          },
+          {
+            "name": "Kitavan Imprint",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants 60% increased Glory generation"
+          },
+          {
+            "name": "Forged in Flame",
+            "distance": "Ascendancy",
+            "note": "Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

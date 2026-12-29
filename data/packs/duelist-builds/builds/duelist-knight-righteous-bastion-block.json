@@ -90,8 +90,68 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-knight-righteous-bastion-block.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Knight (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bc8",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton (47 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Defender's Resolve",
+            "distance": "d=11",
+            "note": "12% increased Block chance / Your Heavy Stun buildup empties 50% faster"
+          },
+          {
+            "name": "Unstoppable Barrier",
+            "distance": "d=15",
+            "note": "10% increased Block chance / 15% reduced Slowing Potency of Debuffs on You"
+          },
+          {
+            "name": "Swift Blocking",
+            "distance": "d=14",
+            "note": "12% increased Block chance / 1% increased Movement Speed for each time you've Blocked in the past 10 seconds"
+          },
+          {
+            "name": "Shield Expertise",
+            "distance": "d=16",
+            "note": "12% increased Block chance / 40% increased Block Recovery"
+          },
+          {
+            "name": "Flashy Parrying",
+            "distance": "d=15",
+            "note": "12% increased Block chance / 20% increased Parried Debuff Duration"
+          },
+          {
+            "name": "Lay Siege",
+            "distance": "d=17 · Anoint",
+            "note": "Anoint: Fear -> Envy -> Fear — 1% increased Damage per 1% Chance to Block"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Knight)",
+        "goal": "Allocated in Proximate PoB (34bc8) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Righteous Bastion",
+            "distance": "Ascendancy",
+            "note": "Gain Guard for 4 seconds equal to 25% of Damage Blocked"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

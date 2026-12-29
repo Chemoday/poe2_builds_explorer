@@ -87,8 +87,42 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/buried-blood-stance-minefield.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Ritualist (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c30",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton (32 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Slicing Stance",
+            "distance": "d=19",
+            "note": "Skills used while Readied have 40% increased Bleeding Magnitude"
+          },
+          {
+            "name": "Coagulation",
+            "distance": "d=20 · Anoint alt",
+            "note": "Anoint: Suffering -> Guilt -> Fear — Increases and reductions to Magnitude of Bleeding also apply to Blood Ground damage over time / 20% more Area of Effect of Ground Surfaces y..."
+          },
+          {
+            "name": "Champion of Theopolis",
+            "distance": "d=23 · Anoint alt",
+            "note": "Anoint: Envy -> Despair -> Isolation — Gain Champion of Theopolis for 8 seconds when you enter a Blood Stance"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

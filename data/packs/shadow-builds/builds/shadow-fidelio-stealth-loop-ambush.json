@@ -12,7 +12,9 @@
     "Assassin"
   ],
   "category": "trigger",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
@@ -110,9 +112,75 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-fidelio-stealth-loop-ambush.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (47 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Oath of the Brotherhood",
+            "distance": "d=14",
+            "note": "Collect all Remnants in your Presence when Stealth breaks / Remnants you create have 20% increased effect"
+          },
+          {
+            "name": "Teachings of the Brotherhood",
+            "distance": "d=17",
+            "note": "40% increased Mana Regeneration rate while in Stealth / -1 second to Energy Shield Recharge Delay when you enter Stealth"
+          },
+          {
+            "name": "Silent Steps",
+            "distance": "d=17",
+            "note": "40% increased Critical Damage Bonus with Ambushing Skills / 8% increased Movement Speed while in Stealth"
+          },
+          {
+            "name": "Marked for Death",
+            "distance": "d=23 · Anoint alt",
+            "note": "Anoint: Isolation -> Suffering -> Guilt — Culling Strike against Enemies you Mark"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Assassin)",
+        "goal": "Allocated in Proximate PoB (34c03) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "First Blood",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Bloodstalker"
+          },
+          {
+            "name": "Into the Shadows",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Into The Shadows"
+          },
+          {
+            "name": "Marked for Death",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Assassin's Mark"
+          },
+          {
+            "name": "Dark Fortune",
+            "distance": "Ascendancy",
+            "note": "Regenerate 3 Darkness per second / Darkness Remnants you create also grant 5 Shadowcloak"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Assassin (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c03",
+      "kind": "pob"
+    }
+  ]
 }

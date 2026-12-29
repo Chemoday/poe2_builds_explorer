@@ -27,7 +27,13 @@
     "Companion",
     "Fire"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca4",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Living Weapon",
     "Manifest Weapon",
@@ -82,7 +88,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warr-smith-living-weapon-fire-spell-on-hit.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34ca4) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Living Weapon",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Manifest Weapon"
+          },
+          {
+            "name": "Against the Anvil",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Temper Weapon"
+          },
+          {
+            "name": "Heat of the Forge",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Fire Spell on Hit"
+          },
+          {
+            "name": "Tribute to Utula",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants 30% increased Spirit"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

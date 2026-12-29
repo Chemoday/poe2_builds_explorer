@@ -91,9 +91,49 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-18-sorceress-1-0-0-1-0-1.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (36 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Indomitable Will",
+            "distance": "d=13",
+            "note": "Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or..."
+          },
+          {
+            "name": "Zealot's Oath",
+            "distance": "d=17",
+            "note": "Excess Life Recovery from Regeneration is applied to Energy Shield; Energy Shield does not Recharge"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c13",
+      "kind": "pob"
+    }
+  ]
 }

@@ -12,7 +12,9 @@
     "Deadeye"
   ],
   "category": "bow",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
@@ -78,9 +80,39 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-16-idol-of-uldurn-1-limit-mirage-deadeye-rain-of-ar.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bed) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Mirage Deadeye",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Mirage Deadeye"
+          },
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Called Shots"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bed",
+      "kind": "pob"
+    }
+  ]
 }

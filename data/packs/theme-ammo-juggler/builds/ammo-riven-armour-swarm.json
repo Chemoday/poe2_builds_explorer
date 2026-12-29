@@ -92,8 +92,32 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ammo-riven-armour-swarm.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Tactician (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c29",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
+        "goal": "Shortest-path skeleton (21 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Full Salvo",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Ire -> Isolation -> Greed — 25% increased Damage with Crossbows for each type of Ammunition fired in the past 10 seconds"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -25,7 +25,13 @@
     "Witch",
     "Caster"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c43",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Price of Power",
     "Resonance",
@@ -86,7 +92,46 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/cswap-lich-price-of-power-resonance.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (41 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Resonance",
+            "distance": "d=16",
+            "note": "Gain Power Charges instead of Frenzy Charges; Gain Frenzy Charges instead of Endurance Charges; Gain Endurance Charges instead of Power Char..."
+          },
+          {
+            "name": "Lust for Power",
+            "distance": "d=18",
+            "note": "20% chance when you gain a Power Charge to gain an additional Power Charge"
+          },
+          {
+            "name": "Thirst for Power",
+            "distance": "d=18",
+            "note": "25% chance when you gain a Power Charge to gain an additional Power Charge"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Lich)",
+        "goal": "Allocated in Proximate PoB (34c43) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Price of Power",
+            "distance": "Ascendancy",
+            "note": "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -12,7 +12,10 @@
     "Warbringer"
   ],
   "category": "popular",
-  "secondaryCategories": ["physical", "staff"],
+  "secondaryCategories": [
+    "physical",
+    "staff"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
@@ -100,7 +103,83 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-shockwave-totem-answered-call.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (49 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Tukohama's Fury",
+            "distance": "d=14",
+            "note": "Gain 3 Rage when you summon a Totem / Every Rage also grants 1% increased Totem Damage / Every Rage also grants 1% increased Totem Stun Buil..."
+          },
+          {
+            "name": "Ancestral Blockade",
+            "distance": "d=15",
+            "note": "8% of Damage from Hits is taken from your nearest Totem's Life before you / Totems Regenerate 2% of maximum Life per second"
+          },
+          {
+            "name": "Ramako's Solstice",
+            "distance": "d=16",
+            "note": "8% increased Attack Speed while you have a Totem / Your Totems grant Onslaught to allies in their Presence if they have been Summoned for 4 ..."
+          },
+          {
+            "name": "Ancestral Artifice",
+            "distance": "d=16",
+            "note": "+1 to maximum number of Summoned Totems which use Melee Attacks / 20% increased Totem Placement range"
+          },
+          {
+            "name": "Ancestral Bond",
+            "distance": "d=21",
+            "note": "Your Totem Limit is doubled; No Charge requirement for placing Totems; Totems reserve 75 Spirit each"
+          },
+          {
+            "name": "Tawhoa's Overgrowth",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Isolation -> Guilt -> Suffering — Your Melee Totems can be Overgrown; ; Skills used by Overgrown Totems have:; •Fissures Branch an additional time; •Strikes deal Splash Damag..."
+          },
+          {
+            "name": "Rongokurai's Grace",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Fear -> Disgust -> Despair — 50% more Armour from Equipped Boots while you have a Totem / 25% of Armour also applies to Elemental Damage while you have a Totem / Hits ag..."
+          },
+          {
+            "name": "Ancestral Boon",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Envy -> Greed -> Ire — 30% increased Mana Cost Efficiency of Skills used by Totems / +30 to maximum Mana"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c9f) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Answered Call",
+            "distance": "Ascendancy",
+            "note": "Trigger Ancestral Spirits when you Summon a Totem / +1 to maximum number of Summoned Totems / Grants Skill: Ancestral Spirits"
+          },
+          {
+            "name": "Wooden Wall",
+            "distance": "Ascendancy",
+            "note": "30% of Damage from Hits is taken from your nearest Totem's Life before you"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c9f",
+      "kind": "pob"
+    }
+  ]
 }

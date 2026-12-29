@@ -26,7 +26,13 @@
     "Freeze",
     "Starter?"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Witchhunter (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bdd",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Mist Whisper",
     "Stormblast Bolts",
@@ -82,7 +88,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-mist-whisper-chain-freeze.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Witchhunter)",
+        "goal": "Allocated in Proximate PoB (34bdd) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "10% chance for Enemies you Kill to Explode, dealing 100%; of their maximum Life as Physical Damage; Chance is doubled against Undead and Dem..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

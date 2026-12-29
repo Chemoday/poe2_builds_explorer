@@ -29,7 +29,13 @@
     "Companion",
     "Quarterstaff"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Assassin (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c4b",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Keeper of the Flame",
     "Prospero's Blade",
@@ -87,7 +93,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/comp-shadow-keeper-kelari-prospero.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Assassin)",
+        "goal": "Allocated in Proximate PoB (34c4b) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Prospero's Blade",
+            "distance": "Ascendancy",
+            "note": "Unlocks: Soul Contracts; Unique Bosses drop Prospero's Coins when slain; You can equip up to 2 Prospero's Coins"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

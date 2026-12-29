@@ -26,7 +26,13 @@
     "Aftershock",
     "Physical"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca6",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Rolling Slam",
     "Stampede",
@@ -83,7 +89,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warr-titan-earthbreaker-mountain-splitter-slam.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Allocated in Proximate PoB (34ca6) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Your Hits are Crushing Blows / 25% more Damage against Heavy Stunned Enemies"
+          },
+          {
+            "name": "Mountain Splitter",
+            "distance": "Ascendancy",
+            "note": "Every Third Slam skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the ini..."
+          },
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+          },
+          {
+            "name": "Ancestral Empowerment",
+            "distance": "Ascendancy",
+            "note": "Every second Slam Skill you use yourself is Ancestrally Boosted"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

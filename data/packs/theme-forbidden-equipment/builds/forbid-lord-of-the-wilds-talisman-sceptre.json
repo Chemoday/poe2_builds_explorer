@@ -28,7 +28,13 @@
     "Minions",
     "Talisman"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c64",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Lord of the Wilds",
     "Witch",
@@ -78,7 +84,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/forbid-lord-of-the-wilds-talisman-sceptre.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (15 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Lord of the Wilds",
+            "distance": "d=15",
+            "note": "You can equip a non-Unique Sceptre while wielding a Talisman; 50% less Spirit; Non-Minion Skills have 50% less Reservation Efficiency"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

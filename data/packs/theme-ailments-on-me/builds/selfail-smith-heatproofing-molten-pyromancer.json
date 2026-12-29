@@ -29,7 +29,13 @@
     "Ignite",
     "Tank"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bae",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Heatproofing",
     "Self Immolation",
@@ -91,7 +97,51 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/selfail-smith-heatproofing-molten-pyromancer.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (39 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Molten Carapace",
+            "distance": "d=19",
+            "note": "+2% to Maximum Fire Resistance while Ignited / 50% increased Fire Damage while Ignited / 50% increased Armour while Ignited"
+          },
+          {
+            "name": "Self Immolation",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Suffering -> Despair -> Fear — Ignites you cause are reflected back to you / 40% reduced Magnitude of Ignite on you"
+          },
+          {
+            "name": "Flesh Withstands",
+            "distance": "d=24",
+            "note": "21% increased Stun Threshold / 21% increased Elemental Ailment Threshold / 30% increased Life Regeneration rate while Ignited / +500 to Armo..."
+          },
+          {
+            "name": "Pyromancer",
+            "distance": "d=25 · Anoint alt",
+            "note": "Anoint: Guilt -> Guilt -> Guilt — 20% increased Fire Damage / 10% increased Cast Speed while Ignited / 5% reduced Movement Speed Penalty from using Fire Skills while moving"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34bae) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Heatproofing",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants Unaffected by Damaging Ailments"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

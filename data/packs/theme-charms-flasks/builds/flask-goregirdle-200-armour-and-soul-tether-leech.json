@@ -30,7 +30,13 @@
     "Belt",
     "Defense"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c46",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Goregirdle",
     "Soul Tether",
@@ -88,7 +94,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/flask-goregirdle-200-armour-and-soul-tether-leech.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (16 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Vaal Pact",
+            "distance": "d=16",
+            "note": "50% more amount of Life Leeched; Leech Life 67% less quickly; Cannot Recover Life other than from Leech; Life Leech effects are not removed ..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

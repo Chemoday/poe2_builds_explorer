@@ -31,7 +31,13 @@
     "Weapon Swap",
     "Alternation"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c2e",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Emboldening Casts",
     "Enhancing Attacks",
@@ -95,7 +101,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/bm-emboldening-enhancing-rotation.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (25 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Emboldening Casts",
+            "distance": "d=15",
+            "note": "12% increased Attack Damage for each different Non-Instant Spell you've used in the past 8 seconds"
+          },
+          {
+            "name": "Enhancing Attacks",
+            "distance": "d=15",
+            "note": "12% increased Spell Damage for each different Non-Instant Attack you've used in the past 8 seconds"
+          },
+          {
+            "name": "Equilibrium",
+            "distance": "d=17",
+            "note": "30% increased Attack Damage if you've Cast a Spell Recently / 10% increased Cast Speed if you've Attacked Recently"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

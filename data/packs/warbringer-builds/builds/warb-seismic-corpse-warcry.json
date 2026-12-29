@@ -12,7 +12,10 @@
     "Warbringer"
   ],
   "category": "popular",
-  "secondaryCategories": ["physical", "trigger"],
+  "secondaryCategories": [
+    "physical",
+    "trigger"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
@@ -101,9 +104,80 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-seismic-corpse-warcry.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (34 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Admonisher",
+            "distance": "d=12",
+            "note": "25% increased Warcry Cooldown Recovery Rate / 25% increased Warcry Speed"
+          },
+          {
+            "name": "Bolstering Yell",
+            "distance": "d=12",
+            "note": "Empowered Attacks deal 30% increased Damage / Warcry Skills have 30% increased Area of Effect"
+          },
+          {
+            "name": "Cacophony",
+            "distance": "d=16",
+            "note": "40% increased Damage with Warcries / Warcry Skills have 25% increased Area of Effect"
+          },
+          {
+            "name": "Deafening Cries",
+            "distance": "d=14",
+            "note": "25% increased Warcry Cooldown Recovery Rate / 8% increased Damage for each time you've Warcried Recently"
+          },
+          {
+            "name": "Guttural Roar",
+            "distance": "d=15",
+            "note": "Warcry Skills have 25% increased Area of Effect / 25% increased Warcry Speed / Warcries Debilitate Enemies"
+          },
+          {
+            "name": "Vampiric Transfusion",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Fear -> Isolation -> Envy — Remove Corrupted Blood equal to 2% of your maximum Life per second / Regenerate 1% of maximum Life per second"
+          },
+          {
+            "name": "Sanguinic Corruption",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Despair -> Isolation -> Fear — Your Blood Ground applies Blood Fever on enemies, causing them to gain 2% of their maximum Life as Corrupted Blood per second"
+          },
+          {
+            "name": "Urgent Call",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Fear -> Isolation -> Suffering — 18% increased Warcry Cooldown Recovery Rate / 24% increased Warcry Speed / Recover 2% of maximum Life and Mana when you use a Warcry"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c9c) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Warcaller's Bellow",
+            "distance": "Ascendancy",
+            "note": "Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Warcries do not expend their Cooldown when used"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c9c",
+      "kind": "pob"
+    }
+  ]
 }

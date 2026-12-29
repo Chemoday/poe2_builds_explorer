@@ -29,7 +29,13 @@
     "Flask Engine",
     "Rare on ladder"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c6e",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Indigon",
     "Melting Maelstrom",
@@ -52,7 +58,8 @@
     "Dream Fragments",
     "Force of Will",
     "Constant Gale",
-    "Arcane Surge"
+    "Arcane Surge",
+    "Mind Over Matter"
   ],
   "flow": [
     [
@@ -90,7 +97,41 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/mana-indigon-melting-maelstrom-chaos-burst.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Stormweaver)",
+        "goal": "Allocated in Proximate PoB (34c6e) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Constant Gale",
+            "distance": "Ascendancy",
+            "note": "You have Arcane Surge"
+          },
+          {
+            "name": "Force of Will",
+            "distance": "Ascendancy",
+            "note": "20% increased Effect of Arcane Surge on you per ten percent missing Mana / 20% of Damage is taken from Mana before Life"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

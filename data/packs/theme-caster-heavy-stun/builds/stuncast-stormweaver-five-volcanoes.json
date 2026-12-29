@@ -91,8 +91,48 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stuncast-stormweaver-five-volcanoes.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c3a",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (38 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Concussive Attack",
+            "distance": "d=15",
+            "note": "25% increased Attack Damage / 15% increased Stun Buildup"
+          },
+          {
+            "name": "Enhancing Attacks",
+            "distance": "d=19",
+            "note": "12% increased Spell Damage for each different Non-Instant Attack you've used in the past 8 seconds"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Stormweaver)",
+        "goal": "Allocated in Proximate PoB (34c3a) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Multiplying Squalls",
+            "distance": "Ascendancy",
+            "note": "+2 to Limit for Elemental Skills"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

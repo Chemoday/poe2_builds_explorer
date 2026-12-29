@@ -90,8 +90,58 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/font-undying-totem-bodyguard.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c8c",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (34 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Ancestral Blockade",
+            "distance": "d=15",
+            "note": "8% of Damage from Hits is taken from your nearest Totem's Life before you / Totems Regenerate 2% of maximum Life per second"
+          },
+          {
+            "name": "Tawhoa's Cultivation",
+            "distance": "d=16",
+            "note": "Regenerate 1% of maximum Life per second while you have a Totem / +10% to Fire Resistance while you have a Totem / +10% to Cold Resistance w..."
+          },
+          {
+            "name": "Rongokurai's Grace",
+            "distance": "d=18",
+            "note": "50% more Armour from Equipped Boots while you have a Totem / 25% of Armour also applies to Elemental Damage while you have a Totem / Hits ag..."
+          },
+          {
+            "name": "Hinekora's Protection",
+            "distance": "d=19",
+            "note": "Your Totems cannot die if they have been Summoned Recently / +10% to Chaos Resistance while you have a Totem"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c8c) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Wooden Wall",
+            "distance": "Ascendancy",
+            "note": "30% of Damage from Hits is taken from your nearest Totem's Life before you"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -31,7 +31,13 @@
     "Exposure",
     "Budget"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Invoker (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c59",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "The Three Dragons",
     "Blessed Bonds",
@@ -90,7 +96,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/swap-three-dragons-rotated-ailments.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (22 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Elemental Equilibrium",
+            "distance": "d=22",
+            "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

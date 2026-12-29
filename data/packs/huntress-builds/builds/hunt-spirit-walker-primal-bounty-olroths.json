@@ -27,7 +27,13 @@
     "Runic Ward",
     "Projectile"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Spirit Walker (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bd4",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Primal Bounty",
     "The Mhacha's Gift",
@@ -84,7 +90,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-spirit-walker-primal-bounty-olroths.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Spirit Walker)",
+        "goal": "Allocated in Proximate PoB (34bd4) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sacred Unity",
+            "distance": "Ascendancy",
+            "note": "Bear Spirit gains Embrace of the Wild / Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground / Vivid Stags le..."
+          },
+          {
+            "name": "Primal Bounty",
+            "distance": "Ascendancy",
+            "note": "Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3; Expend an Owl Feather when you Dodge to trigger Primal Bounty / Grants Skil..."
+          },
+          {
+            "name": "The Mhacha's Gift",
+            "distance": "Ascendancy",
+            "note": "Dodging can expend up to 2 Owl Feathers, granting Primal Bounty 100% more; Empowerment effect per additional Feather expended / Gain Owl Fea..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -26,7 +26,13 @@
     "Grenade",
     "Tactician"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Tactician (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bda",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Mortar Cannon",
     "Cannons, Ready!",
@@ -83,7 +89,30 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-tact-mortar-cannon-grenade-totems.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Tactician)",
+        "goal": "Allocated in Proximate PoB (34bda) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Cannons, Ready!",
+            "distance": "Ascendancy",
+            "note": "Skills used by Totems have 30% more Skill Speed / Totems only use Skills when you fire an Attack Projectile / +1 to maximum number of Summon..."
+          },
+          {
+            "name": "A Solid Plan",
+            "distance": "Ascendancy",
+            "note": "Persistent Buffs have 50% less Reservation"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

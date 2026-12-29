@@ -88,8 +88,53 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-acolyte-hollow-mask-purple-flames.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Acolyte of Chayula (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be1",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (31 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Vigorous Remnants",
+            "distance": "d=14",
+            "note": "Regenerate 2% of maximum Life per second if you have collected a Remnant Recently"
+          },
+          {
+            "name": "Empowering Remnants",
+            "distance": "d=16",
+            "note": "15% chance for Remnants you create to grant their effects twice"
+          },
+          {
+            "name": "Remnant Attraction",
+            "distance": "d=15",
+            "note": "Remnants can be collected from 50% further away / 10% chance to create an additional Remnant"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Acolyte of Chayula)",
+        "goal": "Allocated in Proximate PoB (34be1) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Lucid Dreaming",
+            "distance": "Ascendancy",
+            "note": "Remnants you create have 50% increased effect / Remnants can be collected from 50% further away"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

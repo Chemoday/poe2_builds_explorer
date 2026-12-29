@@ -29,7 +29,13 @@
     "Shock",
     "Crit Caster"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c24",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Overamplification",
     "Berek's Respite",
@@ -87,7 +93,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/selfail-overamplification-shock-crit-respite.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (20 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Flesh Withstands",
+            "distance": "d=20",
+            "note": "21% increased Stun Threshold / 21% increased Elemental Ailment Threshold / 30% increased Life Regeneration rate while Ignited / +500 to Armo..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

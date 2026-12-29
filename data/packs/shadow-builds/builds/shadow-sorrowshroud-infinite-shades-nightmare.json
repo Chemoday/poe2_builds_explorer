@@ -13,7 +13,9 @@
     "Assassin"
   ],
   "category": "tech",
-  "secondaryCategories": ["chaos"],
+  "secondaryCategories": [
+    "chaos"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
@@ -106,9 +108,65 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-sorrowshroud-infinite-shades-nightmare.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (52 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Whispers from the Dark",
+            "distance": "d=15",
+            "note": "Enemies within 2 metres of your Shades are Haunted"
+          },
+          {
+            "name": "Veil Beyond Death",
+            "distance": "d=19",
+            "note": "Your Shades are Spectral"
+          },
+          {
+            "name": "Dissimulation",
+            "distance": "d=17",
+            "note": "+1 to Shade Limit / Shades have 25% increased maximum Life / 15% increased Light Radius"
+          },
+          {
+            "name": "Deceptive Coin",
+            "distance": "d=17",
+            "note": "+1 to Shade Limit / 25% chance for Damage of Enemies Hitting you to be Unlucky"
+          },
+          {
+            "name": "Substitution",
+            "distance": "d=15",
+            "note": "You Recoup 10% of damage taken by your Shades as Life / Shades have 25% increased maximum Life"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c0a) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Perfect Crime",
+            "distance": "Ascendancy",
+            "note": "20% of Damage from Hits is taken from your nearest Shade's Life before you / Grants Skill: Scapegoat"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c0a",
+      "kind": "pob"
+    }
+  ]
 }

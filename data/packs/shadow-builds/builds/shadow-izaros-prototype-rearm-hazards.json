@@ -100,9 +100,55 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-izaros-prototype-rearm-hazards.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (30 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Specialty Sapper",
+            "distance": "d=15",
+            "note": "Hazards have 10% Surpassing Chance to Rearm / Electrocute you inflict with Hazards can be Consumed an additional time / Freeze you inflict w..."
+          },
+          {
+            "name": "Clever Construction",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Disgust -> Isolation -> Isolation — +1 to Level of all Trap Skills / +1 to Trap Limit"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c05) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Expert Planning",
+            "distance": "Ascendancy",
+            "note": "Non-Instant Skills with Cooldowns have +1 Cooldown Use / 30% increased Cooldown Recovery Rate"
+          },
+          {
+            "name": "Target: The Lord's Labyrinth",
+            "distance": "Ascendancy",
+            "note": "You secretly entered the Lord's Labyrinth, taking its defences for your own:; • Trigger Dart Traps when one of your Hazards detonate / Grant..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c05",
+      "kind": "pob"
+    }
+  ]
 }

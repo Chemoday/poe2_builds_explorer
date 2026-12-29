@@ -28,7 +28,13 @@
     "Melee",
     "Blood Magic"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c77",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Clash",
     "Blood Price",
@@ -88,7 +94,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/blood-clash-low-life-melee-blood-magic.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (14 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Blood Magic",
+            "distance": "d=14",
+            "note": "You have no Mana; Skill Mana Costs Converted to Life Costs"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

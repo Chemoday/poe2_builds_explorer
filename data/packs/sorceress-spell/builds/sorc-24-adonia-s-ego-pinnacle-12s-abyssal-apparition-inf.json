@@ -13,7 +13,9 @@
     "Disciple of Varashta"
   ],
   "category": "staff",
-  "secondaryCategories": ["trigger"],
+  "secondaryCategories": [
+    "trigger"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -85,9 +87,34 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-24-adonia-s-ego-pinnacle-12s-abyssal-apparition-inf.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (16 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Infusion of Power",
+            "distance": "d=16",
+            "note": "Gain a Power Charge when you consume an Elemental Infusion"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c17",
+      "kind": "pob"
+    }
+  ]
 }

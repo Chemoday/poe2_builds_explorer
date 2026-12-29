@@ -26,7 +26,13 @@
     "Crossbow",
     "Life Cost"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Witchhunter (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be0",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "The Last Lament",
     "Requiem",
@@ -84,7 +90,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-the-last-lament-requiem-life.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Witchhunter)",
+        "goal": "Allocated in Proximate PoB (34be0) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Culling Strike"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

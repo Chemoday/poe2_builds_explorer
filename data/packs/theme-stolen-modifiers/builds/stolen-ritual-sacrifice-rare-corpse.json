@@ -26,7 +26,13 @@
     "Rare Mods",
     "Corpse"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Ritualist (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c83",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Ritual Sacrifice",
     "As the Whispers Demand"
@@ -74,7 +80,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stolen-ritual-sacrifice-rare-corpse.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Ritualist)",
+        "goal": "Allocated in Proximate PoB (34c83) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "As the Whispers Demand",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Ritual Sacrifice"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

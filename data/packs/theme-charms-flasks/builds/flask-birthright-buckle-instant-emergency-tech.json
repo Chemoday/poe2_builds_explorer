@@ -30,7 +30,13 @@
     "Flask Engine",
     "Emergency"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c45",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Birthright Buckle",
     "Revered Resin",
@@ -90,7 +96,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/flask-birthright-buckle-instant-emergency-tech.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (19 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Altered Brain Chemistry",
+            "distance": "d=19",
+            "note": "40% increased Mana Recovery from Flasks / 10% increased Mana Recovery Rate if you've used a Mana Flask in the past 8 seconds"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

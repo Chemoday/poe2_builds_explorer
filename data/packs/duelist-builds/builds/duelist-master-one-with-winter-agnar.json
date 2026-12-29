@@ -87,8 +87,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-master-one-with-winter-agnar.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Master at Arms (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bca",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Master at Arms)",
+        "goal": "Allocated in Proximate PoB (34bca) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Lessons in War",
+            "distance": "Ascendancy",
+            "note": "Select a Skill learned from your time with a Warband; Enables a set of passives associated with the selected Skill"
+          },
+          {
+            "name": "One with Winter",
+            "distance": "Ascendancy",
+            "note": "Freeze you inflict can be Consumed +1 times before being removed"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

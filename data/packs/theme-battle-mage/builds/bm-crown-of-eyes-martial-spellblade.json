@@ -32,7 +32,13 @@
     "Budget",
     "Spirit Scaling"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c2d",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Crown of Eyes",
     "Spellblade",
@@ -103,7 +109,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/bm-crown-of-eyes-martial-spellblade.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (44 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Spellblade",
+            "distance": "d=12",
+            "note": "40% increased Spell Damage while wielding a Martial Weapon / +10 to Dexterity"
+          },
+          {
+            "name": "Conjurer's Catalyst",
+            "distance": "d=13",
+            "note": "30% increased Spell Damage while wielding a Martial Weapon / +10 to Intelligence"
+          },
+          {
+            "name": "Emboldening Casts",
+            "distance": "d=27 · Anoint alt",
+            "note": "Anoint: Greed -> Disgust -> Disgust — 12% increased Attack Damage for each different Non-Instant Spell you've used in the past 8 seconds"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -13,7 +13,9 @@
     "Titan"
   ],
   "category": "elemental",
-  "secondaryCategories": ["trigger"],
+  "secondaryCategories": [
+    "trigger"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -103,9 +105,80 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-molten-forge-cataclysm-kaoms-roar.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (53 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "The Molten One's Gift",
+            "distance": "d=11",
+            "note": "Fully Broken Armour you inflict also increases Fire Damage Taken from Hits / 15% increased effect of Fully Broken Armour / +10% to Fire Resi..."
+          },
+          {
+            "name": "Avatar of Fire",
+            "distance": "d=16",
+            "note": "75% of Damage Converted to Fire Damage; Deal no Non-Fire Damage"
+          },
+          {
+            "name": "Split the Earth",
+            "distance": "d=17",
+            "note": "20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+          },
+          {
+            "name": "Clawed Hammer",
+            "distance": "d=17",
+            "note": "10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock / 15% Surpassing Chance to create an additional Fissure"
+          },
+          {
+            "name": "Rhythm of Fire",
+            "distance": "d=19",
+            "note": "20% increased Fire Damage / 5% Surpassing chance for Slam Skills to cause an Aftershock"
+          },
+          {
+            "name": "Cataclysm",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Envy -> Suffering -> Isolation — Your Molten Fissures Aftershock every 4 seconds"
+          },
+          {
+            "name": "Kaom's Roar",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Envy -> Despair -> Ire — Your Warcries cause your Molten Fissures to Aftershock"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c9a) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Warcaller's Bellow",
+            "distance": "Ascendancy",
+            "note": "Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Warcries do not expend their Cooldown when used"
+          },
+          {
+            "name": "Imploding Impacts",
+            "distance": "Ascendancy",
+            "note": "You can Break Enemy Armour to below 0 / Fully Broken Armour you inflict increases all Damage Taken from Hits instead"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c9a",
+      "kind": "pob"
+    }
+  ]
 }

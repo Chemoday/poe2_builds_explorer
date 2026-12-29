@@ -26,7 +26,13 @@
     "Gemling",
     "1.0.0 Buff"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Gemling Legionnaire (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bd8",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Plasma Blast",
     "Black Powder Blitz",
@@ -81,7 +87,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-gemling-plasma-blast-black-powder-blitz.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Gemling Legionnaire)",
+        "goal": "Allocated in Proximate PoB (34bd8) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Adaptive Capability",
+            "distance": "Ascendancy",
+            "note": "Attribute Requirements of Gems can be satisified by your highest Attribute"
+          },
+          {
+            "name": "Gem Studded",
+            "distance": "Ascendancy",
+            "note": "For each colour of Socketed Support Gem that is most numerous, gain:; •Red: Hits against you have no Critical Damage Bonus; •Blue: Skills ha..."
+          },
+          {
+            "name": "Advanced Thaumaturgy",
+            "distance": "Ascendancy",
+            "note": "Gem Quality grants Socketed Skills an additional effect"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

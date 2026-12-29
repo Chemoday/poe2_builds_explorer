@@ -107,9 +107,65 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-werewolf-lunar-pack-alphas-howl.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (29 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Wolf's Claw",
+            "distance": "d=13",
+            "note": "40% increased Attack Damage if you have Shapeshifted to an Animal form Recently"
+          },
+          {
+            "name": "Swift Claw",
+            "distance": "d=14",
+            "note": "8% increased Skill Speed while Shapeshifted"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Allocated in Proximate PoB (34bc5) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "+40 to Spirit for each of your empty Charm slots"
+          },
+          {
+            "name": "Turning of the Seasons",
+            "distance": "Ascendancy",
+            "note": "Enemies in your Presence have Exposure / Gain 10% of Damage as Extra Damage of a random Element"
+          },
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "Ascendancy",
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+          },
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Regenerate 6% of your maximum Rage per second / Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate / Sk..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bc5",
+      "kind": "pob"
+    }
+  ]
 }

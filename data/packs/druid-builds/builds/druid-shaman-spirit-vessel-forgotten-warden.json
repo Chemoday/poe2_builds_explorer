@@ -106,9 +106,65 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-spirit-vessel-forgotten-warden.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (33 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Crystalline Flesh",
+            "distance": "d=13",
+            "note": "Minions have +20% to all Elemental Resistances / Minions have +5% to all Maximum Elemental Resistances"
+          },
+          {
+            "name": "Restless Dead",
+            "distance": "d=13",
+            "note": "Minions Revive 25% faster"
+          },
+          {
+            "name": "Emboldening Lead",
+            "distance": "d=13",
+            "note": "Minions deal 30% increased Damage if you've Hit Recently"
+          },
+          {
+            "name": "Comradery",
+            "distance": "d=13",
+            "note": "30% increased Damage / Minions deal 30% increased Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Allocated in Proximate PoB (34bc3) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "+40 to Spirit for each of your empty Charm slots"
+          },
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "Ascendancy",
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bc3",
+      "kind": "pob"
+    }
+  ]
 }

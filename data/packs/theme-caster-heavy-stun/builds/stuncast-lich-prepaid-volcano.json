@@ -93,8 +93,53 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stuncast-lich-prepaid-volcano.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c38",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (27 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Bear's Roar",
+            "distance": "d=17",
+            "note": "40% increased Stun buildup if you have Shapeshifted to an Animal form Recently"
+          },
+          {
+            "name": "Mauling Stuns",
+            "distance": "d=17",
+            "note": "40% increased Stun Buildup against enemies within 2 metres / 20% increased Damage against Heavy Stunned enemies"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Lich)",
+        "goal": "Allocated in Proximate PoB (34c38) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Price of Power",
+            "distance": "Ascendancy",
+            "note": "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+          },
+          {
+            "name": "Eldritch Empowerment",
+            "distance": "Ascendancy",
+            "note": "Sacrifice 5% of maximum Energy Shield when you Cast a Spell; Spells for which this Sacrifice was fully made deal 30% more Damage / Sacrifici..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

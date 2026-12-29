@@ -88,8 +88,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hands-smith-strength-and-plain-plate.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c5d",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34c5d) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Smith's Masterwork",
+            "distance": "Ascendancy",
+            "note": "Can only use a Normal Body Armour / +200 to Armour for each Connected Notable Passive Skill Allocated"
+          },
+          {
+            "name": "Support Straps",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants 20% increased Strength"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

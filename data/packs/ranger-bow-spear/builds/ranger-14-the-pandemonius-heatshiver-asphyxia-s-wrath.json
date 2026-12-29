@@ -13,7 +13,9 @@
     "Pathfinder"
   ],
   "category": "bow",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
@@ -81,9 +83,39 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-14-the-pandemonius-heatshiver-asphyxia-s-wrath.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (27 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Climate Change",
+            "distance": "d=27 · Anoint alt",
+            "note": "Anoint: Greed -> Isolation -> Despair — Gain 25% of Cold Damage as Extra Fire Damage against Frozen targets / 20% increased Freeze Buildup"
+          },
+          {
+            "name": "Dimensional Weakspot",
+            "distance": "d=36 · Anoint",
+            "note": "Anoint: Greed -> Suffering -> Isolation — Hits have 15% chance to treat Enemy Monster Elemental Resistance values as inverted"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34beb",
+      "kind": "pob"
+    }
+  ]
 }

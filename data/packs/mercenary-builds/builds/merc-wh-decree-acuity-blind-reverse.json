@@ -26,7 +26,13 @@
     "Blind",
     "Penetration"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Witchhunter (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bdc",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Decree of Acuity",
     "Myris Uxor",
@@ -85,7 +91,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-decree-acuity-blind-reverse.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Witchhunter)",
+        "goal": "Allocated in Proximate PoB (34bdc) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Witchbane",
+            "distance": "Ascendancy",
+            "note": "Break enemy Concentration on Hit equal to 100% of Damage Dealt / Enemies have Maximum Concentration equal to 30% of their Maximum Life / Ene..."
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Culling Strike"
+          },
+          {
+            "name": "No Mercy",
+            "distance": "Ascendancy",
+            "note": "Deal up to 40% more Damage to Enemies based on their missing Concentration"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

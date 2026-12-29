@@ -26,7 +26,13 @@
     "Spell Stun",
     "Physical"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c37",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Ervig's Cane",
     "Bonestorm",
@@ -96,7 +102,56 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stuncast-blood-mage-ervigs-bonestorm.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (47 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "10% increased Curse Magnitudes / 20% increased Area of Effect of Curses / Enemies you Curse are Hindered, with 15% reduced Movement Speed"
+          },
+          {
+            "name": "Perfect Opportunity",
+            "distance": "d=26 · Anoint alt",
+            "note": "Anoint: Ire -> Suffering -> Suffering — 30% increased Stun Buildup / Damage with Hits is Lucky against Heavy Stunned Enemies"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Blood Mage)",
+        "goal": "Allocated in Proximate PoB (34c37) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Whispers of the Flesh",
+            "distance": "Ascendancy",
+            "note": "Targets Cursed by you have at least 15% of Life Reserved / Targets Cursed by you have 100% reduced Life Regeneration Rate"
+          },
+          {
+            "name": "Grasping Wounds",
+            "distance": "Ascendancy",
+            "note": "25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead"
+          },
+          {
+            "name": "Crimson Power",
+            "distance": "Ascendancy",
+            "note": "Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour"
+          },
+          {
+            "name": "Vitality Siphon",
+            "distance": "Ascendancy",
+            "note": "20% of Spell Damage Leeched as Life"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

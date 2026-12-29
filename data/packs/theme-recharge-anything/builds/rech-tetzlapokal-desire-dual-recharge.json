@@ -29,7 +29,13 @@
     "Recharge",
     "Hybrid"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c7f",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Tetzlapokal's Desire",
     "Eternal Youth",
@@ -84,7 +90,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/rech-tetzlapokal-desire-dual-recharge.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Eternal Youth",
+            "distance": "d=17",
+            "note": "Life Recharges instead of Energy Shield; 50% less Life Recovery from Flasks"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -89,8 +89,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/combo-mantra-falling-thunder.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Acolyte of Chayula (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c4a",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (21 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Chakra of Impact",
+            "distance": "d=19",
+            "note": "Skills deal 8% increased Damage per Combo consumed, up to 40% / 20% increased Attack Damage"
+          },
+          {
+            "name": "Chakra of Rhythm",
+            "distance": "d=19",
+            "note": "6% increased Attack Speed / 20% Chance to build an additional Combo on Hit"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

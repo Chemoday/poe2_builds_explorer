@@ -12,7 +12,9 @@
     "Pathfinder"
   ],
   "category": "spear",
-  "secondaryCategories": ["chaos"],
+  "secondaryCategories": [
+    "chaos"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -81,9 +83,50 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-20-splinter-of-lorrata-1-0-0-necrotic-poison-pathfi.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (25 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Necrosectomy",
+            "distance": "d=19",
+            "note": "15% increased Impale Magnitude per Necrotic Poison on target, up to a maximum of 45%"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Pathfinder)",
+        "goal": "Allocated in Proximate PoB (34bf1) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sustainable Practices",
+            "distance": "Ascendancy",
+            "note": "60% of Evasion Rating also grants Elemental Damage reduction"
+          },
+          {
+            "name": "Running Assault",
+            "distance": "Ascendancy",
+            "note": "40% less Movement Speed Penalty from using Skills while moving / Cannot be Heavy Stunned while Sprinting"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Pathfinder (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf1",
+      "kind": "pob"
+    }
+  ]
 }

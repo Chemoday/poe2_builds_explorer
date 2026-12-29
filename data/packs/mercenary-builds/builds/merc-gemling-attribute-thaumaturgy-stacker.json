@@ -26,7 +26,13 @@
     "Max Res",
     "Gemling"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Gemling Legionnaire (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bd7",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Shockburst Shards",
     "Enhanced Effectiveness",
@@ -86,7 +92,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-gemling-attribute-thaumaturgy-stacker.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Gemling Legionnaire)",
+        "goal": "Allocated in Proximate PoB (34bd7) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Adaptive Capability",
+            "distance": "Ascendancy",
+            "note": "Attribute Requirements of Gems can be satisified by your highest Attribute"
+          },
+          {
+            "name": "Enhanced Effectiveness",
+            "distance": "Ascendancy",
+            "note": "Inherent bonuses gained from Attributes are doubled / 20% less Attributes"
+          },
+          {
+            "name": "Integrated Efficiency",
+            "distance": "Ascendancy",
+            "note": "Skills deal 20% increased Damage per Connected Red Support Gem / Skills have 6% increased Skill Speed per Connected Green Support Gem / Skil..."
+          },
+          {
+            "name": "Thaumaturgical Infusion",
+            "distance": "Ascendancy",
+            "note": "+1% to Maximum Fire Resistance per 3 Red Support Gems Socketed / +1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed / +1%..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -87,8 +87,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-invoker-attribute-elemental-expression.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Invoker (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be4",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Invoker)",
+        "goal": "Allocated in Proximate PoB (34be4) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sunder my Enemies...",
+            "distance": "Ascendancy",
+            "note": "Critical Hits ignore non-negative Enemy Monster Elemental Resistances"
+          },
+          {
+            "name": "...and Scatter Them to the Winds",
+            "distance": "Ascendancy",
+            "note": "Trigger Elemental Expression on Melee Critical Hit / Grants Skill: Elemental Expression"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

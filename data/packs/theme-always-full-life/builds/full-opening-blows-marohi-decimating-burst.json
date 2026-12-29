@@ -30,7 +30,13 @@
     "One-Shot",
     "Rare on ladder"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c27",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Marohi Erqi",
     "Judge, Jury, and Executioner",
@@ -91,7 +97,30 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/full-opening-blows-marohi-decimating-burst.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (33 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Preemptive Strike",
+            "distance": "d=27 · Anoint alt",
+            "note": "Anoint: Guilt -> Disgust -> Greed — Opening Blows have 45% increased Critical Damage Bonus"
+          },
+          {
+            "name": "First Approach",
+            "distance": "d=30 · Anoint alt",
+            "note": "Anoint: Paranoia -> Ire -> Fear — Opening Blows deal 60% increased Damage / Cannot be Blinded while on Full Life"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

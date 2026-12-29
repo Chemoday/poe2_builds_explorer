@@ -27,7 +27,13 @@
     "Charges",
     "Lightning"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bce",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Elemental Surge",
     "The Ordained",
@@ -86,7 +92,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-amazon-elemental-surge-charge-spear.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Amazon)",
+        "goal": "Allocated in Proximate PoB (34bce) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Mystic Harvest",
+            "distance": "Ascendancy",
+            "note": "Life Leech recovers based on your Elemental damage as well as Physical damage"
+          },
+          {
+            "name": "Elemental Surge",
+            "distance": "Ascendancy",
+            "note": "When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge / When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire ..."
+          },
+          {
+            "name": "Surging Avatar",
+            "distance": "Ascendancy",
+            "note": "When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge / When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire ..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

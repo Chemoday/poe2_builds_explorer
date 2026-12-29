@@ -91,9 +91,54 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-29-opportunity-blood-of-the-warrior-magnum-opus.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (48 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Viridi's Boon",
+            "distance": "d=17",
+            "note": "Remove Poison on you when you use a Life Flask / Gain Onslaught when you use a Flask"
+          },
+          {
+            "name": "Strong Brew",
+            "distance": "d=17",
+            "note": "30% increased Life Recovery from Flasks / 20% increased Damage if you've used a Life Flask in the past 8 seconds"
+          },
+          {
+            "name": "Woodland Aspect",
+            "distance": "d=18",
+            "note": "Charms applied to you have 25% increased Effect"
+          },
+          {
+            "name": "Blood of Rage",
+            "distance": "d=26 · Anoint alt",
+            "note": "Anoint: Isolation -> Despair -> Isolation — Gain 8 Rage when you use a Life Flask"
+          },
+          {
+            "name": "Magnum Opus",
+            "distance": "Anoint only",
+            "note": "Anoint: Ferocity -> Despair -> Isolation"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf7",
+      "kind": "pob"
+    }
+  ]
 }

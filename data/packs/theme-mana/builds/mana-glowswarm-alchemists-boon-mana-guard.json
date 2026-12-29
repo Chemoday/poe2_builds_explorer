@@ -29,7 +29,13 @@
     "Guard",
     "1.0.0 Buff"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c6c",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Glowswarm",
     "Alchemist's Boon",
@@ -91,7 +97,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/mana-glowswarm-alchemists-boon-mana-guard.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Allocated in Proximate PoB (34c6c) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Regenerate 6% of your maximum Rage per second / Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate / Sk..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

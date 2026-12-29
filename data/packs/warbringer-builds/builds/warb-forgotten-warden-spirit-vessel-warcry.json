@@ -13,7 +13,10 @@
     "Titan"
   ],
   "category": "tech",
-  "secondaryCategories": ["trigger", "staff"],
+  "secondaryCategories": [
+    "trigger",
+    "staff"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -95,9 +98,55 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-forgotten-warden-spirit-vessel-warcry.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (38 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Kaom's Roar",
+            "distance": "d=22 · Anoint alt",
+            "note": "Anoint: Envy -> Despair -> Ire — Your Warcries cause your Molten Fissures to Aftershock"
+          },
+          {
+            "name": "Cataclysm",
+            "distance": "d=22 · Anoint alt",
+            "note": "Anoint: Envy -> Suffering -> Isolation — Your Molten Fissures Aftershock every 4 seconds"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c98) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Warcaller's Bellow",
+            "distance": "Ascendancy",
+            "note": "Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Warcries do not expend their Cooldown when used"
+          },
+          {
+            "name": "Answered Call",
+            "distance": "Ascendancy",
+            "note": "Trigger Ancestral Spirits when you Summon a Totem / +1 to maximum number of Summoned Totems / Grants Skill: Ancestral Spirits"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c98",
+      "kind": "pob"
+    }
+  ]
 }

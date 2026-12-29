@@ -12,7 +12,10 @@
     "Deadeye"
   ],
   "category": "spear",
-  "secondaryCategories": ["physical", "trigger"],
+  "secondaryCategories": [
+    "physical",
+    "trigger"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -81,9 +84,55 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-25-chainsting-bushwhack-pin-combat-frenzy-darktongu.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Sitting Duck",
+            "distance": "d=13",
+            "note": "Enemies are Maimed for 4 seconds after becoming Unpinned / 40% increased Attack Damage against Maimed Enemies"
+          },
+          {
+            "name": "Ossification",
+            "distance": "d=33 · Anoint",
+            "note": "Anoint: Despair -> Isolation -> Greed — 25% increased Physical Damage / Gain 15% of Damage as Extra Physical Damage against Pinned Enemies"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bf4) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Avidity",
+            "distance": "Ascendancy",
+            "note": "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+          },
+          {
+            "name": "Thrilling Chase",
+            "distance": "Ascendancy",
+            "note": "Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf4",
+      "kind": "pob"
+    }
+  ]
 }

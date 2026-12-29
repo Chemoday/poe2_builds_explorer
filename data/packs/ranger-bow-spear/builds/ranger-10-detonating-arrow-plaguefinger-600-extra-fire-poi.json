@@ -12,7 +12,10 @@
     "Pathfinder"
   ],
   "category": "bow",
-  "secondaryCategories": ["elemental", "chaos"],
+  "secondaryCategories": [
+    "elemental",
+    "chaos"
+  ],
   "round": "R2",
   "isNewPatch": false,
   "status": "needs_test",
@@ -77,9 +80,39 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-10-detonating-arrow-plaguefinger-600-extra-fire-poi.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Pathfinder)",
+        "goal": "Allocated in Proximate PoB (34be7) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Overwhelming Toxicity",
+            "distance": "Ascendancy",
+            "note": "Double the number of your Poisons that targets can be affected by at the same time / 50% less Poison Duration"
+          },
+          {
+            "name": "Sustainable Practices",
+            "distance": "Ascendancy",
+            "note": "60% of Evasion Rating also grants Elemental Damage reduction"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Pathfinder (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be7",
+      "kind": "pob"
+    }
+  ]
 }

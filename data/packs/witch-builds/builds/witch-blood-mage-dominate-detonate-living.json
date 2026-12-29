@@ -86,8 +86,42 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-blood-mage-dominate-detonate-living.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34caa",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Blood Mage)",
+        "goal": "Allocated in Proximate PoB (34caa) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sanguimancy",
+            "distance": "Ascendancy",
+            "note": "Skills gain a Base Life Cost equal to Base Mana Cost / Grants Skill: Life Remnants"
+          },
+          {
+            "name": "Whispers of the Flesh",
+            "distance": "Ascendancy",
+            "note": "Targets Cursed by you have at least 15% of Life Reserved / Targets Cursed by you have 100% reduced Life Regeneration Rate"
+          },
+          {
+            "name": "Dominion of Blood",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Dominate"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

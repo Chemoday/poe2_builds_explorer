@@ -28,7 +28,13 @@
     "Minions",
     "Attack Speed"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Gemling Legionnaire (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c8d",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Skeletal Reaver",
     "Skeletal Storm Mage",
@@ -89,7 +95,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/undead-reaver-storm-mage-kurgals-leash.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Gemling Legionnaire)",
+        "goal": "Allocated in Proximate PoB (34c8d) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Advanced Thaumaturgy",
+            "distance": "Ascendancy",
+            "note": "Gem Quality grants Socketed Skills an additional effect"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

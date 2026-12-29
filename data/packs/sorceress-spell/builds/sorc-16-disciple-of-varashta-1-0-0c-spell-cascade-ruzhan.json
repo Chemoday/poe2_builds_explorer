@@ -12,7 +12,9 @@
     "Disciple of Varashta"
   ],
   "category": "staff",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -79,9 +81,70 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-16-disciple-of-varashta-1-0-0c-spell-cascade-ruzhan.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (73 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Temporal Mastery",
+            "distance": "d=18",
+            "note": "16% increased Cooldown Recovery Rate"
+          },
+          {
+            "name": "Limitless Pursuit",
+            "distance": "d=24",
+            "note": "4% increased Movement Speed / 14% increased Cooldown Recovery Rate"
+          },
+          {
+            "name": "Multitasking",
+            "distance": "d=30 · Anoint alt",
+            "note": "Anoint: Paranoia -> Disgust -> Fear — 12% increased Cooldown Recovery Rate / 15% increased Skill Effect Duration"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Disciple of Varashta)",
+        "goal": "Allocated in Proximate PoB (34c11) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Kelari's Malediction",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Kelari's Malediction"
+          },
+          {
+            "name": "Ruzhan's Gambit",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Ruzhan's Gambit"
+          },
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "You can equip a Focus while wielding a Staff / 50% reduced bonuses gained from Equipped Focus"
+          },
+          {
+            "name": "Baryanic Leylines",
+            "distance": "Ascendancy",
+            "note": "Non-Unique Time-Lost Jewels have 40% increased radius"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Disciple of Varashta (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c11",
+      "kind": "pob"
+    }
+  ]
 }

@@ -12,7 +12,10 @@
     "Deadeye"
   ],
   "category": "bow",
-  "secondaryCategories": ["trigger", "tech"],
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "partial",
@@ -83,9 +86,45 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-13-stealth-snipe-fidelio-called-shots-curtain-call.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (23 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Silent Steps",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Disgust -> Suffering -> Envy — 40% increased Critical Damage Bonus with Ambushing Skills / 8% increased Movement Speed while in Stealth"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bea) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Called Shots"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bea",
+      "kind": "pob"
+    }
+  ]
 }

@@ -13,7 +13,9 @@
     "Stormweaver"
   ],
   "category": "trigger",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
@@ -80,9 +82,55 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-13-ritual-cadence-barrier-elemental-invocation-disc.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (34 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Dynamism",
+            "distance": "d=13",
+            "note": "40% increased Damage if you've Triggered a Skill Recently / Meta Skills gain 15% increased Energy"
+          },
+          {
+            "name": "Ritual Cadence",
+            "distance": "d=14",
+            "note": "Invocation Skills instead Trigger Spells every 2 seconds; Invocation Skills cannot gain Energy while Triggering Spells; Invoked Spells consu..."
+          },
+          {
+            "name": "Evocational Practitioner",
+            "distance": "d=23 · Anoint alt",
+            "note": "Anoint: Paranoia -> Envy -> Suffering — Meta Skills gain 25% increased Energy if you've dealt a Critical Hit Recently / 5% increased Spirit Reservation Efficiency of Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Chronomancer)",
+        "goal": "Allocated in Proximate PoB (34c0f) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Phased Form",
+            "distance": "Ascendancy",
+            "note": "Take 30% less Damage / 4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Chronomancer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c0f",
+      "kind": "pob"
+    }
+  ]
 }

@@ -84,8 +84,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/buried-rain-then-plunge.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Knight (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c34",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Blademaster",
+            "distance": "d=16",
+            "note": "+3 to Buried Blade Limit"
+          },
+          {
+            "name": "Throne of Blades",
+            "distance": "d=16",
+            "note": "35% increased Damage while at least 5 Buried Blades are in your Presence"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

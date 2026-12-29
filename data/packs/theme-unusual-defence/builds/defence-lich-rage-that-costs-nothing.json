@@ -82,8 +82,32 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/defence-lich-rage-that-costs-nothing.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c91",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Lich)",
+        "goal": "Allocated in Proximate PoB (34c91) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Eternal Life",
+            "distance": "Ascendancy",
+            "note": "Your Life cannot change while you have Energy Shield"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

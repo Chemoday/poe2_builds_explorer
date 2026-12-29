@@ -31,7 +31,13 @@
     "1.0.0 Rebalance",
     "Defence"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c44",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Redflare Conduit",
     "Resonance",
@@ -97,7 +103,30 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/cswap-redflare-resonance-endurance-battery.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (27 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Strength of the Deep",
+            "distance": "d=12",
+            "note": "10% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges"
+          },
+          {
+            "name": "Resonance",
+            "distance": "d=16",
+            "note": "Gain Power Charges instead of Frenzy Charges; Gain Frenzy Charges instead of Endurance Charges; Gain Endurance Charges instead of Power Char..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

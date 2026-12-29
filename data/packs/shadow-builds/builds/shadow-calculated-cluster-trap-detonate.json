@@ -112,9 +112,80 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-calculated-cluster-trap-detonate.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (39 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Engineering Enigma",
+            "distance": "d=15",
+            "note": "Skills which Throw Traps have +1 Cooldown Use"
+          },
+          {
+            "name": "Catalytic Trigger",
+            "distance": "d=17",
+            "note": "10% chance per Ailment on Enemies you kill to gain a Cooldown use of your Traps"
+          },
+          {
+            "name": "Devastating Devices",
+            "distance": "d=18",
+            "note": "Traps Triggered by breaking Stealth gain bonuses based on order Triggered:; •First Trap: +10% Surpassing chance to Rearm; •Second Trap: +20%..."
+          },
+          {
+            "name": "Clever Construction",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Disgust -> Isolation -> Isolation — +1 to Level of all Trap Skills / +1 to Trap Limit"
+          },
+          {
+            "name": "Prospero's Pact",
+            "distance": "d=18",
+            "note": "Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:; •First Trap: 11% chance for Damage w..."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c02) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Leave No Trace",
+            "distance": "Ascendancy",
+            "note": "Non-Persistent Area Fire Skills are Detonators / Skills detonated by Detonators deal 20% more Damage"
+          },
+          {
+            "name": "Expert Planning",
+            "distance": "Ascendancy",
+            "note": "Non-Instant Skills with Cooldowns have +1 Cooldown Use / 30% increased Cooldown Recovery Rate"
+          },
+          {
+            "name": "Target: Maligaro's Workshop",
+            "distance": "Ascendancy",
+            "note": "• Impales inflicted are Spectral / • Chaos area damage dealt when Extracting Impales inflicts Neurotoxin / You discovered Maligaro's Worksho..."
+          },
+          {
+            "name": "Target: The Lord's Labyrinth",
+            "distance": "Ascendancy",
+            "note": "You secretly entered the Lord's Labyrinth, taking its defences for your own:; • Trigger Dart Traps when one of your Hazards detonate / Grant..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c02",
+      "kind": "pob"
+    }
+  ]
 }

@@ -13,7 +13,10 @@
     "Pathfinder"
   ],
   "category": "spear",
-  "secondaryCategories": ["chaos", "physical"],
+  "secondaryCategories": [
+    "chaos",
+    "physical"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -89,9 +92,55 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-19-spire-of-ire-helix-spear-chaotic-surge.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (31 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=25",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Deadeye)",
+        "goal": "Allocated in Proximate PoB (34bef) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Avidity",
+            "distance": "Ascendancy",
+            "note": "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+          },
+          {
+            "name": "Thrilling Chase",
+            "distance": "Ascendancy",
+            "note": "Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled"
+          },
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Called Shots"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Deadeye (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bef",
+      "kind": "pob"
+    }
+  ]
 }

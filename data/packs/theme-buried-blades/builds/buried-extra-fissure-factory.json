@@ -86,8 +86,47 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/buried-extra-fissure-factory.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c32",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (42 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Devastation",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Throne of Blades",
+            "distance": "d=16",
+            "note": "35% increased Damage while at least 5 Buried Blades are in your Presence"
+          },
+          {
+            "name": "Clawed Hammer",
+            "distance": "d=17",
+            "note": "10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock / 15% Surpassing Chance to create an additional Fissure"
+          },
+          {
+            "name": "Splitting Ground",
+            "distance": "d=17",
+            "note": "20% Surpassing Chance to create an additional Fissure / +10 to Strength"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

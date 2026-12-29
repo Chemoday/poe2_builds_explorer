@@ -97,9 +97,65 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-apocalypse-glory-storm.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (24 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Elemental Equilibrium",
+            "distance": "d=16",
+            "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea..."
+          },
+          {
+            "name": "Apocalypse",
+            "distance": "d=31 · Anoint",
+            "note": "Anoint: Suffering -> Paranoia -> Greed — +8% to Critical Hit Chance of Herald Skills / 30% reduced Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Allocated in Proximate PoB (34bbb) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "+40 to Spirit for each of your empty Charm slots"
+          },
+          {
+            "name": "Turning of the Seasons",
+            "distance": "Ascendancy",
+            "note": "Enemies in your Presence have Exposure / Gain 10% of Damage as Extra Damage of a random Element"
+          },
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "Ascendancy",
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+          },
+          {
+            "name": "Bringer of the Apocalypse",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Apocalypse"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bbb",
+      "kind": "pob"
+    }
+  ]
 }

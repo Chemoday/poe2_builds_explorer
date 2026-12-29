@@ -102,9 +102,54 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-31-unsight-daresso-atziri-s-spring-hare.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (59 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Glancing Blows",
+            "distance": "d=14",
+            "note": "Chance to Evade is Unlucky; Chance to Deflect is Lucky"
+          },
+          {
+            "name": "The Spring Hare",
+            "distance": "d=19",
+            "note": "20% chance for Damage with Hits to be Lucky / 20% chance for Damage of Enemies Hitting you to be Unlucky"
+          },
+          {
+            "name": "Blistering Sandstorm",
+            "distance": "d=17",
+            "note": "5% increased Physical Damage per Blinded Enemy in your Presence"
+          },
+          {
+            "name": "Unsight",
+            "distance": "d=17",
+            "note": "Enemies you Mark cannot deal Critical Hits / Enemies near Enemies you Mark are Blinded"
+          },
+          {
+            "name": "Necrosectomy",
+            "distance": "d=19",
+            "note": "15% increased Impale Magnitude per Necrotic Poison on target, up to a maximum of 45%"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf8",
+      "kind": "pob"
+    }
+  ]
 }

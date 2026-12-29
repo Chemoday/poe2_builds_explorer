@@ -94,8 +94,43 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stuncast-wizard-who-slaps.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Chronomancer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c3f",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (23 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Staggering Palm",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Guilt -> Isolation -> Despair — 25% increased Knockback Distance / 25% increased Physical Damage / 25% increased Magnitude of Daze"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Chronomancer)",
+        "goal": "Allocated in Proximate PoB (34c3f) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Phased Form",
+            "distance": "Ascendancy",
+            "note": "Take 30% less Damage / 4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

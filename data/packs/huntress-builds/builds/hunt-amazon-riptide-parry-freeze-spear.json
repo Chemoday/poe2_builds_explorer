@@ -27,7 +27,13 @@
     "Parry",
     "Cold"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bcf",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Riptide",
     "Kaltenhalt",
@@ -86,7 +92,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-amazon-riptide-parry-freeze-spear.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Amazon)",
+        "goal": "Allocated in Proximate PoB (34bcf) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Predatory Instinct",
+            "distance": "Ascendancy",
+            "note": "Reveal Weaknesses against Rare and Unique enemies / 25% more damage against enemies with an Open Weakness"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

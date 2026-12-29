@@ -94,8 +94,52 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-magi",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/parry-amazon-calgyras-arc-infinite-range.txt"
   },
-  "deepGuide": null,
-  "referenceLinks": []
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton (40 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Counterstancing",
+            "distance": "d=10",
+            "note": "Successfully Parrying a Melee Hit grants 40% increased damage to your next Projectile Attack / Successfully Parrying a Projectile Hit grants..."
+          },
+          {
+            "name": "Resolute Reprisal",
+            "distance": "d=15",
+            "note": "Your Heavy Stun buildup empties 50% faster if you've successfully Parried Recently / 30% increased Parry Range"
+          },
+          {
+            "name": "Swift Interruption",
+            "distance": "d=16",
+            "note": "6% increased Movement Speed if you've successfully Parried Recently / 12% increased Attack Speed if you've successfully Parried Recently"
+          },
+          {
+            "name": "Reverberating Parry",
+            "distance": "d=14",
+            "note": "20% increased Parry Hit Area of Effect / 15% increased Parried Debuff Magnitude"
+          },
+          {
+            "name": "Full Counter",
+            "distance": "d=13",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c74",
+      "kind": "pob"
+    }
+  ]
 }

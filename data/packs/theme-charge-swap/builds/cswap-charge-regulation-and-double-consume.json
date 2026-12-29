@@ -31,7 +31,13 @@
     "Quarterstaff",
     "Off-Meta Caster Variant"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Invoker (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c41",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Charge Regulation",
     "Perpetual Charge",
@@ -99,7 +105,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/cswap-charge-regulation-and-double-consume.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (53 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "The Fabled Stag",
+            "distance": "d=17",
+            "note": "Skills have 10% chance to not remove Charges but still count as consuming them / 40% increased Endurance, Frenzy and Power Charge Duration /..."
+          },
+          {
+            "name": "One with the Storm",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Isolation -> Suffering -> Disgust — Quarterstaff Skills that consume Power Charges count as consuming an additional Power Charge"
+          },
+          {
+            "name": "Thirst for Power",
+            "distance": "d=26 · Anoint alt",
+            "note": "Anoint: Envy -> Ire -> Despair — 25% chance when you gain a Power Charge to gain an additional Power Charge"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

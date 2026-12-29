@@ -27,7 +27,13 @@
     "Glory",
     "Tactician"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Tactician (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bdb",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "War Banner",
     "Defiance Banner",
@@ -90,7 +96,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-tact-multi-banner-glory-subjugation.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Tactician)",
+        "goal": "Allocated in Proximate PoB (34bdb) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "A Solid Plan",
+            "distance": "Ascendancy",
+            "note": "Persistent Buffs have 50% less Reservation"
+          },
+          {
+            "name": "Watch How I Do It",
+            "distance": "Ascendancy",
+            "note": "Allies in your Presence gain added Attack Damage equal; to 25% of your main hand Weapon's damage"
+          },
+          {
+            "name": "Whoever Pays Best",
+            "distance": "Ascendancy",
+            "note": "Banners gain 5 Glory per second / Skills can store up to double their maximum Glory"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

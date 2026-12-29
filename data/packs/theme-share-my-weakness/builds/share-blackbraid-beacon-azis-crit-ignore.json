@@ -29,7 +29,13 @@
     "Crit",
     "Armour"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c82",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Blackbraid",
     "Beacon of Azis",
@@ -89,7 +95,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/share-blackbraid-beacon-azis-crit-ignore.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34c82) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Flowing Metal",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants +50% of Armour also applies to Elemental Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

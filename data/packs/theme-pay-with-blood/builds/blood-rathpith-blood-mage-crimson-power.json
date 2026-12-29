@@ -28,7 +28,13 @@
     "1.0.0 Rebalance",
     "Witch"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c79",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Rathpith Globe",
     "Crimson Power",
@@ -86,7 +92,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/blood-rathpith-blood-mage-crimson-power.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Blood Mage)",
+        "goal": "Allocated in Proximate PoB (34c79) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Sanguimancy",
+            "distance": "Ascendancy",
+            "note": "Skills gain a Base Life Cost equal to Base Mana Cost / Grants Skill: Life Remnants"
+          },
+          {
+            "name": "Grasping Wounds",
+            "distance": "Ascendancy",
+            "note": "25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead"
+          },
+          {
+            "name": "Crimson Power",
+            "distance": "Ascendancy",
+            "note": "Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour"
+          },
+          {
+            "name": "Vitality Siphon",
+            "distance": "Ascendancy",
+            "note": "20% of Spell Damage Leeched as Life"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

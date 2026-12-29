@@ -90,8 +90,48 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-invoker-seeing-stars-energy-engine.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Invoker (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be6",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (24 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Dynamism",
+            "distance": "d=13",
+            "note": "40% increased Damage if you've Triggered a Skill Recently / Meta Skills gain 15% increased Energy"
+          },
+          {
+            "name": "Seeing Stars",
+            "distance": "d=14",
+            "note": "20% increased Magnitude of Daze / 20% increased Daze Duration / 20% increased Stun Buildup"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Invoker)",
+        "goal": "Allocated in Proximate PoB (34be6) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "The Soul Springs Eternal",
+            "distance": "Ascendancy",
+            "note": "Meta Skills gain 35% more Energy / Meta Skills have 50% increased Reservation Efficiency"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -12,7 +12,9 @@
     "Pathfinder"
   ],
   "category": "tech",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R4",
   "isNewPatch": true,
   "status": "partial",
@@ -78,9 +80,50 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-28-explosive-concoction-celestial-arakaali-s-gift-g.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton (41 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "The Cup Runneth Over",
+            "distance": "d=17",
+            "note": "Mana Flask Effects are not removed when Unreserved Mana is Filled if used while on Low Mana / Mana Flasks gain 0.5 charges per Second while ..."
+          },
+          {
+            "name": "Celestial Concoction",
+            "distance": "d=22 · Anoint alt",
+            "note": "Anoint: Fear -> Disgust -> Paranoia — Increases and Reductions to Mana Regeneration Rate also; apply to amount of Mana Recovered by Flasks"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Pathfinder)",
+        "goal": "Allocated in Proximate PoB (34bf6) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Brew Concoction",
+            "distance": "Ascendancy",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ranger / Pathfinder (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bf6",
+      "kind": "pob"
+    }
+  ]
 }

@@ -12,7 +12,10 @@
     "Warbringer"
   ],
   "category": "physical",
-  "secondaryCategories": ["trigger", "staff"],
+  "secondaryCategories": [
+    "trigger",
+    "staff"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -92,9 +95,75 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-tawhoa-wooden-wall-bomb-totems.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (50 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Ancestral Blockade",
+            "distance": "d=15",
+            "note": "8% of Damage from Hits is taken from your nearest Totem's Life before you / Totems Regenerate 2% of maximum Life per second"
+          },
+          {
+            "name": "Ancestral Artifice",
+            "distance": "d=16",
+            "note": "+1 to maximum number of Summoned Totems which use Melee Attacks / 20% increased Totem Placement range"
+          },
+          {
+            "name": "Hinekora's Protection",
+            "distance": "d=19",
+            "note": "Your Totems cannot die if they have been Summoned Recently / +10% to Chaos Resistance while you have a Totem"
+          },
+          {
+            "name": "Ancestral Bond",
+            "distance": "d=21",
+            "note": "Your Totem Limit is doubled; No Charge requirement for placing Totems; Totems reserve 75 Spirit each"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34ca0) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Anvil's Weight",
+            "distance": "Ascendancy",
+            "note": "Break Armour equal to 10% of Hit Damage dealt"
+          },
+          {
+            "name": "Imploding Impacts",
+            "distance": "Ascendancy",
+            "note": "You can Break Enemy Armour to below 0 / Fully Broken Armour you inflict increases all Damage Taken from Hits instead"
+          },
+          {
+            "name": "Answered Call",
+            "distance": "Ascendancy",
+            "note": "Trigger Ancestral Spirits when you Summon a Totem / +1 to maximum number of Summoned Totems / Grants Skill: Ancestral Spirits"
+          },
+          {
+            "name": "Wooden Wall",
+            "distance": "Ascendancy",
+            "note": "30% of Damage from Hits is taken from your nearest Totem's Life before you"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34ca0",
+      "kind": "pob"
+    }
+  ]
 }

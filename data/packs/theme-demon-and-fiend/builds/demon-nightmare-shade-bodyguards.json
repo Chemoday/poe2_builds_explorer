@@ -80,8 +80,32 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/demon-nightmare-shade-bodyguards.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c52",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c52) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Perfect Crime",
+            "distance": "Ascendancy",
+            "note": "20% of Damage from Hits is taken from your nearest Shade's Life before you / Grants Skill: Scapegoat"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

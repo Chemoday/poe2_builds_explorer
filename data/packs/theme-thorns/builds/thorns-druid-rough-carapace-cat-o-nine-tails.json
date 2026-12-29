@@ -26,7 +26,13 @@
     "Shapeshift",
     "Max Life"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c84",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Cat O' Nine Tails",
     "Rough Carapace",
@@ -87,7 +93,35 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-druid-rough-carapace-cat-o-nine-tails.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton (26 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Rough Carapace",
+            "distance": "d=10",
+            "note": "Gain Physical Thorns damage equal to 8% of maximum Life while Shapeshifted"
+          },
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=19",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -26,7 +26,13 @@
     "Impale",
     "Physical"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Witchhunter (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bde",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Penance",
     "High Velocity Rounds",
@@ -85,7 +91,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-penance-impale-overbreak.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Witchhunter)",
+        "goal": "Allocated in Proximate PoB (34bde) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "10% chance for Enemies you Kill to Explode, dealing 100%; of their maximum Life as Physical Damage; Chance is doubled against Undead and Dem..."
+          },
+          {
+            "name": "Witchbane",
+            "distance": "Ascendancy",
+            "note": "Break enemy Concentration on Hit equal to 100% of Damage Dealt / Enemies have Maximum Concentration equal to 30% of their Maximum Life / Ene..."
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Culling Strike"
+          },
+          {
+            "name": "No Mercy",
+            "distance": "Ascendancy",
+            "note": "Deal up to 40% more Damage to Enemies based on their missing Concentration"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

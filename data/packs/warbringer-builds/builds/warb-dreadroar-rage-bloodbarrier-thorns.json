@@ -12,7 +12,9 @@
     "Warbringer"
   ],
   "category": "physical",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
@@ -103,9 +105,85 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-dreadroar-rage-bloodbarrier-thorns.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (45 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=16",
+            "note": "10% of Thorns Damage Leeched as Life"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=16",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour"
+          },
+          {
+            "name": "Vocal Empowerment",
+            "distance": "d=16",
+            "note": "Warcries Empower an additional Attack"
+          },
+          {
+            "name": "Inherited Strength",
+            "distance": "d=18",
+            "note": "Warcries have 15% chance to Empower 3 additional Attacks"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Ire -> Fear -> Suffering — 75% increased Thorns damage if you've Blocked Recently"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Ire -> Disgust -> Isolation — Gain Physical Thorns damage equal to 10% of Item Armour on Equipped Body Armour"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c97) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Warcaller's Bellow",
+            "distance": "Ascendancy",
+            "note": "Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Warcries do not expend their Cooldown when used"
+          },
+          {
+            "name": "Renly's Training",
+            "distance": "Ascendancy",
+            "note": "Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value"
+          },
+          {
+            "name": "Turtle Charm",
+            "distance": "Ascendancy",
+            "note": "You take 15% of damage from Blocked Hits / Maximum Block chance is 75%"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c97",
+      "kind": "pob"
+    }
+  ]
 }

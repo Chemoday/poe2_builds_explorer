@@ -26,7 +26,13 @@
     "Indigon",
     "Rare on ladder"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Lich (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c6f",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Indigon",
     "Soulless Form",
@@ -84,7 +90,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/mana-soulless-form-indigon-life-regen.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Lich)",
+        "goal": "Allocated in Proximate PoB (34c6f) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Soulless Form",
+            "distance": "Ascendancy",
+            "note": "Regenerate Mana equal to 6% of maximum Life per second / No inherent Mana Regeneration / 10% of Damage taken bypasses Energy Shield"
+          },
+          {
+            "name": "Eternal Life",
+            "distance": "Ascendancy",
+            "note": "Your Life cannot change while you have Energy Shield"
+          },
+          {
+            "name": "Crystalline Phylactery",
+            "distance": "Ascendancy",
+            "note": "100% increased Effect of bonuses gained from Socketed Jewel / Can Socket a non-Unique Basic Jewel into the Phylactery / 50% more Mana Cost o..."
+          },
+          {
+            "name": "Rupture the Soul",
+            "distance": "Ascendancy",
+            "note": "Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos ..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

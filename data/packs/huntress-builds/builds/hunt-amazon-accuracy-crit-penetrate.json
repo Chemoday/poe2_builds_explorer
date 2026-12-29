@@ -27,7 +27,13 @@
     "Crit",
     "Accuracy"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34bcb",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Tangletongue",
     "Penetrate",
@@ -85,7 +91,40 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-amazon-accuracy-crit-penetrate.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Amazon)",
+        "goal": "Allocated in Proximate PoB (34bcb) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Predatory Instinct",
+            "distance": "Ascendancy",
+            "note": "Reveal Weaknesses against Rare and Unique enemies / 25% more damage against enemies with an Open Weakness"
+          },
+          {
+            "name": "Critical Strike",
+            "distance": "Ascendancy",
+            "note": "Chance to Hit with Attacks can exceed 100%; Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks"
+          },
+          {
+            "name": "Penetrate",
+            "distance": "Ascendancy",
+            "note": "Attacks using your Weapons have Added Physical Damage equal; to 25% of the Accuracy Rating on the Weapon"
+          },
+          {
+            "name": "In for the Kill",
+            "distance": "Ascendancy",
+            "note": "20% increased Movement Speed while an enemy with an Open Weakness is in your Presence / 40% increased Skill Speed while an enemy with an Ope..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

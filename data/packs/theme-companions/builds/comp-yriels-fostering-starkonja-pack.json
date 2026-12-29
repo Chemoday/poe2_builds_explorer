@@ -30,7 +30,13 @@
     "Defense",
     "Budget"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Spirit Walker (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c4c",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Yriel's Fostering",
     "Starkonja's Head",
@@ -56,7 +62,8 @@
     "Wolf Pack",
     "Romira's Requital",
     "Tangmazu's Thurible",
-    "Forgotten Warden"
+    "Forgotten Warden",
+    "Trusted Kinship"
   ],
   "flow": [
     [
@@ -93,7 +100,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/comp-yriels-fostering-starkonja-pack.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton (16 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=16",
+            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -90,8 +90,47 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-magi",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/parry-amazon-kaltenhalt-fangs-of-frost.txt"
   },
-  "deepGuide": null,
-  "referenceLinks": []
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton (28 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Consistent Intake",
+            "distance": "d=9",
+            "note": "Cannot be Critically Hit while Parrying / 15% increased Parried Debuff Magnitude"
+          },
+          {
+            "name": "Flashy Parrying",
+            "distance": "d=9",
+            "note": "12% increased Block chance / 20% increased Parried Debuff Duration"
+          },
+          {
+            "name": "Full Counter",
+            "distance": "d=13",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          },
+          {
+            "name": "Reverberating Parry",
+            "distance": "d=14",
+            "note": "20% increased Parry Hit Area of Effect / 15% increased Parried Debuff Magnitude"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Amazon (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c75",
+      "kind": "pob"
+    }
+  ]
 }

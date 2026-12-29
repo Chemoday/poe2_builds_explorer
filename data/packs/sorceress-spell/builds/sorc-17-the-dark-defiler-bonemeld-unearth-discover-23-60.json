@@ -12,7 +12,9 @@
     "Disciple of Varashta"
   ],
   "category": "staff",
-  "secondaryCategories": ["chaos"],
+  "secondaryCategories": [
+    "chaos"
+  ],
   "round": "R3",
   "isNewPatch": false,
   "status": "needs_test",
@@ -75,9 +77,39 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-17-the-dark-defiler-bonemeld-unearth-discover-23-60.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (25 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Lord of Horrors",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Isolation -> Isolation -> Ire — 12% increased Reservation Efficiency of Minion Skills"
+          },
+          {
+            "name": "Right Hand of Darkness",
+            "distance": "d=24 · Anoint alt",
+            "note": "Anoint: Envy -> Isolation -> Suffering — Minions have 20% increased Area of Effect / Minions have 10% chance to inflict Withered on Hit / Spells Gain 5% of Damage as extra Chaos Dam..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Disciple of Varashta (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c12",
+      "kind": "pob"
+    }
+  ]
 }

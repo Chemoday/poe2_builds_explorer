@@ -12,7 +12,9 @@
     "Warbringer"
   ],
   "category": "popular",
-  "secondaryCategories": ["physical"],
+  "secondaryCategories": [
+    "physical"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "needs_test",
@@ -102,7 +104,73 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "warbringer-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-imploding-armour-break-sunder.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (35 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "The Molten One's Gift",
+            "distance": "d=11",
+            "note": "Fully Broken Armour you inflict also increases Fire Damage Taken from Hits / 15% increased effect of Fully Broken Armour / +10% to Fire Resi..."
+          },
+          {
+            "name": "Sundering",
+            "distance": "d=13",
+            "note": "Critical Hits Break 25% increased Armour / 40% increased Critical Damage Bonus against Enemies with Fully Broken Armour"
+          },
+          {
+            "name": "Pile On",
+            "distance": "d=15",
+            "note": "30% increased effect of Fully Broken Armour"
+          },
+          {
+            "name": "Punctured Lung",
+            "distance": "d=17",
+            "note": "Enemies you Fully Armour Break are Maimed / Enemies you Fully Armour Break cannot Regenerate Life"
+          },
+          {
+            "name": "Irreparable",
+            "distance": "d=15",
+            "note": "100% increased Armour Break Duration"
+          },
+          {
+            "name": "Material Solidification",
+            "distance": "d=31 · Anoint",
+            "note": "Anoint: Envy -> Envy -> Isolation — Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Allocated in Proximate PoB (34c99) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Anvil's Weight",
+            "distance": "Ascendancy",
+            "note": "Break Armour equal to 10% of Hit Damage dealt"
+          },
+          {
+            "name": "Imploding Impacts",
+            "distance": "Ascendancy",
+            "note": "You can Break Enemy Armour to below 0 / Fully Broken Armour you inflict increases all Damage Taken from Hits instead"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c99",
+      "kind": "pob"
+    }
+  ]
 }

@@ -31,7 +31,13 @@
     "Rule Breaker",
     "Grenades"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Master at Arms (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c66",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Trarthan Ingenuity",
     "Explosive Grenade",
@@ -90,7 +96,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/forbid-trarthan-ingenuity-melee-grenades.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton (12 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Trarthan Ingenuity",
+            "distance": "d=12",
+            "note": "You can use Grenade Skills with any Main Hand Martial Weapon; Grenade Skills require consuming 10 Mana Flask charges"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -91,8 +91,43 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hazard-breach-hands-clap-twice.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Chronomancer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c68",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (21 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Specialty Sapper",
+            "distance": "d=19",
+            "note": "Hazards have 10% Surpassing Chance to Rearm / Electrocute you inflict with Hazards can be Consumed an additional time / Freeze you inflict w..."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Chronomancer)",
+        "goal": "Allocated in Proximate PoB (34c68) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Now and Again",
+            "distance": "Ascendancy",
+            "note": "Repeatable Spells have 20% chance to Repeat an additional time / Cascadable Spells have 20% chance to Echo"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

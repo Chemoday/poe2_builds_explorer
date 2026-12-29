@@ -80,8 +80,32 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ward-infiltrator-overflow-guard-bank.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (Ascendancy skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c80",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c80) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour / • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Bod..."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

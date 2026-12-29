@@ -88,8 +88,48 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-acolyte-weaving-cold-chaos-freeze.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Acolyte of Chayula (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34be3",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (21 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Event Horizon",
+            "distance": "d=17",
+            "note": "53% increased Chaos Damage / Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Acolyte of Chayula)",
+        "goal": "Allocated in Proximate PoB (34be3) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Waking Dream",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Into the Breach"
+          },
+          {
+            "name": "Threads of Chaos",
+            "distance": "Ascendancy",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

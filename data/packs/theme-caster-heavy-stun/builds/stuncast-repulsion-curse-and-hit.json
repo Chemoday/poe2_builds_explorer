@@ -88,8 +88,48 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/stuncast-repulsion-curse-and-hit.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c39",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (35 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Flip the Script",
+            "distance": "d=17",
+            "note": "Recover 50% of maximum Life when you Heavy Stun a Rare or Unique Enemy"
+          },
+          {
+            "name": "Repulsion",
+            "distance": "d=21 · Anoint alt",
+            "note": "Anoint: Disgust -> Paranoia -> Despair — 20% increased Spell Area Damage / Area Skills have 20% chance to Knock Enemies Back on Hit"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Allocated in Proximate PoB (34c39) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Your Hits are Crushing Blows / 25% more Damage against Heavy Stunned Enemies"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

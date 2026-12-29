@@ -88,8 +88,48 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hands-invoker-thunderfist-crits.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Invoker (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c5c",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Hollow Palm Technique",
+            "distance": "d=13",
+            "note": "Can Attack as though using a Quarterstaff while both of your hand slots are empty; Unarmed Attacks that would use an Equipped Quarterstaff's..."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Invoker)",
+        "goal": "Allocated in Proximate PoB (34c5c) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "I am the Thunder...",
+            "distance": "Ascendancy",
+            "note": "25% chance on Shocking Enemies to created Shocked Ground / Gain 15% of Damage as Extra Lightning Damage"
+          },
+          {
+            "name": "Sunder my Enemies...",
+            "distance": "Ascendancy",
+            "note": "Critical Hits ignore non-negative Enemy Monster Elemental Resistances"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

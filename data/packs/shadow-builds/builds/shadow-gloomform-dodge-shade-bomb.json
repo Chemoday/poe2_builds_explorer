@@ -12,7 +12,9 @@
     "Infiltrator"
   ],
   "category": "tech",
-  "secondaryCategories": ["trigger"],
+  "secondaryCategories": [
+    "trigger"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "needs_test",
@@ -99,7 +101,43 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-gloomform-dodge-shade-bomb.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (15 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Distracted Target",
+            "distance": "d=13",
+            "note": "20% increased Damage with Hits against Blinded Enemies / 20% increased Damage with Ambushing Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Infiltrator)",
+        "goal": "Allocated in Proximate PoB (34c04) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "You have Stolen Sight while a Blinded enemy is in your Presence / Enemies Blinded by you have 30% reduced Critical Hit Chance"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Infiltrator (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c04",
+      "kind": "pob"
+    }
+  ]
 }

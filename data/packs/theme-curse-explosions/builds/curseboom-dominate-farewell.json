@@ -84,8 +84,43 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/curseboom-dominate-farewell.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Blood Mage (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c4d",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (20 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Impending Doom",
+            "distance": "d=17",
+            "note": "Your Curses have 20% increased Effect if 50% of Curse Duration expired / 40% faster Curse Activation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Blood Mage)",
+        "goal": "Allocated in Proximate PoB (34c4d) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Whispers of the Flesh",
+            "distance": "Ascendancy",
+            "note": "Targets Cursed by you have at least 15% of Life Reserved / Targets Cursed by you have 100% reduced Life Regeneration Rate"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

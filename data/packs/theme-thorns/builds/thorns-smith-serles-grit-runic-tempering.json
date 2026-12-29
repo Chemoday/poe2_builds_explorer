@@ -27,7 +27,13 @@
     "Budget",
     "Rare on ladder"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c86",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Serle's Grit",
     "Runic Tempering",
@@ -89,7 +95,41 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-smith-serles-grit-runic-tempering.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton (29 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Spiked Armour",
+            "distance": "d=16",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19",
+            "note": "Gain Physical Thorns damage equal to 10% of Item Armour on Equipped Body Armour"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Smith of Kitava)",
+        "goal": "Allocated in Proximate PoB (34c86) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Spiked Plates",
+            "distance": "Ascendancy",
+            "note": "Body Armour grants 100% increased Thorns damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

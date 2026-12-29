@@ -91,8 +91,48 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/fissure-sunder-consideration.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Master at Arms (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c60",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton (30 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Devastation",
+            "distance": "d=9",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Ruination",
+            "distance": "d=25 · Anoint alt",
+            "note": "Anoint: Suffering -> Envy -> Greed — 30% Surpassing Chance for Fissures to Branch an additional time"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Master at Arms)",
+        "goal": "Allocated in Proximate PoB (34c60) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Consideration",
+            "distance": "Ascendancy",
+            "note": "+15% to Block chance / Fissures Branch an additional time / 10% increased Spirit"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

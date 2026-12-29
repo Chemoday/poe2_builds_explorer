@@ -100,9 +100,55 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-vipers-pledge-bleed-chain-dagger.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton (40 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Perandus Heirloom",
+            "distance": "d=19",
+            "note": "20% increased Projectile Speed while wielding a Dagger / +0.4 metres to Melee Strike Range with Daggers"
+          },
+          {
+            "name": "Sharpened Storm",
+            "distance": "d=22 · Anoint alt",
+            "note": "Anoint: Despair -> Suffering -> Isolation — Dagger Skills have 20% chance to double number of Projectiles fired"
+          },
+          {
+            "name": "Crimson Assault",
+            "distance": "d=19",
+            "note": "Bleeding you inflict is Aggravated; Base Bleeding Duration is 1 second; 50% more Magnitude of Bleeding you inflict"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Assassin)",
+        "goal": "Allocated in Proximate PoB (34c0c) — verify points order and travel fill in PoB2.",
+        "nodes": [
+          {
+            "name": "First Blood",
+            "distance": "Ascendancy",
+            "note": "Grants Skill: Bloodstalker"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Shadow / Assassin (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c0c",
+      "kind": "pob"
+    }
+  ]
 }

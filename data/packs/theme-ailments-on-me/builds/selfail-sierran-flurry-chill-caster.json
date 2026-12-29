@@ -30,7 +30,13 @@
     "Reverse Chill",
     "Caster"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c26",
+      "kind": "pob"
+    }
+  ],
   "primaryIcons": [
     "Sierran Inheritance",
     "Flurry",
@@ -89,7 +95,25 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/selfail-sierran-flurry-chill-caster.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (19 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Flurry",
+            "distance": "d=19",
+            "note": "20% increased Cold Damage / 10% increased Cast Speed while Chilled / 5% reduced Movement Speed Penalty from using Cold Skills while moving"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

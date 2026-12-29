@@ -13,7 +13,9 @@
     "Disciple of Varashta"
   ],
   "category": "staff",
-  "secondaryCategories": ["physical"],
+  "secondaryCategories": [
+    "physical"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -82,9 +84,34 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "migration",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-15-screamcatcher-1-0-0-staff-pin-pacify-physical-sp.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton (19 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Eternal Agony",
+            "distance": "d=19",
+            "note": "Curses on Enemies Pinned by you do not expire / Enemies Pinned by you deal 25% reduced Damage"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Chronomancer (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c10",
+      "kind": "pob"
+    }
+  ]
 }

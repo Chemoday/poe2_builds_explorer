@@ -86,8 +86,37 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/fuel-covenant-of-beidat-mass-offering.txt"
   },
-  "referenceLinks": [],
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Witch / Infernalist (BFS passive skeleton, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/34c73",
+      "kind": "pob"
+    }
+  ],
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton (27 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "nodes": [
+          {
+            "name": "Expendable Army",
+            "distance": "d=18",
+            "note": "Temporary Minion Skills have +2 to Limit of Minions summoned / 20% increased Minion Duration"
+          },
+          {
+            "name": "Known by All",
+            "distance": "d=22",
+            "note": "Temporary Minion Skills have +2 to Limit of Minions summoned"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }
