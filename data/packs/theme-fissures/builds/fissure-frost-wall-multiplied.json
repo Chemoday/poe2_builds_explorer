@@ -20,7 +20,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "True Sleeper on Stormweaver: 0 of 5,535 use Frost Wall with Ahn's Citadel, while 1,981 use Frost Wall. Whole ladder: 60 characters have all three gems, so the link works for real players. Chronomancer 1 of 2,292 and Disciple of Varashta 1 of 2,150 with the first two (poe.ninja, 2026-12-29). Characters were not opened.",
+  "statusNote": "True Sleeper on Stormweaver: 0 of 5,535 use Frost Wall with Ahn's Citadel, while 1,981 use Frost Wall. Whole ladder: 60 characters own all three gems, but not always in one link: of four opened, one has it on Frost Wall, two on Voltaic Barrier and one on Shield Wall. Chronomancer 1 of 2,292 and Disciple of Varashta 1 of 2,150 with the first two (poe.ninja, 2026-12-29). Only skill links were checked.",
   "tags": [
     "True Sleeper",
     "Sorceress",
