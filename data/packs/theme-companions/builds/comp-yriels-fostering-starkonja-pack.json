@@ -3,88 +3,135 @@
   "id": "comp-yriels-fostering-starkonja-pack",
   "legacyId": null,
   "kind": "build",
-  "title": "Yriel's Fostering + Starkonja's Head Two-Companion Redirect Shell",
-  "short": "Run two distinct Companions with built-in Poison and Bleed reduction while redirecting incoming Hit damage onto sturdy pets.",
+  "title": "Let Your Pets Take the Hits",
+  "short": "Five kinds of pets kill for you and take almost a third of every hit. Part of that damage comes back to you as Life.",
   "classes": [
-    "Huntress",
-    "Ranger",
-    "Druid"
+    "Huntress"
   ],
   "ascendancies": [
-    "Spirit Walker",
-    "Pathfinder",
-    "Shaman"
+    "Spirit Walker"
   ],
-  "category": "staff",
+  "category": "physical",
   "secondaryCategories": [
-    "physical",
     "tech"
   ],
   "round": "TH2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Not seen in sample (0/97 combined Huntress/Ranger/Druid sc_trade). Cached: Yriel's Fostering 1 ex, Starkonja's Head 1 ex, Romira's Requital 8 ex, Tangmazu's Thurible 17.5 ex (2026-12-29). Live poe.ninja not checked.",
+  "statusNote": "Pets with Sylvan's Effigy are a known way to play Spirit Walker: three players of level 98-100 were opened (poe.ninja, 2026-12-29), and all three use Romira's Requital on the bear. None of them wears Starkonja's Head, that part is our idea. One of the three wears no Mageblood. Not tested in game. PoB2 was used for the tree and Spirit, not for damage.",
   "tags": [
-    "Off-Meta",
-    "Companion",
-    "Defense",
-    "Budget"
+    "Untested idea",
+    "Player request",
+    "Companions",
+    "Minions",
+    "Defence"
   ],
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Huntress / Spirit Walker (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c4c",
+      "label": "Proximate PoB2: Huntress / Spirit Walker (tree, gems and key uniques)",
+      "url": "https://poe.ninja/poe2/pob/35166",
       "kind": "pob"
+    },
+    {
+      "label": "Live: YellowTenshi (Spirit Walker L100, same beasts)",
+      "url": "https://poe.ninja/poe2/profile/noobishi-3523/conquerorsofwraeclast/character/YellowTenshi",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: EZMT_SadratComp (Spirit Walker L98)",
+      "url": "https://poe.ninja/poe2/profile/IPRO100II-0051/conquerorsofwraeclast/character/EZMT_SadratComp",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: Femboimonke (Spirit Walker L98, no Mageblood)",
+      "url": "https://poe.ninja/poe2/profile/Tomiz-5687/conquerorsofwraeclast/character/Femboimonke",
+      "kind": "ninja"
     }
   ],
   "primaryIcons": [
-    "Yriel's Fostering",
     "Starkonja's Head",
-    "Cackling Companions",
+    "Sylvan's Effigy",
+    "Wild Protector",
     "Romira's Requital"
   ],
   "keyUniques": [
-    "Yriel's Fostering",
+    "Sylvan's Effigy",
     "Starkonja's Head",
     "Romira's Requital",
-    "Tangmazu's Thurible"
+    "Treefingers",
+    "Yriel's Fostering"
   ],
   "entities": [
     "Huntress",
-    "Ranger",
-    "Druid",
     "Spirit Walker",
-    "Pathfinder",
-    "Shaman",
-    "Yriel's Fostering",
+    "Sylvan's Effigy",
     "Starkonja's Head",
-    "Cackling Companions",
-    "Wolf Pack",
     "Romira's Requital",
-    "Tangmazu's Thurible",
+    "Treefingers",
+    "Yriel's Fostering",
     "Forgotten Warden",
-    "Trusted Kinship"
+    "The Hammer of Faith",
+    "The Mórrigan's Balance",
+    "Wild Protector",
+    "Idolatry",
+    "The Natural Order",
+    "Azmerian Wolf",
+    "Wolf Pack",
+    "Tame Beast",
+    "Freezing Mark",
+    "Minion Mastery",
+    "Rage III",
+    "Feeding Frenzy II",
+    "Rapid Attacks II",
+    "Minion Splash II",
+    "Meat Shield II",
+    "Mark for Death II",
+    "Eternal Mark",
+    "Captivating Companionship",
+    "Trusted Kinship",
+    "Easy Going",
+    "Nourishing Ally",
+    "Unspoken Bond",
+    "Bond of the Wolf",
+    "Lifelong Friend"
   ],
   "flow": [
     [
-      "[[Yriel's Fostering]] (1 ex)",
-      "2 distinct Companions + 40–60% reduced Poison & Bleed duration!"
+      "1. Hold a big two-handed mace",
+      "[[The Mórrigan's Balance]] gives your pets 60% of its damage. [[Treefingers]] let you hold it in one hand and ignore its Strength requirement"
     ],
     [
-      "[[Cackling Companions]] + [[Wolf Pack]]",
-      "Hyena Hinder/Maim aura + Wolf Pack damage"
+      "2. Put [[Sylvan's Effigy]] in the other hand",
+      "It gives much Spirit, an [[Azmerian Wolf]] and lets you have any number of different pets"
     ],
     [
-      "[[Starkonja's Head]] (1 ex) + [[Romira's Requital]] (8 ex)",
-      "15% Hit dmg redirected to Damageable Companions + Gigantic [[Tangmazu's Thurible]]"
+      "3. Call the pets",
+      "A bear from [[Wild Protector]], the wolf, a [[Wolf Pack]] and two beasts caught with [[Tame Beast]]"
+    ],
+    [
+      "4. Let them share your damage",
+      "[[Starkonja's Head]] moves 15% of every hit to a pet, [[Romira's Requital]] 10%, [[Captivating Companionship]] 5%"
+    ],
+    [
+      "5. Mark the strongest enemy",
+      "Use [[Freezing Mark]], then dodge and stay near your pets. They deal 50-100% increased damage to the marked enemy"
     ]
   ],
   "mechanics": [
-    "Pure 1-ex defensive companion engine solving PoE2's DoT holes: [[Yriel's Fostering]] cuts Poison & Bleed duration by 40–60% while granting +10–30 Spirit and 2 distinct Companions (without paying [[Trusted Kinship]]'s non-Companion penalty!).",
-    "Stacking [[Starkonja's Head]] (~1 ex) with [[Romira's Requital]] (~8 ex) siphons incoming Hit damage straight onto [[Tangmazu's Thurible]] (~17.5 ex) boosted Evasion/Deflection companions."
+    "Links: [[Wild Protector]] + [[Romira's Requital]], [[Minion Mastery]], [[Rage III]], [[Feeding Frenzy II]]. [[Azmerian Wolf]] and [[Wolf Pack]] + [[Rapid Attacks II]], [[Rage III]], [[Feeding Frenzy II]], [[Minion Mastery]]. [[Freezing Mark]] + [[Mark for Death II]], [[Eternal Mark]].",
+    "The beasts: one for damage with [[Rapid Attacks II]], [[Rage III]], [[Feeding Frenzy II]], [[Minion Splash II]], one sturdy with [[Meat Shield II]], [[Minion Mastery]], [[Rage III]]. Our PoB2 uses Quadrilla and Elephant Tortoise, both seen on a live player.",
+    "[[Romira's Requital]] returns 200% of the damage it moves to the pet: you Recoup it as Life.",
+    "Spirit: about 213 of 290 for all five kinds of pets. [[Trusted Kinship]] and [[Easy Going]] make them cheaper.",
+    "What to wear: [[Yriel's Fostering]] (Life, Spirit, 40-60% shorter Bleeding and Poison), then Life and resistances. A mace with high Physical damage is the best damage upgrade.",
+    "Later: [[Forgotten Warden]] instead of [[Yriel's Fostering]] adds one more pet, and [[The Hammer of Faith]] is a strong mace. All three players we opened wear the first, two hold the second.",
+    "Why Spirit Walker: the bear, the 60% weapon damage and cheaper pets with Idols all come from this ascendancy."
   ],
   "caveats": [
-    "Test in game how Hit redirection stacks with [[Forgotten Warden]] (deflection) and verify Companion survivability on Pinnacle slams (redirection lowers pet HP)."
+    "Pets that take your hits can die. [[Romira's Requital]] also gives the bear 30% less Life. If pets die, change [[Feeding Frenzy II]] to [[Meat Shield II]].",
+    "[[Idolatry]] takes 4% of all Elemental Resistances for every rune or other augment that is not an Idol. Use only Idols.",
+    "Bleeding, Poison and Burning are not shared: only damage from hits goes to the pets.",
+    "PoB2 shows a warning about 324 Strength. It does not read the line on [[Treefingers]] that removes this requirement.",
+    "Test first: that the helmet, the support and the passive add up to 30%. PoB2 adds up the same kind of bonuses, but we did not see a player with all three."
   ],
   "profile": {
     "dmg": 3,
@@ -92,33 +139,154 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-companions-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
+    "updatedBy": "zira",
     "pobCodePath": "my_tools/build_atlas/data/pob/comp-yriels-fostering-starkonja-pack.txt"
   },
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Wild Protector",
+        "role": "Bear that takes hits for you",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Romira's Requital",
+          "Minion Mastery",
+          "Rage III",
+          "Feeding Frenzy II"
+        ],
+        "altGems": [],
+        "notes": "Granted by the ascendancy."
+      },
+      {
+        "name": "Azmerian Wolf",
+        "role": "Damage",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Rage III",
+          "Feeding Frenzy II",
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "Granted by the sceptre."
+      },
+      {
+        "name": "Wolf Pack",
+        "role": "Damage in packs",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Rage III",
+          "Feeding Frenzy II",
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "60 Spirit before efficiency."
+      },
+      {
+        "name": "Tame Beast",
+        "role": "Two beasts you catch",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Rage III",
+          "Feeding Frenzy II",
+          "Minion Splash II"
+        ],
+        "altGems": [],
+        "notes": "Each takes a share of your total Spirit."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "The button you press",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Mark for Death II",
+          "Eternal Mark"
+        ],
+        "altGems": [],
+        "notes": "On Rares and bosses."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
-        "goal": "Shortest-path skeleton (16 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from the Huntress start",
+        "goal": "51 points, not a finished level 90 tree.",
         "nodes": [
+          {
+            "name": "Nourishing Ally",
+            "distance": "d=15",
+            "note": "20% increased Life Recovery Rate near your pet, pets have 20% increased maximum Life"
+          },
+          {
+            "name": "Unspoken Bond",
+            "distance": "d=15",
+            "note": "Pets have +30% to all Elemental Resistances and Chaos Resistance"
+          },
           {
             "name": "Trusted Kinship",
             "distance": "d=16",
-            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-..."
+            "note": "30% more Reservation Efficiency of Companion Skills"
+          },
+          {
+            "name": "Bond of the Wolf",
+            "distance": "d=17",
+            "note": "Pets have 50% chance to gain Onslaught on Kill"
+          },
+          {
+            "name": "Captivating Companionship",
+            "distance": "d=21",
+            "note": "5% of Damage from Hits is taken from your pet first. Can be anointed: Isolation, Guilt, Greed"
+          },
+          {
+            "name": "Lifelong Friend",
+            "distance": "d=21",
+            "note": "Minions Revive 35% faster if all your Minions are Companions"
+          },
+          {
+            "name": "Easy Going",
+            "distance": "d=23",
+            "note": "25% increased Reservation Efficiency of Companion Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Spirit Walker)",
+        "goal": "Take Wild Protector first.",
+        "nodes": [
+          {
+            "name": "Wild Protector",
+            "distance": "Ascendancy",
+            "note": "Grants the bear, it does not count toward the pet limit"
+          },
+          {
+            "name": "The Mórrigan's Balance",
+            "distance": "Ascendancy",
+            "note": "Pets gain 60% of your main hand Weapon damage"
+          },
+          {
+            "name": "Idolatry",
+            "distance": "Ascendancy",
+            "note": "Cheaper reservation and more pet damage per Idol"
+          },
+          {
+            "name": "The Natural Order",
+            "distance": "Ascendancy",
+            "note": "You can catch one Unique Beast"
           }
         ]
       }
     ],
     "progression": [],
     "dontTake": []
-  }
+  },
+  "revision": 2
 }

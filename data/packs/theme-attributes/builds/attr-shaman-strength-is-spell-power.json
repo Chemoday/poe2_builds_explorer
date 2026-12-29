@@ -18,7 +18,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "The staff is common: 274 of 4,955 Shamans (5.5%, poe.ninja, 2026-12-29). We have not checked how many of them also wear Byrnabas. One opened Shaman, level 98, casts Icestorm with Lundara's Gale next to Tornado. Not tested in game. PoB2 was used for the tree and Spirit, not for damage.",
+  "statusNote": "The staff is common: 274 of 4,955 Shamans (5.5%, poe.ninja, 2026-12-29). We have not checked how many of them also wear Byrnabas. One opened Shaman, level 98, casts Icestorm with Lundara's Gale next to Tornado; that character wears expensive uniques. Not tested in game. PoB2 was used for the tree and Spirit, not for damage.",
   "tags": [
     "Untested idea",
     "Player request",
@@ -96,13 +96,14 @@
     "Why Druid: the start lies between Strength and Intelligence, and [[Powerful Casting]] (2% increased Spell Damage per 10 Strength) is only 9 points away.",
     "Why Shaman: [[Wisdom of the Maji]] turns on the Bonded part of [[Idol of Maxarius]], the +1 storm.",
     "What to wear: Strength and Intelligence on every piece, then Life, Mana and resistances. Strength also gives 2 Life per point.",
-    "Spirit: 90 of 100, for [[Blasphemy]] (60) and [[Mana Remnants]] (30)."
+    "Spirit: 90 of 100, for [[Blasphemy]] (60) and [[Mana Remnants]] (30). With level 20 gems you need about 157 Intelligence.",
+    "Exposure already comes from the staff. From [[Turning of the Seasons]] you get only the 10% extra damage."
   ],
   "caveats": [
     "Five storms need time: one cast takes about 1.4 seconds with this staff. Cast Speed and Skill Effect Duration matter more here than for other mages.",
     "You must stand close, or [[Heart of Ice]] does not Chill the enemies.",
     "Buy the new [[Byrnabas]]: it must say \"Storm Skills have +1 to Limit\".",
-    "Test first: that both +1 bonuses count for [[Icestorm]]. It is a Storm skill with a limit in the game data, but we did not see a player with all three items."
+    "Test first: that both +1 bonuses count for [[Icestorm]]. It is a Storm skill with a limit in the game data, but we did not see a player with all three items. Also check that [[Heart of Ice]] takes no Spirit: PoB2 shows zero."
   ],
   "profile": {
     "dmg": 3,

@@ -20,7 +20,7 @@
   "round": "TH37",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Self-Ignite twist on the Shield Wall + Heatproofing base. Three live L100 Smith of Kitava opened (TheWizardxSeadubs, cain_no_, TWIGGYHATER; poe.ninja, 2026-12-29): all three play the Shield Wall + Ahn's Citadel + Heatproofing base without self-Ignite (and all wear Mageblood; expect much less on starter gear). The self-Ignite layer (Self Immolation + Molten Carapace) has 0 matches among those three refs or in our local sample. Not tested in game; starter DPS and EHP were not modeled. Local PoB2 updated; awaiting upload.",
+  "statusNote": "Self-Ignite twist on the Shield Wall + Heatproofing base. Three live L100 Smith of Kitava opened (TheWizardxSeadubs, cain_no_, TWIGGYHATER; poe.ninja, 2026-12-29): all three play the Shield Wall + Ahn's Citadel + Heatproofing base without self-Ignite (and all wear Mageblood; expect much less on starter gear). The self-Ignite layer (Self Immolation + Molten Carapace) was not seen on any of those three; we have not checked how many other players use it. Not tested in game; starter DPS and EHP were not modeled.",
   "tags": [
     "Self-Ignite",
     "Off-Meta",
@@ -126,6 +126,11 @@
     "pobCodePath": "my_tools/build_atlas/data/pob/selfail-smith-heatproofing-molten-pyromancer.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (tree and gems)",
+      "url": "https://poe.ninja/poe2/pob/3515d",
+      "kind": "pob"
+    },
     {
       "label": "Live: TheWizardxSeadubs (Smith of Kitava L100, base without self-Ignite, Mageblood)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TheWizardOfOsu-4980/TheWizardxSeadubs",
