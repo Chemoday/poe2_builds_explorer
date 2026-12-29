@@ -95,27 +95,15 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Witch / Abyssal Lich (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c50",
+      "label": "Proximate PoB2: Witch / Abyssal Lich (class/ascendancy shell only, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/3500b",
       "kind": "pob"
     }
   ],
   "deepGuide": {
     "skills": [],
     "gear": [],
-    "treeStages": [
-      {
-        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
-        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
-        "nodes": [
-          {
-            "name": "Impending Doom",
-            "distance": "d=17",
-            "note": "Your Curses have 20% increased Effect if 50% of Curse Duration expired / 40% faster Curse Activation"
-          }
-        ]
-      }
-    ],
+    "treeStages": [],
     "progression": [],
     "dontTake": []
   }

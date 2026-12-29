@@ -91,32 +91,15 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Sorceress / Chronomancer (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c4f",
+      "label": "Proximate PoB2: Sorceress / Chronomancer (class/ascendancy shell only, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/3500a",
       "kind": "pob"
     }
   ],
   "deepGuide": {
     "skills": [],
     "gear": [],
-    "treeStages": [
-      {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton (34 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
-        "nodes": [
-          {
-            "name": "Impending Doom",
-            "distance": "d=17",
-            "note": "Your Curses have 20% increased Effect if 50% of Curse Duration expired / 40% faster Curse Activation"
-          },
-          {
-            "name": "Repulsion",
-            "distance": "d=18",
-            "note": "20% increased Spell Area Damage / Area Skills have 20% chance to Knock Enemies Back on Hit"
-          }
-        ]
-      }
-    ],
+    "treeStages": [],
     "progression": [],
     "dontTake": []
   }

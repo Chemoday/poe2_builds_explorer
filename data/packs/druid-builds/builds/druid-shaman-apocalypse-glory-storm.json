@@ -113,17 +113,12 @@
             "name": "Elemental Equilibrium",
             "distance": "d=16",
             "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea..."
-          },
-          {
-            "name": "Apocalypse",
-            "distance": "d=31 · Anoint",
-            "note": "Anoint: Suffering -> Paranoia -> Greed — +8% to Critical Hit Chance of Herald Skills / 30% reduced Damage"
           }
         ]
       },
       {
         "stage": "Ascendancy nodes (Shaman)",
-        "goal": "Allocated in Proximate PoB (34bbb) — verify points order and travel fill in PoB2.",
+        "goal": "Allocated in Proximate PoB (35007) — verify points order and travel fill in PoB2.",
         "nodes": [
           {
             "name": "Sacred Flow",
@@ -154,7 +149,7 @@
   "referenceLinks": [
     {
       "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34bbb",
+      "url": "https://poe.ninja/poe2/pob/35007",
       "kind": "pob"
     }
   ]

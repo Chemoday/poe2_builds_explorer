@@ -98,8 +98,8 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Sorceress / Chronomancer (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c3f",
+      "label": "Proximate PoB2: Sorceress / Chronomancer (ascendancy skeleton only, no live gear)",
+      "url": "https://poe.ninja/poe2/pob/35008",
       "kind": "pob"
     }
   ],
@@ -108,19 +108,8 @@
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton (23 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
-        "nodes": [
-          {
-            "name": "Staggering Palm",
-            "distance": "d=21 · Anoint alt",
-            "note": "Anoint: Guilt -> Isolation -> Despair — 25% increased Knockback Distance / 25% increased Physical Damage / 25% increased Magnitude of Daze"
-          }
-        ]
-      },
-      {
         "stage": "Ascendancy nodes (Chronomancer)",
-        "goal": "Allocated in Proximate PoB (34c3f) — verify points order and travel fill in PoB2.",
+        "goal": "Allocated in Proximate PoB (35008) — verify points order and travel fill in PoB2.",
         "nodes": [
           {
             "name": "Phased Form",
