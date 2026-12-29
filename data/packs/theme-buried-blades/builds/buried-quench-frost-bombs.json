@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-quench-frost-bombs",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Quenched Steel",
+  "short": "One Frenzy Charge turns the whole planting into Cold bombs that stand on growing Chilled Ground.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Knight"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 10 of 56,566 Masters at Arms have Blade Plunge with Quench (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Rare on ladder",
+    "Two Hand Sword",
+    "Cold",
+    "Frenzy Charges"
+  ],
+  "primaryIcons": [
+    "Blade Plunge",
+    "Quench",
+    "Rending Dash",
+    "Bait and Switch"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Knight",
+    "Blade Plunge",
+    "Quench",
+    "Rending Dash",
+    "Bait and Switch"
+  ],
+  "flow": [
+    [
+      "[[Rending Dash]] kills or [[Bait and Switch]]",
+      "Frenzy Charges"
+    ],
+    [
+      "[[Blade Plunge]] with [[Quench]]",
+      "Spends 1 Frenzy Charge"
+    ],
+    [
+      "Blades gain 20% of damage as extra Cold",
+      "Chilled Ground grows under each blade"
+    ],
+    [
+      "Release",
+      "Physical and Cold explosions"
+    ]
+  ],
+  "mechanics": [
+    "[[Quench]] is a tier 1 support. Its Chilled Ground lasts 6 seconds and can grow to 200% increased radius, while a blade stays for 8 seconds.",
+    "[[Bait and Switch]] deflects one Hit if you have not Deflected Recently and then grants a Frenzy Charge. That is a steady source on bosses, where kills stop.",
+    "[[Rending Dash]] does not break Ready Stance, so it can be used between the planting skills."
+  ],
+  "caveats": [
+    "Without a Frenzy Charge the Chilled Ground does not appear.",
+    "[[Quench]] cannot support skills that already spend Frenzy Charges.",
+    "20% extra damage for a support socket is fair, not huge. The Chilled Ground is the reason to take it."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

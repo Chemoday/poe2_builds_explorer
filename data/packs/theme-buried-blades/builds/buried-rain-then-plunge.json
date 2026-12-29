@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-rain-then-plunge",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Fifteen Swords, One Detonator",
+  "short": "Rain of Steel drops 15 blades around the target. Blade Plunge then explodes every Buried Blade at once.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 10 of 20,486 Knights and 11 of 56,566 Masters at Arms have both skills (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Rare on ladder",
+    "Two Hand Sword",
+    "Glory",
+    "Burst"
+  ],
+  "primaryIcons": [
+    "Rain of Steel",
+    "Blade Plunge",
+    "Throne of Blades",
+    "Blademaster"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Master at Arms",
+    "Rain of Steel",
+    "Blade Plunge",
+    "Throne of Blades",
+    "Blademaster"
+  ],
+  "flow": [
+    [
+      "Heavy Stun enemies",
+      "Fills the 40 Glory for [[Rain of Steel]]"
+    ],
+    [
+      "[[Rain of Steel]]",
+      "15 swords, each leaves a Buried Blade"
+    ],
+    [
+      "[[Blade Plunge]], hold the channel",
+      "One extra attack time primes the blades"
+    ],
+    [
+      "Release",
+      "<b>All</b> Buried Blades explode, not only the new ones"
+    ]
+  ],
+  "mechanics": [
+    "The gem text says <i>All Buried Blades explode after you finish Channelling</i>. At gem level 20 one explosion is 120% of weapon damage, and primed blades deal 150% more: 300% per blade.",
+    "[[Blade Plunge]] adds 3 blades of its own. [[Blademaster]] (+3 to the limit, <code>d=16</code> from the Duelist start) sits next to [[Throne of Blades]] (35% damage near 5 blades).",
+    "A Two Hand Sword can roll the Abyss prefix with 86-99% increased Damage near 5 Buried Blades. Rain alone switches it on."
+  ],
+  "caveats": [
+    "Each explosion reaches only 1.4 metres (1.8 primed), while the swords fall over a 9 metre area. One target is hit by a few blades, not by fifteen.",
+    "[[Blade Plunge]] works only with a Two Hand Sword, and you stand still while channelling.",
+    "PoB2 lists a limit of 15 for blades from Rain; patch 1.0.1 set the default limit to 12. How the two limits share the pool is not checked."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-blood-stance-minefield",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Blood Stance Minefield",
+  "short": "From Blood Stance every Blade Plunge explosion inflicts Bleeding, and each blade stands in its own blood pool.",
+  "classes": [
+    "Huntress",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Ritualist",
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 3 of 14,486 Ritualists have Blade Plunge (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Rare on ladder",
+    "Two Hand Sword",
+    "Bleeding",
+    "Blood Stance"
+  ],
+  "primaryIcons": [
+    "Blade Plunge",
+    "Bloodied Blade",
+    "Slicing Stance",
+    "Coagulation"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Duelist",
+    "Ritualist",
+    "Master at Arms",
+    "Blade Plunge",
+    "Bloodied Blade",
+    "Slicing Stance",
+    "Coagulation",
+    "Champion of Theopolis"
+  ],
+  "flow": [
+    [
+      "[[Bloodied Blade]] with a Frenzy Charge or on a Parried target",
+      "You enter Blood Stance"
+    ],
+    [
+      "[[Blade Plunge]] from Blood Stance",
+      "Blood Ground under every blade"
+    ],
+    [
+      "Hold",
+      "The blades are primed"
+    ],
+    [
+      "Release",
+      "Explosions inflict Bleeding"
+    ]
+  ],
+  "mechanics": [
+    "Blade Plunge counts as used while Readied, so [[Slicing Stance]] (40% Bleeding magnitude, <code>d=19</code> from the Huntress start) applies.",
+    "[[Coagulation]] (<code>d=20</code>) lets Bleeding magnitude scale the Blood Ground as well and makes ground surfaces 20% larger.",
+    "[[Champion of Theopolis]] gives a buff when you enter Blood Stance: your Bleeding deals damage 10% faster and your Armour is 30% higher."
+  ],
+  "caveats": [
+    "The pools are small: about 537 Physical damage per second at gem level 20 before scaling. Treat them as a bonus, the primed explosion is the Bleeding source.",
+    "Whether several pools stack on one enemy is not checked. Do not count on it.",
+    "Entering Blood Stance costs a Frenzy Charge or a Parry every time."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

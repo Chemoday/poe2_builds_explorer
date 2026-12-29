@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-extra-fissure-factory",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Every Extra Fissure Is a Bomb",
+  "short": "Blade Plunge plants one blade per fissure, and the Warrior side of the tree sells extra fissures.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 10,018 Titans use Blade Plunge, 1 of them with Earthrend, and 0 of 801 Warbringers (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Rare on ladder",
+    "Two Hand Sword",
+    "Fissure",
+    "Tree"
+  ],
+  "primaryIcons": [
+    "Blade Plunge",
+    "Earthrend",
+    "Splitting Ground",
+    "Clawed Hammer"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Blade Plunge",
+    "Earthrend",
+    "Splitting Ground",
+    "Clawed Hammer",
+    "Devastation",
+    "Throne of Blades"
+  ],
+  "flow": [
+    [
+      "20% quality on [[Blade Plunge]]",
+      "3 fissures become 4"
+    ],
+    [
+      "[[Splitting Ground]], [[Clawed Hammer]], [[Devastation]]",
+      "+20%, +15% and +30% chance for one more fissure"
+    ],
+    [
+      "Hold the channel",
+      "The blades are primed"
+    ],
+    [
+      "Release",
+      "All blades explode for 300% weapon damage each"
+    ]
+  ],
+  "mechanics": [
+    "Chance for additional fissures is <b>Surpassing</b>: everything above 100% keeps counting. The three notables give 65%, and the small nodes around them 10% each.",
+    "Distance from the Warrior start: [[Splitting Ground]] and [[Clawed Hammer]] <code>d=17</code>, [[Devastation]] <code>d=20</code>, [[Throne of Blades]] <code>d=16</code>.",
+    "[[Earthrend]] used from Ready Stance plants a whole line of blades first, so the detonator finds more of them."
+  ],
+  "caveats": [
+    "Only <i>branches</i> are written as creating no blade. That additional fissures do create one is read from the gem data and must be checked in game.",
+    "The notable [[Devastation]] exists twice on the tree. You need the one with fissures, not the one with attack area.",
+    "Two Hand Sword only, so Warrior weapon nodes for maces do nothing."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

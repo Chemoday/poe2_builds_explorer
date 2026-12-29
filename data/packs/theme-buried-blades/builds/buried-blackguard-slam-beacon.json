@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-blackguard-slam-beacon",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Slam Once, Hit 20 Percent Harder",
+  "short": "One Slam plants up to 5 blades with any weapon, and one support turns 5 blades into 20% more Melee damage for you and your Allies.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Known on the ladder: 1,399 of 56,566 Masters at Arms have Blades of the Blackguard and 1,178 of them also Galvanising Blades II (2.1%) (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Slam",
+    "Any weapon",
+    "More Damage",
+    "Party"
+  ],
+  "primaryIcons": [
+    "Blades of the Blackguard",
+    "Galvanising Blades II",
+    "Blackguard Training"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Blades of the Blackguard",
+    "Galvanising Blades II",
+    "Blackguard Training"
+  ],
+  "flow": [
+    [
+      "[[Blackguard Training]]",
+      "Your Slams Trigger [[Blades of the Blackguard]]"
+    ],
+    [
+      "A large Slam",
+      "1 blade per 2.5 square metres, up to 5"
+    ],
+    [
+      "[[Galvanising Blades II]]",
+      "4% more Melee damage per blade within 2 metres"
+    ],
+    [
+      "Stand next to them",
+      "20% more Melee damage for 8 seconds"
+    ]
+  ],
+  "mechanics": [
+    "The blades work with every weapon type and even unarmed. This is the only easy way to use Buried Blades without a sword.",
+    "The cooldown is 0.5 seconds with 5 stored uses, so almost every Slam plants again.",
+    "The bonus also covers Allies with Melee weapons, so melee Minions and party members profit as well."
+  ],
+  "caveats": [
+    "You must stay within 2 metres of the blades. On a boss that moves you replant often.",
+    "The bonus is for Melee damage with Melee weapons. Projectiles and spells get nothing.",
+    "Not a secret on the ladder. The card is here because it is the simplest proof that planted blades work."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

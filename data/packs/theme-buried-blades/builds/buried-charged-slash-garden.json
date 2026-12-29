@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-charged-slash-garden",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Lightning Garden",
+  "short": "Charged Slash charges every blade it hits, and each charged blade then shoots Chain Lightning by itself.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 183 of 56,566 Masters at Arms have Earthrend with Charged Slash (0.3%), and only 8 have Blade Plunge with Charged Slash (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Rare on ladder",
+    "Sword",
+    "Lightning",
+    "Shock"
+  ],
+  "primaryIcons": [
+    "Charged Slash",
+    "Earthrend",
+    "Blade Transistor",
+    "Blade Plunge"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Charged Slash",
+    "Earthrend",
+    "Blade Transistor",
+    "Blade Plunge"
+  ],
+  "flow": [
+    [
+      "[[Earthrend]] from Ready Stance",
+      "A line of blades"
+    ],
+    [
+      "[[Charged Slash]] through the line",
+      "Blades it hits are charged for 4 seconds"
+    ],
+    [
+      "Charged blades",
+      "3 lightning beams every 0.8 s, each 43% of weapon damage"
+    ],
+    [
+      "Strike again",
+      "Keep the charge and add new blades"
+    ]
+  ],
+  "mechanics": [
+    "The numbers are for gem level 20. If 12 blades all reach the same target, that is about 645% of weapon damage per second without you attacking. This is plain arithmetic, not a PoB2 result.",
+    "The beams convert all Physical damage to Lightning, so they Shock. [[Blade Transistor]] (<code>d=19</code>) adds 2% Shock magnitude per blade.",
+    "Finish with [[Blade Plunge]]: explosions of charged blades convert 60% of Physical to Lightning and fire 5 more bolts."
+  ],
+  "caveats": [
+    "A beam reaches 3.5 metres. A boss that walks away leaves the garden useless.",
+    "[[Charged Slash]] used <b>from Ready Stance</b> consumes the charge of blades that have been charged for 1 second. Use the normal slash to keep them running.",
+    "The beams deal attack damage from your weapon, so spell nodes do nothing."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

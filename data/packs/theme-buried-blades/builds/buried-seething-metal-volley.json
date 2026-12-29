@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "buried-seething-metal-volley",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Collect the Swords and Throw Them Back",
+  "short": "Seething Metal pulls blades out of the ground, floats them beside you and fires them all with one Ready Stance skill.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 27 of 20,486 Knights (10 of them with Rain of Steel) and 64 of 56,566 Masters at Arms have Seething Metal (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day, so the count shows who has the gems socketed, not who plays the combo.",
+  "tags": [
+    "Rare on ladder",
+    "Sword",
+    "Spirit",
+    "Burst"
+  ],
+  "primaryIcons": [
+    "Seething Metal",
+    "Rain of Steel",
+    "Spirit of Daresso"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Master at Arms",
+    "Seething Metal",
+    "Rain of Steel",
+    "Spirit of Daresso",
+    "Earthrend"
+  ],
+  "flow": [
+    [
+      "[[Rain of Steel]] or [[Earthrend]]",
+      "Blades in your Presence"
+    ],
+    [
+      "[[Seething Metal]] (30 Spirit)",
+      "Collects one blade every 2 seconds"
+    ],
+    [
+      "Hold Ready Stance",
+      "Up to 9 floating swords at gem level 20"
+    ],
+    [
+      "Any sword skill from Ready Stance",
+      "All swords fire, 327% of weapon damage each"
+    ]
+  ],
+  "mechanics": [
+    "A full volley of 9 swords is about 2,900% of weapon damage in one press.",
+    "Cooldown Recovery Rate also speeds up the collecting. Extra projectiles do not add swords directly, they give a 50% Surpassing chance per projectile for one more floating sword.",
+    "[[Spirit of Daresso]] gives Sword Skills from Ready Stance a 20% chance to be Echoed."
+  ],
+  "caveats": [
+    "Collecting 9 swords takes 18 seconds, and a floating sword lasts 18 seconds. Without Cooldown Recovery Rate the first ones are about to expire when the set is full.",
+    "Over a long fight it is only one 327% sword every 2 seconds. The strength is the opening volley.",
+    "Collected blades leave the ground, so the bonuses for 5 blades in your Presence switch off."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-buried-blades-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
