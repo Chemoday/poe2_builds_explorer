@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "curseboom-dominate-farewell",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Die, Explode, Join Me",
+  "short": "Dominate is a Curse. Its victims come back as your minions, and with Impending Doom they also explode on the way.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Blood Mage"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 8,220 Blood Mages have Dominate with Impending Doom, while the filter finds 33 with Dominate (12 of them with Imminent Doom) (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "True Sleeper",
+    "Curse",
+    "Minions",
+    "On death"
+  ],
+  "primaryIcons": [
+    "Dominate",
+    "Impending Doom",
+    "Whispers of the Flesh"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Dominate",
+    "Impending Doom",
+    "Whispers of the Flesh",
+    "Despair",
+    "Windscream",
+    "Doedre's Damning"
+  ],
+  "flow": [
+    [
+      "[[Dominate]] with [[Impending Doom]]",
+      "An area Curse from the ascendancy"
+    ],
+    [
+      "Cursed enemies",
+      "-49% Chaos Resistance at gem level 20"
+    ],
+    [
+      "They die",
+      "Doom Blast hits the rest of the pack"
+    ],
+    [
+      "They rise",
+      "Your minions for 15 seconds"
+    ]
+  ],
+  "mechanics": [
+    "One cast gives three things: the resistance cut of [[Despair]], an explosion and a temporary army.",
+    "The first kills soften the pack with Chaos explosions that profit from the same Curse, so the next enemies die cursed as well.",
+    "[[Whispers of the Flesh]] stops the Life Regeneration of cursed targets and reserves 15% of their Life."
+  ],
+  "caveats": [
+    "The minions deal half damage. They are a shield and a distraction, not your damage.",
+    "[[Dominate]] takes the normal Curse place. A second Curse needs [[Windscream]] or [[Doedre's Damning]].",
+    "Against a boss without adds nothing dies and nothing rises."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-curse-explosions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "curseboom-trap-endless-curse",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: The Curse That Never Ends",
+  "short": "Endless Curses sound perfect for a curse build. For an exploding one they switch off half of the skills.",
+  "classes": [
+    "Witch",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Abyssal Lich",
+    "Infiltrator"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Trap from the item, gem and patch texts. On the ladder 1 of 9 Liches with Cospri's Will also uses Imminent Doom (poe.ninja, 2026-12-29). Not tested in game.",
+  "tags": [
+    "Trap",
+    "Curse",
+    "Duration"
+  ],
+  "primaryIcons": [
+    "Cospri's Will",
+    "Incessant Cacophony",
+    "Imminent Doom",
+    "Hexblast"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Shadow",
+    "Lich",
+    "Abyssal Lich",
+    "Infiltrator",
+    "Cospri's Will",
+    "Incessant Cacophony",
+    "Imminent Doom",
+    "Hexblast",
+    "Impending Doom",
+    "Rupture the Soul",
+    "Rupture the Flesh"
+  ],
+  "flow": [
+    [
+      "[[Incessant Cacophony]] or [[Cospri's Will]]",
+      "Curses you inflict have infinite Duration"
+    ],
+    [
+      "[[Imminent Doom]]",
+      "Waits for the Curse to be removed: it never expires"
+    ],
+    [
+      "[[Hexblast]]",
+      "Needs half of the duration to expire: there is no half"
+    ],
+    [
+      "Result",
+      "No free Doom Blasts and [[Hexblast]] at one third of its damage"
+    ]
+  ],
+  "mechanics": [
+    "By the patch text [[Hexblast]] on a fresh Curse deals 65% less damage and has 50% less area. With an endless Curse every Curse stays fresh.",
+    "The notable [[Impending Doom]] on the tree (20% Curse effect after half of the duration) has the same problem.",
+    "What still works with endless Curses: explosions on death, that is the support [[Impending Doom]], [[Rupture the Soul]] and [[Rupture the Flesh]]."
+  ],
+  "caveats": [
+    "[[Hexblast]] still removes an endless Curse, so Doom Blast can follow it. You lose the automatic explosions and the triple damage, not everything.",
+    "How the game counts half of an endless duration was not tested. Look at the skill before you spend ascendancy points."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-curse-explosions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "curseboom-annihilation-circle",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Stand Here for Seven Seconds",
+  "short": "Hayoxi's Fulmination turns a Curse into a circle on the ground that ends in Annihilation. Your job is to keep the boss inside.",
+  "classes": [
+    "Sorceress",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Lich",
+    "Chronomancer"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 9 of 2,150 Disciples of Varashta (0.4%) and 22 of 4,752 Liches (0.5%) use the support. Chronomancer: 31 of 2,292 (1.4%) (poe.ninja, 2026-12-29). Characters were not opened. Cached price: 60 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Curse",
+    "Boss",
+    "Lineage support"
+  ],
+  "primaryIcons": [
+    "Hayoxi's Fulmination",
+    "Temporal Chains",
+    "Despair"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Witch",
+    "Disciple of Varashta",
+    "Lich",
+    "Chronomancer",
+    "Hayoxi's Fulmination",
+    "Temporal Chains",
+    "Despair",
+    "Time Freeze"
+  ],
+  "flow": [
+    [
+      "Any Curse with [[Hayoxi's Fulmination]]",
+      "A cursed area, up to 2 at a time, 2 second cooldown"
+    ],
+    [
+      "7 seconds of charging",
+      "Enemies inside stay cursed"
+    ],
+    [
+      "Hold them",
+      "Slow, Freeze, [[Time Freeze]] or [[Temporal Chains]]"
+    ],
+    [
+      "Annihilation",
+      "850-1,275 base damage per hit, several hits in 2 seconds"
+    ]
+  ],
+  "mechanics": [
+    "The base damage is much higher than Doom Blast (325-604), and the support asks only for a Curse, no weapon and no charges.",
+    "The damage type follows the Curse that carries it, so choose the Curse by the resistance you already lower.",
+    "Two circles can overlap: with a 2 second cooldown the second Annihilation comes shortly after the first."
+  ],
+  "caveats": [
+    "Seven seconds is long. A boss that moves leaves an empty circle behind, and on normal packs the skill is useless.",
+    "The circle is small: 1.7 metres radius for the explosion.",
+    "It is a lineage support for about 60 ex, and you can use only one copy. Look at the price again before you buy."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 1,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-curse-explosions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

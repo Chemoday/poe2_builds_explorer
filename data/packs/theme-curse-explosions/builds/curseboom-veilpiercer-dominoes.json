@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "curseboom-veilpiercer-dominoes",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Domino Hex",
+  "short": "A 1 ex ring passes your Curse to the neighbours when the victim dies, and every cursed death explodes. One kill can walk through the whole pack.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Abyssal Lich",
+    "Lich"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper on Abyssal Lich: 0 of 433 have Veilpiercer with Impending Doom, while the filter finds 1 with the ring and 58 with the support. Lich: 2 of 4,752 (rare) (poe.ninja, 2026-12-29). Characters were not opened. Cached price: 1 ex.",
+  "tags": [
+    "True Sleeper",
+    "Curse",
+    "On death",
+    "Clear"
+  ],
+  "primaryIcons": [
+    "Veilpiercer",
+    "Impending Doom",
+    "Rupture the Flesh",
+    "Rupture the Soul"
+  ],
+  "keyUniques": [
+    "Veilpiercer"
+  ],
+  "entities": [
+    "Witch",
+    "Abyssal Lich",
+    "Lich",
+    "Veilpiercer",
+    "Impending Doom",
+    "Rupture the Flesh",
+    "Rupture the Soul"
+  ],
+  "flow": [
+    [
+      "Curse one group",
+      "With [[Impending Doom]]"
+    ],
+    [
+      "A cursed enemy dies",
+      "Doom Blast: 304-565 Chaos damage in 2.5 metres"
+    ],
+    [
+      "[[Veilpiercer]]",
+      "The Curse jumps to enemies within 3 metres"
+    ],
+    [
+      "[[Rupture the Flesh]] or [[Rupture the Soul]]",
+      "33% chance: a quarter of the maximum Life as damage"
+    ],
+    [
+      "The next one dies cursed",
+      "And it starts again"
+    ]
+  ],
+  "mechanics": [
+    "Three separate effects read the same event, the death of a cursed enemy, and the ring makes sure that the next victim is cursed as well.",
+    "[[Veilpiercer]] also gives Dark Whispers: 4% Curse Magnitude each, up to 10, while a cursed enemy is near you.",
+    "The two ascendancies differ only in the damage type of the big explosion: Physical for Abyssal Lich, Chaos for Lich."
+  ],
+  "caveats": [
+    "Not tested: does the spread copy of the Curse still count as <i>Cursed by Supported Skills</i>? If not, only the 33% explosions continue the chain.",
+    "On a single boss nothing dies. Bring a separate skill for bosses.",
+    "When Dark Whispers run out you lose 3% of Life, Mana and Energy Shield for each of them. Keep enemies cursed or leave with care."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-curse-explosions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

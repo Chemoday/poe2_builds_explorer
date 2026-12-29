@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "curseboom-repulsion-double-blast",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Hit, Two Blasts",
+  "short": "Repulsion is a Curse that any Hit removes. Imminent Doom explodes when a Curse is removed. So your first spell sets off two explosions on every cursed enemy.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Stormweaver"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 2,292 Chronomancers and 0 of 5,535 Stormweavers have both, while the filter finds 7 and 2 of them with Repulsion. All classes together: 38 characters (poe.ninja, 2026-12-29). Characters were not opened. Cached price: 3 ex.",
+  "tags": [
+    "True Sleeper",
+    "Curse",
+    "Chaos",
+    "Chain reaction"
+  ],
+  "primaryIcons": [
+    "Repulsion",
+    "Imminent Doom",
+    "Windscream"
+  ],
+  "keyUniques": [
+    "Windscream"
+  ],
+  "entities": [
+    "Sorceress",
+    "Chronomancer",
+    "Stormweaver",
+    "Repulsion",
+    "Imminent Doom",
+    "Windscream",
+    "Impending Doom"
+  ],
+  "flow": [
+    [
+      "[[Repulsion]] with [[Imminent Doom]]",
+      "Curses the pack, costs 32 Runic Ward"
+    ],
+    [
+      "Any area spell hits the pack",
+      "The Curse is removed from everyone hit"
+    ],
+    [
+      "Explosion 1: [[Repulsion]]",
+      "Physical area damage and knockback"
+    ],
+    [
+      "Explosion 2: Doom Blast",
+      "325-604 Chaos damage 0.4 seconds later"
+    ]
+  ],
+  "mechanics": [
+    "Doom Blast normally waits until the Curse runs out. [[Repulsion]] gives you a trigger: the Curse ends exactly when you hit.",
+    "[[Repulsion]] blasts are Hits too, so they can remove the Curse from neighbours and carry the chain through the pack.",
+    "Doom Blast from [[Imminent Doom]] has no cooldown in the game data, unlike the one from [[Impending Doom]] (0.15 seconds, 4 uses).",
+    "[[Windscream]] (3 ex) removes the 1.5 second activation delay and lets you keep a second Curse on the target."
+  ],
+  "caveats": [
+    "The first explosion scales with weapon damage, so on a caster it is only the igniter. It costs 15 more Runic Ward each time and stores 5 uses with a 0.5 second cooldown.",
+    "You need Runic Ward on gear. Without it the skill does nothing.",
+    "A target cannot be cursed with [[Repulsion]] again for 1 second, so on a boss it is one double blast per second at best."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-curse-explosions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

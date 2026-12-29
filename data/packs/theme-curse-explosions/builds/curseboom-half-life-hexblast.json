@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "curseboom-half-life-hexblast",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Half-Life Hexblast",
+  "short": "Hexblast deals triple damage once half of the Curse has expired. So make the Curse as short as you can.",
+  "classes": [
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Abyssal Lich",
+    "Chronomancer"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder for Chronomancer: 17 of 2,292 have Hexblast with Imminent Doom (0.7%). Abyssal Lich: 10 of 433 (2.3%). On Lich it is known: 589 of 4,752 (12%) (poe.ninja, 2026-12-29). Characters were not opened. Cached price: 3 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Curse",
+    "Chaos",
+    "Timing"
+  ],
+  "primaryIcons": [
+    "Hexblast",
+    "Imminent Doom",
+    "Despair",
+    "Master of Hexes",
+    "Windscream"
+  ],
+  "keyUniques": [
+    "Windscream"
+  ],
+  "entities": [
+    "Witch",
+    "Sorceress",
+    "Abyssal Lich",
+    "Chronomancer",
+    "Hexblast",
+    "Imminent Doom",
+    "Despair",
+    "Master of Hexes",
+    "Windscream"
+  ],
+  "flow": [
+    [
+      "[[Despair]] with [[Imminent Doom]]",
+      "60% less Curse duration: 9 seconds become 3.6"
+    ],
+    [
+      "[[Master of Hexes]]",
+      "25% reduced duration, and 18% Curse Magnitude"
+    ],
+    [
+      "1.4 seconds later",
+      "Half of the Curse is gone"
+    ],
+    [
+      "[[Hexblast]]",
+      "200% more damage and double area"
+    ],
+    [
+      "Curse removed",
+      "Doom Blast on top"
+    ]
+  ],
+  "mechanics": [
+    "The penalty of [[Imminent Doom]] is the engine here. Without it you wait 4.5 seconds for a full [[Hexblast]].",
+    "Per target and cycle at gem level 20: [[Hexblast]] 768-1,425 base damage plus Doom Blast 325-604.",
+    "[[Master of Hexes]] is <code>d=16</code> from the Witch and Sorceress start. Its drawback is a bonus for this build.",
+    "[[Windscream]] adds a second Curse and removes the activation delay: detonate one Curse and keep the other working."
+  ],
+  "caveats": [
+    "[[Hexblast]] hits up to 10 enemies per cast.",
+    "With two Curses on the target the game text does not say which one [[Hexblast]] takes. Check it.",
+    "The pair is popular on Lich, this version is for other ascendancies. Lich with endless Curses breaks it, see the trap card."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-curse-explosions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
