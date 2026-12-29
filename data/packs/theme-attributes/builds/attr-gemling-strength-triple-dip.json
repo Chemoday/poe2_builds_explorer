@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-gemling-strength-triple-dip",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Stat, Four Payments",
+  "short": "Strength feeds a mace, a body armour, your Life pool and a barrier of gems. The Gemling makes the gem requirements disappear.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Gemling Legionnaire"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 10,458 Gemlings wear Geofri's Sanctuary, 21 hold Brutus' Lead Sprinkler (poe.ninja, 2026-12-29). 1 opened that has both. Cached prices: Geofri's 1 ex, mace 56 ex, Aegis Aurora 30 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Strength",
+    "Tanky",
+    "Gemling"
+  ],
+  "primaryIcons": [
+    "Geofri's Sanctuary",
+    "Brutus' Lead Sprinkler",
+    "Adaptive Capability",
+    "Virtuous Barrier"
+  ],
+  "keyUniques": [
+    "Geofri's Sanctuary",
+    "Brutus' Lead Sprinkler",
+    "Aegis Aurora"
+  ],
+  "entities": [
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Geofri's Sanctuary",
+    "Brutus' Lead Sprinkler",
+    "Adaptive Capability",
+    "Virtuous Barrier",
+    "Molten Shower",
+    "Essence of Virtue",
+    "Aegis Aurora",
+    "Black Sun Crest",
+    "Astramentis",
+    "Advanced Thaumaturgy",
+    "Gem Studded",
+    "Implanted Gems"
+  ],
+  "flow": [
+    [
+      "[[Adaptive Capability]]",
+      "Highest attribute satisfies all gems"
+    ],
+    [
+      "[[Geofri's Sanctuary]]",
+      "Energy Shield = 200-300% of Strength"
+    ],
+    [
+      "[[Brutus' Lead Sprinkler]]",
+      "[[Molten Shower]] and flat Fire per 25 Strength"
+    ],
+    [
+      "[[Essence of Virtue]]",
+      "[[Virtuous Barrier]]: Life, regeneration, Armour"
+    ]
+  ],
+  "mechanics": [
+    "Most Strength builds die on Dexterity and Intelligence requirements. [[Adaptive Capability]] removes them for every gem, so all your points go into one stat.",
+    "[[Virtuous Barrier]] gains a Mote every 1.5 seconds. Each red Mote gives 2% maximum Life, each blue one 5% regeneration, each green one 5% Armour and Evasion.",
+    "DeLuIce shows the defensive side at level 90: 54.3k EHP with [[Aegis Aurora]], [[Black Sun Crest]] and [[Astramentis]], without Mageblood."
+  ],
+  "caveats": [
+    "DeLuIce uses [[Essence of Virtue]], [[Advanced Thaumaturgy]], [[Gem Studded]] and [[Implanted Gems]], so he does not take [[Adaptive Capability]]. You cannot have everything: plan the points first.",
+    "The barrier loses a random Mote whenever you are Hit.",
+    "Equipment still needs its own attributes; only gems are covered."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "DeLuIce (Lv90 Gemling Legionnaire)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DeLuIce-3411/DeLuIce",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

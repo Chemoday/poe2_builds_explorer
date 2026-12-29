@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-shaman-strength-is-spell-power",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Strong Mage",
+  "short": "2% Spell Damage per 10 Strength from a passive, 2% per 10 Intelligence from a 3 ex staff. Druids start between both.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Oracle"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "The staff is common on Shaman: 274 of 4,955 (5.5%), Oracle 3 (poe.ninja, 2026-12-29). The passive cannot be filtered there. 2 Shamans and 1 Oracle opened. Cached price 3 ex.",
+  "tags": [
+    "Untested idea",
+    "Strength",
+    "Intelligence",
+    "Cold"
+  ],
+  "primaryIcons": [
+    "The Whispering Ice",
+    "Powerful Casting",
+    "Icestorm",
+    "Heart of Ice"
+  ],
+  "keyUniques": [
+    "The Whispering Ice"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "The Whispering Ice",
+    "Powerful Casting",
+    "Icestorm",
+    "Heart of Ice",
+    "Tornado",
+    "Svalinn"
+  ],
+  "flow": [
+    [
+      "[[Powerful Casting]]",
+      "2% increased Spell Damage per 10 Strength"
+    ],
+    [
+      "[[The Whispering Ice]]",
+      "The same per 10 Intelligence, +5-7 Cold Spell levels"
+    ],
+    [
+      "Staff skill [[Icestorm]]",
+      "Better bolts after Chill and Freeze"
+    ],
+    [
+      "Any Hit",
+      "Exposure: -50-60% Elemental Resistance"
+    ]
+  ],
+  "mechanics": [
+    "[[Powerful Casting]] is only <code>d=9</code> from the Druid start. 200 Strength and 300 Intelligence give 100% increased Spell Damage from two sources.",
+    "Strength is not a wasted stat for this mage: every point is also 2 Life, and Druid armour needs it anyway.",
+    "[[Icestorm]] is granted by the staff: 564-847 Cold damage per improved bolt at gem level 20, up to 3 storms at once. [[Heart of Ice]] Chills everything in your Presence and prepares those bolts."
+  ],
+  "caveats": [
+    "The staff has 10-20% reduced Cast Speed.",
+    "The two halves exist only separately: BigWindyBlaster (Oracle, [[Tornado]], 68.4k EHP) takes [[Powerful Casting]] with a [[Svalinn]] shield and no staff; two opened Shamans have the staff and not the passive. Putting them together is our own idea.",
+    "Increased Spell Damage is additive with your other increases, so the first 100% are worth more than the next."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "BigWindyBlaster (Lv97 Oracle)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/greenslice-3674/BigWindyBlaster",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

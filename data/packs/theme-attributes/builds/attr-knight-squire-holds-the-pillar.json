@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-knight-squire-holds-the-pillar",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Give the Monk Staff to the Squire",
+  "short": "A Knight equips a quarterstaff that scales with three attributes, but never swings it. His Squire does.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 206 of 20,294 Knights (1.0%) have Pillar of the Caged God; outside Knight it is almost unused (232 in total) (poe.ninja, 2026-12-29). 2 opened: both socket quarterstaff skills in the Squire. Cached price 3 ex.",
+  "tags": [
+    "Off-Meta",
+    "Squire",
+    "All Attributes",
+    "Budget core"
+  ],
+  "primaryIcons": [
+    "Pillar of the Caged God",
+    "Summon Squire",
+    "Whirling Assault",
+    "Resonating Shield"
+  ],
+  "keyUniques": [
+    "Pillar of the Caged God"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Pillar of the Caged God",
+    "Summon Squire",
+    "Whirling Assault",
+    "Resonating Shield",
+    "Esteemed Mentor",
+    "Tempest Bell",
+    "Mageblood",
+    "The Hallowed Monarch"
+  ],
+  "flow": [
+    [
+      "[[Esteemed Mentor]]",
+      "Grants [[Summon Squire]], who takes real gear"
+    ],
+    [
+      "[[Pillar of the Caged God]] in his hands",
+      "Area, speed and damage from attributes"
+    ],
+    [
+      "Gems inside [[Summon Squire]]",
+      "+25 to his attributes per gem of that colour"
+    ],
+    [
+      "[[Whirling Assault]] / [[Tempest Bell]]",
+      "The Squire spins, you hold the shield"
+    ]
+  ],
+  "mechanics": [
+    "[[Pillar of the Caged God]] costs 3 ex and has no flat ceiling: 10% increased weapon damage per 10 Strength, 1% Attack Speed per 10 Dexterity, 1% Area per 10 Intelligence.",
+    "Game data gives the Squire 120 to all attributes at gem level 20, plus 25 to the matching attribute for each gem socketed in [[Summon Squire]]. 1.0.1 fixed a bug and confirms that he uses <b>his own</b> attributes for gems.",
+    "Your own hands stay free for a shield. RunTuah and AerisDuels both channel [[Resonating Shield]] to break Armour while the Squire deals the staff damage: 29.9k and 105.1k EHP."
+  ],
+  "caveats": [
+    "We infer that the staff reads the Squire's attributes, not yours. Compare his damage in game before and after you change gem colours.",
+    "The Squire uses his skills by AI. 1.0.1 improved it, but he still picks his own targets.",
+    "Both opened characters use [[Mageblood]] and [[The Hallowed Monarch]]; those are upgrades, not the core."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "RunTuah (Lv98 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ItsKobe-7097/RunTuah",
+      "kind": "ninja"
+    },
+    {
+      "label": "AerisDuels (Lv98 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/AerisTheAngel-7182/AerisDuels",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

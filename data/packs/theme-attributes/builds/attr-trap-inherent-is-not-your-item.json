@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-trap-inherent-is-not-your-item",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Doubled Attributes That Shrink Your Build",
+  "short": "Enhanced Effectiveness doubles only the inherent bonus and removes 20% of the attributes that your items count.",
+  "classes": [
+    "Mercenary",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Gemling Legionnaire",
+    "Knight"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Verified in game data (passive text, attribute keywords) and in the PoB2 source. Not tested in game.",
+  "tags": [
+    "Trap",
+    "Attributes",
+    "Gemling"
+  ],
+  "primaryIcons": [
+    "Enhanced Effectiveness",
+    "Geofri's Sanctuary",
+    "Pillar of the Caged God",
+    "Polymathy"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Duelist",
+    "Gemling Legionnaire",
+    "Knight",
+    "Enhanced Effectiveness",
+    "Geofri's Sanctuary",
+    "Pillar of the Caged God",
+    "Polymathy",
+    "Brutus' Lead Sprinkler",
+    "Hand of Wisdom and Action",
+    "Titanic"
+  ],
+  "flow": [
+    [
+      "[[Enhanced Effectiveness]]",
+      "Inherent bonuses doubled, 20% less Attributes"
+    ],
+    [
+      "Life, Mana, Accuracy",
+      "x2 x 0.8 = 60% more: good"
+    ],
+    [
+      "[[Geofri's Sanctuary]], [[Pillar of the Caged God]]",
+      "They count points: 20% less"
+    ],
+    [
+      "[[Brutus' Lead Sprinkler]], [[Hand of Wisdom and Action]]",
+      "Also 20% less"
+    ]
+  ],
+  "mechanics": [
+    "Inherent bonuses are only these: 2 Life per Strength, 6 Accuracy per Dexterity, 2 Mana per Intelligence. Damage is not on the list; an attribute gives damage only where an item or passive says so.",
+    "So take the node for Life, Mana or Accuracy stacking, and skip it when an item with <i>per 10</i> or <i>% of your Strength</i> is your engine.",
+    "Second trap with the same root: [[Geofri's Sanctuary]] <b>sets</b> maximum Energy Shield. PoB2 models it as an override, so flat and increased Energy Shield on other slots do nothing."
+  ],
+  "caveats": [
+    "Real alternatives for the same points: [[Polymathy]] (7% increased Attributes) and [[Titanic]] (5% increased Strength) help both halves.",
+    "The override is how PoB2 reads the text; a quick in-game check is to take off an Energy Shield ring."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

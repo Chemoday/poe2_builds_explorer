@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-infiltrator-wisdom-lowest-attribute",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Raise Your Worst Stat",
+  "short": "Jack of all Trades pays for your lowest attribute. Astramentis raises all three at once, and the gloves pay again.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "bow",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "204 of 16,906 Infiltrators (1.2%) wear both Hand of Wisdom and Action and Astramentis (poe.ninja, 2026-12-29). 2 opened. Cached prices: Astramentis 348 ex, gloves 17 ex.",
+  "tags": [
+    "Pro Proof",
+    "All Attributes",
+    "Bow",
+    "Lightning"
+  ],
+  "primaryIcons": [
+    "Hand of Wisdom and Action",
+    "Astramentis",
+    "Jack of all Trades",
+    "Falcon Technique"
+  ],
+  "keyUniques": [
+    "Hand of Wisdom and Action",
+    "Astramentis"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Hand of Wisdom and Action",
+    "Astramentis",
+    "Jack of all Trades",
+    "Falcon Technique",
+    "Polymathy",
+    "Snipe",
+    "Blazing Vortex",
+    "Expert Planning",
+    "Mageblood"
+  ],
+  "flow": [
+    [
+      "[[Astramentis]]",
+      "+50-100 to all Attributes"
+    ],
+    [
+      "[[Jack of all Trades]]",
+      "2% damage per 5 of your <b>lowest</b> one"
+    ],
+    [
+      "[[Hand of Wisdom and Action]]",
+      "Speed per Dexterity, Lightning per Intelligence"
+    ],
+    [
+      "[[Falcon Technique]] + [[Polymathy]]",
+      "More speed, 7% more of everything"
+    ]
+  ],
+  "mechanics": [
+    "100 points in every attribute are +40% damage from [[Jack of all Trades]], +5% Attack Speed and 5-50 Lightning damage from the gloves, and up to 5% more speed from [[Falcon Technique]].",
+    "The usual habit is to stack one stat. Here the weakest one is the bottleneck, so an all-attribute roll beats a bigger single roll.",
+    "MAJINNN and Es_ both run it with [[Snipe]] and [[Blazing Vortex]]; [[Expert Planning]] adds a second use to every skill with a cooldown."
+  ],
+  "caveats": [
+    "Thin: 9.7k EHP on one opened character, 25.3k on the other, who has [[Mageblood]].",
+    "[[Astramentis]] is almost 1 div and has no Life or Resistances.",
+    "The gloves drop from Xesht and carry no Life either."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "MAJINNN (Lv97 Infiltrator)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/maj1nz-3015/MAJINNN",
+      "kind": "ninja"
+    },
+    {
+      "label": "Es_ (Lv99 Infiltrator)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Suisei-6684/Es_",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

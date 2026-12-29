@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-smith-lead-sprinkler-molten-shower",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Mace That Rains by Strength",
+  "short": "5% chance per 25 Strength to throw four molten balls on hit. A Smith stacks percent Strength better than anyone.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "94 of 2,907 Smiths of Kitava (3.2%) hold Brutus' Lead Sprinkler, 70 wear Black Sun Crest (poe.ninja, 2026-12-29). 1 opened; his Strength total is not in the export, so 500 is a target, not a measured value. Cached prices: mace 56 ex, helmet 1 ex.",
+  "tags": [
+    "Off-Meta",
+    "Strength",
+    "Trigger",
+    "Fire"
+  ],
+  "primaryIcons": [
+    "Brutus' Lead Sprinkler",
+    "Molten Shower",
+    "Support Straps",
+    "Black Sun Crest"
+  ],
+  "keyUniques": [
+    "Brutus' Lead Sprinkler",
+    "Black Sun Crest"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Brutus' Lead Sprinkler",
+    "Molten Shower",
+    "Support Straps",
+    "Black Sun Crest",
+    "Titanic",
+    "Polymathy",
+    "Blood Magic",
+    "Sunder",
+    "Elemental Armament II",
+    "Close Combat II",
+    "Mageblood",
+    "Marohi Erqi"
+  ],
+  "flow": [
+    [
+      "[[Support Straps]]",
+      "Body Armour grants 20% increased Strength"
+    ],
+    [
+      "[[Black Sun Crest]] + [[Titanic]] + [[Polymathy]]",
+      "More percent Strength"
+    ],
+    [
+      "[[Brutus' Lead Sprinkler]]",
+      "5% chance per 25 Strength, plus flat Fire"
+    ],
+    [
+      "[[Molten Shower]]",
+      "4 projectiles, 0.25 s cooldown, 6 stored uses"
+    ]
+  ],
+  "mechanics": [
+    "The mace scales in two ways: trigger chance and 5-10 added Attack Fire damage <b>per 25 Strength</b>. At 500 Strength that is 100-200 flat Fire on every attack.",
+    "[[Molten Shower]] deals 132% weapon damage per projectile at gem level 20 and converts 80% of Physical to Fire. It is an Attack, so your weapon bonuses count.",
+    "paper_wall is the full version: 4.9k Life, [[Blood Magic]], [[Sunder]] as the hitter and separate links for the triggered skill, such as [[Elemental Armament II]] and [[Close Combat II]]."
+  ],
+  "caveats": [
+    "The 0.25 second cooldown caps the rain at 4 triggers per second. Beyond 500 Strength only the flat Fire grows.",
+    "[[Molten Shower]] is granted by the item, so it triggers only on hits with this weapon.",
+    "The opened character owns [[Mageblood]]; [[Marohi Erqi]] sits in his other weapon set."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "paper_wall (Lv97 Smith of Kitava)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/klopers-2947/paper_wall",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

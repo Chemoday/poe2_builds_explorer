@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-knight-jarngreipr-giants-blood",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Greatsword and Shield on Strength Alone",
+  "short": "Giant's Blood triples weapon requirements. One Exalted pair of gloves lets Strength answer for all of them.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "284 of 20,294 Knights (1.4%) wear Jarngreipr, 40 of 56,566 Masters at Arms (poe.ninja, 2026-12-29). 2 opened, both with Giant's Blood. Cached price 1 ex.",
+  "tags": [
+    "Pro Proof",
+    "Strength",
+    "Budget",
+    "Two-Hander"
+  ],
+  "primaryIcons": [
+    "Jarngreipr",
+    "Giant's Blood",
+    "Eviscerate",
+    "Chernobog's Pillar"
+  ],
+  "keyUniques": [
+    "Jarngreipr"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Jarngreipr",
+    "Giant's Blood",
+    "Eviscerate",
+    "Chernobog's Pillar"
+  ],
+  "flow": [
+    [
+      "[[Giant's Blood]]",
+      "Two-handers in one hand, triple requirements"
+    ],
+    [
+      "[[Jarngreipr]]",
+      "Strength satisfies the others for melee"
+    ],
+    [
+      "Pure Strength tree",
+      "2 Life per point, no Dexterity travel"
+    ],
+    [
+      "[[Eviscerate]] with a shield",
+      "Big weapon base, free hand"
+    ]
+  ],
+  "mechanics": [
+    "A two-handed sword needs Dexterity as well, and [[Giant's Blood]] multiplies that by three. [[Jarngreipr]] covers melee weapons <b>and</b> melee skills, so you stop buying Dexterity on rings.",
+    "The gloves are not empty either: flat Physical damage, 30-50 Life and 4-8% Attack Speed.",
+    "Krepel_Cyc (22.1k EHP) and Xardas_Xeen (20.8k EHP) both hold [[Chernobog's Pillar]] next to the big weapon and finish with [[Eviscerate]]."
+  ],
+  "caveats": [
+    "[[Giant's Blood]] halves the Life you get from Strength, so the stat pays less than usual.",
+    "The line covers melee only. Bows, crossbows and spells still need their own attributes.",
+    "Glove slot has no Resistances now; both players fix that elsewhere."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Krepel_Cyc (Lv97 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/krepel-1656/Krepel_Cyc",
+      "kind": "ninja"
+    },
+    {
+      "label": "Xardas_Xeen (Lv97 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Eranicus-6111/Xardas_Xeen",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

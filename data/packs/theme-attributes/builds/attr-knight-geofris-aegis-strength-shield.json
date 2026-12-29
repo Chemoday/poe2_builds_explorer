@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "attr-knight-geofris-aegis-strength-shield",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Strength Becomes Energy Shield",
+  "short": "One stat gives a Knight Life, Energy Shield and block recovery. The core costs about 30 ex.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "popular"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "League Meta: 2,661 of 20,294 Knights (13.1%) wear Geofri's Sanctuary, 1,919 of them with Aegis Aurora (poe.ninja, 2026-12-29). 2 opened. Cached prices: Geofri's Sanctuary 1 ex, Aegis Aurora 30 ex.",
+  "tags": [
+    "League Meta",
+    "Strength",
+    "Block",
+    "Energy Shield"
+  ],
+  "primaryIcons": [
+    "Geofri's Sanctuary",
+    "Aegis Aurora",
+    "Shield Wall",
+    "Polymathy"
+  ],
+  "keyUniques": [
+    "Geofri's Sanctuary",
+    "Aegis Aurora"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Geofri's Sanctuary",
+    "Aegis Aurora",
+    "Shield Wall",
+    "Polymathy",
+    "Zealot's Oath",
+    "Astramentis",
+    "Trusted Kinship"
+  ],
+  "flow": [
+    [
+      "Strength",
+      "+2 Life per point, always"
+    ],
+    [
+      "[[Geofri's Sanctuary]]",
+      "Maximum Energy Shield = 200-300% of Strength"
+    ],
+    [
+      "[[Aegis Aurora]]",
+      "Every Block recovers 2% of Armour as Energy Shield"
+    ],
+    [
+      "[[Shield Wall]]",
+      "Damage comes from the shield, not from the stat"
+    ]
+  ],
+  "mechanics": [
+    "300 Strength is 600 Life and 600-900 Energy Shield at the same time. No other body armour pays twice for one attribute.",
+    "[[Geofri's Sanctuary]] also gives 150-200% increased Armour, +1% to all maximum Elemental Resistances and [[Zealot's Oath]]: Life Regeneration goes to Energy Shield instead.",
+    "Sir_Tomnus (37.9k EHP) and Fubgun__CL (64.7k EHP) add [[Astramentis]], [[Polymathy]] and [[Trusted Kinship]] for two extra companions."
+  ],
+  "caveats": [
+    "Chaos damage hits Energy Shield twice as hard, so Chaos Resistance is still needed.",
+    "The maximum is fixed by the item: other Energy Shield modifiers do not add to it. See the trap card.",
+    "[[Astramentis]] is almost 1 div. Start without it."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 1
+  },
+  "provenance": {
+    "source": "theme-attributes-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Sir_Tomnus (Lv100 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tomnus-1549/Sir_Tomnus",
+      "kind": "ninja"
+    },
+    {
+      "label": "Fubgun__CL (Lv99 Knight)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/by2love2-7679/Fubgun__CL",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}
