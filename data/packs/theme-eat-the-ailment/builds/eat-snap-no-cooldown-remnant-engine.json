@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "No-Cooldown Snap (1.0.0): Remnant & Multi-Consume",
-  "short": "Patch 1.0.0 removed Snap's cooldown, moved it to Tier 3, lets it consume Freeze multiple times on Rares/Uniques, and gave Gemling +20% more AoE.",
+  "short": "With no cooldown, Snap becomes a spammable payoff that eats ailments, spawns Remnants, and consumes Freeze repeatedly.",
   "classes": [
     "Sorceress",
     "Mercenary",

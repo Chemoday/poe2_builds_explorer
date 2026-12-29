@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Sacrificial Offering + Give Up Your Essence",
-  "short": "Pay 15% of your max Life per Offering via Sacrificial Offering (+30% MORE damage, +30% buff effect) while Give Up Your Essence (d=10 Druid, d=14 Witch) turns inflated Life Costs into 2% Life/s Ally regen.",
+  "short": "Sacrifice Life to supercharge Offering damage and buffs while Give Up Your Essence turns higher Life costs into Ally Life regeneration.",
   "classes": [
     "Witch",
     "Druid"

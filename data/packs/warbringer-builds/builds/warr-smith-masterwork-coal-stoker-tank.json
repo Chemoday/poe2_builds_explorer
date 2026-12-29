@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Smith of Kitava Normal-Chest Fortress (Masterwork + Coal Stoker)",
-  "short": "Normal Body Armour + +200 Armour/Notable + Coal Stoker/Forged in Flame (share Fire/Max Fire Res!) + Armour vs Chaos & Ele!",
+  "short": "Forge custom implicits on a Normal chest for bonus Armour per notable, sharing capped Max Fire Resistance across Cold and Lightning.",
   "classes": [
     "Warrior"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Emboldening Casts + Enhancing Attacks Rotation",
-  "short": "Weave different Non-Instant Spells and Attacks within 8s/4s to double-dip cluster grp=221 and Equilibrium, optionally split across 100 Weapon Set points on Witchhunter.",
+  "short": "Alternate different non-instant Spells and Attacks so each half buffs the other, splitting both trees cleanly across Weapon Sets.",
   "classes": [
     "Druid",
     "Witch",

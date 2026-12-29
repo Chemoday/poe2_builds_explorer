@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Oisín's Oath + Mind of the Council Elemental Attack Leech",
-  "short": "Universal non-Widowhail shell: Oisín's Oath (14 ex) leeches Mana from Elemental hits to pay Mind of the Council's +6% max Mana Attack cost.",
+  "short": "Leech Mana directly from Elemental hits with Oisín's Oath to pay Mind of the Council's Mana cost on any weapon type.",
   "classes": [
     "Ranger",
     "Huntress",

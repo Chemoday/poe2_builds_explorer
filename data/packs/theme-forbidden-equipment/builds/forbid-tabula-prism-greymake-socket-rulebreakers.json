@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Prism Guardian + Crimson Power Life-to-Spirit Caster",
-  "short": "Turn Blood Mage's Crimson Power (Body Armour Item ES -> max Life) into massive Buff Reservation Efficiency on Prism Guardian (+50 Spirit, 1% Reservation Efficiency per 100 max Life; Blood Mage 10/8,220).",
+  "short": "Turn Blood Mage's Energy-Shield-to-Life scaling into massive Buff Reservation Efficiency through Prism Guardian.",
   "classes": [
     "Witch"
   ],

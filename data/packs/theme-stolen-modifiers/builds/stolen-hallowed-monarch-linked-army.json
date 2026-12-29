@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Hallowed Monarch (~1 div): Rare-Mod Transfer to Any Linked Minion",
-  "short": "On Rare kill, transfer ALL modifiers onto a random Linked Minion for 60s via Holyflame Link — scales non-Squire Witch/Tactician armies too!",
+  "short": "Every Rare kill copies all of its modifiers onto a random Linked Minion for sixty seconds, turning non-Squire summons into snowballs.",
   "classes": [
     "Witch",
     "Mercenary",

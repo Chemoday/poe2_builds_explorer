@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Skeletal Reaver / Storm Mage + Trenchtimbre + Vis Mortis",
-  "short": "Cross-class Command combo: Reavers enrage on Command + Storm Mages zap dead Skeletons + Trenchtimbre shares Minion AS!",
+  "short": "Enrage Skeletal Reavers and call Storm Mage lightning on fallen skeletons while sharing Minion Attack Speed back to yourself.",
   "classes": [
     "Mercenary",
     "Witch"

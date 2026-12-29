@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Riptide (1.0.0 Spear) + Kaltenhalt + Arcane Parry Freeze Engine",
-  "short": "New 1.0.0 Seaglass Spear adds 121–237 Cold, +25% Extra vs Frozen, & 246% Freeze Buildup on Parried — Kaltenhalt converts Parry to Cold!",
+  "short": "Kaltenhalt turns Parry into Cold Freeze buildup and Arcane Parry spreads it, setting up Riptide's huge bonus against Frozen foes.",
   "classes": [
     "Huntress"
   ],

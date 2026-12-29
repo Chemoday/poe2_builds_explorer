@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Abyssal Lich Apparition Echo via Resonance",
-  "short": "Use Combat Frenzy + Resonance (16 nodes from Witch) to feed Abyssal Lich's Steward of Kulemak, consuming Power Charges to make an Abyssal Apparition replay your damaging Spells.",
+  "short": "Turn Combat Frenzy charges into Power Charges with Resonance so Abyssal Apparition replays your non-cooldown damaging Spells.",
   "classes": [
     "Witch"
   ],

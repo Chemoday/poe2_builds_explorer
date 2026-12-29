@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Assassin Prospero's Coin + Keeper of the Flame (1.0.0c–1.0.1 Buffs)",
-  "short": "1.0.0c doubled Keeper of the Flame's AS bugfix; 1.0.1 buffed Prospero's Coin Companion dmg (50–60%) & Kelari Blind/Stun mods!",
+  "short": "An Assassin companion shell pairing Keeper of the Flame Quarterstaff attacks with Prospero's Coin buffs and Sylvan's Effigy.",
   "classes": [
     "Shadow",
     "Monk"

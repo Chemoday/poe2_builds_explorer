@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Titan Non-Fissure Aftershock Engine (Rolling Slam / Stampede)",
-  "short": "Mountain Splitter (+3 Aftershocks every 3rd non-Fissure Slam) + Earthbreaker (35% Surpassing) + Ancestral Empowerment!",
+  "short": "Every second non-fissure Slam is Ancestrally Boosted and every third adds Aftershocks, turning slow slams into shockwaves.",
   "classes": [
     "Warrior"
   ],

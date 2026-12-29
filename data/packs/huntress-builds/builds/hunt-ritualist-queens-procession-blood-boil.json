@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist Queen's Procession (1.0.1 Weapon Rework) + Blood Boil",
-  "short": "1.0.1 switched Queen's Procession to Weapon dmg + 2 Impales (200% more!) + 3.5m radius; pairs with Blood Boil & Wildwood Persistence.",
+  "short": "Sprint through packs with weapon-scaled Queen's Procession locusts that load big Impales alongside spreading Blood Boil.",
   "classes": [
     "Huntress"
   ],

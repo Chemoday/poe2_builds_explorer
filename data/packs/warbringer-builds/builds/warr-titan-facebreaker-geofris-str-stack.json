@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Titan Facebreaker + Geofri's Sanctuary STR-Stack Unarmed",
-  "short": "1% more Unarmed dmg & +1 Armour per STR + ES = 200–300% STR + Zealot's Oath + Hulking Form (+50% Small Passives)!",
+  "short": "Stack Strength with Hulking Form to multiply unarmed Facebreaker Slams (1% more per 5 STR) and convert the same pool into Energy Shield.",
   "classes": [
     "Warrior"
   ],

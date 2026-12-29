@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Smith of Kitava Serle's Grit + Runic Tempering Thorns",
-  "short": "Channel Runic Tempering plates to feed Serle's Grit (+40–50 to 80–100 Phys Thorns per plate), Spiked Plates (100% inc), and Crown of the Pale King.",
+  "short": "Channel Runic Tempering plates to pile flat Physical Thorns onto Serle's Grit, doubled by Spiked Plates and triggered on every hit type.",
   "classes": [
     "Warrior"
   ],

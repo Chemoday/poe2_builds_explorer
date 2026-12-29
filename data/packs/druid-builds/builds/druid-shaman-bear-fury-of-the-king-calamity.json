@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Bear Walking Calamity: Fury of the King + Greatwolf's Claws Fissures",
-  "short": "Not seen in sample (0/62 Druid sc_trade): Fury of the King converts Bear to 80% Fire + generates Glory; Greatwolf's Rune adds +2 Fissure Limit via Maji!",
+  "short": "Fury of the King turns Bear attacks Fire and feeds Glory, keeping Walking Calamity raining meteors while you stack extra fissures.",
   "classes": [
     "Druid"
   ],
@@ -12,7 +12,9 @@
     "Shaman"
   ],
   "category": "elemental",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

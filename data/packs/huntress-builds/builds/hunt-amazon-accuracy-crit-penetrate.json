@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Amazon Accuracy-Crit Tangletongue (Penetrate + Predatory Instinct)",
-  "short": "25% Weapon Accuracy -> flat Phys + 25% excess Hit >100% -> Crit Chance + Bifurcated Crits + Elemental Leech!",
+  "short": "Stack Weapon Accuracy to gain flat Physical damage, excess Crit Chance, bifurcated crits, and Elemental Life Leech at once.",
   "classes": [
     "Huntress"
   ],

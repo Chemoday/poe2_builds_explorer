@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Venopuncture + Unfettered Bleed-to-Armour Shatter",
-  "short": "Anoint Unfettered (Contempt + Envy + Despair) for Unaffected by Bleeding + 50% Armour while Bleeding, then pair with Venopuncture (1 ex, 1.0.0 Shatter on Bleeding kills) and Vale Dweller.",
+  "short": "Anoint Unfettered to ignore Bleed damage for extra Armour, then Shatter every Bleeding enemy you kill with Venopuncture.",
   "classes": [
     "Huntress",
     "Warrior",

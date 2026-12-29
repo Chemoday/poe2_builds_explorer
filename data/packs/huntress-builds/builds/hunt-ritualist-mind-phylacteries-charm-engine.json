@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist Mind Phylacteries Charm-Trigger Engine",
-  "short": "1.0.0 cut Charm mana cost 25%->20%: 5–6 Charm Slots (Intricate Sigils + Bijouborne + Elevore) fuel Cast on Charm Use!",
+  "short": "Stack five or six Charm slots and spend Mana when charges run dry, fueling nonstop Consecrated Ground and Cast on Charm Use.",
   "classes": [
     "Huntress"
   ],

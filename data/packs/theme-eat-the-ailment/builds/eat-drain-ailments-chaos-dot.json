@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Drain Ailments Chaos-DoT Spells (+35% More DoT)",
-  "short": "Zero-overlap Tier 3 support: Drain Ailments lets Essence Drain, Contagion, or Profane Ritual eat ANY of 5 ailments (Freeze/Ignite/Shock/Bleed/Poison) for 35% more DoT.",
+  "short": "Feed any of five ailments — such as passive Radiant Grief Ignites — into Drain Ailments for 35% more non-ailment DoT damage.",
   "classes": [
     "Witch",
     "Sorceress",

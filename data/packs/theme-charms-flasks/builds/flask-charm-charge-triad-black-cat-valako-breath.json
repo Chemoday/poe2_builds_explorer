@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Budget Charm Triad: Breath, Valako's Roar & The Black Cat",
-  "short": "5-ex Charm core: Power (Breath 1 ex), Frenzy (Valako's Roar 1 ex), and Unlucky Lightning hits (The Black Cat 3 ex) — Resonance/Conduit twist.",
+  "short": "Three budget Charms generate Power and Frenzy Charges on elemental hits while making enemy Lightning hits Unlucky.",
   "classes": [
     "Sorceress",
     "Druid",

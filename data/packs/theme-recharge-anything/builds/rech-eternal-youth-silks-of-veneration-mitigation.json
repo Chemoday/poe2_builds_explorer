@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Eternal Youth Life Recharge + Silks of Veneration Static ES DR",
-  "short": "Keep Energy Shield capped purely for Silks of Veneration's (2 ex) Elemental DR while Eternal Youth routes Recharge straight onto your Life bar!",
+  "short": "Keep Energy Shield full for Silks of Veneration's Elemental reduction while Eternal Youth routes Recharge to Life.",
   "classes": [
     "Witch",
     "Druid",

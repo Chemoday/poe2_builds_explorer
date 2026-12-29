@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Sierran Inheritance Reverse-Chill + Flurry Caster",
-  "short": "Sierran Inheritance turns all incoming Hit damage into Chill on you and reverses Chill's effect into speed — pairing straight with Flurry (10% inc Cast Speed while Chilled) and 15–30% ES Recharge Rate.",
+  "short": "Sierran Inheritance converts incoming Hits into self-Chill and reverses it into speed, boosting Cast Speed through Flurry.",
   "classes": [
     "Sorceress",
     "Witch",

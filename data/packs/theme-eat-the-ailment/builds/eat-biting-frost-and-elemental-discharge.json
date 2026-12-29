@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Biting Frost I/II + Elemental Discharge (1.0.0 Reworks)",
-  "short": "1.0.0 removed Biting Frost's 20% Unique limit (now 40% more vs all Frozen!) and changed Elemental Discharge to scale Spell Damage by supported gem level with zero Cost.",
+  "short": "Freeze with one skill so Biting Frost hits Frozen targets harder, or consume ailments via Elemental Discharge with zero Cost.",
   "classes": [
     "Sorceress",
     "Witch",

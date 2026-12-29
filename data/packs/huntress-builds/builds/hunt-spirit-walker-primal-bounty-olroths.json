@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Spirit Walker Primal Bounty + Mhacha's Gift + Olroth's Conviction",
-  "short": "1.0.0 explicitly fixed Mhacha's Gift + Olroth's Conviction tracking per Owl Feather! Dodge -> +100% more Projectile Empowerment.",
+  "short": "Spend Owl Feathers on Dodge Rolls for empowered projectiles, using Runic Ward through Olroth's Conviction for extra empowered uses.",
   "classes": [
     "Huntress"
   ],

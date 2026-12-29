@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Voll's Protector Crit-to-Power Burn Engine",
-  "short": "Only 18 characters wear Voll's Protector (1 ex): 25% Power Charge on Crit feeds Raise Zombie (+2 extra Zombies!), Spell Totem (Lich 1, Stormweaver 3), or Falling Thunder / Oil Barrage bursts.",
+  "short": "Generate Power Charges safely on Crits without self-Shock to fuel Raise Zombie, Spell Totem, or Monk and Druid spenders.",
   "classes": [
     "Witch",
     "Sorceress",

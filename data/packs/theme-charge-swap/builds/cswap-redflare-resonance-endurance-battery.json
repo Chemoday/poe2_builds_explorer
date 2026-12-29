@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Redflare Conduit + Resonance Safe Endurance Battery",
-  "short": "Resonance turns Redflare Conduit's 20% Power Charge on Hit into Endurance Charges — so you never reach max Power Charges, never lose your stack, and never Shock yourself.",
+  "short": "Resonance turns Redflare Conduit's Power Charges into Endurance Charges, stopping the wipe and self-Shock at full Power.",
   "classes": [
     "Witch",
     "Sorceress",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "1.0.0 Dustbloom: 100% Life + Mana Fragile Regrowth Burst!",
-  "short": "1-ex chest reworked in 1.0.0 builds 10 Fragile Regrowth stacks — taking a Hit consumes them for 10% max Life & Mana per stack over 4s + 10–50% Recharge/Recoup/Flask!",
+  "short": "Avoid hits to build Fragile Regrowth stacks; the next Hit consumes them to restore up to your entire Life and Mana over four seconds.",
   "classes": [
     "Ranger",
     "Monk",

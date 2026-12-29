@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Hinekora's Future-Past + Bulwark: Deliberate Hit-Soaking Roll",
-  "short": "Flip Dodge Roll from avoiding into soaking: Bulwark gives 30% less Hit damage while rolling, and Hinekora's Will (58 ex, sole 1.0.0 source of Future-Past!) restores Full Life + prevents death on roll hits!",
+  "short": "Soak hits deliberately while rolling: Bulwark cuts Hit damage and Hinekora's Will restores Full Life during Foresight windows.",
   "classes": [
     "Warrior",
     "Druid",

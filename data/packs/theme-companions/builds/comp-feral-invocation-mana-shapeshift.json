@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Feral Invocation (1.0.0 Fixed): Mana-Spent Shapeshift Visages",
-  "short": "Uncovered Meta gem! Spends Mana -> gains Energy -> triggers visages executing socketed Shapeshifting Attacks (Gemling/Oracle)!",
+  "short": "Spend Mana to charge Feral Invocation so visages perform socketed Bear, Wolf, or Wyvern attacks without manual shifting.",
   "classes": [
     "Druid",
     "Mercenary"

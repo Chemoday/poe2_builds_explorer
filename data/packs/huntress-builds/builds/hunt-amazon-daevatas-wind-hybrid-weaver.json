@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Daevata's Wind Melee↔Projectile Weave + Dunkelhalt / Calgyra's Arc",
-  "short": "30–60% inc Melee after Projectile hit & vice versa; Silverthorne (10 Critical Weakness) or Calgyra's Arc (infinite Parry range).",
+  "short": "Alternate thrown and melee spear hits so Daevata's Wind buffs the other half, paired with ranged or crit-stacking Parry shields.",
   "classes": [
     "Huntress"
   ],

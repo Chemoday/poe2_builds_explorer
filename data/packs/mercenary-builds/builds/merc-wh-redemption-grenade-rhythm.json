@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Redemption (1.0.0 Buff) Grenade Rhythm Bomber",
-  "short": "1.0.0 doubled Explosive Rhythm gain (every 1–2 Grenades) -> 10s Explosive Fervour; pair with Cluster Grenade & Oil Grenade.",
+  "short": "Chain Cluster and Oil Grenades to stack Explosive Rhythm quickly into Explosive Fervour bursts without relying on Critical hits.",
   "classes": [
     "Mercenary"
   ],

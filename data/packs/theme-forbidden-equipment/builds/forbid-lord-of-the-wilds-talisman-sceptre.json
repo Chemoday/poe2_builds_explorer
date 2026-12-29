@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Lord of the Wilds: Sceptre + Talisman Summoner",
-  "short": "Allocate Lord of the Wilds (d=15 Druid, d=19 Witch/Warrior) to carry a non-Unique Sceptre alongside a Talisman — unlocking Minion aura stats while dodging its non-Minion reservation penalty.",
+  "short": "Carry a rare Sceptre alongside a Talisman to stack Minion levels and aura bonuses while sticking to Minion Spirit reservations.",
   "classes": [
     "Druid",
     "Witch"

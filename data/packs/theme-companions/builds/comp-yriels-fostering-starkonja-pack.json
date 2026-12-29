@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Yriel's Fostering + Starkonja's Head Two-Companion Redirect Shell",
-  "short": "1-ex chest (2 distinct Companions + Poison/Bleed reduction) + Starkonja's (15% Hit redirect!) + Cackling Hyenas / Wolf Pack!",
+  "short": "Run two distinct Companions with built-in Poison and Bleed reduction while redirecting incoming Hit damage onto sturdy pets.",
   "classes": [
     "Huntress",
     "Ranger",

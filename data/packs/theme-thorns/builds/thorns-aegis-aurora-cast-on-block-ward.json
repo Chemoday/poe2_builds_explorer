@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Aegis Aurora / The Surrender + Cast on Block + Iron Ward",
-  "short": "Channel Resonating Shield to Block all blockable hits — triggering Cast on Block, Iron Ward spike novas, and 2% Armour as ES (or 4% Life on Block).",
+  "short": "Hold Resonating Shield to trigger Cast on Block spells, Iron Ward spike novas, and steady ES or instant Life recovery on every Block.",
   "classes": [
     "Duelist",
     "Monk",

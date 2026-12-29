@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Obern's Bastion (1.0.0): Bastion of Light Consecrated Ground",
-  "short": "1-ex boots reworked in 1.0.0 grant Bastion of Light — stand still to drop Consecrated Ground + Life Regen, Movement Speed & Elemental Ailment buff!",
+  "short": "Stand still channelling or blocking to charge Bastion of Light, dropping Consecrated Ground with recovery and ailment buffs.",
   "classes": [
     "Warrior",
     "Duelist",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Shape-Weaver: The Flesh Poppet + Amor Mandragora + The Unleashed",
-  "short": "Not seen in sample (0/62 Druid sc_trade): 1-ex Druid trifecta cycling Human Spells ↔ Animal Form to steal enemy mods, stack Druidic Prowess & Unbound Potential!",
+  "short": "Cycle between human spells and animal forms to steal enemy modifiers, spend Rage for speed, and boost your next cast.",
   "classes": [
     "Druid"
   ],

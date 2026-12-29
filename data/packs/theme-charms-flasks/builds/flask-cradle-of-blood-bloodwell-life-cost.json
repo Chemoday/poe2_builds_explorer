@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Cradle of Blood + Karui Artefacts Bloodwell Engine",
-  "short": "Turn upfront Life costs into Bloodwell (8–12s) via Cradle of Blood (1.0.0 new, ~1.34 div) and Master at Arms Karui Artefacts (+15% Life Cost as Phys).",
+  "short": "Turn upfront Life skill costs into Bloodwell extra Physical damage via Cradle of Blood and Master at Arms' Karui Artefacts.",
   "classes": [
     "Duelist",
     "Witch",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Wisdom of the Maji: Bonded Rune/Idol Storm Stacker (Byrnabas + Maxarius)",
-  "short": "Exploit Shaman's Bonded modifiers (Idol of Maxarius +1 Storm Limit, Thane Girt's, Blossom, Reach) around 1.0.0 reworked Byrnabas Storm Caster.",
+  "short": "Wisdom of the Maji unlocks Bonded rune and idol bonuses, stacking extra Storm limit and Rage scaling around Byrnabas.",
   "classes": [
     "Druid"
   ],
@@ -12,7 +12,9 @@
     "Shaman"
   ],
   "category": "elemental",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Igniferis (1.0.0 Buff): Warmth Recoup Aura + 8× 4s Life Burst",
-  "short": "1-ex amulet grants free Persistent Aura Warmth (Life Regen + Life/Mana Recoup) and turns Life Regen into an 8× burst every 4s (2× average steady regen, buffed from 5× in 1.0.0!).",
+  "short": "Igniferis grants a free Warmth Recoup aura and compresses Life Regen into massive four-second bursts instead of steady healing.",
   "classes": [
     "Warrior",
     "Duelist",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Gemling Legionnaire EB-Arc Mana Caster (n=1 Chase Ref)",
-  "short": "Only Gemling in sample (sizemog L96, 375 Spirit, 4.7k Mana): Essence of Virtue + Advanced Thaumaturgy + Gem Studded.",
+  "short": "A spellcaster Gemling that turns Energy Shield into Mana behind Cloak of Defiance, pairing Arc with bonus gem Quality effects.",
   "classes": [
     "Mercenary"
   ],

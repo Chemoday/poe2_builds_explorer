@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ngamahu's Fire Self-Cast Endurance Caster",
-  "short": "Only 42 characters use Ngamahu's Fire (lineage support): self-cast Fire Spells consume 1 Endurance Charge for an Ancestral Boost — stacking 3 Leviathan Scales per cast if paired with The Leviathan.",
+  "short": "Self-cast Fire spells consume an Endurance Charge for an Ancestral Boost, ideal for long-duration skills like Volcano.",
   "classes": [
     "Witch",
     "Sorceress",

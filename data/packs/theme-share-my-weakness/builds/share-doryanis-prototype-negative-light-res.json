@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Doryani's Prototype (1.0.0: -20 to -40% Light Res) Armour Tank",
-  "short": "1-ex chest pushes your Lightning Res deep negative, copies it onto every enemy in Presence, and uses Armour + The Black Cat to soak Lightning hits.",
+  "short": "Push your Lightning Resistance deeply negative to copy it onto nearby enemies, using Armour and Unlucky hits instead to survive.",
   "classes": [
     "Warrior",
     "Mercenary",

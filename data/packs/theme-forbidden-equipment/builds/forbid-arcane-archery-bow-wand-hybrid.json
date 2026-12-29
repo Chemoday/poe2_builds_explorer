@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Arcane Archery: Bow + Wand Hybrid Caster-Ranger",
-  "short": "1.0.0 Keystone Arcane Archery (d=11 Ranger/Shadow, d=18 Witch/Sorceress) lets you hold a Wand while wielding a Bow — sacrificing 50% of the Wand's bonuses for caster skills and Spell mods.",
+  "short": "Wield a Wand in place of a Quiver alongside a Bow, trading half of the Wand's stats for granted spells and caster mods.",
   "classes": [
     "Ranger",
     "Shadow",

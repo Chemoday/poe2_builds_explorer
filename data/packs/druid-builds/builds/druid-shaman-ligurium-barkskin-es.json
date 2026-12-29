@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ligurium Talisman (1.0.0 Self Sacrifice) + Barkskin 15% Armour ES Shell",
-  "short": "Not seen in sample (0/62 Druid sc_trade): 1.0.0 Vaal Ligurium Talisman turns Life sacrifice + Life Regen into ES, feeding 1.0.0 buffed Barkskin!",
+  "short": "Ligurium Talisman redirects Life Regen and Self Sacrifice into Energy Shield, while lost shield stacks Armour through Barkskin.",
   "classes": [
     "Druid"
   ],

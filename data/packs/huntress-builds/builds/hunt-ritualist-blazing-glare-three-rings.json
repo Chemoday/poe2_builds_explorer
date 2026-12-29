@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist Blazing Glare Autobomber (3 Rings + Mind Phylacteries)",
-  "short": "5/8 Huntress sample (POEZD_IZ_TORCHA L96 non-chase 41.8k EHP): Unfurled Finger + Mystic Attunement + Solerai's Radiance.",
+  "short": "Auto-Ignite hits you through Fireflower to fire Chaos-converted Blazing Glare novas, boosted by a third amplified ring slot.",
   "classes": [
     "Huntress"
   ],
@@ -19,7 +19,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 5/8 run Blazing Glare (4 non-chase: 25.1k–41.8k EHP, median 29.3k; DthklRFISBACK wears Kalandra's Touch). Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 5/8 run Blazing Glare (4 non-chase: 25.1k–41.8k EHP, median 29.3k, incl. POEZD_IZ_TORCHA L96 at 41.8k; DthklRFISBACK wears Kalandra's Touch). Live poe.ninja not checked.",
   "tags": [
     "Pro Proof",
     "sc_trade",

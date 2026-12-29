@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Decree of Acuity + Myris Uxor + Leopold's Applause Shell",
-  "short": "Self-Blind reversed into accuracy/evasion boost + 15–30% Evasion->Armour + Executioner Buff + -50% Ele Pen.",
+  "short": "Reverse self-Blind into extra Accuracy and Evasion, convert Evasion to Armour, and penetrate Elemental resistances well below zero.",
   "classes": [
     "Mercenary"
   ],
@@ -64,7 +64,7 @@
     ]
   ],
   "mechanics": [
-    "Combines 3 proven non-chase Witchhunter uniques from the sample: [[Decree of Acuity]] (<code>150–250% inc Armour/Evasion</code> + reversed Blind), [[Myris Uxor]] (~4 ex, Executioner Buff), and [[Leopold's Applause]] (~50 ex, negative Ele Pen to <code>-50%</code>).",
+    "Combines 3 proven non-chase Witchhunter uniques from the sample: [[Decree of Acuity]] (<code>150–250% inc Armour/Evasion</code> + <code>15–30%</code> Evasion as extra Armour + reversed Blind), [[Myris Uxor]] (~4 ex, Executioner Buff), and [[Leopold's Applause]] (~50 ex, negative Ele Pen to <code>-50%</code>).",
     "Flexible attack shell — runs cleanly under [[Galvanic Rounds]] or [[Fragmentation Rounds]] without needing <code>Obsessive Rituals</code> if stacking hybrid Armour/Evasion."
   ],
   "caveats": [

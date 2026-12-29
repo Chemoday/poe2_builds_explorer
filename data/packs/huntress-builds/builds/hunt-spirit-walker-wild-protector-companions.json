@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Spirit Walker Companion Zoo (Wild Protector + Sylvan's Effigy)",
-  "short": "Only Spirit Walker in sample (Hantersha L96 non-chase 14.5k EHP, 271 Spirit): Bear Spirit + Unique Tamed Beast + 60% weapon dmg share.",
+  "short": "Ignore Strength requirements to wield a Giant Maul so companions inherit huge weapon damage alongside your Bear Spirit and Tamed Beast.",
   "classes": [
     "Huntress"
   ],

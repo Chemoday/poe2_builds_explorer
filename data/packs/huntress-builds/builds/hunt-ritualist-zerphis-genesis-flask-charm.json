@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Zerphi's Genesis Flask↔Charm Perpetual Reciprocity",
-  "short": "50% of Charm charges feed Life Flasks & vice versa + 25–50% Corrupted Charm duration + Bounty.",
+  "short": "Zerphi's Genesis feeds half of spent Charm charges into Life Flasks and back again, sustaining Corrupted Charms continuously.",
   "classes": [
     "Huntress"
   ],

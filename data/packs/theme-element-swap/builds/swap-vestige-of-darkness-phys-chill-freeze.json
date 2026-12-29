@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Vestige of Darkness: Phys Hits -> Chill/Freeze (KubXS L91 Ref)",
-  "short": "1-ex helm turns Physical Hits into Chill & Freeze + blinds enemies in Presence — KubXS (L91 Infiltrator, 30.2k EHP, Shrapnel Trap) non-chase ref!",
+  "short": "Let pure Physical hits Chill and Freeze while blinding nearby enemies, keeping Physical scaling intact with crowd control.",
   "classes": [
     "Shadow",
     "Monk"

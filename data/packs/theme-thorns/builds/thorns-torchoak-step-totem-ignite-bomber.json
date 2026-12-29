@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Torchoak Step Totem-Life Fire Thorns & Ignite Bomber",
-  "short": "New 1.0.0 boots (1 ex): Totems gain 80–100% of max Life as Fire Thorns and Ignite enemies in 2m using 160–200% of Totem max Life as Base Fire.",
+  "short": "Placed Totems gain Fire Thorns and emit a pulsing Ignite aura scaled directly from Totem maximum Life instead of your weapon.",
   "classes": [
     "Warrior",
     "Druid"

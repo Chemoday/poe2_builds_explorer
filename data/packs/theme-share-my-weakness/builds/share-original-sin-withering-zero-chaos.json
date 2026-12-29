@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Original Sin (1.0.0) + Withering Presence Zero-Chaos Shell",
-  "short": "Convert 100% Elemental to Chaos via Original Sin (~0.34 div, 1.0.0 sets enemy Chaos Res to 0) so Withered pushes bosses straight below zero.",
+  "short": "Convert Elemental damage to Chaos and lock nearby enemies to zero Chaos Resistance, letting Withered push bosses below zero.",
   "classes": [
     "Witch",
     "Monk",

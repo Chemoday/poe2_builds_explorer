@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Trarthan Ingenuity: Grenades on Any Martial Weapon",
-  "short": "1.0.0 Keystone Trarthan Ingenuity (d=12 Duelist, d=16 Ranger/Warrior) unlocks every Grenade Skill with any Main Hand Martial Weapon — turning Mace, Sword, or Spear builds into bombers for 10 Mana Flask charges.",
+  "short": "Throw any Grenade skill while holding a melee Martial Weapon, paying Mana Flask charges per toss instead of swapping to a Crossbow.",
   "classes": [
     "Duelist",
     "Mercenary",

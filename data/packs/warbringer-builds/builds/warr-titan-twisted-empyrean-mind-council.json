@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Titan Twisted Empyrean + Mind of the Council Mana-Slam",
-  "short": "Dual Mana->Flat attack scaling (Cold + Lightning from max Mana) + 100% Mace Fire->Cold conversion + 10–20% MoM!",
+  "short": "Convert Mace Fire damage to Cold and stack two Mana-to-flat multipliers at once, funding Attack costs behind partial Mind Over Matter.",
   "classes": [
     "Warrior"
   ],

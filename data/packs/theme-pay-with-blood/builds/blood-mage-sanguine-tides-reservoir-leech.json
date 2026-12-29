@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Sanguine Tides Blood Reservoir Overleech Loop",
-  "short": "1.0.0 reworked Blood Mage's Sanguine Tides to grant Overleech + Blood Reservoir (stores Life recovered from Leech and violently expels it as area Physical damage).",
+  "short": "Blood Mage Overleech feeds leeched Life into Blood Reservoir, storing it to blast nearby enemies with area Physical damage.",
   "classes": [
     "Witch"
   ],

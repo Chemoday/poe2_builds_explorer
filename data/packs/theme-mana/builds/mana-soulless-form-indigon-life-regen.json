@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Lich Soulless Form + Indigon Life-Scaled Mana Regen",
-  "short": "Bypass Indigon's non-regen lockout with Lich's Soulless Form (6% max Life/s as pure Mana Regeneration) to keep scaling Spell Damage from Life.",
+  "short": "Use Lich's Life-scaled Mana Regeneration to bypass Indigon's recovery lockout, funding rising Spell costs from your Life pool.",
   "classes": [
     "Witch"
   ],

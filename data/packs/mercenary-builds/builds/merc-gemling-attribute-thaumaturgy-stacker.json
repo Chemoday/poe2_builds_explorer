@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Gemling Attribute-Stacker Shockburst Shards (2x Inherent)",
-  "short": "Enhanced Effectiveness doubles Attribute bonuses (-20% less Attrs) + Adaptive Capability + Integrated Efficiency + Max Res.",
+  "short": "Double inherent Attribute bonuses, drop off-stat gem limits, and stack red, green, and blue supports for damage and max Resistances.",
   "classes": [
     "Mercenary"
   ],

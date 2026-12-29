@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Tetzlapokal's Desire: Dual Life + ES Recharge (No Flask Cut!)",
-  "short": "1-ex chest grants 'Life Recharges' WITHOUT Eternal Youth's 50% Life Flask penalty — plus +100–150% ES, +20–30 Str/Int, and +17–23% Chaos Res!",
+  "short": "Add Life Recharge alongside Energy Shield Recharge on one chest without paying Eternal Youth's Life Flask recovery penalty.",
   "classes": [
     "Witch",
     "Druid"
@@ -64,7 +64,7 @@
     ]
   ],
   "mechanics": [
-    "Keystone [[Eternal Youth]] turns off ES Recharge and cuts Life Flask recovery by <code>50% less</code>. [[Tetzlapokal's Desire]] (1 ex) simply adds <b>Life Recharges</b> with zero flask penalty while bundling <code>+20–30 Str/Int</code> and <code>+17–23% Chaos Res</code> — ideal for Life-cost Blood Mages or hybrid Life/ES casters.",
+    "Keystone [[Eternal Youth]] turns off ES Recharge and cuts Life Flask recovery by <code>50% less</code>. [[Tetzlapokal's Desire]] (1 ex) simply adds <b>Life Recharges</b> with zero flask penalty while bundling <code>100–150% inc ES</code>, <code>+20–30 Str/Int</code> and <code>+17–23% Chaos Res</code> — ideal for Life-cost Blood Mages or hybrid Life/ES casters.",
     "Verify in game whether ES Recharge modifiers (rate & faster start) apply equally to Life Recharge from [[Tetzlapokal's Desire]]!"
   ],
   "caveats": [

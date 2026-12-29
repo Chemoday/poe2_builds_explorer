@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist 1-HP Mana-Stack Mace Strike (Twisted Empyrean, n=1)",
-  "short": "Exotic n=1 glass-cannon (มืดดับ L90, 4.9k EHP, 1.9k Mana): CI + Giant's Blood + MoM/EB + Crown of Eyes + Sacred Flame.",
+  "short": "A fragile one-Life Mana-stacking experiment that routes Spell multipliers from Crown of Eyes and Sacred Flame into Mace Strike.",
   "classes": [
     "Huntress"
   ],

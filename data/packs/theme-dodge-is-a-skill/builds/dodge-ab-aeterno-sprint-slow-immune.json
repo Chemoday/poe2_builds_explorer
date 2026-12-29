@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ab Aeterno: Avoid-All-Hits Dodge & Slow-Immune Sprint",
-  "short": "12-ex boots (30% ms, 200–250% def) make Dodge Roll avoid ALL Hits and Sprint immune to Slows — trade-off is 4s Overencumbered after rolling!",
+  "short": "Ab Aeterno makes Dodge Roll avoid every Hit and lets Sprint ignore Slows, turning rolling into an active escape tool.",
   "classes": [
     "Ranger",
     "Shadow",

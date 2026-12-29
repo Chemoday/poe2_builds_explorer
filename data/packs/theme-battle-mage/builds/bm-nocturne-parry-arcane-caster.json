@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Nocturne + Arcane Parry 50% More Spell Caster",
-  "short": "Turn a 1-ex Wooden Buckler's attack-breaking mod into a caster nuke: Nocturne flips Parried to 50% more Spell Damage for 4s base, spread AoE via Arcane Parry.",
+  "short": "Use Nocturne to flip Parried into a Spell Damage multiplier, then spread it across packs with Arcane Parry before bursting.",
   "classes": [
     "Duelist",
     "Huntress",

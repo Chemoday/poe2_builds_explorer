@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist Elemental-Bleed Spear (Wildwood Persistence + Saitha's)",
-  "short": "1.0.0 Wildwood Persistence lets Elemental damage scale Bleed magnitude — Aggravate both Bleed & Ignite with Saitha's Spear!",
+  "short": "Wildwood Persistence lets Elemental damage scale Bleed magnitude, so Saitha's Spear aggravates both Bleed and Ignite together.",
   "classes": [
     "Huntress"
   ],

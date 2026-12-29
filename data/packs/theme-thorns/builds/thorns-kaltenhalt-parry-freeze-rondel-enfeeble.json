@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "1-ex Parry/Block Utility: Kaltenhalt, Rondel de Ezo & Alkem Eira",
-  "short": "Ultra-budget buckler/shield engine: Kaltenhalt freezes on Parry (+5% max Cold Res), Rondel de Ezo applies Enfeeble on Block, Alkem Eira recoups Mana.",
+  "short": "Utility shields: freeze on Parry with Kaltenhalt, Enfeeble shooters with Rondel de Ezo, or recoup Mana with Alkem Eira.",
   "classes": [
     "Huntress",
     "Ranger"

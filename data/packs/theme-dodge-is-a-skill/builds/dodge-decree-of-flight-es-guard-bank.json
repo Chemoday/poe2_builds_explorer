@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Decree of Flight: Dodge-Roll Missing-ES Guard Bank",
-  "short": "4-ex boots (30% ms, 20–30% faster Dodge Roll) grant Guard = 10–20% of missing ES on every Dodge Roll — max Guard scales off max ES instead of Life!",
+  "short": "Decree of Flight turns missing Energy Shield into Guard on every Dodge Roll, letting CI and ES builds bank real Guard.",
   "classes": [
     "Sorceress",
     "Druid",

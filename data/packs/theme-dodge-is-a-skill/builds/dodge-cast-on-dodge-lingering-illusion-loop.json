@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Cast on Dodge + Lingering Illusion + Ghostmarch Trigger Loop",
-  "short": "Every Dodge Roll drops a Power-Charge decoy (Lingering Illusion), charges Cast on Dodge Energy, and Ghostmarch (1 ex) lets you phase right through packs!",
+  "short": "Phase through packs with Ghostmarch while every Dodge Roll drops a Power-Charge decoy and charges Cast on Dodge spells.",
   "classes": [
     "Sorceress",
     "Shadow",

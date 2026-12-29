@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Shackles of the Wretched 6s Ailment Firewall",
-  "short": "Only 8 characters on the entire ladder wear Shackles of the Wretched (0.003%): each Elemental Ailment taken triggers 6 seconds of hard immunity — letting Overamplification pulse safely at a cost.",
+  "short": "Take a reflected ailment once to trigger six seconds of hard immunity, letting Curse-free builds keep Overamplification rolling safely.",
   "classes": [
     "Sorceress",
     "Witch",

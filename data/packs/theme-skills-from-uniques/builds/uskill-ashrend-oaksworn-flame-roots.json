@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ashrend (1.0.0): Oaksworn Flame Volcanic-Roots Buff",
-  "short": "1-ex chest reworked in 1.0.0 grants Oaksworn Flame (Persistent Fire Area buff!) plus Ignite immunity and -10 flat Phys taken from Attack Hits.",
+  "short": "Ashrend grants Oaksworn Flame volcanic roots to boost stationary Fire damage, plus Ignite immunity and flat Attack mitigation.",
   "classes": [
     "Ranger",
     "Huntress",

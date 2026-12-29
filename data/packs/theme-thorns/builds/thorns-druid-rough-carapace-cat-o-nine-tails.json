@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Shapeshifted Druid Rough Carapace + Cat O' Nine Tails",
-  "short": "Stack max Life into 16–20% flat Physical Thorns (Rough Carapace 8% + Cat O' Nine Tails 8–12%) while Shapeshifted — huge Low-Life recovery caveat.",
+  "short": "Scale maximum Life directly into flat Physical Thorns while Shapeshifted, using Belly of the Beast flasks to cover the Low-Life cap.",
   "classes": [
     "Druid"
   ],

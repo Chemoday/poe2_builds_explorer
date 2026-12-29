@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Penance (1.0.0 Crossbow): +15 Impales & Corpse Pops",
-  "short": "Penance (~7 ex, 1.0.0 Crossbow): +10–15 max Impales via Armour Piercing Rounds + Impale, extracted by High Velocity Rounds + Excision.",
+  "short": "Stack up to fifteen extra Impales with Armour Piercing Rounds, cash them out with High Velocity Rounds, and pop corpses on kill.",
   "classes": [
     "Mercenary"
   ],

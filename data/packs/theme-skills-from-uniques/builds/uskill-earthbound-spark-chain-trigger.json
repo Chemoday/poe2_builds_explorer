@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Earthbound Voltaic Staff: On-Kill Shocked Spark Chain",
-  "short": "1-ex spell staff triggers Spark automatically whenever you kill a Shocked enemy — feeding Orb of Storms / Arc clear loops with +20–40% Shock chance.",
+  "short": "Killing Shocked enemies automatically triggers Spark with no Spirit reserved, chaining clears cleanly across tight corridors.",
   "classes": [
     "Sorceress",
     "Druid",

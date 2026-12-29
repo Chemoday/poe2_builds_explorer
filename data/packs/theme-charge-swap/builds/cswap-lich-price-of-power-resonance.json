@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Lich Price of Power via Resonance + Combat Frenzy",
-  "short": "Flip Combat Frenzy (30 Spirit) into Power Charges with Resonance (16 nodes from Witch) to feed Lich's 40% more Damage Price of Power on non-consuming spells.",
+  "short": "Convert Combat Frenzy into Power Charges via Resonance to feed Lich's 40% more Damage bonus on non-consuming Spells.",
   "classes": [
     "Witch"
   ],

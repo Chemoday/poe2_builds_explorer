@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Eyes of the Runefather: +10,000 Armour/Evasion/Stun Boast",
-  "short": "1-ex shield inflicts Runefather's Challenge (+5 enemy Power!) on raise/off-hand hits — every kill banks permanent Armour, Evasion & Stun until zone exit.",
+  "short": "Challenge packs on raise shield or off-hand hit so every kill banks flat Armour, Evasion, and Stun Threshold until you leave the zone.",
   "classes": [
     "Monk",
     "Duelist",

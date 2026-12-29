@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Bone Offering (1.0.0: 3 Impales + 5% Threshold!) + Unwilling Offering",
-  "short": "1.0.0 rework made Bone Offering explode on any >5% Life hit (was 25%) and inflict 3 Impales! Pair Excision for extraction.",
+  "short": "Bone Offering absorbs early hits and explodes to inflict three Impales scaled by area, ready to cash out with a separate hit.",
   "classes": [
     "Witch"
   ],

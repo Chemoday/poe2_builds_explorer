@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Heatproofing + Molten Carapace Self-Ignite Shell",
-  "short": "Smith of Kitava's Heatproofing makes you Unaffected by Damaging Ailments while Self Immolation (anoint Suffering + Despair + Fear) reflects your own Ignites back to power Molten Carapace, Pyromancer, and Berek's Pass.",
+  "short": "Reflect your own Ignites safely while Unaffected by damaging ailments, keeping Molten Carapace, Pyromancer, and Berek's Pass active.",
   "classes": [
     "Warrior",
     "Druid",

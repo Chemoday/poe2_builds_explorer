@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Honoured Dead + Oro's Sacrifice Always-Ignite Loop",
-  "short": "New 1.0.0 helm (4 ex) flags Fully Armour Broken enemies as on Full Life — so Oro's Sacrifice (10 ex) Ignites on EVERY hit and stacks Sacrificial Flame!",
+  "short": "Because Armour-broken targets count as Full Life, Oro's Sacrifice ignites on every hit and stacks Sacrificial Flame continuously.",
   "classes": [
     "Warrior",
     "Duelist"

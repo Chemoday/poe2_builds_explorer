@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Shifting Rapid Casting + 1.0.0 Casting Cascade Piano",
-  "short": "Patch 1.0.0 fixed Casting Cascade and Effervescent: stacked with Shifting Rapid Casting, every distinct Non-Instant Spell grants +20% increased Cast Speed.",
+  "short": "Rotate several distinct non-instant elemental Spells so Shifting Rapid Casting, Casting Cascade, and Effervescent stack Cast Speed.",
   "classes": [
     "Druid",
     "Witch",

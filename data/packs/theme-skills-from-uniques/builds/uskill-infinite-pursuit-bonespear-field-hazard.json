@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Infinite Pursuit (1.0.0): Bonespear Field Hazard Boots",
-  "short": "1-ex boots reworked in 1.0.0 grant Bonespear Field (Hazard/Melee/Area/Physical) + Hazard Crit Chance & Bonus — stomps spears that Maim and Impale!",
+  "short": "Reworked boots grant Bonespear Field, erupting Physical spear hazards that Maim and Impale packs for a separate extracting hit.",
   "classes": [
     "Shadow",
     "Duelist",

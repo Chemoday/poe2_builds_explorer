@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Overamplification Self-Shock + Berek's Respite Crit Caster",
-  "short": "Link Overamplification (+50% Shock effect, reflects Shock back to you) to feed Berek's Respite (15–25% inc Crit Damage Bonus while Shocked) and Flesh Withstands (30% inc Mana Regen while Shocked).",
+  "short": "Overamplification boosts your Shock and reflects it back to you, switching on Crit Damage Bonus and Mana Regen while Shocked.",
   "classes": [
     "Sorceress",
     "Witch",

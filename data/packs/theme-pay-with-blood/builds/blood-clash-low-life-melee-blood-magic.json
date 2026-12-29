@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Clash + Blood Price / Defiance Missing-Life Melee",
-  "short": "Run Blood Magic / Blood Price (5.9% meta) with Clash (+40% MORE Melee damage when your HP% is lower than the enemy's) and Defiance of Destiny (0.25 div) to stay safely damaged rather than topped off.",
+  "short": "Spend Life to attack so your HP sits below the enemy's for Clash's 40% more Melee damage, cushioned by Defiance of Destiny.",
   "classes": [
     "Warrior",
     "Huntress"

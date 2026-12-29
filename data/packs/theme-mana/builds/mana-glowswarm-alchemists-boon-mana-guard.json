@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Glowswarm + Alchemist's Boon Permanent Mana-Flask Guard",
-  "short": "Turn Mana Flask recovery into 4s Guard layers via buffed Glowswarm (1 ex, 0.3–0.5 charges/s), Alchemist's Boon, and Mana Remnants overflow.",
+  "short": "Passive Mana Flask charges through Glowswarm turn every press into a Guard shield while Alchemist's Boon shares recovery with allies.",
   "classes": [
     "Druid",
     "Ranger",

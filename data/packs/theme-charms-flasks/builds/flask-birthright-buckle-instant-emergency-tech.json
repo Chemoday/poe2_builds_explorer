@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Birthright Buckle Instant Low-Life/Low-Mana Emergency Belt",
-  "short": "1-ex belt turns Life Flasks instant on Low Life and Mana Flasks instant on Low Mana — with +20–30% charges gained and zero recovery-rate loss.",
+  "short": "Birthright Buckle makes Life and Mana Flasks apply instantly at Low Life or Low Mana without losing recovery rate.",
   "classes": [
     "Sorceress",
     "Witch",

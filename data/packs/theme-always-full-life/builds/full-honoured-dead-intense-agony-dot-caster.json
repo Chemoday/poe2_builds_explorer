@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Honoured Dead + Intense Agony Re-Cast DoT Caster",
-  "short": "Pair a crit Armour-break with The Honoured Dead (4 ex) so non-Ailment Chaos/DoT spells keep Intense Agony's huge Full-Life DoT bonus on every recast!",
+  "short": "Break Armour with crits so the target counts as Full Life, keeping Intense Agony's opener DoT bonus active on every recast.",
   "classes": [
     "Witch",
     "Sorceress"

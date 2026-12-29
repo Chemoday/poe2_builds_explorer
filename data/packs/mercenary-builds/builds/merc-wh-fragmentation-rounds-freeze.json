@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Fragmentation Rounds Freeze-Shatter + Arjun's Medal",
-  "short": "4/13 Mercenary sample (Pimp_My_Wheelchair L97 non-chase 81.4k EHP): piercing shrapnel consuming Freeze + on-kill reload.",
+  "short": "Piercing bolts consume Freeze and shatter Ice Crystals into shrapnel, while Arjun's Medal reloads bolts automatically on every kill.",
   "classes": [
     "Mercenary"
   ],
@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 4/13 run Fragmentation Rounds (3 non-chase: 17.0k–81.4k EHP; SneakySLothh wears Mageblood). Live poe.ninja not checked.",
+  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 4/13 run Fragmentation Rounds (3 non-chase: 17.0k–81.4k EHP, incl. Pimp_My_Wheelchair L97 at 81.4k; SneakySLothh wears Mageblood). Live poe.ninja not checked.",
   "tags": [
     "Pro Proof",
     "sc_trade",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist Contagion + Candlemaker + Blackflame",
-  "short": "n=1 Huntress sample (LANSAIBtwo L96 non-chase 22.8k EHP): Guiding Palm + Candlemaker (2x Flammability) + Blackflame Chaos Ignite.",
+  "short": "Candlemaker doubles Flammability and Blackflame flips Ignite to Chaos, letting Contagion spread Chaos DoTs boosted by three rings.",
   "classes": [
     "Huntress"
   ],

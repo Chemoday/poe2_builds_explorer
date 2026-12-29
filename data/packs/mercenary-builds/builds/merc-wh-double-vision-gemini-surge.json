@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Double Vision Gemini Surge + Shard Scavenger Loop",
-  "short": "Reload alternates 2–6 Cold/Fire Surges; Shard Scavenger auto-reloads & refreshes Grenade CDs on ailment consumption.",
+  "short": "Reloading alternates Cold and Fire Surges; Shard Scavenger reloads and restores Grenade cooldowns when you consume ailments.",
   "classes": [
     "Mercenary"
   ],

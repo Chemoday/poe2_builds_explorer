@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Plant Overgrowth Caster: Entangle / Thrashing Vines + Lifesprig",
-  "short": "Not seen as pure Plant (0/62 Druid sc_trade): 1.0.0 fixed Idol of Yeena & Thrashing Vines cast-speed scaling; Lifesprig Overgrows every 200 Mana spent!",
+  "short": "Rain, Mana spent, and Idol of Yeena constantly Overgrow Entangle and Thrashing Vines into blooming AoE flowers and poisons.",
   "classes": [
     "Druid"
   ],

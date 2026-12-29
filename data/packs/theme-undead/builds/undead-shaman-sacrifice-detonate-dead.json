@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Shaman Sacrifice + Detonate Dead (401 Spirit, Liminal Coil)",
-  "short": "Non-chase Druid proof (PooClaude L93, 19.5k EHP, 401 Spirit): Sacrifice feeds Reviving Undead into Detonate Dead + Liminal Coil!",
+  "short": "Sacrifice lets reviving Undead substitute for corpses on bosses, feeding Liminal Coil's curse-scaled Detonate Dead blasts.",
   "classes": [
     "Druid"
   ],

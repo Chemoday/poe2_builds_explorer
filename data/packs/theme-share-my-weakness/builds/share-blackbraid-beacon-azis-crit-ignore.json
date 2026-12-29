@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Blackbraid + Beacon of Azis: Ele-Armour & Res-Ignoring Crits",
-  "short": "11-ex cross-class combo: Blackbraid applies 100–150% of Armour to Elemental hits while Beacon of Azis (1 ex) makes Crits ignore enemy Ele Res + Malice aura.",
+  "short": "Let Critical hits ignore positive monster Elemental Resistances while Blackbraid turns high Armour into Elemental hit mitigation.",
   "classes": [
     "Warrior",
     "Duelist",

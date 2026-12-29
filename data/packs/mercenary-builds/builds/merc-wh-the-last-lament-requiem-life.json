@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Last Lament (1.0.1 Fixed): 0-Mana Requiem & Last-Bolt Loop",
-  "short": "1.0.0 removed Requiem's mana cost; 1.0.1 fixed infinite Requiem & premature 300 Life sacrifice bug (~4 ex unique).",
+  "short": "Sacrifice Life to fire your final bolt endlessly without reloading, leeched back while charging free Requiem soul torrents.",
   "classes": [
     "Mercenary"
   ],

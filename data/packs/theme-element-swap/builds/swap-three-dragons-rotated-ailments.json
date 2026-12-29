@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Three Dragons + Blessed Bonds Rotated-Ailment Wheel",
-  "short": "1-ex mask rotates Fire->Shock, Cold->Ignite, Lightning->Freeze — Blessed Bonds cross-wires Exposures right behind it (Ignite->Cold Exp, Shock->Fire Exp).",
+  "short": "Rotate Fire to Shock, Cold to Ignite, and Lightning to Freeze so high single-element hits apply whichever ailment scales best.",
   "classes": [
     "Monk",
     "Sorceress",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Leviathan Endurance-Burn Scale Tank",
-  "short": "Spend Endurance Charges through Jagged Ground (190/248,328) or Ancestral Warrior Totem to stack 10 Leviathan Scales on The Leviathan (1 ex): 40% more Armour and +250% of Armour applying to Lightning.",
+  "short": "Burn Endurance Charges through Slams or Totems to fill Leviathan Scales, gaining more Armour and applying it to Lightning hits.",
   "classes": [
     "Warrior",
     "Druid"

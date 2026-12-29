@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Tactician Mortar Cannon Grenade-Ballista Swarm",
-  "short": "Mortar Cannon meta totem fires socketed Grenades with CDR + Cannons, Ready! + Planned Fuse / Oil / Voltaic overlap.",
+  "short": "Mortar Cannon raises Ballista Totems that spam socketed Grenades with faster cooldowns while Explosive Shot triggers Planned Fuse.",
   "classes": [
     "Mercenary"
   ],

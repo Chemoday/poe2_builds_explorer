@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Flameblast Ignite: Cooldown-Free 1.0.0 + Searing Touch (Shaman, 11%)",
-  "short": "1.0.0 removed Flameblast's cooldown — 5/46 Shaman (and 1/16 Oracle Blackflame) pair it with The Searing Touch, Radiant Grief, and Fireflower.",
+  "short": "With no cooldown on Flameblast, channel huge Ignite stages scaled by The Searing Touch while Radiant Grief clears packs.",
   "classes": [
     "Druid"
   ],
@@ -13,7 +13,9 @@
     "Oracle"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Surefooted Sigil Leap -> Agility + Sprint-Only Defences!",
-  "short": "1-ex amulet grants Agility on landing from any Leap — activating Sprint bonuses IN COMBAT: Double Evasion (Gloomform), +100% Block (Legionstride), +20% ms!",
+  "short": "Land from any Leap to gain Agility, activating Sprint-only Evasion, Block, and Speed chest and boot bonuses mid-combat.",
   "classes": [
     "Monk",
     "Ranger",

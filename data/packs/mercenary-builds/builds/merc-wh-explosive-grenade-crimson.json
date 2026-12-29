@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Explosive Grenade Witchhunter (Heatshiver / Crimson Assault)",
-  "short": "2/13 Mercenary sample (Aerith_Merc L92 non-chase 50.4k EHP): bouncing fiery blasts with Pandemonius + Zealous Inquisition.",
+  "short": "Sticky grenades stop bouncing to overlap on bosses while Explosive Shot detonates them on demand for fiery pack explosions.",
   "classes": [
     "Mercenary"
   ],

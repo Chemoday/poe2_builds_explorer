@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Frostfire (1.0.0) Multi-Consume Mega-Ignite",
-  "short": "1.0.0 reworked Frostfire to eat ALL Freeze consumptions (1 Normal/Magic, 2 Rare, 3 Unique by default!): 25% + 25% more Ignite per consumption — 100% more on Uniques natively, 125% with One with Winter!",
+  "short": "Frostfire consumes every available Freeze charge at once to ignite bosses hard, scaling even higher with One with Winter.",
   "classes": [
     "Duelist",
     "Druid",

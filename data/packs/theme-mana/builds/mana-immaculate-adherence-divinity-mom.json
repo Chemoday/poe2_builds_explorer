@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Immaculate Adherence Divinity Casting + Full MoM Pool",
-  "short": "Convert 100% ES into Divinity so skills never touch Mana — keeping your entire Mana pool purely for 100% MoM without the 50% recovery penalty.",
+  "short": "Convert Energy Shield into Divinity to pay skill costs, keeping your entire Mana pool reserved purely for penalty-free Mind Over Matter.",
   "classes": [
     "Sorceress",
     "Druid"

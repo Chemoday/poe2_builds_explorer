@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Nebuloch (1.0.0) Endurance-Burn 150% Extra Chaos",
-  "short": "Only 14 characters on the ladder run Nebuloch (Titan 2/10,018): 1.0.0 reworked it to consume an Endurance Charge for 150% of damage as extra Chaos Damage plus 40–75% inc Crit.",
+  "short": "Reworked Nebuloch spends an Endurance Charge every attack for massive extra Chaos damage and Crit, rapidly filling Leviathan Scales.",
   "classes": [
     "Warrior"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Rathpith Globe + Crimson Power Life-Stack Caster",
-  "short": "Convert Body Armour Item ES into max Life with Crimson Power to scale Rathpith Globe's 1.0.0 Crit/Spell Damage (1% Crit & 7% Dmg per 100 max Life), fueled by Vitality Siphon Spell Leech.",
+  "short": "Turn Body Armour ES into max Life via Crimson Power to scale Rathpith Globe's Spell damage and Crit, fed by Spell Leech.",
   "classes": [
     "Witch",
     "Sorceress"

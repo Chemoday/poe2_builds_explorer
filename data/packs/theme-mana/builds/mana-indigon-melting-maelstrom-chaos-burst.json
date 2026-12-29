@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Indigon + Melting Maelstrom Pure-Regen Chaos Burst",
-  "short": "Ramp Spell Damage & Mana Cost via Indigon (2 ex) while Melting Maelstrom (30 ex) detonates 100% of Mana spent every 3s as Chaos AoE.",
+  "short": "Ramp Spell damage and Mana cost together with Indigon, letting Melting Maelstrom detonate spent Mana as Chaos AoE every three seconds.",
   "classes": [
     "Sorceress",
     "Druid"

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Briarpatch Attack-to-Cast Burst (1.0.0 Overgrow)",
-  "short": "Store 1% of Physical Attack damage (up to 256 base at lv20), cast a Spell every 8s to dump Thorny Ground, and trigger 1.0.0-fixed Idol of Yeena Overgrow.",
+  "short": "Build up stored Physical Attack damage with Briarpatch, then cast a Spell to drop Thorny Ground that hurts moving enemies.",
   "classes": [
     "Mercenary",
     "Druid",

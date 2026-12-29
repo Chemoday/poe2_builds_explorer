@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Amazon Elemental Surge + The Ordained (Charge-Explosion Spear)",
-  "short": "Consume Charges -> Fire/Cold/Lightning Surges exploding non-melee Spear projectiles; The Ordained adds Lightning Leech & Divinity!",
+  "short": "Spend Frenzy Charges to load elemental Surges that explode thrown Lightning Spears at the end of their flight.",
   "classes": [
     "Huntress"
   ],

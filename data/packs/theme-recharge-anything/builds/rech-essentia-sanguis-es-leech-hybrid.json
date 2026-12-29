@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Essentia Sanguis: Life Leech -> ES Leech (dead_class L100 Ref)",
-  "short": "10-ex gloves convert all Life Leech directly into Energy Shield Leech — dead_class (L100 Abyssal Lich, 25.7k EHP, Eviscerate) archetype ref!",
+  "short": "Convert abundant Physical and Attack Life Leech straight into Energy Shield Leech to keep large ES or CI pools topped up.",
   "classes": [
     "Witch",
     "Monk",

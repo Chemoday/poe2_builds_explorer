@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Oracle Crit Spell Shell: Entwined Realities (1.0.1) + Frostbolt / DD",
-  "short": "16/16 Oracle sc_trade core: The Unseen Path + Forced Outcome + Entwined Realities (1.0.1 Very Large radius!). Non-chase Frostbolt hits 187k–1.47M DPS.",
+  "short": "The core Oracle crit shell: Entwined Realities and Forced Outcome push high-crit Frostbolt or Comet spells into guaranteed crits.",
   "classes": [
     "Druid"
   ],
@@ -12,7 +12,9 @@
     "Oracle"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Periphery + Valako's Vice / Whisper of the Brotherhood Conversion",
-  "short": "Unify Elemental conversion into Lightning (Valako's Vice 100% Fire->Light, Whisper 100% Cold->Light) while Periphery keeps ALL 3 ailments active!",
+  "short": "Funnel Fire and Cold into Lightning for single-element scaling while Periphery keeps all three elemental ailments active on bow hits.",
   "classes": [
     "Huntress",
     "Ranger",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Tactician Ancestral Arbalest Spirit-Stack Ballista Totems",
-  "short": "1.0.1 Verisium Crossbow: flat Phys per 10 Spirit, 100% Totem Res Eff., instant full-limit summon + Cannons, Ready!",
+  "short": "Stack Spirit for flat Physical damage on Ancestral Arbalest and deploy a Ballista squad firing volleys with you.",
   "classes": [
     "Mercenary"
   ],

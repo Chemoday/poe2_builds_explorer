@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Sacrosanctum Dual Recoup + Rathpith/Burden Shell",
-  "short": "Pair Sacrosanctum (1 ex, 0.29% ladder: Damage Recouped as Life is also Recouped as ES) with Rathpith Globe or The Burden of Shadows on Blood Mage / Chronomancer to turn incoming hits into dual sustain.",
+  "short": "Mirror incoming hit Recoup from Life onto Energy Shield while fueling Life-cost spells through The Burden of Shadows or Rathpith Globe.",
   "classes": [
     "Witch",
     "Sorceress",

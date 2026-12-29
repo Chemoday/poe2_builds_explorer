@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "1.0.0 The Sentry (200% Faster Ignites!) & Blackgleam Pierce",
-  "short": "1.0.0 reworked The Sentry (1 ex): zero Phys, 100% Flammability, and Ignites deal damage 10% faster per recent Ignite (up to 200%) — Blackgleam pierces Ignited!",
+  "short": "Stack rapid Ignites with The Sentry to make them burn much faster, or pierce every Ignited pack effortlessly with Blackgleam.",
   "classes": [
     "Monk",
     "Warrior",

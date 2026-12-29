@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Geyser Flask-Trigger: Keelhaul + Blood of the Warrior (Shaman, 4%)",
-  "short": "1.0.0 reworked Keelhaul triggers freezing Geyser on Flask use — 2/46 non-chase Shaman push 166k–175k exported DPS with Maligaro's & Threaded Light.",
+  "short": "Every Flask press triggers freezing Geyser bursts via Keelhaul, while Blood of the Warrior keeps Rage and Recoup active at full Life.",
   "classes": [
     "Druid"
   ],
@@ -12,7 +12,11 @@
     "Shaman"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "trigger", "tech"],
+  "secondaryCategories": [
+    "elemental",
+    "trigger",
+    "tech"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",

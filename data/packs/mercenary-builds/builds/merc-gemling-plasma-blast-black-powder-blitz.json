@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Gemling Plasma Blast + Black Powder Blitz (Low Penalty)",
-  "short": "Gem Studded (40% less MS penalty) + Black Powder Blitz dodge-roll cannon + Advanced Thaumaturgy Quality scaling.",
+  "short": "Green Gem Studded cuts the heavy charging slow on Plasma Blast, while Black Powder Blitz turns Dodge Roll into a blinding escape blast.",
   "classes": [
     "Mercenary"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Charge Regulation + Charge-Retention Spenders",
-  "short": "Keep Charge Regulation running for 18–19% Skill Speed, 27–30% inc Crit, and 18–20% more Defences, while One with the Storm, Perpetual Charge, and The Fabled Stag multiply actual Charge spenders.",
+  "short": "Keep Charge Regulation running for steady Speed, Crit, and defences while retention tools multiply separate Charge-spending skills.",
   "classes": [
     "Monk",
     "Sorceress",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Elemental Sundering Triple-Ailment Detonator",
-  "short": "1.0.0 buffed Elemental Sundering from 55% to 80% Attack Speed: a 5.0m Spear pulse that consumes Freeze, Shock, and Ignite across enemies, Allies, and Corpses (up to 20 booms).",
+  "short": "Plunge a Spear to detonate Freeze, Shock, and Ignite across enemies, allies, and corpses in up to twenty overlapping bursts.",
   "classes": [
     "Huntress",
     "Mercenary",

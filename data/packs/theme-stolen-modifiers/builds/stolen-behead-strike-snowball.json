@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Behead I (1.0.0: 30s!) & Behead II Strike Snowball",
-  "short": "Budget Headhunter in one support socket: Behead I steals 1 Rare mod for 30s (was 20s!), Behead II steals 2 Rare mods for 20s on any Strike skill.",
+  "short": "Steal one Rare monster modifier for thirty seconds with Behead I, or two for twenty seconds with Behead II, on finishing Strikes.",
   "classes": [
     "Warrior",
     "Duelist",

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Frostbreath + Polcirkeln: All-Damage Freeze Mace & Frozen Cull",
-  "short": "1-ex mace lets all Hit damage contribute to Freeze and Culls Frozen enemies — pair Polcirkeln (1 ex) so Chilled packs Shatter without full Freeze!",
+  "short": "Frostbreath lets every damage type build Freeze and Culls Frozen enemies, while Polcirkeln turns mere Chills into pack shatters.",
   "classes": [
     "Warrior",
     "Monk",

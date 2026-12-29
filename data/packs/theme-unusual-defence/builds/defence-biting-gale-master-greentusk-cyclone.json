@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Biting Gale: Intermittent Deflection on Endurance Charges",
-  "short": "1.0.0 reworked Kingsguard (1 ex, 35/248,322 live) Deflects Hits while you hold Endurance Charges. Opened Master at Arms players proc it only intermittently via Charge Profusion II — a dedicated Endurance generator is still untested.",
+  "short": "The Biting Gale Deflects Hits while you hold Endurance Charges, though live Master at Arms refs trigger it only intermittently.",
   "classes": [
     "Duelist",
     "Warrior"
