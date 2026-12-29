@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Igniferis (1.0.0 Buff): Warmth Recoup Aura + 8× 4s Life Burst",
-  "short": "1-ex amulet grants Warmth (Damage Recouped as Life & Mana Aura!) and turns Life Regen into an 8× Life burst every 4s (buffed from 5× in 1.0.0!).",
+  "short": "1-ex amulet grants free Persistent Aura Warmth (Life Regen + Life/Mana Recoup) and turns Life Regen into an 8× burst every 4s (2× average steady regen, buffed from 5× in 1.0.0!).",
   "classes": [
     "Warrior",
     "Duelist",
@@ -56,8 +56,8 @@
       "1.0.0: every 4s recover 4 Life per 0.5 Life Regen/s (8× burst instead of steady regen!)"
     ],
     [
-      "Reserve <code>Warmth</code> Aura",
-      "Grants Damage Recouped as Life and Mana to you AND Allies in Presence"
+      "Enable free <code>Warmth</code> Persistent Aura",
+      "0 Spirit in 1.0.0: grants Life Regen, Life Recoup, Mana Recoup, and Recoup Speed to you AND Allies in Presence"
     ],
     [
       "Bridge the 4s gaps with Recoup",
@@ -65,7 +65,7 @@
     ]
   ],
   "mechanics": [
-    "In <code>1.0.0</code>, [[Igniferis]] jumped from <code>5×</code> to <b><code>8×</code></b> Life Regen stored into a 4-second recovery pulse (affecting existing items too!), turning 500 Life Regen/s into a massive <b>4,000 Life burst every 4s</b> — while <code>Warmth</code> (<code>other.lua</code>) supplies dual Life & Mana Recoup aura for party/minion builds."
+    "In <code>1.0.0</code>, [[Igniferis]] jumped from <code>5×</code> to <b><code>8×</code></b> Life Regen stored into a 4-second recovery pulse (affecting existing items too!), turning 500 Life Regen/s into <b>4,000 Life every 4s vs 2,000 steady over 4s (2× average regeneration)</b> — while free Persistent Aura <code>Warmth</code> (0 Spirit, <code>1.0.0</code>) supplies Life Regen, Life/Mana Recoup, and Recoup Speed to you and nearby allies."
   ],
   "caveats": [
     "<b>Critical downside:</b> <code>\"Life Recovery from Regeneration is not applied\"</code> — you get <b>zero</b> steady regen between 4s ticks (see trap card!). Never run it without Flasks/Leech/Recoup covering DoTs!"

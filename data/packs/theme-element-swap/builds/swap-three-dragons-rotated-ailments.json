@@ -73,7 +73,7 @@
   ],
   "caveats": [
     "Swapping ailments disables default pairings (Cold stops Chilling/Freezing; Fire stops Igniting; Lightning stops Shocking) — check every support and Herald before equipping (see trap card!).",
-    "Verify [[Blessed Bonds]] live Trade2 price (cached slice shows <code>0.0 ex</code>; kept out of <code>keyUniques</code>)."
+    "<b>Availability risk:</b> <code>poe2.sqlite</code> marks [[Blessed Bonds]] <code>drop_source: \"No longer obtainable\"</code> with a cached price of <code>0.0 ex</code> (kept out of <code>keyUniques</code>). It may not be buyable at all — without it, only [[The Three Dragons]]' ailment rotation remains."
   ],
   "profile": {
     "dmg": 3,

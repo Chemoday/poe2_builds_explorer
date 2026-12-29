@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "1.0.0 Opening Blows Burst: Marohi Erqi, Decimating Strike & First Approach",
-  "short": "Exploit the new 1.0.0 Opening Blows threshold (65%/80%/90% HP) with Marohi Erqi (19 ex), Decimating Strike, First Approach, and Preemptive Strike!",
+  "short": "Exploit the new 1.0.0 Opening Blows thresholds (65%/80%/90%/95% HP) with Marohi Erqi (19 ex), Decimating Strike, First Approach, and Preemptive Strike — watch Decimating's ordering risk!",
   "classes": [
     "Warrior",
     "Shadow",
@@ -57,7 +57,7 @@
   "flow": [
     [
       "Stay above 1.0.0 Opening thresholds",
-      "Normal >=65%, Magic >=80%, Rare >=90% HP triggers Opening Blows BEFORE hit damage"
+      "Normal >=65%, Magic >=80%, Rare >=90%, Unique >=95% HP triggers Opening Blows BEFORE hit damage"
     ],
     [
       "Remove 5–30% Life up front",
@@ -69,12 +69,13 @@
     ]
   ],
   "mechanics": [
-    "In <code>1.0.0</code>, GGG turned fragile <i>\"100% Full Life\"</i> openers into forgiving <b>Opening Blows</b> (so minor poison/chill/dot ticks stop ruining your opener): Normal monsters count down to <code>65%</code> HP, Magic to <code>80%</code>, Rare to <code>90%</code>.",
-    "<code>1.0.0</code> updated [[Marohi Erqi]] (18.8 ex, 600–700% inc Phys!) to Heavy Stun on Opening Blows (<code>poe2.sqlite</code> still prints the legacy Full-Life wording!), and [[Judge, Jury, and Executioner]] (Decimating Strike) removes <code>5–30%</code> of enemy Life <i>before</i> your huge hit lands."
+    "In <code>1.0.0</code>, GGG turned fragile <i>\"100% Full Life\"</i> openers into forgiving <b>Opening Blows</b> (so minor poison/chill/dot ticks stop ruining your opener): Normal monsters count down to <code>65%</code> HP, Magic to <code>80%</code>, Rare to <code>90%</code>, and <b>Unique to <code>95%</code></b> (verbatim <code>Opening Blows</code> keyword).",
+    "<code>1.0.0</code> updated [[Marohi Erqi]] (18.8 ex, 600–700% inc Phys!) to Heavy Stun on Opening Blows (<code>poe2.sqlite</code> still prints the legacy Full-Life wording!), and [[Judge, Jury, and Executioner]] (Decimating Strike) reads <i>\"Opening Blows remove between 5% and 30% of Life, before the Damage of the Hit is applied\"</i>."
   ],
   "caveats": [
     "[[Marohi Erqi]] has <code>35% reduced Attack Speed</code> and <code>-200 to -300 Accuracy</code> — build slam burst & Stun payoff, never fast Strike DPS!",
-    "Opening Blows stop triggering once a boss falls below its threshold (verify exact Unique threshold in game; see trap card on [[The Honoured Dead]] wording!)."
+    "<b>Main risk — unconfirmed ordering with Decimating Strike:</b> [[Judge, Jury, and Executioner]] removes <code>5–30%</code> of Life <i>before</i> the hit resolves, while Opening Blows checks the enemy's HP threshold before hit damage — if Decimating Strike resolves first, it can push a Unique boss below <code>95%</code> (or Rare below <code>90%</code>) and cancel [[Marohi Erqi]]'s Opening Blow Heavy Stun! Test in game before combining them.",
+    "Opening Blows stop triggering once a boss falls below <code>95%</code> HP (see trap card on [[The Honoured Dead]] wording!), which keeps <code>boss</code> capped at <code>2</code>."
   ],
   "profile": {
     "dmg": 4,
