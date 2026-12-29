@@ -4,7 +4,7 @@
   "legacyId": 23,
   "kind": "build",
   "title": "Runeseeker's Call (The Stars Answer 11%/14% Crit!) + 5 Runes",
-  "short": "1.0.0 cut runes 200%→100% but raised Small/Large Stars crit to 11% / 14%!",
+  "short": "A wand with five rune sockets and its own falling stars, whose high critical chance feeds Cast on Critical.",
   "classes": [
     "Sorceress"
   ],

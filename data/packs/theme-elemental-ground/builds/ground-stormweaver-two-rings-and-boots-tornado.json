@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Two Rings and a Pair of Boots",
-  "short": "You have two ring slots and need three elements. The third one falls out of 1 ex boots.",
+  "short": "Two rings and a pair of boots give Tornado all three ground elements, without casting anything else first.",
   "classes": [
     "Sorceress"
   ],

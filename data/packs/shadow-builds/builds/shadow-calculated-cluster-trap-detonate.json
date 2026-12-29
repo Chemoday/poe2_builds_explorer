@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Calculated Cluster Trap + Leave No Trace + Devastating Devices",
-  "short": "Stealth Detonate sequences Ambushing Cluster Traps with +20% Detonator damage, Darkness scaling & Rearm II chains.",
+  "short": "Stack Cluster Traps that wait for you, then detonate them all from Stealth as one Ambush.",
   "classes": [
     "Shadow"
   ],

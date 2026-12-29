@@ -4,7 +4,7 @@
   "legacyId": 19,
   "kind": "build",
   "title": "Veilpiercer + Dark Effigy + Soulrend + Legacy of Cursecarver",
-  "short": "3m curse spread + Hexproof bypass + Dark Whisper + Dark Effigy buff (-70% mana in 1.0.0)",
+  "short": "Curse one enemy and let its death pass the Curse on, while Dark Effigy strikes everyone who suffers Chaos damage.",
   "classes": [
     "Sorceress"
   ],

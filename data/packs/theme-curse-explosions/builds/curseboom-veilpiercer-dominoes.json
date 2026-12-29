@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Domino Hex",
-  "short": "A 1 ex ring passes your Curse to the neighbours when the victim dies, and every cursed death explodes. One kill can walk through the whole pack.",
+  "short": "A ring passes your Curse to the neighbours when the victim dies, and every cursed death explodes. One kill can clear a pack.",
   "classes": [
     "Witch"
   ],

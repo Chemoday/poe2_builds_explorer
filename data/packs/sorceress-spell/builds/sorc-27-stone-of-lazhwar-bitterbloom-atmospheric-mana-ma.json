@@ -4,7 +4,7 @@
   "legacyId": 27,
   "kind": "build",
   "title": "Stone of Lazhwar + Bitterbloom + Atmospheric Mana + Mana Flare",
-  "short": "New 1.0.0 mana tank/sustain: Focus→Block from mana, ES Recharge from flask/mana spending and free casts!",
+  "short": "Spend all your Mana on purpose: at Low Mana your spells become free, and a Mana Flask restarts Energy Shield recharge.",
   "classes": [
     "Sorceress"
   ],

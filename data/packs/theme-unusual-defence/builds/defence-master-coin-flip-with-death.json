@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "A Coin Flip With Death",
-  "short": "An old body armour gives a 50% chance to Avoid Death from Hits. The 1.0.0 belt switches on its second line for good.",
+  "short": "One belt always counts you as nearly dead. In return enemy damage is Unlucky, and a killing hit has a 50% chance to fail.",
   "classes": [
     "Duelist"
   ],

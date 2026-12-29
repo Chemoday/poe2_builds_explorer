@@ -4,7 +4,7 @@
   "legacyId": 8,
   "kind": "build",
   "title": "1.0.1 Spell Totem + Flameblast + Soul Mantle + Warding Fetish",
-  "short": "1.0.1 fixed Flameblast on totems: no more standing still!",
+  "short": "Totems channel Flameblast for you, so the big explosion charges up while you keep moving.",
   "classes": [
     "Sorceress"
   ],

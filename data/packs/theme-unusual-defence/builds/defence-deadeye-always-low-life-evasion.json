@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Healthy, but Counted as Dying",
-  "short": "Three cheap uniques read Low Life. The belt says you are on Low Life. The rest is Evasion.",
+  "short": "A belt always counts you as on Low Life, so your helmet gives a huge Evasion bonus while your Life stays full.",
   "classes": [
     "Ranger",
     "Huntress"

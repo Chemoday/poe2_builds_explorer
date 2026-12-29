@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Pay Once, Erupt for 8 Seconds",
-  "short": "Lich bonuses are paid when you cast. Volcano is cast once and then fires for 8 seconds, and a bear Slam makes it fire even more.",
+  "short": "Pay for one Volcano and it erupts for 8 seconds with all your Lich bonuses. A bear Slam makes it fire even more.",
   "classes": [
     "Witch"
   ],

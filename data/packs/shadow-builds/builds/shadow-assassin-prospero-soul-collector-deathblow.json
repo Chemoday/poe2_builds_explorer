@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Assassin Prospero's Blade + Reaper's Touch + Deathblow Map Blaster",
-  "short": "1.0.1 buffed Prospero's Coins + 15s Reaper's Touch + Deathblow (infinite Cull on Normal/Magic) + reworked Killstreak!",
+  "short": "Kills build Reaper's Touch until weaker enemies die at a touch, while boss coins and a kill streak add bonuses.",
   "classes": [
     "Shadow"
   ],

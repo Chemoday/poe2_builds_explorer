@@ -4,7 +4,7 @@
   "legacyId": 13,
   "kind": "build",
   "title": "Ritual Cadence: auto-Barrier / Elemental Invocation (Discover #18, #38)",
-  "short": "A free Invocation release every 2s for 50% less Energy!",
+  "short": "Your Invocation casts its stored spells by itself every 2 seconds, at half the usual Energy.",
   "classes": [
     "Sorceress"
   ],

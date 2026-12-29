@@ -4,7 +4,7 @@
   "legacyId": 11,
   "kind": "build",
   "title": "Dusk Vigil (auto-Ember Fusillade) + The Searing Touch + Solerai's Spite",
-  "short": "Every spell triggers a free Ember Fusillade + 1.5m/1s Ignite spread",
+  "short": "This staff adds a free volley of homing embers to every spell you cast.",
   "classes": [
     "Sorceress"
   ],

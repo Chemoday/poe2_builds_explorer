@@ -4,7 +4,7 @@
   "legacyId": 15,
   "kind": "build",
   "title": "Screamcatcher (1.0.0 Staff!) — Pin-Pacify Physical Spell Sorceress",
-  "short": "83–97% more Spell Dmg, +3 Phys Spell, Pacify on Pin and auto-Eternal Screams!",
+  "short": "Pin enemies with bone spells: Pinned enemies cannot attack, and the staff keeps screaming at them for more damage.",
   "classes": [
     "Sorceress"
   ],

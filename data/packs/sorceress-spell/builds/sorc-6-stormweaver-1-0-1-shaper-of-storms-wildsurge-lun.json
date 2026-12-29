@@ -4,7 +4,7 @@
   "legacyId": 6,
   "kind": "build",
   "title": "Stormweaver 1.0.1 (Shaper of Storms!) + Wildsurge + Lundara's Gale",
-  "short": "1.0.1 merged Shaper of Storms + Winter (+2 free points!) for a Storm/Plant nuke",
+  "short": "One ascendancy point now gives both a second Shock and a second Chill, which boosts Storm and Plant spells.",
   "classes": [
     "Sorceress"
   ],

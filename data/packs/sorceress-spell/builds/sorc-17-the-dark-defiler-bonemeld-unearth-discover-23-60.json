@@ -4,7 +4,7 @@
   "legacyId": 17,
   "kind": "build",
   "title": "The Dark Defiler + Bonemeld + Unearth (Discover #23, #60, #104)",
-  "short": "+5% Extra Chaos per Undead Minion + skeleton spam",
+  "short": "Raise a crowd of cheap skeletons: each living Undead Minion adds extra Chaos damage to your own spells.",
   "classes": [
     "Sorceress"
   ],

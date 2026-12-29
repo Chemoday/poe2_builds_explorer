@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Viper's Pledge (1.0.1 Verisium) Dagger-Chain + Bleed/Corrupted Blood",
-  "short": "7.6 ex Bloodletting Dagger: infinite projectile Chains off Bleeding enemies + 1.0.1 Verisium Upgrade + Sharpened Storm!",
+  "short": "Make enemies Bleed and your thrown daggers chain off each of them, however many there are.",
   "classes": [
     "Shadow"
   ],

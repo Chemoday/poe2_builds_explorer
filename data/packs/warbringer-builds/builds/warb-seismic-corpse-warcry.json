@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Warcaller's Bellow + Seismic Cry Corpse Blast & Corrupted Blood",
-  "short": "Zero-CD Warcry spamming explodes corpses for 25% Life Phys damage and stacks Corrupted Blood via Paquate's Pact + Corrupting Cry II.",
+  "short": "Shout without a cooldown: every Warcry blows up nearby corpses and adds more Corrupted Blood.",
   "classes": [
     "Warrior"
   ],

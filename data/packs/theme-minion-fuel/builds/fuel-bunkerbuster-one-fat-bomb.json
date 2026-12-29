@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "One Fat Bomb",
-  "short": "Bunkerbuster turns a reviving minion into an explosion with 14% of its maximum Life as Fire damage. So take one huge minion, not ten small ones, and bring it back with Runic Ward.",
+  "short": "Your minion is the bomb: its Life becomes the explosion, so raise one huge minion and pay to bring it back.",
   "classes": [
     "Witch"
   ],

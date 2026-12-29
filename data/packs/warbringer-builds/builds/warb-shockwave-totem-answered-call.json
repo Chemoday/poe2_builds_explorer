@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Answered Call + Ancestral Bond + Shockwave Totem (70% Less Mana)",
-  "short": "1.0.0 buffed Ancestral Spirits (25% Aftershock, +20% Phys taken, Endurance Charges) paired with cheap Shockwave Totems and Wooden Wall.",
+  "short": "Cheap totems shake the ground, and each one summons an ancestral spirit that strengthens you.",
   "classes": [
     "Warrior"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Strength Becomes Energy Shield",
-  "short": "One stat gives a Knight Life, Energy Shield and block recovery. The core costs about 30 ex.",
+  "short": "One stat gives a Knight both Life and Energy Shield, and every Block restores part of that shield.",
   "classes": [
     "Duelist"
   ],

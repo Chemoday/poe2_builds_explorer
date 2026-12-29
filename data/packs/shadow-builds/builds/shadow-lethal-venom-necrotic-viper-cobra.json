@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Assassin Lethal Venom + Viper's Bite / Cobra Lash Necrotic Stacker",
-  "short": "Turns Lethal Venom's restriction into upside: infinite Necrotic Poison stacks via Cobra Lash, Viper's Bite & Plague Bearer.",
+  "short": "Lethal Venom forbids a second normal Poison, so convert each one to Necrotic Poison, which stacks without a limit.",
   "classes": [
     "Shadow"
   ],

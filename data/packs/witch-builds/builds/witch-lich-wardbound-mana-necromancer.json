@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Wardbound Minions Mana Necromancer",
-  "short": "A Lich with no Energy Shield: 6,446 Mana, constant Unholy Might for the whole army, Runic Ward spent on temporary casters.",
+  "short": "Trade Energy Shield for a huge Mana pool: it strengthens your whole army, while Runic Ward pays for temporary casters.",
   "classes": [
     "Witch"
   ],
@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "Pro Proof: 1 of 8 sampled Liches (Zitta_Zdv, Lv100); sample too small (n=28 Witch sc_trade, 2026-12-27).",
+  "statusNote": "Pro Proof: 1 of 8 sampled Liches (Zitta_Zdv, Lv100); sample too small (n=28 Witch sc_trade, 2026-12-27). The opened character has 6,446 Mana.",
   "tags": [
     "Pro Proof",
     "Minions",

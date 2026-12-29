@@ -4,7 +4,7 @@
   "legacyId": 107,
   "kind": "build",
   "title": "Explosive Concoction + Sunsplinter (Pathfinder, 9%)",
-  "short": "No weapon needed: Fire levels on a buckler and amulet, Mana Flask charges as ammunition",
+  "short": "Throw exploding flasks instead of using a weapon: damage comes from Fire skill levels, ammunition from your Mana Flask.",
   "classes": [
     "Ranger"
   ],

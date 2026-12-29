@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Guard Bank",
-  "short": "Overfill the ward, drink a flask, and half of it comes back as double Guard.",
+  "short": "Overfill your Runic Ward, drink a flask, and it turns half of that ward into twice as much Guard.",
   "classes": [
     "Shadow"
   ],

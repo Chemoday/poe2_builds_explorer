@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Thunderstep (1.0.0c Fix) + Xibaqua's Rending Leap Slam Bomber",
-  "short": "1 ex boots (fixed in 1.0.0c!) + Xibaqua's Rending double-trigger Thunderous Impact (Shocked Ground) and 10% Corpse-Life Fire blasts on every Leap Slam!",
+  "short": "Leap from pack to pack: every landing shocks the ground and burns the corpses around you.",
   "classes": [
     "Warrior"
   ],

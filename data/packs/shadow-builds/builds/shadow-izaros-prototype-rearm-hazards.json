@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Izaro's Prototype + Heavy Trap + Skitterbots Hazard Loop",
-  "short": "1.0.1 isolated Totem pulse sequence + 100% Rearm Heavy Trap + walking Skitterbots + Dart Traps triggers.",
+  "short": "A totem holds your traps back, then sets them off in order. Heavy Traps always rearm, so the sequence repeats.",
   "classes": [
     "Shadow"
   ],

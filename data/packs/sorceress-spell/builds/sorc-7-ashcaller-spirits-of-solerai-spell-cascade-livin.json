@@ -4,7 +4,7 @@
   "legacyId": 7,
   "kind": "build",
   "title": "Ashcaller + Spirits of Solerai + Spell Cascade Living Bomb (1.0.0c–1.0.1)",
-  "short": "+50% Extra Fire, Ancestrally Boosted spells and invulnerable fire spirits!",
+  "short": "Fire spells call invulnerable spirits that attack for you, and each Fire Infusion boosts the next three casts.",
   "classes": [
     "Sorceress"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Forgotten Warden (1.0.0 Rework, 1 ex) + Spirit Vessel Warcry/Slams",
-  "short": "1 ex reworked body armour lets Spirit Vessel Minions trigger Slam and Warcry effects as if they were a player — multiplying Earthshatter & Molten Fissures!",
+  "short": "Your spirit minions can trigger Slam and Warcry effects, so they set off your pillars and fissures too.",
   "classes": [
     "Warrior"
   ],

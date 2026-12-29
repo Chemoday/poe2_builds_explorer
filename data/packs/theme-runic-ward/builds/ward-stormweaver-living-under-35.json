@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Living Below 35 Percent",
-  "short": "Leylines drain your ward and give 29% more damage. A 1 ex rune adds 25% Penetration exactly when the ward is low.",
+  "short": "Stand on Leylines for more damage while they drain your Runic Ward. A rune adds Penetration exactly when the ward is low.",
   "classes": [
     "Sorceress"
   ],

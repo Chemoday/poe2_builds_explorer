@@ -4,7 +4,7 @@
   "legacyId": 9,
   "kind": "build",
   "title": "Pure Chaos Triple-Ailment: Voltaxic Rift + Beyond Reach + Withering",
-  "short": "100% Chaos arrows that inflict Shock + Freeze + Electrocute at once",
+  "short": "Shoot pure Chaos arrows that still Shock, Freeze and Electrocute, so you scale one damage type for three ailments.",
   "classes": [
     "Ranger"
   ],

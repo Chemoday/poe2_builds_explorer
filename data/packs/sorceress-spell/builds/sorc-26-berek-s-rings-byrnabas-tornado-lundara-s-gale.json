@@ -4,7 +4,7 @@
   "legacyId": 26,
   "kind": "build",
   "title": "Berek's Rings + Byrnabas + Tornado + Lundara's Gale",
-  "short": "Setup-free Wind-Storm: Berek's rings always give Tornado / twisters the Ground Surface bonuses!",
+  "short": "Two rings make Tornado act as if it stood on Shocked and Ignited Ground, with no setup at all.",
   "classes": [
     "Sorceress"
   ],

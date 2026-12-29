@@ -4,7 +4,7 @@
   "legacyId": 5,
   "kind": "build",
   "title": "Fairgraves' Curse + Phantasmal Arrow (Spectral Fire)",
-  "short": "Delayed Ignite explosion buffed in 1.0.0 (200–300% Flammability)",
+  "short": "Store all your Ignite damage in one target for 8 seconds, then watch it explode over the whole pack.",
   "classes": [
     "Ranger"
   ],

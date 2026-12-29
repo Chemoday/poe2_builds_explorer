@@ -4,7 +4,7 @@
   "legacyId": 22,
   "kind": "build",
   "title": "Chernobog's Pillar + Saitha's Spear + Explosive Spear (Block-Ignite)",
-  "short": "1% Extra Fire per 1% Block + buffed 817% spear + double Aggravate",
+  "short": "Block chance adds Fire damage to an exploding spear, and Aggravating its Bleed speeds up the Ignite as well.",
   "classes": [
     "Ranger"
   ],

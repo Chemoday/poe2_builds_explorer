@@ -4,7 +4,7 @@
   "legacyId": 4,
   "kind": "build",
   "title": "Blazing Vortex + Chaining: The Flame of Hope",
-  "short": "Cascading copies of chaining projectiles between Vortices (reverted in 1.0.1!)",
+  "short": "Place several Vortices and shoot chaining arrows into them: copies from one Vortex are copied again by the next.",
   "classes": [
     "Ranger"
   ],

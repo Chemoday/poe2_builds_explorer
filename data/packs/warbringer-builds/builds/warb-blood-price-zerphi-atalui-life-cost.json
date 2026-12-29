@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Blood Price (1.0.0) + Atalui's Bloodletting + Zerphi's Infamy",
-  "short": "15 ex reworked Blood Price converts costs to Life, adds 25–33% of Life Cost as flat Phys, reserves 10% enemy Life — fueling Zerphi's Infamy Glory!",
+  "short": "Pay for every attack with Life. The cost comes back as Physical damage and as Glory for one big hit.",
   "classes": [
     "Warrior"
   ],

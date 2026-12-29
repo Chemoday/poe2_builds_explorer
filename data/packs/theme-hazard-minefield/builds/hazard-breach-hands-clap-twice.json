@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Hands That Clap Twice",
-  "short": "Chayula's Grasp from 1 ex gloves is a spell and a Hazard at the same time. So a Sorceress can use the trapper's supports on it.",
+  "short": "These gloves cast a spell that is also a Hazard, so a Sorceress can boost it with trap supports.",
   "classes": [
     "Sorceress"
   ],

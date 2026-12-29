@@ -4,7 +4,7 @@
   "legacyId": 14,
   "kind": "build",
   "title": "The Pandemonius + Heatshiver + Asphyxia's Wrath (Resistance Inversion)",
-  "short": "The higher the boss's resistance, the harder the inverted Cold + Fire hits",
+  "short": "Freeze a resistant boss and its resistance flips: the more it had, the harder your Cold and Fire hits land.",
   "classes": [
     "Ranger"
   ],

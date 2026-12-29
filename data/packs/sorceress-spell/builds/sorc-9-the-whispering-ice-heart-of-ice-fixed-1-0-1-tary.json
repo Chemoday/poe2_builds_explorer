@@ -4,7 +4,7 @@
   "legacyId": 9,
   "kind": "build",
   "title": "The Whispering Ice (Heart of Ice fixed 1.0.1!) + Taryn's Shiver",
-  "short": "Int stacking, 50–60% Exposure, Heart of Ice with supports and +100% dmg vs Frozen",
+  "short": "Stack Intelligence for Cold damage and lower resistances, then swap weapons to hit Frozen enemies twice as hard.",
   "classes": [
     "Sorceress"
   ],

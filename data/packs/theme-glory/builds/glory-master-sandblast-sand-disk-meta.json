@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Sandblast: The Sand Disk Everyone Wears",
-  "short": "A sword skill that wraps a Sand Disk around you for 10 seconds and keeps hitting while you do something else.",
+  "short": "Wrap a disk of sand around yourself for 10 seconds: it keeps hitting while you use other skills.",
   "classes": [
     "Duelist"
   ],

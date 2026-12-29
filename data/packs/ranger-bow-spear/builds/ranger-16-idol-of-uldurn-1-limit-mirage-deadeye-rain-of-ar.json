@@ -4,7 +4,7 @@
   "legacyId": 16,
   "kind": "build",
   "title": "Idol of Uldurn (+1 Limit) + Mirage Deadeye + Rain of Arrows",
-  "short": "Doubled arrow rain limit (1 → 2) + Mirage fixed in 1.0.0",
+  "short": "One rune may let two arrow rains fall at once, while a Mirage keeps casting Rain of Arrows beside you.",
   "classes": [
     "Ranger"
   ],

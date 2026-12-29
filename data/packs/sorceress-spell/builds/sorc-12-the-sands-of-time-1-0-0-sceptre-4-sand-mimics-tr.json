@@ -4,7 +4,7 @@
   "legacyId": 12,
   "kind": "build",
   "title": "The Sands of Time (1.0.0 Sceptre!) — 4 Sand Mimics + Transience",
-  "short": "New 1.0.0 Sceptre: every spell spawns a Mimic (up to 4 = +200% extra casts!)",
+  "short": "Each cast leaves a sand copy of you, and once four stand together they all finish the spell at once.",
   "classes": [
     "Sorceress"
   ],

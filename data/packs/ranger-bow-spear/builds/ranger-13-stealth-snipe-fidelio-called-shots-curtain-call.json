@@ -4,7 +4,7 @@
   "legacyId": 13,
   "kind": "build",
   "title": "Stealth-Snipe + Fidelio + Called Shots (Curtain Call + Surprised)",
-  "short": "Auto-marks trigger Stealth and Lucky Crit, and Snipe does not break Stealth",
+  "short": "Your Marks put you into Stealth by themselves, and Snipe charges its shot without breaking it.",
   "classes": [
     "Ranger"
   ],

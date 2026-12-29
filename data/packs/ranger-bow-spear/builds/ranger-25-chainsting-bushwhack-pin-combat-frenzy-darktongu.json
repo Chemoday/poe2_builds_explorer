@@ -4,7 +4,7 @@
   "legacyId": 25,
   "kind": "build",
   "title": "Chainsting / Bushwhack (Pin) + Combat Frenzy + Darktongue's Reproach",
-  "short": "Endless Pin → Frenzy for Lance skills + Spell Bone Spire",
+  "short": "Pinning enemies feeds Frenzy Charges for your lance skills, and spending the Pin raises a bone spike.",
   "classes": [
     "Ranger"
   ],

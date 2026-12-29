@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Winter's Bite / Legacy Rune Cold-Impale + Freezing Trap Shatter",
-  "short": "Cold counts as Physical for Impale! Better yet: socket Legacy of Winter's Bite into a high-DPS rare dagger, Impale with Whirling Blades, Extract with Freezing Trap.",
+  "short": "Cold damage counts for Impale. Throw daggers to Impale, then a Freezing Trap pulls it out as ice shards.",
   "classes": [
     "Shadow"
   ],

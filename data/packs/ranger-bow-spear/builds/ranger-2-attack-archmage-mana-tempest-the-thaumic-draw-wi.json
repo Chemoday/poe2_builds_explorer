@@ -4,7 +4,7 @@
   "legacyId": 2,
   "kind": "build",
   "title": "Attack-Archmage + Mana Tempest: The Thaumic Draw + Widowhail",
-  "short": "Archmage and Mana Tempest moved to attacks + ×3.5 quiver scaling",
+  "short": "Archmage and Mana Tempest work on bow attacks, so a huge Mana pool becomes Lightning damage for your arrows.",
   "classes": [
     "Ranger"
   ],

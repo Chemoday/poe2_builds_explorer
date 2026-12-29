@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Strong Mage",
-  "short": "2% Spell Damage per 10 Strength from a passive, 2% per 10 Intelligence from a 3 ex staff. Druids start between both.",
+  "short": "A passive pays Spell Damage for Strength, a staff pays it for Intelligence, and a Druid starts between the two.",
   "classes": [
     "Druid"
   ],

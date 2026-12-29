@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Point-Blank Boulder",
-  "short": "A 1 ex staff gives a caster its own stun spell, and the Titan turns every Hit on a primed enemy into a Heavy Stun.",
+  "short": "A staff gives a caster its own stun spell, and the Titan turns every Hit on a primed enemy into a Heavy Stun.",
   "classes": [
     "Warrior"
   ],

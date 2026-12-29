@@ -4,7 +4,7 @@
   "legacyId": 22,
   "kind": "build",
   "title": "Brotherhood Conversion + Heatshiver + Polcirkeln (Stormweaver 1.0.1)",
-  "short": "100% Lightning↔Cold rings paired with Heatshiver (+1% Fire per 1% Chill) and the merged Shaper of Storms",
+  "short": "Rings turn Lightning spells into Cold, so one spell Chills, Shocks and gains extra Fire damage from the Chill.",
   "classes": [
     "Sorceress"
   ],

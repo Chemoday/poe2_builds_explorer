@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Impale-Poison Eruption: Festering Wounds + Necrosectomy",
-  "short": "1.0.0b rule: Extracting Impale off a Poisoned foe erupts for 20% stored damage + 20× Festering Wounds (+40% more Poison!).",
+  "short": "Impale a Poisoned enemy, then pull the Impale out with another skill: it erupts and makes your Poison stronger.",
   "classes": [
     "Shadow"
   ],

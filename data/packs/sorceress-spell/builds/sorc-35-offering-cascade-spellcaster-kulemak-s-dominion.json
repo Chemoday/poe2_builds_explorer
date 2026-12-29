@@ -4,7 +4,7 @@
   "legacyId": 35,
   "kind": "build",
   "title": "Offering-Cascade Spellcaster: Kulemak's Dominion + Guatelitzi's Ablation",
-  "short": "Not in sample (0/38 Sorceress sc_trade)! Your Comet / Ice Nova cascade to Offering positions + Power Charges every 4s!",
+  "short": "Place an Offering under the boss: Comet and Ice Nova repeat at its position, and it feeds you Power Charges.",
   "classes": [
     "Sorceress"
   ],

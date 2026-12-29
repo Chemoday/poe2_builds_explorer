@@ -4,7 +4,7 @@
   "legacyId": 104,
   "kind": "build",
   "title": "Poisonburst Arrow + Gas Arrow (Pathfinder, 36%)",
-  "short": "The main Pathfinder build: stacked Poison with a doubled limit and Herald of Plague chain spread",
+  "short": "Stack Poison to a doubled limit with a gas cloud on top, and let every kill spread it to the rest of the pack.",
   "classes": [
     "Ranger"
   ],

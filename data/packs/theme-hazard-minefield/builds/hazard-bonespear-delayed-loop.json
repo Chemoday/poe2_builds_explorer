@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Field That Repeats Itself",
-  "short": "Delayed Reaction makes Hazards go off by themselves after 2 seconds. Since 1.0.0 a rearmed Hazard with an expired duration fires again as soon as it is armed.",
+  "short": "Lay a field of bone spears that goes off by itself after 2 seconds. Every spear that rearms fires again at once.",
   "classes": [
     "Shadow",
     "Ranger",

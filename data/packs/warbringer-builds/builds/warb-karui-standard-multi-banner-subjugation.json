@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "1.0.0 Multi-Banner + Subjugation + Daresso's Passion (Glory Loop)",
-  "short": "All classes now run 1 Banner of each type baseline (100→50 Glory via Daresso's Passion); Subjugation adds up to -50% Ele Exposure from Armour!",
+  "short": "Plant three different banners at once at half the Glory cost, and turn your Armour into lower enemy resistances.",
   "classes": [
     "Warrior"
   ],

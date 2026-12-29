@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Pledge of Absolution (1.0.0 Rework) + Self-Break Deflection & Jade",
-  "short": "Renamed Aerisvane's Wings (~14 ex) converts Missing Armour into Deflection Rating and grants Divine Strikes whenever your Armour is Fully Broken!",
+  "short": "Break your own Armour on purpose: what you lose becomes Deflection, and your Strikes gain Lightning damage.",
   "classes": [
     "Warrior"
   ],

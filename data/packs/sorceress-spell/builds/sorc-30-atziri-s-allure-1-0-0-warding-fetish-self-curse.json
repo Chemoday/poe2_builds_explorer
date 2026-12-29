@@ -4,7 +4,7 @@
   "legacyId": 30,
   "kind": "build",
   "title": "Atziri's Allure (1.0.0 buff!) + Warding Fetish: Self-Curse Stacker",
-  "short": "1.0.0 removed the -20% penalty! Unlimited curses on the enemy AND on yourself (+30% inc Dmg each!)",
+  "short": "Stack Curses on the enemy and on yourself, because one passive gives you damage for every Curse you carry.",
   "classes": [
     "Sorceress"
   ],

@@ -4,7 +4,7 @@
   "legacyId": 20,
   "kind": "build",
   "title": "Splinter of Lorrata (1.0.0 rework: Necrotic Poison!) + Pathfinder",
-  "short": "Unlimited ranged Necrotic Poison stacks without Overwhelming Toxicity",
+  "short": "Every Poison you apply from range becomes Necrotic, which has no stack limit, so ascendancy points are free for other things.",
   "classes": [
     "Ranger"
   ],

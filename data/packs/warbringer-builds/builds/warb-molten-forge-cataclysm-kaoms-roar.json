@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Molten Forge (1.0.0) + Kaom's Roar + Cataclysm (1.0.1 Aftershock Buff)",
-  "short": "1.0.1 nearly doubled Molten Fissure Aftershock damage (70%→40% less); zero-CD Warcaller's Bellow + Kaom's Roar triggers them on demand!",
+  "short": "Fill the ground with Molten Fissures, then make all of them erupt again with every Warcry.",
   "classes": [
     "Warrior"
   ],

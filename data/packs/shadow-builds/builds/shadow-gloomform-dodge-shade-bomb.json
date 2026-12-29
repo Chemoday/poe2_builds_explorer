@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Gloomform (1.0.1) + Shadow Illusion Shade-Bomb + Stolen Sight",
-  "short": "1 ex reworked Waxed Jacket: Blind aura + 2× Sprint Evasion + no-cooldown Shadow Illusion dodge/sprint Shade bombs!",
+  "short": "Blind everyone near you, sprint for double Evasion, and leave exploding Shades behind each dodge.",
   "classes": [
     "Shadow"
   ],

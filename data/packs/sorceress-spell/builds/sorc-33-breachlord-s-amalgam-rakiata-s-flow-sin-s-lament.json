@@ -4,7 +4,7 @@
   "legacyId": 33,
   "kind": "build",
   "title": "Breachlord's Amalgam + Rakiata's Flow + Sin's Lament + Eonyr's Thunder",
-  "short": "Return+Pierce on Cold/Lightning projectiles, Res inversion and 100% Fork from Frozen!",
+  "short": "Make Cold and Lightning projectiles pierce, return and fork on Frozen enemies, so each cast hits many times.",
   "classes": [
     "Sorceress"
   ],

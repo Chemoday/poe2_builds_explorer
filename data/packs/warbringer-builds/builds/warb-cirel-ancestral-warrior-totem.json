@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Cirel's Cultivation + Ancestral Warrior Totem (0-Mana Place)",
-  "short": "1.0.0 removed Ancestral Warrior Totem's placement Mana cost and Spirit Turtle feeds Endurance Charges — supercharge 1 mega-totem surrounded by allied Totems.",
+  "short": "Surround one Ancestral Warrior Totem with cheap totems that make it stronger and pay for its charges.",
   "classes": [
     "Warrior"
   ],

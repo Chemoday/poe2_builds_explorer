@@ -4,7 +4,7 @@
   "legacyId": 23,
   "kind": "build",
   "title": "Whirlwind Lance (Projectile!) + Twister + Fan The Flames II",
-  "short": "In 1.0.0 Whirlwind Lance was switched to Projectile Damage: an ideal Wind combo",
+  "short": "Throw Whirlwind Lance to raise whirlwinds, then turn them into Twisters that explode on burning enemies.",
   "classes": [
     "Ranger"
   ],

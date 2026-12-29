@@ -4,7 +4,7 @@
   "legacyId": 5,
   "kind": "build",
   "title": "Candlemaker (1.0.1 fix) + Blackflame Covenant + Incinerate + Solerai's Spite",
-  "short": "Incinerate fixed in 1.0.1: Chaos ignite, double Flammability and Solerai's Sun",
+  "short": "Channel fire that counts as Chaos and burns as Chaos, then turn the Ignite into a small sun that chases enemies.",
   "classes": [
     "Sorceress"
   ],

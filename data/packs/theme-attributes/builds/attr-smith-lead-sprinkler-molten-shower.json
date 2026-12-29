@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Mace That Rains by Strength",
-  "short": "5% chance per 25 Strength to throw four molten balls on hit. A Smith stacks percent Strength better than anyone.",
+  "short": "Every 25 Strength adds Fire damage and a better chance to rain molten balls on hit. A Smith stacks Strength best.",
   "classes": [
     "Warrior"
   ],

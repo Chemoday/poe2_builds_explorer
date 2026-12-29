@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Three Rings, Spear Version: Triple-Element Twister",
-  "short": "The same three rings on the spear skill that was made for elemental ground. Nobody on the ladder plays it.",
+  "short": "Three rings act as Shocked, Ignited and Chilled Ground, so every Twister carries all three elements without setup.",
   "classes": [
     "Huntress"
   ],

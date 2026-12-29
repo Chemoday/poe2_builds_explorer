@@ -4,7 +4,7 @@
   "legacyId": 105,
   "kind": "build",
   "title": "Blade Vortex + Viper's Bite Dagger Poison (Pathfinder, 13%)",
-  "short": "Cross-class Shadow skills on two daggers: Impale feeds Blade Vortex, Viper's Bite turns Poison Necrotic",
+  "short": "An aura Impales everyone near you, and Blade Vortex pulls the Impales out as spinning blades that Poison.",
   "classes": [
     "Ranger"
   ],

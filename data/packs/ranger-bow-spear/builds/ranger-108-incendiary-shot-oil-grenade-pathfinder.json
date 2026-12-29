@@ -4,7 +4,7 @@
   "legacyId": 108,
   "kind": "build",
   "title": "Incendiary Shot + Oil Grenade Ignite (Pathfinder, 9%)",
-  "short": "Crossbow Ignite: cover the ground in Oil, light it up and let Tornado absorb the fire",
+  "short": "Cover the ground in Oil, set it on fire with a crossbow, and let a Tornado carry the flames.",
   "classes": [
     "Ranger"
   ],

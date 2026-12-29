@@ -4,7 +4,7 @@
   "legacyId": 2,
   "kind": "build",
   "title": "CI (1 HP) + Minion Pact II / Grasp of Undeath: 1-HP Minion Tax",
-  "short": "With 1 max Life the minion life tax costs 1–2 HP: a 35% more support for any weapon, or a 1 ex wand with 40–60% more",
+  "short": "With 1 maximum Life, a support that charges your minions for your Life costs almost nothing and gives a big damage bonus.",
   "classes": [
     "Sorceress"
   ],

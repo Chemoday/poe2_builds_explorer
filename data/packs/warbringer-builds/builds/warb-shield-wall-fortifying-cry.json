@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Redblade Banner (1.0.0) + Shield Wall + Fortifying Cry",
-  "short": "Reworked Redblade Banner (~5 ex) guarantees Shield Attack Crits for 8s on >=20 Warcry Power while Warcaller's Bellow shatters Shield Wall.",
+  "short": "A strong Warcry makes every shield attack a guaranteed critical hit, and the next one shatters your Shield Wall.",
   "classes": [
     "Warrior"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Wooden Wall + Tawhoa's Tending Totem Death-Bomb",
-  "short": "Redirect 38% of incoming Hit damage into +25% more-Life Totems so they detonate via Tawhoa's Tending Physical blasts on death!",
+  "short": "Totems take over a third of the damage meant for you, and they explode when it kills them.",
   "classes": [
     "Warrior"
   ],

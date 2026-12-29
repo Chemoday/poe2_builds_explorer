@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Imploding Impacts + Anvil's Weight + Sundered Armour Overbreak",
-  "short": "Break enemy Armour below 0 with 10% Hit-damage Armour Break, stack 1.0.0 Sundered Armour (+25% Phys taken) & Uruk's Smelting, and detonate with Armour Explosion.",
+  "short": "Break Armour below zero so that every hit deals more damage, then blow up whoever is left.",
   "classes": [
     "Warrior"
   ],

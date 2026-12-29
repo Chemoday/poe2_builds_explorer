@@ -4,7 +4,7 @@
   "legacyId": 102,
   "kind": "build",
   "title": "Lightning Arrow + Lightning Rod (Deadeye, 12%)",
-  "short": "Second bow archetype: Rods in the ground turn Chaining beams into repeated Lightning bursts",
+  "short": "Plant Lightning Rods in the ground, then chain Lightning Arrow beams between them for repeated bursts.",
   "classes": [
     "Ranger"
   ],

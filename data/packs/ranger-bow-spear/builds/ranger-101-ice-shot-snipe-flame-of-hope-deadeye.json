@@ -4,7 +4,7 @@
   "legacyId": 101,
   "kind": "build",
   "title": "Ice Shot + Snipe + The Flame of Hope (Deadeye, 58%)",
-  "short": "Top-1 Ranger meta: a rare bow deals the damage, The Flame of Hope only provides Blazing Vortex to copy arrows",
+  "short": "A rare bow deals the damage while a second bow places a Vortex that copies every arrow you shoot into it.",
   "classes": [
     "Ranger"
   ],

@@ -4,7 +4,7 @@
   "legacyId": 16,
   "kind": "build",
   "title": "Disciple of Varashta 1.0.0c: Spell Cascade Ruzhan + CDR Kelari",
-  "short": "Fresh 1.0.0c buff: triple Ruzhan's Brand explosions and CDR scaling for Kelari's beetles!",
+  "short": "Command djinn whose fire brands explode in overlapping circles, and use Cooldown Recovery to get beetles faster.",
   "classes": [
     "Sorceress"
   ],

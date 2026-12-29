@@ -17,6 +17,7 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 
 ## Unified Qualitative Rating Rubric (`profile`, `1–5` or `null`)
 - **Single-version rule:** all 6 axes evaluate the **same working starter version without chase luxuries** (`Mageblood` and `Headhunter` are never core). If a mandatory item > ~20 div defines the build, mark `Over budget` + `budget: 1`.
+- **`short` is the idea in plain words.** One sentence, or two short ones: what you do and what you get for it. Aim for about 110 characters, because the sidebar shows two lines; go longer only if the meaning needs it. No prices, patch numbers, EHP/DPS, ladder counts, player names, arrows or `[[...]]`: they belong in `statusNote`, `mechanics` and `caveats`. Keep a number only when it is the idea itself. Do not promise more than the card proves.
 - **No separate warning cards.** Put a warning as one line into `caveats` of the build it affects: what breaks and what to do instead. If the finding leads to something that works, make a build from it.
 - **Two-phase scoring:** rate quickly on `brief` cards using the anchors below, then re-verify on `full` enrichment (with live `poe.ninja`, Trade2, and optional PoB2).
 - **Evidence sets the cap, not the detail level.** `brief` is enough for a provisional score. Text only: `dmg/surv/clear/boss` cap at `4`, default `3`. A live character with the same combo can unlock `5`, but only for the axis it proves. A `full` score is final: re-rate all 6 axes when a card becomes `full`.

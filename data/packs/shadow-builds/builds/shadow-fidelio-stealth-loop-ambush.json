@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Fidelio + Curtain Call + First Blood / Assassin's Mark Stealth Loop",
-  "short": "2 ex Shaded Mask: Mark Activation auto-casts Curtain Call (Blind + Stealth + Shade) -> Surprised Lucky Crits + Bloodstalker!",
+  "short": "Activating a Mark hides you in smoke, and leaving Stealth makes your next critical hits Lucky.",
   "classes": [
     "Shadow"
   ],

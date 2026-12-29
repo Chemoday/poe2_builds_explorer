@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Dart Traps Cold/Crit Chain Infiltrator",
-  "short": "Pro Proof (sc_trade L96): Dart Traps main trigger engine + Gambleshot + Herald of Ice + Stolen Sight. About 20k EHP without Mageblood.",
+  "short": "Throw any trap and Dart Traps fire by themselves in a cross. Here they are the main damage, not a side effect.",
   "classes": [
     "Shadow"
   ],

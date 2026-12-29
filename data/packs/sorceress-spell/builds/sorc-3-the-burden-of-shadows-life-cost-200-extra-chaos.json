@@ -4,7 +4,7 @@
   "legacyId": 3,
   "kind": "build",
   "title": "The Burden of Shadows (Life Cost → +200% Extra Chaos) & Atziri's Rule",
-  "short": "Mana cost converted to Life Cost: 600 HP per cast = +200% Extra Chaos!",
+  "short": "Pay for spells with Life instead of Mana. The more Life a cast costs, the more extra Chaos damage it deals.",
   "classes": [
     "Sorceress"
   ],

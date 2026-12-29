@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Three Rings, Three Elements: Berek Cyclone",
-  "short": "Only a Ritualist has a third ring slot, and there are exactly three Berek rings. Cyclone is boosted by all three grounds without any ground.",
+  "short": "A Ritualist can wear all three Berek rings, so Cyclone gets the bonus of three elemental grounds while standing on none.",
   "classes": [
     "Huntress"
   ],

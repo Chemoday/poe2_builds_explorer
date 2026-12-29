@@ -4,7 +4,7 @@
   "legacyId": 20,
   "kind": "build",
   "title": "Frost Wall + Splintering Ice + Verglas + Eventide Petals",
-  "short": "New 1.0.0 Ice Crystals mechanic: auto-spawn from crits → shards and +Cold per 2000 crystal HP!",
+  "short": "Critical hits grow Ice Crystals. Breaking them throws ice shards and adds Cold damage to your spells.",
   "classes": [
     "Sorceress"
   ],

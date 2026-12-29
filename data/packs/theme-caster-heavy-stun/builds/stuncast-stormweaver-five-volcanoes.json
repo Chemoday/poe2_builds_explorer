@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Five Volcanoes, One Slam",
-  "short": "A Stormweaver node adds 2 to the Limit of Elemental Skills. Volcano is one of them, so a Sorceress can keep 5 instead of 3 and set them all off with one Slam.",
+  "short": "A passive may let you keep five Volcanoes instead of three. Hit them with one Slam and they all erupt again.",
   "classes": [
     "Sorceress"
   ],

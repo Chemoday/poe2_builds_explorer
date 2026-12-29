@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Liberator's Chariot at Half Price",
-  "short": "The Chariot counts as a Banner skill, so a banner support cuts its cost from 100 Glory to 50.",
+  "short": "The Chariot counts as a Banner skill, so a banner support lets you ride it for half the Glory.",
   "classes": [
     "Duelist"
   ],

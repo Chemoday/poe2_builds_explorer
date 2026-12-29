@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "A Garden for the Witch",
-  "short": "Entangle is a Druid spell without a weapon requirement. The Witch start is as close to the fissure limit notable as the Druid start: 17 points.",
+  "short": "A Witch plants Druid vines that hold and hit enemies by themselves, then curses the pack and walks away.",
   "classes": [
     "Witch"
   ],

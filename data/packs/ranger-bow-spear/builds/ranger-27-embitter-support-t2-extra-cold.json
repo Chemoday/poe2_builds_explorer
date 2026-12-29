@@ -4,7 +4,7 @@
   "legacyId": 27,
   "kind": "build",
   "title": "Embitter (Support, T2): Universal Extra Cold Converter",
-  "short": "Turns every Gain X% as Extra ... source into pure Extra Cold",
+  "short": "One support turns every kind of extra damage on a skill into extra Cold, so any big bonus also Freezes.",
   "classes": [
     "Ranger"
   ],

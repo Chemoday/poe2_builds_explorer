@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Cadigan's Forge Conductive Runes + Dart Traps Hazard Hybrid",
-  "short": "Cross-branch Infiltrator: Conductive Runes (Runic Ward) triggers Dart Traps & scales ES->Ward with Svalinn/Olroth.",
+  "short": "Lay a cone of runes paid with Runic Ward. When one detonates, it also fires Dart Traps.",
   "classes": [
     "Shadow"
   ],

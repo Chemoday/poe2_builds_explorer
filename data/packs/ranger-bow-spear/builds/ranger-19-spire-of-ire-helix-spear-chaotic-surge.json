@@ -4,7 +4,7 @@
   "legacyId": 19,
   "kind": "build",
   "title": "Spire of Ire (Helix Spear) + Chaotic Surge",
-  "short": "Lucky Phys + every Frenzy throw yields 2 exploding Chaos projectiles",
+  "short": "Every charge you spend adds two Chaos projectiles that explode at the end of their flight.",
   "classes": [
     "Ranger"
   ],

@@ -4,7 +4,7 @@
   "legacyId": 6,
   "kind": "build",
   "title": "Overgrown Vine Arrow Pathfinder: Acidic Concoction + Gas Arrow",
-  "short": "Convert capped Poison to Necrotic, and Overgrow the vines instead of the pustules",
+  "short": "Fill the Poison limit, convert it all to Necrotic Poison, then fill it again while overgrown vines attack for you.",
   "classes": [
     "Ranger"
   ],

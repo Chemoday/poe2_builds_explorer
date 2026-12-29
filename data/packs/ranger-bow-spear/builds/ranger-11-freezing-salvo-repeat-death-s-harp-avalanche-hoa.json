@@ -4,7 +4,7 @@
   "legacyId": 11,
   "kind": "build",
   "title": "Freezing Salvo Repeat Machine: Death's Harp + Avalanche / Hoarfrost",
-  "short": "+Projectiles turn into repeats + Ice Fragment detonation",
+  "short": "Freezing Salvo turns extra arrows into extra repeats, and every repeat can detonate an Ice Fragment.",
   "classes": [
     "Ranger"
   ],

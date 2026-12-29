@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Chernobog's Pillar + Turtle Charm + Magma Barrier (1.0.0 Shield Fix)",
-  "short": "75% Block = 75% of Damage as Extra Fire via Chernobog's Pillar (~15.7 ex), paired with Magma Barrier (fixed as a Shield Skill in 1.0.0) & Styrn's Ferocity.",
+  "short": "Your shield turns Block chance into extra Fire damage, so the more you Block, the harder you hit.",
   "classes": [
     "Warrior"
   ],

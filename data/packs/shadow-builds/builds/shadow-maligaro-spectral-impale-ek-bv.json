@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Spectral Impale Engine: Ethereal Knives + Blade Vortex",
-  "short": "Stealth EK stacks Spectral Impales without breaking Stealth -> Blade Vortex rips them for 60% Chaos pops + Neurotoxin!",
+  "short": "Throw knives from Stealth to load enemies with Impales, then pull them all out with Blade Vortex.",
   "classes": [
     "Shadow"
   ],

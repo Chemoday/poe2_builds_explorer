@@ -4,7 +4,7 @@
   "legacyId": 15,
   "kind": "build",
   "title": "Spinehail (Pinning) + Darktongue's Reproach (Bone Spire)",
-  "short": "Sacrificial Pin arrows feed Spell spikes of 473–709 Phys with 15% base Crit",
+  "short": "Each shot sacrifices a minion to Pin the target, then a second skill consumes the Pin and raises a heavy bone spike.",
   "classes": [
     "Ranger"
   ],

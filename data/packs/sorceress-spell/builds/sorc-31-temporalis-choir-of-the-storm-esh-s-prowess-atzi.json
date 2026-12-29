@@ -4,7 +4,7 @@
   "legacyId": 31,
   "kind": "build",
   "title": "Temporalis + Choir of the Storm + Esh's Prowess + Atziri's Impatience",
-  "short": "Flat -1..-2s CD + 100% CDR + crit lightning ignores Res and rolls ONLY min/max!",
+  "short": "Cut cooldowns to almost nothing and let critical hits call Lightning Bolts that ignore Lightning Resistance.",
   "classes": [
     "Sorceress"
   ],

@@ -4,7 +4,7 @@
   "legacyId": 10,
   "kind": "build",
   "title": "Sire of Shards + Sigil of Power + Trickster's Shard",
-  "short": "Discover #107: +4 circular projectiles (8× spread!) + Fractured Mimic copies the spell",
+  "short": "A staff fires every projectile spell in a full circle, and a mimic then casts the same spell again.",
   "classes": [
     "Sorceress"
   ],

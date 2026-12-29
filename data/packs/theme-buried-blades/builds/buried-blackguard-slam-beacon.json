@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Slam Once, Hit 20 Percent Harder",
-  "short": "One Slam plants up to 5 blades with any weapon, and one support turns 5 blades into 20% more Melee damage for you and your Allies.",
+  "short": "One Slam with any weapon plants up to five blades. Stand beside them and your whole party deals more Melee damage.",
   "classes": [
     "Duelist"
   ],
