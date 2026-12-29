@@ -704,6 +704,160 @@ a {
   color: var(--trap);
   border-color: color-mix(in srgb, var(--trap) 55%, var(--line));
 }
+
+/* Comments */
+.comments-box {
+  margin-top: 14px;
+}
+.comments-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.comments-title-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.comments-title-wrap h3 {
+  margin: 0;
+}
+.comments-body {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.comments-auth {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.comments-user {
+  font-size: 12.5px;
+  color: var(--txt);
+}
+.comments-hint {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.comments-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.comments-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.comments-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  background: var(--bg2);
+  color: var(--txt);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.comments-textarea:focus {
+  outline: none;
+  border-color: var(--line2);
+}
+.comments-form-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.comments-error {
+  font-size: 12px;
+  color: var(--trap);
+  background: color-mix(in srgb, var(--trap) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--trap) 35%, var(--line));
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+.comments-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.comment-item {
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 11px;
+}
+.comment-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.comment-meta-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+}
+.comment-date {
+  color: var(--muted);
+  font-size: 11px;
+}
+.comment-del {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+.comment-text {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--txt);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.cmt-tag-note {
+  color: var(--tech);
+  border-color: color-mix(in srgb, var(--tech) 45%, var(--line));
+}
+.cmt-tag-works {
+  color: var(--detail-full);
+  border-color: color-mix(in srgb, var(--detail-full) 45%, var(--line));
+}
+.cmt-tag-outdated {
+  color: var(--detail-partial);
+  border-color: color-mix(in srgb, var(--detail-partial) 45%, var(--line));
+}
+.cmt-tag-broken {
+  color: var(--trap);
+  border-color: color-mix(in srgb, var(--trap) 45%, var(--line));
+}
+.cmt-pill-works.on {
+  color: var(--detail-full);
+  border-color: color-mix(in srgb, var(--detail-full) 55%, var(--line));
+}
+.cmt-pill-outdated.on {
+  color: var(--detail-partial);
+  border-color: color-mix(in srgb, var(--detail-partial) 55%, var(--line));
+}
+.cmt-pill-broken.on {
+  color: var(--trap);
+  border-color: color-mix(in srgb, var(--trap) 55%, var(--line));
+}
 .sc-grid {
   display: grid;
   grid-template-columns: 1.45fr 1fr;

@@ -76,6 +76,26 @@ export interface Messages {
   removePack: string
   exportPack: string
   resetFilters: string
+  commentsTitle: string
+  commentsTitleTrap: string
+  commentsShow: string
+  commentsHide: string
+  commentsUnconfigured: string
+  commentsSignInHint: string
+  commentsSignInGoogle: string
+  commentsSigningIn: string
+  commentsSignOut: string
+  commentsSignedInAs: string
+  commentTagLabel: string
+  commentTags: Record<'note' | 'works' | 'outdated' | 'broken', string>
+  commentPlaceholder: string
+  commentsPost: string
+  commentsPosting: string
+  commentsLoading: string
+  commentsEmpty: string
+  commentsDelete: string
+  commentEmpty: string
+  commentTooLong: string
   footerDb: string
   footerImg: string
 }
@@ -193,6 +213,31 @@ export const MESSAGES: Messages = {
   removePack: 'Remove',
   exportPack: 'Export JSON',
   resetFilters: 'Reset filters',
+  commentsTitle: 'Comments & In-Game Feedback',
+  commentsTitleTrap: 'Comments & Warning Verification',
+  commentsShow: 'Show',
+  commentsHide: 'Hide',
+  commentsUnconfigured: 'Comments are not configured yet (set VITE_FIREBASE_* variables to enable Google Sign-In + Firestore).',
+  commentsSignInHint: 'Sign in with Google to post a comment or tag this card.',
+  commentsSignInGoogle: 'Sign in with Google',
+  commentsSigningIn: 'Signing in…',
+  commentsSignOut: 'Sign out',
+  commentsSignedInAs: 'Signed in as',
+  commentTagLabel: 'Comment tag',
+  commentTags: {
+    note: 'Note',
+    works: 'Works in-game',
+    outdated: 'Outdated',
+    broken: 'Broken',
+  },
+  commentPlaceholder: 'Share test results, patch caveats, or questions… (optional when selecting a status tag)',
+  commentsPost: 'Post',
+  commentsPosting: 'Posting…',
+  commentsLoading: 'Loading comments…',
+  commentsEmpty: 'No comments yet — be the first to report in-game results.',
+  commentsDelete: 'Delete',
+  commentEmpty: 'Write a comment or pick a status tag (Works / Outdated / Broken).',
+  commentTooLong: 'Comment must be 1000 characters or fewer.',
   footerDb: 'Entity & icon data generated from local poe2.sqlite (1.0.0) + patch overrides (1.0.0–1.0.1).',
   footerImg: 'Icons via cdn.poe2db.tw with offline SVG fallback.',
 }

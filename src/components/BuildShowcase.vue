@@ -11,6 +11,7 @@ import EntityIcon from './EntityIcon.vue'
 import RichText from './RichText.vue'
 import RatingBars from './RatingBars.vue'
 import DeepGuideTabs from './DeepGuideTabs.vue'
+import BuildComments from './BuildComments.vue'
 import UiIcon from './UiIcon.vue'
 
 const props = defineProps<{
@@ -284,5 +285,7 @@ function classBadgeClass(cls: string): string {
         </div>
       </div>
     </template>
+
+    <BuildComments :build-id="build.id" :is-trap="build.kind === 'trap'" :m="m" />
   </article>
 </template>
