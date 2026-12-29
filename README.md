@@ -8,38 +8,16 @@ Instead of repeating the top five ladder builds, the atlas collects working conc
 
 ## What's Inside
 
-- **329 cards across 20 packs** — **274 build concepts** and **55 verified trap cards** covering all **10 PoE2 classes and 27 ascendancies**.
+- **329 cards** — **274 build concepts** and **55 verified trap cards** covering all **10 PoE2 classes and 27 ascendancies**.
 - **9 deep-guide builds** with passive tree skeletons, PoB2 exports, and live build references.
 - **1,681 linked game entities** with hover tooltips, icons, patch-drift notes, and cached daily `poe2scout` prices.
 - **6-axis honest ratings** (`dmg`, `surv`, `clear`, `boss`, `budget`, `novelty`) — theory concepts are clearly capped and separated from live-proven characters.
 
-### 10 Class Atlases
+### What You Can Explore
 
-| Pack | Cards | Focus |
-|---|---:|---|
-| Sorceress Spell & Meta Atlas | 48 | Stormweaver, Chronomancer, Disciple of Varashta |
-| Ranger Atlas: Bow, Ranged Spear & Meta | 42 | Deadeye, Pathfinder — bow & ranged spear |
-| Warrior Atlas | 29 | Warbringer, Titan, Smith of Kitava |
-| Druid Atlas | 24 | Shaman & Oracle — shapeshift, storm, plant, runes |
-| Shadow Atlas | 21 | Assassin & Infiltrator |
-| Mercenary Atlas | 20 | Witchhunter, Tactician, Gemling Legionnaire |
-| Huntress Atlas | 19 | Ritualist, Amazon, Spirit Walker |
-| Witch Atlas | 15 | Infernalist, Blood Mage, Lich, Abyssal Lich |
-| Duelist Atlas | 15 | Knight & Master at Arms |
-| Monk Atlas | 14 | Martial Artist, Invoker, Acolyte of Chayula |
-
-### 10 Cross-Class Theme Packs
-
-- **Attributes: When 300 Strength Is a Weapon** (`8`) — attribute-stacking twists across classes
-- **Glory: Skills That Charge Up** (`9`) — Banner, Chariot, Archon & Glory loops
-- **Elemental Ground: The Floor Is Your Weapon** (`9`) — Wind, Tornado, Berek rings & ground surfaces
-- **Runic Ward: A Shield You Can Spend** (`9`) — spendable Ward, Alloys & Guard banks
-- **Theme: Undead, Spectres & Offerings** (`8`) — cross-class minions, corpses & Offerings
-- **Theme: Mana Engines, Indigon & Divinity** (`8`) — MoM, Divinity, Indigon & Leech shells
-- **Theme: Thorns, Block & Retaliation** (`8`) — Runic Tempering, Torchoak Step, Parry & Block
-- **Theme: Charms, Flasks & Radical Belts** (`8`) — Waistgate, Cradle of Blood, Charm engines & trade-off belts
-- **Unusual Defence: Do Not Take the Hit, Rewrite It** (`8`) — Low Life, Avoid Death, Stitched Demon & Unlucky math
-- **Theme: Companions, Commands & Djinn** (`7`) — Squire, Keeper, Djinn & Command multipliers
+- **All 10 classes & 27 ascendancies:** Sorceress, Ranger, Warrior, Druid, Shadow, Mercenary, Huntress, Witch, Duelist, and Monk — from budget starter shells to rare ladder finds.
+- **Cross-class mechanics & clever interactions:** attribute stacking, Glory & Banner loops, Elemental Ground & Wind skills, spendable Runic Ward & Guard banks, Undead/Spectres/Offerings, Mana & Divinity engines, Thorns/Block/Parry retaliation, Charms/Flasks/radical belts, Companions & Djinn Commands, and unusual defensive layers.
+- **Interaction traps:** dedicated Trap cards flagging misleading wording, conflicting keystones/uniques, patch removals, and overpriced items before you spend currency.
 
 ## How to Explore
 
