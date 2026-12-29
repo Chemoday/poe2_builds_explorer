@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "stuncast-repulsion-curse-and-hit",
+  "revision": 2,
   "legacyId": null,
   "kind": "build",
   "title": "Curse the Pack, Slam Once",

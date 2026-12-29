@@ -177,6 +177,10 @@ def validate_card(card: dict, pack_id: str, valid_asc: set[str]) -> list[str]:
                 seen_sec.add(sc)
     if card.get("status") not in VALID_STATUS:
         errs.append(f"{cid}: invalid status {card.get('status')!r}")
+    rev = card.get("revision")
+    if rev is not None:
+        if isinstance(rev, bool) or not isinstance(rev, int) or rev < 1 or rev > 999:
+            errs.append(f"{cid}: revision must be an integer between 1 and 999, got {rev!r}")
     classes = card.get("classes") or []
     if not classes or any(c not in VALID_CLASSES for c in classes):
         errs.append(f"{cid}: invalid classes {classes!r}")
@@ -513,6 +517,8 @@ def main() -> None:
             card["detailLevel"] = level
             card["missingSections"] = missing
             card["packId"] = pack_id
+            rev = card.get("revision")
+            card["revision"] = rev if (isinstance(rev, int) and not isinstance(rev, bool) and 1 <= rev <= 999) else 1
             builds.append(card)
 
             ents, toks = collect_refs(card)

@@ -107,6 +107,13 @@ export interface Messages {
   guideRequestedBtn: string
   guideRequestSignInHint: string
   guideRequestCancelHint: string
+  improveBtn: string
+  improveMenuTitle: string
+  improveSignInHint: string
+  improveWithdrawBtn: string
+  improveRevLabel: string
+  improveRulesPendingErr: string
+  improveReasons: Record<'weak_damage' | 'too_expensive' | 'has_mistake' | 'unclear' | 'new_twist', string>
   footerDb: string
   footerImg: string
   footerRepoLabel: string
@@ -147,6 +154,8 @@ export const MESSAGES: Messages = {
     liked: 'Most liked ↓',
     commented: 'Most commented ↓',
     broken: 'Most reported broken ↓',
+    fullRequested: 'Full requested ↓',
+    improveRequested: 'Improve requested ↓',
   },
   searchPlaceholder: 'Search: Ice Nova, Shattered Moon, Liminal Coil, Deadeye…',
   viewFocus: 'Focus',
@@ -338,6 +347,19 @@ export const MESSAGES: Messages = {
   guideRequestedBtn: 'Requested',
   guideRequestSignInHint: 'Sign in with Google to request a full guide (private, never shown)',
   guideRequestCancelHint: 'Click to withdraw your request',
+  improveBtn: 'Improve',
+  improveMenuTitle: 'What should be improved? (current revision)',
+  improveSignInHint: 'Sign in with Google to flag a card for improvement (private, never shown)',
+  improveWithdrawBtn: 'Withdraw request',
+  improveRevLabel: 'Rev',
+  improveRulesPendingErr: 'Improve requests are not enabled yet (publish updated firestore.rules in Firebase Console).',
+  improveReasons: {
+    weak_damage: 'Weak damage',
+    too_expensive: 'Too expensive',
+    has_mistake: 'Has a mistake',
+    unclear: 'Unclear how to build',
+    new_twist: 'Wants a new twist',
+  },
   footerDb: 'Entity & icon data generated from local poe2.sqlite (1.0.0) + patch overrides (1.0.0–1.0.1).',
   footerImg: 'Icons via cdn.poe2db.tw with offline SVG fallback.',
   footerRepoLabel: 'GitHub',

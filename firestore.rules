@@ -44,6 +44,55 @@ service cloud.firestore {
       return isNonNegInt(newVal) && newVal >= oldVal - 1 && newVal <= oldVal + 1;
     }
 
+    function validRev(rev) {
+      return rev is int && rev >= 1 && rev <= 999;
+    }
+
+    function validImproveReason(reason) {
+      return reason in ['weak_damage', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'];
+    }
+
+    function improveReasonSum(data) {
+      return data.weak_damage + data.too_expensive + data.has_mistake + data.unclear + data.new_twist;
+    }
+
+    function validImproveStatsShape(docId, data) {
+      return data.keys().hasAll(['buildId', 'rev', 'total', 'weak_damage', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'])
+        && data.keys().hasOnly(['buildId', 'rev', 'total', 'weak_damage', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'])
+        && validBuildId(data.buildId)
+        && validRev(data.rev)
+        && docId == data.buildId + '__r' + string(data.rev)
+        && isNonNegInt(data.weak_damage)
+        && isNonNegInt(data.too_expensive)
+        && isNonNegInt(data.has_mistake)
+        && isNonNegInt(data.unclear)
+        && isNonNegInt(data.new_twist)
+        && isNonNegInt(data.total)
+        && data.total == improveReasonSum(data);
+    }
+
+    function validImproveStatsCreate(docId, data) {
+      return validImproveStatsShape(docId, data)
+        && data.total <= 1
+        && data.weak_damage <= 1
+        && data.too_expensive <= 1
+        && data.has_mistake <= 1
+        && data.unclear <= 1
+        && data.new_twist <= 1;
+    }
+
+    function validImproveStatsUpdate(docId, oldData, newData) {
+      return validImproveStatsShape(docId, newData)
+        && newData.buildId == oldData.buildId
+        && newData.rev == oldData.rev
+        && stepByAtMostOne(oldData.total, newData.total)
+        && stepByAtMostOne(oldData.weak_damage, newData.weak_damage)
+        && stepByAtMostOne(oldData.too_expensive, newData.too_expensive)
+        && stepByAtMostOne(oldData.has_mistake, newData.has_mistake)
+        && stepByAtMostOne(oldData.unclear, newData.unclear)
+        && stepByAtMostOne(oldData.new_twist, newData.new_twist);
+    }
+
     function validStatsCreate(data) {
       return data.keys().hasAll(['likes', 'dislikes', 'broken', 'comments'])
         && data.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments', 'guideRequests'])
@@ -111,6 +160,36 @@ service cloud.firestore {
       allow read: if true;
       allow create: if isSignedIn() && validBuildId(buildId) && validStatsCreate(request.resource.data);
       allow update: if isSignedIn() && validBuildId(buildId) && validStatsUpdate(resource.data, request.resource.data);
+      allow delete: if false;
+    }
+
+    // Revision-scoped improvement requests per user (old revisions stay preserved as history).
+    match /builds/{buildId}/improveRequests/{reqId} {
+      allow read: if isSignedIn()
+        && validBuildId(buildId)
+        && reqId.matches('^' + request.auth.uid + '__r[1-9][0-9]{0,2}$');
+
+      allow create, update: if isSignedIn()
+        && validBuildId(buildId)
+        && request.resource.data.keys().hasAll(['uid', 'rev', 'reason', 'updatedAt'])
+        && request.resource.data.keys().hasOnly(['uid', 'rev', 'reason', 'updatedAt'])
+        && request.resource.data.uid == request.auth.uid
+        && validRev(request.resource.data.rev)
+        && reqId == request.auth.uid + '__r' + string(request.resource.data.rev)
+        && validImproveReason(request.resource.data.reason)
+        && request.resource.data.updatedAt == request.time;
+
+      allow delete: if isSignedIn()
+        && validBuildId(buildId)
+        && resource.data.uid == request.auth.uid
+        && reqId == request.auth.uid + '__r' + string(resource.data.rev);
+    }
+
+    // Revision-scoped improvement counters (separate from /stats so legacy clients stay untouched).
+    match /improveStats/{docId} {
+      allow read: if true;
+      allow create: if isSignedIn() && validImproveStatsCreate(docId, request.resource.data);
+      allow update: if isSignedIn() && validImproveStatsUpdate(docId, resource.data, request.resource.data);
       allow delete: if false;
     }
 

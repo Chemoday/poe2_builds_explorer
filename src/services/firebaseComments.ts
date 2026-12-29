@@ -1,14 +1,21 @@
 import { FIREBASE_CONFIG, isFirebaseConfigured } from '../config/firebase'
-import type { BuildCommunityStats, VoteKind } from '../types/atlas'
+import type { BuildCommunityStats, BuildImproveStats, ImproveReason, VoteKind } from '../types/atlas'
 import type { BuildComment, CommentTag } from '../utils/comments'
 import { isSafeBuildDocId, isValidCommentTag, normalizeAuthorName, resolveAuthorLabel } from '../utils/comments'
 import {
   applyCommentDelta,
   applyGuideRequestDelta,
+  applyImproveDelta,
   applyVoteDelta,
   emptyCommunityStats,
+  emptyImproveStats,
+  improveDocId,
+  improveUserDocId,
+  isValidImproveReason,
   isValidVoteKind,
+  normalizeBuildRevision,
   normalizeCommunityStats,
+  normalizeImproveStats,
 } from '../utils/communityStats'
 
 export interface CommentUser {
@@ -77,12 +84,81 @@ export async function signOutGoogle(): Promise<void> {
 
 export async function fetchAllCommunityStats(): Promise<Record<string, BuildCommunityStats>> {
   const { fsMod, db } = await getClients()
-  const snap = await fsMod.getDocs(fsMod.query(fsMod.collection(db, 'stats'), fsMod.limit(500)))
+  const snap = await fsMod.getDocs(fsMod.query(fsMod.collection(db, 'stats'), fsMod.limit(1000)))
   const out: Record<string, BuildCommunityStats> = {}
   for (const docSnap of snap.docs) {
     out[docSnap.id] = normalizeCommunityStats(docSnap.data())
   }
   return out
+}
+
+export async function fetchAllImproveStats(): Promise<Record<string, BuildImproveStats>> {
+  const { fsMod, db } = await getClients()
+  const q = fsMod.query(
+    fsMod.collection(db, 'improveStats'),
+    fsMod.orderBy('total', 'desc'),
+    fsMod.limit(1000),
+  )
+  const snap = await fsMod.getDocs(q)
+  const out: Record<string, BuildImproveStats> = {}
+  for (const docSnap of snap.docs) {
+    out[docSnap.id] = normalizeImproveStats(docSnap.data(), docSnap.id.split('__r')[0] || '')
+  }
+  return out
+}
+
+export async function fetchUserImproveRequest(
+  buildId: string,
+  rev: number,
+  uid: string,
+): Promise<ImproveReason | null> {
+  if (!isSafeBuildDocId(buildId) || !uid) return null
+  const safeRev = normalizeBuildRevision(rev)
+  const { fsMod, db } = await getClients()
+  const snap = await fsMod.getDoc(
+    fsMod.doc(db, 'builds', buildId, 'improveRequests', improveUserDocId(uid, safeRev)),
+  )
+  if (!snap.exists()) return null
+  const raw = snap.data().reason
+  return isValidImproveReason(raw) ? raw : null
+}
+
+export async function toggleImproveRequest(
+  buildId: string,
+  rev: number,
+  uid: string,
+  clicked: ImproveReason,
+): Promise<{ reason: ImproveReason | null; stats: BuildImproveStats }> {
+  if (!isSafeBuildDocId(buildId)) throw new Error('Invalid build ID.')
+  const safeRev = normalizeBuildRevision(rev)
+  const docId = improveDocId(buildId, safeRev)
+  const { fsMod, db } = await getClients()
+  const reqRef = fsMod.doc(db, 'builds', buildId, 'improveRequests', improveUserDocId(uid, safeRev))
+  const statsRef = fsMod.doc(db, 'improveStats', docId)
+
+  return fsMod.runTransaction(db, async (tx) => {
+    const [reqSnap, statsSnap] = await Promise.all([tx.get(reqRef), tx.get(statsRef)])
+    const rawOld = reqSnap.exists() ? reqSnap.data().reason : null
+    const oldReason: ImproveReason | null = isValidImproveReason(rawOld) ? rawOld : null
+    const newReason: ImproveReason | null = oldReason === clicked ? null : clicked
+    const prevStats = statsSnap.exists()
+      ? normalizeImproveStats(statsSnap.data(), buildId, safeRev)
+      : emptyImproveStats(buildId, safeRev)
+    const nextStats = applyImproveDelta(prevStats, oldReason, newReason)
+
+    if (newReason === null) {
+      tx.delete(reqRef)
+    } else {
+      tx.set(reqRef, {
+        uid,
+        rev: safeRev,
+        reason: newReason,
+        updatedAt: fsMod.serverTimestamp(),
+      })
+    }
+    tx.set(statsRef, nextStats)
+    return { reason: newReason, stats: nextStats }
+  })
 }
 
 export async function fetchUserVote(buildId: string, uid: string): Promise<VoteKind | null> {

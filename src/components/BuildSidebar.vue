@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
-import type { BuildCard, BuildCommunityStats, EntityEntry, SortMode } from '../types/atlas'
+import type { BuildCard, BuildCommunityStats, BuildImproveStats, EntityEntry, SortMode } from '../types/atlas'
 import { shortAscendancy } from '../utils/ascendancy'
 import { PROFILE_KEYS, formatScoreLabel, scoreOf } from '../utils/scoring'
 import EntityIcon from './EntityIcon.vue'
@@ -12,6 +12,7 @@ const props = defineProps<{
   entities: Record<string, EntityEntry>
   favIds: Set<string>
   communityStats?: Record<string, BuildCommunityStats>
+  improveStats?: Record<string, BuildImproveStats>
   sortMode: SortMode
   m: Messages
 }>()
@@ -26,7 +27,7 @@ function classBadgeClass(cls: string): string {
 }
 
 function scoreLabel(b: BuildCard): string {
-  return formatScoreLabel(b, props.sortMode, props.communityStats)
+  return formatScoreLabel(b, props.sortMode, props.communityStats, props.improveStats)
 }
 
 function avgScore(b: BuildCard): number | null {

@@ -168,6 +168,7 @@ onBeforeUnmount(() => {
         :entities="store.entities.value"
         :fav-ids="store.favIds.value"
         :community-stats="store.communityStats.value"
+        :improve-stats="store.improveStats.value"
         :sort-mode="store.filters.sort"
         :m="store.t.value"
         @open="openFromGrid"
@@ -181,6 +182,7 @@ onBeforeUnmount(() => {
           :entities="store.entities.value"
           :fav-ids="store.favIds.value"
           :community-stats="store.communityStats.value"
+          :improve-stats="store.improveStats.value"
           :sort-mode="store.filters.sort"
           :m="store.t.value"
           @select="selectBuild"
@@ -194,6 +196,7 @@ onBeforeUnmount(() => {
           :entities="store.entities.value"
           :prices="store.prices.value"
           :community-stats="store.communityStats.value"
+          :improve-stats="store.improveStats.value"
           :is-fav="store.favIds.value.has(store.selectedBuild.value.id)"
           :guide-tab="store.filters.guideTab"
           :sort-mode="store.filters.sort"
@@ -203,6 +206,7 @@ onBeforeUnmount(() => {
           @toggle-fav="store.toggleFav(store.selectedBuild.value!.id)"
           @set-guide-tab="store.filters.guideTab = $event"
           @update-stats="store.setBuildStats"
+          @update-improve-stats="store.setBuildImproveStats"
         />
       </div>
     </main>

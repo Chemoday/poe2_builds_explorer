@@ -2,19 +2,37 @@
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
-import type { BuildCard, BuildCommunityStats, EntityEntry, GuideTab, PricesData, SortMode, VoteKind } from '../types/atlas'
+import type {
+  BuildCard,
+  BuildCommunityStats,
+  BuildImproveStats,
+  EntityEntry,
+  GuideTab,
+  ImproveReason,
+  PricesData,
+  SortMode,
+  VoteKind,
+} from '../types/atlas'
 import { formatScoreLabel, scoreOf } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
-import { emptyCommunityStats } from '../utils/communityStats'
+import {
+  IMPROVE_REASONS,
+  currentImproveStatsOf,
+  emptyCommunityStats,
+  isPermissionDeniedError,
+  normalizeBuildRevision,
+} from '../utils/communityStats'
 import { isFirebaseConfigured } from '../config/firebase'
 import {
   fetchUserGuideRequest,
+  fetchUserImproveRequest,
   fetchUserVote,
   getCurrentAuthUser,
   signInWithGoogle,
   toggleBuildVote,
   toggleGuideRequest,
+  toggleImproveRequest,
 } from '../services/firebaseComments'
 import { logAtlasEvent } from '../services/firebaseAnalytics'
 import { useTooltip } from '../composables/useTooltip'
@@ -32,6 +50,7 @@ const props = defineProps<{
   entities: Record<string, EntityEntry>
   prices: PricesData | null
   communityStats?: Record<string, BuildCommunityStats>
+  improveStats?: Record<string, BuildImproveStats>
   isFav: boolean
   guideTab: GuideTab
   sortMode: SortMode
@@ -44,6 +63,7 @@ const emit = defineEmits<{
   (e: 'toggleFav'): void
   (e: 'setGuideTab', tab: GuideTab): void
   (e: 'updateStats', buildId: string, stats: BuildCommunityStats): void
+  (e: 'updateImproveStats', stats: BuildImproveStats): void
 }>()
 
 const tip = useTooltip()
@@ -59,20 +79,24 @@ function clearShareState() {
   shareState.value = 'idle'
 }
 
-const openMenu = ref<'live' | 'pob' | 'guide' | null>(null)
+const openMenu = ref<'live' | 'pob' | 'guide' | 'improve' | null>(null)
 const linksWrapEl = ref<HTMLElement | null>(null)
+const improveWrapEl = ref<HTMLElement | null>(null)
 
 function closeMenus() {
   openMenu.value = null
 }
 
-function toggleMenu(name: 'live' | 'pob' | 'guide') {
+function toggleMenu(name: 'live' | 'pob' | 'guide' | 'improve') {
   openMenu.value = openMenu.value === name ? null : name
 }
 
 function onDocClick(ev: MouseEvent) {
-  if (!openMenu.value || !linksWrapEl.value) return
-  if (ev.target instanceof Node && !linksWrapEl.value.contains(ev.target)) {
+  if (!openMenu.value) return
+  if (!(ev.target instanceof Node)) return
+  const insideLinks = linksWrapEl.value?.contains(ev.target) ?? false
+  const insideImprove = improveWrapEl.value?.contains(ev.target) ?? false
+  if (!insideLinks && !insideImprove) {
     openMenu.value = null
   }
 }
@@ -116,7 +140,9 @@ async function shareBuild() {
   }, 1800)
 }
 
-const scoreText = computed(() => formatScoreLabel(props.build, props.sortMode, props.communityStats))
+const scoreText = computed(() =>
+  formatScoreLabel(props.build, props.sortMode, props.communityStats, props.improveStats),
+)
 
 const firebaseReady = isFirebaseConfigured()
 const buildStats = computed<BuildCommunityStats>(
@@ -191,10 +217,75 @@ async function refreshMyVote() {
   }
 }
 
+const showImproveBtn = computed(
+  () => props.build.kind === 'build' && props.build.status !== 'deprecated',
+)
+const buildRev = computed(() => normalizeBuildRevision(props.build.revision))
+const buildImproveStats = computed<BuildImproveStats>(() =>
+  currentImproveStatsOf(props.improveStats, props.build),
+)
+const myImproveReason = ref<ImproveReason | null>(null)
+const requestingImprove = ref(false)
+const improveError = ref('')
+
+async function refreshMyImproveRequest() {
+  if (!firebaseReady || !activeUid.value || !showImproveBtn.value) {
+    myImproveReason.value = null
+    return
+  }
+  const targetBuildId = props.build.id
+  const targetRev = buildRev.value
+  const targetUid = activeUid.value
+  try {
+    const reason = await fetchUserImproveRequest(targetBuildId, targetRev, targetUid)
+    if (
+      props.build.id === targetBuildId &&
+      buildRev.value === targetRev &&
+      activeUid.value === targetUid
+    ) {
+      myImproveReason.value = reason
+    }
+  } catch {
+    // Ignore before updated firestore.rules are published
+  }
+}
+
+async function onSelectImproveReason(reason: ImproveReason) {
+  if (!firebaseReady || requestingImprove.value || !showImproveBtn.value) return
+  requestingImprove.value = true
+  improveError.value = ''
+  try {
+    let uid = activeUid.value
+    if (!uid) {
+      const existing = await getCurrentAuthUser()
+      uid = existing?.uid ?? (await signInWithGoogle()).uid
+      activeUid.value = uid
+    }
+    const res = await toggleImproveRequest(props.build.id, buildRev.value, uid, reason)
+    myImproveReason.value = res.reason
+    emit('updateImproveStats', res.stats)
+    void logAtlasEvent('request_improve', {
+      build_id: props.build.id,
+      rev: buildRev.value,
+      reason: res.reason ?? 'cleared',
+    })
+    closeMenus()
+  } catch (err) {
+    improveError.value = isPermissionDeniedError(err)
+      ? props.m.improveRulesPendingErr
+      : err instanceof Error
+        ? err.message
+        : String(err)
+  } finally {
+    requestingImprove.value = false
+  }
+}
+
 function onCommentsAuthChange(uid: string | null) {
   activeUid.value = uid
   void refreshMyVote()
   void refreshMyGuideRequest()
+  void refreshMyImproveRequest()
 }
 
 async function castVote(kind: VoteKind) {
@@ -224,12 +315,14 @@ async function castVote(kind: VoteKind) {
 }
 
 watch(
-  () => props.build.id,
+  () => [props.build.id, props.build.revision],
   () => {
     voteError.value = ''
     guideRequestError.value = ''
+    improveError.value = ''
     void refreshMyVote()
     void refreshMyGuideRequest()
+    void refreshMyImproveRequest()
   },
 )
 
@@ -289,6 +382,7 @@ function classBadgeClass(cls: string): string {
             <span>Patch: <b>{{ build.provenance.patchVerified }}</b></span>
             <span>{{ build.provenance.verifiedInGame ? m.verifiedInGameYes : m.verifiedInGameNo }}</span>
             <span>Updated: {{ build.provenance.updatedAt }}</span>
+            <span v-if="buildRev > 1" class="badge b-round">{{ m.improveRevLabel }} {{ buildRev }}</span>
             <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
           </div>
         </div>
@@ -361,8 +455,54 @@ function classBadgeClass(cls: string): string {
             <span>{{ m.voteBroken }}</span>
             <b>{{ buildStats.broken }}</b>
           </button>
+          <div v-if="showImproveBtn" ref="improveWrapEl" class="links-dropdown improve-wrap">
+            <button
+              type="button"
+              class="btn btn-sm react-btn react-improve"
+              :class="{ active: myImproveReason !== null }"
+              :disabled="requestingImprove"
+              :aria-expanded="openMenu === 'improve'"
+              :title="activeUid ? m.improveMenuTitle : m.improveSignInHint"
+              @click.stop="toggleMenu('improve')"
+            >
+              <UiIcon name="action:wrench" />
+              <span>{{ m.improveBtn }}</span>
+              <b>{{ buildImproveStats.total }}</b>
+            </button>
+            <div v-if="openMenu === 'improve'" class="links-menu improve-menu" role="menu">
+              <div class="improve-menu-head">
+                <span>{{ m.improveMenuTitle }}</span>
+                <span class="badge b-round">{{ m.improveRevLabel }} {{ buildRev }}</span>
+              </div>
+              <button
+                v-for="rs in IMPROVE_REASONS"
+                :key="rs"
+                type="button"
+                class="links-menu-item improve-reason-item"
+                :class="{ active: myImproveReason === rs }"
+                role="menuitemradio"
+                :aria-checked="myImproveReason === rs"
+                :disabled="requestingImprove"
+                @click="onSelectImproveReason(rs)"
+              >
+                <span>{{ m.improveReasons[rs] }}</span>
+                <b>{{ buildImproveStats[rs] }}</b>
+              </button>
+              <button
+                v-if="myImproveReason"
+                type="button"
+                class="links-menu-item improve-withdraw-item"
+                :disabled="requestingImprove"
+                @click="onSelectImproveReason(myImproveReason)"
+              >
+                <span>{{ m.improveWithdrawBtn }}</span>
+              </button>
+              <div v-if="improveError" class="react-err improve-menu-err">{{ improveError }}</div>
+            </div>
+          </div>
           <span v-if="buildStats.comments > 0" class="react-cmt-count">{{ buildStats.comments }} {{ m.commentsTitle.split(' ')[0].toLowerCase() }}</span>
           <span v-if="voteError" class="react-err">{{ voteError }}</span>
+          <span v-if="improveError && openMenu !== 'improve'" class="react-err">{{ improveError }}</span>
         </div>
 
         <div v-if="hasHeaderLinks" ref="linksWrapEl" class="sc-links-right">

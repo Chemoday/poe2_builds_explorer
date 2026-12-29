@@ -4,6 +4,7 @@ import type {
   BuildCard,
   BuildCategory,
   BuildCommunityStats,
+  BuildImproveStats,
   BuildPack,
   CategoryMatchMode,
   ClassMeta,
@@ -15,7 +16,8 @@ import type {
   SortMode,
 } from '../types/atlas'
 import { isFirebaseConfigured } from '../config/firebase'
-import { fetchAllCommunityStats } from '../services/firebaseComments'
+import { fetchAllCommunityStats, fetchAllImproveStats } from '../services/firebaseComments'
+import { improveDocId } from '../utils/communityStats'
 import {
   BUILD_CATEGORY_ORDER,
   cardCategories,
@@ -68,7 +70,9 @@ export function useAtlasStore() {
   const importedPacks = ref<BuildPack[]>(dropRetiredCards(readStorage<BuildPack[]>(LS_IMPORTS, [])))
   const favIds = ref<Set<string>>(new Set(readStorage<string[]>(LS_FAV, [])))
   const communityStats = ref<Record<string, BuildCommunityStats>>({})
+  const improveStats = ref<Record<string, BuildImproveStats>>({})
   let communityStatsLoaded = false
+  let improveStatsLoaded = false
 
   const filters = reactive({
     categories: [] as BuildCategory[],
@@ -158,7 +162,7 @@ export function useAtlasStore() {
       if (!matchesCategories(b, filters.categories, filters.categoryMode)) return false
       return matchesNonCategoryFilters(b, q)
     })
-    return sortBuilds(matched, filters.sort, communityStats.value)
+    return sortBuilds(matched, filters.sort, communityStats.value, improveStats.value)
   })
 
   const dimCategories = computed<BuildCategory[]>(() => {
@@ -367,6 +371,14 @@ export function useAtlasStore() {
     }
   }
 
+  function setBuildImproveStats(stats: BuildImproveStats) {
+    const key = improveDocId(stats.buildId, stats.rev)
+    improveStats.value = {
+      ...improveStats.value,
+      [key]: stats,
+    }
+  }
+
   async function loadCommunityStats() {
     if (communityStatsLoaded || !isFirebaseConfigured()) return
     communityStatsLoaded = true
@@ -375,6 +387,17 @@ export function useAtlasStore() {
     } catch {
       // Non-fatal: sorting gracefully falls back to 0 counts if Firestore is blocked or rules pending
       communityStatsLoaded = false
+    }
+  }
+
+  async function loadImproveStats() {
+    if (improveStatsLoaded || !isFirebaseConfigured()) return
+    improveStatsLoaded = true
+    try {
+      improveStats.value = await fetchAllImproveStats()
+    } catch {
+      // Non-fatal: keeps likes, comments, and Request full guide working before updated rules are published
+      improveStatsLoaded = false
     }
   }
 
@@ -402,6 +425,7 @@ export function useAtlasStore() {
         filters.selectedId = allBuilds.value[0].id
       }
       void loadCommunityStats()
+      void loadImproveStats()
     } catch (err) {
       loadError.value = err instanceof Error ? err.message : String(err)
     } finally {
@@ -423,8 +447,11 @@ export function useAtlasStore() {
     allBuilds,
     favIds,
     communityStats,
+    improveStats,
     setBuildStats,
+    setBuildImproveStats,
     loadCommunityStats,
+    loadImproveStats,
     filters,
     availableClasses,
     availableAscendancies,

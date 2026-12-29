@@ -43,6 +43,8 @@ const sortKeys: SortMode[] = [
   'liked',
   'commented',
   'broken',
+  'fullRequested',
+  'improveRequested',
   'total',
   'clear',
   'boss',

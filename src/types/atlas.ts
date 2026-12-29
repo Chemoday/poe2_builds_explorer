@@ -17,9 +17,10 @@ export type BuildCategory =
 export type CategoryMatchMode = 'and' | 'or'
 
 export type ProfileKey = 'dmg' | 'surv' | 'clear' | 'boss' | 'budget' | 'novelty'
-export type CommunitySortKey = 'liked' | 'commented' | 'broken'
+export type CommunitySortKey = 'liked' | 'commented' | 'broken' | 'fullRequested' | 'improveRequested'
 export type SortMode = 'default' | 'total' | ProfileKey | CommunitySortKey
 export type VoteKind = 'like' | 'dislike' | 'broken'
+export type ImproveReason = 'weak_damage' | 'too_expensive' | 'has_mistake' | 'unclear' | 'new_twist'
 
 export interface BuildCommunityStats {
   likes: number
@@ -27,6 +28,17 @@ export interface BuildCommunityStats {
   broken: number
   comments: number
   guideRequests: number
+}
+
+export interface BuildImproveStats {
+  buildId: string
+  rev: number
+  total: number
+  weak_damage: number
+  too_expensive: number
+  has_mistake: number
+  unclear: number
+  new_twist: number
 }
 export type DetailFilter = 'all' | 'full' | 'partial' | 'brief' | 'incomplete'
 export type GuideTab = 'overview' | 'skills' | 'gear' | 'tree' | 'prog' | 'dont'
@@ -101,6 +113,7 @@ export interface DeepGuide {
 export interface BuildCard {
   schemaVersion: 1
   id: string
+  revision?: number
   packId: string
   legacyId?: number | null
   kind: BuildKind
