@@ -3,14 +3,13 @@
   "id": "attr-shaman-strength-is-spell-power",
   "legacyId": null,
   "kind": "build",
-  "title": "The Strong Mage",
-  "short": "A passive pays Spell Damage for Strength, a staff pays it for Intelligence, and a Druid starts between the two.",
+  "title": "The Strong Mage: Five Ice Storms at Once",
+  "short": "Strength and Intelligence both raise your spell damage. A cheap staff gives the ice storm, a belt and an idol let you keep five storms instead of three.",
   "classes": [
     "Druid"
   ],
   "ascendancies": [
-    "Shaman",
-    "Oracle"
+    "Shaman"
   ],
   "category": "elemental",
   "secondaryCategories": [
@@ -19,69 +18,91 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "The staff is common on Shaman: 274 of 4,955 (5.5%), Oracle 3 (poe.ninja, 2026-12-29). The passive cannot be filtered there. 2 Shamans and 1 Oracle opened. Cached price 3 ex.",
+  "statusNote": "The staff is common: 274 of 4,955 Shamans (5.5%, poe.ninja, 2026-12-29). We have not checked how many of them also wear Byrnabas. One opened Shaman, level 98, casts Icestorm with Lundara's Gale next to Tornado. Not tested in game. PoB2 was used for the tree and Spirit, not for damage.",
   "tags": [
     "Untested idea",
+    "Player request",
     "Strength",
     "Intelligence",
-    "Cold"
+    "Cold",
+    "Storm"
   ],
   "primaryIcons": [
     "The Whispering Ice",
-    "Powerful Casting",
     "Icestorm",
-    "Heart of Ice"
+    "Powerful Casting",
+    "Byrnabas"
   ],
   "keyUniques": [
-    "The Whispering Ice"
+    "The Whispering Ice",
+    "Byrnabas"
   ],
   "entities": [
     "Druid",
     "Shaman",
-    "Oracle",
     "The Whispering Ice",
-    "Powerful Casting",
+    "Byrnabas",
     "Icestorm",
     "Heart of Ice",
-    "Tornado",
-    "Svalinn",
+    "Storm Caster",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Mana Remnants",
+    "Lundara's Gale",
+    "Prolonged Duration II",
+    "Cold Mastery",
+    "Rapid Casting II",
+    "Magnified Area II",
+    "Considered Casting",
+    "Abundant Remnants II",
+    "Idol of Maxarius",
+    "Wisdom of the Maji",
+    "Turning of the Seasons",
+    "Reactive Growth",
+    "Avatar of Evolution",
+    "Powerful Casting",
     "Grounded in the Earth",
-    "Mind Over Matter",
-    "Wildsurge Incantation",
-    "Pain Attunement",
-    "Vigilance",
-    "The Unseen Path",
-    "Entwined Realities",
-    "The Lesser Harm",
-    "Forced Outcome"
+    "Lasting Incantations",
+    "All Natural",
+    "Glaciation",
+    "Endless Blizzard"
   ],
   "flow": [
     [
-      "[[Powerful Casting]]",
-      "2% increased Spell Damage per 10 Strength"
+      "1. Hold [[The Whispering Ice]]",
+      "The staff gives both main skills, 5-7 levels of Cold Spells and spell damage for Intelligence"
     ],
     [
-      "[[The Whispering Ice]]",
-      "The same per 10 Intelligence, +5-7 Cold Spell levels"
+      "2. Stand near enemies",
+      "[[Heart of Ice]] Chills everyone near you by itself"
     ],
     [
-      "Staff skill [[Icestorm]]",
-      "Better bolts after Chill and Freeze"
+      "3. Cast [[Icestorm]] on them",
+      "Each storm lasts 6 seconds and turns Chill into bigger bolts. Three storms can stay at once"
     ],
     [
-      "Any Hit",
-      "Exposure: -50-60% Elemental Resistance"
+      "4. Raise the limit to five",
+      "[[Byrnabas]] gives one more storm, [[Idol of Maxarius]] in the body armour gives another"
+    ],
+    [
+      "5. Collect Strength and Intelligence",
+      "200 Strength and 300 Intelligence give 100% increased Spell Damage"
     ]
   ],
   "mechanics": [
-    "[[Powerful Casting]] is only <code>d=9</code> from the Druid start. 200 Strength and 300 Intelligence give 100% increased Spell Damage from two sources.",
-    "Strength is not a wasted stat for this mage: every point is also 2 Life, and Druid armour needs it anyway.",
-    "[[Icestorm]] is granted by the staff: 564-847 Cold damage per improved bolt at gem level 20, up to 3 storms at once. [[Heart of Ice]] Chills everything in your Presence and prepares those bolts."
+    "Links: [[Icestorm]] + [[Lundara's Gale]], [[Prolonged Duration II]], [[Cold Mastery]], [[Rapid Casting II]]. [[Heart of Ice]] + [[Magnified Area II]]. [[Storm Caster]] from the belt + [[Magnified Area II]], [[Prolonged Duration II]], [[Cold Mastery]]. [[Blasphemy]] + [[Elemental Weakness]], [[Magnified Area II]].",
+    "Without [[Lundara's Gale]] put [[Considered Casting]] there: we have no price for the first one.",
+    "In a fight: walk into the pack, drop storms on the strongest enemy, step back and renew them. The belt adds its own tornado while you do it.",
+    "Why Druid: the start lies between Strength and Intelligence, and [[Powerful Casting]] (2% increased Spell Damage per 10 Strength) is only 9 points away.",
+    "Why Shaman: [[Wisdom of the Maji]] turns on the Bonded part of [[Idol of Maxarius]], the +1 storm.",
+    "What to wear: Strength and Intelligence on every piece, then Life, Mana and resistances. Strength also gives 2 Life per point.",
+    "Spirit: 90 of 100, for [[Blasphemy]] (60) and [[Mana Remnants]] (30)."
   ],
   "caveats": [
-    "The staff has 10-20% reduced Cast Speed.",
-    "The two halves exist only separately: BigWindyBlaster (Oracle, [[Tornado]], 68.4k EHP) takes [[Powerful Casting]] with a [[Svalinn]] shield and no staff; two opened Shamans have the staff and not the passive. Putting them together is our own idea.",
-    "Increased Spell Damage is additive with your other increases, so the first 100% are worth more than the next."
+    "Five storms need time: one cast takes about 1.4 seconds with this staff. Cast Speed and Skill Effect Duration matter more here than for other mages.",
+    "You must stand close, or [[Heart of Ice]] does not Chill the enemies.",
+    "Buy the new [[Byrnabas]]: it must say \"Storm Skills have +1 to Limit\".",
+    "Test first: that both +1 bonuses count for [[Icestorm]]. It is a Storm skill with a limit in the game data, but we did not see a player with all three items."
   ],
   "profile": {
     "dmg": 3,
@@ -101,28 +122,87 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: BigWindyBlaster (Oracle L97)",
-      "url": "https://poe.ninja/poe2/pob/34b24",
+      "label": "Proximate PoB2: Druid / Shaman (tree, gems and two uniques)",
+      "url": "https://poe.ninja/poe2/pob/3515a",
       "kind": "pob"
     },
     {
-      "label": "BigWindyBlaster (Lv97 Oracle)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/greenslice-3674/BigWindyBlaster",
+      "label": "Live: NafaryusDestiny (Shaman L98, Icestorm and Tornado)",
+      "url": "https://poe.ninja/poe2/profile/NefariousDestiny-5719/conquerorsofwraeclast/character/NafaryusDestiny",
       "kind": "ninja"
     }
   ],
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Icestorm",
+        "role": "Your main damage",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Lundara's Gale",
+          "Prolonged Duration II",
+          "Cold Mastery",
+          "Rapid Casting II"
+        ],
+        "altGems": [
+          "Considered Casting"
+        ],
+        "notes": "Granted by the staff."
+      },
+      {
+        "name": "Heart of Ice",
+        "role": "Chills everyone near you",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Granted by the staff."
+      },
+      {
+        "name": "Storm Caster",
+        "role": "Extra tornado without casting",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Magnified Area II",
+          "Prolonged Duration II",
+          "Cold Mastery"
+        ],
+        "altGems": [],
+        "notes": "Granted by the belt."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura (Elemental Weakness inside)",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Elemental Weakness",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "60 Spirit."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Abundant Remnants II"
+        ],
+        "altGems": [],
+        "notes": "30 Spirit."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Shortest path from the Druid start",
+        "goal": "47 points, not a finished level 90 tree.",
         "nodes": [
           {
             "name": "Grounded in the Earth",
             "distance": "d=7",
-            "note": "16% increased Skill Effect Duration / 16% increased Stun Threshold"
+            "note": "16% increased Skill Effect Duration"
           },
           {
             "name": "Powerful Casting",
@@ -130,66 +210,56 @@
             "note": "2% increased Spell Damage per 10 Strength"
           },
           {
-            "name": "Mind Over Matter",
-            "distance": "d=13",
-            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+            "name": "Lasting Incantations",
+            "distance": "d=10",
+            "note": "20% increased Spell Damage, 15% increased Skill Effect Duration"
           },
           {
-            "name": "Wildsurge Incantation",
+            "name": "All Natural",
             "distance": "d=14",
-            "note": "Storm and Plant Spells:; • deal 50% more damage; • cost 50% less; • have 75% less duration"
+            "note": "30% increased Elemental Damage, +5% to all Elemental Resistances"
           },
           {
-            "name": "Pain Attunement",
-            "distance": "d=15",
-            "note": "Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life; Hits against you have 50% more Critical Damage Bonus"
+            "name": "Glaciation",
+            "distance": "d=21",
+            "note": "Damage Penetrates 18% Cold Resistance"
           },
           {
-            "name": "Vigilance",
-            "distance": "d=18 · Anoint",
-            "note": "Anoint: Guilt → Envy → Guilt — 12% increased Block chance / 10 Life gained when you Block / +2% to maximum Block chance"
+            "name": "Endless Blizzard",
+            "distance": "d=21",
+            "note": "+1 to Level of all Cold Skills"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (BigWindyBlaster, Oracle L97)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b24): 36,474 Combined DPS, 68,427 EHP (1,197 Life / 9,069 ES, 100 Spirit).",
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Take Wisdom of the Maji first.",
         "nodes": [
           {
-            "name": "The Unseen Path",
+            "name": "Wisdom of the Maji",
             "distance": "Ascendancy",
-            "note": "Allocated on BigWindyBlaster (Tornado)."
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
           },
           {
-            "name": "Entwined Realities",
+            "name": "Turning of the Seasons",
             "distance": "Ascendancy",
-            "note": "Allocated on BigWindyBlaster (Tornado)."
+            "note": "10% of Damage as Extra Damage of a random Element"
           },
           {
-            "name": "The Lesser Harm",
+            "name": "Reactive Growth",
             "distance": "Ascendancy",
-            "note": "Allocated on BigWindyBlaster (Tornado)."
+            "note": "10% less Elemental Damage taken"
           },
           {
-            "name": "Forced Outcome",
+            "name": "Avatar of Evolution",
             "distance": "Ascendancy",
-            "note": "Allocated on BigWindyBlaster (Tornado)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Grounded in the Earth",
-            "distance": "d=7",
-            "note": "16% increased Skill Effect Duration / 16% increased Stun Threshold"
+            "note": "Double Adaptation Effect"
           }
         ]
       }
     ],
     "progression": [],
     "dontTake": []
-  }
+  },
+  "revision": 2
 }
