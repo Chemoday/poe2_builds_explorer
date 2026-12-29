@@ -52,7 +52,14 @@
     "Deep Cuts II",
     "Blasphemy",
     "Vulnerability",
-    "For Utopia"
+    "For Utopia",
+    "Critical Overload",
+    "Potent Incantation",
+    "Sudden Escalation",
+    "Mind Over Matter",
+    "Wildsurge Incantation",
+    "Eldritch Battery",
+    "Crimson Assault"
   ],
   "flow": [
     [
@@ -95,9 +102,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-blood-mage-exsanguinate-remnants.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: bloodrosaria (Blood Mage L92, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34baa",
+      "kind": "pob"
+    },
     {
       "label": "Mochaletsgooo (Lv97 Blood Mage)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/theMackavelii-0885/Mochaletsgooo",
@@ -109,5 +121,79 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Critical Overload",
+            "distance": "d=10",
+            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": "d=11 · Anoint",
+            "note": "Anoint: Paranoia → Paranoia → Disgust — 30% increased Spell Damage / 5% reduced Cast Speed"
+          },
+          {
+            "name": "Sudden Escalation",
+            "distance": "d=12",
+            "note": "25% increased Spell Damage if you've dealt a Critical Hit Recently / 8% increased Cast Speed if you've dealt a Critical Hit Recently"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Wildsurge Incantation",
+            "distance": "d=14",
+            "note": "Storm and Plant Spells:; • deal 50% more damage; • cost 50% less; • have 75% less duration"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Crimson Assault",
+            "distance": "d=27",
+            "note": "Bleeding you inflict is Aggravated; Base Bleeding Duration is 1 second; 50% more Magnitude of Bleeding you inflict"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (bloodrosaria, Blood Mage L92, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34baa): 16,257 EHP (1,610 Life / 720 ES, 152 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Sanguimancy",
+            "distance": "Ascendancy",
+            "note": "Allocated on bloodrosaria (Exsanguinate)."
+          },
+          {
+            "name": "Vitality Siphon",
+            "distance": "Ascendancy",
+            "note": "Allocated on bloodrosaria (Exsanguinate)."
+          },
+          {
+            "name": "Blood Barbs",
+            "distance": "Ascendancy",
+            "note": "Allocated on bloodrosaria (Exsanguinate)."
+          },
+          {
+            "name": "Sunder the Flesh",
+            "distance": "Ascendancy",
+            "note": "Allocated on bloodrosaria (Exsanguinate)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

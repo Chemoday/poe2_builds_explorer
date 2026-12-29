@@ -30,6 +30,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: КиётакаАянокоджиДербент (Infiltrator L98, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b96",
+      "kind": "pob"
+    },
+    {
       "label": "КиётакаАянокоджиДербент (sc_trade Infiltrator L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/YunoGasai_1337-0600/%D0%9A%D0%B8%D1%91%D1%82%D0%B0%D0%BA%D0%B0%D0%90%D1%8F%D0%BD%D0%BE%D0%BA%D0%BE%D0%B4%D0%B6%D0%B8%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
       "kind": "ninja"
@@ -80,7 +85,11 @@
     "Conceal",
     "Deatheater",
     "Batwing Brume",
-    "Repulsion"
+    "Repulsion",
+    "Mindful Awareness",
+    "Shimmering",
+    "Lasting Anguish",
+    "Blinding Strike"
   ],
   "flow": [
     [
@@ -123,9 +132,78 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-whirling-blades-cadigan-infiltrator.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Mindful Awareness",
+            "distance": "d=7",
+            "note": "24% increased Evasion Rating / 24% increased maximum Energy Shield"
+          },
+          {
+            "name": "Shimmering",
+            "distance": "d=9",
+            "note": "10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed whi…"
+          },
+          {
+            "name": "Lasting Anguish",
+            "distance": "d=10",
+            "note": "25% Surpassing chance to extract an additional Impale / 20% reduced Life Regeneration Rate of targets per Impale you have Extracted from the…"
+          },
+          {
+            "name": "Blinding Strike",
+            "distance": "d=11",
+            "note": "20% increased Attack Damage / 10% increased Blind Effect / 10% increased Stun Buildup"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Dangerous Blossom",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Paranoia → Envy → Isolation — Gain 10% of Damage as Extra Physical Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (КиётакаАянокоджиДербент, Infiltrator L98, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b96): 28,721 EHP (1,485 Life / 2,356 ES, 142 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Allocated on КиётакаАянокоджиДербент (Whirling Blades)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Allocated on КиётакаАянокоджиДербент (Whirling Blades)."
+          },
+          {
+            "name": "Target: Maligaro's Workshop",
+            "distance": "Ascendancy",
+            "note": "Allocated on КиётакаАянокоджиДербент (Whirling Blades)."
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Ascendancy",
+            "note": "Allocated on КиётакаАянокоджиДербент (Whirling Blades)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -46,7 +46,15 @@
     "Close Combat II",
     "Elemental Armament II",
     "Eternal Mark",
-    "Mageblood"
+    "Mageblood",
+    "Flow Like Water",
+    "Step Like Mist",
+    "Crashing Wave",
+    "Essence of the Mountain",
+    "Essence of the Storm",
+    "Honed Blade",
+    "Sunder my Enemies...",
+    "...and I Shall Rage"
   ],
   "flow": [
     [
@@ -90,14 +98,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-invoker-makes-his-own-floor.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Karkus (Invoker L97, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b9d",
+      "kind": "pob"
+    },
     {
       "label": "Karkus (Lv97 Invoker)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/karkuspl-1092/Karkus",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Crashing Wave",
+            "distance": "d=7",
+            "note": "35% increased Damage if you've dealt a Critical Hit in the past 8 seconds"
+          },
+          {
+            "name": "Essence of the Mountain",
+            "distance": "d=7",
+            "note": "Gain 5% of Damage as Extra Cold Damage / 20% increased Freeze Buildup"
+          },
+          {
+            "name": "Essence of the Storm",
+            "distance": "d=7",
+            "note": "Gain 5% of Damage as Extra Lightning Damage / 30% increased chance to Shock"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=15 · Anoint",
+            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Karkus, Invoker L97, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b9d): 59,212 EHP (1,642 Life / 6,534 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "I am the Blizzard...",
+            "distance": "Ascendancy",
+            "note": "Allocated on Karkus (Cyclone)."
+          },
+          {
+            "name": "...and Scatter Them to the Winds",
+            "distance": "Ascendancy",
+            "note": "Allocated on Karkus (Cyclone)."
+          },
+          {
+            "name": "Sunder my Enemies...",
+            "distance": "Ascendancy",
+            "note": "Allocated on Karkus (Cyclone)."
+          },
+          {
+            "name": "...and I Shall Rage",
+            "distance": "Ascendancy",
+            "note": "Allocated on Karkus (Cyclone)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

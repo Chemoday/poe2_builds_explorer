@@ -45,7 +45,14 @@
     "Oathsworn",
     "Rending Dash",
     "Sandblast",
-    "Perforate"
+    "Perforate",
+    "Hard to Kill",
+    "Backup Plan",
+    "Adrenaline Rush",
+    "Bloodletting",
+    "Crushing Verdict",
+    "Gelid Fangs",
+    "Bannerlord"
   ],
   "flow": [
     [
@@ -89,9 +96,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-knight-rain-of-steel-meta.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: BloodBannerBug (Knight L99, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b85",
+      "kind": "pob"
+    },
     {
       "label": "VbuhWithASword (Lv100 Knight)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/danny5907-1872/VbuhWithASword",
@@ -103,5 +115,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+          },
+          {
+            "name": "Adrenaline Rush",
+            "distance": "d=11",
+            "note": "4% increased Movement Speed if you've Killed Recently / 8% increased Attack Speed if you've killed Recently"
+          },
+          {
+            "name": "Bloodletting",
+            "distance": "d=11",
+            "note": "20% increased Attack Damage against Bleeding Enemies / Bleeding you inflict deals damage 10% faster"
+          },
+          {
+            "name": "Crushing Verdict",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Envy → Suffering → Ire — 50% increased Attack Damage / 30% increased Stun Buildup / 5% reduced Attack Speed"
+          },
+          {
+            "name": "Gelid Fangs",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Disgust → Envy → Suffering — Fragment Skills have 35% increased Freeze Buildup / Damage Penetrates 10% of Enemy Elemental Resistances while Shapeshifted"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (BloodBannerBug, Knight L99, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b85): 35,894 EHP (3,951 Life / 0 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Oathsworn",
+            "distance": "Ascendancy",
+            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+          },
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+          },
+          {
+            "name": "Honourbound",
+            "distance": "Ascendancy",
+            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -46,7 +46,15 @@
     "Snipe",
     "Blazing Vortex",
     "Expert Planning",
-    "Mageblood"
+    "Mageblood",
+    "Arcane Archery",
+    "Agile Succession",
+    "Imbibed Power",
+    "Chakra of Thought",
+    "Temporal Mastery",
+    "Target: Cadigan's Forge",
+    "Stolen Sight",
+    "The Grand Heist"
   ],
   "flow": [
     [
@@ -90,9 +98,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-infiltrator-wisdom-lowest-attribute.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Es_ (Infiltrator L99, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b98",
+      "kind": "pob"
+    },
     {
       "label": "MAJINNN (Lv97 Infiltrator)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/maj1nz-3015/MAJINNN",
@@ -104,5 +117,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Arcane Archery",
+            "distance": "d=11",
+            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
+          },
+          {
+            "name": "Agile Succession",
+            "distance": "d=11",
+            "note": "6% increased Attack Speed / 30% increased Evasion Rating if you have Hit an Enemy Recently"
+          },
+          {
+            "name": "Imbibed Power",
+            "distance": "d=12",
+            "note": "6% increased Attack Speed if you've used a Flask in the past 8 seconds / 25% increased Damage if you've used a Life Flask in the past 8 seco…"
+          },
+          {
+            "name": "Chakra of Thought",
+            "distance": "d=16",
+            "note": "15% increased Attack Speed while not on Low Mana / 8% of Damage is taken from Mana before Life"
+          },
+          {
+            "name": "Falcon Technique",
+            "distance": "d=16",
+            "note": "1% increased Attack Speed per 20 Dexterity, up to a maximum of 12%"
+          },
+          {
+            "name": "Temporal Mastery",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Paranoia → Fear → Disgust — 16% increased Cooldown Recovery Rate"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Es_, Infiltrator L99, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b98): 25,349 EHP (2,078 Life / 631 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Allocated on Es_ (Blazing Vortex)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Allocated on Es_ (Blazing Vortex)."
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Ascendancy",
+            "note": "Allocated on Es_ (Blazing Vortex)."
+          },
+          {
+            "name": "Expert Planning",
+            "distance": "Ascendancy",
+            "note": "Allocated on Es_ (Blazing Vortex)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

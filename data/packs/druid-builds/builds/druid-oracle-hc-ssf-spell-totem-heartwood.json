@@ -56,7 +56,11 @@
     "Convalescence",
     "Elemental Weakness",
     "Mana Tempest",
-    "Unleash"
+    "Unleash",
+    "Grounded in the Earth",
+    "Lasting Incantations",
+    "Wasting Casts",
+    "Sling Shots"
   ],
   "flow": [
     [
@@ -98,12 +102,81 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-oracle-hc-ssf-spell-totem-heartwood.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Grounded in the Earth",
+            "distance": "d=7",
+            "note": "16% increased Skill Effect Duration / 16% increased Stun Threshold"
+          },
+          {
+            "name": "Lasting Incantations",
+            "distance": "d=10",
+            "note": "20% increased Spell Damage / 15% increased Skill Effect Duration"
+          },
+          {
+            "name": "Wasting Casts",
+            "distance": "d=10",
+            "note": "15% chance to Hinder Enemies on Hit with Spells / 25% increased Damage with Hits against Hindered Enemies"
+          },
+          {
+            "name": "Sling Shots",
+            "distance": "d=11",
+            "note": "20% increased Projectile Damage / 20% increased chance to inflict Ailments with Projectiles"
+          },
+          {
+            "name": "Elemental Equilibrium",
+            "distance": "d=16",
+            "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea…"
+          },
+          {
+            "name": "Ancestral Bond",
+            "distance": "d=17",
+            "note": "Your Totem Limit is doubled; No Charge requirement for placing Totems; Totems reserve 75 Spirit each"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Tati_OOMa, Oracle L87, hc_ssf)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b84): 16,850 EHP (1,354 Life / 6,023 ES, 342 Spirit).",
+        "nodes": [
+          {
+            "name": "The Unseen Path",
+            "distance": "Ascendancy",
+            "note": "Allocated on Tati_OOMa (Ball Lightning)."
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Allocated on Tati_OOMa (Ball Lightning)."
+          },
+          {
+            "name": "Unnamed Heartwood",
+            "distance": "Ascendancy",
+            "note": "Allocated on Tati_OOMa (Ball Lightning)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Tati_OOMa (Oracle L87, hc_ssf)",
+      "url": "https://poe.ninja/poe2/pob/34b84",
+      "kind": "pob"
+    },
     {
       "label": "Tati_OOMa (Oracle L87 hc_ssf, 0 uniques, 16.8k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/Tatiantel2-6350/Tati_OOMa",

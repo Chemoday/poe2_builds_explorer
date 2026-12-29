@@ -43,7 +43,17 @@
     "Lightning Warp",
     "Stormwalker",
     "Flamewalker",
-    "Cast on Elemental Ailment"
+    "Cast on Elemental Ailment",
+    "Pure Energy",
+    "Dampening Shield",
+    "Practiced Signs",
+    "Mind Over Matter",
+    "Whispers of Doom",
+    "Arcane Intensity",
+    "Tempest Caller",
+    "Multiplying Squalls",
+    "Refracted Infusion",
+    "Storm's Recollection"
   ],
   "flow": [
     [
@@ -87,14 +97,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-stormweaver-eye-of-winter-gallery.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: PokotanFirst (Stormweaver L97, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba0",
+      "kind": "pob"
+    },
     {
       "label": "PokotanFirst (Lv97 Stormweaver)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/pokotarun-3402/PokotanFirst",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+          },
+          {
+            "name": "Practiced Signs",
+            "distance": "d=7",
+            "note": "8% increased Cast Speed"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          },
+          {
+            "name": "Arcane Intensity",
+            "distance": "d=16 · Anoint",
+            "note": "Anoint: Disgust → Fear → Despair — 3% increased Spell Damage per 100 maximum Mana"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (PokotanFirst, Stormweaver L97, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba0): 12,244 EHP (1,425 Life / 5,305 ES, 218 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Tempest Caller",
+            "distance": "Ascendancy",
+            "note": "Allocated on PokotanFirst (Firestorm)."
+          },
+          {
+            "name": "Multiplying Squalls",
+            "distance": "Ascendancy",
+            "note": "Allocated on PokotanFirst (Firestorm)."
+          },
+          {
+            "name": "Refracted Infusion",
+            "distance": "Ascendancy",
+            "note": "Allocated on PokotanFirst (Firestorm)."
+          },
+          {
+            "name": "Storm's Recollection",
+            "distance": "Ascendancy",
+            "note": "Allocated on PokotanFirst (Firestorm)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

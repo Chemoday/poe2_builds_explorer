@@ -45,7 +45,17 @@
     "Zerphi's Infamy",
     "Expanse",
     "Heft",
-    "Brutality II"
+    "Brutality II",
+    "Vile Wounds",
+    "Crippling Toxins",
+    "Imbibed Power",
+    "Lasting Toxins",
+    "Low Tolerance",
+    "Instilled Venom",
+    "Relentless Pursuit",
+    "Overwhelming Toxicity",
+    "Enduring Elixirs",
+    "Running Assault"
   ],
   "flow": [
     [
@@ -89,14 +99,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-pathfinder-sand-and-blade-vortex.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: SPIN_on_Dic_to_WIN (Pathfinder L96, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba5",
+      "kind": "pob"
+    },
     {
       "label": "SPIN_on_Dic_to_WIN (Lv96 Pathfinder)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/kippman16-6378/SPIN_on_Dic_to_WIN",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Vile Wounds",
+            "distance": "d=7",
+            "note": "33% increased Damage with Hits against Enemies affected by Ailments"
+          },
+          {
+            "name": "Crippling Toxins",
+            "distance": "d=11",
+            "note": "25% increased Magnitude of Poison you inflict / 25% chance for Attacks to Maim on Hit against Poisoned Enemies"
+          },
+          {
+            "name": "Imbibed Power",
+            "distance": "d=11",
+            "note": "6% increased Attack Speed if you've used a Flask in the past 8 seconds / 25% increased Damage if you've used a Life Flask in the past 8 seco…"
+          },
+          {
+            "name": "Lasting Toxins",
+            "distance": "d=12",
+            "note": "40% increased Poison Duration / 10% increased Skill Effect Duration"
+          },
+          {
+            "name": "Low Tolerance",
+            "distance": "d=13",
+            "note": "60% increased Magnitude of Poison you inflict on targets that are not Poisoned"
+          },
+          {
+            "name": "Instilled Venom",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Fear → Despair → Suffering — 10% chance to Wither on Hit for 4 seconds per Necrotic Poison on targets / 15% increased Poison Duration"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (SPIN_on_Dic_to_WIN, Pathfinder L96, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba5): 9,563 EHP (2,285 Life / 161 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Relentless Pursuit",
+            "distance": "Ascendancy",
+            "note": "Allocated on SPIN_on_Dic_to_WIN (Viper's Bite)."
+          },
+          {
+            "name": "Overwhelming Toxicity",
+            "distance": "Ascendancy",
+            "note": "Allocated on SPIN_on_Dic_to_WIN (Viper's Bite)."
+          },
+          {
+            "name": "Enduring Elixirs",
+            "distance": "Ascendancy",
+            "note": "Allocated on SPIN_on_Dic_to_WIN (Viper's Bite)."
+          },
+          {
+            "name": "Running Assault",
+            "distance": "Ascendancy",
+            "note": "Allocated on SPIN_on_Dic_to_WIN (Viper's Bite)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

@@ -41,7 +41,17 @@
     "Cyclone",
     "Fan The Flames II",
     "Flamewalker",
-    "Wake of Destruction"
+    "Wake of Destruction",
+    "Backup Plan",
+    "Devastation",
+    "Full Counter",
+    "Colossal Weapon",
+    "Iron Reflexes",
+    "Sanguine Rite",
+    "Formative Years",
+    "Weapon Mastery: Ruin",
+    "Traditions of Combat",
+    "Weapon Mastery: Determination"
   ],
   "flow": [
     [
@@ -85,14 +95,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ground-master-fire-trail-fan-the-flames.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Spinandwinning (Master at Arms L98, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b9e",
+      "kind": "pob"
+    },
     {
       "label": "Spinandwinning (Lv98 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DavidsHepp-5925/Spinandwinning",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+          },
+          {
+            "name": "Devastation",
+            "distance": "d=9",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Full Counter",
+            "distance": "d=9",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          },
+          {
+            "name": "Colossal Weapon",
+            "distance": "d=11",
+            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Sanguine Rite",
+            "distance": "d=18 · Anoint",
+            "note": "Anoint: Disgust → Disgust → Paranoia — Gain 1 Satiated each second while standing on Blood Ground"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Spinandwinning, Master at Arms L98, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b9e): 26,649 EHP (2,459 Life / 0 ES, 229 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on Spinandwinning (Cyclone)."
+          },
+          {
+            "name": "Weapon Mastery: Ruin",
+            "distance": "Ascendancy",
+            "note": "Allocated on Spinandwinning (Cyclone)."
+          },
+          {
+            "name": "Traditions of Combat",
+            "distance": "Ascendancy",
+            "note": "Allocated on Spinandwinning (Cyclone)."
+          },
+          {
+            "name": "Weapon Mastery: Determination",
+            "distance": "Ascendancy",
+            "note": "Allocated on Spinandwinning (Cyclone)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

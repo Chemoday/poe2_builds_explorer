@@ -47,7 +47,16 @@
     "Skyfall",
     "The Hollow Mask",
     "Explosive Transmutation",
-    "Kalandra's Touch"
+    "Kalandra's Touch",
+    "Step Like Mist",
+    "Essence of the Mountain",
+    "Conservative Casting",
+    "Zone of Control",
+    "Breath of Lightning",
+    "Dominion",
+    "Waking Dream",
+    "Lucid Dreaming",
+    "Chayula's Gift"
   ],
   "flow": [
     [
@@ -91,14 +100,83 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ward-acolyte-wolves-die-comets-fall.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: TheFourthOne (Acolyte of Chayula L98, chase ref: Kalandra's Touch, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba8",
+      "kind": "pob"
+    },
     {
       "label": "TheFourthOne (Lv98 Acolyte of Chayula)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/PoWeRofGreeD-7404/TheFourthOne",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Essence of the Mountain",
+            "distance": "d=7",
+            "note": "Gain 5% of Damage as Extra Cold Damage / 20% increased Freeze Buildup"
+          },
+          {
+            "name": "Conservative Casting",
+            "distance": "d=11",
+            "note": "20% increased Mana Regeneration Rate / 15% increased Mana Cost Efficiency"
+          },
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "10% increased Curse Magnitudes / 20% increased Area of Effect of Curses / Enemies you Curse are Hindered, with 15% reduced Movement Speed"
+          },
+          {
+            "name": "Breath of Lightning",
+            "distance": "d=15 · Anoint",
+            "note": "Anoint: Disgust → Paranoia → Isolation — Damage Penetrates 15% Lightning Resistance / +10 to Dexterity"
+          },
+          {
+            "name": "Dominion",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Contempt → Suffering → Isolation — Archon Buffs have no recovery period after you lose one / 66% less effect of Archon Buffs on you"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (TheFourthOne, Acolyte of Chayula L98, chase ref: Kalandra's Touch, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba8): 16,934 EHP (2,099 Life / 205 ES, 149 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Waking Dream",
+            "distance": "Ascendancy",
+            "note": "Allocated on TheFourthOne (Wolf Pack)."
+          },
+          {
+            "name": "Lucid Dreaming",
+            "distance": "Ascendancy",
+            "note": "Allocated on TheFourthOne (Wolf Pack)."
+          },
+          {
+            "name": "Chayula's Gift",
+            "distance": "Ascendancy",
+            "note": "Allocated on TheFourthOne (Wolf Pack)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

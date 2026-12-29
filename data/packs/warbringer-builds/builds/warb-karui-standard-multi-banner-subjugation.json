@@ -14,7 +14,9 @@
     "Smith of Kitava"
   ],
   "category": "elemental",
-  "secondaryCategories": ["tech"],
+  "secondaryCategories": [
+    "tech"
+  ],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
@@ -28,6 +30,11 @@
     "Cross-Class"
   ],
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Hiddenpoolchamp (Knight L97, chase ref: Headhunter, tree only, cross-class ref)",
+      "url": "https://poe.ninja/poe2/pob/34b86",
+      "kind": "pob"
+    },
     {
       "label": "Hiddenpoolchamp (Duelist/Knight sc_trade War Banner)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/_Marejo_-2203/Hiddenpoolchamp",
@@ -69,7 +76,16 @@
     "Call Upon the Deep",
     "Knight of Izaro",
     "Glory",
-    "Karui Standard"
+    "Karui Standard",
+    "Paranoia",
+    "Sturdy Metal",
+    "Brutal",
+    "Iron Reflexes",
+    "Giant's Blood",
+    "Tribal Fury",
+    "Bannerlord",
+    "Esteemed Mentor",
+    "Lead the Crusade"
   ],
   "flow": [
     [
@@ -111,9 +127,73 @@
     "source": "warbringer-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/warb-karui-standard-multi-banner-subjugation.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Paranoia",
+            "distance": "d=11",
+            "note": "50% increased Surrounded Area of Effect"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=11",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Brutal",
+            "distance": "d=13",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Tribal Fury",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Isolation → Ire → Isolation — Strikes deal Splash Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Hiddenpoolchamp, Knight L97, chase ref: Headhunter, tree only, cross-class ref)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b86): 10,576 EHP (2,165 Life / 0 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hiddenpoolchamp (Eviscerate)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hiddenpoolchamp (Eviscerate)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hiddenpoolchamp (Eviscerate)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

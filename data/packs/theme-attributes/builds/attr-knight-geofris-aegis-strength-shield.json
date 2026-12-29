@@ -44,7 +44,16 @@
     "Polymathy",
     "Zealot's Oath",
     "Astramentis",
-    "Trusted Kinship"
+    "Trusted Kinship",
+    "Blade Catcher",
+    "Beef",
+    "Nourishing Ally",
+    "Emergency Aid",
+    "Gigantic Following",
+    "Bannerlord",
+    "Esteemed Mentor",
+    "Lead the Crusade",
+    "Righteous Bastion"
   ],
   "flow": [
     [
@@ -89,9 +98,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-knight-geofris-aegis-strength-shield.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Fubgun__CL (Knight L99, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b9a",
+      "kind": "pob"
+    },
     {
       "label": "Sir_Tomnus (Lv100 Knight)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tomnus-1549/Sir_Tomnus",
@@ -103,5 +117,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blade Catcher",
+            "distance": "d=14",
+            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
+          },
+          {
+            "name": "Beef",
+            "distance": "d=15",
+            "note": "+25 to Strength"
+          },
+          {
+            "name": "Nourishing Ally",
+            "distance": "d=15",
+            "note": "20% increased Life Recovery Rate while your Companion is in your Presence / Companions have 20% increased maximum Life"
+          },
+          {
+            "name": "Emergency Aid",
+            "distance": "d=17",
+            "note": "Your Companions use your Life Flasks when reaching Low Life"
+          },
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=20",
+            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-…"
+          },
+          {
+            "name": "Gigantic Following",
+            "distance": "d=35 · Anoint",
+            "note": "Anoint: Envy → Guilt → Isolation — Your Minions are Gigantic / 25% reduced Reservation Efficiency of Minion Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Fubgun__CL, Knight L99, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b9a): 64,741 EHP (3,427 Life / 2,428 ES, 212 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on Fubgun__CL (Shield Wall)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on Fubgun__CL (Shield Wall)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on Fubgun__CL (Shield Wall)."
+          },
+          {
+            "name": "Righteous Bastion",
+            "distance": "Ascendancy",
+            "note": "Allocated on Fubgun__CL (Shield Wall)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

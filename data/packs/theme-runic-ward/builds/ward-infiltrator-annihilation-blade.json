@@ -37,7 +37,16 @@
     "Target: Cadigan's Forge",
     "Remnants of Kalguur",
     "Runic Infusion",
-    "Whirling Blades"
+    "Whirling Blades",
+    "Mindful Awareness",
+    "Shimmering",
+    "Lasting Anguish",
+    "Subterfuge Mask",
+    "Low Tolerance",
+    "Rapier",
+    "Stolen Sight",
+    "Target: Maligaro's Workshop",
+    "The Grand Heist"
   ],
   "flow": [
     [
@@ -81,14 +90,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ward-infiltrator-annihilation-blade.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: ENTERNALNIGHT (Infiltrator L97, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba9",
+      "kind": "pob"
+    },
     {
       "label": "ENTERNALNIGHT (Lv97 Infiltrator)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/leagueofwibu-5865/ENTERNALNIGHT",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Mindful Awareness",
+            "distance": "d=7",
+            "note": "24% increased Evasion Rating / 24% increased maximum Energy Shield"
+          },
+          {
+            "name": "Shimmering",
+            "distance": "d=9",
+            "note": "10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed whi…"
+          },
+          {
+            "name": "Lasting Anguish",
+            "distance": "d=10",
+            "note": "25% Surpassing chance to extract an additional Impale / 20% reduced Life Regeneration Rate of targets per Impale you have Extracted from the…"
+          },
+          {
+            "name": "Subterfuge Mask",
+            "distance": "d=12",
+            "note": "+1 to Evasion Rating per 1 Item Energy Shield on Equipped Helmet"
+          },
+          {
+            "name": "Low Tolerance",
+            "distance": "d=13",
+            "note": "60% increased Magnitude of Poison you inflict on targets that are not Poisoned"
+          },
+          {
+            "name": "Rapier",
+            "distance": "d=31 · Anoint",
+            "note": "Anoint: Fear → Ire → Disgust — 30% increased Critical Damage Bonus with One Handed Melee Weapons / +0.2 metres to Melee Strike Range with One Handed Weapons"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (ENTERNALNIGHT, Infiltrator L97, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba9): 58,944 EHP (1,868 Life / 3,463 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Allocated on ENTERNALNIGHT (Viper Strike)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Allocated on ENTERNALNIGHT (Viper Strike)."
+          },
+          {
+            "name": "Target: Maligaro's Workshop",
+            "distance": "Ascendancy",
+            "note": "Allocated on ENTERNALNIGHT (Viper Strike)."
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Ascendancy",
+            "note": "Allocated on ENTERNALNIGHT (Viper Strike)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

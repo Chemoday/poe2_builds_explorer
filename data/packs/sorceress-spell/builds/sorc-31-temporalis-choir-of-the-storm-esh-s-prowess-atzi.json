@@ -13,7 +13,10 @@
     "Chronomancer"
   ],
   "category": "trigger",
-  "secondaryCategories": ["elemental", "tech"],
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
   "round": "R3",
   "isNewPatch": true,
   "status": "partial",
@@ -54,7 +57,15 @@
     "Phased Form",
     "Execute III",
     "Spell Cascade",
-    "Deliberation"
+    "Deliberation",
+    "Scarred Faith",
+    "Archon of the Storm",
+    "Zarokh's Gift",
+    "Dominion",
+    "The Unseen Path",
+    "Entwined Realities",
+    "The Lesser Harm",
+    "Forced Outcome"
   ],
   "flow": [
     [
@@ -95,12 +106,86 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-31-temporalis-choir-of-the-storm-esh-s-prowess-atzi.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Scarred Faith",
+            "distance": "d=9",
+            "note": "5% of Physical Damage prevented Recouped as Energy Shield per monster Power; Energy Shield does not Recharge; You cannot Recover Energy Shie…"
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=21",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Archon of the Storm",
+            "distance": "d=23 · Anoint",
+            "note": "Anoint: Fear → Isolation → Guilt — Gain Elemental Archon after spending 100% of your Maximum Mana"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          },
+          {
+            "name": "Dominion",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Contempt → Suffering → Isolation — Archon Buffs have no recovery period after you lose one / 66% less effect of Archon Buffs on you"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (드루한판, Oracle L96, chase ref: Kalandra's Touch, Mageblood, Rite of Passage, Temporalis, Voices, tree only, cross-class ref)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b97): 9,291 EHP (1,325 Life / 0 ES, 181 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "The Unseen Path",
+            "distance": "Ascendancy",
+            "note": "Allocated on 드루한판 (Lightning Bolt)."
+          },
+          {
+            "name": "Entwined Realities",
+            "distance": "Ascendancy",
+            "note": "Allocated on 드루한판 (Lightning Bolt)."
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Allocated on 드루한판 (Lightning Bolt)."
+          },
+          {
+            "name": "Forced Outcome",
+            "distance": "Ascendancy",
+            "note": "Allocated on 드루한판 (Lightning Bolt)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: 드루한판 (Oracle L96, chase ref: Kalandra's Touch, Mageblood, Rite of Passage, Temporalis, Voices, tree only, cross-class ref)",
+      "url": "https://poe.ninja/poe2/pob/34b97",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: 드루한판 (Oracle L96)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EC%A0%84%EC%82%AC%EB%9D%BC%EA%B4%9C%EC%B0%AC%EC%95%84-4504/%EB%93%9C%EB%A3%A8%ED%95%9C%ED%8C%90",

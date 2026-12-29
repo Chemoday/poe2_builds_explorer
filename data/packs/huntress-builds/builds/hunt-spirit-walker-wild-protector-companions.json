@@ -29,6 +29,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: Hantersha (Spirit Walker L96, chase ref: Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b89",
+      "kind": "pob"
+    },
+    {
       "label": "Hantersha (Spirit Walker L96, 14.5k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/dred249-2230/Hantersha",
       "kind": "ninja"
@@ -57,7 +62,12 @@
     "Treefingers",
     "Tame Beast",
     "Trusted Kinship",
-    "Grasp of Undeath"
+    "Grasp of Undeath",
+    "Blur",
+    "Escape Velocity",
+    "Intense Dose",
+    "Bond of the Cat",
+    "Warlord Leader"
   ],
   "flow": [
     [
@@ -96,7 +106,76 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-spirit-walker-wild-protector-companions.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          },
+          {
+            "name": "Intense Dose",
+            "distance": "d=11",
+            "note": "20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies"
+          },
+          {
+            "name": "Bond of the Cat",
+            "distance": "d=13",
+            "note": "Companions have 20% increased Movement Speed / 5% reduced Movement Speed Penalty from using Skills while moving"
+          },
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=16",
+            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-…"
+          },
+          {
+            "name": "Warlord Leader",
+            "distance": "d=23 · Anoint",
+            "note": "Anoint: Fear → Fear → Paranoia — 40% increased Presence Area of Effect / Allies in your Presence deal 40% increased Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Hantersha, Spirit Walker L96, chase ref: Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b89): 14,452 EHP (1,642 Life / 447 ES, 271 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "The Mórrigan's Balance",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hantersha (Wild Protector)."
+          },
+          {
+            "name": "The Natural Order",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hantersha (Wild Protector)."
+          },
+          {
+            "name": "Idolatry",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hantersha (Wild Protector)."
+          },
+          {
+            "name": "Wild Protector",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hantersha (Wild Protector)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

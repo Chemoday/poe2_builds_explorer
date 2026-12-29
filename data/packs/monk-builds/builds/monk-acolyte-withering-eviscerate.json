@@ -50,7 +50,15 @@
     "Withering Touch",
     "Sap of Nightmares",
     "Morior Invictus",
-    "Benevolence"
+    "Benevolence",
+    "Flow Like Water",
+    "Step Like Mist",
+    "Flow State",
+    "Chaos Inoculation",
+    "Withering Disintegration",
+    "Crystallised Immunities",
+    "Threads of Chaos",
+    "Waking Dream"
   ],
   "flow": [
     [
@@ -93,14 +101,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-acolyte-withering-eviscerate.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: 림크리트_ (Acolyte of Chayula L98, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8b",
+      "kind": "pob"
+    },
     {
       "label": "림크리트_ (Lv98 Acolyte of Chayula)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EB%85%B8%EC%9D%B8%EC%9D%84%EB%AC%B6%EC%9C%BC%EB%A9%B4%ED%83%80%EC%9D%B4%ED%8B%80-6519/%EB%A6%BC%ED%81%AC%EB%A6%AC%ED%8A%B8_",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Flow State",
+            "distance": "d=7",
+            "note": "5% increased Skill Speed / 15% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Crystallised Immunities",
+            "distance": "d=29 · Anoint",
+            "note": "Anoint: Isolation → Isolation → Suffering — Gain immunity to an Elemental Ailment if you have more socketed Support Gems of one colour than any other:; • Red: Ignite; • Green: Shock; •…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (림크리트_, Acolyte of Chayula L98, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b8b): 71,550 EHP (1 Life / 9,565 ES, 169 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Threads of Chaos",
+            "distance": "Ascendancy",
+            "note": "Allocated on 림크리트_ (Eviscerate)."
+          },
+          {
+            "name": "Sap of Nightmares",
+            "distance": "Ascendancy",
+            "note": "Allocated on 림크리트_ (Eviscerate)."
+          },
+          {
+            "name": "Waking Dream",
+            "distance": "Ascendancy",
+            "note": "Allocated on 림크리트_ (Eviscerate)."
+          },
+          {
+            "name": "Lucid Dreaming",
+            "distance": "Ascendancy",
+            "note": "Allocated on 림크리트_ (Eviscerate)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

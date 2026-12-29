@@ -12,7 +12,10 @@
     "Pathfinder"
   ],
   "category": "popular",
-  "secondaryCategories": ["chaos", "physical"],
+  "secondaryCategories": [
+    "chaos",
+    "physical"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -56,7 +59,14 @@
     "Repulsion",
     "Overwhelming Toxicity",
     "Relentless Pursuit",
-    "Running Assault"
+    "Running Assault",
+    "Honed Instincts",
+    "Vile Wounds",
+    "Crippling Toxins",
+    "Intense Dose",
+    "Lasting Toxins",
+    "Path Seeker",
+    "Path of the Warrior"
   ],
   "flow": [
     [
@@ -100,12 +110,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-105-blade-vortex-vipers-bite-pathfinder.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Honed Instincts",
+            "distance": "d=5",
+            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Vile Wounds",
+            "distance": "d=7",
+            "note": "33% increased Damage with Hits against Enemies affected by Ailments"
+          },
+          {
+            "name": "Crippling Toxins",
+            "distance": "d=11",
+            "note": "25% increased Magnitude of Poison you inflict / 25% chance for Attacks to Maim on Hit against Poisoned Enemies"
+          },
+          {
+            "name": "Intense Dose",
+            "distance": "d=11",
+            "note": "20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies"
+          },
+          {
+            "name": "Lasting Toxins",
+            "distance": "d=12",
+            "note": "40% increased Poison Duration / 10% increased Skill Effect Duration"
+          },
+          {
+            "name": "Instilled Venom",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Fear → Despair → Suffering — 10% chance to Wither on Hit for 4 seconds per Necrotic Poison on targets / 15% increased Poison Duration"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (scudfinder, Pathfinder L97, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b90): 9,768 EHP (2,424 Life / 91 ES, 161 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Path Seeker",
+            "distance": "Ascendancy",
+            "note": "Allocated on scudfinder (Viper's Bite)."
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "Ascendancy",
+            "note": "Allocated on scudfinder (Viper's Bite)."
+          },
+          {
+            "name": "Overwhelming Toxicity",
+            "distance": "Ascendancy",
+            "note": "Allocated on scudfinder (Viper's Bite)."
+          },
+          {
+            "name": "Path of the Warrior",
+            "distance": "Ascendancy",
+            "note": "Allocated on scudfinder (Viper's Bite)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: scudfinder (Pathfinder L97, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b90",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: scudfinder (Pathfinder L97)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/irvs-7729/scudfinder",

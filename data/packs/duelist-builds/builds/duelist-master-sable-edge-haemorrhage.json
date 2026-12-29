@@ -44,7 +44,15 @@
     "Fortifying Blood",
     "Staggering Wounds",
     "Perfectly Placed Knife",
-    "Feasting Blade"
+    "Feasting Blade",
+    "Full Counter",
+    "Iron Reflexes",
+    "Giant's Blood",
+    "Craving Slaughter",
+    "Vaal Artefacts",
+    "Weapon Mastery: Conviction",
+    "Formative Years",
+    "Weapon Mastery: Ruin"
   ],
   "flow": [
     [
@@ -88,14 +96,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-master-sable-edge-haemorrhage.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Atziris_First_Cousin (Master at Arms L97, chase ref: Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b88",
+      "kind": "pob"
+    },
     {
       "label": "Atziris_First_Cousin (Lv97 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/martindzhonov-5698/Atziris_First_Cousin",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Full Counter",
+            "distance": "d=9",
+            "note": "30% increased Parried Debuff Duration / 20% increased Parry Hit Area of Effect"
+          },
+          {
+            "name": "Fortifying Blood",
+            "distance": "d=10",
+            "note": "40% increased Armour and Evasion Rating while Leeching / 15% increased amount of Life Leeched"
+          },
+          {
+            "name": "Bloodletting",
+            "distance": "d=11",
+            "note": "20% increased Attack Damage against Bleeding Enemies / Bleeding you inflict deals damage 10% faster"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Craving Slaughter",
+            "distance": "d=27 · Anoint",
+            "note": "Anoint: Ire → Despair → Fear — +15 maximum Rage if you've used a Skill that Requires Glory in the past 20 seconds"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Atziris_First_Cousin, Master at Arms L97, chase ref: Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b88): 85,143 EHP (5,133 Life / 457 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Vaal Artefacts",
+            "distance": "Ascendancy",
+            "note": "Allocated on Atziris_First_Cousin (Sword Slash)."
+          },
+          {
+            "name": "Weapon Mastery: Conviction",
+            "distance": "Ascendancy",
+            "note": "Allocated on Atziris_First_Cousin (Sword Slash)."
+          },
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on Atziris_First_Cousin (Sword Slash)."
+          },
+          {
+            "name": "Weapon Mastery: Ruin",
+            "distance": "Ascendancy",
+            "note": "Allocated on Atziris_First_Cousin (Sword Slash)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

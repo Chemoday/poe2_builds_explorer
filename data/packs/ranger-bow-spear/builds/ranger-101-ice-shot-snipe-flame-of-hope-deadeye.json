@@ -12,7 +12,10 @@
     "Deadeye"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "bow"],
+  "secondaryCategories": [
+    "elemental",
+    "bow"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -61,7 +64,14 @@
     "Projected Mirage",
     "Cadiro's Gambit",
     "Tornado Shot",
-    "Avatar of Fire"
+    "Avatar of Fire",
+    "Honed Instincts",
+    "Clean Shot",
+    "Step Like Mist",
+    "Escape Velocity",
+    "Essence of the Mountain",
+    "Illuminated Crown",
+    "Called Shots"
   ],
   "flow": [
     [
@@ -106,12 +116,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-101-ice-shot-snipe-flame-of-hope-deadeye.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Honed Instincts",
+            "distance": "d=5",
+            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Clean Shot",
+            "distance": "d=7",
+            "note": "+15% Surpassing chance to Pierce a target / 15% increased Projectile Damage"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=9",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          },
+          {
+            "name": "Essence of the Mountain",
+            "distance": "d=11",
+            "note": "Gain 5% of Damage as Extra Cold Damage / 20% increased Freeze Buildup"
+          },
+          {
+            "name": "Illuminated Crown",
+            "distance": "d=27 · Anoint",
+            "note": "Anoint: Suffering → Paranoia → Suffering — 70% increased Energy Shield from Equipped Helmet / 20% increased Light Radius"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (BowsForever, Deadeye L98, chase ref: Kalandra's Touch, Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b8d): 60,707 EHP (1,493 Life / 4,535 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Mirage Deadeye",
+            "distance": "Ascendancy",
+            "note": "Allocated on BowsForever (Ice Shot)."
+          },
+          {
+            "name": "Endless Munitions",
+            "distance": "Ascendancy",
+            "note": "Allocated on BowsForever (Ice Shot)."
+          },
+          {
+            "name": "Projectile Proximity Specialisation",
+            "distance": "Ascendancy",
+            "note": "Allocated on BowsForever (Ice Shot)."
+          },
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Allocated on BowsForever (Ice Shot)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: BowsForever (Deadeye L98, chase ref: Kalandra's Touch, Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8d",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: BowsForever (Deadeye L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/siz3-6003/BowsForever",

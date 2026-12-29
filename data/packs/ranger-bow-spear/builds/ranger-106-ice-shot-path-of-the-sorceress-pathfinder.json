@@ -12,7 +12,10 @@
     "Pathfinder"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "bow"],
+  "secondaryCategories": [
+    "elemental",
+    "bow"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -54,7 +57,12 @@
     "Endless Munitions",
     "Gathering Winds",
     "Projectile Proximity Specialisation",
-    "Avatar of Fire"
+    "Avatar of Fire",
+    "Blur",
+    "Honed Instincts",
+    "Material Solidification",
+    "Inner Faith",
+    "Zarokh's Gift"
   ],
   "flow": [
     [
@@ -97,12 +105,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-106-ice-shot-path-of-the-sorceress-pathfinder.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Honed Instincts",
+            "distance": "d=5",
+            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Arcane Archery",
+            "distance": "d=11",
+            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
+          },
+          {
+            "name": "Material Solidification",
+            "distance": "d=16 · Anoint",
+            "note": "Anoint: Envy → Envy → Isolation — Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour"
+          },
+          {
+            "name": "Inner Faith",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Envy → Greed → Isolation — 20% increased Evasion Rating / 20% increased maximum Energy Shield / 25% reduced effect of Curses on you"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (JieozuCW, Pathfinder L99, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b91): 87,286 EHP (1,453 Life / 3,978 ES, 220 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Path of the Sorceress",
+            "distance": "Ascendancy",
+            "note": "Allocated on JieozuCW (Ice Shot)."
+          },
+          {
+            "name": "Path Seeker",
+            "distance": "Ascendancy",
+            "note": "Allocated on JieozuCW (Ice Shot)."
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "Ascendancy",
+            "note": "Allocated on JieozuCW (Ice Shot)."
+          },
+          {
+            "name": "Traveller's Wisdom",
+            "distance": "Ascendancy",
+            "note": "Allocated on JieozuCW (Ice Shot)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: JieozuCW (Pathfinder L99, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b91",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: JieozuCW (Pathfinder L99)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jiezou-1622/JieozuCW",

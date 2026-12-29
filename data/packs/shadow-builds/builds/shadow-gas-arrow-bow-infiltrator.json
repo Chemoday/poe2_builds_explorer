@@ -12,7 +12,11 @@
     "Infiltrator"
   ],
   "category": "popular",
-  "secondaryCategories": ["chaos", "bow", "tech"],
+  "secondaryCategories": [
+    "chaos",
+    "bow",
+    "tech"
+  ],
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
@@ -27,6 +31,11 @@
     "Chase Unique"
   ],
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Ezomyte_Kimchi (Infiltrator L98, chase ref: Mageblood, Rite of Passage, Voices, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b94",
+      "kind": "pob"
+    },
     {
       "label": "Ezomyte_Kimchi (sc_trade Infiltrator L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EB%91%90%EB%B6%80%EC%99%80%EC%BD%A9%EC%A6%99-7220/Ezomyte_Kimchi",
@@ -78,7 +87,12 @@
     "Kalisa's Crescendo",
     "Khatal's Rejuvenation",
     "Elemental Armament II",
-    "Perfect Glacial Rune"
+    "Perfect Glacial Rune",
+    "Mindful Awareness",
+    "Shimmering",
+    "Illuminated Crown",
+    "Chakra of Sight",
+    "Zarokh's Gift"
   ],
   "flow": [
     [
@@ -121,9 +135,78 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-gas-arrow-bow-infiltrator.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Mindful Awareness",
+            "distance": "d=7",
+            "note": "24% increased Evasion Rating / 24% increased maximum Energy Shield"
+          },
+          {
+            "name": "Shimmering",
+            "distance": "d=9",
+            "note": "10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed whi…"
+          },
+          {
+            "name": "Arcane Archery",
+            "distance": "d=11",
+            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
+          },
+          {
+            "name": "Illuminated Crown",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Suffering → Paranoia → Suffering — 70% increased Energy Shield from Equipped Helmet / 20% increased Light Radius"
+          },
+          {
+            "name": "Chakra of Sight",
+            "distance": "d=20 · Anoint",
+            "note": "Anoint: Despair → Despair → Disgust — Cannot be Blinded / 30% increased Light Radius"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Ezomyte_Kimchi, Infiltrator L98, chase ref: Mageblood, Rite of Passage, Voices, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b94): 20,736 EHP (1,466 Life / 2,828 ES, 145 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Allocated on Ezomyte_Kimchi (Gas Arrow)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Allocated on Ezomyte_Kimchi (Gas Arrow)."
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Ascendancy",
+            "note": "Allocated on Ezomyte_Kimchi (Gas Arrow)."
+          },
+          {
+            "name": "Expert Planning",
+            "distance": "Ascendancy",
+            "note": "Allocated on Ezomyte_Kimchi (Gas Arrow)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

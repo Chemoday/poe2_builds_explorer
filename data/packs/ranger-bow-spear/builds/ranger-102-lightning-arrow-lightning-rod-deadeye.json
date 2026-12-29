@@ -12,7 +12,10 @@
     "Deadeye"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "bow"],
+  "secondaryCategories": [
+    "elemental",
+    "bow"
+  ],
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
@@ -52,7 +55,12 @@
     "Gathering Winds",
     "Arcane Archery",
     "Runeseeker's Call",
-    "Avatar of Fire"
+    "Avatar of Fire",
+    "Blur",
+    "Step Like Mist",
+    "Escape Velocity",
+    "Defiance",
+    "Zarokh's Gift"
   ],
   "flow": [
     [
@@ -96,12 +104,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-102-lightning-arrow-lightning-rod-deadeye.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=9",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Arcane Archery",
+            "distance": "d=11",
+            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
+          },
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          },
+          {
+            "name": "Defiance",
+            "distance": "d=16 · Anoint",
+            "note": "Anoint: Envy → Guilt → Ire — 20% increased Armour and Evasion Rating / 80% increased Armour and Evasion Rating when on Low Life"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (SugarLyfe, Deadeye L98, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b8e): 26,299 EHP (1,567 Life / 4,157 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Gathering Winds",
+            "distance": "Ascendancy",
+            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+          },
+          {
+            "name": "Mirage Deadeye",
+            "distance": "Ascendancy",
+            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+          },
+          {
+            "name": "Endless Munitions",
+            "distance": "Ascendancy",
+            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+          },
+          {
+            "name": "Projectile Proximity Specialisation",
+            "distance": "Ascendancy",
+            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: SugarLyfe (Deadeye L98, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8e",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: SugarLyfe (Deadeye L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SugarLeap-2652/SugarLyfe",

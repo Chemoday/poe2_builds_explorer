@@ -50,7 +50,12 @@
     "Giant's Blood",
     "Iron Reflexes",
     "Romira's Requital",
-    "Shock"
+    "Shock",
+    "Paranoia",
+    "Sturdy Metal",
+    "Brutal",
+    "Tribal Fury",
+    "Lead the Crusade"
   ],
   "flow": [
     [
@@ -93,14 +98,83 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-knight-squire-eviscerate.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Hiddenpoolchamp (Knight L97, chase ref: Headhunter, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b86",
+      "kind": "pob"
+    },
     {
       "label": "Hiddenpoolchamp (Lv97 Knight)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/_Marejo_-2203/Hiddenpoolchamp",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Paranoia",
+            "distance": "d=11",
+            "note": "50% increased Surrounded Area of Effect"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=11",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Brutal",
+            "distance": "d=13",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Tribal Fury",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Isolation → Ire → Isolation — Strikes deal Splash Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Hiddenpoolchamp, Knight L97, chase ref: Headhunter, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b86): 10,576 EHP (2,165 Life / 0 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hiddenpoolchamp (Eviscerate)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hiddenpoolchamp (Eviscerate)."
+          },
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Allocated on Hiddenpoolchamp (Eviscerate)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

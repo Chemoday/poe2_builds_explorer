@@ -44,7 +44,17 @@
     "Esteemed Mentor",
     "Tempest Bell",
     "Mageblood",
-    "The Hallowed Monarch"
+    "The Hallowed Monarch",
+    "Vaal Pact",
+    "Blade Catcher",
+    "Tactical Retreat",
+    "Iron Reflexes",
+    "Core of the Guardian",
+    "Relentless Fallen",
+    "Gigantic Following",
+    "Oathsworn",
+    "Honourbound",
+    "Righteous Bastion"
   ],
   "flow": [
     [
@@ -88,9 +98,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-knight-squire-holds-the-pillar.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: AerisDuels (Knight L98, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b9b",
+      "kind": "pob"
+    },
     {
       "label": "RunTuah (Lv98 Knight)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ItsKobe-7097/RunTuah",
@@ -102,5 +117,79 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Vaal Pact",
+            "distance": "d=13",
+            "note": "50% more amount of Life Leeched; Leech Life 67% less quickly; Cannot Recover Life other than from Leech; Life Leech effects are not removed …"
+          },
+          {
+            "name": "Blade Catcher",
+            "distance": "d=14",
+            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
+          },
+          {
+            "name": "Tactical Retreat",
+            "distance": "d=14",
+            "note": "10% increased Movement Speed while Surrounded / +0.5 metres to Dodge Roll distance while Surrounded"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Core of the Guardian",
+            "distance": "d=28 · Anoint",
+            "note": "Anoint: Paranoia → Greed → Fear — 30% increased Block chance / 20% reduced maximum Energy Shield"
+          },
+          {
+            "name": "Relentless Fallen",
+            "distance": "d=31 · Anoint",
+            "note": "Anoint: Despair → Fear → Isolation — Minions have 8% increased Attack and Cast Speed / Minions have 20% increased Movement Speed / 3% increased Movement Speed"
+          },
+          {
+            "name": "Gigantic Following",
+            "distance": "d=35 · Anoint",
+            "note": "Anoint: Envy → Guilt → Isolation — Your Minions are Gigantic / 25% reduced Reservation Efficiency of Minion Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (AerisDuels, Knight L98, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b9b): 105,092 EHP (1 Life / 4,461 ES, 265 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Oathsworn",
+            "distance": "Ascendancy",
+            "note": "Allocated on AerisDuels (Resonating Shield)."
+          },
+          {
+            "name": "Honourbound",
+            "distance": "Ascendancy",
+            "note": "Allocated on AerisDuels (Resonating Shield)."
+          },
+          {
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy",
+            "note": "Allocated on AerisDuels (Resonating Shield)."
+          },
+          {
+            "name": "Righteous Bastion",
+            "distance": "Ascendancy",
+            "note": "Allocated on AerisDuels (Resonating Shield)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

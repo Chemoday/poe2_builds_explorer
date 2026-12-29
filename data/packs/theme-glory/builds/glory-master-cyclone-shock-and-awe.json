@@ -45,7 +45,17 @@
     "Elemental Focus",
     "Retreat III",
     "Ricochet II",
-    "Mageblood"
+    "Mageblood",
+    "Backup Plan",
+    "Saqawal's Hide",
+    "Saqawal's Talon",
+    "Blade Flurry",
+    "Giant's Blood",
+    "Tribal Fury",
+    "Weapon Mastery: Conviction",
+    "Formative Years",
+    "Traditions of Combat",
+    "Weapon Mastery: Determination"
   ],
   "flow": [
     [
@@ -89,9 +99,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-master-cyclone-shock-and-awe.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Conquerors_Kongyue (Master at Arms L98, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba3",
+      "kind": "pob"
+    },
     {
       "label": "Conquerors_Kongyue (Lv98 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hwesm30216-4119/Conquerors_Kongyue",
@@ -103,5 +118,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+          },
+          {
+            "name": "Saqawal's Hide",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Lightning Resistance"
+          },
+          {
+            "name": "Saqawal's Talon",
+            "distance": "d=10",
+            "note": "25% increased Armour and Evasion Rating / +5% to Cold Resistance"
+          },
+          {
+            "name": "Blade Flurry",
+            "distance": "d=11",
+            "note": "8% increased Attack Speed while Dual Wielding"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Tribal Fury",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Isolation → Ire → Isolation — Strikes deal Splash Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Conquerors_Kongyue, Master at Arms L98, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba3): 57,480 EHP (3,552 Life / 0 ES, 114 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Conviction",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conquerors_Kongyue (Cyclone)."
+          },
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conquerors_Kongyue (Cyclone)."
+          },
+          {
+            "name": "Traditions of Combat",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conquerors_Kongyue (Cyclone)."
+          },
+          {
+            "name": "Weapon Mastery: Determination",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conquerors_Kongyue (Cyclone)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

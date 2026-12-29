@@ -12,7 +12,9 @@
     "Pathfinder"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental"],
+  "secondaryCategories": [
+    "elemental"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -48,7 +50,12 @@
     "Relentless Pursuit",
     "Sustainable Practices",
     "Enduring Elixirs",
-    "Running Assault"
+    "Running Assault",
+    "Blur",
+    "Remorseless",
+    "Volatile Catalyst",
+    "Giant's Blood",
+    "Temporal Mastery"
   ],
   "flow": [
     [
@@ -91,12 +98,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-108-incendiary-shot-oil-grenade-pathfinder.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Remorseless",
+            "distance": "d=9",
+            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+          },
+          {
+            "name": "Volatile Catalyst",
+            "distance": "d=11",
+            "note": "10% increased Cooldown Recovery Rate / 8% increased Area of Effect"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=25",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Temporal Mastery",
+            "distance": "d=30 · Anoint",
+            "note": "Anoint: Paranoia → Fear → Disgust — 16% increased Cooldown Recovery Rate"
+          },
+          {
+            "name": "Flamekeeper",
+            "distance": "d=33 · Anoint",
+            "note": "Anoint: Guilt → Ire → Ire — 20% increased Fire Damage / 30% reduced Magnitude of Ignite on you / 15% increased Ignite Magnitude"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (guanyii, Pathfinder L98, chase ref: Kalandra's Touch, Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b93): 74,729 EHP (2,319 Life / 88 ES, 147 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Sustainable Practices",
+            "distance": "Ascendancy",
+            "note": "Allocated on guanyii (Crossbow Shot)."
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "Ascendancy",
+            "note": "Allocated on guanyii (Crossbow Shot)."
+          },
+          {
+            "name": "Enduring Elixirs",
+            "distance": "Ascendancy",
+            "note": "Allocated on guanyii (Crossbow Shot)."
+          },
+          {
+            "name": "Running Assault",
+            "distance": "Ascendancy",
+            "note": "Allocated on guanyii (Crossbow Shot)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: guanyii (Pathfinder L98, chase ref: Kalandra's Touch, Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b93",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: guanyii (Pathfinder L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/1400408410-6342/guanyii",

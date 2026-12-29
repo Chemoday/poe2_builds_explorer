@@ -46,7 +46,17 @@
     "Cyclone",
     "Infernal Step",
     "Mageblood",
-    "Headhunter"
+    "Headhunter",
+    "Hard to Kill",
+    "Backup Plan",
+    "Unexpected Finesse",
+    "Giant's Blood",
+    "Bestial Rage",
+    "Zarokh's Gift",
+    "Vaal Artefacts",
+    "Weapon Mastery: Conviction",
+    "Weapon Mastery: Consideration",
+    "Formative Years"
   ],
   "flow": [
     [
@@ -90,9 +100,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-master-sandblast-sand-disk-meta.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: SKEETERJEANs (Master at Arms L99, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba4",
+      "kind": "pob"
+    },
     {
       "label": "SKEETERJEANs (Lv99 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TakeUrL-6531/SKEETERJEANs",
@@ -109,5 +124,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+          },
+          {
+            "name": "Unexpected Finesse",
+            "distance": "d=15 · Anoint",
+            "note": "Anoint: Despair → Greed → Isolation — 20% increased Attack Damage / 30% increased Accuracy Rating while moving"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Ire → Disgust → Fear — Every 10 Rage also grants 12% increased Physical Damage / Gain 1 Rage on Melee Hit"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "disconnected · Anoint",
+            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (SKEETERJEANs, Master at Arms L99, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba4): 50,394 EHP (2,870 Life / 0 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Vaal Artefacts",
+            "distance": "Ascendancy",
+            "note": "Allocated on SKEETERJEANs (Eviscerate)."
+          },
+          {
+            "name": "Weapon Mastery: Conviction",
+            "distance": "Ascendancy",
+            "note": "Allocated on SKEETERJEANs (Eviscerate)."
+          },
+          {
+            "name": "Weapon Mastery: Consideration",
+            "distance": "Ascendancy",
+            "note": "Allocated on SKEETERJEANs (Eviscerate)."
+          },
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on SKEETERJEANs (Eviscerate)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

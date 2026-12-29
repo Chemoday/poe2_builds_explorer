@@ -44,7 +44,16 @@
     "Heft",
     "Aftershock II",
     "Stoicism II",
-    "Herald of Ash"
+    "Herald of Ash",
+    "Brutal",
+    "Devastation",
+    "Smash",
+    "Sturdy Metal",
+    "Giant's Blood",
+    "For Justice",
+    "Hulking Form",
+    "Earthbreaker",
+    "Colossal Capacity"
   ],
   "flow": [
     [
@@ -88,14 +97,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/glory-titan-ancestral-cry-hammer-loop.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: OKOSWAR (Titan L98, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba6",
+      "kind": "pob"
+    },
     {
       "label": "OKOSWAR (Lv98 Titan)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/OKOOlsen-7032/OKOSWAR",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          },
+          {
+            "name": "Devastation",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+          },
+          {
+            "name": "Smash",
+            "distance": "d=7",
+            "note": "20% increased Melee Damage / 40% increased Damage against Heavy Stunned enemies"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=7",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=16",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          },
+          {
+            "name": "For Justice",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Suffering → Suffering → Paranoia — Boosted Skills have a 50% chance to Intimidate on hit / 30% increased effect of Intimidate inflicted by Boosted Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (OKOSWAR, Titan L98, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba6): 17,256 EHP (2,426 Life / 0 ES, 165 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Ancestral Empowerment",
+            "distance": "Ascendancy",
+            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+          },
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

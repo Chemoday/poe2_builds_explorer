@@ -44,7 +44,17 @@
     "Berek's Respite",
     "Flash Storm",
     "Blade Conduit",
-    "Catalysing Elements"
+    "Catalysing Elements",
+    "Adrenaline Rush",
+    "Cruel Methods",
+    "Blazing Arms",
+    "Defiance",
+    "Iron Reflexes",
+    "Bestial Rage",
+    "Weapon Mastery: Conviction",
+    "Formative Years",
+    "Traditions of Combat",
+    "Weapon Mastery: Determination"
   ],
   "flow": [
     [
@@ -88,14 +98,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-master-berek-cyclone.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: twatteeeyyy (Master at Arms L99, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b87",
+      "kind": "pob"
+    },
     {
       "label": "twatteeeyyy (Lv99 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/kragoh-0104/twatteeeyyy",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Adrenaline Rush",
+            "distance": "d=11",
+            "note": "4% increased Movement Speed if you've Killed Recently / 8% increased Attack Speed if you've killed Recently"
+          },
+          {
+            "name": "Cruel Methods",
+            "distance": "d=11",
+            "note": "Break 40% increased Armour / 15% increased Physical Damage"
+          },
+          {
+            "name": "Blazing Arms",
+            "distance": "d=12",
+            "note": "16% increased Fire Damage / 16% increased Attack Damage / 30% increased Flammability Magnitude"
+          },
+          {
+            "name": "Defiance",
+            "distance": "d=12",
+            "note": "20% increased Armour and Evasion Rating / 80% increased Armour and Evasion Rating when on Low Life"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts all Evasion Rating to Armour"
+          },
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Ire → Disgust → Fear — Every 10 Rage also grants 12% increased Physical Damage / Gain 1 Rage on Melee Hit"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (twatteeeyyy, Master at Arms L99, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b87): 11,525 EHP (3,122 Life / 0 ES, 160 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Conviction",
+            "distance": "Ascendancy",
+            "note": "Allocated on twatteeeyyy (Cyclone)."
+          },
+          {
+            "name": "Formative Years",
+            "distance": "Ascendancy",
+            "note": "Allocated on twatteeeyyy (Cyclone)."
+          },
+          {
+            "name": "Traditions of Combat",
+            "distance": "Ascendancy",
+            "note": "Allocated on twatteeeyyy (Cyclone)."
+          },
+          {
+            "name": "Weapon Mastery: Determination",
+            "distance": "Ascendancy",
+            "note": "Allocated on twatteeeyyy (Cyclone)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

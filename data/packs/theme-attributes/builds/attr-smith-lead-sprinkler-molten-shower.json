@@ -49,7 +49,16 @@
     "Elemental Armament II",
     "Close Combat II",
     "Mageblood",
-    "Marohi Erqi"
+    "Marohi Erqi",
+    "Brutal",
+    "Relentless",
+    "Burn Away",
+    "Blade Catcher",
+    "Cremation",
+    "Internal Layer",
+    "Leather Bindings",
+    "Smith's Masterwork",
+    "Molten Symbol"
   ],
   "flow": [
     [
@@ -93,14 +102,88 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/attr-smith-lead-sprinkler-molten-shower.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: paper_wall (Smith of Kitava L97, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b9c",
+      "kind": "pob"
+    },
     {
       "label": "paper_wall (Lv97 Smith of Kitava)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/klopers-2947/paper_wall",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
+          },
+          {
+            "name": "Relentless",
+            "distance": "d=5",
+            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+          },
+          {
+            "name": "Burn Away",
+            "distance": "d=8",
+            "note": "15% increased Fire Damage / Damage Penetrates 10% Fire Resistance / 10% increased Ignite Magnitude"
+          },
+          {
+            "name": "Blade Catcher",
+            "distance": "d=10",
+            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
+          },
+          {
+            "name": "Blood Magic",
+            "distance": "d=14",
+            "note": "You have no Mana; Skill Mana Costs Converted to Life Costs"
+          },
+          {
+            "name": "Cremation",
+            "distance": "d=30 · Anoint",
+            "note": "Anoint: Isolation → Disgust → Isolation — Damage Penetrates 18% Fire Resistance / Gain 6% of Elemental Damage as Extra Fire Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (paper_wall, Smith of Kitava L97, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b9c): 20,090 EHP (4,922 Life / 0 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Internal Layer",
+            "distance": "Ascendancy",
+            "note": "Allocated on paper_wall (Sunder)."
+          },
+          {
+            "name": "Leather Bindings",
+            "distance": "Ascendancy",
+            "note": "Allocated on paper_wall (Sunder)."
+          },
+          {
+            "name": "Smith's Masterwork",
+            "distance": "Ascendancy",
+            "note": "Allocated on paper_wall (Sunder)."
+          },
+          {
+            "name": "Molten Symbol",
+            "distance": "Ascendancy",
+            "note": "Allocated on paper_wall (Sunder)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

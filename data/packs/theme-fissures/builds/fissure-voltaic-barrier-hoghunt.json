@@ -46,7 +46,16 @@
     "Pragmatism",
     "Acolyte of Chayula",
     "Herald of Chayula",
-    "Mageblood"
+    "Mageblood",
+    "Honed Instincts",
+    "Agile Succession",
+    "Blinding Strike",
+    "Concussive Attack",
+    "Conservative Casting",
+    "Greatsword",
+    "Perfect Crime",
+    "Stolen Sight",
+    "The Grand Heist"
   ],
   "flow": [
     [
@@ -94,9 +103,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/fissure-voltaic-barrier-hoghunt.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: EthicalVoltaic (Infiltrator L93, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34ba1",
+      "kind": "pob"
+    },
     {
       "label": "Sloth (Lv98 Infiltrator)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/mandox1-5690/Sloth",
@@ -108,5 +122,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Honed Instincts",
+            "distance": "d=9",
+            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Agile Succession",
+            "distance": "d=11",
+            "note": "6% increased Attack Speed / 30% increased Evasion Rating if you have Hit an Enemy Recently"
+          },
+          {
+            "name": "Blinding Strike",
+            "distance": "d=11",
+            "note": "20% increased Attack Damage / 10% increased Blind Effect / 10% increased Stun Buildup"
+          },
+          {
+            "name": "Concussive Attack",
+            "distance": "d=11",
+            "note": "25% increased Attack Damage / 15% increased Stun Buildup"
+          },
+          {
+            "name": "Conservative Casting",
+            "distance": "d=11",
+            "note": "20% increased Mana Regeneration Rate / 15% increased Mana Cost Efficiency"
+          },
+          {
+            "name": "Greatsword",
+            "distance": "d=33 · Anoint",
+            "note": "Anoint: Guilt → Disgust → Envy — +30% to Critical Damage Bonus with Two Handed Melee Weapons / +0.3 metres to Melee Strike Range with Two Handed Weapons"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (EthicalVoltaic, Infiltrator L93, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34ba1): 8,130 EHP (2,686 Life / 143 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Perfect Crime",
+            "distance": "Ascendancy",
+            "note": "Allocated on EthicalVoltaic (Voltaic Barrier)."
+          },
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Allocated on EthicalVoltaic (Voltaic Barrier)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Allocated on EthicalVoltaic (Voltaic Barrier)."
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Ascendancy",
+            "note": "Allocated on EthicalVoltaic (Voltaic Barrier)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

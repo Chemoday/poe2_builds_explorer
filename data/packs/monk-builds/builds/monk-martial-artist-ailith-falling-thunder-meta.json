@@ -44,7 +44,13 @@
     "Disciplined Training",
     "Martial Master",
     "Way of the Stonefist",
-    "Runic Meridians"
+    "Runic Meridians",
+    "Flow Like Water",
+    "Step Like Mist",
+    "Flow State",
+    "Chaos Inoculation",
+    "Stormbreaker",
+    "Blurred Motion"
   ],
   "flow": [
     [
@@ -88,9 +94,14 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/monk-martial-artist-ailith-falling-thunder-meta.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: COCAOMONKAO (Martial Artist L99, chase ref: Kalandra's Touch, Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8c",
+      "kind": "pob"
+    },
     {
       "label": "TankDriverCoW (Lv98 Martial Artist)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GTX6974-9494/TankDriverCoW",
@@ -102,5 +113,74 @@
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Flow Like Water",
+            "distance": "d=5",
+            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Step Like Mist",
+            "distance": "d=5",
+            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+          },
+          {
+            "name": "Flow State",
+            "distance": "d=7",
+            "note": "5% increased Skill Speed / 15% increased Mana Regeneration Rate"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Stormbreaker",
+            "distance": "d=19 · Anoint",
+            "note": "Anoint: Isolation → Despair → Guilt — 20% increased Damage for each type of Elemental Ailment on Enemy"
+          },
+          {
+            "name": "Blurred Motion",
+            "distance": "d=27 · Anoint",
+            "note": "Anoint: Despair → Paranoia → Ire — 5% increased Attack Speed / 10% increased Accuracy Rating / 30% increased Evasion Rating while moving"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (COCAOMONKAO, Martial Artist L99, chase ref: Kalandra's Touch, Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b8c): 188,078 EHP (1 Life / 8,532 ES, 148 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Runic Meridians",
+            "distance": "Ascendancy",
+            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+          },
+          {
+            "name": "Way of the Stonefist",
+            "distance": "Ascendancy",
+            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+          },
+          {
+            "name": "Martial Adept",
+            "distance": "Ascendancy",
+            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+          },
+          {
+            "name": "Martial Master",
+            "distance": "Ascendancy",
+            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

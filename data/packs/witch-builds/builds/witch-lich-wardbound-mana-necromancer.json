@@ -48,7 +48,15 @@
     "Discipline",
     "Blasphemy",
     "Temporal Chains",
-    "Despair"
+    "Despair",
+    "Indomitable Will",
+    "Ritual Cadence",
+    "Whispers of Doom",
+    "Withering Disintegration",
+    "Redblade Discipline",
+    "Gem Enthusiast",
+    "Crystalline Phylactery",
+    "Rupture the Soul"
   ],
   "flow": [
     [
@@ -92,14 +100,93 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/witch-lich-wardbound-mana-necromancer.txt"
   },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Zitta_Zdv (Lich L100, chase ref: Rite of Passage, Voices, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34bab",
+      "kind": "pob"
+    },
     {
       "label": "Zitta_Zdv (Lv100 Lich)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zitta-7813/Zitta_Zdv",
       "kind": "ninja"
     }
   ],
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Indomitable Will",
+            "distance": "d=13",
+            "note": "Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or…"
+          },
+          {
+            "name": "Ritual Cadence",
+            "distance": "d=14",
+            "note": "Invocation Skills instead Trigger Spells every 2 seconds; Invocation Skills cannot gain Energy while Triggering Spells; Invoked Spells consu…"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=16",
+            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
+          },
+          {
+            "name": "Redblade Discipline",
+            "distance": "d=33 · Anoint",
+            "note": "Anoint: Despair → Despair → Greed — +30% of Armour also applies to Fire Damage / +8% to Fire Resistance / 20% increased Stun Threshold"
+          },
+          {
+            "name": "Gem Enthusiast",
+            "distance": "d=37 · Anoint",
+            "note": "Anoint: Isolation → Greed → Suffering — 5% increased Maximum Life if you have at least 10 Red Support Gems Socketed / 5% increased Movement Speed if you have at least 10 Green Supp…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Zitta_Zdv, Lich L100, chase ref: Rite of Passage, Voices, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34bab): 20,528 EHP (1,744 Life / 0 ES, 208 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Blackened Heart",
+            "distance": "Ascendancy",
+            "note": "Allocated on Zitta_Zdv (Wardbound Minions)."
+          },
+          {
+            "name": "Crystalline Phylactery",
+            "distance": "Ascendancy",
+            "note": "Allocated on Zitta_Zdv (Wardbound Minions)."
+          },
+          {
+            "name": "Rupture the Soul",
+            "distance": "Ascendancy",
+            "note": "Allocated on Zitta_Zdv (Wardbound Minions)."
+          },
+          {
+            "name": "Necromantic Conduit",
+            "distance": "Ascendancy",
+            "note": "Allocated on Zitta_Zdv (Wardbound Minions)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

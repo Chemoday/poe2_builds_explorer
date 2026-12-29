@@ -12,7 +12,11 @@
     "Infiltrator"
   ],
   "category": "popular",
-  "secondaryCategories": ["physical", "trigger", "tech"],
+  "secondaryCategories": [
+    "physical",
+    "trigger",
+    "tech"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
@@ -26,6 +30,11 @@
     "1.0.0 New"
   ],
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: wudijo_shadowww (Infiltrator L99, hc_ssf)",
+      "url": "https://poe.ninja/poe2/pob/34b95",
+      "kind": "pob"
+    },
     {
       "label": "wudijo_shadowww (hc_ssf Infiltrator L99)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/wudijo-5623/wudijo_shadowww",
@@ -88,7 +97,10 @@
     "Lasting Anguish",
     "Shuriken",
     "Spectral Impale",
-    "Neurotoxin"
+    "Neurotoxin",
+    "Mindful Awareness",
+    "Pure Energy",
+    "Shimmering"
   ],
   "flow": [
     [
@@ -131,9 +143,78 @@
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-shrapnel-trap-infiltrator-hc-ssf.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Mindful Awareness",
+            "distance": "d=7",
+            "note": "24% increased Evasion Rating / 24% increased maximum Energy Shield"
+          },
+          {
+            "name": "Pure Energy",
+            "distance": "d=9",
+            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+          },
+          {
+            "name": "Shimmering",
+            "distance": "d=9",
+            "note": "10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed whi…"
+          },
+          {
+            "name": "Embrace the Night",
+            "distance": "d=14",
+            "note": "You have no Spirit; Base Maximum Nightguard is 100; +10 to Maximum Nightguard per Level; If you would lose Energy Shield or Life from taking…"
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+          },
+          {
+            "name": "Spray and Pray",
+            "distance": "d=23 · Anoint",
+            "note": "Anoint: Fear → Greed → Suffering — 50% increased Attack Damage while moving / 20% reduced Accuracy Rating while moving / 5% reduced Movement Speed Penalty from using Skills wh…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (wudijo_shadowww, Infiltrator L99, hc_ssf)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b95): 32,225 EHP (1 Life / 10,095 ES, 0 Spirit).",
+        "nodes": [
+          {
+            "name": "Target: Maligaro's Workshop",
+            "distance": "Ascendancy",
+            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+          },
+          {
+            "name": "Target: The Lord's Labyrinth",
+            "distance": "Ascendancy",
+            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+          },
+          {
+            "name": "The Grand Heist",
+            "distance": "Ascendancy",
+            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+          },
+          {
+            "name": "Expert Planning",
+            "distance": "Ascendancy",
+            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

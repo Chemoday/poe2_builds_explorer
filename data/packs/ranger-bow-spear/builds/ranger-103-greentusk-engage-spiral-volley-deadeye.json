@@ -12,7 +12,10 @@
     "Deadeye"
   ],
   "category": "popular",
-  "secondaryCategories": ["bow", "tech"],
+  "secondaryCategories": [
+    "bow",
+    "tech"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -53,7 +56,16 @@
     "Ancestral Call II",
     "Charge Regulation",
     "Eviscerate",
-    "Agnar"
+    "Agnar",
+    "Blur",
+    "Savagery",
+    "Escape Velocity",
+    "Harness the Elements",
+    "Honed Blade",
+    "Giant's Blood",
+    "Gathering Winds",
+    "Avidity",
+    "Called Shots"
   ],
   "flow": [
     [
@@ -98,12 +110,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-103-greentusk-engage-spiral-volley-deadeye.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Savagery",
+            "distance": "d=8",
+            "note": "20% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+          },
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=15 · Anoint",
+            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=25",
+            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (Conq_ItThatZoomZooms, Deadeye L98, chase ref: Mageblood, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b8f): 89,213 EHP (2,563 Life / 1,751 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Gathering Winds",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+          },
+          {
+            "name": "Thrilling Chase",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+          },
+          {
+            "name": "Avidity",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+          },
+          {
+            "name": "Called Shots",
+            "distance": "Ascendancy",
+            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Conq_ItThatZoomZooms (Deadeye L98, chase ref: Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8f",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: Tukune_CoW (Deadeye L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tukune-3550/Tukune_CoW",

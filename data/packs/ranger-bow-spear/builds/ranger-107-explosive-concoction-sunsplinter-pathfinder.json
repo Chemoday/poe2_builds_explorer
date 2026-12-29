@@ -12,7 +12,10 @@
     "Pathfinder"
   ],
   "category": "popular",
-  "secondaryCategories": ["elemental", "tech"],
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
@@ -50,7 +53,15 @@
     "Fire Mastery",
     "Vorana's Siege",
     "Ngamahu's Chosen",
-    "Celestial Concoction"
+    "Celestial Concoction",
+    "Honed Instincts",
+    "Agile Succession",
+    "Harness the Elements",
+    "General Electric",
+    "Glancing Deflection",
+    "Relentless Pursuit",
+    "Brew Concoction",
+    "Running Assault"
   ],
   "flow": [
     [
@@ -95,12 +106,86 @@
     "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-107-explosive-concoction-sunsplinter-pathfinder.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Honed Instincts",
+            "distance": "d=5",
+            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+          },
+          {
+            "name": "Agile Succession",
+            "distance": "d=11",
+            "note": "6% increased Attack Speed / 30% increased Evasion Rating if you have Hit an Enemy Recently"
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
+          },
+          {
+            "name": "General Electric",
+            "distance": "d=12",
+            "note": "40% increased chance to Shock / 5% increased Attack and Cast Speed with Lightning Skills"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=15 · Anoint",
+            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
+          },
+          {
+            "name": "Glancing Deflection",
+            "distance": "d=17 · Anoint",
+            "note": "Anoint: Suffering → Envy → Envy — 10% increased Deflection Rating"
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (reZe___, Pathfinder L98, chase ref: Mageblood, Rite of Passage, tree only)",
+        "goal": "builds.sqlite snapshot for Proximate PoB (34b92): 98,573 EHP (1,842 Life / 0 ES, 135 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "nodes": [
+          {
+            "name": "Sustainable Practices",
+            "distance": "Ascendancy",
+            "note": "Allocated on reZe___ (Explosive Concoction)."
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "Ascendancy",
+            "note": "Allocated on reZe___ (Explosive Concoction)."
+          },
+          {
+            "name": "Brew Concoction",
+            "distance": "Ascendancy",
+            "note": "Allocated on reZe___ (Explosive Concoction)."
+          },
+          {
+            "name": "Running Assault",
+            "distance": "Ascendancy",
+            "note": "Allocated on reZe___ (Explosive Concoction)."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: reZe___ (Pathfinder L98, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b92",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: reZe___ (Pathfinder L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zukito_09-4458/reZe___",
