@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "uskill-infinite-pursuit-bonespear-field-hazard",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Infinite Pursuit (1.0.0): Bonespear Field Hazard Boots",
+  "short": "1-ex boots reworked in 1.0.0 grant Bonespear Field (Hazard/Melee/Area/Physical) + Hazard Crit Chance & Bonus — stomps spears that Maim and Impale!",
+  "classes": [
+    "Shadow",
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Knight",
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH9",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 + PoB2 Data/Skills/act_dex.lua (Bonespear Field: Attack, Hit, Area, Melee, Sustained, Hazard, Duration, Physical). Cached 2026-12-29: The Infinite Pursuit 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Hazard",
+    "Impale"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Infinite Pursuit",
+    "Excision",
+    "Impale"
+  ],
+  "keyUniques": [
+    "The Infinite Pursuit"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Duelist",
+    "Knight",
+    "Warrior",
+    "Titan",
+    "The Infinite Pursuit",
+    "Excision",
+    "Impale"
+  ],
+  "flow": [
+    [
+      "Equip 1.0.0 [[The Infinite Pursuit]] (1 ex)",
+      "15% ms, +80–100 Life, 10–20% Hazard Crit Chance, +50% Hazard Crit Bonus"
+    ],
+    [
+      "Stomp <code>Bonespear Field</code>",
+      "Attack/Hazard/Melee/Physical bone spears erupt and detonate on contact"
+    ],
+    [
+      "Follow with separate Extractor Hit",
+      "Maims & Impales enemies — cash out Impales with a second skill (+ [[Excision]] T3)"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[The Infinite Pursuit]] dropped its old ailment-movement gimmicks and became a dedicated <b>Hazard</b> engine: <code>Bonespear Field</code> (<code>act_dex.lua</code>: <code>Attack, Hit, Area, Melee, Sustained, Hazard, Duration, Physical</code>) creates exploding bone spears that Maim and Impale.",
+    "On <code>Infiltrator</code>, Hazard synergy slots cleanly next to trap/hazard passives without sacrificing your main weapon slot."
+  ],
+  "caveats": [
+    "<b>Impale rule:</b> <code>Bonespear Field</code> inflicts Impale, so it cannot extract its own Impales — pair with a separate extracting hit!",
+    "Existing pre-<code>1.0.0</code> boots do not grant <code>Bonespear Field</code>; verify the line on Trade2."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-skills-from-uniques-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

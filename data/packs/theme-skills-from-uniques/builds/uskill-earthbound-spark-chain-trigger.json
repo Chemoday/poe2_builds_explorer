@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "uskill-earthbound-spark-chain-trigger",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Earthbound Voltaic Staff: On-Kill Shocked Spark Chain",
+  "short": "1-ex spell staff triggers Spark automatically whenever you kill a Shocked enemy — feeding Orb of Storms / Arc clear loops with +20–40% Shock chance.",
+  "classes": [
+    "Sorceress",
+    "Druid",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Shaman",
+    "Infernalist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "staff",
+    "trigger"
+  ],
+  "round": "TH9",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Earthbound exact text). Cached 2026-12-29: Earthbound 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Trigger",
+    "Spark"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Earthbound",
+    "Spark",
+    "Arc",
+    "Orb of Storms"
+  ],
+  "keyUniques": [
+    "Earthbound"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Druid",
+    "Shaman",
+    "Witch",
+    "Infernalist",
+    "Earthbound",
+    "Spark",
+    "Arc",
+    "Orb of Storms"
+  ],
+  "flow": [
+    [
+      "Equip [[Earthbound]] (1 ex)",
+      "80–120% inc Spell Dmg, 10–20% Cast Speed, 20–30% Mana Regen, 20–40% Shock chance"
+    ],
+    [
+      "Kill any Shocked monster",
+      "Automatically triggers [[Spark]] (level scales off staff!)"
+    ],
+    [
+      "Chain across dense packs",
+      "Triggered [[Spark]] shocks the next pack -> self-feeding map clear alongside [[Arc]] / [[Orb of Storms]]"
+    ]
+  ],
+  "mechanics": [
+    "For <code>1 ex</code>, [[Earthbound]] delivers a smooth zero-Spirit mini-autobomber for early-to-mid mapping: every Shocked kill fires free [[Spark]] projectiles that trigger off each other across tight corridors without paying Spirit for a Meta gem.",
+    "Clean progression bridge before rare <code>+5–6</code> Lightning staves — keep a weapon-swap or main single-target spell ready for bosses."
+  ],
+  "caveats": [
+    "<b>On-kill trigger:</b> completely dead against add-less Pinnacle bosses (swap to a rare DPS staff for pure bossing).",
+    "Confirm in game whether socketed supports inside [[Earthbound]] scale the triggered [[Spark]] cleanly."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-skills-from-uniques-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

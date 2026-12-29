@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "uskill-igniferis-warmth-and-4s-burst-regen",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Igniferis (1.0.0 Buff): Warmth Recoup Aura + 8× 4s Life Burst",
+  "short": "1-ex amulet grants Warmth (Damage Recouped as Life & Mana Aura!) and turns Life Regen into an 8× Life burst every 4s (buffed from 5× in 1.0.0!).",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Knight",
+    "Blood Mage"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH9",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Igniferis buffed 1/0.2 -> 4/0.5 = 8x every 4s; affects existing items) + other.lua (Warmth aura). Cached 2026-12-29: Igniferis 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "Granted Skill",
+    "Recoup"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Igniferis",
+    "Midnight Braid",
+    "Hinekora's Will"
+  ],
+  "keyUniques": [
+    "Igniferis"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Duelist",
+    "Knight",
+    "Witch",
+    "Blood Mage",
+    "Igniferis",
+    "Midnight Braid",
+    "Hinekora's Will"
+  ],
+  "flow": [
+    [
+      "Equip [[Igniferis]] (1 ex)",
+      "1.0.0: every 4s recover 4 Life per 0.5 Life Regen/s (8× burst instead of steady regen!)"
+    ],
+    [
+      "Reserve <code>Warmth</code> Aura",
+      "Grants Damage Recouped as Life and Mana to you AND Allies in Presence"
+    ],
+    [
+      "Bridge the 4s gaps with Recoup",
+      "Layer [[Midnight Braid]] (1 ex) or [[Hinekora's Will]] (1000% Recoup Speed!) + Leech/Flasks"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Igniferis]] jumped from <code>5×</code> to <b><code>8×</code></b> Life Regen stored into a 4-second recovery pulse (affecting existing items too!), turning 500 Life Regen/s into a massive <b>4,000 Life burst every 4s</b> — while <code>Warmth</code> (<code>other.lua</code>) supplies dual Life & Mana Recoup aura for party/minion builds."
+  ],
+  "caveats": [
+    "<b>Critical downside:</b> <code>\"Life Recovery from Regeneration is not applied\"</code> — you get <b>zero</b> steady regen between 4s ticks (see trap card!). Never run it without Flasks/Leech/Recoup covering DoTs!"
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-skills-from-uniques-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

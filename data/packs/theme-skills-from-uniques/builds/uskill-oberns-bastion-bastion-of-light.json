@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "uskill-oberns-bastion-bastion-of-light",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Obern's Bastion (1.0.0): Bastion of Light Consecrated Ground",
+  "short": "1-ex boots reworked in 1.0.0 grant Bastion of Light — stand still to drop Consecrated Ground + Life Regen, Movement Speed & Elemental Ailment buff!",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Warbringer",
+    "Knight",
+    "Oracle"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH9",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 + PoB2 Data/Skills/other.lua (Bastion of Light: OngoingSkill, HasReservation, Buff, Persistent, Area, Duration). Cached 2026-12-29: Obern's Bastion 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Granted Skill",
+    "Defense"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Obern's Bastion",
+    "Consecrated Ground"
+  ],
+  "keyUniques": [
+    "Obern's Bastion"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Duelist",
+    "Knight",
+    "Druid",
+    "Oracle",
+    "Obern's Bastion"
+  ],
+  "flow": [
+    [
+      "Equip 1.0.0 [[Obern's Bastion]] (1 ex)",
+      "150–200% Armour/Evasion, 200% Stun Recovery, -30–50% Chill/Freeze/Shock dur"
+    ],
+    [
+      "Reserve <code>Bastion of Light</code>",
+      "Charges passively while you stand still (channelling, blocking, bossing)"
+    ],
+    [
+      "Release Consecrated Ground buff",
+      "Grants Life Regen, Movement Speed, and Elemental Ailment buff at your feet"
+    ]
+  ],
+  "mechanics": [
+    "Channellers, shield-blockers, and slow melee casters constantly stand still anyway — <code>1.0.0</code> [[Obern's Bastion]] turns those pauses into a free Consecrated Ground + recovery/mobility buff while slashing incoming Chill, Freeze, and Shock durations by <code>30–50%</code>.",
+    "Check exact <code>Bastion of Light</code> buff numbers in game (base tooltip lives on the granted skill gem panel)."
+  ],
+  "caveats": [
+    "<b>No Movement Speed on the boots themselves</b> — rely on <code>Bastion of Light</code>'s buff or Leap/Dash/Chariot skills while mapping.",
+    "Legacy pre-<code>1.0.0</code> copies lack <code>Bastion of Light</code>."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-skills-from-uniques-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

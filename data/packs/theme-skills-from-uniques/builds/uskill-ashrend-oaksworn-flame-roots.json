@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "uskill-ashrend-oaksworn-flame-roots",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ashrend (1.0.0): Oaksworn Flame Volcanic-Roots Buff",
+  "short": "1-ex chest reworked in 1.0.0 grants Oaksworn Flame (Persistent Fire Area buff!) plus Ignite immunity and -10 flat Phys taken from Attack Hits.",
+  "classes": [
+    "Ranger",
+    "Huntress",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Amazon",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH9",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 + PoB2 Data/Skills/other.lua (Oaksworn Flame: OngoingSkill, HasReservation, Buff, Persistent, Area, Fire). Cached 2026-12-29: Ashrend 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Granted Skill",
+    "Fire"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ashrend",
+    "Herald of Ash"
+  ],
+  "keyUniques": [
+    "Ashrend"
+  ],
+  "entities": [
+    "Ranger",
+    "Pathfinder",
+    "Huntress",
+    "Amazon",
+    "Warrior",
+    "Smith of Kitava",
+    "Ashrend",
+    "Herald of Ash"
+  ],
+  "flow": [
+    [
+      "Equip 1.0.0 [[Ashrend]] (1 ex)",
+      "Cannot be Ignited, -10 flat Phys taken from Attacks, +30–40% Fire Res"
+    ],
+    [
+      "Reserve <code>Oaksworn Flame</code>",
+      "Spawns volcanic Oaksworn roots around you (Persistent Buff, Area, Fire)"
+    ],
+    [
+      "Stand over roots for Fire boost",
+      "Pairs smoothly with stationary Fire slams, bow barrages, or [[Herald of Ash]]"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Ashrend]] gained the granted skill <code>Oaksworn Flame</code> (verified in <code>other.lua</code>: <code>OngoingSkill, HasReservation, Buff, Persistent, Area, Fire</code>). Standing over its volcanic roots grants a Fire damage boost for stationary Fire bossing.",
+    "Extra utility on a 1-ex chest: innate <b>Ignite immunity</b> + <code>-10 Physical Damage taken from Attack Hits</code> helps early mapping mitigation."
+  ],
+  "caveats": [
+    "<b>Legacy warning:</b> pre-<code>1.0.0</code> copies of [[Ashrend]] were <i>not</i> updated — check that the item line reads <code>Grants Skill: Oaksworn Flame</code> before buying!",
+    "<code>Oaksworn Flame</code> rewards standing on your roots — weaker on fast kiting builds."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-skills-from-uniques-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
