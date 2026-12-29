@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "eat-biting-frost-and-elemental-discharge",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Biting Frost I/II + Elemental Discharge (1.0.0 Reworks)",
+  "short": "1.0.0 removed Biting Frost's 20% Unique limit (now 40% more vs all Frozen!) and changed Elemental Discharge to scale Spell Damage by supported gem level with zero Cost.",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Monk",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Infernalist",
+    "Invoker",
+    "Deadeye"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
+  "round": "TH19",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline + builds.sqlite concept grounded in poe2.sqlite (Biting Frost I uncut=3, II uncut=5; Elemental Discharge uncut=3), patch_feed 1.0.0 (Biting Frost I/II lost '20% more vs Frozen Unique Enemies' cap; Elemental Discharge removed Int scaling -> gem-level scaling + no Cost), and PoB2 Data/Skills/sup_int.lua (40% more vs Frozen, never_freeze; Biting Frost II leaves Chill). builds.sqlite sample: 4 Biting Frost, 21 Elemental Discharge (often w/ Blueflame Bracers). Live poe.ninja allskills check not yet run.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Freeze",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Biting Frost I",
+    "Biting Frost II",
+    "Elemental Discharge",
+    "Polcirkeln"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Witch",
+    "Infernalist",
+    "Monk",
+    "Invoker",
+    "Ranger",
+    "Deadeye",
+    "Biting Frost I",
+    "Biting Frost II",
+    "Elemental Discharge",
+    "Polcirkeln",
+    "Heatshiver",
+    "Arc",
+    "Spark",
+    "Ball Lightning",
+    "Fireball",
+    "Frostbolt"
+  ],
+  "flow": [
+    [
+      "Freeze with a dedicated setup skill",
+      "[[Biting Frost I]] / [[Biting Frost II]] force <code>never_freeze</code> on the supported payoff skill"
+    ],
+    [
+      "Hit Frozen targets for 40% more damage",
+      "[[Biting Frost II]] leaves them <b>Chilled</b> (pairs with 1-ex [[Polcirkeln]] Shatter or [[Heatshiver]] Extra Fire!)"
+    ],
+    [
+      "Alternative caster trigger: [[Elemental Discharge]]",
+      "Link to a non-consuming Spell ([[Arc]], [[Spark]], [[Ball Lightning]], [[Fireball]], [[Frostbolt]]) to eat ailments into gem-level-scaled booms (0 Cost, 1s CD)"
+    ]
+  ],
+  "mechanics": [
+    "Patch <code>1.0.0</code> removed the old <code>20% more vs Frozen Unique Enemies</code> line from both [[Biting Frost I]] and [[Biting Frost II]] — PoB2 <code>sup_int.lua</code> shows a flat <b>40% more damage vs Frozen targets</b> (stale <code>poe2.sqlite</code> quality stats still print the old 20% key).",
+    "[[Elemental Discharge]] was completely reworked in <code>1.0.0</code>: Intelligence scaling is gone in favor of <b>supported gem level</b> Spell Damage (<code>2.0m</code> radius, <code>1s</code> cooldown, <b>no Cost</b> so added Mana/Life/Rage costs no longer leak into triggers)."
+  ],
+  "caveats": [
+    "Both [[Biting Frost I]] / [[Biting Frost II]] and [[Elemental Discharge]] cannot support skills that already consume ailments (never link together!).",
+    "<code>builds.sqlite</code> has <code>21</code> chars using [[Elemental Discharge]] (sample only), so novelty is <code>3</code> rather than <code>4</code>."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-eat-the-ailment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "eat-drain-ailments-chaos-dot",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Drain Ailments Chaos-DoT Spells (+35% More DoT)",
+  "short": "Zero-overlap Tier 3 support: Drain Ailments lets Essence Drain, Contagion, or Profane Ritual eat ANY of 5 ailments (Freeze/Ignite/Shock/Bleed/Poison) for 35% more DoT.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Stormweaver",
+    "Oracle"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH19",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Drain Ailments uncut_gem_tier=3, 0 atlas overlaps) and PoB2 Data/Skills/sup_int.lua (35% more DoT if ailment consumed; consumes Freeze, Ignite, Shock, Bleeding, Poison; requires Spell + DamageOverTime). Cached 2026-12-29: Radiant Grief 1.0 ex. builds.sqlite has 0 samples; live poe.ninja allskills check not yet run.",
+  "tags": [
+    "Off-Meta",
+    "Chaos DoT",
+    "Budget",
+    "Ailment Payoff"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Drain Ailments",
+    "Essence Drain",
+    "Contagion",
+    "Radiant Grief"
+  ],
+  "keyUniques": [
+    "Radiant Grief"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Sorceress",
+    "Stormweaver",
+    "Druid",
+    "Oracle",
+    "Drain Ailments",
+    "Essence Drain",
+    "Contagion",
+    "Profane Ritual",
+    "Radiant Grief",
+    "Shaper of Storms",
+    "Shaper of Winter"
+  ],
+  "flow": [
+    [
+      "Supply a zero-button ailment fuel",
+      "[[Radiant Grief]] (1 ex) passively Ignites nearby enemies via Radiance; or use [[Shaper of Storms]] / [[Shaper of Winter]]"
+    ],
+    [
+      "Link [[Drain Ailments]] to a non-Ailment DoT Spell",
+      "Works on [[Essence Drain]], [[Contagion]], or [[Profane Ritual]] (requires <code>Spell + DamageOverTime</code>)"
+    ],
+    [
+      "Apply DoT -> eat ailment -> +35% more DoT",
+      "Consumes Freeze, Ignite, Shock, Bleeding, or Poison when applying the DoT debuff for <b>35% more damage over time</b>"
+    ]
+  ],
+  "mechanics": [
+    "[[Drain Ailments]] is a completely untouched <code>Tier 3</code> support (<code>0</code> cards in the Atlas) with a clean <b>35% more damage over time</b> multiplier (<code>support_drained_ailment_damage_over_time_+%_final_if_ailment_consumed: 35</code> in <code>sup_int.lua</code>).",
+    "It checks <b>all five ailments</b> (Freeze, Ignite, Shock, Bleeding, Poison) — so a 1-ex [[Radiant Grief]] helmet turns every pack into automatic 35%-more fuel for [[Essence Drain]] and [[Contagion]] with zero extra buttons."
+  ],
+  "caveats": [
+    "Only supports <b>non-Ailment DoT Spells</b> (cannot boost Ignite, Poison, or Bleed themselves).",
+    "If you consume Shock or Freeze, you lose that debuff's defensive/offensive uptime — prefer sacrificing cheap [[Radiant Grief]] Ignites or Poison stacks."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-eat-the-ailment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

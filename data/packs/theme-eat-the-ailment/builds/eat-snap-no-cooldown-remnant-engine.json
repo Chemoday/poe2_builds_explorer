@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "eat-snap-no-cooldown-remnant-engine",
+  "legacyId": null,
+  "kind": "build",
+  "title": "No-Cooldown Snap (1.0.0): Remnant & Multi-Consume",
+  "short": "Patch 1.0.0 removed Snap's cooldown, moved it to Tier 3, lets it consume Freeze multiple times on Rares/Uniques, and gave Gemling +20% more AoE.",
+  "classes": [
+    "Sorceress",
+    "Mercenary",
+    "Druid",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Gemling Legionnaire",
+    "Shaman",
+    "Oracle"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH19",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline + builds.sqlite concept grounded in poe2.sqlite (uncut_gem_tier=3), patch_feed 1.0.0 (Cooldown removed, Cast Time 0.5s -> 0.75s, Tier 5 -> Tier 3, can consume Freeze multiple times on Rare/Unique, Gemling Advanced Thaumaturgy = 20% more AoE at 20q, lost 50% more Unique hit bonus). builds.sqlite has 31 chars using Snap (sample only, not proof of main-skill Snap). Live poe.ninja allskills check not yet run.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "No Cooldown",
+    "Remnant"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Snap",
+    "Advanced Thaumaturgy",
+    "Endless Circuit",
+    "Frostbolt"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "Witch",
+    "Snap",
+    "Advanced Thaumaturgy",
+    "Endless Circuit",
+    "Shaper of Storms",
+    "Frostbolt"
+  ],
+  "flow": [
+    [
+      "Apply Freeze, Shock, or Ignite (or throw [[Frostbolt]])",
+      "[[Stormweaver]] [[Shaper of Storms]] lets every Hit contribute to Shock; [[Frostbolt]] enables an instant cold blast target"
+    ],
+    [
+      "Spam cooldown-free [[Snap]] (Tier 3, 0.75s cast)",
+      "Consumes the ailment, spreads an elemental blast to same-ailment targets, and spawns an Infusion Remnant"
+    ],
+    [
+      "Stack multi-consume & AoE",
+      "1.0.0 lets [[Snap]] eat Freeze multiple times on Rare/Unique enemies; [[Gemling Legionnaire]] [[Advanced Thaumaturgy]] adds <b>20% more AoE</b> at 20q"
+    ],
+    [
+      "Keep Shock loops alive with [[Endless Circuit]]",
+      "25% chance to reapply Shock immediately upon consuming it"
+    ]
+  ],
+  "mechanics": [
+    "Removing [[Snap]]'s <b>cooldown</b> in <code>1.0.0</code> fundamentally changed it from a utility remnant button into a spammable payoff spell (trade-off: Cast Time went from <code>0.5s</code> to <code>0.75s</code>, and the old <code>50% more</code> Unique explosion bonus was removed).",
+    "It can now <b>consume Freeze multiple times</b> on Rare and Unique enemies without extra supports, and casting it on your own [[Frostbolt]] creates a larger cold blast even without a Frozen monster.",
+    "Secondary blasts spread to other enemies affected by the <i>same</i> ailment, though spread blasts cannot chain further."
+  ],
+  "caveats": [
+    "<code>0.75s</code> base Cast Time feels sluggish without Cast Speed scaling (compare [[Shifting Rapid Casting]]).",
+    "Already has <code>SkillConsumesFreeze/Ignite/Shock</code> tags — cannot carry [[Biting Frost I]], [[Frostfire]], or [[Elemental Discharge]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-eat-the-ailment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

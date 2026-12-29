@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "eat-frostfire-multi-consume-ignite",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Frostfire (1.0.0) Multi-Consume Mega-Ignite",
+  "short": "1.0.0 reworked Frostfire to eat ALL Freeze consumptions on a target for 25% + 25% more Ignite per consumption — Rhythm of Ice & One with Winter push it to 75–100%+ more!",
+  "classes": [
+    "Duelist",
+    "Druid",
+    "Witch",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Shaman",
+    "Infernalist",
+    "Infiltrator"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH19",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline + builds.sqlite concept grounded in poe2.sqlite (uncut_gem_tier=3), patch_feed 1.0.0 (Frostfire consumes all Freeze consumptions: 25% + 25% more Ignite per consumption), PoB2 Data/Skills/sup_int.lua (includes never_freeze and consume_all_freeze_on_ignite), and passive_nodes (Rhythm of Ice d=13 Druid / 17 Witch / 17 Warrior; One with Winter = Master at Arms; Specialty Sapper d=15 Shadow). builds.sqlite sample: 8 chars use Frostfire (e.g. Shaman Blazing Glare). Live poe.ninja allskills check not yet run.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Rework",
+    "Ignite",
+    "Freeze"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Frostfire",
+    "Rhythm of Ice",
+    "One with Winter",
+    "Blueflame Bracers"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Druid",
+    "Shaman",
+    "Witch",
+    "Infernalist",
+    "Shadow",
+    "Infiltrator",
+    "Frostfire",
+    "Rhythm of Ice",
+    "One with Winter",
+    "Specialty Sapper",
+    "Blueflame Bracers",
+    "Heatshiver"
+  ],
+  "flow": [
+    [
+      "Freeze with a SEPARATE skill",
+      "[[Frostfire]] carries <code>never_freeze</code> — stack [[Rhythm of Ice]] (+1 chance per Power) and [[One with Winter]] (+1 guaranteed!) or Hazard [[Specialty Sapper]] (+1)"
+    ],
+    [
+      "Ignite the Frozen target with a [[Frostfire]]-linked hit",
+      "Consumes ALL Freeze consumptions at once: <b>1 = 50% more</b>, <b>2 = 75% more</b>, <b>3 = 100% more Ignite Damage</b>!"
+    ],
+    [
+      "Optional 1-ex converters",
+      "[[Blueflame Bracers]] (1 ex) converts Fire to Cold while Cold still scales Flammability & Ignite; [[Heatshiver]] (1 ex) adds 1% Cold as Extra Fire per 1% Chill"
+    ]
+  ],
+  "mechanics": [
+    "PoB2 <code>sup_int.lua</code> confirms the exact <code>1.0.0</code> [[Frostfire]] formula: <code>25%</code> base <b>more</b> Ignite Damage against Frozen enemies plus <b><code>25%</code> more Ignite Damage per Freeze consumption consumed</b> (<code>consume_all_freeze_on_ignite</code>).",
+    "Normally an enemy holds 1 Freeze consumption (<b>50% more Ignite</b>). [[Master at Arms]]'s [[One with Winter]] adds <b>+1 guaranteed consumption (75% more)</b>, [[Rhythm of Ice]] (<code>d=13</code> [[Druid]]) grants 5% Surpassing chance per monster Power for another +1, and [[Specialty Sapper]] (<code>d=15</code> [[Shadow]]) adds +1 on Hazard Freezes — pushing boss Ignites to <b>100%+ more</b>!"
+  ],
+  "caveats": [
+    "[[Frostfire]] forces <code>never_freeze</code> on the supported skill — you always need a second Freeze generator.",
+    "Cannot support skills that already consume Freeze or Ignite (e.g. [[Snap]], [[Elemental Sundering]]).",
+    "Unfreezing a boss removes your crowd-control safety window immediately for one big Ignite."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-eat-the-ailment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

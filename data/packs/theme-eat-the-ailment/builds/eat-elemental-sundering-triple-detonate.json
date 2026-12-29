@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "eat-elemental-sundering-triple-detonate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Elemental Sundering Triple-Ailment Detonator",
+  "short": "1.0.0 buffed Elemental Sundering from 55% to 80% Attack Speed: a 5.0m Spear pulse that consumes Freeze, Shock, and Ignite across enemies, Allies, and Corpses (up to 20 booms).",
+  "classes": [
+    "Huntress",
+    "Mercenary",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Amazon",
+    "Ritualist",
+    "Gemling Legionnaire",
+    "Infiltrator"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "spear",
+    "tech"
+  ],
+  "round": "TH19",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (uncut_gem_tier=11, 0 atlas overlaps), patch_feed 1.0.0 (Attack Speed 55% -> 80% of base; Cold Pulse lost 50% more vs Unique), and PoB2 Data/Skills/act_dex.lua (5.0m base radius, up to 20 explosions allowed, pulse itself deals no damage). builds.sqlite has 0 samples; live poe.ninja allskills check not yet run.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Buff",
+    "Spear",
+    "Ailment Payoff"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Elemental Sundering",
+    "Primal Strikes",
+    "Endless Circuit",
+    "Radiant Grief"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Ritualist",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Shadow",
+    "Infiltrator",
+    "Elemental Sundering",
+    "Primal Strikes",
+    "Endless Circuit",
+    "Radiant Grief"
+  ],
+  "flow": [
+    [
+      "Prime targets with 2–3 Elemental Ailments",
+      "Optional [[Radiant Grief]] (1 ex) supplies passive Ignite via Radiance; [[Primal Strikes]] hits 1–2 refresh Shock"
+    ],
+    [
+      "Plunge Spear with [[Elemental Sundering]]",
+      "5.0m pulse (80% base AS in 1.0.0) eats Freeze, Shock, and Ignite on enemies, Allies, and Corpses — up to <b>20 explosions</b>"
+    ],
+    [
+      "Recycle Shock via [[Endless Circuit]]",
+      "25% chance on Consuming a Shock to immediately reapply it (16 nodes from [[Shadow]], 20 from [[Ranger]] / [[Witch]])"
+    ]
+  ],
+  "mechanics": [
+    "[[Elemental Sundering]] is a <b>Spear-only</b> melee Nova (<code>weaponTypes: Spear</code>) whose initial pulse deals <b>zero damage</b> — every ounce of output comes from detonating consumed Freeze, Shock, and Ignite in up to <b>20 separate elemental explosions</b>.",
+    "Because it also consumes ailments on <b>Allies and Corpses</b>, multi-pack clear overlaps explosions rapidly; patch <code>1.0.0</code> sped the slam up from <code>55%</code> to <b><code>80% of base</code> Attack Speed</b>.",
+    "[[Primal Strikes]] pairs naturally on Lightning setups: its first two hits refresh Shock duration and spawn spirits, while its third swipe inflicts Elemental Exposure and consumes Shock for a stampede."
+  ],
+  "caveats": [
+    "Zero damage if the target has no Elemental Ailment on it — bossing needs reliable reapplication between slams.",
+    "Patch <code>1.0.0</code> removed the <code>50% more damage</code> bonus on Cold Pulses originating from Unique enemies.",
+    "Requires a <b>Spear</b>; cannot take consume supports like [[Biting Frost I]] or [[Elemental Discharge]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-eat-the-ailment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

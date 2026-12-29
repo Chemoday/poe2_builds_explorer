@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eat-trap-frozen-spite-and-missing-lineage-prices",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Frozen Spite Needs Killing Blows + Unpriced Lineage",
+  "short": "Frozen Spite (1.0.0: any Hit!) still needs Killing Blows on Frozen targets (dead on pure bosses), and Sevira's Malice / Solerai's Spite have missing cached prices.",
+  "classes": [
+    "Monk",
+    "Ranger",
+    "Huntress",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Deadeye",
+    "Amazon",
+    "Gemling Legionnaire"
+  ],
+  "category": "trap",
+  "round": "TH19",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified verbatim in poe2.sqlite + patch_feed 1.0.0 (Frozen Spite supports any Hit, explicitly requires Killing Blows; Primal Strikes refreshes Shock on hits 1-2, consumes on hit 3) and prices.json (2026-12-29: Sevira's Malice missing, Solerai's Spite missing, Mórrigan's Insight 594.5 ex / 1.55 div).",
+  "tags": [
+    "Trap",
+    "1.0.0 Change",
+    "Budget Warning"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Frozen Spite",
+    "Primal Strikes",
+    "Mórrigan's Insight"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Ranger",
+    "Deadeye",
+    "Huntress",
+    "Amazon",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Frozen Spite",
+    "Primal Strikes",
+    "Mórrigan's Insight",
+    "Sevira's Malice",
+    "Solerai's Spite"
+  ],
+  "flow": [
+    [
+      "[[Frozen Spite]] against add-less Pinnacle bosses",
+      "Patch 1.0.0 lets it support <b>any Hit</b> (not just Attacks), but it still requires <b>Killing Blows</b> on Frozen targets"
+    ],
+    [
+      "Planning a 1-div starter around 1.0.0 Lineage consume supports",
+      "[[Sevira's Malice]] & [[Solerai's Spite]] have <code>priceKind: missing</code> in cache; [[Mórrigan's Insight]] is <b>1.55 div (594.5 ex)</b>"
+    ],
+    [
+      "Expecting [[Primal Strikes]] hit 1–2 to eat Shock",
+      "Only the <b>3rd swipe</b> consumes Shock (hits 1–2 only refresh Shock duration)"
+    ]
+  ],
+  "mechanics": [
+    "Patch <code>1.0.0</code> broadened [[Frozen Spite]] from Attacks to any Hit skill, while simultaneously clarifying its description: it triggers Ice Fragments strictly on <b>Killing Blows</b> against Frozen targets — useless for pure single-target bossing and unreliable when DoTs/Heralds steal kills.",
+    "On the economy side, both new <code>1.0.0</code> ailment-consuming Lineage supports ([[Sevira's Malice]] and [[Solerai's Spite]]) show <b>missing prices</b> in <code>poe2scout</code> (<code>2026-12-29</code>), and [[Mórrigan's Insight]] costs <code>1.55 div</code> — never put unpriced Lineage gems into a starter budget."
+  ],
+  "caveats": [
+    "[[Frozen Spite]] also explicitly excludes Minion and Totem skills.",
+    "Always confirm live Trade2 availability before building around any Lineage support."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-eat-the-ailment-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
