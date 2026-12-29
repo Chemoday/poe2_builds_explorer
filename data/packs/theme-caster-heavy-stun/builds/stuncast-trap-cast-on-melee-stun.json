@@ -3,7 +3,7 @@
   "id": "stuncast-trap-cast-on-melee-stun",
   "legacyId": null,
   "kind": "trap",
-  "title": "Trap: Cast on Melee Stun Is Not in the Game",
+  "title": "Trap: Nobody Has Cast on Melee Stun",
   "short": "The perfect gem for this idea is in every database and in nobody's build.",
   "classes": [
     "Warrior"
@@ -59,7 +59,7 @@
     ]
   ],
   "mechanics": [
-    "The game data has no uncut gem tier and no Spirit reservation for it. The gems that players really use, like [[Cast on Critical]], have both.",
+    "The game data has no uncut gem tier for it, and PoB2 marks it as a gem that comes only from an item, with data for a single level. We found no unique that grants it.",
     "The ladder filter does not know the name at all. The same is true for Cast on Ignite, Cast on Shock, Cast on Freeze, Cast on Melee Kill, Cast when Stunned, Cast when Damage Taken and Cast while Channelling.",
     "[[Cast on Elemental Ailment]] exists and covers Freeze, Shock and Ignite in one gem."
   ],

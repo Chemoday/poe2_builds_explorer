@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-locus-cascade-verglas",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Huge Crystal, One Spike",
+  "short": "Glacial Cascade explodes a crystal no matter how tough it is, and Verglas pays for its maximum Life. So make the crystal enormous.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Martial Artist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 3 of 1,045 Invokers have Frozen Locus, Glacial Cascade and Verglas (11 have the two attacks), and 0 of 2,439 Martial Artists (17 have the two attacks) (poe.ninja, 2026-12-29). Glacier on top was found on no Martial Artist. Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "Rare on ladder",
+    "Quarterstaff",
+    "Cold",
+    "Verglas"
+  ],
+  "primaryIcons": [
+    "Frozen Locus",
+    "Glacial Cascade",
+    "Verglas",
+    "Ice Walls"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Martial Artist",
+    "Frozen Locus",
+    "Glacial Cascade",
+    "Verglas",
+    "Ice Walls",
+    "Glacier"
+  ],
+  "flow": [
+    [
+      "[[Frozen Locus]] with [[Glacier]]",
+      "One crystal with doubled Life"
+    ],
+    [
+      "[[Ice Walls]]",
+      "200% increased Ice Crystal Life"
+    ],
+    [
+      "[[Glacial Cascade]] with [[Verglas]]",
+      "The final spike explodes the crystal"
+    ],
+    [
+      "6 seconds of extra Cold",
+      "1% of damage per 2,000 maximum Life of the crystal"
+    ]
+  ],
+  "mechanics": [
+    "At gem level 20 the crystal has 9,536 Life. With [[Glacier]] and [[Ice Walls]] that is about 57,000, which means <b>28% of damage as extra Cold</b> instead of 4%.",
+    "The crystal itself explodes for 612% of weapon damage in a 3.4 metre radius, and [[Frozen Locus]] can be used while you use other skills.",
+    "[[Ice Walls]] is <code>d=17</code> from the Monk start. If the enemy is Frozen, the same spike also spends the Freeze for heavy damage."
+  ],
+  "caveats": [
+    "Only one [[Frozen Locus]] crystal can stand at a time. The buff lasts 6 seconds, so you repeat the pair in every cycle.",
+    "[[Verglas]] boosts only the skill it supports, so put it on your main hit.",
+    "You need the final spike on the crystal, not the first waves. Stand at the right distance."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ice-crystals-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-crossbow-double-wall",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shoot Your Own Wall",
+  "short": "Glacial Bolt builds two walls, Fragmentation Rounds makes every crystal it touches explode. Two ammo types, no freeze needed.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter",
+    "Tactician"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 8 of 1,354 Witchhunters have both ammo types (0.6%), 1 has Glacial Bolt with Verglas, and 1 Tactician has both (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Cold",
+    "Two ammo types"
+  ],
+  "primaryIcons": [
+    "Glacial Bolt",
+    "Fragmentation Rounds",
+    "Verglas"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Tactician",
+    "Glacial Bolt",
+    "Fragmentation Rounds",
+    "Verglas",
+    "Glacier",
+    "Ice Walls"
+  ],
+  "flow": [
+    [
+      "[[Glacial Bolt]]",
+      "Two walls of Ice Crystals at the end of its flight"
+    ],
+    [
+      "Swap to [[Fragmentation Rounds]]",
+      "Piercing bolts that split in flight"
+    ],
+    [
+      "Bolts hit the crystals",
+      "Each crystal explodes for 245% of weapon damage"
+    ],
+    [
+      "[[Verglas]] on [[Fragmentation Rounds]]",
+      "Extra Cold for 6 seconds"
+    ]
+  ],
+  "mechanics": [
+    "The explosion is caused by the hit itself, so tough crystals are no problem: with [[Glacier]] a crystal has about 25,000 Life and [[Verglas]] gives 12% of damage as extra Cold.",
+    "On Frozen enemies [[Fragmentation Rounds]] also consumes the Freeze for a separate big explosion, but the wall works on bosses that resist Freeze.",
+    "Patch 1.0.1 cut the Mana cost of [[Fragmentation Rounds]] by about 10%."
+  ],
+  "caveats": [
+    "You swap and reload two ammo types, so the clear is slower than with one.",
+    "1.0.0 removed the 50% more damage against Unique enemies from [[Fragmentation Rounds]].",
+    "[[Ice Walls]] is far away for a Mercenary. Use [[Glacier]] and skip the notable."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ice-crystals-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

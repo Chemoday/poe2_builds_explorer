@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-five-crystals-one-shout",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Five Crystals, One Shout",
+  "short": "Vruun's Aftermath wants at least 5 crystals to Empower more attacks. Eventide Petals creates exactly 5 at a time.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 10,018 Titans combine them, while the filter finds 24 Titans with Vruun's Aftermath (2 of them use Frost Wall) and Eventide Petals on other classes; 4 of 801 Warbringers use the support (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day. Cached prices: 33 ex and 5 ex.",
+  "tags": [
+    "True Sleeper",
+    "Warcry",
+    "Empower",
+    "Lineage support"
+  ],
+  "primaryIcons": [
+    "Vruun's Aftermath",
+    "Eventide Petals",
+    "Midnight Zenith"
+  ],
+  "keyUniques": [
+    "Eventide Petals"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Vruun's Aftermath",
+    "Eventide Petals",
+    "Midnight Zenith",
+    "Frost Wall"
+  ],
+  "flow": [
+    [
+      "Critical Hits on Rare or Unique enemies",
+      "Arctic Petals from [[Eventide Petals]]"
+    ],
+    [
+      "[[Midnight Zenith]]",
+      "5 Ice Crystals next to the target"
+    ],
+    [
+      "Warcry with [[Vruun's Aftermath]]",
+      "All crystals explode"
+    ],
+    [
+      "5 or more destroyed",
+      "The Warcry Empowers additional Attacks"
+    ]
+  ],
+  "mechanics": [
+    "The two numbers fit by accident: 5 crystals per trigger in the ring, <i>at least 5 total Ice Crystals and Ice Fragments</i> in the support.",
+    "Ice Fragments count too. Any fragment source next to you fills missing crystals.",
+    "No Intelligence skill is needed. Before this, a Warrior had to carry [[Frost Wall]] to get crystals."
+  ],
+  "caveats": [
+    "A Warrior with a slow mace gets few critical hits. Look at the critical chance of your skill first.",
+    "[[Vruun's Aftermath]] is a lineage support: you can socket only one copy.",
+    "The crystals explode for modest Cold damage. The payoff is the extra Empowered attacks."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-ice-crystals-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

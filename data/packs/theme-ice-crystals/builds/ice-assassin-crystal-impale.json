@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-assassin-crystal-impale",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ice That Impales",
+  "short": "Crystals grown by critical hits Impale with their Cold damage, and your next attack collects it.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Assassin"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Known on the ladder: 359 of 13,358 Assassins (2.7%) have Eventide Petals with Crystalline Shards (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day. Cached price of the ring: 5 ex.",
+  "tags": [
+    "Known build",
+    "Impale",
+    "Critical",
+    "Cold"
+  ],
+  "primaryIcons": [
+    "Eventide Petals",
+    "Crystalline Shards",
+    "Midnight Zenith"
+  ],
+  "keyUniques": [
+    "Eventide Petals"
+  ],
+  "entities": [
+    "Shadow",
+    "Assassin",
+    "Eventide Petals",
+    "Crystalline Shards",
+    "Midnight Zenith"
+  ],
+  "flow": [
+    [
+      "Critical Hits",
+      "Arctic Petals from [[Eventide Petals]]"
+    ],
+    [
+      "[[Midnight Zenith]] with [[Crystalline Shards]]",
+      "5 crystals that Impale on explosion"
+    ],
+    [
+      "Crystals break",
+      "Cold damage counts as Physical for the Impale"
+    ],
+    [
+      "Your attack hits",
+      "The Impale is Extracted as Physical damage"
+    ]
+  ],
+  "mechanics": [
+    "Impale normally needs Physical damage. [[Crystalline Shards]] is a rule breaker: its crystals Impale with Cold damage as though it was Physical.",
+    "The supported crystals cannot Extract Impales themselves, so they never eat what they create.",
+    "Extracting needs an attack. A dagger or claw hit after the explosion is enough."
+  ],
+  "caveats": [
+    "This is a known build, not a secret. It is here because the atlas had no card for it.",
+    "An Impale stores only 30% of the hit. Crystals have low base damage at gem level 20 (47-70), so scale Cold and explosion damage.",
+    "The ring rolls between 3% reduced and 3% increased crystal Life per 5% Cold Resistance. Read the sign before you buy."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-ice-crystals-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

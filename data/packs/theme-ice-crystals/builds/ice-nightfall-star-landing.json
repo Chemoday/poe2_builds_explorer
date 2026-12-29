@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-nightfall-star-landing",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Land on Your Own Star",
+  "short": "Nightfall throws the shield with a 4 second cooldown, unless you land on an Ice Crystal. Eventide Petals grows crystals from your critical hits.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 20,486 Knights wear both, while the filter finds 86 Knights with Nightfall and 2 with Eventide Petals (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day. Cached prices: 14 ex and 5 ex.",
+  "tags": [
+    "True Sleeper",
+    "Shield",
+    "Cooldown",
+    "Critical"
+  ],
+  "primaryIcons": [
+    "Nightfall",
+    "Eventide Petals",
+    "Midnight Zenith"
+  ],
+  "keyUniques": [
+    "Nightfall",
+    "Eventide Petals"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Nightfall",
+    "Eventide Petals",
+    "Midnight Zenith"
+  ],
+  "flow": [
+    [
+      "[[Eventide Petals]]",
+      "Critical Hits on Rare or Unique enemies and critical kills give Arctic Petals"
+    ],
+    [
+      "[[Midnight Zenith]]",
+      "10 petals become 5 Ice Crystals next to the target"
+    ],
+    [
+      "[[Nightfall]]: throw the shield, then slam down",
+      "The landing destroys a crystal"
+    ],
+    [
+      "Cooldown skipped",
+      "Throw again at once"
+    ]
+  ],
+  "mechanics": [
+    "The skill text gives two ways to skip the cooldown: catch the shield as it returns, or destroy an Ice Crystal with the landing. The ring makes the second one happen by itself.",
+    "The crystals last 10 seconds and up to 10 can stand, so two sets wait for you on a boss.",
+    "Both items are cheap: about 14 ex for [[Nightfall]] and 5 ex for [[Eventide Petals]]. The shield also takes 10-20% of Fire and Lightning damage as Cold."
+  ],
+  "caveats": [
+    "The landing has 1.5 seconds base attack time since 1.0.0. You save the cooldown, not the animation.",
+    "You need critical chance on a shield character. Without it the ring gives nothing.",
+    "[[Nightfall]] adds 150 Strength requirement."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-ice-crystals-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

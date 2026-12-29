@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-frost-wall-punching-bag",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Punching Bag",
+  "short": "Do not break the wall. Make it tough and hit it: with Splintering Ice every bit of lost Life throws Ice Fragments.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 24 of 5,517 Stormweavers and 10 of 2,292 Chronomancers have Frost Wall with Splintering Ice and Glacier. Without Glacier the pair is common: 360 Stormweavers (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "Rare on ladder",
+    "Cold",
+    "Turret",
+    "Support"
+  ],
+  "primaryIcons": [
+    "Frost Wall",
+    "Splintering Ice",
+    "Glacier",
+    "Ice Walls"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Chronomancer",
+    "Frost Wall",
+    "Splintering Ice",
+    "Glacier",
+    "Ice Walls"
+  ],
+  "flow": [
+    [
+      "[[Frost Wall]] with [[Glacier]]",
+      "Crystals with doubled Life"
+    ],
+    [
+      "[[Ice Walls]]",
+      "200% increased Ice Crystal Life"
+    ],
+    [
+      "[[Splintering Ice]]",
+      "Ice Fragments whenever a crystal loses Life"
+    ],
+    [
+      "Fast spells into the wall",
+      "The wall works like a turret for up to 8 seconds"
+    ]
+  ],
+  "mechanics": [
+    "A [[Frost Wall]] crystal has 12,714 Life at gem level 20 and about 76,000 with both bonuses, so your hits are paid out as fragments instead of ending the wall.",
+    "Enemies that attack the crystals feed the same trigger.",
+    "[[Ice Walls]] is <code>d=16</code> from the Sorceress start, one of the closest notables for this idea."
+  ],
+  "caveats": [
+    "1.0.0 left [[Frost Wall]] with one use and a 3 second cooldown (it was three uses). Older guides with several walls at once are outdated.",
+    "Large monsters break crystals by walking through them.",
+    "How much Life is needed per fragment at your level is not checked. Test it with your real spell."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-ice-crystals-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
