@@ -56,6 +56,10 @@ const paths = computed<string[]>(() => {
       return ['M12 3l2.7 5.5 6 .9-4.4 4.2 1 6L12 16.8 6.7 19.6l1-6L3.3 9.4l6-.9L12 3z']
     case 'cat:trap':
       return ['M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z', 'M12 9v4', 'M12 17h.01']
+    case 'action:share':
+      return ['M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71', 'M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71']
+    case 'action:check':
+      return ['M20 6L9 17l-5-5']
     default:
       return ['M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z']
   }

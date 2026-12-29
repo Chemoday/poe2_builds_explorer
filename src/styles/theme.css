@@ -689,6 +689,21 @@ a {
   align-items: center;
   flex-shrink: 0;
 }
+.share-btn {
+  padding: 5px 10px;
+}
+.share-btn .ui-ico {
+  width: 13px;
+  height: 13px;
+}
+.share-btn.is-copied {
+  color: var(--detail-full);
+  border-color: color-mix(in srgb, var(--detail-full) 55%, var(--line));
+}
+.share-btn.is-error {
+  color: var(--trap);
+  border-color: color-mix(in srgb, var(--trap) 55%, var(--line));
+}
 .sc-grid {
   display: grid;
   grid-template-columns: 1.45fr 1fr;

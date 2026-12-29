@@ -5,6 +5,10 @@ export interface Messages {
   title: string
   subtitle: string
   importBtn: string
+  shareBtn: string
+  shareBtnTitle: string
+  shareCopied: string
+  shareFailed: string
   all: string
   favorites: string
   classAll: string
@@ -82,6 +86,10 @@ export const MESSAGES: Messages = {
   subtitle:
     'Hover any highlighted item, gem, support, keystone, or mechanic (click to pin). Use ←/→ or ↑/↓ to browse cards.',
   importBtn: '+ Import JSON',
+  shareBtn: 'Share',
+  shareBtnTitle: 'Copy direct link to this build',
+  shareCopied: 'Copied',
+  shareFailed: 'Copy failed',
   all: 'All',
   favorites: 'Favorites',
   classAll: 'Class: All',

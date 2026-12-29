@@ -58,6 +58,10 @@ function onGlobalClick() {
   if (tip.tipState.pinned) tip.hide(true)
 }
 
+function onHashChange() {
+  store.syncFromHash()
+}
+
 watch(
   () => [
     store.filters.className,
@@ -85,6 +89,7 @@ onMounted(() => {
   store.loadData()
   document.addEventListener('keydown', onKeydown)
   document.addEventListener('click', onGlobalClick)
+  window.addEventListener('hashchange', onHashChange)
   updateControlsHeight()
   const controlsEl = document.querySelector('.controls')
   if (controlsEl && typeof ResizeObserver !== 'undefined') {
@@ -96,6 +101,7 @@ onMounted(() => {
 onBeforeUnmount(() => {
   document.removeEventListener('keydown', onKeydown)
   document.removeEventListener('click', onGlobalClick)
+  window.removeEventListener('hashchange', onHashChange)
   controlsObserver?.disconnect()
   controlsObserver = null
 })

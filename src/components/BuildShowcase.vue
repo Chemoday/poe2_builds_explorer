@@ -1,15 +1,17 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, EntityEntry, GuideTab, PricesData, SortMode } from '../types/atlas'
 import { formatScoreLabel } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
+import { buildShareUrl, copyShareText } from '../utils/shareLink'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
 import RichText from './RichText.vue'
 import RatingBars from './RatingBars.vue'
 import DeepGuideTabs from './DeepGuideTabs.vue'
+import UiIcon from './UiIcon.vue'
 
 const props = defineProps<{
   build: BuildCard
@@ -31,6 +33,32 @@ const emit = defineEmits<{
 }>()
 
 const tip = useTooltip()
+
+const shareState = ref<'idle' | 'copied' | 'error'>('idle')
+let shareTimer: ReturnType<typeof setTimeout> | null = null
+
+function clearShareState() {
+  if (shareTimer) {
+    clearTimeout(shareTimer)
+    shareTimer = null
+  }
+  shareState.value = 'idle'
+}
+
+watch(() => props.build.id, clearShareState)
+onBeforeUnmount(clearShareState)
+
+async function shareBuild() {
+  if (typeof window === 'undefined') return
+  const url = buildShareUrl(window.location.href, props.build.id)
+  const ok = await copyShareText(url)
+  if (shareTimer) clearTimeout(shareTimer)
+  shareState.value = ok ? 'copied' : 'error'
+  shareTimer = setTimeout(() => {
+    shareState.value = 'idle'
+    shareTimer = null
+  }, 1800)
+}
 
 const scoreText = computed(() => formatScoreLabel(props.build, props.sortMode))
 
@@ -134,6 +162,16 @@ function classBadgeClass(cls: string): string {
         <button class="btn" :disabled="index <= 0" @click="emit('prev')">←</button>
         <span style="font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums">{{ index + 1 }}/{{ total }}</span>
         <button class="btn" :disabled="index >= total - 1" @click="emit('next')">→</button>
+        <button
+          class="btn share-btn"
+          :class="{ 'is-copied': shareState === 'copied', 'is-error': shareState === 'error' }"
+          :title="m.shareBtnTitle"
+          :aria-label="m.shareBtnTitle"
+          @click="shareBuild"
+        >
+          <UiIcon :name="shareState === 'copied' ? 'action:check' : 'action:share'" />
+          <span>{{ shareState === 'copied' ? m.shareCopied : shareState === 'error' ? m.shareFailed : m.shareBtn }}</span>
+        </button>
         <button class="star-btn" :class="{ on: isFav }" style="font-size:20px" @click="emit('toggleFav')">
           {{ isFav ? '★' : '☆' }}
         </button>

@@ -22,6 +22,7 @@ import {
   toggleCategorySelection,
 } from '../utils/categoryFilter'
 import { sortBuilds } from '../utils/scoring'
+import { buildShareUrl, parseAtlasHash } from '../utils/shareLink'
 
 const LS_FAV = 'poe2_build_atlas_favs_v1'
 const LS_IMPORTS = 'poe2_build_atlas_imports_v1'
@@ -315,11 +316,26 @@ export function useAtlasStore() {
 
   function syncFromHash() {
     if (typeof window === 'undefined') return
-    const hash = window.location.hash.replace(/^#/, '')
-    if (!hash) return
-    const params = new URLSearchParams(hash)
+    const parsed = parseAtlasHash(window.location.hash)
+    if (parsed.kind === 'empty') return
+
+    if (parsed.kind === 'slug') {
+      const target = allBuilds.value.find((b) => b.id === parsed.id)
+      resetFilters()
+      filters.selectedId = parsed.id
+      filters.view = 'focus'
+      if (target?.kind === 'trap') {
+        filters.warningsMode = true
+      }
+      return
+    }
+
+    const { params } = parsed
     const id = params.get('id')
-    if (id) filters.selectedId = id
+    if (id) {
+      filters.selectedId = id
+      filters.view = 'focus'
+    }
     const cls = params.get('class')
     if (cls) filters.className = cls
     const asc = params.get('asc')
@@ -334,10 +350,40 @@ export function useAtlasStore() {
     if (det) filters.detail = det as DetailFilter
     const sort = params.get('sort')
     if (sort) filters.sort = sort as SortMode
+
+    if (id) {
+      const target = allBuilds.value.find((b) => b.id === id)
+      if (target?.kind === 'trap' && !filters.warningsMode) {
+        filters.warningsMode = true
+        filters.categories = []
+        filters.favOnly = false
+        filters.detail = 'all'
+      }
+    }
   }
 
   function pushHash() {
     if (typeof window === 'undefined') return
+    const base = window.location.pathname + window.location.search
+    const hasFilters =
+      filters.className !== 'all' ||
+      filters.ascendancy !== 'all' ||
+      filters.categories.length > 0 ||
+      filters.favOnly ||
+      filters.warningsMode ||
+      filters.detail !== 'all' ||
+      filters.sort !== 'default'
+
+    if (!hasFilters) {
+      if (filters.selectedId) {
+        const bareUrl = buildShareUrl(base, filters.selectedId)
+        history.replaceState(null, '', bareUrl)
+      } else {
+        history.replaceState(null, '', base)
+      }
+      return
+    }
+
     const params = new URLSearchParams()
     if (filters.selectedId) params.set('id', filters.selectedId)
     if (filters.className !== 'all') params.set('class', filters.className)
@@ -349,7 +395,7 @@ export function useAtlasStore() {
     if (filters.detail !== 'all') params.set('detail', filters.detail)
     if (filters.sort !== 'default') params.set('sort', filters.sort)
     const s = params.toString()
-    history.replaceState(null, '', s ? `#${s}` : window.location.pathname)
+    history.replaceState(null, '', s ? `${base}#${s}` : base)
   }
 
   async function loadData() {
@@ -416,6 +462,7 @@ export function useAtlasStore() {
     resetFilters,
     addImportedPack,
     removeImportedPack,
+    syncFromHash,
     pushHash,
     loadData,
   }
