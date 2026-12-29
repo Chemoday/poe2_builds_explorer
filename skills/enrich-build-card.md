@@ -5,7 +5,7 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 ## Target Selection
 1. Read `public/data/incomplete_queue.json`.
 2. Pick **one** card, or two if the user asked for both (`file` points directly to `data/packs/<packId>/builds/<build-id>.json`).
-3. Do **not** modify trap cards (`kind: "trap"` — they are intentionally excluded from the queue).
+3. Skip cards with `status: "deprecated"`, even if they appear in the queue.
 
 ## Live Check (Required Before Filling `deepGuide`)
 1. **`poe.ninja` ladder** (browser, at least 2.5 s between requests; filter rules are in [discover-builds.md](discover-builds.md), Pass 2, step 7):
@@ -27,13 +27,13 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 4. **`progression`** — array of `{ tier, items, result }`
    - Concrete milestones (e.g., leveling → map entry → mid → endgame). Do not invent DPS or fake prices; mark unverified targets clearly.
 5. **`dontTake`** — array of plain strings (with optional `[[Entity]]` tokens)
-   - Keystones, uniques, supports, or patch `1.0.0–1.0.1` traps that actively break the build.
+   - Keystones, uniques, supports, or patch `1.0.0–1.0.1` changes that actively break the build.
 
 ## Formatting & Validation Rules
 - Wrap entity names in `[[Entity Name]]` (strictly English) so hover tooltips attach cleanly.
 - Inline `<b>`, `<i>`, `<code>`, `**bold**`, and `` `code` `` are rendered safely by `RichText.vue` (no `v-html`).
 - Check `data/entity_overrides.json` for patch-drift items (`Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`, `Mórrigan's Insight`).
-- Review `secondaryCategories` against the enriched `skills`/`gear`/`mechanics` (unique canonical categories excluding `"trap"` and the primary `category`; omit on `kind: "trap"` cards).
+- Review `secondaryCategories` against the enriched `skills`/`gear`/`mechanics` (unique canonical categories excluding the primary `category`).
 - Re-score `profile` (`dmg/surv/clear/boss/budget/novelty`) using the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md) (all 6 axes on the same working starter version without chase luxuries; unlock `5` only with live ladder / PoB2 proof).
 - Run `npm run verify` — confirm:
   - `SYNC OK` with `0` missing entities/tokens;

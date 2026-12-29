@@ -84,7 +84,7 @@ Run focused read-only Python sweeps over `poe2.sqlite` to find synergies missed 
    - **Unknown names and parameters are silently ignored.** Record the count without the new filter first: if adding it does not change the number, report `not verified`, never a result. A real `0` means the name was recognized.
    - A count shows who uses the items, not who plays the build: open 2–3 characters before claiming the same build exists.
 
-### Pass 3 — Fact-Check, Trap Audit & Pricing
+### Pass 3 — Fact-Check & Pricing
 Before writing any card, try to **break** every synergy:
 1. **PoE2 Rules Check (never port PoE1 rules!):**
    - Chaos deals **2× damage to ES** (does not bypass ES); Bleed & Poison bypass ES; `Chaos Inoculation` grants immunity to **Chaos AND Bleeding**.
@@ -92,7 +92,7 @@ Before writing any card, try to **break** every synergy:
 2. **Compatibility & Text Check:**
    - Verify support compatibility via `poe2 wiki supports "<Skill>" --json` or gem tags (e.g., `See Red` incompatible with `Ice Shot`, `Crimson Assault` breaking `Bloodmoon Crystals`, `Runeseeker's Call` accepting **Runes only**).
    - Cross-check every critical unique/support against `patch_feed/notes.sqlite`. When `poe2.sqlite` lags behind the latest patch, **add/update `data/entity_overrides.json`** with `"reason": "patch_drift"` and `"validForPatch": "1.0.x"`.
-   - Record real nerfed/anti-synergy gotchas as dedicated **`kind: "trap"`, `category: "trap"`** cards.
+   - Record a real nerf or anti-synergy as one line in `caveats` of the build it affects: what breaks and what to do instead. There are no separate warning cards. If the finding leads to something that works, make a build from it.
 3. **Price Check (local cache only, unless user asks for live Trade2):**
    - Extract cached `poe2scout` / `book.json` prices (never guess; mark missing/0 as no feed; flag random-roll jewels like `Prism of Belief` / `Heart of the Well` as floor prices). When reading `~/.cache/poe2brain/http/*poe2scout*.json`, **filter URLs by `Conquerors`** (the `Leagues` cache can include older leagues with wrong `exPerDiv`, e.g. `123.4` instead of `357.2`).
    - If issuing live Trade2 lots separately, always include `account_name` + price next to the URL.
@@ -104,13 +104,13 @@ Before writing any card, try to **break** every synergy:
    - No PoB2 run possible (for example a `brief` batch without a reference code): write `not compared with a rare`. Do not mark a card `deprecated` for price alone.
 
 ### Pass 4 — Shortlist, Write Cards, Sync, Verify & Commit
-1. **Interactive checkpoint:** present a concise shortlist of **3–7 strongest candidates** (plus notable `trap` findings) with honest sample labels, caveats, and cached prices, and **wait for user selection** before writing card files (unless the user explicitly asked to write everything immediately).
-2. For each approved idea (and trap card), write **one file**:
+1. **Interactive checkpoint:** present a concise shortlist of **3–7 strongest candidates** with honest sample labels, caveats, and cached prices, and **wait for user selection** before writing card files (unless the user explicitly asked to write everything immediately).
+2. For each approved idea, write **one file**:
    `data/packs/<packId>/builds/<prefix>-<slug>.json`
-   - Must match `data/schema/build-pack.schema.json` strictly (no `#` comments, unique `id`, valid `classes` + `ascendancies`, canonical `category`: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech | trap`).
-   - Add **`secondaryCategories`** on `kind: "build"` cards when the build genuinely spans multiple categories (for `ALL / ANY` multi-category filtering, e.g., `Bow + Elemental`, `Chaos + Physical`, `Trigger + Staff`). Canonical order: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech`. Rules: unique values only, never repeat `category`, never include `"trap"`, keep `"popular"` only on League Meta cards (normally primary), and omit/`[]` on `kind: "trap"` cards. Note: in this atlas, `"staff"` covers Staff / Minion / Totem archetypes and `"bow"` excludes crossbows.
-   - Use **`kind: "build"`** for builds and **`kind: "trap"`** for traps (keeps ratings & `incomplete_queue.json` clean!).
-   - Use unified **`profile`**: `{ dmg, surv, clear, boss, budget, novelty }` (`1..5 | null` — follow the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md); all `null`s for `kind: "trap"`, `brief` caps `novelty/dmg/boss/clear <= 4` without live/PoB2 proof).
+   - Must match `data/schema/build-pack.schema.json` strictly (no `#` comments, unique `id`, valid `classes` + `ascendancies`, canonical `category`: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech`).
+   - Add **`secondaryCategories`** when the build genuinely spans multiple categories (for `ALL / ANY` multi-category filtering, e.g., `Bow + Elemental`, `Chaos + Physical`, `Trigger + Staff`). Canonical order: `popular | elemental | chaos | physical | bow | spear | trigger | staff | tech`. Rules: unique values only, never repeat `category`, keep `"popular"` only on League Meta cards (normally primary). Note: in this atlas, `"staff"` covers Staff / Minion / Totem archetypes and `"bow"` excludes crossbows.
+   - Use **`kind: "build"`**.
+   - Use unified **`profile`**: `{ dmg, surv, clear, boss, budget, novelty }` (`1..5 | null` — follow the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md); `brief` caps `novelty/dmg/boss/clear <= 4` without live/PoB2 proof).
    - Wrap referenced items, skills, supports, notables, keystones, and keywords in `[[Entity Name]]` (no raw unescaped HTML other than `<b>`, `<i>`, `<code>`).
    - Set `provenance`: `{ source, patchVerified, verifiedInGame: false, updatedAt, updatedBy, pobCodePath: null }`.
    - Attach `referenceLinks` ONLY when extracted from real `builds.sqlite` / verified sources (`https://` only).
@@ -126,10 +126,8 @@ Before writing any card, try to **break** every synergy:
        d = json.loads(txt)
        if cyr.search(txt): print("CYRILLIC", d["id"], set(cyr.findall(txt)))
        if "True Sleeper" in txt: print("CHECK LIVE LADDER PROOF", d["id"])
-       if d["kind"] == "trap" and any(v is not None for v in d["profile"].values()): print("TRAP PROFILE", d["id"])
        sec = d.get("secondaryCategories") or []
-       if d["kind"] == "trap" and sec: print("TRAP SECONDARY", d["id"], sec)
-       if sec and (len(sec) != len(set(sec)) or "trap" in sec or d["category"] in sec): print("BAD SECONDARY", d["id"], d["category"], sec)
+       if sec and (len(sec) != len(set(sec)) or d["category"] in sec): print("BAD SECONDARY", d["id"], d["category"], sec)
    PY
    ```
    Update the pack count in `README.md` (`data/packs/` line).
@@ -144,9 +142,9 @@ Before writing any card, try to **break** every synergy:
 ---
 
 ## Multi-Pass Execution Strategy
-- Stop adding breadth once new sweeps hit steep diminishing returns (typically 2–3 rounds: Pass 1–2 broad → Pass 3 niche augments/cross-class/lineage → finalize traps + `League Meta`).
+- Stop adding breadth once new sweeps hit steep diminishing returns (typically 2–3 rounds: Pass 1–2 broad → Pass 3 niche augments/cross-class/lineage → finalize `League Meta`).
 - In the final reply, report:
-  1. Count of new cards added (`League Meta` / `Pro Proof` / `Rare on ladder` / `Not seen in sample` / `True Sleeper` / `Traps`).
+  1. Count of new cards added (`League Meta` / `Pro Proof` / `Rare on ladder` / `Not seen in sample` / `True Sleeper`).
   2. Top 3–5 standouts with honest caveats and what to verify in-game.
   3. Any `patch_drift` overrides added to `data/entity_overrides.json`.
   4. Confirmation of `npm run verify` output and git commit hash.
