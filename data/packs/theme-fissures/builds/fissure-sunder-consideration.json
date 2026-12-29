@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-sunder-consideration",
+  "legacyId": null,
+  "kind": "build",
+  "title": "More Waves, More Shockwaves",
+  "short": "Sunder is a wave that turns enemies into small bombs: those it hits release shockwaves. A Master at Arms can add more waves than anyone.",
+  "classes": [
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Known: 667 of 56,566 Masters at Arms use Sunder with Kaom's Madness (1.2%), and on Titan it is common (3,094 of 10,018). The Weapon Mastery cannot be checked there (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Mace",
+    "Clear",
+    "Slam"
+  ],
+  "primaryIcons": [
+    "Sunder",
+    "Weapon Mastery: Consideration",
+    "Kaom's Madness",
+    "Ruination"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Warrior",
+    "Master at Arms",
+    "Titan",
+    "Sunder",
+    "Weapon Mastery: Consideration",
+    "Kaom's Madness",
+    "Ruination",
+    "Devastation",
+    "Tectonic Slams"
+  ],
+  "flow": [
+    [
+      "[[Sunder]]",
+      "A fissure with 653% of weapon damage"
+    ],
+    [
+      "Enemies hit by it",
+      "Up to 7 shockwaves of 265% per wave"
+    ],
+    [
+      "[[Weapon Mastery: Consideration]]",
+      "Fissures Branch an additional time"
+    ],
+    [
+      "[[Kaom's Madness]]",
+      "3 additional fissures"
+    ],
+    [
+      "The pack explodes itself",
+      "More enemies, more damage"
+    ]
+  ],
+  "mechanics": [
+    "[[Weapon Mastery: Consideration]] also gives 15% Block chance and 10% increased Spirit.",
+    "[[Ruination]] adds a 30% chance for one more branch, and [[Devastation]] a 30% chance for one more fissure (<code>d=25</code> and <code>d=24</code> from the Duelist start).",
+    "Against Fully Broken Armour [[Sunder]] adds Sundered Armour: the enemy takes 25% more increased Physical damage."
+  ],
+  "caveats": [
+    "The shockwaves need neighbours. Against a lonely boss you only have the waves.",
+    "0.7 seconds of added attack time, plus 20% less speed from the support.",
+    "[[Tectonic Slams]] does not work here: it refuses skills that create fissures."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 5,
+    "boss": 3,
+    "budget": null,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

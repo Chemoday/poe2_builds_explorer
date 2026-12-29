@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-vaulting-crater-branches",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Every Landing Splits the Ground",
+  "short": "Crater gives any leaping melee attack three burning fissures. On a staff with the fissure implicit each of them branches.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist",
+    "Invoker"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 4 of 2,439 Martial Artists and 0 of 1,045 Invokers use Crater with Vaulting Impact, 16 characters in total. Crater with Leap Slam on Titan is common (524 of 10,018) (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Fire",
+    "Movement",
+    "Quarterstaff"
+  ],
+  "primaryIcons": [
+    "Crater",
+    "Vaulting Impact",
+    "Thunderous Leap"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Invoker",
+    "Crater",
+    "Vaulting Impact",
+    "Thunderous Leap",
+    "Kaom's Madness"
+  ],
+  "flow": [
+    [
+      "[[Vaulting Impact]]",
+      "Jump, 422% of weapon damage"
+    ],
+    [
+      "[[Crater]]",
+      "3 Fissures where you land, 109% of weapon damage"
+    ],
+    [
+      "Razor Quarterstaff",
+      "Fissures Branch an additional time"
+    ],
+    [
+      "Jump again",
+      "Up to 9 fissures, 10 seconds each"
+    ]
+  ],
+  "mechanics": [
+    "[[Crater]] converts 80% of its Physical damage to Fire. Together with a cold or lightning skill you spread several Ailments.",
+    "[[Vaulting Impact]] puts Broken Stance on Dazed enemies: it stores 20% of the hit, and your next hits deal it again as added damage.",
+    "The same support fits [[Thunderous Leap]] on an Amazon or Ritualist: a Lightning jump with Fire on the ground."
+  ],
+  "caveats": [
+    "[[Crater]] is a Triggered skill inside a support. [[Kaom's Madness]] cannot be linked to it: [[Vaulting Impact]] itself creates no fissures.",
+    "The jump has 1 second of added attack time. The build is as fast as your jump.",
+    "Not tested: whether the staff implicit reaches fissures from a support."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

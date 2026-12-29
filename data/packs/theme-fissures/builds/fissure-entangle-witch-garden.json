@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-entangle-witch-garden",
+  "legacyId": null,
+  "kind": "build",
+  "title": "A Garden for the Witch",
+  "short": "Entangle is a Druid spell without a weapon requirement. The Witch start is as close to the fissure limit notable as the Druid start: 17 points.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Blood Mage",
+    "Infernalist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 3 of 4,752 Liches, 20 of 15,543 Infernalists and 43 of 8,220 Blood Mages use Entangle with Kaom's Madness (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Witch",
+    "Plants",
+    "Slow"
+  ],
+  "primaryIcons": [
+    "Entangle",
+    "Kaom's Madness",
+    "Proliferating Weeds"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Blood Mage",
+    "Infernalist",
+    "Entangle",
+    "Kaom's Madness",
+    "Proliferating Weeds"
+  ],
+  "flow": [
+    [
+      "[[Entangle]]",
+      "A rooted fissure, 8 seconds"
+    ],
+    [
+      "Vines attack for you",
+      "They hold and slow everyone near"
+    ],
+    [
+      "[[Proliferating Weeds]] (<code>d=17</code>)",
+      "+1 to the Limit of Fissure skills"
+    ],
+    [
+      "[[Kaom's Madness]]",
+      "3 additional fissures per cast"
+    ],
+    [
+      "Curse and walk away",
+      "The garden works alone"
+    ]
+  ],
+  "mechanics": [
+    "The skill is a Spell, so your Spell damage, Critical Hits and Curses work on it. The base chance is 10%.",
+    "Each vine slows by 15%, up to 3 vines on one enemy. In rain (Wet) three more are allowed.",
+    "At gem level 20 you can have 8 fissures. With four per cast, two casts fill the field."
+  ],
+  "caveats": [
+    "Vines are small hits (29-43 at gem level 20). You need flat added damage or a strong Curse, not only a higher gem level.",
+    "The Druid gets more from it: overgrown plants and rain. The Witch brings Curses and Energy Shield instead.",
+    "The gem asks for Strength. Plan the Attributes."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-storm-wave-razor-staff",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Staff With Five Lightnings",
+  "short": "Storm Wave already deals 343% of weapon damage in a long line. A new staff base makes every fissure branch, and a support adds three more.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Martial Artist",
+    "Acolyte of Chayula"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 18 of 1,045 Invokers (1.7%) and 44 of 2,439 Martial Artists (1.8%) use both gems, 91 characters in total, so it is known to a few. The staff base cannot be checked there (poe.ninja, 2026-12-29). Characters were not opened. Kaom's Madness costs about 83 ex.",
+  "tags": [
+    "Lightning",
+    "Quarterstaff",
+    "Clear"
+  ],
+  "primaryIcons": [
+    "Storm Wave",
+    "Kaom's Madness"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Martial Artist",
+    "Acolyte of Chayula",
+    "Storm Wave",
+    "Kaom's Madness"
+  ],
+  "flow": [
+    [
+      "Razor Quarterstaff",
+      "1.0.0 implicit: Fissures Branch an additional time"
+    ],
+    [
+      "[[Storm Wave]]",
+      "A lightning line of 8 metres"
+    ],
+    [
+      "[[Kaom's Madness]]",
+      "3 additional fissures"
+    ],
+    [
+      "Result",
+      "4 lines, each with a branch"
+    ]
+  ],
+  "mechanics": [
+    "The implicit came with 1.0.0. Older staffs of the same base do not have it. The cheaper early version is the Slicing Quarterstaff (level 33).",
+    "[[Storm Wave]] converts 80% of its Physical damage to Lightning and has 100% more chance to Shock.",
+    "You can walk while you use it."
+  ],
+  "caveats": [
+    "[[Storm Wave]] uses 75% of the attack speed, and [[Kaom's Madness]] takes another 20%. It will feel slow without attack speed.",
+    "The Monk start is far from the fissure notables (32 points and more). Here the staff and the gem do the work, not the tree.",
+    "Not tested: whether several lines can hit one boss at once. If not, this is a clearing build."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 5,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

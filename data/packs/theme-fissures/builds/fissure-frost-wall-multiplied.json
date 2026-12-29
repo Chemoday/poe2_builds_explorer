@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-frost-wall-multiplied",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Four Walls for One Spell",
+  "short": "Ahn's Citadel builds your wall along a fissure. From that moment it counts as a Fissure skill, and Kaom's Madness gives it three more fissures.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper on Stormweaver: 0 of 5,535 use Frost Wall with Ahn's Citadel, while 1,981 use Frost Wall. Whole ladder: 60 characters have all three gems, so the link works for real players. Chronomancer 1 of 2,292 and Disciple of Varashta 1 of 2,150 with the first two (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "True Sleeper",
+    "Sorceress",
+    "Cold",
+    "Lineage gems"
+  ],
+  "primaryIcons": [
+    "Frost Wall",
+    "Ahn's Citadel",
+    "Kaom's Madness",
+    "Ice Nova"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Frost Wall",
+    "Ahn's Citadel",
+    "Kaom's Madness",
+    "Ice Nova"
+  ],
+  "flow": [
+    [
+      "[[Frost Wall]]",
+      "A wall of Ice Crystals"
+    ],
+    [
+      "[[Ahn's Citadel]]",
+      "65% longer, and created along a fissure"
+    ],
+    [
+      "[[Kaom's Madness]]",
+      "3 additional fissures"
+    ],
+    [
+      "Break the crystals yourself",
+      "Each explodes for Cold damage"
+    ],
+    [
+      "With a Lightning Infusion",
+      "Each crystal also gives a Lightning explosion"
+    ]
+  ],
+  "mechanics": [
+    "In the gem data [[Ahn's Citadel]] adds the skill type <code>CreatesFissure</code> to the wall. Only that opens the door for [[Kaom's Madness]].",
+    "The price is 20% less damage, 20% less cast speed and 30% less area for each. Four times the crystals pay for it.",
+    "[[Frost Wall]] at gem level 20 deals 187-280 Cold damage per crystal explosion, with 3 seconds cooldown, so one cast has to do a lot. This makes it do a lot.",
+    "Both Lineage gems are cheap: about 24 ex and 83 ex."
+  ],
+  "caveats": [
+    "Crystals that enemies break within half a second deal 80% less damage. Break them yourself, for example with [[Ice Nova]].",
+    "Not tested: how many crystal explosions can hit one boss at the same time.",
+    "Your own walls stop your movement. Four of them can lock you in."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

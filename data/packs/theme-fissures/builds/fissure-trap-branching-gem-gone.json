@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-trap-branching-gem-gone",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: The Branching Gem Is Gone",
+  "short": "Branching Fissures I and II still stand in databases and old guides. Since 1.0.0 you cannot get them.",
+  "classes": [
+    "Warrior",
+    "Monk"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Invoker",
+    "Warbringer"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Trap from the patch notes 1.0.0. The ladder filter does not know the gem either (poe.ninja, 2026-12-29).",
+  "tags": [
+    "Trap",
+    "Removed",
+    "Support"
+  ],
+  "primaryIcons": [
+    "Ruination",
+    "Seismic Upheaval",
+    "Kaom's Madness"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Monk",
+    "Titan",
+    "Invoker",
+    "Warbringer",
+    "Ruination",
+    "Seismic Upheaval",
+    "Kaom's Madness",
+    "Weapon Mastery: Consideration",
+    "Upheaval"
+  ],
+  "flow": [
+    [
+      "Old guide",
+      "Link Branching Fissures"
+    ],
+    [
+      "1.0.0",
+      "Can no longer be obtained"
+    ],
+    [
+      "What branches now",
+      "[[Ruination]], [[Weapon Mastery: Consideration]], Slicing and Razor Quarterstaff"
+    ],
+    [
+      "Or more fissures",
+      "[[Upheaval]], [[Seismic Upheaval]], [[Kaom's Madness]]"
+    ]
+  ],
+  "mechanics": [
+    "The three replacement gems belong to one family. You can use only one of them on a skill.",
+    "[[Seismic Upheaval]] gives 2 fissures for 40% less damage, [[Kaom's Madness]] gives 3 for 20% less damage and 30% less area. The Lineage gem is clearly better."
+  ],
+  "caveats": [
+    "Old staffs of the same base do not get the new implicit."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
