@@ -1,125 +1,252 @@
 {
   "schemaVersion": 1,
   "id": "selfail-venopuncture-unfettered-armour-shatter",
+  "revision": 2,
   "legacyId": null,
   "kind": "build",
-  "title": "Venopuncture + Unfettered Bleed-to-Armour Shatter",
-  "short": "Anoint Unfettered to ignore Bleed damage for extra Armour, then Shatter every Bleeding enemy you kill with Venopuncture.",
+  "title": "Bleed-Shatter Rake Ritualist (Venopuncture)",
+  "short": "Dash through packs with Rake to inflict Bleeding. Venopuncture shatters dead Bleeding targets to chain Herald of Ice and Herald of Blood explosions.",
   "classes": [
-    "Huntress",
-    "Warrior",
-    "Witch"
+    "Huntress"
   ],
   "ascendancies": [
-    "Ritualist",
-    "Titan",
-    "Blood Mage"
+    "Ritualist"
   ],
   "category": "physical",
   "secondaryCategories": [
+    "spear",
     "tech"
   ],
   "round": "TH37",
-  "isNewPatch": true,
+  "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Venopuncture 121/248,328 (0.05%), Icefang Orbit 116/248,328 (0.05%). Unfettered (anoint-only) and Vale Dweller are passive notables, not checked. Grounded in poe2.sqlite (which matches patch_feed 1.0.0 Venopuncture Shatter line). Cached prices: Venopuncture 1 ex, Icefang Orbit 1 ex.",
+  "statusNote": "Rare on ladder: 33 Ritualists wear Venopuncture (121 characters overall, poe.ninja, 2026-12-29). Exact match opened: angry_river L96 (no chase uniques; Rake + Herald of Blood + Herald of Ice + Blood Boil). Not tested in game; starter DPS and EHP were not modeled.",
   "tags": [
-    "Off-Meta",
-    "Self-Ailment",
-    "1.0.0 Rebalance",
-    "Bleed & Shatter"
-  ],
-  "referenceLinks": [
-    {
-      "label": "Proximate PoB2: Huntress / Ritualist (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34bb0",
-      "kind": "pob"
-    }
+    "Rare on ladder",
+    "Bleed",
+    "Spear",
+    "Shatter",
+    "1.0.0 Rebalance"
   ],
   "primaryIcons": [
+    "Rake",
     "Venopuncture",
-    "Unfettered",
-    "Icefang Orbit",
-    "Vale Dweller"
+    "Herald of Ice",
+    "Herald of Blood"
   ],
   "keyUniques": [
-    "Venopuncture",
-    "Icefang Orbit"
+    "Venopuncture"
   ],
   "entities": [
     "Huntress",
     "Ritualist",
-    "Warrior",
-    "Titan",
-    "Witch",
-    "Blood Mage",
+    "Rake",
+    "Herald of Blood",
+    "Herald of Ice",
+    "Blood Boil",
+    "Heft",
+    "Heavy Swing",
+    "Deep Cuts II",
+    "Ancestral Call II",
+    "Swift Affliction II",
+    "Magnified Area II",
+    "Brutality II",
+    "Execute II",
+    "Elemental Penetration",
+    "Elemental Armament II",
     "Venopuncture",
-    "Icefang Orbit",
+    "Ryslatha's Coil",
+    "Sacred Flame",
+    "Unfurled Finger",
+    "Mystic Attunement",
+    "Corrupted Lifeforce",
+    "Wildwood Persistence",
+    "Deterioration",
+    "Bleeding Out",
+    "Goring",
+    "Lasting Trauma",
+    "Aggravation",
     "Unfettered",
-    "Vale Dweller"
+    "Vale Dweller",
+    "Icefang Orbit"
   ],
   "flow": [
     [
-      "Ignore Bleed damage via [[Unfettered]]",
-      "Anoint-only notable (<code>Contempt + Envy + Despair</code>): <b>Unaffected by Bleeding</b>, <code>50% inc Armour while Bleeding</code>, <code>10% inc MS while Sprinting</code>"
+      "1. Dash through packs with [[Rake]]",
+      "Spear strike that applies Physical Bleeding (needed because [[Venopuncture]] no longer grants Bleed chance)"
     ],
     [
-      "Double down with [[Vale Dweller]]",
-      "Adds another <code>50% inc Armour while Bleeding</code> and <code>50% reduced Magnitude of Bleeding on You</code>"
+      "2. Shatter Bleeding kills via [[Venopuncture]]",
+      "Bleeding enemies you kill with Hits shatter, triggering [[Herald of Ice]] explosions alongside [[Herald of Blood]]"
     ],
     [
-      "Shatter & Chill via [[Venopuncture]]",
-      "<code>1 ex</code> ring (1.0.0 rebalance): <b>Bleeding Enemies you Kill with Hits Shatter</b>, plus Hits against/while Bleeding contribute to Chill Magnitude"
+      "3. Pop [[Blood Boil]] on death",
+      "Granted by [[Corrupted Lifeforce]]: enemies near you build boils that burst into Corrupted Blood"
+    ],
+    [
+      "4. Scale elemental-to-bleed with [[Wildwood Persistence]]",
+      "Ritualist lets Elemental damage also contribute to Bleeding Magnitude and grants Corrupted Blood immunity"
+    ],
+    [
+      "5. What to wear",
+      "A high-Physical Spear, [[Venopuncture]] (1 ex) plus two rare Life/Resist/Phys rings via [[Unfurled Finger]], capped Chaos Resistance. Optional upgrades: [[Ryslatha's Coil]] (3 ex) and [[Sacred Flame]] Sceptre (~150 ex)"
     ]
   ],
   "mechanics": [
-    "[[Unfettered]] is an <b>anoint-only</b> notable (`recipe: Contempt, Envy, Despair`) — accessible on any class including [[Witch]] / [[Blood Mage]] casters and [[Huntress]] / [[Ritualist]] attackers without spending tree pathing points.",
-    "Patch <code>1.0.0</code> replaced [[Venopuncture]]'s old <code>10–20% chance to inflict bleeding on Hit</code> with <b><code>Bleeding Enemies you Kill with Hits Shatter</code></b>, enabling clean corpse removal on any Bleed-capable Physical or [[Blood Mage]] Hit skill.",
-    "[[Icefang Orbit]] (<code>1 ex</code>) is the Poison twin: <code>40–60%</code> total inc Poison Magnitude (dual explicit rolls in `poe2.sqlite`) plus Chill contribution on Hits against/while Poisoned."
+    "Links (matches angry_river): [[Rake]] + [[Heft]], [[Heavy Swing]], [[Deep Cuts II]], [[Ancestral Call II]], [[Swift Affliction II]]. [[Herald of Blood]] + [[Magnified Area II]], [[Brutality II]], [[Execute II]]. [[Herald of Ice]] + [[Magnified Area II]], [[Elemental Penetration]], [[Elemental Armament II]]. [[Blood Boil]] + [[Magnified Area II]], [[Swift Affliction II]].",
+    "Why Huntress / Ritualist: [[Unfurled Finger]] adds a third ring slot so [[Venopuncture]] costs no rare ring, [[Mystic Attunement]] boosts all ring stats, [[Corrupted Lifeforce]] adds [[Blood Boil]], and [[Wildwood Persistence]] feeds Elemental damage into Bleeding.",
+    "Optional anoints: [[Lasting Trauma]] (Suffering -> Paranoia -> Envy) or [[Aggravation]] (Despair -> Suffering -> Envy).",
+    "Needs about 86 STR, 157 DEX, and 86 INT from the tree and gear (STR for [[Herald of Blood]], INT for [[Herald of Ice]]); reserves 60/100 Spirit (40 free, [[Blood Boil]] reserves 0)."
   ],
   "caveats": [
-    "[[Venopuncture]] <b>does not apply Bleeding by itself</b> in <code>1.0.0</code> — you must supply Bleed chance/skills separately.",
-    "Self-Chill from [[Venopuncture]] / [[Icefang Orbit]] slows you down if you take Hits while Bleeding/Poisoned unless mitigated or paired with [[Sierran Inheritance]] (reverse Chill!).",
-    "Single-item ladder sample only ([[Venopuncture]] <code>121/248,328</code>, [[Icefang Orbit]] <code>116/248,328</code>); [[Unfettered]] and [[Vale Dweller]] not checked."
+    "No self-Bleed source exists in the game: none of the three live Ritualists take [[Unfettered]] or [[Vale Dweller]] (those nodes only help when enemies bleed you).",
+    "[[Venopuncture]] no longer grants Bleed chance on Hit — [[Rake]] or weapon/tree stats must apply Bleeding.",
+    "Hits taken while Bleeding also build Chill on you via [[Venopuncture]]; carry Chill/Freeze protection.",
+    "PoB2 flags [[Heft]] as unusable on [[Herald of Blood]] (no base skill damage); use [[Brutality II]], [[Magnified Area II]], and [[Execute II]] instead."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
     "clear": 4,
-    "boss": 2,
-    "budget": 5,
-    "novelty": 4
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
   },
   "provenance": {
     "source": "theme-ailments-on-me-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
+    "updatedBy": "atlas-magi",
     "pobCodePath": "my_tools/build_atlas/data/pob/selfail-venopuncture-unfettered-armour-shatter.txt"
   },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Ritualist (tree and gems)",
+      "url": "https://poe.ninja/poe2/pob/35156",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: angry_river (Ritualist L96, Rake + Venopuncture)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hortenz-7879/angry_river",
+      "kind": "ninja"
+    }
+  ],
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Rake",
+        "role": "Main Bleed Spear attack",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Heft",
+          "Heavy Swing",
+          "Deep Cuts II",
+          "Ancestral Call II",
+          "Swift Affliction II"
+        ],
+        "altGems": [],
+        "notes": "Supplies Bleeding since Venopuncture no longer grants Bleed chance."
+      },
+      {
+        "name": "Herald of Blood",
+        "role": "Blood Loss explosion buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Brutality II",
+          "Execute II"
+        ],
+        "altGems": [],
+        "notes": "Explosion cannot Bleed; skip Deep Cuts II and Heft."
+      },
+      {
+        "name": "Herald of Ice",
+        "role": "Shatter explosion buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Elemental Penetration",
+          "Elemental Armament II"
+        ],
+        "altGems": [],
+        "notes": "Triggered by Venopuncture shattering Bleeding enemies killed with Hits."
+      },
+      {
+        "name": "Blood Boil",
+        "role": "Granted aura (Corrupted Lifeforce)",
+        "meta": "0 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Swift Affliction II"
+        ],
+        "altGems": [],
+        "notes": "Applies Corrupted Blood around slain enemies; grants 15% more damage against affected targets."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
-        "goal": "Shortest-path skeleton (25 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from Huntress start",
+        "goal": "41 points, not a finished level 90 tree.",
         "nodes": [
           {
-            "name": "Vale Dweller",
-            "distance": "d=25",
-            "note": "50% increased Armour while Bleeding / 50% reduced Magnitude of Bleeding on You"
+            "name": "Deterioration",
+            "distance": "d=19",
+            "note": "20% increased Magnitude of Damaging Ailments you inflict"
           },
           {
-            "name": "Unfettered",
-            "distance": "Anoint only",
-            "note": "Anoint: Contempt -> Envy -> Despair"
+            "name": "Bleeding Out",
+            "distance": "d=20",
+            "note": "15% increased Bleeding Duration, Bleeding deals damage 10% faster"
+          },
+          {
+            "name": "Goring",
+            "distance": "d=22",
+            "note": "20% increased Life Leeched, 3% increased maximum Life"
+          },
+          {
+            "name": "Lasting Trauma",
+            "distance": "d=19 · Anoint alt",
+            "note": "Anoint: Suffering -> Paranoia -> Envy — 30% Ailment Magnitude, 20% Duration"
+          },
+          {
+            "name": "Aggravation",
+            "distance": "d=19 · Anoint alt",
+            "note": "Anoint: Despair -> Suffering -> Envy — Attack Hits Aggravate Bleeds older than 4s"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Ritualist)",
+        "goal": "Matches angry_river (8 points).",
+        "nodes": [
+          {
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "+1 Ring Slot (holds Venopuncture)"
+          },
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "25% increased bonuses from Rings and Amulets"
+          },
+          {
+            "name": "Corrupted Lifeforce",
+            "distance": "Ascendancy",
+            "note": "Grants Blood Boil; 15% more Damage against affected enemies"
+          },
+          {
+            "name": "Wildwood Persistence",
+            "distance": "Ascendancy",
+            "note": "Elemental Damage contributes to Bleeding Magnitude; immune to Corrupted Blood"
           }
         ]
       }
     ],
     "progression": [],
-    "dontTake": []
+    "dontTake": [
+      "Icefang Orbit without a Poison skill — adds self-Chill risk with no Poison payoff."
+    ]
   }
 }

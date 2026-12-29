@@ -1,80 +1,120 @@
 {
   "schemaVersion": 1,
   "id": "burnchg-nebuloch-endurance-chaos-slam",
+  "revision": 2,
   "legacyId": null,
   "kind": "build",
-  "title": "Nebuloch (1.0.0) Endurance-Burn 150% Extra Chaos",
-  "short": "Reworked Nebuloch spends an Endurance Charge every attack for massive extra Chaos damage and Crit, rapidly filling Leviathan Scales.",
+  "title": "Burn Endurance Charges for Chaos Slams (Nebuloch)",
+  "short": "Slam with Earthshatter to Heavy Stun enemies and build Endurance Charges. Nebuloch spends one charge per attack for huge extra Chaos damage.",
   "classes": [
     "Warrior"
   ],
   "ascendancies": [
-    "Titan",
-    "Warbringer"
+    "Titan"
   ],
   "category": "chaos",
   "secondaryCategories": [
     "physical",
     "tech"
   ],
-  "round": "TH35",
+  "round": "TH37",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Nebuloch 14/248,328 (0.006%; Titan 2/10,018 = 0.02%), Heightened Charges 44,141/248,328 (18%, META). Grounded in patch_feed 1.0.0 (reworked Nebuloch; poe2.sqlite still displays old pre-1.0.0 guaranteed-crit line!). Nebuloch has no cached price in prices.json so left out of keyUniques.",
+  "statusNote": "Rare on ladder: 14 of 248,328 characters wear Nebuloch (2 Titans, poe.ninja, 2026-12-29). Opened both live Titans (neither uses chase uniques): HorsePowerHorsePower L91 (Earthshatter, Charge Regulation, Scavenged Plating, anoint The Fabled Stag) and TheEdgeofdeaths L94 (Sunder, Giant's Blood, Resolute Technique). Not tested in game; starter DPS and EHP were not modeled.",
   "tags": [
-    "Ultra-Rare",
+    "Rare on ladder",
     "1.0.0 Rework",
-    "Charge Burn",
+    "Slam",
+    "Endurance Charges",
     "Chaos"
   ],
-  "referenceLinks": [],
   "primaryIcons": [
     "Nebuloch",
-    "Heightened Charges",
-    "Perpetual Charge",
-    "The Leviathan"
+    "Earthshatter",
+    "Charge Regulation",
+    "Scavenged Plating"
   ],
   "keyUniques": [
-    "The Leviathan"
+    "Nebuloch"
   ],
   "entities": [
     "Warrior",
     "Titan",
-    "Warbringer",
     "Nebuloch",
-    "Heightened Charges",
-    "Perpetual Charge",
+    "Earthshatter",
+    "Seismic Cry",
+    "Sunder",
+    "Charge Regulation",
+    "Scavenged Plating",
+    "Fist of War III",
+    "Rapid Attacks II",
+    "Enduring Impact II",
+    "Life Leech III",
+    "Magnified Area II",
+    "Cooldown Recovery II",
+    "Vitality II",
+    "Prolonged Duration II",
+    "Uul-Netol's Embrace",
+    "Medved's Felling",
+    "Redflare Conduit",
+    "Serpent's Egg",
+    "Brutal",
+    "Sturdy Metal",
+    "Reverberating Impact",
+    "Towering Shield",
+    "Behemoth",
+    "Split the Earth",
+    "The Fabled Stag",
+    "Earthbreaker",
+    "Ancestral Empowerment",
+    "Hulking Form",
+    "Colossal Capacity",
+    "Resolute Technique",
     "The Leviathan",
-    "The Fabled Stag"
+    "Purity of Lightning",
+    "Iron Reflexes",
+    "Blood Magic"
   ],
   "flow": [
     [
-      "Swing a reworked 1.0.0 [[Nebuloch]]",
-      "Consumes <b>1 Endurance Charge</b> per Attack to gain <b>150% of damage as extra Chaos Damage</b> (<code>40–75% inc Crit</code>)"
+      "1. Slam with [[Earthshatter]]",
+      "Use a One Hand Mace ([[Nebuloch]]) and Tower Shield; [[Enduring Impact II]] creates Endurance Charges when you Heavy Stun"
     ],
     [
-      "Extend each charge with retention",
-      "[[Perpetual Charge]] (<code>25%</code> skip consume) and [[The Fabled Stag]] (anointable: <code>10%</code> skip + <code>40%</code> duration) save charges; [[Heightened Charges]] (<code>18%</code> meta) gives <code>25%</code> double effect"
+      "2. Detonate pillars with [[Seismic Cry]]",
+      "Shatters [[Earthshatter]] pillars for extra area hits and pushes back packs"
     ],
     [
-      "Convert burned charges into Armour/Lightning EHP",
-      "Pair with [[The Leviathan]] (<code>1 ex</code>): every Endurance Charge consumed awards <b>3 Leviathan Scales</b>"
+      "3. Spend charges via [[Nebuloch]]",
+      "Each Attack consumes 1 Endurance Charge for 150% of damage as extra Chaos Damage (and 40–75% increased Critical Hit Chance)"
+    ],
+    [
+      "4. Keep [[Charge Regulation]] and [[Scavenged Plating]] up",
+      "[[Charge Regulation]] buffs defences from active Endurance Charges, while [[Scavenged Plating]] stacks Armour when you break Armour"
+    ],
+    [
+      "5. What to wear",
+      "[[Nebuloch]] (1 ex), a rare Tower Shield, Armour/Life Body Armour, Elemental and Chaos resistances. Optional cheap extras: [[Redflare Conduit]] (1 ex) and [[Serpent's Egg]] (5 ex)"
     ]
   ],
   "mechanics": [
-    "Patch <code>1.0.0</code> fundamentally changed [[Nebuloch]] (<code>existing items unaffected</code>): it lost guaranteed Crit on charge consumption and instead gained <b><code>150%</code> of damage as extra Chaos Damage</b> plus <code>40–75%</code> increased Critical Hit Chance.",
-    "Because every single Attack burns an Endurance Charge, [[The Leviathan]] fills to its <code>10-Scale</code> cap (`40% more Armour`, `+250%` of Armour to Lightning!) almost immediately while you fight."
+    "Links: [[Earthshatter]] + [[Fist of War III]], [[Rapid Attacks II]], [[Enduring Impact II]], [[Life Leech III]]. [[Seismic Cry]] + [[Magnified Area II]], [[Cooldown Recovery II]]. [[Charge Regulation]] + [[Vitality II]]. [[Scavenged Plating]] + [[Prolonged Duration II]].",
+    "Why Warrior / Titan: [[Earthbreaker]] and [[Ancestral Empowerment]] multiply [[Earthshatter]] slams (exact setup of HorsePowerHorsePower), and [[Brutal]], [[Sturdy Metal]], and [[Reverberating Impact]] sit right by the start.",
+    "Optional anoint: [[The Fabled Stag]] (Despair -> Paranoia -> Fear) gives 10% chance not to remove consumed charges and +40% Charge Duration. Both live Titans also take [[Blood Magic]] to skip Mana sustain; HorsePowerHorsePower adds [[Iron Reflexes]].",
+    "Late upgrades (not starter core): HorsePowerHorsePower swaps [[Uul-Netol's Embrace]] (~226 div) and [[Medved's Felling]] into [[Earthshatter]] so Chaos hits break Armour for [[Scavenged Plating]].",
+    "Needs about 157 STR, 86 DEX, and 86 INT from the tree and gear (DEX/INT come from [[Charge Regulation]]); reserves 100/100 Spirit (0 free with [[Vitality II]] — drop [[Vitality II]] if you want 40 Spirit free)."
   ],
   "caveats": [
-    "<b>DB drift alert:</b> `poe2.sqlite` still prints the old pre-<code>1.0.0</code> guaranteed-crit text on [[Nebuloch]] — check the exact Trade2 roll before buying.",
-    "Holding Endurance Charges still hits you with <code>100 Chaos damage/s per Endurance Charge</code> (`poe2.sqlite` line — verify whether preserved on `1.0.0` copy), and you must supply fast Endurance Charge generation.",
-    "Single-item ladder sample only (`14/248,328`, `Titan 2/10,018`); [[Heightened Charges]] is meta (`18%`)."
+    "Buy a copy with 150% extra Chaos Damage (older pre-1.0.0 copies still exist on Trade2).",
+    "Do not equip [[The Leviathan]] unless you solve Lightning hits another way: it sets your Lightning Resistance to 0%, and [[Purity of Lightning]] adds nothing.",
+    "Alternative live ref TheEdgeofdeaths runs [[Sunder]] with [[Resolute Technique]], which disables Critical Hits and skips [[Nebuloch]]'s Critical Hit Chance roll — treat that variant cautiously.",
+    "Verify in game whether 1.0.0 [[Nebuloch]] still damages you for 100 Chaos per second per Endurance Charge; cap Chaos Resistance either way."
   ],
   "profile": {
     "dmg": 4,
     "surv": 3,
-    "clear": 2,
-    "boss": 4,
+    "clear": 3,
+    "boss": 3,
     "budget": 4,
     "novelty": 4
   },
@@ -83,8 +123,150 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": null
+    "updatedBy": "atlas-magi",
+    "pobCodePath": "my_tools/build_atlas/data/pob/burnchg-nebuloch-endurance-chaos-slam.txt"
   },
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (tree and gems)",
+      "url": "https://poe.ninja/poe2/pob/35157",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: HorsePowerHorsePower (Titan L91, Earthshatter)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/trindad1000-5360/HorsePowerHorsePower",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: TheEdgeofdeaths (Titan L94, Sunder + Resolute Technique)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SadnessNobi-0904/TheEdgeofdeaths",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Earthshatter",
+        "role": "Main Mace slam",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Fist of War III",
+          "Rapid Attacks II",
+          "Enduring Impact II",
+          "Life Leech III"
+        ],
+        "altGems": [
+          "Uul-Netol's Embrace",
+          "Medved's Felling"
+        ],
+        "notes": "Enduring Impact II generates Endurance Charges on Heavy Stun. HorsePowerHorsePower uses Uul-Netol's Embrace (expensive) + Medved's Felling."
+      },
+      {
+        "name": "Seismic Cry",
+        "role": "Warcry / pillar detonator",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Magnified Area II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Shatters Earthshatter pillars and Heavy Stuns Primed targets."
+      },
+      {
+        "name": "Charge Regulation",
+        "role": "Charge scaling buff",
+        "meta": "30 Spirit (+40 Vitality II)",
+        "coreGems": [
+          "Vitality II"
+        ],
+        "altGems": [],
+        "notes": "Grants defence per active Endurance Charge and consumes charges every few seconds. Drop Vitality II if you need 40 Spirit free."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Armour defense buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Stacks Armour when you fully break enemy Armour."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest path from Warrior start",
+        "goal": "39 points, not a finished level 90 tree.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage, 10% increased Stun Buildup, +10 to Strength"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=7",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Reverberating Impact",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks, Break 25% increased Armour"
+          },
+          {
+            "name": "Towering Shield",
+            "distance": "d=16",
+            "note": "50% increased Armour, Evasion and Energy Shield from Equipped Shield, Block bonus"
+          },
+          {
+            "name": "Behemoth",
+            "distance": "d=16",
+            "note": "3% increased maximum Life, 8% AoE, 10% Aftershock chance on Slams"
+          },
+          {
+            "name": "Split the Earth",
+            "distance": "d=17",
+            "note": "20% Surpassing chance for Mace Slams to cause an Aftershock"
+          },
+          {
+            "name": "The Fabled Stag",
+            "distance": "d=23 · Anoint",
+            "note": "Anoint: Despair -> Paranoia -> Fear — 10% chance not to remove consumed Charges, +40% Charge Duration"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Matches HorsePowerHorsePower (8 points).",
+        "nodes": [
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "35% Surpassing chance for Slam Skills to cause an Aftershock"
+          },
+          {
+            "name": "Ancestral Empowerment",
+            "distance": "Ascendancy",
+            "note": "Every second Slam Skill is Ancestrally Boosted"
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills"
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Extra inventory space utility"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": [
+      "Purity of Lightning to fix The Leviathan — 'You have no Lightning Resistance' forces Lightning Res to 0% regardless of aura bonuses.",
+      "Resolute Technique if you want Nebuloch's Critical Hit Chance roll to do anything."
+    ]
+  }
 }

@@ -3,8 +3,8 @@
   "id": "druid-shaman-byrnabas-storm-caster-maji",
   "legacyId": null,
   "kind": "build",
-  "title": "Wisdom of the Maji: Bonded Rune/Idol Storm Stacker (Byrnabas + Maxarius)",
-  "short": "Wisdom of the Maji unlocks Bonded rune and idol bonuses, stacking extra Storm limit and Rage scaling around Byrnabas.",
+  "title": "Walk, and the Belt Sends Tornadoes",
+  "short": "A belt sends out a tornado every six seconds without any casting. You walk, dodge and keep your Mana full, and the storm hits harder.",
   "classes": [
     "Druid"
   ],
@@ -18,19 +18,18 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "0/46 Shaman sc_trade main Storm Caster (9/62 Druid run Storm Caster as secondary alongside Tornado; 41/46 take Wisdom of the Maji). Idol prices have no poe2scout feed.",
+  "statusNote": "62 of 4,982 Shamans wear Byrnabas (1.2%, poe.ninja, 2026-12-29). Three were opened. One of them, level 98, has no other attack skill at all; the other two also cast Tornado or Shard of Winter. Not tested in game. PoB2 was used for the tree and Spirit, not for damage.",
   "tags": [
-    "Off-Meta",
-    "Bonded",
+    "Player request",
+    "Cold",
     "Storm",
-    "1.0.0 Rework",
-    "Needs Test"
+    "Autopilot"
   ],
   "primaryIcons": [
-    "Wisdom of the Maji",
     "Byrnabas",
-    "Idol of Maxarius",
-    "Thane Girt's Rune of Wildness"
+    "Storm Caster",
+    "Lundara's Gale",
+    "Blasphemy"
   ],
   "keyUniques": [
     "Byrnabas"
@@ -38,56 +37,66 @@
   "entities": [
     "Druid",
     "Shaman",
-    "Wisdom of the Maji",
     "Byrnabas",
     "Storm Caster",
-    "Idol of Maxarius",
-    "Thane Girt's Rune of Wildness",
-    "Rune of the Blossom",
-    "Saqawal's Rune of the Sky",
-    "Rune of Reach",
-    "Rebirth Rune",
-    "Greater Rune of Nobility",
-    "Morgana's Tempest",
     "Lundara's Gale",
-    "Thunderstorm",
-    "Tornado",
-    "Sacred Flow",
-    "Furious Wellspring",
-    "Druidic Champion",
+    "Sione's Temper",
+    "Zenith II",
+    "Prolonged Duration II",
     "Cold Mastery",
-    "Concentrated Area",
+    "Elemental Penetration",
+    "Blasphemy",
+    "Elemental Weakness",
     "Magnified Area II",
-    "Swift Affliction II",
-    "Zenith II"
+    "Frost Bomb",
+    "Turning of the Seasons",
+    "Wisdom of the Maji",
+    "Reactive Growth",
+    "Avatar of Evolution",
+    "Idol of Maxarius",
+    "Temporal Mastery",
+    "Endless Blizzard",
+    "Glaciation",
+    "All Natural",
+    "Lasting Incantations",
+    "Grounded in the Earth",
+    "Cooldown Recovery II"
   ],
   "flow": [
     [
-      "[[Wisdom of the Maji]] (Shaman)",
-      "Unlocks <b>Bonded modifiers</b> on every socketed Rune & Idol"
+      "1. Wear [[Byrnabas]], Cold variant",
+      "It gives [[Storm Caster]]: a tornado chases enemies for 6 seconds and hits five times per second"
     ],
     [
-      "[[Idol of Maxarius]] (Body) + [[Byrnabas]] (1 ex, <code>1.0.0</code>)",
-      "<b>+1 Storm Limit</b> each — Cold or Lightning [[Storm Caster]] variant!"
+      "2. Add [[Lundara's Gale]]",
+      "Every tornado also fires small twisters that deal spell damage"
     ],
     [
-      "[[Thane Girt's Rune of Wildness]] (5 ex) + [[Rune of the Blossom]] (16 ex)",
-      "Bonded: +1% Spell Dmg/Rage (Wand/Staff) & 5% Spirit Res Eff (Body)"
+      "3. Do not cast other spells",
+      "Your Mana stays full, so [[Zenith II]] always gives more damage"
     ],
     [
-      "[[Rune of Reach]] + [[Saqawal's Rune of the Sky]] + [[Rebirth Rune]]",
-      "Bonded: +20% Exposure Effect, +12% extra Infusion, +8% Recoup Life"
+      "4. Keep two tornadoes out",
+      "Cooldown Recovery makes them come sooner, Skill Effect Duration makes them last longer"
+    ],
+    [
+      "5. Walk close to enemies",
+      "[[Blasphemy]] with [[Elemental Weakness]] and [[Turning of the Seasons]] weaken everyone near you"
     ]
   ],
   "mechanics": [
-    "Most Shaman grab [[Wisdom of the Maji]] (<b>41/46</b>) for utility, yet <b>0/46</b> build around [[Storm Caster]] + full Bonded stacking (<code>9/62</code> only run Storm Caster as a Tornado add-on).",
-    "High-value Bonded Rune/Idol matrix verified in <code>poe2.sqlite</code>: [[Idol of Maxarius]] (Body Armour: <b>Storm Skills have +1 to Limit</b>), [[Thane Girt's Rune of Wildness]] (Wand/Staff: <i>Every Rage also grants 1% inc Spell Dmg</i>, 5 ex), [[Rune of the Blossom]] (Body: <i>5% Spirit Res Eff</i>, 16 ex), [[Rune of Reach]] (Wand/Staff: <i>20% Exposure Effect</i>), [[Greater Rune of Nobility]] (Weapon: <i>20% Exposure Effect</i>), [[Rebirth Rune]] (Wand/Staff: <i>8% Life Recoup</i>), [[Saqawal's Rune of the Sky]] (Wand/Staff: <i>12% extra Infusion</i>).",
-    "<code>1.0.0</code> reworked [[Byrnabas]] (1 ex) into <b>Cold and Lightning variants</b> with <b>+1 to Limit of Storm Skills</b> — stack with [[Idol of Maxarius]] and [[Morgana's Tempest]] (7 ex) for 3–4 autonomous storms plus [[Thunderstorm]] / [[Tornado]]."
+    "Links: [[Storm Caster]] + [[Lundara's Gale]], [[Zenith II]], [[Prolonged Duration II]], [[Cold Mastery]], [[Elemental Penetration]]. [[Blasphemy]] + [[Elemental Weakness]], [[Magnified Area II]].",
+    "Your only optional button is [[Frost Bomb]]: use it on Rares and bosses, but not when it drops your Mana below 90%.",
+    "What to wear: a wand with levels of Cold Spell Skills, a focus or helmet with Cooldown Recovery Rate, then Mana, Life and resistances.",
+    "First passives: [[Temporal Mastery]] (16% Cooldown Recovery), [[Endless Blizzard]] (+1 level) and [[Glaciation]]. All three players we opened have them.",
+    "Later upgrade: [[Sione's Temper]] makes the twisters shoot many extra projectiles. Two of the three players use it.",
+    "Spirit: the curse aura takes 60 of 100. With level 20 gems you need about 157 Intelligence."
   ],
   "caveats": [
-    "<b>DB drift:</b> <code>poe2.sqlite</code> only lists Cold [[Storm Caster]] and omits [[Byrnabas]]'s Lightning variant & +1 Storm Limit.",
-    "<b>Support bans on Cold [[Storm Caster]]:</b> <code>Lightning Mastery</code>, <code>Cooldown Recovery II</code>, <code>Overabundance II</code>, and <code>Wildsurge</code> are all incompatible.",
-    "<code>Fox Idol</code> was nerfed in <code>1.0.0</code> (no longer grants its own Bonded mod in Body Armour). Idols have no <code>poe2scout</code> price feed."
+    "You kill slower than a normal caster if you stand far away: the tornado needs time to reach enemies.",
+    "[[Lundara's Gale]] has no known price in our data. Check it before you buy the rest.",
+    "Buy the new belt: it must say \"Storm Skills have +1 to Limit\". Old copies do not have the line.",
+    "Test first: whether [[Idol of Maxarius]] in the body armour adds one more tornado. It gives +1 to Limit, but it helps only if you already keep the maximum out."
   ],
   "profile": {
     "dmg": 3,
@@ -95,28 +104,103 @@
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 3
+    "novelty": 2
   },
   "provenance": {
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
+    "updatedBy": "zira",
     "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-byrnabas-storm-caster-maji.txt"
   },
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Storm Caster",
+        "role": "All your damage",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Lundara's Gale",
+          "Zenith II",
+          "Prolonged Duration II",
+          "Cold Mastery",
+          "Elemental Penetration"
+        ],
+        "altGems": [
+          "Sione's Temper"
+        ],
+        "notes": "Granted by the belt."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura (Elemental Weakness inside)",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Elemental Weakness",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "60 Spirit."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Optional button for bosses",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "More Exposure on one target."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "Ascendancy nodes (Shaman)",
-        "goal": "Allocated in Proximate PoB (34bbd) — verify points order and travel fill in PoB2.",
+        "stage": "Shortest path from the Druid start",
+        "goal": "51 points, not a finished level 90 tree.",
         "nodes": [
           {
-            "name": "Sacred Flow",
+            "name": "Grounded in the Earth",
+            "distance": "d=7",
+            "note": "16% increased Skill Effect Duration"
+          },
+          {
+            "name": "Lasting Incantations",
+            "distance": "d=10",
+            "note": "20% increased Spell Damage, 15% increased Skill Effect Duration"
+          },
+          {
+            "name": "All Natural",
+            "distance": "d=14",
+            "note": "30% increased Elemental Damage, +5% to all Elemental Resistances"
+          },
+          {
+            "name": "Temporal Mastery",
+            "distance": "d=19",
+            "note": "16% increased Cooldown Recovery Rate"
+          },
+          {
+            "name": "Glaciation",
+            "distance": "d=21",
+            "note": "Damage Penetrates 18% Cold Resistance"
+          },
+          {
+            "name": "Endless Blizzard",
+            "distance": "d=21",
+            "note": "+1 to Level of all Cold Skills"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Take Turning of the Seasons first.",
+        "nodes": [
+          {
+            "name": "Turning of the Seasons",
             "distance": "Ascendancy",
-            "note": "+40 to Spirit for each of your empty Charm slots"
+            "note": "Enemies in your Presence have Exposure, 10% of Damage as Extra Damage of a random Element"
           },
           {
             "name": "Wisdom of the Maji",
@@ -124,14 +208,14 @@
             "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
           },
           {
-            "name": "Druidic Champion",
+            "name": "Reactive Growth",
             "distance": "Ascendancy",
-            "note": "Every 2 Rage also grants 1% more Spell damage"
+            "note": "10% less Elemental Damage taken"
           },
           {
-            "name": "Furious Wellspring",
+            "name": "Avatar of Evolution",
             "distance": "Ascendancy",
-            "note": "Regenerate 6% of your maximum Rage per second / Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate / Sk..."
+            "note": "Double Adaptation Effect"
           }
         ]
       }
@@ -141,9 +225,25 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Druid / Shaman (Ascendancy skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34bbd",
+      "label": "Proximate PoB2: Druid / Shaman (tree and gems)",
+      "url": "https://poe.ninja/poe2/pob/3514a",
       "kind": "pob"
+    },
+    {
+      "label": "Live: relativisticStorm (Shaman L98, no other attack skill)",
+      "url": "https://poe.ninja/poe2/profile/helgi-0119/conquerorsofwraeclast/character/relativisticStorm",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: TaintedStorms (Shaman L97)",
+      "url": "https://poe.ninja/poe2/profile/thatguywhofaps-1264/conquerorsofwraeclast/character/TaintedStorms",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: stormgodlord (Shaman L97, with Tornado)",
+      "url": "https://poe.ninja/poe2/profile/GeneralMort-4274/conquerorsofwraeclast/character/stormgodlord",
+      "kind": "ninja"
     }
-  ]
+  ],
+  "revision": 2
 }

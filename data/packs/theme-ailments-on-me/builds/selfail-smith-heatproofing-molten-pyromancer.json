@@ -1,147 +1,290 @@
 {
   "schemaVersion": 1,
   "id": "selfail-smith-heatproofing-molten-pyromancer",
+  "revision": 2,
   "legacyId": null,
   "kind": "build",
-  "title": "Heatproofing + Molten Carapace Self-Ignite Shell",
-  "short": "Reflect your own Ignites harmlessly while unaffected by ailments to keep Fire, Armour, and speed buffs up.",
+  "title": "Heatproofing Shield Wall (Smith of Kitava)",
+  "short": "Throw up Shield Wall fissures and shatter them with Fortifying Cry or Infernal Cry. A Normal Body Armour with Heatproofing shrugs off burning ailments.",
   "classes": [
-    "Warrior",
-    "Druid",
-    "Witch"
+    "Warrior"
   ],
   "ascendancies": [
-    "Smith of Kitava",
-    "Shaman",
-    "Infernalist"
+    "Smith of Kitava"
   ],
   "category": "elemental",
   "secondaryCategories": [
+    "physical",
     "tech"
   ],
   "round": "TH37",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Berek's Pass 245/248,328 (0.10%). Heatproofing (Smith of Kitava ascendancy), Self Immolation (d=21 Warrior/Druid, d=27 Witch; anoint Suffering + Despair + Fear), Molten Carapace (d=19 Druid/Warrior), Pyromancer (d=19 Druid/Witch), Flesh Withstands (d=20 Druid/Witch): passive/ascendancy nodes, not checked. Cached price: Berek's Pass 15.4 ex.",
+  "statusNote": "Popular Smith of Kitava archetype. Three live L100 characters opened (TheWizardxSeadubs, cain_no_, TWIGGYHATER; poe.ninja, 2026-12-29): all play Shield Wall + Ahn's Citadel + Heatproofing with a One Hand Mace and Tower Shield, and all three wear Mageblood (chase gear, expect much less on starter gear). Note: none of the three allocate Self Immolation, Molten Carapace, or Berek's Pass. Not tested in game; starter DPS and EHP were not modeled.",
   "tags": [
-    "Off-Meta",
-    "Self-Ailment",
-    "Ignite",
-    "Tank"
-  ],
-  "referenceLinks": [
-    {
-      "label": "Proximate PoB2: Warrior / Smith of Kitava (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34bae",
-      "kind": "pob"
-    }
+    "Shield Wall",
+    "Normal Body Armour",
+    "Fire",
+    "Tank",
+    "Self-Ailment Option"
   ],
   "primaryIcons": [
+    "Shield Wall",
+    "Ahn's Citadel",
     "Heatproofing",
-    "Self Immolation",
-    "Molten Carapace",
-    "Pyromancer",
-    "Berek's Pass"
+    "Redblade Banner"
   ],
   "keyUniques": [
-    "Berek's Pass"
+    "Redblade Banner"
   ],
   "entities": [
     "Warrior",
     "Smith of Kitava",
-    "Druid",
-    "Shaman",
-    "Witch",
-    "Infernalist",
+    "Shield Wall",
+    "Fortifying Cry",
+    "Infernal Cry",
+    "Herald of Ash",
+    "Scavenged Plating",
+    "Ahn's Citadel",
+    "Kaom's Madness",
+    "Atalui's Bloodletting",
+    "Uul-Netol's Embrace",
+    "Heavy Swing",
+    "Heft",
+    "Close Combat II",
+    "Cooldown Recovery II",
+    "Enraged Warcry II",
+    "Raging Cry",
+    "Magnified Area II",
+    "Fire Mastery",
+    "Prolonged Duration II",
+    "Redblade Banner",
+    "Berek's Pass",
+    "Smith's Masterwork",
     "Heatproofing",
+    "Molten Symbol",
+    "Kitavan Engraving",
+    "Dedication to Kitava",
+    "Coal Stoker",
+    "Forged in Flame",
+    "Polished Iron",
+    "Bolstering Yell",
+    "Impact Area",
+    "Vocal Empowerment",
+    "Spiked Shield",
     "Self Immolation",
-    "Molten Carapace",
-    "Pyromancer",
-    "Flesh Withstands",
-    "Berek's Pass"
+    "Molten Carapace"
   ],
   "flow": [
     [
-      "Self-Ignite via [[Self Immolation]] + [[Heatproofing]]",
-      "[[Self Immolation]] (<code>d=21</code> [[Warrior]]/[[Druid]], anoint <code>Suffering + Despair + Fear</code>) reflects your own Ignites back to you; [[Heatproofing]] makes Body Armour grant <code>Unaffected by Damaging Ailments</code>"
+      "1. Throw up [[Shield Wall]] along a fissure",
+      "[[Ahn's Citadel]] turns the wall into a fissure that hits in a line with your Tower Shield"
     ],
     [
-      "Harvest defensive & Fire payoffs",
-      "[[Molten Carapace]] (<code>d=19</code> [[Warrior]]/[[Druid]]) grants <b>+2% Max Fire Res</b>, <b>50% inc Fire Dmg</b>, and <b>50% inc Armour while Ignited</b>"
+      "2. Shatter the wall with [[Fortifying Cry]] or [[Infernal Cry]]",
+      "Warcries instantly shatter your wall segments for burst area damage while granting Guard or empowered attacks"
     ],
     [
-      "Layer regen & Cast Speed",
-      "[[Berek's Pass]] (<code>15.4 ex</code>) regenerates <code>1–2%</code> max Life/s while Ignited; [[Flesh Withstands]] adds <code>30% inc Life Regen Rate</code>; [[Pyromancer]] gives <code>10% inc Cast Speed</code>"
+      "3. Ignore burning damage with [[Heatproofing]]",
+      "[[Smith's Masterwork]] turns a Normal Body Armour into Unaffected by Damaging Ailments, plus Phys-taken-as-Fire ([[Molten Symbol]]), Life ([[Kitavan Engraving]]), and Armour vs Chaos ([[Dedication to Kitava]])"
+    ],
+    [
+      "4. Keep [[Herald of Ash]] and [[Scavenged Plating]] up",
+      "Overkill Ignites clear packs and Armour Breaks stack extra Armour"
+    ],
+    [
+      "5. What to wear",
+      "A Normal Body Armour (required for Smith perks!), [[Redblade Banner]] (5 ex) or rare high-Armour Tower Shield, a rare One Hand Mace, [[Ahn's Citadel]] (23 ex), Life, Fire Resistance (shared via [[Coal Stoker]]), and Chaos Resistance"
     ]
   ],
   "mechanics": [
-    "<b>Unaffected ≠ Immune:</b> unlike immunity (which prevents Ignite and shuts off every bonus), [[Heatproofing]] lets the Ignite debuff sit on you harmlessly so [[Molten Carapace]], [[Pyromancer]], [[Flesh Withstands]], and [[Berek's Pass]] stay lit.",
-    "<b>Self-sufficient uptime:</b> [[Self Immolation]] (<code>\"Ignites you cause are reflected back to you\"</code>, <code>\"40% reduced Magnitude of Ignite on you\"</code>) lets you keep the buffs active even against Cold, Lightning, or Physical bosses.",
-    "For [[Witch]] / [[Infernalist]] or [[Druid]] / [[Shaman]] casters wanting the same cluster ([[Pyromancer]] + [[Molten Carapace]] + [[Flesh Withstands]] sit right along the upper-left [[Druid]]/[[Witch]] region, <code>d=19–20</code>), [[Self Immolation]]'s <code>40% reduced Magnitude</code> still helps, though you must mitigate Ignite via high Fire Res + [[Berek's Pass]] regen instead of [[Heatproofing]]."
+    "Links: [[Shield Wall]] + [[Ahn's Citadel]], [[Heavy Swing]], [[Heft]], [[Close Combat II]]. [[Fortifying Cry]] + [[Cooldown Recovery II]], [[Heft]], [[Enraged Warcry II]]. [[Infernal Cry]] + [[Cooldown Recovery II]], [[Raging Cry]]. [[Herald of Ash]] + [[Magnified Area II]], [[Fire Mastery]]. [[Scavenged Plating]] + [[Prolonged Duration II]].",
+    "Why Warrior / Smith of Kitava: only Smith pairs [[Heatproofing]] with [[Smith's Masterwork]] body-armour perks and [[Coal Stoker]] (Fire Resistance also grants 50% Cold and Lightning Resistance).",
+    "Upgrades seen on the three L100 refs (not starter core): [[Kaom's Madness]] (~90 ex), [[Atalui's Bloodletting]] (~39 div), and [[Uul-Netol's Embrace]] (~226 div). Anoint [[Spiked Shield]] (Fear -> Suffering -> Fear) for Shield damage and Armour.",
+    "Optional untested self-Ignite twist: the three live L100 refs skip [[Self Immolation]], [[Molten Carapace]], and [[Berek's Pass]], using [[Heatproofing]] purely for ailment defence. Add [[Self Immolation]] + [[Molten Carapace]] only if you want to test permanent self-Ignite bonuses.",
+    "Needs about 157 STR, 15 DEX, and 15 INT from the tree and gear; reserves 60/100 Spirit (40 free)."
   ],
   "caveats": [
-    "Requires reliably inflicting Ignite yourself (otherwise [[Self Immolation]] stays idle against non-Fire enemies) — and never add Ignite immunity such as Shackles of the Wretched or Ashrend, which shuts the buffs off.",
-    "Single-item ladder sample only ([[Berek's Pass]] <code>245/248,328</code>); ascendancy and passive nodes were not checkable on poe.ninja."
+    "All three live L100 references wear Mageblood (chase belt). Starter damage and survivability will be much lower.",
+    "[[Smith's Masterwork]] and [[Heatproofing]] require a Normal Body Armour — never equip a rare or unique chest.",
+    "If you add the optional [[Self Immolation]] twist, remember Unaffected is not Immune: avoid Ignite immunity, or every 'while Ignited' bonus shuts off."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 4,
     "surv": 4,
     "clear": 3,
-    "boss": 3,
+    "boss": 4,
     "budget": 4,
-    "novelty": 4
+    "novelty": 2
   },
   "provenance": {
     "source": "theme-ailments-on-me-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
+    "updatedBy": "atlas-magi",
     "pobCodePath": "my_tools/build_atlas/data/pob/selfail-smith-heatproofing-molten-pyromancer.txt"
   },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Smith of Kitava (tree and gems)",
+      "url": "https://poe.ninja/poe2/pob/35155",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: TheWizardxSeadubs (Smith of Kitava L100, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TheWizardOfOsu-4980/TheWizardxSeadubs",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: cain_no_ (Smith of Kitava L100, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/cainsandesuyo-7512/cain_no_",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: TWIGGYHATER (Smith of Kitava L100, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/wiwa110-3997/TWIGGYHATER",
+      "kind": "ninja"
+    }
+  ],
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Shield Wall",
+        "role": "Main fissure wall attack",
+        "meta": "One Hand Mace + Tower Shield",
+        "coreGems": [
+          "Ahn's Citadel",
+          "Heavy Swing",
+          "Heft",
+          "Close Combat II"
+        ],
+        "altGems": [
+          "Kaom's Madness",
+          "Atalui's Bloodletting",
+          "Uul-Netol's Embrace"
+        ],
+        "notes": "Ahn's Citadel turns the wall into a fissure. Expensive upgrades seen on L100 refs: Atalui's Bloodletting, Uul-Netol's Embrace."
+      },
+      {
+        "name": "Fortifying Cry",
+        "role": "Warcry / Guard / wall shatter",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Heft",
+          "Enraged Warcry II"
+        ],
+        "altGems": [],
+        "notes": "Grants Guard and shatters Shield Wall segments. Heavy Swing was flagged incompatible with the base warcry skill."
+      },
+      {
+        "name": "Infernal Cry",
+        "role": "Warcry / wall shatter / Rage",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Raging Cry"
+        ],
+        "altGems": [],
+        "notes": "Shatters wall segments and feeds Rage."
+      },
+      {
+        "name": "Herald of Ash",
+        "role": "Pack clear buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "Overkill Ignite explosions."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Armour defense buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Stacks Armour on enemy Armour Breaks."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
-        "goal": "Shortest-path skeleton (39 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from Warrior start",
+        "goal": "37 points, not a finished level 90 tree.",
         "nodes": [
           {
-            "name": "Molten Carapace",
-            "distance": "d=19",
-            "note": "+2% to Maximum Fire Resistance while Ignited / 50% increased Fire Damage while Ignited / 50% increased Armour while Ignited"
+            "name": "Polished Iron",
+            "distance": "d=10",
+            "note": "25% increased Armour, Stun Threshold from equipped Armour"
           },
           {
-            "name": "Self Immolation",
-            "distance": "d=21 · Anoint alt",
-            "note": "Anoint: Suffering -> Despair -> Fear — Ignites you cause are reflected back to you / 40% reduced Magnitude of Ignite on you"
+            "name": "Bolstering Yell",
+            "distance": "d=12",
+            "note": "30% increased Empowered Attack Damage, 30% Warcry AoE"
           },
           {
-            "name": "Flesh Withstands",
-            "distance": "d=24",
-            "note": "21% increased Stun Threshold / 21% increased Elemental Ailment Threshold / 30% increased Life Regeneration rate while Ignited / +500 to Armo..."
+            "name": "Impact Area",
+            "distance": "d=14",
+            "note": "12% Attack AoE (+12% after Stunning Recently)"
           },
           {
-            "name": "Pyromancer",
-            "distance": "d=25 · Anoint alt",
-            "note": "Anoint: Guilt -> Guilt -> Guilt — 20% increased Fire Damage / 10% increased Cast Speed while Ignited / 5% reduced Movement Speed Penalty from using Fire Skills while moving"
+            "name": "Vocal Empowerment",
+            "distance": "d=16",
+            "note": "Warcries Empower an additional Attack"
+          },
+          {
+            "name": "Spiked Shield",
+            "distance": "d=22 · Anoint",
+            "note": "Anoint: Fear -> Suffering -> Fear — 50% increased Shield defences, Attack Damage per Shield Armour/Evasion"
           }
         ]
       },
       {
         "stage": "Ascendancy nodes (Smith of Kitava)",
-        "goal": "Allocated in Proximate PoB (34bae) — verify points order and travel fill in PoB2.",
+        "goal": "Core Normal Body Armour setup (matches cain_no_ and TWIGGYHATER).",
         "nodes": [
+          {
+            "name": "Smith's Masterwork",
+            "distance": "Ascendancy",
+            "note": "Normal Body Armour only; unlocks Smith body-armour perks"
+          },
           {
             "name": "Heatproofing",
             "distance": "Ascendancy",
-            "note": "Body Armour grants Unaffected by Damaging Ailments"
+            "note": "Normal Body Armour grants Unaffected by Damaging Ailments"
+          },
+          {
+            "name": "Molten Symbol",
+            "distance": "Ascendancy",
+            "note": "25% of Physical Hit damage taken as Fire"
+          },
+          {
+            "name": "Kitavan Engraving",
+            "distance": "Ascendancy",
+            "note": "15% increased maximum Life"
+          },
+          {
+            "name": "Dedication to Kitava",
+            "distance": "Ascendancy",
+            "note": "+100% of Armour also applies to Chaos Damage"
+          },
+          {
+            "name": "Coal Stoker",
+            "distance": "Ascendancy",
+            "note": "Fire Res also grants 50% Cold and Lightning Res (alt: Forged in Flame)"
           }
         ]
       }
     ],
     "progression": [],
-    "dontTake": []
+    "dontTake": [
+      "Any rare or unique Body Armour — disables Smith's Masterwork and Heatproofing.",
+      "Ignite immunity if you add the optional Self Immolation + Molten Carapace twist."
+    ]
   }
 }

@@ -3,96 +3,115 @@
   "id": "druid-shaman-spirit-vessel-forgotten-warden",
   "legacyId": null,
   "kind": "build",
-  "title": "Spirit Vessel Companion Army: Forgotten Warden (1.0.0) + Sylvan's Effigy",
-  "short": "Summon a spirit companion that triggers Slams and Warcries for you, backed by extra Shaman Spirit.",
+  "title": "Three Free Companions and a Skeleton Army",
+  "short": "Your items summon three companions for free, so all your Spirit buys skeletons. They kill, you mark targets and speed them up.",
   "classes": [
     "Druid"
   ],
   "ascendancies": [
     "Shaman"
   ],
-  "category": "tech",
-  "secondaryCategories": [
-    "trigger",
-    "staff"
-  ],
+  "category": "staff",
+  "secondaryCategories": [],
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Not seen in sample (0/62 Druid sc_trade, 2026-12-28). Cross-class overlap with Warbringer (warb-forgotten-warden-spirit-vessel-warcry); Druid adds Wisdom of the Maji Companion Bonded Idols + Sacred Flow Spirit.",
+  "statusNote": "Rare on ladder: 4 of 4,982 Shamans use Spirit Vessel, none together with Sylvan's Effigy (poe.ninja, 2026-12-29). Nine characters were opened. The closest one is a level 95 Shaman with Spirit Vessel, Skeletal Storm Mages, Clerics and 603 Spirit. Not tested in game. Spirit was counted in PoB2, damage was not.",
   "tags": [
-    "Not seen in sample",
-    "Companions",
+    "Rare on ladder",
+    "Player request",
     "Minions",
-    "1.0.0 Rework",
-    "Cross-Class"
+    "Companions",
+    "Skeletons"
   ],
   "primaryIcons": [
-    "Forgotten Warden",
     "Spirit Vessel",
-    "Sylvan's Effigy",
-    "Romira's Requital"
+    "Skeletal Sniper",
+    "Skeletal Storm Mage",
+    "Forgotten Warden"
   ],
   "keyUniques": [
     "Forgotten Warden",
-    "Sylvan's Effigy"
+    "Sylvan's Effigy",
+    "Alpha's Howl"
   ],
   "entities": [
     "Druid",
     "Shaman",
     "Forgotten Warden",
-    "Spirit Vessel",
     "Sylvan's Effigy",
-    "Azmerian Wolf",
-    "Yriel's Fostering",
     "Alpha's Howl",
+    "Spirit Vessel",
+    "Azmerian Wolf",
     "Werewolf Pack",
-    "Romira's Requital",
-    "Tangmazu's Thurible",
-    "Viridi's Lead",
-    "Tecrod's Revenge",
-    "Wisdom of the Maji",
+    "Wolf Pack",
+    "Skeletal Sniper",
+    "Skeletal Storm Mage",
+    "Skeletal Cleric",
+    "Pain Offering",
+    "Freezing Mark",
     "Sacred Flow",
-    "Carved Majesty",
-    "Idol of Ralakesh",
-    "Idol of Grold",
-    "Idol of the Pharisee",
-    "Crystalline Flesh",
-    "Restless Dead",
+    "Wisdom of the Maji",
+    "Reactive Growth",
+    "Avatar of Evolution",
+    "Muster",
+    "Feeding Frenzy II",
+    "Multishot II",
+    "Rapid Attacks II",
+    "Magnified Area II",
+    "Shock",
+    "Meat Shield II",
+    "Minion Mastery",
+    "Rapid Casting II",
+    "Rage III",
+    "Romira's Requital",
+    "Walking Calamity",
+    "Lunar Blessing",
+    "Idol of Maxarius",
+    "Idol of the Sycophant",
     "Comradery",
     "Emboldening Lead",
-    "Minion Mastery",
-    "Meat Shield II",
-    "Fury of the Mountain",
-    "Molten Crash",
-    "Ferocious Roar"
+    "Restless Dead",
+    "Crystalline Flesh",
+    "Trusted Partner"
   ],
   "flow": [
     [
-      "[[Forgotten Warden]] (1 ex, <code>1.0.0</code> rework)",
-      "Summons [[Spirit Vessel]] Companion — triggers <b>Slam & Warcry</b> effects!"
+      "1. Put on three uniques",
+      "[[Forgotten Warden]], [[Sylvan's Effigy]] and [[Alpha's Howl]]. Each one summons a companion and none of them takes Spirit"
     ],
     [
-      "[[Sylvan's Effigy]] (13 ex) + [[Alpha's Howl]] (59 ex)",
-      "<b>Unlimited different Companions</b> + [[Azmerian Wolf]] + [[Werewolf Pack]]!"
+      "2. Leave all Charm slots empty",
+      "[[Sacred Flow]] gives 40 Spirit for each empty slot. With three slots you have 443 Spirit"
     ],
     [
-      "[[Wisdom of the Maji]] Companion Bonded Idols",
-      "[[Carved Majesty]], [[Idol of Ralakesh]], [[Idol of the Pharisee]] (+2 temp minions!)"
+      "3. Spend the Spirit on skeletons",
+      "6 [[Skeletal Sniper]], 3 [[Skeletal Storm Mage]], 2 [[Skeletal Cleric]] and one [[Wolf Pack]]: 395 Spirit"
     ],
     [
-      "[[Romira's Requital]] (12 ex) + [[Tangmazu's Thurible]] (22 ex)",
-      "Redirect Hit dmg → <b>200% Recoup as Life</b> + Deflection scaling!"
+      "4. In a fight",
+      "Cast [[Pain Offering]]: minions deal 58% more and act 29% faster. Put [[Freezing Mark]] on the strongest enemy"
+    ],
+    [
+      "5. Stay close",
+      "Bonuses work only near you. [[Alpha's Howl]] doubles that area"
     ]
   ],
   "mechanics": [
-    "<code>1.0.0</code> reworked [[Forgotten Warden]] (1 ex Primal Markings): [[Spirit Vessel]] Companions can now <b>trigger Slam and Warcry effects as if they were a player</b> (such as <i>Molten Fissures</i> and <i>Earthshatter</i>) and absorb <code>10–15%</code> of Deflected Hit damage!",
-    "Compared to Warbringer's Warcry/Vessel variant (<i>cross-class overlap noted</i>), <b>Shaman</b> brings massive free Spirit via [[Sacred Flow]] (+40 per empty Charm slot) plus <b>Bonded Companion Idols</b> via [[Wisdom of the Maji]] ([[Carved Majesty]] +30% Companion dmg / +12% Minion Life, [[Idol of Ralakesh]] +25% Companion Life, [[Idol of Grold]] +15% Res Eff, [[Idol of the Pharisee]] +2 temporary minions).",
-    "Cheap unique kit: [[Forgotten Warden]] (1 ex), [[Sylvan's Effigy]] (13 ex, +50–75% Spirit + any number of different Companions), [[Romira's Requital]] (12 ex), [[Tangmazu's Thurible]] (22 ex), or [[Yriel's Fostering]] (1 ex) while levelling. Passive cluster right at Druid door: [[Crystalline Flesh]], [[Restless Dead]], [[Comradery]], [[Emboldening Lead]] (all <code>d=13</code>!)."
+    "Your damage: Snipers and Storm Mages shoot from behind, the wolves and the [[Spirit Vessel]] hold enemies in front. [[Sylvan's Effigy]] gives companions 50-100% increased damage against the target you marked.",
+    "Links: [[Skeletal Sniper]] + [[Muster]], [[Feeding Frenzy II]], [[Multishot II]], [[Rapid Attacks II]]. [[Skeletal Storm Mage]] + [[Muster]], [[Feeding Frenzy II]], [[Magnified Area II]], [[Shock]]. [[Skeletal Cleric]] + [[Meat Shield II]], [[Minion Mastery]], [[Rapid Casting II]]. [[Wolf Pack]] + [[Romira's Requital]], [[Feeding Frenzy II]], [[Rage III]], [[Rapid Attacks II]].",
+    "Put [[Walking Calamity]] and [[Lunar Blessing]] into [[Spirit Vessel]]: each different skill inside gives it 20% more damage. Two of the best companion players use this pair.",
+    "Why three kinds of skeletons: [[Muster]] grows with every different kind of undead you have.",
+    "Why Shaman: [[Sacred Flow]] gives up to 120 Spirit, and [[Wisdom of the Maji]] turns on the Bonded part of idols. [[Idol of the Sycophant]] in the sceptre then gives 20% extra Chaos damage to all your minions, not only to companions.",
+    "What to wear: [[Sylvan's Effigy]] and a shield, [[Idol of Maxarius]] in the body armour (it adds the third Charm slot) and a belt with two slots. On the other pieces look for Life, Energy Shield, resistances and minion levels.",
+    "With level 20 gems you need about 157 Intelligence, 86 Strength and 86 Dexterity."
   ],
   "caveats": [
-    "<b>Socket check:</b> <code>poe2 wiki supports</code> lists <code>NO</code> for direct Bear/Wolf/Wyvern skills under normal support rules (because [[Spirit Vessel]] uses dedicated Meta skill slots — test exact copyable gems in-game!). <code>Kurgal's Leash</code> is also <code>NO</code>.",
-    "<code>Viridi's Lead</code> has no <code>poe2scout</code> price feed. Avoid stacking too many unmitigated Chaos hits since Companions don't block 2× Chaos-to-ES damage."
+    "Do not fill this build with tamed beasts. One beast takes 42-56% of your whole Spirit, so extra Spirit does not help.",
+    "If you want only companions and no skeletons, play Spirit Walker: 1,982 of the 2,117 characters with [[Spirit Vessel]] are Spirit Walkers.",
+    "You have no Charms, so nothing protects you from Freeze or Stun automatically. Cover that with gear.",
+    "[[Idol of the Sycophant]] also takes 20% Elemental and Chaos Resistance from your companions, and they take a part of your damage. If they die too often, leave it out.",
+    "Test first: that [[Alpha's Howl]] wolves take no Spirit in game (PoB2 shows zero), and that [[Spirit Vessel]] really uses [[Walking Calamity]], because that skill must be charged first."
   ],
   "profile": {
     "dmg": 3,
@@ -107,26 +126,136 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
+    "updatedBy": "zira",
     "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-spirit-vessel-forgotten-warden.txt"
   },
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Skeletal Sniper",
+        "role": "Main damage from range",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Muster",
+          "Feeding Frenzy II",
+          "Multishot II",
+          "Rapid Attacks II"
+        ],
+        "altGems": [],
+        "notes": "6 of them, 30 Spirit each."
+      },
+      {
+        "name": "Skeletal Storm Mage",
+        "role": "Area damage and Shock",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Muster",
+          "Feeding Frenzy II",
+          "Magnified Area II",
+          "Shock"
+        ],
+        "altGems": [],
+        "notes": "3 of them, 39 Spirit each."
+      },
+      {
+        "name": "Skeletal Cleric",
+        "role": "Heals and revives skeletons",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Meat Shield II",
+          "Minion Mastery",
+          "Rapid Casting II"
+        ],
+        "altGems": [],
+        "notes": "2 of them, 38 Spirit in total."
+      },
+      {
+        "name": "Wolf Pack",
+        "role": "Front line, takes a part of your damage",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Romira's Requital",
+          "Feeding Frenzy II",
+          "Rage III",
+          "Rapid Attacks II"
+        ],
+        "altGems": [],
+        "notes": "60 Spirit."
+      },
+      {
+        "name": "Spirit Vessel",
+        "role": "Free companion from Forgotten Warden",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Walking Calamity",
+          "Lunar Blessing",
+          "Rage III",
+          "Rapid Attacks II",
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "No Spirit."
+      },
+      {
+        "name": "Pain Offering",
+        "role": "Speeds up all minions",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Danse Macabre",
+          "Prolonged Duration II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Needs two skeletons nearby because of Danse Macabre."
+      },
+      {
+        "name": "Azmerian Wolf",
+        "role": "Free companion from Sylvan's Effigy",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Feeding Frenzy II",
+          "Rage III",
+          "Rapid Attacks II",
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "No Spirit."
+      },
+      {
+        "name": "Werewolf Pack",
+        "role": "Free companion from Alpha's Howl",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Feeding Frenzy II",
+          "Rage III",
+          "Rapid Attacks II",
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "No Spirit in PoB2."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Your button: companions hit the marked enemy harder",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Eternal Mark",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Put it on Rares and bosses."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton (33 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from the Druid start",
+        "goal": "38 points, not a finished level 90 tree.",
         "nodes": [
           {
-            "name": "Crystalline Flesh",
+            "name": "Comradery",
             "distance": "d=13",
-            "note": "Minions have +20% to all Elemental Resistances / Minions have +5% to all Maximum Elemental Resistances"
-          },
-          {
-            "name": "Restless Dead",
-            "distance": "d=13",
-            "note": "Minions Revive 25% faster"
+            "note": "Minions deal 30% increased Damage"
           },
           {
             "name": "Emboldening Lead",
@@ -134,15 +263,25 @@
             "note": "Minions deal 30% increased Damage if you've Hit Recently"
           },
           {
-            "name": "Comradery",
+            "name": "Restless Dead",
             "distance": "d=13",
-            "note": "30% increased Damage / Minions deal 30% increased Damage"
+            "note": "Minions Revive 25% faster"
+          },
+          {
+            "name": "Crystalline Flesh",
+            "distance": "d=13",
+            "note": "Minions have +20% to all Elemental Resistances"
+          },
+          {
+            "name": "Trusted Partner",
+            "distance": "d=18",
+            "note": "5% of Damage from Hits is taken from your Damageable Companion's Life before you"
           }
         ]
       },
       {
         "stage": "Ascendancy nodes (Shaman)",
-        "goal": "Allocated in Proximate PoB (34bc3) — verify points order and travel fill in PoB2.",
+        "goal": "Take the first two first.",
         "nodes": [
           {
             "name": "Sacred Flow",
@@ -153,6 +292,16 @@
             "name": "Wisdom of the Maji",
             "distance": "Ascendancy",
             "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+          },
+          {
+            "name": "Reactive Growth",
+            "distance": "Ascendancy",
+            "note": "10% less Elemental Damage taken"
+          },
+          {
+            "name": "Avatar of Evolution",
+            "distance": "Ascendancy",
+            "note": "Double Adaptation Effect"
           }
         ]
       }
@@ -162,9 +311,20 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34bc3",
+      "label": "Proximate PoB2: Druid / Shaman (tree, gems and three uniques)",
+      "url": "https://poe.ninja/poe2/pob/3513f",
       "kind": "pob"
+    },
+    {
+      "label": "Live: CROWDALF (Shaman L95, Spirit Vessel and skeletons)",
+      "url": "https://poe.ninja/poe2/profile/viosensei-3193/conquerorsofwraeclast/character/CROWDALF",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: LordofTenThousandBones (Shaman L95)",
+      "url": "https://poe.ninja/poe2/profile/jimmytsoi123-0054/conquerorsofwraeclast/character/LordofTenThousandBones",
+      "kind": "ninja"
     }
-  ]
+  ],
+  "revision": 2
 }

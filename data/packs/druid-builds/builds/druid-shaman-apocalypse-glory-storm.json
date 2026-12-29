@@ -3,8 +3,8 @@
   "id": "druid-shaman-apocalypse-glory-storm",
   "legacyId": null,
   "kind": "build",
-  "title": "Bringer of the Apocalypse + Hailstorm (Lundara's Gale & Morgana's)",
-  "short": "Apocalypse's Hailstorm carries the Storm tag, so Lundara's Gale and Morgana's Tempest spawn extra twisters inside the Glory storm.",
+  "title": "Charge the Apocalypse, Then Walk",
+  "short": "Hit enemies with lightning until the Apocalypse is charged. Then hail, meteors and lightning fall around you for 12 seconds while you keep fighting.",
   "classes": [
     "Druid"
   ],
@@ -15,75 +15,85 @@
   "round": "R2",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Notable taken by 3/46 Shaman sc_trade (6.5%), 0/46 main skill; all 3 refs (ApocalypseLater, SnappyRagerson, Aeschyli) wear Mageblood/Kalandra's Touch and are excluded from starter EHP/DPS proof. Budget not scored: Lundara's Gale is core and has no price in the cached feeds (2026-12-28).",
+  "statusNote": "64 of 4,982 Shamans take Bringer of the Apocalypse (1.3%, poe.ninja, 2026-12-29). Three were opened: one attacks with Lightning Bolt like here, one with Frost Wall, and the third uses fire auras. Not tested in game. PoB2 was used for the tree and attributes, not for damage.",
   "tags": [
-    "Off-Meta",
+    "Player request",
+    "Elemental",
     "Glory",
-    "Storm",
-    "1.0.0 Buff",
-    "Needs Test"
+    "Caster"
   ],
   "primaryIcons": [
-    "Bringer of the Apocalypse",
     "Apocalypse",
-    "Lundara's Gale",
-    "Morgana's Tempest"
+    "Lightning Bolt",
+    "Thunderstorm",
+    "Turning of the Seasons"
   ],
-  "keyUniques": [
-    "Byrnabas",
-    "Sunsplinter"
-  ],
+  "keyUniques": [],
   "entities": [
     "Druid",
     "Shaman",
-    "Bringer of the Apocalypse",
     "Apocalypse",
-    "Turning of the Seasons",
-    "Sacred Flow",
-    "Wisdom of the Maji",
+    "Bringer of the Apocalypse",
+    "Lightning Bolt",
+    "Thunderstorm",
     "Lundara's Gale",
-    "Morgana's Tempest",
+    "Turning of the Seasons",
+    "Wisdom of the Maji",
+    "Sacred Flow",
     "Idol of Grold",
-    "Byrnabas",
-    "Sunsplinter",
-    "Firestorm",
-    "Frost Wall",
-    "Flameblast",
+    "Considered Casting",
+    "Zenith I",
+    "Zenith II",
+    "Shock",
+    "Lightning Mastery",
+    "Elemental Penetration",
     "Prolonged Duration II",
     "Magnified Area II",
-    "Elemental Focus",
-    "Controlled Destruction",
-    "Zenith II",
-    "Searing Flame III",
-    "Elemental Equilibrium",
-    "Idol of Maxarius"
+    "Cooldown Recovery II",
+    "Raw Power",
+    "Elemental Force",
+    "All Natural",
+    "Devoted Protector",
+    "Radial Force",
+    "Trinity",
+    "Blasphemy",
+    "Elemental Weakness"
   ],
   "flow": [
     [
-      "Fast Elemental Hits ([[Firestorm]] / [[Frost Wall]] / [[Flameblast]])",
-      "Generate Glory rapidly for [[Bringer of the Apocalypse]]"
+      "1. Attack with [[Lightning Bolt]]",
+      "The staff itself gives this spell and it costs no Mana. Hits charge the [[Apocalypse]]"
     ],
     [
-      "[[Apocalypse]] (4 parts: <i>Hailstorm</i>, <i>Meteor</i>, <i>Crash Lightning</i>)",
-      "<i>Hailstorm</i> carries the <b>Storm</b> tag!"
+      "2. Use [[Apocalypse]] at 100 Glory",
+      "Strong enemies charge it faster. The skill comes from [[Bringer of the Apocalypse]]"
     ],
     [
-      "[[Lundara's Gale]] + [[Morgana's Tempest]] (<code>1.0.0</code>, 7 ex)",
-      "Triggers <i>Gale</i> twisters & +1 Limit on <i>Hailstorm</i> (no -35% penalty!)"
+      "3. Keep moving through the pack",
+      "For 12 seconds a random disaster falls every 0.75 seconds: hail, a meteor or a lightning strike, about 16 in total"
     ],
     [
-      "[[Turning of the Seasons]] + [[Idol of Grold]] (Boots: +30% Glory)",
-      "Presence Exposure + random extra Ele scales all three Apocalypse payloads"
+      "4. Keep casting [[Lightning Bolt]]",
+      "You can still attack while the disasters fall"
+    ],
+    [
+      "5. Fight near enemies",
+      "[[Turning of the Seasons]] gives Exposure to everyone in your Presence, and all three elements profit from it"
     ]
   ],
   "mechanics": [
-    "[[Bringer of the Apocalypse]] grants [[Apocalypse]] — a Glory-fueled walking elemental storm with <b>3 triggered sub-skills</b>: <i>Hailstorm</i> (Cold <b>Storm</b>), <i>Meteor</i> (Fire), and <i>Crash Lightning</i> (Lightning).",
-    "<code>poe2 wiki supports</code> confirms [[Lundara's Gale]] and [[Morgana's Tempest]] both support <i>Hailstorm</i>, while [[Elemental Focus]], [[Controlled Destruction]], [[Zenith II]], [[Magnified Area II]], and [[Searing Flame III]] support all three elemental payloads! Pair [[Idol of Grold]] (Boots: <code>30% increased Glory generation</code>) + [[Turning of the Seasons]] (Presence Exposure + 10% random extra Ele).",
-    "Only <b>3/46</b> Shaman <code>sc_trade</code> allocate the notable (none as main skill; paired with [[Flameblast]], [[Firestorm]], or [[Frost Wall]]). All 3 refs carry chase gear, so starter ratings stay conservative at <code>3</code>."
+    "Links: [[Lightning Bolt]] + [[Considered Casting]], [[Zenith I]], [[Shock]], [[Lightning Mastery]]. [[Apocalypse]] + [[Considered Casting]], [[Zenith II]], [[Elemental Penetration]]. [[Thunderstorm]] + [[Lundara's Gale]], [[Prolonged Duration II]], [[Magnified Area II]].",
+    "Spirit: 160 of 180. [[Sacred Flow]] gives 80 with two empty Charm slots. [[Trinity]] takes 100 and makes all three elements stronger, [[Blasphemy]] with [[Elemental Weakness]] takes 60. With level 20 gems you need about 157 Intelligence, 86 Strength and 86 Dexterity.",
+    "What to wear: a Voltaic Staff with levels of Spell or Lightning Spell Skills, [[Idol of Grold]] in the boots (30% increased Glory from its Bonded part, which [[Wisdom of the Maji]] turns on), then Life, Mana and resistances.",
+    "The meteor is the biggest hit: 902-1352 base Fire damage at level 20. Hail falls in nine pieces, 128-192 Cold each.",
+    "Take bonuses for all Elemental Damage, not for one element, because the disaster is random. In the tree start with [[Raw Power]], [[Elemental Force]] and [[All Natural]].",
+    "Why Shaman: only this ascendancy has [[Apocalypse]]."
   ],
   "caveats": [
-    "<b>Confirmed support bans:</b> [[Cooldown Recovery II]], <code>Uhtred's Constellation</code>, <code>Uhtred's Rite</code>, and <code>Boundless Energy II</code> are ALL <b>incompatible</b> with [[Apocalypse]].",
-    "[[Lundara's Gale]] has no <code>poe2scout</code> price feed. Chase refs (<i>Mageblood</i> / <i>Kalandra's Touch</i>) cannot prove starter tankiness or DPS."
+    "While the [[Apocalypse]] is active it does not charge, so there is always a pause between two of them.",
+    "[[Cooldown Recovery II]] does not work with [[Apocalypse]].",
+    "The three players we opened wear expensive gear, for example Mageblood or Headhunter. With starter gear expect much less.",
+    "Test first: how long the charging takes on a single boss."
   ],
   "profile": {
     "dmg": 3,
@@ -98,37 +108,114 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
+    "updatedBy": "zira",
     "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-apocalypse-glory-storm.txt"
   },
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Lightning Bolt",
+        "role": "Charges the Apocalypse",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Considered Casting",
+          "Zenith I",
+          "Shock",
+          "Lightning Mastery"
+        ],
+        "altGems": [],
+        "notes": "Granted by a Voltaic Staff, no Mana cost."
+      },
+      {
+        "name": "Apocalypse",
+        "role": "Your big moment",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Considered Casting",
+          "Zenith II",
+          "Elemental Penetration"
+        ],
+        "altGems": [],
+        "notes": "100 Glory, lasts 12 seconds."
+      },
+      {
+        "name": "Thunderstorm",
+        "role": "Extra area damage",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Lundara's Gale",
+          "Prolonged Duration II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Cast it before the pack comes to you."
+      },
+      {
+        "name": "Trinity",
+        "role": "More elemental damage",
+        "meta": "Gem level 20",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "100 Spirit."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura (Elemental Weakness inside)",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Elemental Weakness",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "60 Spirit."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton (24 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from the Druid start",
+        "goal": "26 points, not a finished level 90 tree.",
         "nodes": [
           {
-            "name": "Elemental Equilibrium",
-            "distance": "d=16",
-            "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea..."
+            "name": "Devoted Protector",
+            "distance": "d=5",
+            "note": "15% increased Armour, +15% of Armour also applies to Elemental Damage"
+          },
+          {
+            "name": "Radial Force",
+            "distance": "d=7",
+            "note": "10% increased Area of Effect"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=9",
+            "note": "20% increased Spell Damage, +10 to Intelligence"
+          },
+          {
+            "name": "Elemental Force",
+            "distance": "d=12",
+            "note": "20% increased Elemental Damage, +3% to all Elemental Resistances"
+          },
+          {
+            "name": "All Natural",
+            "distance": "d=14",
+            "note": "30% increased Elemental Damage, +5% to all Elemental Resistances"
           }
         ]
       },
       {
         "stage": "Ascendancy nodes (Shaman)",
-        "goal": "Allocated in Proximate PoB (35007) — verify points order and travel fill in PoB2.",
+        "goal": "Take Bringer of the Apocalypse first.",
         "nodes": [
           {
-            "name": "Sacred Flow",
+            "name": "Bringer of the Apocalypse",
             "distance": "Ascendancy",
-            "note": "+40 to Spirit for each of your empty Charm slots"
+            "note": "Grants Skill: Apocalypse"
           },
           {
             "name": "Turning of the Seasons",
             "distance": "Ascendancy",
-            "note": "Enemies in your Presence have Exposure / Gain 10% of Damage as Extra Damage of a random Element"
+            "note": "Enemies in your Presence have Exposure, 10% of Damage as Extra Damage of a random Element"
           },
           {
             "name": "Wisdom of the Maji",
@@ -136,9 +223,9 @@
             "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
           },
           {
-            "name": "Bringer of the Apocalypse",
+            "name": "Sacred Flow",
             "distance": "Ascendancy",
-            "note": "Grants Skill: Apocalypse"
+            "note": "+40 to Spirit for each of your empty Charm slots"
           }
         ]
       }
@@ -148,9 +235,25 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/35007",
+      "label": "Proximate PoB2: Druid / Shaman (tree and gems)",
+      "url": "https://poe.ninja/poe2/pob/35154",
       "kind": "pob"
+    },
+    {
+      "label": "Live: NOTAFURRYMEOW (Shaman L98, Lightning Bolt)",
+      "url": "https://poe.ninja/poe2/profile/Recklair-5639/conquerorsofwraeclast/character/NOTAFURRYMEOW",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: Ibane (Shaman L97, Frost Wall)",
+      "url": "https://poe.ninja/poe2/profile/Aeolus_000-6315/conquerorsofwraeclast/character/Ibane",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: Vmest (Shaman L97)",
+      "url": "https://poe.ninja/poe2/profile/s0mska-2791/conquerorsofwraeclast/character/Vmest",
+      "kind": "ninja"
     }
-  ]
+  ],
+  "revision": 2
 }

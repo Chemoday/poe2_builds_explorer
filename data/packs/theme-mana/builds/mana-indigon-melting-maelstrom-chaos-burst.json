@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "id": "mana-indigon-melting-maelstrom-chaos-burst",
+  "revision": 2,
   "legacyId": null,
   "kind": "build",
-  "title": "Indigon + Melting Maelstrom Pure-Regen Chaos Burst",
-  "short": "Ramp Spell damage and Mana cost together with Indigon, letting Melting Maelstrom detonate spent Mana as Chaos AoE every three seconds.",
+  "title": "Indigon Arc + Melting Maelstrom Chaos Burst",
+  "short": "Cast Arc inside Mana Tempest to ramp Indigon damage and burn Mana. Melting Maelstrom then blasts nearby enemies with Chaos damage.",
   "classes": [
-    "Sorceress",
-    "Druid"
+    "Sorceress"
   ],
   "ascendancies": [
-    "Stormweaver",
-    "Oracle"
+    "Stormweaver"
   ],
   "category": "chaos",
   "secondaryCategories": [
     "elemental",
     "tech"
   ],
-  "round": "TH3",
-  "isNewPatch": true,
+  "round": "TH37",
+  "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): 8 of 5,517 Stormweaver equip Indigon + Melting Maelstrom. Grounded in poe2.sqlite + patch_feed 1.0.0–1.0.0c. Cached 2026-12-29: Indigon 2.0 ex, Melting Maelstrom 30.0 ex, Cloak of Defiance 1.0 ex (optional upgrade Dream Fragments 75.4 ex).",
+  "statusNote": "No live Stormweaver wearing both Indigon and Melting Maelstrom was opened (0 matches in our browser filter on 2026-12-29); Arc is our example main spell. The two linked characters use Melting Maelstrom without Indigon. Not tested in game; starter DPS and EHP were not modeled.",
   "tags": [
-    "Off-Meta",
-    "Mana Spend",
-    "Chaos AoE",
-    "Flask Engine",
-    "Rare on ladder"
-  ],
-  "referenceLinks": [
-    {
-      "label": "Proximate PoB2: Sorceress / Stormweaver (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c6e",
-      "kind": "pob"
-    }
+    "Theory",
+    "Mana",
+    "Chaos",
+    "Flask",
+    "Regen Only"
   ],
   "primaryIcons": [
     "Indigon",
     "Melting Maelstrom",
     "Cloak of Defiance",
-    "Force of Will"
+    "Arc"
   ],
   "keyUniques": [
     "Indigon",
@@ -50,45 +42,65 @@
   "entities": [
     "Sorceress",
     "Stormweaver",
-    "Druid",
-    "Oracle",
     "Indigon",
     "Melting Maelstrom",
     "Cloak of Defiance",
-    "Dream Fragments",
-    "Force of Will",
+    "Arc",
+    "Mana Tempest",
+    "Mana Remnants",
+    "Considered Casting",
+    "Rapid Casting II",
+    "Lightning Mastery",
+    "Elemental Penetration",
+    "Cooldown Recovery II",
+    "Second Wind III",
+    "Clarity II",
+    "Raw Power",
     "Constant Gale",
-    "Arcane Surge",
-    "Mind Over Matter"
+    "Force of Will",
+    "Storm's Recollection",
+    "Mind Over Matter",
+    "Dream Fragments"
   ],
   "flow": [
     [
-      "Ramp costs via [[Indigon]]",
-      "5–10% inc Cost & 10–15% inc Spell Dmg per 200 Mana spent Recently"
+      "1. Drop [[Mana Tempest]]",
+      "Empowers your spells and ramps Mana drain while you stand inside"
     ],
     [
-      "Trigger [[Melting Maelstrom]] burst",
-      "Every 3s deal 100% of Mana spent in those seconds as Chaos dmg in 3m"
+      "2. Spam [[Arc]] (example spell) inside the storm",
+      "Each 200 Mana spent Recently ramps [[Indigon]] spell damage (+10–15%) and Mana cost (+5–10%)"
     ],
     [
-      "Sustain strictly via Regeneration",
-      "[[Cloak of Defiance]] + [[Constant Gale]] / [[Force of Will]] [[Arcane Surge]]"
+      "3. Activate [[Melting Maelstrom]]",
+      "Every 3 seconds deals 100% of Mana spent during those seconds as Chaos damage in 3 metres"
+    ],
+    [
+      "4. Sustain strictly with Regeneration",
+      "[[Cloak of Defiance]] (50% MoM + Mana Regen) plus [[Constant Gale]] and [[Force of Will]] (another 20% MoM + stronger Arcane Surge as Mana drops)"
+    ],
+    [
+      "5. What to wear",
+      "[[Indigon]] (2 ex), [[Melting Maelstrom]] (22 ex), [[Cloak of Defiance]] (2 ex), then flat Mana, Mana Regeneration Rate, Life, Elemental resistances, and capped Chaos Resistance"
     ]
   ],
   "mechanics": [
-    "[[Indigon]] scales both Spell Damage and Mana Cost together, directly feeding [[Melting Maelstrom]]'s every-3s Chaos AoE detonation (<code>100% of Mana spent</code> in 3m) with a 200–250% longer flask window.",
-    "On [[Stormweaver]], [[Constant Gale]] grants permanent [[Arcane Surge]] and [[Force of Will]] adds <code>20% increased Effect of Arcane Surge per 10% missing Mana</code> plus <code>20% MoM</code> without [[Mind Over Matter]]'s recovery penalty."
+    "Links: [[Arc]] + [[Considered Casting]], [[Rapid Casting II]], [[Lightning Mastery]], [[Elemental Penetration]]. [[Mana Tempest]] + [[Cooldown Recovery II]], [[Second Wind III]]. [[Mana Remnants]] + [[Clarity II]] (optional — keep only for Clarity II, or swap those 50 Spirit for another buff).",
+    "Why Sorceress / Stormweaver: [[Constant Gale]] gives permanent Arcane Surge and [[Force of Will]] boosts Arcane Surge effect by 20% per 10% missing Mana while adding 20% Damage taken from Mana before Life (70% total with [[Cloak of Defiance]], no recovery penalty).",
+    "Needs about 157 INT from the tree and gear; reserves 50/100 Spirit (50 free). Optional upgrade: [[Dream Fragments]] for Freeze immunity and extra Mana."
   ],
   "caveats": [
-    "<b>Crucial limit:</b> [[Indigon]] states <i>\"Mana Recovery other than Regeneration cannot Recover Mana\"</i> — so [[Melting Maelstrom]]'s flask Mana recovery does NOT refill you! Use it strictly for the Chaos burst and invest heavily in Mana Regeneration Rate (optional upgrade: [[Dream Fragments]] at 75.4 ex).",
-    "<code>1.0.0</code> capped [[Melting Maelstrom]] to <b>1 active instance</b>; <code>1.0.0c</code> made its end-of-flask <code>25% current Mana as Chaos self-damage</code> <b>unblockable</b> (cap Chaos Res!)."
+    "[[Indigon]] states 'Mana Recovery other than Regeneration cannot Recover Mana': [[Melting Maelstrom]]'s flask recovery and [[Mana Remnants]] pickups do not refill your Mana. Only Mana Regeneration Rate keeps you casting.",
+    "Do not take [[Mind Over Matter]]: its 50% less Mana Recovery Rate starves an Indigon build — rely on [[Cloak of Defiance]] and [[Force of Will]] instead.",
+    "Only 1 [[Melting Maelstrom]] flask effect can be active at a time, and its end-of-effect 25% current Mana self-Chaos hit cannot be blocked — cap Chaos Resistance at 75%.",
+    "No live Indigon + Melting Maelstrom reference was verified; test sustain pacing before investing."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 2,
+    "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": 4,
+    "budget": 3,
     "novelty": 4
   },
   "provenance": {
@@ -96,42 +108,101 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
+    "updatedBy": "atlas-magi",
     "pobCodePath": "my_tools/build_atlas/data/pob/mana-indigon-melting-maelstrom-chaos-burst.txt"
   },
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Sorceress / Stormweaver (tree and gems, no gear)",
+      "url": "https://poe.ninja/poe2/pob/35136",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: EvanxessXillx (Stormweaver L91, Melting Maelstrom only)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/katariya27-4061/EvanxessXillx",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: goolook (Shaman L94, Melting Maelstrom only)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TRIDNTT-2799/goolook",
+      "kind": "ninja"
+    }
+  ],
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Arc",
+        "role": "Example mana-spending spell",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Considered Casting",
+          "Rapid Casting II",
+          "Lightning Mastery",
+          "Elemental Penetration"
+        ],
+        "altGems": [],
+        "notes": "Our example skill (not taken from a live Indigon character). Avoid Efficiency II so Mana spent stays high."
+      },
+      {
+        "name": "Mana Tempest",
+        "role": "Mana drain / empower zone",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Second Wind III"
+        ],
+        "altGems": [],
+        "notes": "Stand inside while casting Arc."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Optional Clarity II carrier",
+        "meta": "50 Spirit",
+        "coreGems": [
+          "Clarity II"
+        ],
+        "altGems": [],
+        "notes": "Remnant pickups do not refill Mana under Indigon; swap for another Spirit buff if preferred."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton (17 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from Sorceress start",
+        "goal": "11 points, not a finished level 90 tree; add Mana, Mana Regeneration Rate, and Life/ES nearby.",
         "nodes": [
           {
-            "name": "Mind Over Matter",
-            "distance": "d=13",
-            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage, +10 to Intelligence"
           }
         ]
       },
       {
         "stage": "Ascendancy nodes (Stormweaver)",
-        "goal": "Allocated in Proximate PoB (34c6e) — verify points order and travel fill in PoB2.",
+        "goal": "Allocated in the Proximate PoB.",
         "nodes": [
           {
             "name": "Constant Gale",
             "distance": "Ascendancy",
-            "note": "You have Arcane Surge"
+            "note": "Permanent Arcane Surge"
           },
           {
             "name": "Force of Will",
             "distance": "Ascendancy",
-            "note": "20% increased Effect of Arcane Surge on you per ten percent missing Mana / 20% of Damage is taken from Mana before Life"
+            "note": "20% stronger Arcane Surge per 10% missing Mana; 20% Damage taken from Mana before Life"
+          },
+          {
+            "name": "Storm's Recollection",
+            "distance": "Ascendancy",
+            "note": "Remnant utility (swap if dropping Mana Remnants)"
           }
         ]
       }
     ],
     "progression": [],
-    "dontTake": []
+    "dontTake": [
+      "Mind Over Matter keystone — 50% less Mana Recovery Rate shuts down Indigon's regen-only sustain."
+    ]
   }
 }

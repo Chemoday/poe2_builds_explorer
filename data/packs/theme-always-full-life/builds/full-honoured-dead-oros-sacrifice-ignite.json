@@ -1,40 +1,37 @@
 {
   "schemaVersion": 1,
   "id": "full-honoured-dead-oros-sacrifice-ignite",
+  "revision": 2,
   "legacyId": null,
   "kind": "build",
-  "title": "The Honoured Dead + Oro's Sacrifice Always-Ignite Loop",
-  "short": "Because Armour-broken targets count as Full Life, Oro's Sacrifice ignites on every hit and stacks Sacrificial Flame continuously.",
+  "title": "Break Armour, Always Ignite with Oro's Sacrifice",
+  "short": "Dash in with Infernal Step and shout Infernal Cry. Crits break Armour so targets count as Full Life and always Ignite.",
   "classes": [
-    "Warrior",
-    "Duelist"
+    "Warrior"
   ],
   "ascendancies": [
-    "Titan",
-    "Smith of Kitava",
-    "Master at Arms"
+    "Titan"
   ],
   "category": "elemental",
   "secondaryCategories": [
-    "physical",
     "tech"
   ],
-  "round": "TH7",
+  "round": "TH37",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): The Honoured Dead + Oro's Sacrifice on Titan is 1/10,018 (0.01%; note the helm alone is 811/10,018 = 8.1%!). Cached: The Honoured Dead 4.0 ex, Oro's Sacrifice 10.0 ex.",
+  "statusNote": "Rare on ladder: 1 of 10,018 Titans wears both The Honoured Dead and Oro's Sacrifice (poe.ninja, 2026-12-29). Two live references opened: Titan L97 usuireizi_slam (both uniques, wears Kalandra's Touch) and Master at Arms L100 sotsunakuCoW (Oro's Sacrifice + Infernal Step, wears Voices). Not tested in game; starter gear DPS and EHP were not modeled.",
   "tags": [
-    "Off-Meta",
+    "Rare on ladder",
     "1.0.0 New",
-    "Full Life",
     "Ignite",
-    "Rare on ladder"
+    "Two Hand Sword",
+    "Armour Break"
   ],
-  "referenceLinks": [],
   "primaryIcons": [
     "The Honoured Dead",
     "Oro's Sacrifice",
-    "Find Weakness"
+    "Infernal Step",
+    "Infernal Cry"
   ],
   "keyUniques": [
     "The Honoured Dead",
@@ -43,40 +40,67 @@
   "entities": [
     "Warrior",
     "Titan",
-    "Smith of Kitava",
-    "Duelist",
-    "Master at Arms",
     "The Honoured Dead",
     "Oro's Sacrifice",
-    "Find Weakness",
-    "Exploit Weakness"
+    "Infernal Step",
+    "Infernal Cry",
+    "Herald of Ash",
+    "Scavenged Plating",
+    "Elemental Armament II",
+    "Close Combat II",
+    "Concentrated Area",
+    "Execute III",
+    "Cooldown Recovery II",
+    "Fire Mastery",
+    "Magnified Area II",
+    "Searing Flame III",
+    "Prolonged Duration II",
+    "Brutal",
+    "Sturdy Metal",
+    "Reverberating Impact",
+    "Crushing Impacts",
+    "Hulking Form",
+    "Colossal Capacity",
+    "Resolute Technique",
+    "Earthbreaker"
   ],
   "flow": [
     [
-      "Crit to Fully Armour Break",
-      "[[The Honoured Dead]] breaks 500–750 Armour on crit and flags broken targets as on Full Life"
+      "1. [[Infernal Cry]] before engaging",
+      "Empowers your next melee attacks and sets up Fire explosions on death"
     ],
     [
-      "Swing [[Oro's Sacrifice]] (10 ex)",
-      "Always Ignites targets on Full Life -> feeds Sacrificial Flame (+12% Extra Fire per flame!)"
+      "2. Strike with [[Infernal Step]]",
+      "Granted by [[Oro's Sacrifice]]: deals pure Fire hits and builds Sacrificial Flame (up to 3 stacks), increasing both damage dealt and Fire damage taken"
     ],
     [
-      "Link [[Find Weakness]] (1.0.0 buff)",
-      "Inflicts 5 Critical Weakness on Hit against Full-Life targets + Frenzy Charge/s at max Flame"
+      "3. Break Armour on Crit",
+      "[[The Honoured Dead]] breaks 500–750 Armour on Critical Hits; fully broken targets count as on Full Life, so [[Oro's Sacrifice]] always Ignites them"
+    ],
+    [
+      "4. Keep [[Herald of Ash]] and [[Scavenged Plating]] up",
+      "Overkill burns nearby packs and Armour Breaks stack extra Armour"
+    ],
+    [
+      "5. What to wear",
+      "[[Oro's Sacrifice]] (10 ex), [[The Honoured Dead]] (1 ex), then Fire Resistance (75%+), Life, Armour, Chaos Resistance, and Crit Chance on jewellery"
     ]
   ],
   "mechanics": [
-    "Normally [[Oro's Sacrifice]]'s guaranteed Ignite only fires on the very first tap of a boss. [[The Honoured Dead]] keeps the boss flagged as <i>on Full Life</i> for the entire Armour Break duration, turning every follow-up hit into a guaranteed Ignite + <code>Critical Weakness</code> stacker.",
-    "<code>1.0.0</code> buffed [[Find Weakness]] to apply <code>5 Critical Weakness</code> per Full-Life hit, creating a tight self-feeding crit-to-Armour-Break loop."
+    "Links: [[Infernal Step]] + [[Elemental Armament II]], [[Close Combat II]], [[Concentrated Area]], [[Execute III]]. [[Infernal Cry]] + [[Cooldown Recovery II]], [[Fire Mastery]]. [[Herald of Ash]] + [[Magnified Area II]], [[Elemental Armament II]], [[Searing Flame III]]. [[Scavenged Plating]] + [[Prolonged Duration II]].",
+    "Why Warrior / Titan: [[Crushing Impacts]] and [[Hulking Form]] scale melee hits right next to [[Brutal]], [[Sturdy Metal]], and [[Reverberating Impact]]. Master at Arms (sotsunakuCoW) is a working alternative for Two Hand Sword setups.",
+    "Needs about 157 STR and 44 DEX from the tree and gear; reserves 60/100 Spirit (40 free)."
   ],
   "caveats": [
-    "[[Oro's Sacrifice]] deals <b>No Physical Damage</b> — break Armour using [[The Honoured Dead]]'s flat crit-break (<code>500–750</code>), Warcries, or a separate Phys skill (never link [[Exploit Weakness]] onto your breaker!).",
-    "Test in game whether [[Oro's Sacrifice]]'s <i>\"always Ignite targets that are on Full Life\"</i> counts the helm's fake Full-Life flag identically across boss phases.",
-    "Do not allocate [[Resolute Technique]]: without Critical Hits the helmet breaks no Armour."
+    "Main risk: [[Infernal Step]] grants 1 Sacrificial Flame per use (max 3) and hits you for 400 Fire Damage per stack (400, 800, or 1,200 Fire Damage per cast before mitigation). Cap Fire Resistance (75%+) and stack Life before spamming it.",
+    "[[Oro's Sacrifice]] deals no Physical damage: Armour Break comes only from [[The Honoured Dead]]'s flat crit-break (500–750).",
+    "Do not take [[Resolute Technique]]: without Critical Hits, [[The Honoured Dead]] breaks no Armour.",
+    "Test in game whether [[Oro's Sacrifice]]'s Full-Life Ignite trigger counts the helmet's Full-Life flag during every boss phase.",
+    "PoB2 does not include [[The Honoured Dead]] or [[Oro's Sacrifice]] yet; add them by hand if you import the link."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 3,
+    "surv": 2,
     "clear": 3,
     "boss": 3,
     "budget": 4,
@@ -87,8 +111,123 @@
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": null
+    "updatedBy": "atlas-magi",
+    "pobCodePath": "my_tools/build_atlas/data/pob/full-honoured-dead-oros-sacrifice-ignite.txt"
   },
-  "deepGuide": null
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (tree and gems, no gear)",
+      "url": "https://poe.ninja/poe2/pob/35133",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: usuireizi_slam (Titan L97, both uniques)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/usuireizi-5586/usuireizi_slam",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: sotsunakuCoW (Master at Arms L100, Oro's Sacrifice)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BansheesVeil-4479/sotsunakuCoW",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Infernal Step",
+        "role": "Main attack (granted by Oro's Sacrifice)",
+        "meta": "Two Hand Sword",
+        "coreGems": [
+          "Elemental Armament II",
+          "Close Combat II",
+          "Concentrated Area",
+          "Execute III"
+        ],
+        "altGems": [],
+        "notes": "Deals 400 Fire Damage to you per Sacrificial Flame (max 3 stacks = 1,200 Fire before resistance) in exchange for 15% more Damage and 3 extra teleports per stack."
+      },
+      {
+        "name": "Infernal Cry",
+        "role": "Warcry buff",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "Empowers melee attacks."
+      },
+      {
+        "name": "Herald of Ash",
+        "role": "Pack clear buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Elemental Armament II",
+          "Searing Flame III"
+        ],
+        "altGems": [],
+        "notes": "Burns nearby enemies on overkill."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Armour defense buff",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Stacks Armour when you break enemy Armour."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest path from Warrior start",
+        "goal": "15 points, not a finished level 90 tree.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage, 10% increased Stun Buildup, +10 to Strength"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=7",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Reverberating Impact",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks, Break 25% increased Armour"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Allocated in the Proximate PoB.",
+        "nodes": [
+          {
+            "name": "Crushing Impacts",
+            "distance": "Ascendancy",
+            "note": "Your Hits are Crushing Blows, 25% more Damage against Heavy Stunned Enemies"
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills"
+          },
+          {
+            "name": "Colossal Capacity",
+            "distance": "Ascendancy",
+            "note": "Extra inventory space (alt: Earthbreaker)"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": [
+      "Resolute Technique — disables Critical Hits, so The Honoured Dead breaks no Armour."
+    ]
+  }
 }
