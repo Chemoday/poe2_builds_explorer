@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "cswap-charge-regulation-and-double-consume",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Charge Regulation + Charge-Retention Spenders",
+  "short": "Keep Charge Regulation running for 18–19% Skill Speed, 27–30% inc Crit, and 18–20% more Defences, while One with the Storm, Perpetual Charge, and The Fabled Stag multiply actual Charge spenders.",
+  "classes": [
+    "Monk",
+    "Sorceress",
+    "Druid",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Stormweaver",
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "staff"
+  ],
+  "round": "TH17",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo): Charge Regulation 24,021/248,328 (9.7%; Invoker 314/1,045 = 30%, META on Invoker!), Perpetual Charge 20,257/248,328 (Invoker 279/1,045 = 27%, META on Invoker!), Powertread 599/248,328 (Stormweaver 6/5,535). One with the Storm, The Fabled Stag, Thirst for Power: passive nodes, not checked. Grounded in PoB2 act_int.lua / sup_int.lua / sup_dex.lua.",
+  "tags": [
+    "Charge Tech",
+    "Meta on Invoker",
+    "Quarterstaff",
+    "Off-Meta Caster Variant"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Charge Regulation",
+    "Perpetual Charge",
+    "One with the Storm",
+    "The Fabled Stag"
+  ],
+  "keyUniques": [
+    "Powertread",
+    "Serpent's Egg"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Sorceress",
+    "Stormweaver",
+    "Druid",
+    "Shaman",
+    "Shadow",
+    "Charge Regulation",
+    "Perpetual Charge",
+    "Heightened Charges",
+    "One with the Storm",
+    "The Fabled Stag",
+    "Falling Thunder",
+    "Spell Totem",
+    "Powertread",
+    "Serpent's Egg",
+    "Thirst for Power"
+  ],
+  "flow": [
+    [
+      "Maintain passive buffs with [[Charge Regulation]]",
+      "<code>30 Spirit</code> persistent buff consumes 1 of each Charge every <code>10s</code> (<code>12.4s</code> at 20% quality) for Speed, Crit, and <b>18–20% more</b> Armour/EV/ES"
+    ],
+    [
+      "Multiply active spender casts",
+      "Link [[Perpetual Charge]] (<code>25%</code> skip consume) or [[Heightened Charges]] (<code>25%</code> double effect) to a real spender like [[Falling Thunder]] or [[Spell Totem]]"
+    ],
+    [
+      "Stack passive retention & extra counts",
+      "[[One with the Storm]] makes Quarterstaff Power spenders count as <code>+1</code> charge; [[The Fabled Stag]] adds <code>10%</code> skip chance and <code>40%</code> Charge Duration"
+    ]
+  ],
+  "mechanics": [
+    "On [[Monk]] / [[Invoker]], [[Charge Regulation]] (<code>30%</code> share) and [[Perpetual Charge]] (<code>27%</code> share) are proven meta tools — the off-meta twist here is combining [[The Fabled Stag]] (<code>d=17</code> [[Shadow]]/[[Ranger]], anointable) + [[Heightened Charges]] for burst spenders, or taking [[Powertread]] + [[Spell Totem]] on [[Stormweaver]] / [[Shaman]] (<code>0.11%</code> [[Powertread]] on [[Stormweaver]]).",
+    "Patch <code>1.0.0</code> shifted [[Charge Regulation]]'s Power bonus from <code>more</code> to <b><code>27–30% increased</code> Critical Hit Chance</b> and lowered Frenzy Skill Speed to <code>18–19%</code>, leaving Endurance's <b><code>18–20% more</code> Armour, Evasion and Energy Shield</b> as its strongest scaling line."
+  ],
+  "caveats": [
+    "<b>Do NOT</b> expect [[Perpetual Charge]] or [[Heightened Charges]] to link to [[Charge Regulation]] — it lacks the <code>ConsumesCharges</code> tag in PoB2.",
+    "[[One with the Storm]] (<code>d=21</code> [[Shadow]], <code>d=25</code> [[Witch]]) applies strictly to <b>Quarterstaff Skills</b>; casters using [[Spell Totem]] skip it and lean on [[Thirst for Power]] + [[Serpent's Egg]].",
+    "Not a sleeper on [[Invoker]] (both gems are 27–30% meta there); only the [[Stormweaver]] / [[Shaman]] [[Powertread]] + [[Spell Totem]] angle is rare."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-charge-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

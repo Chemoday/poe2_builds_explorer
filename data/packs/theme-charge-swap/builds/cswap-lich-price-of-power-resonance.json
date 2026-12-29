@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "cswap-lich-price-of-power-resonance",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Lich Price of Power via Resonance + Combat Frenzy",
+  "short": "Flip Combat Frenzy (30 Spirit) into Power Charges with Resonance (16 nodes from Witch) to feed Lich's 40% more Damage Price of Power on non-consuming spells.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH17",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-gem filter only, NOT combo, chars not opened): Combat Frenzy Lich 2/4,752 (0.04%), Charge Profusion II 57,221/248,328. Resonance, Thirst for Power, Lust for Power: passive nodes, not checked. Grounded in poe2.sqlite, PoB2 act_dex.lua (Combat Frenzy 30 Spirit, 7.3s CD at L8 / 6.4s at L17), and patch_feed 1.0.0 (Price of Power wording clarification).",
+  "tags": [
+    "Off-Meta",
+    "Charge Swap",
+    "Witch",
+    "Caster"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Price of Power",
+    "Resonance",
+    "Combat Frenzy",
+    "Charge Profusion II"
+  ],
+  "keyUniques": [
+    "Serpent's Egg"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Price of Power",
+    "Resonance",
+    "Combat Frenzy",
+    "Charge Profusion II",
+    "Thirst for Power",
+    "Lust for Power",
+    "Serpent's Egg",
+    "Charge Regulation"
+  ],
+  "flow": [
+    [
+      "Trigger Freeze, Electrocute, or Pin",
+      "[[Combat Frenzy]] (<code>30 Spirit</code>) generates a Frenzy Charge on its internal cooldown (<code>7.3s</code> at L8, <code>6.4s</code> at L17)"
+    ],
+    [
+      "Invert the charge via [[Resonance]]",
+      "Located <code>16</code> nodes from [[Witch]]: every Frenzy Charge becomes a Power Charge instead"
+    ],
+    [
+      "Multiply spells with [[Price of Power]]",
+      "[[Lich]] consumes 1 Power Charge per cast on Spells that do not already consume Power Charges for <b>40% more Damage</b>"
+    ]
+  ],
+  "mechanics": [
+    "[[Charge Profusion II]] (<code>30%</code> extra charge + <code>15%</code> random charge) and [[Serpent's Egg]] (<code>5 ex</code>, +1 Charge when gaining a Charge; 1.0.0 reworked version hatches an extra modifier after 1,000 kills) turn each [[Combat Frenzy]] proc into multiple casts.",
+    "[[Thirst for Power]] (<code>25%</code> extra Power Charge, <code>d=18</code> from [[Witch]]) and [[Lust for Power]] (<code>20%</code> extra, <code>d=18</code>) further stretch single procs.",
+    "Patch <code>1.0.0</code> clarified [[Price of Power]]'s text: it strictly works on Spells that do not already consume Power Charges — no double dipping on native Power spenders."
+  ],
+  "caveats": [
+    "[[Combat Frenzy]] cooldown is slow for spam-casting on single-target bosses unless paired with extra-charge procs or another Frenzy/Power source.",
+    "[[Resonance]] turns every Power Charge gain into Endurance — do not add [[Powertread]] or [[Redflare Conduit]] expecting extra Power Charges.",
+    "Single-gem ladder sample only (<code>2/4,752</code> [[Lich]]); actual combo with [[Resonance]] was not checkable on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-charge-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

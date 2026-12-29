@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "cswap-trap-charge-regulation-and-perpetual-wording",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Charge Regulation Support Lock & Price of Power Exclusions",
+  "short": "Perpetual Charge and Heightened Charges cannot support Charge Regulation (no ConsumesCharges tag), Charge Regulation lost 'more' Crit in 1.0.0, and Price of Power / Abyssal Apparition refuse native Power spenders.",
+  "classes": [
+    "Witch",
+    "Monk",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Abyssal Lich",
+    "Invoker",
+    "Stormweaver"
+  ],
+  "category": "trap",
+  "round": "TH17",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified verbatim in PoB2 Data/Skills/act_int.lua (Charge Regulation lacks SkillType.ConsumesCharges), sup_int.lua (Perpetual Charge requireSkillTypes = { ConsumesCharges }), sup_dex.lua (Heightened Charges requireSkillTypes = { ConsumesCharges }), other.lua (Abyssal Apparition cannotBeSupported = true), and patch_feed 1.0.0 (Charge Regulation Crit changed from more to increased; Price of Power wording clarified).",
+  "tags": [
+    "Trap",
+    "Support Conflict",
+    "1.0.0 Nerf"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Charge Regulation",
+    "Perpetual Charge",
+    "Price of Power",
+    "Abyssal Apparition"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Abyssal Lich",
+    "Monk",
+    "Invoker",
+    "Sorceress",
+    "Stormweaver",
+    "Charge Regulation",
+    "Perpetual Charge",
+    "Heightened Charges",
+    "Price of Power",
+    "Abyssal Apparition"
+  ],
+  "flow": [
+    [
+      "Linking [[Perpetual Charge]] or [[Heightened Charges]] to [[Charge Regulation]]",
+      "Both supports require <code>SkillType.ConsumesCharges</code>; [[Charge Regulation]] only carries <code>OngoingSkill / HasReservation / Buff / Persistent</code>"
+    ],
+    [
+      "Scaling [[Charge Regulation]] Power Charges as a <code>more</code> Crit multiplier",
+      "Patch <code>1.0.0</code> nerfed it from <code>24–26% more</code> to <b><code>27–30% increased</code> Crit Chance</b> (L14–20); Frenzy Skill Speed dropped to <code>18–19%</code>"
+    ],
+    [
+      "Stacking [[Price of Power]] or [[Abyssal Apparition]] onto Power-consuming Spells",
+      "Both explicitly refuse Spells that already consume Power Charges (and [[Abyssal Apparition]] also blocks Channelling, Cooldown, Triggered, and item Spells)"
+    ]
+  ],
+  "mechanics": [
+    "[[Charge Regulation]] consumes charges passively on a timer rather than on use, which is why PoB2 omits <code>SkillType.ConsumesCharges</code> from its skill tags — use <code>Quality</code> (<code>+120 ms</code> per point, up to <code>12.4s</code> interval at 20%) to slow its drain instead.",
+    "[[Abyssal Apparition]] sets <code>cannotBeSupported = true</code> in <code>other.lua</code>, so support gems linked to it do nothing; put supports on the Spell you cast yourself."
+  ],
+  "caveats": [
+    "Notice the inverse still works: [[Charge Regulation]]'s Endurance bonus remains <b><code>18–20% more</code> Armour, Evasion and Energy Shield</b> in PoB2 (L14–20)."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-charge-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

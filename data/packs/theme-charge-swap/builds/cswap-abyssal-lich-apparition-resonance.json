@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "cswap-abyssal-lich-apparition-resonance",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Abyssal Lich Apparition Echo via Resonance",
+  "short": "Use Combat Frenzy + Resonance (16 nodes from Witch) to feed Abyssal Lich's Steward of Kulemak, consuming Power Charges to make an Abyssal Apparition replay your damaging Spells.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Abyssal Lich"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "tech",
+    "chaos"
+  ],
+  "round": "TH17",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-gem filter only, NOT combo, chars not opened): Combat Frenzy Abyssal Lich 1/433 (0.23%), Charge Profusion II 57,221/248,328. Resonance and Steward of Kulemak are passive/ascendancy nodes, not checked. Grounded in poe2.sqlite granted_skills (TriggeredAbyssalApparitionPlayer) and PoB2 Data/Skills/other.lua (cannotBeSupported = true).",
+  "tags": [
+    "Off-Meta",
+    "Charge Swap",
+    "Witch",
+    "Spell Echo"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Steward of Kulemak",
+    "Abyssal Apparition",
+    "Resonance",
+    "Combat Frenzy"
+  ],
+  "keyUniques": [
+    "Serpent's Egg"
+  ],
+  "entities": [
+    "Witch",
+    "Abyssal Lich",
+    "Steward of Kulemak",
+    "Abyssal Apparition",
+    "Resonance",
+    "Combat Frenzy",
+    "Charge Profusion II",
+    "Serpent's Egg",
+    "The Fabled Stag"
+  ],
+  "flow": [
+    [
+      "Generate Frenzy via ailment control",
+      "[[Combat Frenzy]] (<code>30 Spirit</code>) grants Frenzy Charges on Freeze, Electrocute, or Pin"
+    ],
+    [
+      "Flip Frenzy into Power with [[Resonance]]",
+      "Every Frenzy Charge proc converts to a Power Charge (<code>16</code> nodes from [[Witch]])"
+    ],
+    [
+      "Echo spells via [[Steward of Kulemak]]",
+      "Consumes 1 Power Charge on damaging Spells to trigger [[Abyssal Apparition]], which casts the same Spell for you"
+    ]
+  ],
+  "mechanics": [
+    "[[Abyssal Apparition]] triggers automatically (<code>castTime = 0</code>) when you cast a damaging Spell and have a Power Charge — effectively echoing high-impact non-cooldown Spells.",
+    "[[Charge Profusion II]] (<code>30%</code> extra + <code>15%</code> random) and [[Serpent's Egg]] (<code>5 ex</code>, +1 Charge gained) multiply each [[Combat Frenzy]] cooldown into extra Apparition echoes.",
+    "[[The Fabled Stag]] (anointable via Despair + Paranoia + Fear) adds <code>10%</code> chance to count as consuming without removing the Charge and <code>40%</code> Charge Duration."
+  ],
+  "caveats": [
+    "[[Abyssal Apparition]] cannot work with Channelling Spells, Cooldown Spells, Triggered Spells, item-granted Spells, or Spells that already consume Power Charges — and it cannot be directly supported.",
+    "If you rely on [[Combat Frenzy]] alone, its multi-second cooldown limits echo frequency on bosses unless boosted by extra-charge effects.",
+    "Single-gem ladder sample only (<code>1/433</code> [[Abyssal Lich]]); actual combo with [[Resonance]] is not checkable on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-charge-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

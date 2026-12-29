@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-charge-swap",
+  "title": "Theme: Charge Swap (Wrong Charge, Right Payoff)",
+  "description": "7 cross-class charge-conversion cards across Witch, Sorceress, Druid, Monk, Warrior, Shadow, and Ranger: 5 off-meta engines built around Resonance (Frenzy->Power, Power->Endurance), Conduit ally/minion charge sharing, Redflare Conduit self-Shock bypass into Endurance defence, Lich Price of Power, Abyssal Lich Steward of Kulemak, and Charge Regulation/One with the Storm consumption loops, plus 2 verified traps. Single-item/gem live poe.ninja counts checked 2026-12-29; passive keystones/notables marked not checked.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}

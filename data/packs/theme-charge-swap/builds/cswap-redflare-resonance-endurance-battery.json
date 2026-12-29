@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "cswap-redflare-resonance-endurance-battery",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Redflare Conduit + Resonance Safe Endurance Battery",
+  "short": "Resonance turns Redflare Conduit's 20% Power Charge on Hit into Endurance Charges — so you never reach max Power Charges, never lose your stack, and never Shock yourself.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Warrior",
+    "Monk"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Stormweaver",
+    "Titan",
+    "Invoker"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH17",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Redflare Conduit 441/248,328 (0.18%; Lich 10/4,752, Titan 2/10,018), Charge Regulation 24,021/248,328 (9.7%; Lich 171, Invoker 314). Resonance and Strength of the Deep are passive nodes, not checked. Redflare + Resonance combo not checkable on poe.ninja. Zero overlaps in atlas for this pairing.",
+  "tags": [
+    "Off-Meta",
+    "Charge Swap",
+    "1.0.0 Rebalance",
+    "Defence"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Redflare Conduit",
+    "Resonance",
+    "Charge Regulation",
+    "Spell Totem"
+  ],
+  "keyUniques": [
+    "Redflare Conduit"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Sorceress",
+    "Stormweaver",
+    "Warrior",
+    "Titan",
+    "Monk",
+    "Invoker",
+    "Redflare Conduit",
+    "Resonance",
+    "Charge Regulation",
+    "Spell Totem",
+    "Ancestral Warrior Totem",
+    "Jagged Ground",
+    "Strength of the Deep",
+    "Serpent's Egg"
+  ],
+  "flow": [
+    [
+      "Hit rapidly wearing [[Redflare Conduit]]",
+      "<code>1 ex</code> chest grants <b>20% chance to gain a Power Charge on Hit</b> (plus <code>80–100%</code> EV/ES and <code>+3 Max Power Charges</code> in 1.0.0)"
+    ],
+    [
+      "Divert every proc with [[Resonance]]",
+      "Power Charges become <b>Endurance Charges</b> instead — completely bypassing Redflare's wipe-and-self-Shock trigger at max Power Charges"
+    ],
+    [
+      "Spend or bank Endurance Charges",
+      "Keep [[Charge Regulation]] active (<b>18–20% more</b> Armour/EV/ES at L14–20), raise [[Spell Totem]] / [[Ancestral Warrior Totem]] (3 charges each), or fuel [[Jagged Ground]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Redflare Conduit]] loses all Power Charges and Shocks you only upon reaching maximum Power Charges. Because [[Resonance]] (<code>d=13</code> [[Shadow]], <code>d=16</code> [[Witch]]) converts every Power gain to Endurance, the chest becomes a pure, self-Shock-free <b>20% Endurance Charge on Hit</b> engine.",
+    "[[Charge Regulation]] (<code>30 Spirit</code>) grants <b>18–20% more Armour, Evasion and Energy Shield</b> while you have an Endurance Charge (L14–20), consuming one every <code>10s</code> (<code>12.4s</code> at 20% quality).",
+    "[[Spell Totem]] accepts any combination of <b>3 Power and/or Endurance Charges</b>, letting [[Witch]] / [[Sorceress]] casters spend converted Endurance Charges directly on totems without switching to a Slam skill."
+  ],
+  "caveats": [
+    "Cannot be combined with [[The Biting Gale]] (same Body Armour slot).",
+    "You give up a rare chest slot with high life/resistances/ES, and [[Redflare Conduit]]'s <code>+3 Max Power Charges</code> line becomes dead stats once [[Resonance]] is allocated.",
+    "If you ever generate raw Endurance Charges (e.g. from Warcries), [[Resonance]] flips those into <b>Frenzy Charges</b> instead; <code>Redflare Conduit + Resonance</code> itself could not be verified as a combo on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-charge-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

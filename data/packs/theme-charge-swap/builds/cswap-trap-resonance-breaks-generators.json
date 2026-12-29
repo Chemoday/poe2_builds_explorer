@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "cswap-trap-resonance-breaks-generators",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Resonance Kills Native Power Generators & Kingsguard Drift",
+  "short": "Resonance rotates the entire charge cycle — converting Powertread, Redflare Conduit, and Voll's Protector into Endurance Charges instead of Power. Also note Kingsguard was renamed to The Biting Gale in 1.0.0.",
+  "classes": [
+    "Witch",
+    "Sorceress",
+    "Warrior",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Lich",
+    "Stormweaver",
+    "Titan",
+    "Invoker"
+  ],
+  "category": "trap",
+  "round": "TH17",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified verbatim in poe2.sqlite (Resonance stats), patch_feed 1.0.0 (Kingsguard renamed to The Biting Gale; Legacy of Kingsguard Rune disabled), and data/entity_overrides.json. Live poe.ninja (2026-12-29, single-item only): Voll's Protector 18/248,328, The Biting Gale 33/248,328 (Titan 1/10,018); Kingsguard filter returned total 248,328 (not recognized — could not be checked).",
+  "tags": [
+    "Trap",
+    "Wording",
+    "Patch Drift"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Resonance",
+    "Powertread",
+    "Redflare Conduit",
+    "The Biting Gale"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Sorceress",
+    "Stormweaver",
+    "Warrior",
+    "Titan",
+    "Shadow",
+    "Invoker",
+    "Resonance",
+    "Powertread",
+    "Redflare Conduit",
+    "Voll's Protector",
+    "The Biting Gale"
+  ],
+  "flow": [
+    [
+      "Allocating [[Resonance]] alongside [[Powertread]] or [[Voll's Protector]]",
+      "Power -> Endurance overwrites every Power Charge you generate, starving Power-consuming skills"
+    ],
+    [
+      "Expecting [[Resonance]] to turn Endurance into Power",
+      "It runs strictly one way: <code>Frenzy -> Power</code>, <code>Endurance -> Frenzy</code>, <code>Power -> Endurance</code>"
+    ],
+    [
+      "Building around old Kingsguard tooltips",
+      "<code>poe2.sqlite</code> still prints old life-recovery lines on [[The Biting Gale]] — 1.0.0 renamed and reworked it to Deflect Hits with Endurance Charges"
+    ]
+  ],
+  "mechanics": [
+    "[[Resonance]] unconditionally replaces all three Charge gains in a closed ring: <b>Frenzy -> Power</b>, <b>Endurance -> Frenzy</b>, <b>Power -> Endurance</b>. To feed Power spenders with [[Resonance]], you must generate <b>Frenzy</b> Charges (not Power!).",
+    "Kingsguard was renamed to [[The Biting Gale]] in <code>1.0.0</code> and reworked to grant <code>70–100%</code> Armour, <code>+60–80</code> Life, <code>10–15%</code> all Elemental Resistances, and <b>Deflect all Hits while you have Endurance Charges</b> (<code>-10%</code> prevented, lose 1 Endurance Charge per deflected Hit). The <code>Legacy of Kingsguard</code> Rune was disabled."
+  ],
+  "caveats": [
+    "Live poe.ninja still recognizes [[The Biting Gale]] (<code>33/248,328</code>) and [[Voll's Protector]] (<code>18/248,328</code>), whereas Kingsguard returns the full ladder count (<code>248,328</code>, unrecognized filter)."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-charge-swap-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
