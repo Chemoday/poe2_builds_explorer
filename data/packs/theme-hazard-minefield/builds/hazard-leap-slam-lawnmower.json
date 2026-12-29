@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "hazard-leap-slam-lawnmower",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Lawnmower",
+  "short": "Leap Slam is a Travel Skill and a Slam. Trail of Caltrops reacts to the first, Brambleslam to the second. Every jump plants six Hazards.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 1 of 10,018 Titans has Trail of Caltrops, and that one also uses Leap Slam. 45 Titans have Leap Slam with Brambleslam. All classes: 93 characters with Brambleslam and Trail of Caltrops (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Hazard",
+    "Thorns",
+    "Movement"
+  ],
+  "primaryIcons": [
+    "Leap Slam",
+    "Trail of Caltrops",
+    "Brambleslam"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Leap Slam",
+    "Trail of Caltrops",
+    "Brambleslam"
+  ],
+  "flow": [
+    [
+      "[[Leap Slam]]",
+      "You land in the next pack"
+    ],
+    [
+      "[[Trail of Caltrops]]",
+      "3 Caltrops for a Travel Skill, new in 1.0.0"
+    ],
+    [
+      "[[Brambleslam]]",
+      "3 thorny Brambles for a Slam"
+    ],
+    [
+      "Jump on",
+      "Everyone who follows you walks over them"
+    ]
+  ],
+  "mechanics": [
+    "The Caltrops have their own damage (159-238 x 1.43 at gem level 20) and do not need a good weapon. Brambles deal 109% of weapon damage.",
+    "Both take additive Thorns modifiers as attack damage, so a Thorns character gets them almost for free.",
+    "Both Maim, which slows the enemies that chase you.",
+    "[[Trail of Caltrops]] reserves only 30 Spirit."
+  ],
+  "caveats": [
+    "Caltrops lie to the sides of your path. Enemies that shoot from far away never touch them.",
+    "Brambles deal 80% less damage in their first half second if an enemy sets them off. Jump past the pack, not into it.",
+    "A boss that stands still gets the Slam and little more."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-hazard-minefield-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

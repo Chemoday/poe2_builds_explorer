@@ -20,7 +20,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Rare on ladder: 1 character of 248,322 wears both. Infernalist: 31 of 15,543 have the weapon and 0 have the pair. Lich: 10 of 4,752 have the weapon (poe.ninja, 2026-12-29). Characters were not opened. Cached prices: 4 ex and 1 ex.",
+  "statusNote": "Rare on ladder: 1 character of 248,322 wears both. Infernalist: 31 of 15,543 have the weapon and 0 have the pair. Lich: 10 of 4,752 have the weapon (poe.ninja, 2026-12-29). Characters were not opened. Skill numbers come from the skill table of our game database, PoB2 does not have this skill. Cached prices: 4 ex and 1 ex.",
   "tags": [
     "Rare on ladder",
     "Undead",
@@ -69,7 +69,7 @@
   ],
   "mechanics": [
     "The skill has 14% base Critical Hit Chance, 0.7 seconds cast time and no Mana cost at level 19.",
-    "Damage grows with minion Life. The belt gives 20-30% increased minion Life twice, and one big minion is better ammunition than many small ones.",
+    "Damage grows with minion Life. The belt adds 20-30% increased minion Life, and one big minion is better ammunition than many small ones.",
     "The minions themselves deal less damage when hurt. That does not matter: you do the damage.",
     "Both items are cheap: about 4 ex and 1 ex."
   ],

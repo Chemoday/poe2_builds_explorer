@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "hazard-breach-hands-clap-twice",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hands That Clap Twice",
+  "short": "Chayula's Grasp from 1 ex gloves is a spell and a Hazard at the same time. So a Sorceress can use the trapper's supports on it.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 38 of 248,328 characters have Chayula's Grasp with Rearm II, 2 have it with Delayed Reaction. The skill alone: 49 of 2,292 Chronomancers and 30 of 2,150 Disciples of Varashta. The combo by class was not counted (poe.ninja, 2026-12-29). Characters were not opened. Cached price: 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Hazard",
+    "Sorceress",
+    "Curse"
+  ],
+  "primaryIcons": [
+    "Dreamer's Benediction",
+    "Chayula's Grasp",
+    "Rearm II",
+    "Delayed Reaction",
+    "Now and Again"
+  ],
+  "keyUniques": [
+    "Dreamer's Benediction"
+  ],
+  "entities": [
+    "Sorceress",
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Dreamer's Benediction",
+    "Chayula's Grasp",
+    "Rearm II",
+    "Delayed Reaction",
+    "Now and Again",
+    "Specialty Sapper"
+  ],
+  "flow": [
+    [
+      "[[Dreamer's Benediction]]",
+      "Grants level 13 [[Chayula's Grasp]]"
+    ],
+    [
+      "Curse the area",
+      "30% of damage as extra Chaos per Curse"
+    ],
+    [
+      "[[Rearm II]]",
+      "35% chance that a hand comes back"
+    ],
+    [
+      "[[Delayed Reaction]] for bosses",
+      "The hands close after 2 seconds on their own"
+    ]
+  ],
+  "mechanics": [
+    "Spell scaling and Hazard scaling meet in one skill. [[Specialty Sapper]] (<code>d=19</code> from the Sorceress start) adds 10% rearm chance.",
+    "The hands arm in 0.15 seconds, so you can place them close to the enemy.",
+    "Chronomancer has a special reason: the skill is Cascadable, and [[Now and Again]] gives such spells a 20% chance to Echo.",
+    "The gloves also give 10-15% Cast Speed and make Curses cheaper and longer."
+  ],
+  "caveats": [
+    "Only a few hands can stand at once: 5 at skill level 20. Placing more removes the old ones.",
+    "The gloves double all their Attribute Requirements.",
+    "Lich keeps three endless Curses and gets more from the Curse line, see the card in the Witch pack. This version is about repeats."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-hazard-minefield-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

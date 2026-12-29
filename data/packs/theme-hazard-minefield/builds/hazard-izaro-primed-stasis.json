@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "hazard-izaro-primed-stasis",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Let the Mines Ripen",
+  "short": "Izaro's Prototype holds your Hazards back. A notable makes them stronger every second they wait.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Izaro's Prototype alone: 122 of 16,906 Infiltrators (0.7%) (poe.ninja, 2026-12-29). The notable cannot be checked there, so the rarity of the combo is unknown. Characters were not opened.",
+  "tags": [
+    "Hazard",
+    "Infiltrator",
+    "Critical",
+    "Totem"
+  ],
+  "primaryIcons": [
+    "Izaro's Prototype",
+    "Target: The Lord's Labyrinth",
+    "Dart Traps"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Izaro's Prototype",
+    "Target: The Lord's Labyrinth",
+    "Dart Traps"
+  ],
+  "flow": [
+    [
+      "Place your Hazards or traps",
+      "Around the totem"
+    ],
+    [
+      "[[Izaro's Prototype]]",
+      "Enemies cannot trigger them"
+    ],
+    [
+      "Perfected Priming, <code>d=17</code>",
+      "25% Critical Damage Bonus per second, up to 100%"
+    ],
+    [
+      "The totem pulses",
+      "Triggers and rearms all of them"
+    ]
+  ],
+  "mechanics": [
+    "The usual problem of the notable is that enemies step on a Hazard before it is ripe. The totem solves exactly that.",
+    "A Hazard needs 4 seconds for the full bonus. The totem stands for 10 seconds.",
+    "[[Target: The Lord's Labyrinth]] fires [[Dart Traps]] whenever a Hazard goes off, so each pulse is also a volley."
+  ],
+  "caveats": [
+    "Not tested: do Hazards in stasis count as armed? If not, the bonus starts only later and the idea is weak.",
+    "After a rearm the count probably starts again, so the first pulse is the strong one.",
+    "You need critical chance on the Hazards, otherwise the bonus does nothing."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-hazard-minefield-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

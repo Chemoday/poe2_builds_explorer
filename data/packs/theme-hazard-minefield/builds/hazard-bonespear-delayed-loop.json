@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "hazard-bonespear-delayed-loop",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Field That Repeats Itself",
+  "short": "Delayed Reaction makes Hazards go off by themselves after 2 seconds. Since 1.0.0 a rearmed Hazard with an expired duration fires again as soon as it is armed.",
+  "classes": [
+    "Shadow",
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Pathfinder",
+    "Amazon"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 248,328 characters have Bonespear Field with Delayed Reaction and Rearm II, while the filter finds 32 with the skill, 2 of them with Delayed Reaction (poe.ninja, 2026-12-29). Passive nodes cannot be checked there. Characters were not opened. Cached price: 1 ex.",
+  "tags": [
+    "True Sleeper",
+    "Hazard",
+    "Loop",
+    "Impale"
+  ],
+  "primaryIcons": [
+    "The Infinite Pursuit",
+    "Bonespear Field",
+    "Delayed Reaction",
+    "Rearm II",
+    "Efficient Contraptions",
+    "Specialty Sapper"
+  ],
+  "keyUniques": [
+    "The Infinite Pursuit"
+  ],
+  "entities": [
+    "Shadow",
+    "Ranger",
+    "Huntress",
+    "Infiltrator",
+    "Pathfinder",
+    "Amazon",
+    "The Infinite Pursuit",
+    "Bonespear Field",
+    "Delayed Reaction",
+    "Rearm II",
+    "Efficient Contraptions",
+    "Specialty Sapper"
+  ],
+  "flow": [
+    [
+      "[[The Infinite Pursuit]]: [[Bonespear Field]]",
+      "A field of up to 60 bone spears"
+    ],
+    [
+      "[[Delayed Reaction]]",
+      "All go off after 2 seconds, nobody has to step on them"
+    ],
+    [
+      "[[Rearm II]] and two notables",
+      "60% chance to rearm"
+    ],
+    [
+      "Duration already over",
+      "The rearmed spear fires at once, and can rearm again"
+    ]
+  ],
+  "mechanics": [
+    "The loop comes from two 1.0.0 lines: a Hazard that triggers at the end of its duration does not reset that duration when it rearms, so it triggers <i>as soon as it is armed again</i>.",
+    "35% from [[Rearm II]], 15% from [[Efficient Contraptions]] (<code>d=18</code> from the Ranger start) and 10% from [[Specialty Sapper]] (<code>d=15</code> Monk, <code>d=19</code> Ranger). At 60% every spear fires 2.5 times on average.",
+    "[[Delayed Reaction]] also gives 15% more damage. The spears Impale, so your next attack collects.",
+    "The boots cost 1 ex, and the skill works with any weapon or none."
+  ],
+  "caveats": [
+    "The enemy must still be there after 2 seconds. Good on bosses, bad on fast maps.",
+    "How many spears reach one boss is unknown: each covers only 0.6 metres.",
+    "How long a Hazard needs to arm again was not measured. This decides whether the loop feels like a burst or a drizzle."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 2,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-hazard-minefield-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

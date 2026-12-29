@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "hazard-trap-first-half-second",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Mines Under Their Feet",
+  "short": "Dropping a Hazard on top of an enemy feels right and costs you 80% of the damage.",
+  "classes": [
+    "Shadow",
+    "Huntress",
+    "Warrior",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Amazon",
+    "Titan",
+    "Pathfinder"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Trap from the skill data of patch 1.0.1. Not tested in game.",
+  "tags": [
+    "Trap",
+    "Hazard",
+    "Hidden rule"
+  ],
+  "primaryIcons": [
+    "Bonespear Field",
+    "Delayed Reaction",
+    "Chayula's Grasp",
+    "Brambleslam"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Huntress",
+    "Warrior",
+    "Ranger",
+    "Infiltrator",
+    "Amazon",
+    "Titan",
+    "Pathfinder",
+    "Bonespear Field",
+    "Delayed Reaction",
+    "Chayula's Grasp",
+    "Brambleslam",
+    "Fungal Terrain"
+  ],
+  "flow": [
+    [
+      "Hazard appears under the enemy",
+      "It goes off at once"
+    ],
+    [
+      "First half second",
+      "80% less damage"
+    ],
+    [
+      "Result",
+      "A fifth of the number in the tooltip"
+    ],
+    [
+      "Fix",
+      "Place it on the path, or use [[Delayed Reaction]]"
+    ]
+  ],
+  "mechanics": [
+    "The rule stands in the game data of [[Bonespear Field]], [[Fungal Terrain]], [[Brambleslam]] and [[Chayula's Grasp]].",
+    "It applies when the enemy sets the Hazard off. The stat text says: 80% less damage if destroyed within 0.5 seconds by something other than you. A Hazard that you set off yourself is free of it."
+  ],
+  "caveats": [
+    "PoB2 and tooltips show the full number, so the loss is easy to miss."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-hazard-minefield-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
