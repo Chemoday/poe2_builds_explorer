@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-varashta-ervigs-focus",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Varashta Ervig's Cane + Focus (Spell Stun)",
+  "short": "Spell-stun, NOT melee: Disciple of Varashta wields Ervig's Cane (Druidic Staff) alongside a Focus via Instruments of Power, using Blasphemy Hinder->Daze to Heavy Stun with Crushing Earth.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper (poe.ninja, 2026-12-29, chars not opened): 0/2,150 Disciple of Varashta use Ervig's Cane, while the item filter finds 6/1,662 Oracles and 1/8,220 Blood Mages. Cached prices (poe2scout 2026-12-29): Ervig's Cane 1.0 ex, Threaded Light 1.0 ex.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Sorceress",
+    "Spell Stun",
+    "Focus + Staff"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ervig's Cane",
+    "Instruments of Power",
+    "Threaded Light",
+    "Zone of Control"
+  ],
+  "keyUniques": [
+    "Ervig's Cane",
+    "Threaded Light"
+  ],
+  "entities": [
+    "Sorceress",
+    "Disciple of Varashta",
+    "Ervig's Cane",
+    "Crushing Earth",
+    "Instruments of Power",
+    "Threaded Light",
+    "Sacred Rituals",
+    "The Fourth Teaching",
+    "Blasphemy",
+    "Temporal Chains",
+    "Zone of Control",
+    "Wasting Casts",
+    "Hindered Capabilities",
+    "Practical Magic",
+    "Stun II",
+    "Relentless Stun",
+    "Perfect Opportunity"
+  ],
+  "flow": [
+    [
+      "Equip [[Ervig's Cane]] (1 ex) + [[Threaded Light]] (1 ex)",
+      "[[Ervig's Cane]] is a <b>Druidic Staff</b>; [[Instruments of Power]] lets you hold a Focus at the same time (50% reduced Focus bonuses)"
+    ],
+    [
+      "Automate Hinder -> Daze in Sorceress quadrant",
+      "[[Blasphemy]] ([[Temporal Chains]]) + [[Zone of Control]] (<code>d=12</code>) Hinders in Presence -> [[Ervig's Cane]] turns Hinder into <b>Daze (50% more Stun Buildup, 8s)</b>"
+    ],
+    [
+      "Channel [[Crushing Earth]] (spell-stun, NOT melee!)",
+      "Physical spell (<b>50% more</b> Heavy Stun buildup) + 15% base Crit + permanent Crushed (-15% Phys DR) on Heavy Stun"
+    ],
+    [
+      "Tank the channel safely",
+      "[[Sacred Rituals]] adds 60% of current ES to Armour; [[The Fourth Teaching]] cuts base ES Recharge delay by 1s; [[Ervig's Cane]] stops Light Stuns while channelling"
+    ]
+  ],
+  "mechanics": [
+    "<b>Pure spell-stun, NOT a melee slam build:</b> [[Disciple of Varashta]] uniquely breaks the normal staff trade-off with [[Instruments of Power]], letting you keep [[Ervig's Cane]]'s <code>49–61% more Spell Physical</code>, <code>70–100% inc Stun Buildup</code>, and [[Crushing Earth]] while gaining a Focus slot (<code>50% reduced</code> bonuses, including socketed augments after the <code>1.0.0</code> fix — e.g. [[Threaded Light]] turns into <code>4–6% inc Spell Damage per 10 Spirit</code>).",
+    "Everything for the Daze engine sits right beside the Sorceress start: [[Zone of Control]] (<code>d=12</code>, Curses Hinder), [[Hindered Capabilities]] (<code>d=13</code>, +30% Hit dmg vs Hindered), and [[Wasting Casts]] (<code>d=14</code>, 15% Hinder on Spell Hit +25% dmg). Combined with Physical damage (<code>1.5×</code>) × Daze (<code>1.5×</code>) × [[Stun II]] (<code>1.7×</code>), [[Crushing Earth]] reaches <b>3.825×</b> Heavy Stun buildup before staff or stage scaling!",
+    "Add [[Practical Magic]] (<code>15% more</code> Spell damage for 8s on Heavy Stun) and optionally [[Perfect Opportunity]] (<code>d=18</code>, Lucky Hits vs Heavy Stunned enemies)."
+  ],
+  "caveats": [
+    "[[Instruments of Power]] halves <b>all</b> Focus bonuses (including Spirit scaling on [[Threaded Light]], ES, and socketed augments).",
+    "No melee 50% Heavy Stun bonus ([[Crushing Earth]] is a spell projectile); channelling takes at least 1.5s and does not prevent Heavy Stun on you.",
+    "Do not use Syzygy (no longer obtainable in <code>1.0.0</code>). Compare against [[Warrior]] Titan (<code>stuncast-titan-ervigs-boulder</code>), which gets Crushing Blows at 70% buildup."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

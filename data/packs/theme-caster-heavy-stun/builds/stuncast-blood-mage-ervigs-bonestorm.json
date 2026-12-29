@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-blood-mage-ervigs-bonestorm",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Blood Mage Ervig's Bonestorm (Spell Stun)",
+  "short": "Spell-stun, NOT melee: Blood Mage channels Physical Bonestorm with 1-ex Ervig's Cane for permanent Crushed, Daze-boosted Heavy Stuns, and 20% Spell Life Leech.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Blood Mage"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder (poe.ninja, 2026-12-29, chars not opened): Ervig's Cane + Bonestorm on Blood Mage is 1/8,220 (Bonestorm alone is 2,053/8,220 = 25%; Ervig's Cane alone 1/8,220; Practical Magic 21/8,220; global counts: Relentless Stun 27, Stun II 77, Overpowering Fury 2). Cached price: Ervig's Cane 1.0 ex (poe2scout 2026-12-29).",
+  "tags": [
+    "Rare on ladder",
+    "Player request",
+    "Witch",
+    "Spell Stun",
+    "Physical"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ervig's Cane",
+    "Bonestorm",
+    "Practical Magic",
+    "Relentless Stun"
+  ],
+  "keyUniques": [
+    "Ervig's Cane"
+  ],
+  "entities": [
+    "Witch",
+    "Blood Mage",
+    "Ervig's Cane",
+    "Bonestorm",
+    "Practical Magic",
+    "Relentless Stun",
+    "Stun II",
+    "Overpowering Fury",
+    "Vitality Siphon",
+    "Grasping Wounds",
+    "Crimson Power",
+    "Whispers of the Flesh",
+    "Sunder the Flesh",
+    "Zone of Control",
+    "Perfect Opportunity"
+  ],
+  "flow": [
+    [
+      "Equip [[Ervig's Cane]] (1 ex)",
+      "49–61% more Spell Physical dmg, 70–100% inc Stun Buildup, permanent Crushed on Heavy Stun, Cannot be Light Stunned while Channeling"
+    ],
+    [
+      "Channel [[Bonestorm]] (spell-stun, NOT melee!)",
+      "Physical damage grants <b>50% more</b> Heavy Stun buildup natively; 15% base Crit already built in (no need for [[Sunder the Flesh]] on it)"
+    ],
+    [
+      "Prime Daze via [[Whispers of the Flesh]] + [[Zone of Control]]",
+      "<code>d=12</code> from Witch start: Curses Hinder -> [[Ervig's Cane]] turns Hinder into <b>Daze (+50% more Stun Buildup for 8s)</b>"
+    ],
+    [
+      "Pay off the Heavy Stun",
+      "[[Practical Magic]] (+15% more Spell dmg for 8s), [[Overpowering Fury]] (+25% added Phys for 5s), and [[Perfect Opportunity]] (<code>d=18</code>: Lucky Hits vs Heavy Stunned!)"
+    ]
+  ],
+  "mechanics": [
+    "<b>Pure spell-stun, NOT a melee slam build:</b> [[Bonestorm]] is a channelling Physical Spell (<code>critChance = 15%</code> natively in <code>act_int.lua</code>), so it captures the <code>50% more</code> Physical Heavy Stun multiplier while skipping the melee <code>50%</code> bonus. [[Blood Mage]] sustains the channel via [[Vitality Siphon]] (20% Spell Damage Leeched as Life), [[Grasping Wounds]] (25% hit loss staggered over 4s), and [[Crimson Power]] (Body Armour ES as max Life).",
+    "Stacking stun supports works on <b>any Hit Spell</b>: [[Stun II]] (<code>70% more</code> Stun Buildup, no damage penalty) or [[Relentless Stun]] (<code>300% more</code> Stun Buildup, <code>-50%</code> damage) on a stun-primer spell, then [[Practical Magic]] (<code>15% more</code> Spell damage for 8s) and [[Overpowering Fury]] (<code>25%</code> added Physical for 5s, but <code>-50%</code> Stun multiplier on that linked skill).",
+    "[[Bonestorm]] shrapnel also <b>Impales</b> enemies, letting an optional follow-up Attack cash in the Impale stacks if you weave weapon hits."
+  ],
+  "caveats": [
+    "No melee 50% Heavy Stun bonus here — this is ranged/mid-range <b>spell-stun</b>; bosses gain stun resistance briefly after each Heavy Stun.",
+    "[[Overpowering Fury]] cuts Stun Buildup in half (<code>-50%</code>) on the skill it supports, and [[Relentless Stun]] cuts damage by <code>50%</code> — split primer vs payoff carefully.",
+    "Do not plan around Syzygy (removed / no longer obtainable in <code>1.0.0</code>). [[Sunder the Flesh]] (15% base Spell Crit) only helps secondary lower-crit spells, not [[Bonestorm]]."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 3,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
