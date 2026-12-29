@@ -23,7 +23,7 @@
   "round": "TH13",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Gemling Advanced Thaumaturgy Briarpatch quality = 20% more AoE; Idol of Yeena Overgrow bugfix on Briarpatch Thorny Ground) + PoB2 Data/Skills/act_str.lua & briarpatch.lua stat description (30 Spirit, 1% phys stored up to 256 at lv20, 6s duration, 8s creation delay, limit 1 patch, thorns modifiers apply to spell damage). Idol of Yeena price is uncached (kept optional, not in keyUniques). Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, single-gem filter only, NOT combo, chars not opened): Briarpatch Oracle 4/1,662 (0.24%). Grounded in poe2.sqlite + patch_feed 1.0.0 (Gemling Advanced Thaumaturgy Briarpatch quality = 20% more AoE; Idol of Yeena Overgrow bugfix on Briarpatch Thorny Ground) + PoB2 Data/Skills/act_str.lua & briarpatch.lua stat description (30 Spirit, 1% phys stored up to 256 at lv20, 6s duration, 8s creation delay, limit 1 patch, thorns modifiers apply to spell damage). Idol of Yeena price is uncached (kept optional, not in keyUniques).",
   "tags": [
     "Off-Meta",
     "1.0.0 Fix",

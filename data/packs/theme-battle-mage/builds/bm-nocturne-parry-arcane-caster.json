@@ -24,7 +24,7 @@
   "round": "TH13",
   "isNewPatch": false,
   "status": "needs_test",
-  "statusNote": "Offline concept grounded in poe2.sqlite (Nocturne, Parried keyword = 50% more / 2s base, Bastion of Light, Full Counter, Off-Balancing Retort, Reprisal, Knight of Chitus, Consistent Intake, Weapon Mastery: Determination) + patch_feed 1.0.0 (multiplicative duration bugfix on Parried; Frenzied Riposte disables Parried) + PoB2 Data/Skills/act_str.lua (Arcane Parry = 30 Spirit, 4s repeat interval scaled by CDR). Price (poe2scout 2026-12-29): Nocturne 1 ex (0.00 div). Live poe.ninja not checked.",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem filter only, NOT combo, chars not opened): Nocturne 70 total, Master at Arms 35/56,566, Amazon 0 (NOT marked True Sleeper); Arcane Parry Amazon 6/1,250, Knight 97/20,486. Grounded in poe2.sqlite (Nocturne, Parried keyword = 50% more / 2s base, Bastion of Light, Full Counter, Off-Balancing Retort, Reprisal, Knight of Chitus, Consistent Intake, Weapon Mastery: Determination) + patch_feed 1.0.0 (multiplicative duration bugfix on Parried; Frenzied Riposte disables Parried) + PoB2 Data/Skills/act_str.lua (Arcane Parry = 30 Spirit, 4s repeat interval scaled by CDR). Price (poe2scout 2026-12-29): Nocturne 1 ex (0.00 div).",
   "tags": [
     "Off-Meta",
     "Budget",
