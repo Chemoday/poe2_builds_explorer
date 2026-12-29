@@ -3,8 +3,8 @@
   "id": "stuncast-repulsion-curse-and-hit",
   "legacyId": null,
   "kind": "build",
-  "title": "Curse First, Then Swing",
-  "short": "Repulsion is a spell that marks enemies. Your next melee hit breaks the curse and the blast fills the stun bar.",
+  "title": "Curse the Pack, Slam Once",
+  "short": "Every enemy near you is cursed all the time. One slam makes the whole pack explode, and the explosions stun the rest.",
   "classes": [
     "Warrior",
     "Duelist"
@@ -21,17 +21,19 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Rare on ladder: 26 of 10,018 Titans use Repulsion (0.26%) (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "statusNote": "Rare on ladder: 28 of 9,930 Titans use Repulsion, and none of them has Boneshatter (poe.ninja, 2026-12-29). Three were opened: one keeps Repulsion in Blasphemy next to Earthshatter, two trigger it with Cast on Block. Not tested in game. PoB2 was used only for the tree, Spirit and attributes, not for damage.",
   "tags": [
     "Rare on ladder",
     "Player request",
     "Curse",
+    "Heavy Stun",
     "Runic Ward"
   ],
   "primaryIcons": [
     "Repulsion",
-    "Flip the Script",
-    "Crushing Impacts"
+    "Blasphemy",
+    "Earthshatter",
+    "Boneshatter"
   ],
   "keyUniques": [],
   "entities": [
@@ -41,38 +43,60 @@
     "Smith of Kitava",
     "Knight",
     "Repulsion",
-    "Flip the Script",
+    "Blasphemy",
+    "Earthshatter",
+    "Boneshatter",
+    "Remnants of Kalguur",
     "Crushing Impacts",
-    "Remnants of Kalguur"
+    "Flip the Script",
+    "Brutal",
+    "Sturdy Metal",
+    "Reverberating Impact",
+    "Magnified Area II",
+    "Brink II",
+    "Aftershock II",
+    "Rapid Attacks II",
+    "Heft",
+    "Close Combat II",
+    "Remnant Potency",
+    "Abundant Remnants II",
+    "Harmonic Remnants II",
+    "Heightened Curse"
   ],
   "flow": [
     [
-      "Cast [[Repulsion]]",
-      "Costs 32 Runic Ward, curses the area with 20 Fragility"
+      "1. [[Blasphemy]] + [[Repulsion]]",
+      "The curse sits on all enemies near you. You cast nothing. Costs 60 Spirit"
     ],
     [
-      "Hit any cursed enemy",
-      "The curse is removed and explodes"
+      "2. [[Earthshatter]] into the pack",
+      "Every cursed enemy you hit explodes and fills the stun bar of the others"
     ],
     [
-      "The blast",
-      "Physical damage of its own, not from your weapon, and 10% more Stun Buildup per Fragility"
+      "3. [[Boneshatter]] on a Primed enemy",
+      "Heavy Stun and a shockwave with 724% of weapon damage"
     ],
     [
-      "Heavy Stun",
-      "Your payoff skill or [[Flip the Script]]"
+      "4. [[Remnants of Kalguur]]",
+      "Stunned and killed enemies drop Runic Ward, which pays for the explosions. Costs 30 Spirit"
+    ],
+    [
+      "5. What to wear",
+      "A Two Hand Mace with high Physical damage, one Runeforged armour piece, then Life and resistances"
     ]
   ],
   "mechanics": [
-    "20 Fragility means 200% more Stun Buildup on the blast. The numbers are for gem level 20.",
-    "Patch 1.0.0 cut the Runic Ward cost by about 66%, but each explosion now costs ward too: 15 at gem level 20.",
-    "The blast deals 128-192 x 2.04 Physical damage at gem level 20, whatever weapon you hold. On a Titan it is a Hit, so it is a Crushing Blow as well."
+    "Links to start with: [[Blasphemy]] + [[Repulsion]] + [[Magnified Area II]]. [[Earthshatter]] + [[Brink II]], [[Aftershock II]], [[Rapid Attacks II]], [[Heft]]. [[Boneshatter]] + [[Heft]], [[Close Combat II]], [[Rapid Attacks II]], [[Magnified Area II]]. [[Remnants of Kalguur]] + [[Remnant Potency]], [[Abundant Remnants II]], [[Harmonic Remnants II]].",
+    "Why it works: each explosion has 200% more Stun Buildup against the other cursed enemies near it. Up to five can explode at once, then one more every half second.",
+    "Titan: [[Crushing Impacts]] makes your Hits stun Primed enemies and adds 25% more damage against stunned ones. In the tree take [[Brutal]] and [[Sturdy Metal]] first: all three Titans we opened have both.",
+    "Runic Ward: one explosion costs 15, one remnant gives about 205 at gem level 20. A level 65 Runeforged body armour has about 107 Ward of its own.",
+    "Spirit: 90 of 100. Do not add [[Heightened Curse]]: with it you need 114."
   ],
   "caveats": [
-    "You need Runic Ward: a Runeforged armour piece or [[Remnants of Kalguur]] to refill it.",
-    "The skill text gives the Fragility bonus to <i>other targets</i> of the blast. On a single boss the bonus may be missing. Check it before you build around it.",
-    "The curse lands after 1.5 seconds, and an exploded enemy cannot be cursed again for 1 second.",
-    "The blast knocks enemies back. Keep it for bosses and Rares, or use it with your back to open space."
+    "This is a tool for packs and for bosses with helpers. A boss alone gets only the plain damage of the explosion, without the big Stun Buildup.",
+    "With level 20 gems you need about 157 Strength and 157 Intelligence. The Intelligence is for [[Blasphemy]]: it reserves 60 Spirit at every level, so you can keep that gem at a low level.",
+    "Test first: how fast the curse comes back after an explosion (at least 1 second), and what happens when your Runic Ward is empty.",
+    "The explosion knocks enemies back, so slam with your back to open space."
   ],
   "profile": {
     "dmg": 3,
@@ -92,39 +116,99 @@
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Warrior / Titan (BFS passive skeleton, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/34c39",
+      "label": "Proximate PoB2: Titan (tree and gems, no gear)",
+      "url": "https://poe.ninja/poe2/pob/34ffc",
       "kind": "pob"
     }
   ],
   "deepGuide": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "Blasphemy",
+        "role": "Automatic curse (Repulsion inside)",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Repulsion",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Reserves 60 Spirit."
+      },
+      {
+        "name": "Earthshatter",
+        "role": "Hits the whole pack",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Brink II",
+          "Aftershock II",
+          "Rapid Attacks II",
+          "Heft"
+        ],
+        "altGems": [],
+        "notes": "Brink II fills the stun bar faster but cannot Heavy Stun by itself, so Boneshatter finishes."
+      },
+      {
+        "name": "Boneshatter",
+        "role": "Finisher on Primed enemies",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Heft",
+          "Close Combat II",
+          "Rapid Attacks II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Use it when the stun bar shows Primed."
+      },
+      {
+        "name": "Remnants of Kalguur",
+        "role": "Refills Runic Ward",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Remnant Potency",
+          "Abundant Remnants II",
+          "Harmonic Remnants II"
+        ],
+        "altGems": [],
+        "notes": "Reserves 30 Spirit."
+      }
+    ],
     "gear": [],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
-        "goal": "Shortest-path skeleton (35 allocated nodes), not a finished Lv 90 tree — no gear, gems, or DPS modeled.",
+        "stage": "Shortest path from the Warrior start",
+        "goal": "22 points, not a finished level 90 tree.",
         "nodes": [
           {
-            "name": "Flip the Script",
-            "distance": "d=17",
-            "note": "Recover 50% of maximum Life when you Heavy Stun a Rare or Unique Enemy"
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% increased Melee Damage, 10% increased Stun Buildup"
           },
           {
-            "name": "Repulsion",
-            "distance": "d=21 · Anoint alt",
-            "note": "Anoint: Disgust -> Paranoia -> Despair — 20% increased Spell Area Damage / Area Skills have 20% chance to Knock Enemies Back on Hit"
+            "name": "Sturdy Metal",
+            "distance": "d=7",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Reverberating Impact",
+            "distance": "d=7",
+            "note": "12% increased Area of Effect for Attacks"
+          },
+          {
+            "name": "Flip the Script",
+            "distance": "d=17 · Anoint alt",
+            "note": "Recover 50% of maximum Life when you Heavy Stun a Rare or Unique Enemy. Anoint: Ire, Disgust, Ire"
           }
         ]
       },
       {
         "stage": "Ascendancy nodes (Titan)",
-        "goal": "Allocated in Proximate PoB (34c39) — verify points order and travel fill in PoB2.",
+        "goal": "Take this first.",
         "nodes": [
           {
             "name": "Crushing Impacts",
             "distance": "Ascendancy",
-            "note": "Your Hits are Crushing Blows / 25% more Damage against Heavy Stunned Enemies"
+            "note": "Your Hits are Crushing Blows, 25% more Damage against Heavy Stunned Enemies"
           }
         ]
       }
