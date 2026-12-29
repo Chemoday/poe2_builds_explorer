@@ -214,7 +214,18 @@ onBeforeUnmount(() => {
 
     <footer class="footer">
       <span>{{ store.t.value.footerDb }}</span>
-      <span>{{ store.t.value.footerImg }}</span>
+      <span class="footer-right">
+        <span>{{ store.t.value.footerImg }}</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a
+          class="footer-link"
+          :href="store.t.value.footerRepoUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ store.t.value.footerRepoLabel }} ↗
+        </a>
+      </span>
     </footer>
   </div>
 </template>

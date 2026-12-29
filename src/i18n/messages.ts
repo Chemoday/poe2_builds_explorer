@@ -108,6 +108,8 @@ export interface Messages {
   voteSignInHint: string
   footerDb: string
   footerImg: string
+  footerRepoLabel: string
+  footerRepoUrl: string
 }
 
 export const MESSAGES: Messages = {
@@ -337,6 +339,8 @@ export const MESSAGES: Messages = {
   voteSignInHint: 'Sign in with Google to vote (private, never shown)',
   footerDb: 'Entity & icon data generated from local poe2.sqlite (1.0.0) + patch overrides (1.0.0–1.0.1).',
   footerImg: 'Icons via cdn.poe2db.tw with offline SVG fallback.',
+  footerRepoLabel: 'GitHub',
+  footerRepoUrl: 'https://github.com/Chemoday/poe2_builds_explorer',
 }
 
 export function detailBadgeLabel(level: DetailLevel, missingCount: number, m: Messages): string {
