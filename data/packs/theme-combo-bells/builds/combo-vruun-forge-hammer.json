@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "combo-vruun-forge-hammer",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Hammer That Grows While You Wait",
+  "short": "Forge Hammer has 8 seconds of cooldown. Vruun's Inevitability uses that time: every Strike makes the next hammer bigger.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Warbringer"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 15 of 2,907 Smiths of Kitava and 0 of 801 Warbringers have Vruun's Inevitability, and 7 characters of all classes also use Forge Hammer (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Mace",
+    "Fire",
+    "Area"
+  ],
+  "primaryIcons": [
+    "Vruun's Inevitability",
+    "Forge Hammer"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Warbringer",
+    "Vruun's Inevitability",
+    "Forge Hammer"
+  ],
+  "flow": [
+    [
+      "[[Forge Hammer]] is on cooldown",
+      "Strike with your mace"
+    ],
+    [
+      "[[Vruun's Inevitability]]",
+      "6% increased Area of Effect per Combo, up to 10"
+    ],
+    [
+      "Throw at 10 Combo",
+      "60% increased Area of Effect"
+    ],
+    [
+      "Use a Warcry near it",
+      "The hammer breaks into Molten Fissures"
+    ],
+    [
+      "Repeat",
+      "The cooldown was your counting time"
+    ]
+  ],
+  "mechanics": [
+    "Combo Finisher refuses skills with a cooldown. [[Vruun's Inevitability]] does not.",
+    "The hammer deals 577% of weapon damage and creates 5 fissures, 10 at most. Any other Slam on them makes an Aftershock.",
+    "1.0.1 softened the Aftershock penalty of Molten Fissures from 70% less to 40% less."
+  ],
+  "caveats": [
+    "The support adds area only, no damage.",
+    "While the hammer lies on the ground the cooldown does not recover. Break it or recall it quickly.",
+    "Combo is lost after 6 seconds without a Strike. Keep hitting between packs."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-combo-bells-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

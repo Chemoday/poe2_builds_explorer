@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "combo-trap-two-counters",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Two Counters on One Skill",
+  "short": "40% more damage from Culmination and 60% area from Vruun's Inevitability would be a dream link. The gems refuse each other.",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Monk"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Knight",
+    "Martial Artist"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Trap from the gem texts. 45 characters own both gems (poe.ninja, 2026-12-29), but the filter does not show whether they sit on one skill. Characters were not opened.",
+  "tags": [
+    "Trap",
+    "Support rules"
+  ],
+  "primaryIcons": [
+    "Culmination II",
+    "Vruun's Inevitability",
+    "Garukhan's Resolve",
+    "Tempest Bell"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Duelist",
+    "Monk",
+    "Titan",
+    "Knight",
+    "Martial Artist",
+    "Culmination II",
+    "Vruun's Inevitability",
+    "Garukhan's Resolve",
+    "Tempest Bell"
+  ],
+  "flow": [
+    [
+      "[[Culmination II]] + [[Vruun's Inevitability]]",
+      "On the same skill"
+    ],
+    [
+      "Both texts",
+      "Cannot Support Skills which already gain Combo"
+    ],
+    [
+      "Result",
+      "Only one of them works"
+    ],
+    [
+      "Fix",
+      "Put them on two different skills"
+    ]
+  ],
+  "mechanics": [
+    "The same goes for Combo Finisher, [[Garukhan's Resolve]] and every skill that uses Combo itself, such as [[Tempest Bell]].",
+    "Two skills with one counter each are fine: one Strike fills both."
+  ],
+  "caveats": [
+    "Which of the two is switched off in game was not tested."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-combo-bells-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

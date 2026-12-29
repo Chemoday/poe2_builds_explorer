@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "combo-duality-last-words",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Only Last Words",
+  "short": "Duality turns spent Combo into Finality: your Strike skills skip straight to their Final Strike. Mantra of Destruction spends the most Combo at once.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist",
+    "Acolyte of Chayula",
+    "Invoker"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 14 of 2,439 Martial Artists (0.6%), 2 of 26,986 Acolytes and 0 of 1,045 Invokers use Duality with Mantra of Destruction. Only 3 characters add Tempest Flurry (poe.ninja, 2026-12-29). Characters were not opened. Cached price: 3 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Quarterstaff",
+    "Critical",
+    "Guard"
+  ],
+  "primaryIcons": [
+    "Duality",
+    "Mantra of Destruction",
+    "Tempest Flurry",
+    "Martial Adept"
+  ],
+  "keyUniques": [
+    "Duality"
+  ],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Acolyte of Chayula",
+    "Invoker",
+    "Duality",
+    "Mantra of Destruction",
+    "Tempest Flurry",
+    "Martial Adept",
+    "Ice Strike"
+  ],
+  "flow": [
+    [
+      "Fast Strikes",
+      "Collect 8 Combo"
+    ],
+    [
+      "[[Mantra of Destruction]]",
+      "Spends 8: Finality for 4 seconds, and the next attack gains Chaos damage"
+    ],
+    [
+      "[[Tempest Flurry]]",
+      "Every use is now the Final Strike, 452% of weapon damage"
+    ],
+    [
+      "[[Duality]]",
+      "Also gives Guard for the same time"
+    ],
+    [
+      "Finality ends",
+      "Collect again"
+    ]
+  ],
+  "mechanics": [
+    "Finality gives 100% increased Critical Hit Chance with Final Strikes. That is the main gain.",
+    "[[Tempest Flurry]] fits better than [[Ice Strike]]. By my count from the gem data, only final strikes give about 16% more damage per second than the full sequence, for [[Ice Strike]] it is about 4%.",
+    "[[Martial Adept]] doubles the Combo you gain, so a Martial Artist needs half of the Strikes."
+  ],
+  "caveats": [
+    "While Finality is active you cannot gain Combo. Plan the build as two phases, not as a loop.",
+    "The Mantra empowers only the first attack after it.",
+    "The item text gives 500-1000 Guard. Whether more Combo gives more Guard or only a longer one was not tested."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-combo-bells-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

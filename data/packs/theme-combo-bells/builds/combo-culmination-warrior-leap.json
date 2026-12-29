@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "combo-culmination-warrior-leap",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Warrior Counts to Ten",
+  "short": "Culmination has no minimum: every Combo gives 4% more damage, up to 40%. A mace strike that breaks Armour prepares both the counter and the target.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 22 of 10,018 Titans use Culmination II with Leap Slam, and 3 of 801 Warbringers have Culmination II (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Mace",
+    "Stun",
+    "Armour Break"
+  ],
+  "primaryIcons": [
+    "Culmination II",
+    "Leap Slam",
+    "Armour Breaker"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Culmination II",
+    "Leap Slam",
+    "Armour Breaker"
+  ],
+  "flow": [
+    [
+      "[[Armour Breaker]]",
+      "Breaks Armour and builds Combo"
+    ],
+    [
+      "[[Culmination II]]",
+      "Up to 10 Combo on the big hit"
+    ],
+    [
+      "[[Leap Slam]]",
+      "449% of weapon damage, 40% more, and it consumes Fully Broken Armour"
+    ],
+    [
+      "Heavy Stun",
+      "The consumed Armour adds a lot of Stun Buildup"
+    ],
+    [
+      "Hit the stunned enemy",
+      "Start counting again"
+    ]
+  ],
+  "mechanics": [
+    "In a hurry you can jump with 4 Combo for 16% more. Combo Finisher does not allow this: it blocks the skill until 8 Combo.",
+    "Both preparations come from the same Strikes. You lose no time for the counter.",
+    "In the gem data [[Leap Slam]] gets 500% increased Stun multiplier when it consumes Fully Broken Armour."
+  ],
+  "caveats": [
+    "Combo needs Strikes. Slams do not build it.",
+    "In clearing you jump all the time and never reach 10. This is a tool for rares and bosses.",
+    "Combo is lost when you swap weapons."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-combo-bells-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

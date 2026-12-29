@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "combo-garukhan-double-crit-leap",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Half the Crit Chance, All the Crit Damage",
+  "short": "Garukhan's Resolve rolls every hit for a Critical twice. If both rolls succeed, the damage bonus counts twice.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon",
+    "Ritualist"
+  ],
+  "category": "spear",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper on Amazon: 0 of 1,250 use Garukhan's Resolve with Thunderous Leap, while 76 use the leap and 1 uses the gem. Ritualist: 3 of 14,486 have the gem (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "True Sleeper",
+    "Spear",
+    "Critical",
+    "Lineage gem"
+  ],
+  "primaryIcons": [
+    "Garukhan's Resolve",
+    "Thunderous Leap",
+    "Rapid Assault",
+    "Practiced Combo",
+    "Disciplined Training"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Ritualist",
+    "Garukhan's Resolve",
+    "Thunderous Leap",
+    "Rapid Assault",
+    "Practiced Combo",
+    "Disciplined Training"
+  ],
+  "flow": [
+    [
+      "[[Rapid Assault]]",
+      "Strikes that build Combo"
+    ],
+    [
+      "[[Garukhan's Resolve]]",
+      "Needs 12 Combo"
+    ],
+    [
+      "[[Thunderous Leap]]",
+      "449% of weapon damage from the sky"
+    ],
+    [
+      "Two rolls at 50%",
+      "On average the same as 100% Critical Hit Chance"
+    ],
+    [
+      "Land, strike, jump",
+      "Next round"
+    ]
+  ],
+  "mechanics": [
+    "The support caps your chance at 50%. With two rolls the average bonus is exactly one full Critical Damage Bonus per hit. This is my calculation from the rule text.",
+    "So you need 50% chance instead of 100% and can put the rest of your stats into Critical Damage Bonus.",
+    "[[Thunderous Leap]] fits because it has no cooldown and no charge or Glory condition: the support refuses both.",
+    "The gem costs about 0.7 div."
+  ],
+  "caveats": [
+    "12 Combo is a lot. Plan [[Practiced Combo]] on the Strike and [[Disciplined Training]] (<code>d=18</code> from the Ranger start), which slows the Combo loss.",
+    "Combo falls to zero after 6 seconds without gaining any. On bosses with long pauses you start again.",
+    "On a Monk this gem is already known: 209 of 2,439 Martial Artists use it."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 2,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-combo-bells-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

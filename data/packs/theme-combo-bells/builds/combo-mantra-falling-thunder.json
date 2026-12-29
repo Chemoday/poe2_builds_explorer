@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "combo-mantra-falling-thunder",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Blow in Purple",
+  "short": "Mantra of Destruction makes one attack gain 69% of its damage as extra Chaos. So give it the heaviest single attack a staff has.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula",
+    "Invoker"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 68 of 26,986 Acolytes of Chayula (0.25%) and 10 of 1,045 Invokers (0.96%) use Mantra of Destruction. The pair with Falling Thunder was not counted (poe.ninja, 2026-12-29). Characters were not opened.",
+  "tags": [
+    "Rare on ladder",
+    "Quarterstaff",
+    "Chaos",
+    "Burst"
+  ],
+  "primaryIcons": [
+    "Mantra of Destruction",
+    "Falling Thunder",
+    "Practiced Combo",
+    "Chakra of Rhythm"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Invoker",
+    "Mantra of Destruction",
+    "Falling Thunder",
+    "Practiced Combo",
+    "Chakra of Rhythm",
+    "Chakra of Impact"
+  ],
+  "flow": [
+    [
+      "Fast Strikes with [[Practiced Combo]]",
+      "50% chance for one more Combo"
+    ],
+    [
+      "[[Mantra of Destruction]]",
+      "8 Combo, no Mana cost"
+    ],
+    [
+      "Power Charges ready",
+      "From your normal rotation"
+    ],
+    [
+      "[[Falling Thunder]]",
+      "437% of weapon damage, more with charges, plus 69% as Chaos"
+    ],
+    [
+      "Kills",
+      "Purple Flames: 7% as extra Chaos for 20 seconds"
+    ]
+  ],
+  "mechanics": [
+    "An empowered attack is spent by the first hit you make. A small Strike would waste it, so the order matters.",
+    "Since 1.0.0 the empowered attack can give Combo to other skills again. That was a bug before.",
+    "[[Chakra of Rhythm]] (<code>d=19</code> from the Monk start) adds 20% chance for one more Combo."
+  ],
+  "caveats": [
+    "Purple Flames need kills. On a boss without other monsters you only have the 69%.",
+    "[[Chakra of Impact]] counts the Combo of the skill that spends it. The Mantra deals no damage itself, so the notable probably does nothing for the big attack.",
+    "The Mantra is a Spell since 1.0.0. Bonuses that ask for an Attack do not see it."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-combo-bells-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
