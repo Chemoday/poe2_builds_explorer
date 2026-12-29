@@ -33,6 +33,11 @@
   ],
   "referenceLinks": [
     {
+      "label": "Proximate PoB2: KubXS (Infiltrator L91)",
+      "url": "https://poe.ninja/poe2/pob/34af5",
+      "kind": "pob"
+    },
+    {
       "label": "KubXS (Infiltrator L91, 30.2k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Militoff-8479/KubXS",
       "kind": "ninja"
@@ -53,7 +58,14 @@
     "Acolyte of Chayula",
     "Vestige of Darkness",
     "Polcirkeln",
-    "Shrapnel Trap"
+    "Shrapnel Trap",
+    "Disorientation",
+    "Withering Disintegration",
+    "Whispers of Doom",
+    "Stolen Sight",
+    "Target: Cadigan's Forge",
+    "Target: Maligaro's Workshop",
+    "Target: The Lord's Labyrinth"
   ],
   "flow": [
     [
@@ -90,7 +102,62 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "gemini",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/swap-vestige-of-darkness-phys-chill-freeze.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core Blind/Wither/Curse nodes first, then fill ES, Evasion, Chaos Res, and trap/attack damage.",
+        "nodes": [
+          {
+            "name": "Disorientation",
+            "distance": "d=13 · Anoint",
+            "note": "Anoint: Disgust → Paranoia → Disgust (+25% Hit dmg vs Blinded, +25% Blind Effect; used by KubXS)."
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered amps Chaos Hit damage taken, but you deal no Damage over Time."
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "+1 Curse with doubled Curse activation delay (taken by KubXS)."
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (KubXS, Infiltrator L91)",
+        "goal": "PoB2 evaluation of the attached Proximate PoB link (34af5): 44.2k DPS (Shrapnel Trap), 24.5k EHP, 1,313 Life / 3,659 ES, 73/75/75/28% Res.",
+        "nodes": [
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Synergizes directly with Vestige of Darkness Presence Blind."
+          },
+          {
+            "name": "Target: Cadigan's Forge",
+            "distance": "Ascendancy",
+            "note": "Paired with Target: Maligaro's Workshop and Target: The Lord's Labyrinth on KubXS."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ budget checklist",
+        "goal": "Complete the skeleton in PoB2: fix Fire Res (-2%), raise Chaos Res above 28% (2x vs ES — Chaos max hit is only 4,523), and check Spirit per weapon set (105 total vs 158 combined).",
+        "nodes": [
+          {
+            "name": "Disorientation",
+            "distance": "Defenses",
+            "note": "Phys max hit is 5,183; add Bleed/Poison answers and verify Bodach arena behavior in game."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  }
 }

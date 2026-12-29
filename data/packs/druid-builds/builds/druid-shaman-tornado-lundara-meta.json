@@ -73,7 +73,9 @@
     "Runic Influx",
     "Adaptation",
     "Storm Caster",
-    "Dialla's Desire"
+    "Dialla's Desire",
+    "Pain Attunement",
+    "Battle Trance"
   ],
   "flow": [
     [
@@ -115,12 +117,92 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "updatedBy": "druid-discovery-agent",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-tornado-lundara-meta.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — reach the core Storm and CI keystones before filling ES, Spirit, and attribute travel nodes.",
+        "nodes": [
+          {
+            "name": "Wildsurge Incantation",
+            "distance": "d=14",
+            "note": "Storm and Plant Spells: 50% more damage, 50% less cost, 75% less duration."
+          },
+          {
+            "name": "Pain Attunement",
+            "distance": "d=15",
+            "note": "Taken by stormgodlord — note 50% more incoming Crit Dmg Bonus risk."
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "Optional +1 Curse with doubled Curse activation delay."
+          },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=23",
+            "note": "Max Life = 1; immune to Chaos Damage and Bleeding (watch Poison)."
+          },
+          {
+            "name": "Battle Trance",
+            "distance": "d=24 · Anoint",
+            "note": "Anoint: Isolation → Disgust → Fear (+8 max Rage; used by stormgodlord)."
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (stormgodlord, Shaman L96)",
+        "goal": "PoB2 evaluation of the attached Proximate PoB link (34af3) — unmodeled Gale projectiles may add DPS beyond the Tornado baseline.",
+        "nodes": [
+          {
+            "name": "Druidic Champion",
+            "distance": "Ascendancy",
+            "note": "Paired with Furious Wellspring (and Reactive Growth + Wisdom of the Maji)."
+          },
+          {
+            "name": "Furious Wellspring",
+            "distance": "Ascendancy",
+            "note": "Sustains Rage scaling for Tornado; check exact Spirit total (130/130 used)."
+          },
+          {
+            "name": "Reactive Growth",
+            "distance": "Ascendancy",
+            "note": "Defensive layer alongside CI: 38.0k EHP, 6,036 ES, 6,943 Phys max hit, 77/78/76% Res."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ budget checklist",
+        "goal": "Complete the skeleton in PoB2: snapshot shows mana_sustainable=false (597.5/s vs 92.2 regen) and missing 1 STR / 19 INT.",
+        "nodes": [
+          {
+            "name": "Chaos Inoculation",
+            "distance": "Defenses",
+            "note": "Fixes Chaos (2x vs ES) and Bleed; still pack Poison immunity/mitigation."
+          },
+          {
+            "name": "Battle Trance",
+            "distance": "Attributes",
+            "note": "Reserve 137+ STR / 83+ DEX / 137+ INT and enough Spirit for all active buffs."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: stormgodlord (Shaman L96, CI)",
+      "url": "https://poe.ninja/poe2/pob/34af3",
+      "kind": "pob"
+    },
     {
       "label": "stormgodlord (Shaman L96, CI, 44.5k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GeneralMort-4274/stormgodlord",

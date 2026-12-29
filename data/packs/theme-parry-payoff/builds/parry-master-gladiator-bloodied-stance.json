@@ -50,7 +50,15 @@
     "Greentusk",
     "Master at Arms",
     "Knight",
-    "Duelist"
+    "Duelist",
+    "Unwavering Stance",
+    "Blood Magic",
+    "Bestial Rage",
+    "Consistent Intake",
+    "Resolute Reprisal",
+    "Knight of Chitus",
+    "Traditions of Combat",
+    "Defensive Styles"
   ],
   "flow": [
     [
@@ -94,10 +102,95 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-magi",
-    "pobCodePath": null
+    "pobCodePath": "my_tools/build_atlas/data/pob/parry-master-gladiator-bloodied-stance.txt"
   },
-  "deepGuide": null,
+  "deepGuide": {
+    "skills": [],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
+        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core Parry and stun/life-cost keystones first, then fill Life, Armour, and weapon clusters.",
+        "nodes": [
+          {
+            "name": "Full Counter",
+            "distance": "d=9",
+            "note": "30% inc Parried duration and 20% inc Parry Hit AoE."
+          },
+          {
+            "name": "Counterstancing",
+            "distance": "d=13",
+            "note": "Parrying Melee boosts next Projectile (+40%) and vice versa."
+          },
+          {
+            "name": "Consistent Intake",
+            "distance": "d=15",
+            "note": "Cannot be Critically Hit while Parrying; +15% Parried magnitude."
+          },
+          {
+            "name": "Resolute Reprisal",
+            "distance": "d=15",
+            "note": "Heavy Stun buildup empties 50% faster after parrying; +30% Parry range."
+          },
+          {
+            "name": "Unwavering Stance",
+            "distance": "d=15",
+            "note": "Cannot be Light Stunned (taken by SpinToGamba)."
+          },
+          {
+            "name": "Knight of Chitus",
+            "distance": "d=17",
+            "note": "Deflection from Evasion, +15% Block chance, +15% Parried magnitude."
+          },
+          {
+            "name": "Blood Magic",
+            "distance": "d=21",
+            "note": "No Mana; converts skill costs to Life (taken by SpinToGamba)."
+          },
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "Anoint: Ire → Disgust → Fear (+12% Phys per 10 Rage, +1 Rage on Melee Hit)."
+          }
+        ]
+      },
+      {
+        "stage": "Observed reference snapshot (SpinToGamba, Master at Arms L96)",
+        "goal": "PoB2 evaluation of the attached Proximate PoB link (34af4): 31.4k DPS (Cyclone baseline), 14.6k EHP, 2,851 Life, 75/70/75/75% Res (Chaos capped).",
+        "nodes": [
+          {
+            "name": "Weapon Mastery: Determination",
+            "distance": "Ascendancy",
+            "note": "+1s Parried duration alongside Traditions of Combat and Defensive Styles."
+          },
+          {
+            "name": "Blood Magic",
+            "distance": "Defenses",
+            "note": "4,084 Phys max hit and 12,588 Chaos max hit; Cold Res is 5% short of cap."
+          }
+        ]
+      },
+      {
+        "stage": "Travel fill & Lv 60+ budget checklist",
+        "goal": "Complete the skeleton in PoB2: close the -5% Cold Res gap and verify Spirit per weapon set (114 total vs 130 reserved combined).",
+        "nodes": [
+          {
+            "name": "Full Counter",
+            "distance": "Gear / Res",
+            "note": "Attributes met (185 STR / 130 DEX / 64 INT); keep Cold Res at 75%+ and add Life/Armour fill."
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
   "referenceLinks": [
+    {
+      "label": "Proximate PoB2: SpinToGamba (Master at Arms L96)",
+      "url": "https://poe.ninja/poe2/pob/34af4",
+      "kind": "pob"
+    },
     {
       "label": "poe.ninja: SpinToGamba (Master at Arms L96)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Xenorai-7105/SpinToGamba",
