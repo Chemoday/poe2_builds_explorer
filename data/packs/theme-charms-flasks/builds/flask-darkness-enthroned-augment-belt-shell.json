@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-darkness-enthroned-augment-belt-shell",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Darkness Enthroned Shield-Augment Belt (+50–100% Effect)",
+  "short": "1-ex 2-socket belt gains bonuses from socketed Runes/Soul Cores/Idols as though it were a Shield at 1.5–2.0× effect — goolook L94 ref (20.3k EHP).",
+  "classes": [
+    "Druid",
+    "Sorceress",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Disciple of Varashta",
+    "Gemling Legionnaire"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos",
+    "elemental"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (builds.sqlite): goolook (Druid/Shaman L94, Dark Effigy, 20.3k EHP, 0 T0 chase uniques; carries Melting Maelstrom/Snakepit/Prism of Belief as non-core extras). Cached 2026-12-29: Darkness Enthroned 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Belt",
+    "Augments"
+  ],
+  "referenceLinks": [
+    {
+      "label": "goolook (Shaman L94, 20.3k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TRIDNTT-2799/goolook",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Darkness Enthroned",
+    "Wisdom of the Maji"
+  ],
+  "keyUniques": [
+    "Darkness Enthroned"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Sorceress",
+    "Disciple of Varashta",
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Darkness Enthroned",
+    "Wisdom of the Maji"
+  ],
+  "flow": [
+    [
+      "Equip [[Darkness Enthroned]] (1 ex)",
+      "2 Sockets with 50–100% increased effect of Socketed Augment Items"
+    ],
+    [
+      "Socket Shield-class Augments",
+      "Belt counts as a Shield for Rune / Soul Core / Idol bonuses (up to 2× roll!)"
+    ],
+    [
+      "Synergize with [[Shaman]]",
+      "[[Wisdom of the Maji]] unlocks Bonded modifiers on Runes and Idols inside the belt"
+    ]
+  ],
+  "mechanics": [
+    "In PoE2, [[Darkness Enthroned]] is a 1-ex universal problem-solver: high roll (<code>~100%</code>) doubles two Shield-slot augments (Chaos Res, max Res, Attributes, or Bonded Rune/Idol bonuses on [[Shaman]]) without needing a Shield equipped.",
+    "<code>goolook</code> clears L94 on a dual-casting <code>Dark Effigy</code> + <code>Contagion</code>/<code>Essence Drain</code> [[Shaman]] (<code>20,252 EHP</code>) using [[Darkness Enthroned]] with zero T0 chase uniques."
+  ],
+  "caveats": [
+    "Roll quality matters hugely: a <code>50%</code> roll wastes half its power compared to a <code>90–100%</code> roll, and elite Soul Cores/Idols can out-price the 1-ex belt itself.",
+    "<code>goolook</code>'s EHP also draws on <code>Melting Maelstrom</code> and <code>Snakepit</code> — treat this card strictly as a belt-augment shell (<code>n=1</code>)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

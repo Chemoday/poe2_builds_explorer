@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-charm-charge-triad-black-cat-valako-breath",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Budget Charm Triad: Breath, Valako's Roar & The Black Cat",
+  "short": "5-ex Charm core: Power (Breath 1 ex), Frenzy (Valako's Roar 1 ex), and Unlucky Lightning hits (The Black Cat 3 ex) — Resonance/Conduit twist.",
+  "classes": [
+    "Sorceress",
+    "Druid",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Shaman",
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (builds.sqlite): msflakkez (Varashta L92, Ice Nova, 25.8k EHP, wears Breath of the Mountains + Beira's Anguish, 0 T0 chase uniques). Cached 2026-12-29: Breath of the Mountains 1.0 ex, Valako's Roar 1.0 ex, The Black Cat 3.0 ex (optional Forsaken Bangle 15.0 ex, Nascent Hope 33.3 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Charms",
+    "Charges"
+  ],
+  "referenceLinks": [
+    {
+      "label": "msflakkez (Varashta L92, 25.8k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/FlakesOfSpam-8042/msflakkez",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Breath of the Mountains",
+    "Valako's Roar",
+    "The Black Cat",
+    "Resonance"
+  ],
+  "keyUniques": [
+    "Breath of the Mountains",
+    "Valako's Roar",
+    "The Black Cat"
+  ],
+  "entities": [
+    "Sorceress",
+    "Disciple of Varashta",
+    "Druid",
+    "Shaman",
+    "Duelist",
+    "Knight",
+    "Breath of the Mountains",
+    "Valako's Roar",
+    "The Black Cat",
+    "Ngamahu's Chosen",
+    "Forsaken Bangle",
+    "Resonance",
+    "Conduit"
+  ],
+  "flow": [
+    [
+      "Slot elemental-triggered Charms",
+      "[[Breath of the Mountains]] (Power Charge) + [[Valako's Roar]] (Frenzy Charge) + [[The Black Cat]] (Unlucky Lightning hits)"
+    ],
+    [
+      "Optional [[Resonance]] / [[Conduit]]",
+      "Rotate Power -> Endurance, Frenzy -> Power, or pass all Charm-generated Charges to Allies"
+    ],
+    [
+      "Boss/Chaos swap options",
+      "[[Ngamahu's Chosen]] (1 ex: max Rage on Fire hit) or [[Forsaken Bangle]] (15 ex: 50% prevented Chaos Recouped!)"
+    ]
+  ],
+  "mechanics": [
+    "For just <code>5 ex</code>, three base Charm slots double as automatic Charge generators plus a huge defensive multiplier against Lightning bursts (<code>The Black Cat</code> makes enemy Lightning hits <b>Unlucky</b> — roll twice, take lower!).",
+    "<code>msflakkez</code> (L92 <code>Disciple of Varashta</code>, <code>25,763 EHP</code>) runs [[Breath of the Mountains]] cleanly with zero T0 chase uniques; [[Resonance]] lets melee/cry builds convert Power Charges straight into Endurance Charges."
+  ],
+  "caveats": [
+    "Charms only trigger when hit by their matching element — do not rely on them for consistent pre-fight Charge generation against pure Physical bosses (use [[Elevore]] / [[Bijouborne]] for charge sustain).",
+    "Do <b>not</b> pair with [[Oasis]] or [[Pragmatism]] (both disable using Charms!)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

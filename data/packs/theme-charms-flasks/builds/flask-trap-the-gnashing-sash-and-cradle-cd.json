@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-trap-the-gnashing-sash-and-cradle-cd",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: The Gnashing Sash (179 div!) & Cradle of Blood Hidden CD",
+  "short": "The Gnashing Sash costs 66,714 ex (~179 div) while draining 5% Life/s — and Cradle of Blood has an undocumented 1.0.0c 1-use/s cap & zero Mana recovery.",
+  "classes": [
+    "Witch",
+    "Ranger",
+    "Duelist",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Blood Mage",
+    "Pathfinder",
+    "Master at Arms",
+    "Shaman"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified price & patch traps from poe2scout 2026-12-29 + poe2.sqlite + patch_feed 1.0.0c. Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Over Budget",
+    "Patch Drift",
+    "Flask"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Gnashing Sash",
+    "Cradle of Blood"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Ranger",
+    "Duelist",
+    "Druid",
+    "The Gnashing Sash",
+    "Cradle of Blood",
+    "Bloodwell"
+  ],
+  "flow": [
+    [
+      "Budgeting [[The Gnashing Sash]] as core",
+      "Cached 2026-12-29: 66,714.1 ex (~179 div) + loses 5% max Life/s continuously"
+    ],
+    [
+      "Planning spam loops with [[Cradle of Blood]]",
+      "1.0.0c silently capped usage to ONCE per second (missing from in-game tooltip!)"
+    ],
+    [
+      "Expecting Mana recovery from Anemic Flask",
+      "[[Cradle of Blood]] explicitly grants No Mana Recovery"
+    ]
+  ],
+  "mechanics": [
+    "[[The Gnashing Sash]] (<code>Overflow Life Flasks</code>, <code>+17–23% Chaos Res</code>) is a <b>~179 div chase luxury</b>, never a starter item — and still inflicts a permanent <code>5% max Life/s</code> degen that murders AFK/intermission characters.",
+    "<code>1.0.0c</code> patch notes state: <i>\"The Unique Flask Cradle of Blood now cannot be used more than once per second. This will not be described on the Flask itself.\"</i>"
+  ],
+  "caveats": [
+    "Use [[Belly of the Beast]] (2 ex!) if you just want instant + Overflow Life Flasks on a starter budget."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

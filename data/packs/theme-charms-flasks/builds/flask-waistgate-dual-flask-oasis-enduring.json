@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-waistgate-dual-flask-oasis-enduring",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Waistgate Dual-Flask + Oasis (+120 Spirit on Shaman!)",
+  "short": "Run TWO Life or TWO Mana Flasks via Waistgate (1 ex), drop Charms for Oasis (30% more Flask Recovery) and Shaman's Sacred Flow (+40 Spirit/empty slot).",
+  "classes": [
+    "Druid",
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Pathfinder",
+    "Amazon"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (distinct from hunt-amazon-azmeri-brew & ranger-28). Cached 2026-12-29: Waistgate 1.0 ex, Revered Resin 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Flask Engine",
+    "Spirit",
+    "Oasis"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Waistgate",
+    "Oasis",
+    "Sacred Flow",
+    "Enduring Elixirs"
+  ],
+  "keyUniques": [
+    "Waistgate",
+    "Revered Resin"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Ranger",
+    "Pathfinder",
+    "Huntress",
+    "Amazon",
+    "Waistgate",
+    "Oasis",
+    "Sacred Flow",
+    "Enduring Elixirs",
+    "Revered Resin",
+    "Olroth's Resolve",
+    "Briskwrap"
+  ],
+  "flow": [
+    [
+      "Equip [[Waistgate]] (1 ex)",
+      "Allows equipping two Life Flasks or two Mana Flasks in either slot (+20–30% recovery rate)"
+    ],
+    [
+      "Allocate [[Oasis]] keystone",
+      "Sacrifices Charms completely for 30% MORE Recovery from Flasks"
+    ],
+    [
+      "Cash in empty slots on [[Shaman]]",
+      "[[Sacred Flow]] gives +40 Spirit per empty Charm slot (+120 Spirit with 3 empty slots!)"
+    ]
+  ],
+  "mechanics": [
+    "[[Waistgate]] unlocks double-utility flask loadouts (e.g., two Life Flasks — one instant panic + one [[Olroth's Resolve]] Guard burst — or two Mana Flasks on Archmage builds), amplified by [[Oasis]] (<code>30% more</code> multiplier).",
+    "On [[Pathfinder]], [[Enduring Elixirs]] prevents Life Flasks from ending at Full Life (do not queue), while [[Shaman]] turns [[Oasis]]'s Charm restriction into free Spirit via [[Sacred Flow]]."
+  ],
+  "caveats": [
+    "Zero Charms means zero automated Freeze/Stun/Bleed/Ignite Charm clears — build ailment immunity via gear, runes, or passives!",
+    "<code>1.0.1</code> only updated the <code>Prospero's Coin</code> roll of [[Sacred Flow]] (<code>15–20</code> Spirit/empty slot), leaving the Shaman ascendancy node at <code>+40</code>."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

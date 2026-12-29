@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-goregirdle-200-armour-and-soul-tether-leech",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Radical 1–2 ex Mitigation Belts: Goregirdle & Soul Tether",
+  "short": "Two high-leverage belt trade-offs: Goregirdle (2 ex, 200% Armour vs 50% PDR cap) and Soul Tether (1 ex, excess Life Leech to ES vs -5% ES/s drain).",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Knight",
+    "Abyssal Lich"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "chaos"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Soul Tether also appears on __Elfriede__ in witch-abyssal-umbral-frost-souls). Cached 2026-12-29: Goregirdle 2.0 ex, Soul Tether 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Belt",
+    "Defense"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Goregirdle",
+    "Soul Tether",
+    "Vaal Pact"
+  ],
+  "keyUniques": [
+    "Goregirdle",
+    "Soul Tether"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Duelist",
+    "Knight",
+    "Witch",
+    "Abyssal Lich",
+    "Goregirdle",
+    "Soul Tether",
+    "Vaal Pact",
+    "Chaos Inoculation"
+  ],
+  "flow": [
+    [
+      "Option A: [[Goregirdle]] (2 ex)",
+      "Defend with 200% of Armour (+10–20 Life Regen/s), hard-capped at 50% max Phys DR"
+    ],
+    [
+      "Option B: [[Soul Tether]] (1 ex)",
+      "Excess Life Recovery from Leech overflows to ES — offsets constant 5% max ES/s drain"
+    ],
+    [
+      "Scale Leech cleanly",
+      "Pair [[Soul Tether]] with steady Life Leech (skip [[Vaal Pact]] unless comfortable with Leech-only Life)"
+    ]
+  ],
+  "mechanics": [
+    "[[Goregirdle]] shines on <b>hybrid/medium-Armour</b> characters facing packs of small-to-medium hits (effectively doubling Armour mitigation before the <code>50% PDR</code> ceiling kicks in).",
+    "[[Soul Tether]] turns surplus Life Leech into a regenerating Energy Shield buffer on Life/ES hybrids (<code>+40–60 ES</code>, <code>+20–30 Int</code>) for just 1 ex."
+  ],
+  "caveats": [
+    "[[Goregirdle]]'s <code>50% max PDR</code> cap is weaker against giant pinnacle Physical slams than true high-Armour scaling — layer Block, Endurance Charges, or Phys-taken-as-Elemental!",
+    "[[Soul Tether]] drains <code>5% of maximum ES per second</code> continuously (never pair with [[Chaos Inoculation]] unless you maintain nonstop Leech, and beware intermission phases!)."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

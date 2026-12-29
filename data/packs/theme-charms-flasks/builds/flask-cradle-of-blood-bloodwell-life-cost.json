@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-cradle-of-blood-bloodwell-life-cost",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cradle of Blood + Karui Artefacts Bloodwell Engine",
+  "short": "Turn upfront Life costs into Bloodwell (8–12s) via Cradle of Blood (1.0.0 new, ~1.34 div) and Master at Arms Karui Artefacts (+15% Life Cost as Phys).",
+  "classes": [
+    "Duelist",
+    "Witch",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Blood Mage",
+    "Pathfinder"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0–1.0.0c (hidden 1 use/s cap!). Cached 2026-12-29: Cradle of Blood 497.9 ex (~1.34 div). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 New",
+    "Bloodwell",
+    "Life Cost"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Cradle of Blood",
+    "Karui Artefacts",
+    "Bloodwell"
+  ],
+  "keyUniques": [
+    "Cradle of Blood"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Witch",
+    "Blood Mage",
+    "Ranger",
+    "Pathfinder",
+    "Cradle of Blood",
+    "Karui Artefacts",
+    "Bloodwell",
+    "Prized Pain"
+  ],
+  "flow": [
+    [
+      "Spend Life upfront on skills",
+      "[[Cradle of Blood]] gains 2–5 charges per 1% max Life in upfront Skill Cost (200–400% max charges)"
+    ],
+    [
+      "Press at 0+ charges for [[Bloodwell]]",
+      "Consumes all charges (requires no minimum charge) to grant [[Bloodwell]] for 8–12s"
+    ],
+    [
+      "Double-dip on [[Master at Arms]]",
+      "[[Karui Artefacts]]: +200 Life, +15% of Attack Life Cost as added Phys, Mana Flask -> 4s Guard!"
+    ]
+  ],
+  "mechanics": [
+    "Added in <code>1.0.0</code>, [[Cradle of Blood]] replaces a Mana Flask completely (<code>No Mana Recovery</code>) — perfect for Blood Mage / Master at Arms / Blood Magic builds that pay Life upfront anyway and want high [[Bloodwell]] uptime.",
+    "On [[Master at Arms]], [[Karui Artefacts]] turns those exact same Life costs into <code>15% added Physical damage</code> while keeping Mana Flask Guard tech accessible when you swap setups."
+  ],
+  "caveats": [
+    "<b>Hidden <code>1.0.0c</code> cap:</b> [[Cradle of Blood]] can only be used <b>once per second</b> — this restriction is <i>not shown</i> on the in-game tooltip yet!",
+    "<code>No Mana Recovery</code> bricks non-Life-cost skills unless you run Blood Magic or pure Life-cost casting. Also verify exact [[Bloodwell]] scaling values inside the game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

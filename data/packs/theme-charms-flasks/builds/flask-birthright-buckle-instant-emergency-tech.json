@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-birthright-buckle-instant-emergency-tech",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Birthright Buckle Instant Low-Life/Low-Mana Emergency Belt",
+  "short": "1-ex belt turns Life Flasks instant on Low Life and Mana Flasks instant on Low Mana — with +20–30% charges gained and zero recovery-rate loss.",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Blood Mage",
+    "Witchhunter"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "chaos"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (also seen on theBAUBAU L92 Stormweaver in builds.sqlite, though only 6.4k EHP — not cited as proof). Cached 2026-12-29: Birthright Buckle 1.0 ex, Revered Resin 1.0 ex, Briskwrap 1.0 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Flask Engine",
+    "Emergency"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Birthright Buckle",
+    "Revered Resin",
+    "Briskwrap"
+  ],
+  "keyUniques": [
+    "Birthright Buckle",
+    "Revered Resin",
+    "Briskwrap"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Witch",
+    "Blood Mage",
+    "Mercenary",
+    "Witchhunter",
+    "Birthright Buckle",
+    "Revered Resin",
+    "Briskwrap",
+    "Coward's Legacy",
+    "Altered Brain Chemistry"
+  ],
+  "flow": [
+    [
+      "Equip [[Birthright Buckle]] (1 ex)",
+      "10–15% reduced Flask Charges used + 20–30% increased Flask Charges gained"
+    ],
+    [
+      "Reactive instant panic recovery",
+      "Life Flasks apply instantly on Low Life; Mana Flasks apply instantly on Low Mana"
+    ],
+    [
+      "Scale flask recovery & recharge",
+      "[[Revered Resin]] (0.3–0.5 Life charges/s) + [[Briskwrap]] (40–60% inc Life/Mana recovery + Deflection)"
+    ]
+  ],
+  "mechanics": [
+    "Most instant-flask uniques cut recovery amount or force permanent downsides — [[Birthright Buckle]] keeps full recovery rate, cuts charge cost, and fires instantly specifically when you dip to Low Life (≤35%) or Low Mana (≤35%).",
+    "Works smoothly on MoM casters (instant Mana refill before a follow-up hit lands) and Blood Mage/Witchhunter Life pools without sacrificing a chest slot to [[Belly of the Beast]]."
+  ],
+  "caveats": [
+    "Cannot stop true one-shots above 35% HP, and does <b>not</b> share the belt slot with [[Coward's Legacy]] (Low Life at 75%) — pick one or the other!",
+    "Avoid pairing with [[Eternal Youth]] (<code>50% less Life Recovery from Flasks</code>) or [[Killjoy]] (<code>Flasks do not recover Life</code>)."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

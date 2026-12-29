@@ -6,12 +6,10 @@
   "title": "Bone Offering (1.0.0: 3 Impales + 5% Threshold!) + Unwilling Offering",
   "short": "1.0.0 rework made Bone Offering explode on any >5% Life hit (was 25%) and inflict 3 Impales! Pair Excision for extraction.",
   "classes": [
-    "Witch",
-    "Duelist"
+    "Witch"
   ],
   "ascendancies": [
-    "Abyssal Lich",
-    "Knight"
+    "Abyssal Lich"
   ],
   "category": "physical",
   "secondaryCategories": [
@@ -21,7 +19,7 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Not seen in sample (0/29 combined Witch/Duelist sc_trade). Cached: Kulemak's Dominion 1 ex, Guatelitzi's Ablation 4.4 ex (2026-12-29). Live poe.ninja not checked.",
+  "statusNote": "Not seen in sample (0/28 Witch sc_trade; Duelist removed — only Abyssal Lich's Unwilling Offering redirects Bone Offering to yourself). Cached: Kulemak's Dominion 1 ex, Guatelitzi's Ablation 4.4 ex (2026-12-29). Live poe.ninja not checked.",
   "tags": [
     "1.0.0 Buff",
     "Off-Meta",
@@ -42,9 +40,7 @@
   ],
   "entities": [
     "Witch",
-    "Duelist",
     "Abyssal Lich",
-    "Knight",
     "Bone Offering",
     "Unwilling Offering",
     "Kulemak's Dominion",

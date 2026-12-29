@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "flask-trap-oasis-eternal-youth-and-empty-charm",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "TRAP: Oasis / Pragmatism + Active Charms & Eternal Youth Flask Cut",
+  "short": "Oasis and Pragmatism disable using Charms entirely — Eternal Youth halves Life Flask recovery — and Legacy of Elevore lost its +1 Charm Slot in 1.0.0.",
+  "classes": [
+    "Ranger",
+    "Druid",
+    "Huntress",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Shaman",
+    "Ritualist",
+    "Disciple of Varashta"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "verified",
+  "statusNote": "Verified keystone/unique/rune traps from poe2.sqlite + patch_feed 1.0.0 (Legacy of Elevore Rune rework). Live poe.ninja not checked.",
+  "tags": [
+    "Trap",
+    "Keystone Conflict",
+    "Charms",
+    "1.0.0 Rework"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Oasis",
+    "Eternal Youth",
+    "Pragmatism",
+    "Elevore"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Ranger",
+    "Druid",
+    "Huntress",
+    "Sorceress",
+    "Oasis",
+    "Eternal Youth",
+    "Pragmatism",
+    "Elevore",
+    "Beira's Anguish",
+    "Birthright Buckle",
+    "Enduring Elixirs",
+    "Mind Phylacteries"
+  ],
+  "flow": [
+    [
+      "Take [[Oasis]] or wear [[Pragmatism]]",
+      "Charms cannot be used — bricks [[Beira's Anguish]], [[Mind Phylacteries]], and Charge Charms"
+    ],
+    [
+      "Take [[Eternal Youth]] on Life-Flask builds",
+      "50% LESS Life Recovery from Flasks cripples [[Birthright Buckle]] & [[Enduring Elixirs]]"
+    ],
+    [
+      "Chase old Rune bonuses from [[Elevore]]",
+      "1.0.0 changed Legacy of Elevore Rune to Deflect -> Random Charm (no +1 Slot or charge/s!)"
+    ]
+  ],
+  "mechanics": [
+    "[[Oasis]] (<i>\"Cannot use Charms\"</i>) and [[Pragmatism]] (<i>\"Charms cannot be used\"</i>) turn every active on-hit Charm trigger into dead slots — use [[Oasis]] only with empty-slot payoff like [[Sacred Flow]], never with [[Beira's Anguish]] or [[Valako's Roar]].",
+    "[[Eternal Youth]] cuts Flask Life Recovery by <code>50% less</code> — and note the <code>1.0.0</code> rework to the <b>Legacy of Elevore Rune</b> (now triggers a Random Charm on Deflect instead of <code>+1 Charm Slot</code> / <code>1 charge/s</code>)."
+  ],
+  "caveats": [
+    "Always read [[Pragmatism]] vs [[Elevore]] carefully: [[Pragmatism]] grants passive Wildwood Empowerment bonuses instead of active Charm triggers."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-charms-flasks-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
