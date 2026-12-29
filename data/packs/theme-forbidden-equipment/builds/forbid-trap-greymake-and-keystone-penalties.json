@@ -3,8 +3,8 @@
   "id": "forbid-trap-greymake-and-keystone-penalties",
   "legacyId": null,
   "kind": "trap",
-  "title": "Trap: Greymake -1/Lvl Drain & Rule-Breaker Keystone Taxes",
-  "short": "Greymake hits -90 to all Attributes at Level 90; Lord of the Wilds halves all Spirit + non-Minion efficiency (and blocks Unique Sceptres); Arcane Archery halves Wand stats; Trarthan Ingenuity eats 10 Mana Flask charges per throw.",
+  "title": "Trap: Greymake -1/Lvl Drain, Tabula Rasa Tax & Keystone Costs",
+  "short": "Greymake hits -90 to all Attributes at Level 90 (only 1/248,328 chars); Tabula Rasa trades an entire chest slot for 6 Jewel sockets (91/248,328); every rule-breaker Keystone halves a resource or taxes Flask charges.",
   "classes": [
     "Witch",
     "Druid",
@@ -21,7 +21,7 @@
   "round": "TH42",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Verified verbatim in poe2.sqlite (Greymake, Lord of the Wilds, Arcane Archery, Trarthan Ingenuity) and live poe.ninja (2026-12-29: Greymake 1/248,328).",
+  "statusNote": "Verified verbatim in poe2.sqlite (Greymake, Tabula Rasa, Lord of the Wilds, Arcane Archery, Trarthan Ingenuity) and live poe.ninja (2026-12-29: Greymake 1/248,328, Tabula Rasa 91/248,328).",
   "tags": [
     "Trap",
     "Wording",
@@ -30,6 +30,7 @@
   "referenceLinks": [],
   "primaryIcons": [
     "Greymake",
+    "Tabula Rasa",
     "Lord of the Wilds",
     "Arcane Archery",
     "Trarthan Ingenuity"
@@ -45,14 +46,15 @@
     "Duelist",
     "Master at Arms",
     "Greymake",
+    "Tabula Rasa",
     "Lord of the Wilds",
     "Arcane Archery",
     "Trarthan Ingenuity"
   ],
   "flow": [
     [
-      "Leveling blindly with [[Greymake]] into maps",
-      "At Level 90 its <code>-1 to all Attributes per Level</code> turns a <code>+30–50</code> roll into <b><code>-40</code> to <code>-60</code> net Str/Dex/Int</b>"
+      "Leveling blindly with [[Greymake]] or swapping into [[Tabula Rasa]]",
+      "[[Greymake]] drains <code>-90</code> all Attributes at Level 90 (`1/248,328`, needs `Astramentis`-tier offset); [[Tabula Rasa]] (`91/248,328`) gives 6 Jewel sockets with zero Life/ES/Res"
     ],
     [
       "Allocating [[Lord of the Wilds]] on a non-Minion Talisman build",
