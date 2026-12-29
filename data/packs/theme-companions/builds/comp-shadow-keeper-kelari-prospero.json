@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "comp-shadow-keeper-kelari-prospero",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Assassin Prospero's Coin + Keeper of the Flame (1.0.0c–1.0.1 Buffs)",
+  "short": "1.0.0c doubled Keeper of the Flame's AS bugfix; 1.0.1 buffed Prospero's Coin Companion dmg (50–60%) & Kelari Blind/Stun mods!",
+  "classes": [
+    "Shadow",
+    "Monk"
+  ],
+  "ascendancies": [
+    "Assassin",
+    "Acolyte of Chayula"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "TH2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=6 Shadow, n=1 Monk sc_trade). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0c Fix",
+    "1.0.1 Buff",
+    "Off-Meta",
+    "Companion",
+    "Quarterstaff"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Keeper of the Flame",
+    "Prospero's Blade",
+    "Kelari's Malediction",
+    "Kelari's Judgement"
+  ],
+  "keyUniques": [
+    "Prospero's Blade",
+    "Sylvan's Effigy"
+  ],
+  "entities": [
+    "Shadow",
+    "Monk",
+    "Assassin",
+    "Acolyte of Chayula",
+    "Keeper of the Flame",
+    "Prospero's Blade",
+    "Kelari's Malediction",
+    "Kelari's Judgement",
+    "Sylvan's Effigy",
+    "Viridi's Lead"
+  ],
+  "flow": [
+    [
+      "[[Keeper of the Flame]] (1.0.0c 2x AS fix)",
+      "Reviving Companion executes socketed Quarterstaff Skills"
+    ],
+    [
+      "[[Prospero's Blade]] / 1.0.1 Coin mods",
+      "50–60% inc Companion dmg + Kelari Blind/Stun buffs"
+    ],
+    [
+      "[[Sylvan's Effigy]] (8 ex) + [[Viridi's Lead]]",
+      "Mark amp (50–100%) + Crit sharing on attack crits"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.0c</code> fixed a huge bug where [[Keeper of the Flame]] attacked at roughly <b>half its intended Attack Speed</b>.",
+    "<code>1.0.1</code> then buffed <code>Prospero's Coin</code> rolls for [[Keeper of the Flame]] (50–60% inc Companion dmg), [[Kelari's Malediction]] (50–60% Blind Effect), and [[Kelari's Judgement]] (80–100% Stun buildup for minions). Pair with [[Sylvan's Effigy]] (~8 ex) to lift distinct Companion limits."
+  ],
+  "caveats": [
+    "<code>1.0.1</code> explicitly notes improved <code>Prospero's Coin</code> mods do <b>not</b> retroactively update existing coins.",
+    "Confirm which Quarterstaff skills give the Keeper reliable AoE + single-target uptime in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-companions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

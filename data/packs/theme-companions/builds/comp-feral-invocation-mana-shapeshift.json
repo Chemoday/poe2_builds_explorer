@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "comp-feral-invocation-mana-shapeshift",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Feral Invocation (1.0.0 Fixed): Mana-Spent Shapeshift Visages",
+  "short": "Uncovered Meta gem! Spends Mana -> gains Energy -> triggers visages executing socketed Shapeshifting Attacks (Gemling/Oracle)!",
+  "classes": [
+    "Druid",
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Oracle",
+    "Gemling Legionnaire"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/75 combined Druid/Merc sc_trade). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.0 Fix",
+    "Off-Meta",
+    "Meta Gem",
+    "Shapeshift"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Feral Invocation",
+    "Spirit Vessel",
+    "Forgotten Warden",
+    "Advanced Thaumaturgy"
+  ],
+  "keyUniques": [
+    "Forgotten Warden"
+  ],
+  "entities": [
+    "Druid",
+    "Mercenary",
+    "Oracle",
+    "Gemling Legionnaire",
+    "Feral Invocation",
+    "Spirit Vessel",
+    "Forgotten Warden",
+    "Advanced Thaumaturgy",
+    "Hysseg's Claw"
+  ],
+  "flow": [
+    [
+      "Spend Mana on Spells/Attacks",
+      "Charges [[Feral Invocation]] Energy continuously"
+    ],
+    [
+      "Trigger [[Feral Invocation]]",
+      "Creates visages performing socketed Shapeshifting Attack"
+    ],
+    [
+      "[[Spirit Vessel]] / [[Forgotten Warden]] (1 ex)",
+      "Optional Companion layer + Gemling Quality scaling"
+    ]
+  ],
+  "mechanics": [
+    "[[Feral Invocation]] turns heavy Mana spending into periodic visage bursts of socketed Bear/Werewolf/Wyvern attacks — letting spell-heavy Druid/Oracle or high-mana Gemling Legionnaire weave shapeshift strikes without manual shifting.",
+    "<code>1.0.0</code> fixed the desync bug when running a second copy of a skill socketed into [[Feral Invocation]], and updated Gemling's [[Advanced Thaumaturgy]] 20% Quality effect."
+  ],
+  "caveats": [
+    "Rare-weapon & Mana-sustain driven — check exact Energy cost per invocation and test which Shapeshifting skills work best inside [[Feral Invocation]] in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-companions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

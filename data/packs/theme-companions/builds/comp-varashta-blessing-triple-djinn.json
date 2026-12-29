@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "comp-varashta-blessing-triple-djinn",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Varashta's Blessing + Triple Djinn Self-Cast Multiplier",
+  "short": "Command Ruzhan, Kelari & Navira to stack Varashta's Blessing (137 ex) more-damage on YOUR own spells — Sonofgodn L91 Navira ref!",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta"
+  ],
+  "category": "popular",
+  "secondaryCategories": [
+    "elemental",
+    "staff",
+    "trigger"
+  ],
+  "round": "TH2",
+  "isNewPatch": true,
+  "status": "partial",
+  "statusNote": "Sample too small (n=47 Sorceress sc_trade, 2026-12-27): Sonofgodn (L91, 9.9k EHP, 330 Sp) runs Navira, the Last Mirage. Cached: Varashta's Blessing 137.1 ex (~0.37 div, 2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "Djinn",
+    "Command",
+    "Lineage Support"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Sonofgodn (Varashta L91, 9.9k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/sonofgodn-2317/Sonofgodn",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Varashta's Blessing",
+    "Ruzhan, the Blazing Sword",
+    "Kelari, the Tainted Sands",
+    "Navira, the Last Mirage"
+  ],
+  "keyUniques": [
+    "Varashta's Blessing"
+  ],
+  "entities": [
+    "Sorceress",
+    "Disciple of Varashta",
+    "Varashta's Blessing",
+    "Ruzhan, the Blazing Sword",
+    "Kelari, the Tainted Sands",
+    "Navira, the Last Mirage",
+    "Spell Cascade",
+    "Grasp of Undeath"
+  ],
+  "flow": [
+    [
+      "Command [[Ruzhan, the Blazing Sword]] + [[Kelari, the Tainted Sands]]",
+      "Invulnerable Djinn trigger Fire & Crit Sand Commands"
+    ],
+    [
+      "Command [[Navira, the Last Mirage]]",
+      "3rd distinct Command Skill + restorative blessings"
+    ],
+    [
+      "Your main Spell + [[Varashta's Blessing]]",
+      "More damage per different Command used recently (NOT on Minions!)"
+    ]
+  ],
+  "mechanics": [
+    "[[Varashta's Blessing]] (~137 ex / 0.37 div cached) supports <b>your own</b> damaging skill to deal more damage for each different Command Skill you used in the past few seconds — turning 3 invulnerable Djinn into a stacking spell multiplier.",
+    "<code>1.0.0c</code> enabled [[Spell Cascade]] on <code>Ruzhan's Brand</code> and renamed <code>Ruzhan's Trap</code> to <code>Ruzhan's Gambit</code>."
+  ],
+  "caveats": [
+    "<b>Cannot support Minion skills!</b> Link [[Varashta's Blessing]] to your player Spell (see trap card). Also button-heavy rotation on moving Pinnacle bosses.",
+    "<code>Sonofgodn</code> has only <code>9,944 EHP</code> (<code>surv: 2</code>) and wears <code>Grasp of Undeath</code> (1-HP minion tax) — prioritize ES/Chaos Res!"
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-companions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "comp-yriels-fostering-starkonja-pack",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Yriel's Fostering + Starkonja's Head Two-Companion Redirect Shell",
+  "short": "1-ex chest (2 distinct Companions + Poison/Bleed reduction) + Starkonja's (15% Hit redirect!) + Cackling Hyenas / Wolf Pack!",
+  "classes": [
+    "Huntress",
+    "Ranger",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Spirit Walker",
+    "Pathfinder",
+    "Shaman"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in sample (0/97 combined Huntress/Ranger/Druid sc_trade). Cached: Yriel's Fostering 1 ex, Starkonja's Head 1 ex, Romira's Requital 8 ex, Tangmazu's Thurible 17.5 ex (2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Companion",
+    "Defense",
+    "Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Yriel's Fostering",
+    "Starkonja's Head",
+    "Cackling Companions",
+    "Romira's Requital"
+  ],
+  "keyUniques": [
+    "Yriel's Fostering",
+    "Starkonja's Head",
+    "Romira's Requital",
+    "Tangmazu's Thurible"
+  ],
+  "entities": [
+    "Huntress",
+    "Ranger",
+    "Druid",
+    "Spirit Walker",
+    "Pathfinder",
+    "Shaman",
+    "Yriel's Fostering",
+    "Starkonja's Head",
+    "Cackling Companions",
+    "Wolf Pack",
+    "Romira's Requital",
+    "Tangmazu's Thurible",
+    "Forgotten Warden"
+  ],
+  "flow": [
+    [
+      "[[Yriel's Fostering]] (1 ex)",
+      "2 distinct Companions + 40–60% reduced Poison & Bleed duration!"
+    ],
+    [
+      "[[Cackling Companions]] + [[Wolf Pack]]",
+      "Hyena Hinder/Maim aura + Wolf Pack damage"
+    ],
+    [
+      "[[Starkonja's Head]] (1 ex) + [[Romira's Requital]] (8 ex)",
+      "15% Hit dmg redirected to Damageable Companions + Gigantic [[Tangmazu's Thurible]]"
+    ]
+  ],
+  "mechanics": [
+    "Pure 1-ex defensive companion engine solving PoE2's DoT holes: [[Yriel's Fostering]] cuts Poison & Bleed duration by 40–60% while granting +10–30 Spirit and 2 distinct Companions (without paying [[Trusted Kinship]]'s non-Companion penalty!).",
+    "Stacking [[Starkonja's Head]] (~1 ex) with [[Romira's Requital]] (~8 ex) siphons incoming Hit damage straight onto [[Tangmazu's Thurible]] (~17.5 ex) boosted Evasion/Deflection companions."
+  ],
+  "caveats": [
+    "Test in game how Hit redirection stacks with [[Forgotten Warden]] (deflection) and verify Companion survivability on Pinnacle slams (redirection lowers pet HP)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-companions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

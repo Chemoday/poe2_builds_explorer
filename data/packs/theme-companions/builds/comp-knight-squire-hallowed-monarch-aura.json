@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "comp-knight-squire-hallowed-monarch-aura",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Knight Squire + The Hallowed Monarch (1.0.1 AI + Rare Mod Steal)",
+  "short": "1.0.1 improved Summon Squire AI! Pair The Hallowed Monarch (~0.98 div) to copy slain Rare monster mods onto your geared Squire!",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH2",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (n=1 Duelist sc_trade, 2026-12-29): VbuhWithASword (L100) & ดาบเล็กแต่หรรมใหญ่ (L95) in Knight cross-check wear The Hallowed Monarch (365.9 ex / 0.98 div, 2026-12-29). Live poe.ninja not checked.",
+  "tags": [
+    "1.0.1 Buff",
+    "Off-Meta",
+    "Companion",
+    "Squire",
+    "Knight"
+  ],
+  "referenceLinks": [
+    {
+      "label": "VbuhWithASword (Knight L100, Hallowed Monarch)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/danny5907-1872/VbuhWithASword",
+      "kind": "ninja"
+    },
+    {
+      "label": "ดาบเล็กแต่หรรมใหญ่ (Knight L95, 36.4k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/JokeSoCool-7001/%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%AB%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Summon Squire",
+    "The Hallowed Monarch",
+    "Watch How I Do It",
+    "Viridi's Lead"
+  ],
+  "keyUniques": [
+    "The Hallowed Monarch",
+    "Viridi's Lead"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Summon Squire",
+    "The Hallowed Monarch",
+    "Watch How I Do It",
+    "Viridi's Lead",
+    "Honourbound",
+    "Tangmazu's Thurible"
+  ],
+  "flow": [
+    [
+      "[[Summon Squire]] (1.0.1 improved AI)",
+      "Equipped directly in the Skills Panel with weapon/skills"
+    ],
+    [
+      "[[The Hallowed Monarch]] (0.98 div)",
+      "Killing a Rare grants its mods to a Linked Minion"
+    ],
+    [
+      "[[Viridi's Lead]] + [[Watch How I Do It]]",
+      "Player Crits share Crit/Multi; Allies share weapon dmg"
+    ]
+  ],
+  "mechanics": [
+    "<code>1.0.1</code> upgraded [[Summon Squire]] AI so it uses socketed skills, attacks, and parries more intelligently. Unlike disposable skeletons, your Squire is gearable!",
+    "[[The Hallowed Monarch]] (~366 ex / 0.98 div cached) adds 150–200% Armour/ES, +10–15 all Attributes & all Ele Res, and transfers slain Rare monster modifiers to a linked Minion for mapping snowballs."
+  ],
+  "caveats": [
+    "Note: <code>VbuhWithASword</code> wears <code>Mageblood</code> and <code>The Fallen Formation</code> (excluded from starter proof). Rare-mod stealing drops off on pure add-less Pinnacle bosses.",
+    "Verify whether <code>Watch How I Do It</code> (Tactician) is ignored vs generic Knight gear; swap to [[Tangmazu's Thurible]] (17.5 ex) if Squire needs Evasion/Deflection."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-companions-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
