@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "bm-briarpatch-attack-cast-thorns",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Briarpatch Attack-to-Cast Burst (1.0.0 Overgrow)",
+  "short": "Store 1% of Physical Attack damage (up to 256 base at lv20), cast a Spell every 8s to dump Thorny Ground, and trigger 1.0.0-fixed Idol of Yeena Overgrow.",
+  "classes": [
+    "Mercenary",
+    "Druid",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Gemling Legionnaire",
+    "Shaman",
+    "Oracle",
+    "Master at Arms"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH13",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite + patch_feed 1.0.0 (Gemling Advanced Thaumaturgy Briarpatch quality = 20% more AoE; Idol of Yeena Overgrow bugfix on Briarpatch Thorny Ground) + PoB2 Data/Skills/act_str.lua & briarpatch.lua stat description (30 Spirit, 1% phys stored up to 256 at lv20, 6s duration, 8s creation delay, limit 1 patch, thorns modifiers apply to spell damage). Idol of Yeena price is uncached (kept optional, not in keyUniques). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Fix",
+    "Hybrid",
+    "Plant"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Briarpatch",
+    "Advanced Thaumaturgy",
+    "Emboldening Casts"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Gemling Legionnaire",
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "Duelist",
+    "Master at Arms",
+    "Briarpatch",
+    "Advanced Thaumaturgy",
+    "Idol of Yeena",
+    "Emboldening Casts"
+  ],
+  "flow": [
+    [
+      "Reserve [[Briarpatch]] (30 Spirit) on a Phys-Attack + Spell hybrid",
+      "Stores 1% of Physical Attack damage dealt, capped at <b>256</b> base at gem level 20"
+    ],
+    [
+      "Manually cast a Spell to deploy Thorny Ground",
+      "Expends stored damage into <b>1 patch</b> lasting <b>6s</b> (10% base crit, deals Spell damage to moving enemies; Thorns modifiers apply)"
+    ],
+    [
+      "Scale area via [[Gemling Legionnaire]] [[Advanced Thaumaturgy]]",
+      "Patch <code>1.0.0</code> changed its 20%-quality bonus to <b>20% more Area of Effect</b> (was +0.6m radius)"
+    ],
+    [
+      "Optional 1.0.0 fix: socket [[Idol of Yeena]] (price uncached)",
+      "Now works on [[Briarpatch]] Thorny Ground: 25% chance to immediately Overgrow plants entering your Presence (Sceptre socket / Boots bonded)"
+    ]
+  ],
+  "mechanics": [
+    "Unlike passive retaliation setups in <code>theme-thorns</code>, [[Briarpatch]] is an explicit <b>attack-then-spell spender</b>: deal Physical Attack damage to charge it, then self-cast any Spell to lay down moving-enemy Thorny Ground scaled by both Spell crit (10% base!) and passive Thorns modifiers (<code>thorns_damage_modifiers_apply_to_spell_damage</code>).",
+    "Two <code>1.0.0</code> updates landed on it directly: [[Gemling Legionnaire]] [[Advanced Thaumaturgy]] now gives <b>20% more Area of Effect</b> at 20 quality, and [[Idol of Yeena]]'s 25% immediate Overgrow bugfix now affects [[Briarpatch]]'s Thorny Ground.",
+    "PoB2 <code>briarpatch.lua</code> reveals the hard pacing limit: <b>8-second ground creation cooldown</b> (<code>briarpatch_ground_creation_delay_ms = 8000</code>), <b>limit 1 patch</b>, and <b>6s duration</b> — treat it as a periodic burst button inside a broader hybrid build, never as a solo clear skill."
+  ],
+  "caveats": [
+    "<b>8s creation delay</b> + <b>limit 1 patch</b> + <b>256 max stored base phys at lv20</b> cap its standalone throughput severely.",
+    "Only hits enemies that <b>move</b> inside the Thorny Ground (weak against stationary turret bosses).",
+    "[[Idol of Yeena]] has no cached price in <code>poe2scout</code>; verify Trade2 before building around Overgrow, and remember triggered spells do not spend [[Briarpatch]]."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 3,
+    "clear": 2,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-battle-mage-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

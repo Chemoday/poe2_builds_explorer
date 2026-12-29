@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "bm-shifting-rapid-casting-piano",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shifting Rapid Casting + 1.0.0 Casting Cascade Piano",
+  "short": "Patch 1.0.0 fixed Casting Cascade and Effervescent: stacked with Shifting Rapid Casting, every distinct Non-Instant Spell grants +20% increased Cast Speed.",
+  "classes": [
+    "Druid",
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Oracle",
+    "Shaman",
+    "Stormweaver",
+    "Chronomancer"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH13",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Offline + builds.sqlite concept grounded in poe2.sqlite, patch_feed 1.0.0 bugfix (Casting Cascade & Effervescent previously granted no cast speed), and PoB2 Data/Skills/sup_int.lua (Shifting Rapid Casting = 10% inc Cast Speed per unique spell in 8s; Rising Tempest = 12% more Ele per elemental type in 8s). builds.sqlite sample: 13 chars use Shifting Rapid Casting, 7 use Effervescent, 1 uses Casting Cascade (Shaman_Tornado has Mageblood). Reference link eventest has no Mageblood/Headhunter. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "1.0.0 Fix",
+    "Cast Speed",
+    "Rotation"
+  ],
+  "referenceLinks": [
+    {
+      "label": "eventest — Oracle Frostbolt w/ Shifting Rapid Casting (builds.sqlite sample)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NoIDontThinkSo-6415/eventest",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Shifting Rapid Casting",
+    "Casting Cascade",
+    "Effervescent",
+    "Rising Tempest"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "Shaman",
+    "Witch",
+    "Sorceress",
+    "Stormweaver",
+    "Chronomancer",
+    "Shifting Rapid Casting",
+    "Casting Cascade",
+    "Effervescent",
+    "Rising Tempest",
+    "The Sands of Time",
+    "Suspend in Time"
+  ],
+  "flow": [
+    [
+      "Slot [[Shifting Rapid Casting]] on your main caster skill",
+      "+10% inc Cast Speed per different non-instant Spell cast in the past 8s (<code>gemFamily: RapidCasting</code>)"
+    ],
+    [
+      "Take both 1.0.0-fixed Cast Speed notables",
+      "[[Casting Cascade]] (+6%, -15% inc Spell Damage) + [[Effervescent]] (+4%) add another +10% per distinct spell"
+    ],
+    [
+      "Rotate 4–5 distinct elemental Non-Instant Spells",
+      "5 spells = <b>+100% inc Cast Speed</b>; [[Rising Tempest]] adds +12% <b>more</b> Elemental Damage per element type used in 8s"
+    ],
+    [
+      "Optional 7 ex sprint booster: [[The Sands of Time]]",
+      "Adds +4–6% inc Cast Speed per different Non-Instant Spell Cast Recently (4s window) and triggers [[Suspend in Time]]"
+    ]
+  ],
+  "mechanics": [
+    "Patch <code>1.0.0</code> fixed a bug where [[Casting Cascade]] and [[Effervescent]] granted <b>zero</b> Cast Speed — making multi-spell rotation casting actually pay off for the first time.",
+    "PoB2 <code>Data/Skills/sup_int.lua</code> confirms [[Shifting Rapid Casting]] gives <b>+10% inc Cast Speed per unique spell in the last 8s</b> and excludes <code>Instant</code>, <code>FixedCastTime</code>, and <code>NoAttackOrCastTime</code> skills.",
+    "Adding [[Rising Tempest]] (<b>12% more Elemental Damage</b> per elemental type of skill used in past 8s, <code>sup_int.lua</code>) turns a Fire/Cold/Lightning rotation into a clean Cast Speed + more-damage loop with zero mandatory uniques."
+  ],
+  "caveats": [
+    "[[Casting Cascade]] imposes <b>15% reduced Spell Damage</b> (manageable on its own, dangerous if paired with [[Crown of Eyes]]).",
+    "Optional [[The Sands of Time]] (7 ex, poe2scout 2026-12-29) carries <b>70% reduced Spirit</b> and only counts Spells cast <b>Recently (4s)</b>, not 8s.",
+    "Mana burn climbs sharply at +80–100% Cast Speed; triggered spells never increment any of these counters."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-battle-mage-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

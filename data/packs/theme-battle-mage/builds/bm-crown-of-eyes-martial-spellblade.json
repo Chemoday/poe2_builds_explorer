@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "bm-crown-of-eyes-martial-spellblade",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Crown of Eyes + Spellblade + Threaded Light",
+  "short": "Pair a 1-hand Martial Weapon with Threaded Light Focus, Spellblade, and Conjurer's Catalyst so Crown of Eyes feeds Spirit-scaled Spell Damage straight into Attacks.",
+  "classes": [
+    "Shadow",
+    "Ranger",
+    "Witch",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Pathfinder",
+    "Lich",
+    "Ritualist"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH13",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Crown of Eyes, Spellblade grp=1630 near Shadow 12 / Ranger 16 / Witch 16, Conjurer's Catalyst grp=1654 near Ranger 13 / Shadow 13 / Witch 19, Threaded Light Woven Focus, Martial Weapons & Foci keywords). Prices (poe2scout 2026-12-29): Crown of Eyes 100 ex (0.26 div), Threaded Light 1 ex (0.00 div). Distinct from attr-gemling-strength-triple-dip (Irongrasp/Iron Will) and hunt-ritualist-mace-strike-lowlife-empyrean (Twisted Empyrean). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Hybrid",
+    "Budget",
+    "Spirit Scaling"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Crown of Eyes",
+    "Spellblade",
+    "Conjurer's Catalyst",
+    "Threaded Light"
+  ],
+  "keyUniques": [
+    "Crown of Eyes",
+    "Threaded Light"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Ranger",
+    "Pathfinder",
+    "Witch",
+    "Lich",
+    "Huntress",
+    "Ritualist",
+    "Crown of Eyes",
+    "Spellblade",
+    "Conjurer's Catalyst",
+    "Threaded Light",
+    "Emboldening Casts",
+    "Irongrasp",
+    "Twisted Empyrean"
+  ],
+  "flow": [
+    [
+      "Equip a 1-hand Martial Weapon + [[Threaded Light]] Focus",
+      "Foci are off-hand armour items; [[Threaded Light]] grants 8–12% inc Spell Damage per 10 Spirit"
+    ],
+    [
+      "Put on [[Crown of Eyes]] (~0.26 div)",
+      "All <b>increases and reductions</b> to Spell Damage now apply to your Attack hits"
+    ],
+    [
+      "Grab [[Spellblade]] + [[Conjurer's Catalyst]] in Shadow/Ranger space",
+      "+40% and +30% inc Spell Damage while wielding a Martial Weapon = <b>+70% Attack Damage</b> from 2 notables"
+    ],
+    [
+      "Scale Spirit on chest/amulet/tree",
+      "200 Spirit on a max-roll [[Threaded Light]] converts into <b>+240% inc Damage</b> for both Spells and Attacks"
+    ]
+  ],
+  "mechanics": [
+    "Unlike existing Atlas [[Crown of Eyes]] builds ([[Irongrasp]] <code>Iron Will</code> Strength-stacking or [[Twisted Empyrean]] mana-stacking), this shell stays cheap (~0.26 div core) by stacking <b>Spirit</b> into [[Threaded Light]] (1 ex, 8–12% inc Spell Damage per 10 Spirit) alongside a 1-hand Martial Weapon (Spear, Mace, Sword, Dagger, Flail, Axe, or Claw).",
+    "Both [[Spellblade]] (40% inc, +10 Dex, 12 nodes from [[Shadow]]) and [[Conjurer's Catalyst]] (30% inc, +10 Int, 13 nodes from [[Ranger]]/[[Shadow]]) sit right next to each other and turn on continuously while wielding any Martial Weapon.",
+    "Optional hybrid twist: weave Non-Instant Spells with [[Emboldening Casts]] while your Attack benefits simultaneously from Spirit and Spell Damage scaling (avoid double-counting reductions)."
+  ],
+  "caveats": [
+    "[[Crown of Eyes]] only converts <b>increases and reductions</b> — never <code>more</code> Spell Damage multipliers.",
+    "[[Threaded Light]] takes your off-hand slot (no Buckler/Shield/Quiver), so survivability must come from ES, Evasion, or Leech; also gives -10% Fire Res on [[Crown of Eyes]].",
+    "High-Spirit + high-ES rares can push budget past starter tier (1–5 div baseline assumes ordinary rares)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-battle-mage-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

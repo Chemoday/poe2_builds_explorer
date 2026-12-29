@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "bm-nocturne-parry-arcane-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Nocturne + Arcane Parry 50% More Spell Caster",
+  "short": "Turn a 1-ex Wooden Buckler's attack-breaking mod into a caster nuke: Nocturne flips Parried to 50% more Spell Damage for 4s base, spread AoE via Arcane Parry.",
+  "classes": [
+    "Duelist",
+    "Huntress",
+    "Witch",
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Amazon",
+    "Disciple of Varashta",
+    "Stormweaver"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH13",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite (Nocturne, Parried keyword = 50% more / 2s base, Bastion of Light, Full Counter, Off-Balancing Retort, Reprisal, Knight of Chitus, Consistent Intake, Weapon Mastery: Determination) + patch_feed 1.0.0 (multiplicative duration bugfix on Parried; Frenzied Riposte disables Parried) + PoB2 Data/Skills/act_str.lua (Arcane Parry = 30 Spirit, 4s repeat interval scaled by CDR). Price (poe2scout 2026-12-29): Nocturne 1 ex (0.00 div). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Budget",
+    "Parry",
+    "Burst"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Nocturne",
+    "Parry",
+    "Arcane Parry",
+    "Bastion of Light"
+  ],
+  "keyUniques": [
+    "Nocturne"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Huntress",
+    "Amazon",
+    "Witch",
+    "Sorceress",
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Nocturne",
+    "Parry",
+    "Arcane Parry",
+    "Bastion of Light",
+    "Full Counter",
+    "Off-Balancing Retort",
+    "Reprisal",
+    "Knight of Chitus",
+    "Consistent Intake",
+    "Weapon Mastery: Determination",
+    "Frenzied Riposte"
+  ],
+  "flow": [
+    [
+      "Run [[Nocturne]] (1 ex) in Set 1 or caster off-hand",
+      "Flips [[Parry]]'s debuff from 50% more Attack Damage to <b>50% more Spell Damage</b> and doubles base duration (2s -> 4s)"
+    ],
+    [
+      "Enable [[Arcane Parry]] (30 Spirit)",
+      "Every 4s (scaled by CDR), your next Parry fires <code>Arcane Wave</code>, applying <b>Parried</b> in an AoE and granting Mana Leech"
+    ],
+    [
+      "Optional: grab [[Bastion of Light]] for Raise Shield procs",
+      "Raise Shield inflicts Parried on Hit and Blinds enemies 3m ahead every 0.25s while Blocking"
+    ],
+    [
+      "Scale magnitude & window, then dump your burst Spell",
+      "[[Reprisal]] (+25%), [[Knight of Chitus]] (+15%), [[Consistent Intake]] (+15%) boost debuff magnitude; [[Full Counter]] / [[Off-Balancing Retort]] (+30% duration each) and [[Weapon Mastery: Determination]] (+1s flat) extend the window"
+    ]
+  ],
+  "mechanics": [
+    "Atlas trap card <code>hunt-trap-tyrannys-grip-and-nocturne-parry</code> correctly warns Attack builds off [[Nocturne]] — for a <b>battle-mage caster</b>, that exact line (<i>\"Parried enemies take more Spell Damage instead of more Attack Damage\"</i>) turns a 1-ex Wooden Buckler into a huge multiplicative burst debuff.",
+    "PoE2's <code>Parried</code> keyword gives <b>50% more</b> damage taken for <b>2s</b> base; [[Nocturne]]'s 100% increased Parried Debuff Duration immediately raises it to <b>4s</b> (and <code>1.0.0</code> fixed multiplicative Skill Effect Duration modifiers not applying to Parried).",
+    "With [[Arcane Parry]] (30 Spirit, <code>4000 ms</code> repeat interval scaled by Cooldown Recovery Rate in <code>act_str.lua</code>), a single Parry tags an entire pack with <code>Arcane Wave</code> so you can swap to your main Spell burst."
+  ],
+  "caveats": [
+    "[[Parry]] builds <b>Heavy Stun</b> on you (you cannot Evade a hit you could parry; Evasion instead grants chance to avoid the Heavy Stun buildup) — risky against slams.",
+    "Requires an enemy to swing into your Buckler (awkward against DoT-only or stationary bosses); [[Nocturne]] also replaces a spell-damage Focus or +levels shield.",
+    "Do <b>not</b> link [[Frenzied Riposte]] — patch <code>1.0.0</code> changed it so <i>Supported Skills cannot apply Parried</i>."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-battle-mage-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "bm-emboldening-enhancing-rotation",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Emboldening Casts + Enhancing Attacks Rotation",
+  "short": "Weave different Non-Instant Spells and Attacks within 8s/4s to double-dip cluster grp=221 and Equilibrium, optionally split across 100 Weapon Set points on Witchhunter.",
+  "classes": [
+    "Druid",
+    "Witch",
+    "Mercenary",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Oracle",
+    "Witchhunter",
+    "Titan"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH13",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Offline concept grounded in poe2.sqlite passive_nodes (Emboldening Casts & Enhancing Attacks grp=221, nearest Druid 15 / Witch 19 / Warrior 19; Equilibrium grp=259, nearest Druid/Warrior 17; Weapon Master = 100 Weapon Set Passive Skill Points). builds.sqlite sample has 9 chars with Equilibrium (mostly caster-heavy, e.g. hc_ssf Tati_OOMa Oracle), not verified as full Attack+Spell alternation. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Hybrid",
+    "Weapon Swap",
+    "Alternation"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Emboldening Casts",
+    "Enhancing Attacks",
+    "Equilibrium",
+    "Weapon Master"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "Witch",
+    "Mercenary",
+    "Witchhunter",
+    "Warrior",
+    "Titan",
+    "Emboldening Casts",
+    "Enhancing Attacks",
+    "Equilibrium",
+    "Weapon Master"
+  ],
+  "flow": [
+    [
+      "Open with 2–3 distinct Non-Instant Spells",
+      "[[Emboldening Casts]] grants +12% inc Attack Damage per different Non-Instant Spell used in the past 8s"
+    ],
+    [
+      "Follow with 2–3 distinct Non-Instant Attacks",
+      "[[Enhancing Attacks]] grants +12% inc Spell Damage per different Non-Instant Attack used in the past 8s"
+    ],
+    [
+      "Bridge both halves with [[Equilibrium]]",
+      "+30% inc Attack Damage if Cast a Spell Recently (4s) and +10% inc Cast Speed if Attacked Recently (4s)"
+    ],
+    [
+      "Auto-swap Weapon Sets seamlessly",
+      "[[Witchhunter]] [[Weapon Master]] unlocks 100 Weapon Set Passive Skill Points to specialize Set 1 (Attack) and Set 2 (Spell)"
+    ]
+  ],
+  "mechanics": [
+    "[[Emboldening Casts]] and [[Enhancing Attacks]] sit together in the same passive cluster (<code>grp=221</code>: 15 nodes from [[Druid]], 19 from [[Witch]] / [[Warrior]]), with [[Equilibrium]] nearby (<code>grp=259</code>: 17 nodes from [[Warrior]] / [[Druid]]).",
+    "PoE2's <code>Weapon Sets</code> auto-swap whenever you press a skill bound to your other set, so Martial Attack Set 1 and Wand/Staff/Focus Set 2 alternate without a manual swap button. [[Witchhunter]] [[Weapon Master]] turns <b>100 Passive Skill Points</b> into Weapon Set points, letting both trees stay tight.",
+    "Example loop: 3 distinct Non-Instant Spells + 2 distinct Non-Instant Attacks = <b>+36% inc Attack Damage</b>, <b>+24% inc Spell Damage</b>, plus [[Equilibrium]]'s <b>+30% inc Attack Damage</b> and <b>+10% inc Cast Speed</b>."
+  ],
+  "caveats": [
+    "Heavy button count and gem-socket pressure; scaling Attack flat damage and Spell gem levels on the same gear is harder than single-skill scaling.",
+    "Only <b>manually used Non-Instant</b> skills count — triggered procs and Instant buffs give 0 stacks.",
+    "Does not use Heavy Stun loops; pure spell/attack cadence."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-battle-mage-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

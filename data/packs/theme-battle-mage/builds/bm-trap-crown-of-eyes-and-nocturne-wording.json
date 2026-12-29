@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "bm-trap-crown-of-eyes-and-nocturne-wording",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Crown of Eyes Ignores \"More\", Wands Aren't Martial",
+  "short": "Three classic battlemage traps: Crown of Eyes skips more Spell Damage (and forwards reductions), Wands/Staves/Sceptres fail Spellblade, and Nocturne gives 0% to Explosive Concoction.",
+  "classes": [
+    "Shadow",
+    "Witch",
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Infiltrator",
+    "Lich",
+    "Pathfinder",
+    "Ritualist"
+  ],
+  "category": "trap",
+  "round": "TH13",
+  "isNewPatch": false,
+  "status": "verified",
+  "statusNote": "Verified verbatim in poe2.sqlite: Crown of Eyes ('Increases and Reductions to Spell damage also apply to Attacks'), Screamcatcher ('more Spell Damage'), Shattered Moon ('more Spell Cold Damage'), Eldritch Empowerment ('30% more Damage'), Casting Cascade ('15% reduced Spell Damage'), Martial Weapons keyword (excludes Wands/Staves/Sceptres), Explosive Concoction ('Fire Attack damage', 1.0.0 Added Attack Damage effectiveness), and Frenzied Riposte (1.0.0: 'Supported Skills cannot apply Parried').",
+  "tags": [
+    "Trap",
+    "Wording",
+    "1.0.0 Change"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Crown of Eyes",
+    "Nocturne",
+    "Screamcatcher",
+    "Spellblade"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Witch",
+    "Lich",
+    "Ranger",
+    "Pathfinder",
+    "Huntress",
+    "Ritualist",
+    "Crown of Eyes",
+    "Screamcatcher",
+    "Shattered Moon",
+    "Eldritch Empowerment",
+    "Casting Cascade",
+    "Spellblade",
+    "Conjurer's Catalyst",
+    "The Whispering Ice",
+    "The Sands of Time",
+    "Nocturne",
+    "Parry",
+    "Explosive Concoction",
+    "Frenzied Riposte"
+  ],
+  "flow": [
+    [
+      "[[Crown of Eyes]] + <code>more</code> Spell Damage",
+      "[[Screamcatcher]] (83–97% more), [[Shattered Moon]] (51–63% more Cold), and [[Eldritch Empowerment]] (30% more) grant <b>0%</b> to Attacks — while [[Casting Cascade]]'s <b>15% reduced Spell Damage</b> DOES reduce Attacks"
+    ],
+    [
+      "[[Spellblade]] / [[Conjurer's Catalyst]] on a caster weapon",
+      "PoE2's <code>Martial Weapons</code> list excludes Wands, Staves ([[The Whispering Ice]]), and Sceptres ([[The Sands of Time]]) -> <b>0% bonus</b>"
+    ],
+    [
+      "[[Nocturne]] on [[Explosive Concoction]] + [[Frenzied Riposte]]",
+      "[[Explosive Concoction]] is a <b>Fire Attack</b> (100–408% Added Attack Damage effectiveness in 1.0.0), so [[Nocturne]]'s Spell-only Parried swap gives <b>0%</b>; [[Frenzied Riposte]] (1.0.0) also prevents applying Parried"
+    ]
+  ],
+  "mechanics": [
+    "<b>1. [[Crown of Eyes]] wording:</b> <i>\"Increases and Reductions to Spell damage also apply to Attacks.\"</i> It never transfers <code>more</code> multipliers ([[Screamcatcher]], [[Shattered Moon]], [[Eldritch Empowerment]]) and faithfully transfers <b>reductions</b> like [[Casting Cascade]]'s 15% reduced Spell Damage straight onto your attacks.",
+    "<b>2. <code>Martial Weapons</code> exclusion:</b> Axes, Bows, Claws, Crossbows, Daggers, Flails, Maces, Quarterstaves, Spears, Swords, Talismans, and Traps count. <b>Wands, Staves, and Sceptres do not</b> — so [[Spellblade]] (40%) and [[Conjurer's Catalyst]] (30%) stay completely dead on pure caster weapons.",
+    "<b>3. [[Nocturne]] + [[Explosive Concoction]] mismatch:</b> Even though a cached guide carries [[Nocturne]], [[Explosive Concoction]] deals <b>Fire Attack damage</b> (explicitly buffed with 100–408% Added Attack Damage effectiveness in <code>1.0.0</code>), so flipping <code>Parried</code> to Spell Damage removes its damage buff entirely. Patch <code>1.0.0</code> also made [[Frenzied Riposte]] unable to apply <code>Parried</code>."
+  ],
+  "caveats": [
+    "[[Crown of Eyes]] still converts <i>all</i> flat/scaled increases (like [[Threaded Light]], [[Spellblade]], [[Conjurer's Catalyst]]) cleanly — just filter out <code>more</code>-only uniques and negative <code>reduced</code> notables.",
+    "Remember the weapon-set rule if swapping: [[Spellblade]] only turns on during the weapon set that holds a Martial Weapon."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-battle-mage-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
