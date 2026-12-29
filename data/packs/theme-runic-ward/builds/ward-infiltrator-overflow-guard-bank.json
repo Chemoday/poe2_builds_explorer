@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-infiltrator-overflow-guard-bank",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Guard Bank",
+  "short": "Overfill the ward, drink a flask, and half of it comes back as double Guard.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 1 of 16,906 Infiltrators has both Olroth's Resolve and Animus Exchange, 140 use the flask (poe.ninja, 2026-12-29). Not opened. Cached price of the flask: 17 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Guard",
+    "Tanky",
+    "Flask"
+  ],
+  "primaryIcons": [
+    "Olroth's Resolve",
+    "Animus Exchange",
+    "Target: Cadigan's Forge"
+  ],
+  "keyUniques": [
+    "Olroth's Resolve"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Olroth's Resolve",
+    "Animus Exchange",
+    "Target: Cadigan's Forge"
+  ],
+  "flow": [
+    [
+      "[[Target: Cadigan's Forge]] + Runeforged armour",
+      "1,000 or more Runic Ward"
+    ],
+    [
+      "[[Animus Exchange]]",
+      "Life becomes ward and can Overflow to 150%"
+    ],
+    [
+      "[[Olroth's Resolve]] ends",
+      "Lose 50% of current ward"
+    ],
+    [
+      "Gain 200% of that as Guard",
+      "1,500 ward becomes 1,500 Guard for 10 s"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0 rewrote the flask: it now counts <b>current</b> ward, not maximum. That makes Overflow (up to 1.5 times maximum) worth real protection.",
+    "[[Animus Exchange]] spends up to 800 Life at gem level 20 and returns 70% of it as ward, every 4 seconds. The flask itself heals the Life instantly.",
+    "Guard takes Hits before Life and Energy Shield. Runic Ward waits behind them for the hit that would kill you. The two layers do not overlap."
+  ],
+  "caveats": [
+    "Guard cannot exceed 200% of your maximum Life, so 750 Life is the minimum for this example.",
+    "The conversion happens when the flask effect <b>ends</b>. Press it before the dangerous phase, not during it.",
+    "Only one Guard buff counts at a time: the stronger one stays."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

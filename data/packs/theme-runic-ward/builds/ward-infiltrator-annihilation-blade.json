@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-infiltrator-annihilation-blade",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Pay 50 Ward, Hit for 50 More",
+  "short": "A weapon rune turns 5% of your maximum Runic Ward into flat Physical damage on every attack, one to one.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "16 of 16,906 Infiltrators use Runic Infusion (poe.ninja, 2026-12-29). 1 opened. Runes and alloys cannot be filtered on the ladder, so the rarity of the full combo is unknown. Cached price of the rune: 26 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Rune",
+    "Flat Damage",
+    "Burst"
+  ],
+  "primaryIcons": [
+    "Target: Cadigan's Forge",
+    "Remnants of Kalguur",
+    "Runic Infusion"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Target: Cadigan's Forge",
+    "Remnants of Kalguur",
+    "Runic Infusion",
+    "Whirling Blades"
+  ],
+  "flow": [
+    [
+      "[[Target: Cadigan's Forge]]",
+      "Ward from Armour, Evasion and Energy Shield on your body armour"
+    ],
+    [
+      "Warding Rune of Annihilation",
+      "Spend 5% ward, add the same amount as Physical"
+    ],
+    [
+      "Fast dagger or claw hits",
+      "1,000 ward = +50 flat damage per hit"
+    ],
+    [
+      "[[Remnants of Kalguur]]",
+      "Kills and Immobilise return ward"
+    ]
+  ],
+  "mechanics": [
+    "The rune is four times more efficient than [[Runic Infusion]]: that support costs 20% of maximum ward and adds a quarter of the cost, which is the same 5%.",
+    "[[Target: Cadigan's Forge]] gives 1 ward per 5 Armour and Evasion and 2 ward per 5 Energy Shield on the body armour. Runeforged bases carry ward by themselves; Runeforged Seastorm Mantle has 344.",
+    "[[Remnants of Kalguur]] returns 205 ward per Remnant at gem level 20 and can Overflow."
+  ],
+  "caveats": [
+    "The rune says <i>if possible</i>: at an empty pool you simply lose the bonus. At 5 attacks per second you spend 25% of the pool each second, so this is burst.",
+    "Added damage is multiplied by the skill's effectiveness; use skills with high attack damage.",
+    "ENTERNALNIGHT uses [[Runic Infusion]] only on [[Whirling Blades]], not on the main attack. That says a lot about the running cost."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "ENTERNALNIGHT (Lv97 Infiltrator)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/leagueofwibu-5865/ENTERNALNIGHT",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

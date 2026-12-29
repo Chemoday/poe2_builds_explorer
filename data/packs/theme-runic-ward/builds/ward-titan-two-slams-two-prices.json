@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-titan-two-slams-two-prices",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ward for Every Slam",
+  "short": "Fist Of Kalguur pays once for a boosted slam. Concussive Runes pay only when you Heavy Stun. A Titan does both all day.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "13 of 10,018 Titans use Fist Of Kalguur, 404 (4.0%) use Concussive Runes (poe.ninja, 2026-12-29). 2 opened. Cached price of Tidebreaker: 3 ex.",
+  "tags": [
+    "Off-Meta",
+    "Slam",
+    "Heavy Stun",
+    "Aftershock"
+  ],
+  "primaryIcons": [
+    "Fist Of Kalguur",
+    "Concussive Runes",
+    "Remnants of Kalguur",
+    "Forge Hammer"
+  ],
+  "keyUniques": [
+    "Tidebreaker"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Fist Of Kalguur",
+    "Concussive Runes",
+    "Remnants of Kalguur",
+    "Forge Hammer",
+    "Sunder",
+    "Ancestral Cry",
+    "Mageblood"
+  ],
+  "flow": [
+    [
+      "[[Forge Hammer]] + [[Fist Of Kalguur]]",
+      "20% of damage as extra Physical and a rune Aftershock"
+    ],
+    [
+      "[[Sunder]] + [[Concussive Runes]]",
+      "Shockwave under every Heavy Stunned target"
+    ],
+    [
+      "[[Remnants of Kalguur]]",
+      "50% chance for a Remnant on Immobilise"
+    ],
+    [
+      "Heavy Stun is Immobilise",
+      "The stun pays for the next slam"
+    ]
+  ],
+  "mechanics": [
+    "Unlike the 20%-of-maximum supports, [[Fist Of Kalguur]] costs 150% of the <b>skill's own cost</b>. [[Forge Hammer]] costs 60 Mana, so a boosted slam takes 90 ward, however big your pool is.",
+    "[[Concussive Runes]] cost nothing until something is Heavy Stunned. _YanamiAnna_ links them to six things at once, Heralds and [[Ancestral Cry]] included.",
+    "[[Remnants of Kalguur]] now reacts to any Immobilise (1.0.0), so Titan stuns refill the pool: 205 ward, once per 3 seconds from Immobilise."
+  ],
+  "caveats": [
+    "No ward, no bonus: [[Concussive Runes]] will not trigger without enough Runic Ward.",
+    "[[Fist Of Kalguur]] allows only 1 rune Aftershock at a time.",
+    "Moredmgontitan (27.3k EHP) owns [[Mageblood]]; the ward part costs only skill gems and Spirit."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Moredmgontitan (Lv96 Titan)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ZzEnvious-3534/Moredmgontitan",
+      "kind": "ninja"
+    },
+    {
+      "label": "_YanamiAnna_ (Lv98 Titan)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/weiweiw200218-3632/_YanamiAnna_",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-acolyte-wolves-die-comets-fall",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Wolves Die, Comets Fall",
+  "short": "Wolves burn themselves to death. Each death triggers a Comet and the ward skill that infuses it.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "144 characters combine Cast on Minion Death with Powered by Verisium, 37 of 27,018 Acolytes use Skyfall (poe.ninja, 2026-12-29). 1 opened. Cached prices: The Hollow Mask 1 ex, The Whispering Ice 3 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Minion",
+    "Trigger",
+    "Cold"
+  ],
+  "primaryIcons": [
+    "Cast on Minion Death",
+    "Powered by Verisium",
+    "Wolf Pack",
+    "Eternal March"
+  ],
+  "keyUniques": [
+    "The Hollow Mask",
+    "The Whispering Ice"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Cast on Minion Death",
+    "Powered by Verisium",
+    "Wolf Pack",
+    "Eternal March",
+    "Infernal Legion I",
+    "Comet",
+    "Skyfall",
+    "The Hollow Mask",
+    "Explosive Transmutation",
+    "Kalandra's Touch"
+  ],
+  "flow": [
+    [
+      "[[Wolf Pack]] + [[Infernal Legion I]]",
+      "Minions Ignite themselves and die"
+    ],
+    [
+      "[[Cast on Minion Death]]",
+      "Gains Energy from every death"
+    ],
+    [
+      "[[Powered by Verisium]] + [[Comet]]",
+      "4 Infusions, then an infused Comet"
+    ],
+    [
+      "[[Eternal March]]",
+      "Ward revives the whole pack at once"
+    ]
+  ],
+  "mechanics": [
+    "[[Powered by Verisium]] costs 155 ward and gives 4 Verisium Infusions that count as any element, so [[Comet]] always finds the Cold Infusion it wants.",
+    "[[Eternal March]] spends ward to Revive Minions instantly. That means a new pack, new deaths and new Energy every 4 seconds.",
+    "TheFourthOne adds [[Skyfall]], [[The Hollow Mask]] and [[Explosive Transmutation]], so collected Remnants explode as well."
+  ],
+  "caveats": [
+    "[[Cast on Minion Death]] counts only <b>Persistent</b> Minions; temporary ones from [[Skyfall]] give no Energy.",
+    "Many Spirit reservations and many links. This is a level 90+ project.",
+    "The opened character owns [[Kalandra's Touch]]; the engine does not need it."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "TheFourthOne (Lv98 Acolyte of Chayula)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/PoWeRofGreeD-7404/TheFourthOne",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

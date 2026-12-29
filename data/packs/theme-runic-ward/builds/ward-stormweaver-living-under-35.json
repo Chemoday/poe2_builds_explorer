@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-stormweaver-living-under-35",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Living Below 35 Percent",
+  "short": "Leylines drain your ward and give 29% more damage. A 1 ex rune adds 25% Penetration exactly when the ward is low.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 5,517 Stormweavers use Leylines, 2 Liches as well (poe.ninja, 2026-12-29). 1 opened. Runes and alloys cannot be filtered on the ladder, so the rarity of the full combo is unknown. Cached price of the rune: 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Rune",
+    "Penetration",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "Leylines",
+    "Ice Nova"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Leylines",
+    "Ice Nova"
+  ],
+  "flow": [
+    [
+      "[[Leylines]]",
+      "29% more damage on the line, drains about 93 ward per second"
+    ],
+    [
+      "Runic Ward falls to 35%",
+      "You are on Low Runic Ward"
+    ],
+    [
+      "Warding Rune of Desperation",
+      "Spells Penetrate 25% Elemental Resistances"
+    ],
+    [
+      "Any elemental spell",
+      "Both bonuses while you stand there"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0 changed [[Leylines]] from Spell Damage to <b>all</b> damage, 10-29% more at gem levels 1-20, for 30 Spirit.",
+    "The drain is normally the price of the skill. Together with the rune it becomes the switch: with 600 Runic Ward you drop below 35% after about 6 seconds, regeneration included.",
+    "beaufort_iceingfrost plays [[Ice Nova]] with [[Leylines]] at 29.2k EHP. The rune goes into a Wand or Staff and needs only an empty socket."
+  ],
+  "caveats": [
+    "At zero ward the line disappears and returns after 8 seconds. Step off the line for a moment to stay between 1% and 35%.",
+    "Lines appear in fixed places, so this suits bosses and defended spots, not running through maps.",
+    "Low ward means the safety net is almost gone. You trade it for damage."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "beaufort_iceingfrost (Lv95 Stormweaver)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tatatomab-6329/beaufort_iceingfrost",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

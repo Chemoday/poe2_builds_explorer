@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-varashta-missing-one-point",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Always One Point Short",
+  "short": "An alloy gives a staff up to 52% of damage as extra Fire while you are missing Runic Ward. A tiny pool and one support keep it missing.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Disciple of Varashta",
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not tested in game and not in PoB2. 461 characters use Runic Extraction (poe.ninja, 2026-12-29). Runes and alloys cannot be filtered on the ladder, so the rarity of the full combo is unknown. Cached price of an Adaptive Alloy: 19 ex.",
+  "tags": [
+    "Untested idea",
+    "Alloy",
+    "Fire",
+    "Cold"
+  ],
+  "primaryIcons": [
+    "Runic Extraction",
+    "Ice Nova",
+    "Snap"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Disciple of Varashta",
+    "Stormweaver",
+    "Runic Extraction",
+    "Ice Nova",
+    "Snap"
+  ],
+  "flow": [
+    [
+      "Adaptive Alloy on a Staff",
+      "42-52% of damage as extra Fire while missing Runic Ward"
+    ],
+    [
+      "[[Runic Extraction]] on the main spell",
+      "Every cast also costs Runic Ward"
+    ],
+    [
+      "A <b>small</b> ward pool",
+      "Refills only 5% per second"
+    ],
+    [
+      "[[Ice Nova]] into [[Snap]]",
+      "Cast at least every few seconds"
+    ]
+  ],
+  "mechanics": [
+    "[[Runic Extraction]] adds a Runic Ward cost of 20% of the Mana cost. [[Ice Nova]] costs 74 Mana at gem level 20, so each cast takes about 15 Runic Ward.",
+    "With 100 maximum Runic Ward you regenerate 5 per second, so one cast keeps you <i>missing</i> for about 3 seconds. A bigger pool refills faster: here less is better.",
+    "The support has a second gift: 35% chance on kill for a Verisium Infusion, which replaces any elemental Infusion. The alloy also exists for Wands (21-26%)."
+  ],
+  "caveats": [
+    "You need some Runic Ward: one Runeforged armour base or a Ring with a Runic Alloy is enough.",
+    "The alloy replaces one modifier on the staff and is a gamble on a good item.",
+    "If the skill cannot pay its ward cost it cannot be used. Keep a second skill without the support."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

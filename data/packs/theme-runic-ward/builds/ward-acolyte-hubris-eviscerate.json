@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-acolyte-hubris-eviscerate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Eviscerate Paid in Ward",
+  "short": "Olroth's Hubris takes 20% of your maximum ward per attack. Eviscerate makes one payment last for many strikes.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Acolyte of Chayula"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 8 of 27,018 Acolytes use Olroth's Hubris, 97 characters in total (poe.ninja, 2026-12-29). 1 opened. Cached prices: support 21 ex, Greentusk 5 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Melee",
+    "Freeze",
+    "Lineage"
+  ],
+  "primaryIcons": [
+    "Eviscerate",
+    "Olroth's Hubris",
+    "Remnants of Kalguur",
+    "Runeforged Blades"
+  ],
+  "keyUniques": [
+    "Greentusk"
+  ],
+  "entities": [
+    "Monk",
+    "Acolyte of Chayula",
+    "Eviscerate",
+    "Olroth's Hubris",
+    "Remnants of Kalguur",
+    "Runeforged Blades",
+    "Lucid Dreaming",
+    "Shock and Awe"
+  ],
+  "flow": [
+    [
+      "[[Eviscerate]]",
+      "One use, many teleporting Strikes"
+    ],
+    [
+      "[[Olroth's Hubris]]",
+      "Flat Physical and Cold from the ward cost"
+    ],
+    [
+      "[[Remnants of Kalguur]] + [[Lucid Dreaming]]",
+      "Remnants have 50% increased effect"
+    ],
+    [
+      "[[Runeforged Blades]] on [[Shock and Awe]]",
+      "7 projectiles from Fully Broken Armour"
+    ]
+  ],
+  "mechanics": [
+    "The support adds 15% of the ward cost as Physical and 15% as Cold damage, and lets Physical damage build up Freeze. With 1,000 ward that is 200 paid for 30 + 30.",
+    "Paying per <b>use</b> is bad for fast attacks and good for [[Eviscerate]], where killing blows extend the skill and add more Strikes.",
+    "The Acolyte makes Remnants stronger, so each ward Remnant returns about 300 instead of 205. ShinkoConqueror runs the full package."
+  ],
+  "caveats": [
+    "Glass: 8.4k EHP with 4.6k Life on the opened level 98 character.",
+    "If you cannot pay the ward, you cannot use the skill. Remnants must keep coming.",
+    "[[Runeforged Blades]] stops the supported skill from breaking Armour, so something else has to break it."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "ShinkoConqueror (Lv98 Acolyte of Chayula)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NegativeZerox-3853/ShinkoConqueror",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

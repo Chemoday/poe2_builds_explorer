@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ward-shaman-bonded-charging-runes",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Rune That Counts Twice",
+  "short": "A Shaman reads both lines of a rune. The Charging Rune then gives regeneration in percent and in flat ward.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not tested in game. 124 of 4,955 Shamans (2.5%) use Remnants of Kalguur (poe.ninja, 2026-12-29), so ward on Shaman exists, but nothing shows the rune setup. Runes and alloys cannot be filtered on the ladder, so the rarity of the full combo is unknown. Cached price: 5 ex per rune.",
+  "tags": [
+    "Untested idea",
+    "Rune",
+    "Bonded",
+    "Sustain"
+  ],
+  "primaryIcons": [
+    "Wisdom of the Maji",
+    "Repulsion",
+    "Grim Pillars",
+    "Skyfall"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Wisdom of the Maji",
+    "Repulsion",
+    "Grim Pillars",
+    "Skyfall"
+  ],
+  "flow": [
+    [
+      "[[Wisdom of the Maji]]",
+      "Bonded lines on runes work for you"
+    ],
+    [
+      "Greater Charging Runes in armour",
+      "16% faster and +20 ward per second each"
+    ],
+    [
+      "Five of them",
+      "+100 ward per second without any pool"
+    ],
+    [
+      "[[Repulsion]], [[Grim Pillars]], [[Skyfall]]",
+      "Ward skills on repeat"
+    ]
+  ],
+  "mechanics": [
+    "Flat regeneration is the rare part. Everyone else gets 5% of the pool per second: 1,000 ward give only 50. Five runes add 100 on top, and the 80% increased rate should multiply both.",
+    "[[Repulsion]] costs 32 ward and [[Grim Pillars]] 81 at gem level 20, so about 150 per second pays for them all the time.",
+    "Other Bonded lines help too: Warding Rune of Heart regenerates up to 100% faster after hits, Warding Rune of Reinforcement adds 2% of maximum Life as ward."
+  ],
+  "caveats": [
+    "Only the Shaman gets the Bonded half. On other classes this rune is weak.",
+    "We assume increased regeneration rate applies to the flat part; check the character sheet with one rune first.",
+    "Buy the <b>Greater</b> version. Perfect Charging Runes cost about 2 div each for 5 more ward per second."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-runic-ward-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
