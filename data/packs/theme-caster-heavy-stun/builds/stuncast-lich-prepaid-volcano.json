@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-lich-prepaid-volcano",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Pay Once, Erupt for 8 Seconds",
+  "short": "Lich bonuses are paid when you cast. Volcano is cast once and then fires for 8 seconds, and a bear Slam makes it fire even more.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 4,752 Liches have Volcano together with Furious Slam, while the filter finds 13 with Volcano and 1 with Furious Slam (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Witch",
+    "Slam",
+    "Shapeshift"
+  ],
+  "primaryIcons": [
+    "Volcano",
+    "Eldritch Empowerment",
+    "Price of Power",
+    "Furious Slam",
+    "Practical Magic"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Volcano",
+    "Eldritch Empowerment",
+    "Price of Power",
+    "Furious Slam",
+    "Practical Magic",
+    "Bear's Roar",
+    "Mauling Stuns",
+    "Falling Thunder"
+  ],
+  "flow": [
+    [
+      "[[Eldritch Empowerment]]",
+      "Sacrifice 5% of Energy Shield per cast: 30% more damage"
+    ],
+    [
+      "[[Price of Power]]",
+      "A Power Charge per cast: 40% more damage"
+    ],
+    [
+      "Cast [[Volcano]] up to 3 times",
+      "The price is paid once per volcano"
+    ],
+    [
+      "[[Furious Slam]] with [[Practical Magic]]",
+      "Sets off every volcano and builds the stun"
+    ],
+    [
+      "Heavy Stun",
+      "15% more Spell damage for 8 seconds"
+    ]
+  ],
+  "mechanics": [
+    "Both Lich nodes charge per cast. A normal spell pays for one hit, a volcano pays for up to 16 of its own sprays plus one for every Slam.",
+    "Together the two nodes are 1.30 x 1.40 = <b>82% more damage</b>, before the 15% from [[Practical Magic]].",
+    "[[Furious Slam]] has 60% more Stun Buildup built in. Going between human and bear also keeps [[Bear's Roar]] active: 40% Stun Buildup after a Shapeshift, <code>d=17</code> from the Witch start.",
+    "[[Mauling Stuns]] is also <code>d=17</code>: 40% Stun Buildup within 2 metres."
+  ],
+  "caveats": [
+    "The main risk: it is not tested that the sprays keep the bonus paid at the cast. If only the first eruption gets it, the idea loses most of its damage.",
+    "Do not replace the bear with [[Falling Thunder]]: that Slam consumes your Power Charges, and [[Price of Power]] needs them.",
+    "Casting returns you to human form, and the Slam needs 0.4 seconds more after each change. Place all volcanoes first, then stay a bear."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

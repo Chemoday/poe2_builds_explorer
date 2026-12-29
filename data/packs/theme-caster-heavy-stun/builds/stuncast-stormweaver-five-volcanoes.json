@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-stormweaver-five-volcanoes",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Five Volcanoes, One Slam",
+  "short": "A Stormweaver node adds 2 to the Limit of Elemental Skills. Volcano is one of them, so a Sorceress can keep 5 instead of 3 and set them all off with one Slam.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Stormweaver"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 5,535 Stormweavers have Volcano, while the filter finds 52 Shamans and 47 Infernalists with it (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Sorceress",
+    "Slam",
+    "Limit"
+  ],
+  "primaryIcons": [
+    "Volcano",
+    "Multiplying Squalls",
+    "Falling Thunder",
+    "Practical Magic"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Volcano",
+    "Multiplying Squalls",
+    "Falling Thunder",
+    "Practical Magic",
+    "Concussive Attack",
+    "Enhancing Attacks"
+  ],
+  "flow": [
+    [
+      "[[Multiplying Squalls]]",
+      "+2 to Limit for Elemental Skills"
+    ],
+    [
+      "[[Volcano]] at gem level 20",
+      "3 + 2 = 5 volcanoes, each lasts 8 seconds"
+    ],
+    [
+      "[[Falling Thunder]] with [[Practical Magic]]",
+      "A quarterstaff Slam with a 4 metre radius over all of them"
+    ],
+    [
+      "Every volcano fires again",
+      "Up to 25 projectiles per Slam instead of 15"
+    ],
+    [
+      "Heavy Stun",
+      "15% more Spell damage for 8 seconds"
+    ]
+  ],
+  "mechanics": [
+    "[[Volcano]] is a Fire spell with a Limit. By the text of the node it gets both extra volcanoes. At gem level 10 it is 4 instead of 2.",
+    "One spray projectile deals 99-149 Fire damage at gem level 20, and every volcano also fires by itself every 0.5 seconds.",
+    "[[Falling Thunder]] fits this class: a quarterstaff needs no mace tree, and with Power Charges the Slam also throws Lightning projectiles.",
+    "On the way from the Sorceress start: [[Concussive Attack]] (<code>d=15</code>, 15% Stun Buildup) and [[Enhancing Attacks]] (<code>d=19</code>, 12% Spell damage per different attack)."
+  ],
+  "caveats": [
+    "The key point is not tested: does the node really raise the [[Volcano]] limit? Check it first, the skill tooltip shows the limit.",
+    "The Slam uses weapon damage. A caster hits weakly and fills the stun bar slowly, so look for Stun Buildup on the quarterstaff.",
+    "Placing 5 volcanoes takes time. This is a boss and Rare setup, on normal packs place one or two.",
+    "[[Volcano]] is a Strength gem. Plan the attribute on gear."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

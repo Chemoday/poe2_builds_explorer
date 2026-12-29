@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "stuncast-wizard-who-slaps",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Wizard Who Slaps",
+  "short": "Crown of Eyes makes your increased Spell damage work for attacks. So a pure caster tree is enough to stun with Staggering Palm and then finish with spells.",
+  "classes": [
+    "Sorceress",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Blood Mage"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 characters with Staggering Palm among 2,292 Chronomancers, 2,150 Disciples of Varashta and 8,220 Blood Mages. Crown of Eyes is worn by 20, 3 and 0 of them (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja refused imports that day. Cached price: 100 ex.",
+  "tags": [
+    "True Sleeper",
+    "Player request",
+    "Sorceress",
+    "Witch",
+    "Quarterstaff"
+  ],
+  "primaryIcons": [
+    "Crown of Eyes",
+    "Staggering Palm",
+    "Practical Magic"
+  ],
+  "keyUniques": [
+    "Crown of Eyes"
+  ],
+  "entities": [
+    "Sorceress",
+    "Witch",
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Blood Mage",
+    "Crown of Eyes",
+    "Staggering Palm",
+    "Practical Magic",
+    "Phased Form",
+    "Sacred Rituals",
+    "Crimson Power"
+  ],
+  "flow": [
+    [
+      "[[Crown of Eyes]]",
+      "Increased Spell damage also applies to attacks"
+    ],
+    [
+      "Quarterstaff hits",
+      "Bring the enemy to the primed level"
+    ],
+    [
+      "[[Staggering Palm]] with [[Practical Magic]]",
+      "Dash in and Heavy Stun at once"
+    ],
+    [
+      "15% more Spell damage",
+      "8 seconds to cast into a helpless target"
+    ]
+  ],
+  "mechanics": [
+    "[[Staggering Palm]] Heavy Stuns primed enemies: 40% of the bar on normal monsters, 70% on a Unique. If the first target is stunned, it jumps on to other primed targets.",
+    "Stun Buildup comes from the damage of the hit. With the helmet every increased Spell damage node near the Witch and Sorceress start also helps the stun.",
+    "Each ascendancy has its own reason to survive in melee: [[Phased Form]] on Chronomancer (30% less damage taken, then paid 4 seconds later), [[Sacred Rituals]] on Disciple of Varashta (60% of Energy Shield counts as Armour), [[Crimson Power]] on Blood Mage (more Life from the body armour).",
+    "The helmet costs about 100 ex (0.26 div). The rest is a rare quarterstaff."
+  ],
+  "caveats": [
+    "Only <i>increased</i> Spell damage is shared. The 15% <i>more</i> from [[Practical Magic]] and gem levels of spells do not help the attack.",
+    "A quarterstaff has no Spell damage or spell levels. Keep a caster weapon in the second weapon set for the damage window.",
+    "[[Phased Form]] delays damage, it does not remove it. Do not stand still after a big hit."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-caster-heavy-stun-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
