@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Assassin Prospero's Coin + Keeper of the Flame (1.0.0c–1.0.1 Buffs)",
-  "short": "An Assassin companion shell pairing Keeper of the Flame Quarterstaff attacks with Prospero's Coin buffs and Sylvan's Effigy.",
+  "short": "Pair a reviving Quarterstaff companion with Prospero's Coin buffs and room for extra companions.",
   "classes": [
     "Shadow",
     "Monk"

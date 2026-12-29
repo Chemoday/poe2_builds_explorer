@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Voll's Protector Crit-to-Power Burn Engine",
-  "short": "Generate Power Charges safely on Crits without self-Shock to fuel Raise Zombie, Spell Totem, or Monk and Druid spenders.",
+  "short": "Farm Power Charges from crits without self-Shock to fuel extra Zombies, Spell Totems, or melee bursts.",
   "classes": [
     "Witch",
     "Sorceress",

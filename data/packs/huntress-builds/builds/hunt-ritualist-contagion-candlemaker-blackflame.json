@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist Contagion + Candlemaker + Blackflame",
-  "short": "Candlemaker doubles Flammability and Blackflame flips Ignite to Chaos, letting Contagion spread Chaos DoTs boosted by three rings.",
+  "short": "Turn Fire Ignites into Chaos and spread them through packs with Contagion, boosted by three rings.",
   "classes": [
     "Huntress"
   ],

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Abyssal Lich Apparition Echo via Resonance",
-  "short": "Turn Combat Frenzy charges into Power Charges with Resonance so Abyssal Apparition replays your non-cooldown damaging Spells.",
+  "short": "Flip Frenzy into Power Charges so an Abyssal Apparition replays your damaging spells automatically.",
   "classes": [
     "Witch"
   ],

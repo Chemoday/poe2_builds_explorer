@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ritualist 1-HP Mana-Stack Mace Strike (Twisted Empyrean, n=1)",
-  "short": "A fragile one-Life Mana-stacking experiment that routes Spell multipliers from Crown of Eyes and Sacred Flame into Mace Strike.",
+  "short": "A fragile one-Life experiment that stacks Mana and routes Spell damage multipliers into Mace Strike.",
   "classes": [
     "Huntress"
   ],

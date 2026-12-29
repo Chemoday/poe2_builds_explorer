@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Heatproofing + Molten Carapace Self-Ignite Shell",
-  "short": "Reflect your own Ignites safely while Unaffected by damaging ailments, keeping Molten Carapace, Pyromancer, and Berek's Pass active.",
+  "short": "Reflect your own Ignites harmlessly while unaffected by ailments to keep Fire, Armour, and speed buffs up.",
   "classes": [
     "Warrior",
     "Druid",

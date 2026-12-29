@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Tetzlapokal's Desire: Dual Life + ES Recharge (No Flask Cut!)",
-  "short": "Add Life Recharge alongside Energy Shield Recharge on one chest without paying Eternal Youth's Life Flask recovery penalty.",
+  "short": "Let both Life and Energy Shield recharge off one chest without reducing your Life Flask recovery.",
   "classes": [
     "Witch",
     "Druid"

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Ligurium Talisman (1.0.0 Self Sacrifice) + Barkskin 15% Armour ES Shell",
-  "short": "Ligurium Talisman redirects Life Regen and Self Sacrifice into Energy Shield, while lost shield stacks Armour through Barkskin.",
+  "short": "Sacrifice Life and redirect Life Regen into Energy Shield, turning lost shield into bonus Armour.",
   "classes": [
     "Druid"
   ],

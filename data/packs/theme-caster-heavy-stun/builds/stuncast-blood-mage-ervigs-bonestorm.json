@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Blood Mage Ervig's Bonestorm (Spell Stun)",
-  "short": "A ranged spell-stun Blood Mage: channel Physical Bonestorm with Ervig's Cane to turn Curses into Daze, Heavy Stun, and Leech.",
+  "short": "Channel Bonestorm from range while curses Daze foes, letting you Heavy Stun bosses and leech back Life.",
   "classes": [
     "Witch"
   ],

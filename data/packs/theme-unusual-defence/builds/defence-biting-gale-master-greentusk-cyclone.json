@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Biting Gale: Intermittent Deflection on Endurance Charges",
-  "short": "The Biting Gale Deflects Hits while you hold Endurance Charges, though live Master at Arms refs trigger it only intermittently.",
+  "short": "Deflect every Hit while you hold Endurance Charges. The hard part is keeping the charges coming.",
   "classes": [
     "Duelist",
     "Warrior"

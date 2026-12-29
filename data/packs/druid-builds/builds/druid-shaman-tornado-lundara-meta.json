@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Tornado + Lundara's Gale + The Taming (Shaman, 30%)",
-  "short": "Wildsurge Incantation empowers Tornado while Lundara's Gale spawns projectile twisters, scaled by The Taming and Shaman Spirit.",
+  "short": "Empower Tornado to hit harder and spawn projectile twisters, scaling elemental damage with Shaman Spirit.",
   "classes": [
     "Druid"
   ],

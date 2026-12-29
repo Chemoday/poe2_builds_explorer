@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Spirit Vessel Companion Army: Forgotten Warden (1.0.0) + Sylvan's Effigy",
-  "short": "Forgotten Warden summons a Spirit Vessel that triggers Slam and Warcry effects, boosted by Shaman Spirit and Bonded Companion idols.",
+  "short": "Summon a spirit companion that triggers Slams and Warcries for you, backed by extra Shaman Spirit.",
   "classes": [
     "Druid"
   ],

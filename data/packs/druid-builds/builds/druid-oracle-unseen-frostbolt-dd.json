@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Oracle Crit Spell Shell: Entwined Realities (1.0.1) + Frostbolt / DD",
-  "short": "The core Oracle crit shell: Entwined Realities and Forced Outcome push high-crit Frostbolt or Comet spells into guaranteed crits.",
+  "short": "Oracle's crit shell: reroll missed hits until they crit, while linking distant clusters around keystones.",
   "classes": [
     "Druid"
   ],
