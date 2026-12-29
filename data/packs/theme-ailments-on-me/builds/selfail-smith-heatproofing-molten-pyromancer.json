@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "selfail-smith-heatproofing-molten-pyromancer",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Heatproofing + Molten Carapace Self-Ignite Shell",
+  "short": "Smith of Kitava's Heatproofing makes you Unaffected by Damaging Ailments — letting Ignite stay active to unlock Molten Carapace (+2% Max Fire Res, 50% Fire Dmg, 50% Armour), Pyromancer, and Berek's Pass.",
+  "classes": [
+    "Warrior",
+    "Druid",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Smith of Kitava",
+    "Shaman",
+    "Infernalist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH37",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Berek's Pass 245/248,328 (0.10%). Heatproofing (Smith of Kitava ascendancy), Molten Carapace (d=19 Druid/Warrior), Pyromancer (d=19 Druid/Witch), Flesh Withstands (d=20 Druid/Witch): passive/ascendancy nodes, not checked. Cached price: Berek's Pass 15.4 ex.",
+  "tags": [
+    "Off-Meta",
+    "Self-Ailment",
+    "Ignite",
+    "Tank"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Heatproofing",
+    "Molten Carapace",
+    "Pyromancer",
+    "Berek's Pass"
+  ],
+  "keyUniques": [
+    "Berek's Pass"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Druid",
+    "Shaman",
+    "Witch",
+    "Infernalist",
+    "Heatproofing",
+    "Molten Carapace",
+    "Pyromancer",
+    "Flesh Withstands",
+    "Berek's Pass"
+  ],
+  "flow": [
+    [
+      "Ignore Ignite damage via [[Heatproofing]]",
+      "[[Smith of Kitava]] ascendancy node: <code>Body Armour grants Unaffected by Damaging Ailments</code> (Ignite still counts as active on you!)"
+    ],
+    [
+      "Harvest defensive & Fire payoffs",
+      "[[Molten Carapace]] (<code>d=19</code> [[Warrior]]/[[Druid]]) grants <b>+2% Max Fire Res</b>, <b>50% inc Fire Dmg</b>, and <b>50% inc Armour while Ignited</b>"
+    ],
+    [
+      "Layer regen & Cast Speed",
+      "[[Berek's Pass]] (<code>15.4 ex</code>) regenerates <code>1–2%</code> max Life/s while Ignited; [[Flesh Withstands]] adds <code>30% inc Life Regen Rate</code>; [[Pyromancer]] gives <code>10% inc Cast Speed</code>"
+    ]
+  ],
+  "mechanics": [
+    "<b>Unaffected ≠ Immune:</b> unlike immunity (which prevents Ignite and shuts off every bonus), [[Heatproofing]] lets the Ignite debuff sit on you harmlessly so [[Molten Carapace]], [[Pyromancer]], [[Flesh Withstands]], and [[Berek's Pass]] stay lit.",
+    "For [[Witch]] / [[Infernalist]] or [[Druid]] / [[Shaman]] casters wanting the same cluster ([[Pyromancer]] + [[Molten Carapace]] + [[Flesh Withstands]] sit right along the upper-left [[Druid]]/[[Witch]] region, <code>d=19–20</code>), you must mitigate Ignite via high Fire Res + [[Berek's Pass]] regen instead of [[Heatproofing]]."
+  ],
+  "caveats": [
+    "Passive package only turns on <i>while Ignited</i> — against non-Fire packs and Cold/Lightning bosses it stays dark unless you run a self-Ignite source (verify current self-Ignite uniques in-game).",
+    "Single-item ladder sample only ([[Berek's Pass]] <code>245/248,328</code>); ascendancy and passive nodes were not checkable on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ailments-on-me-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

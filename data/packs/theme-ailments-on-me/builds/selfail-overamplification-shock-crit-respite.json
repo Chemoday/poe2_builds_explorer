@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "selfail-overamplification-shock-crit-respite",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Overamplification Self-Shock + Berek's Respite Crit Caster",
+  "short": "Link Overamplification (+50% Shock effect, reflects Shock back to you) to feed Berek's Respite (15–25% inc Crit Damage Bonus while Shocked) and Flesh Withstands (30% inc Mana Regen while Shocked).",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Lich",
+    "Ritualist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH37",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Overamplification 5,544/248,328 (2.2%; Stormweaver 45/5,535 = 0.81%), Berek's Respite 128/248,328 (0.05%). Flesh Withstands is a passive node, not checked. Distinct from theme-elemental-ground Tornado/Cyclone Berek cards. Cached price: Berek's Respite 30 ex.",
+  "tags": [
+    "Off-Meta",
+    "Self-Ailment",
+    "Shock",
+    "Crit Caster"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Overamplification",
+    "Berek's Respite",
+    "Flesh Withstands"
+  ],
+  "keyUniques": [
+    "Berek's Respite"
+  ],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Witch",
+    "Lich",
+    "Huntress",
+    "Ritualist",
+    "Overamplification",
+    "Berek's Respite",
+    "Flesh Withstands",
+    "Shackles of the Wretched"
+  ],
+  "flow": [
+    [
+      "Socket [[Overamplification]] on a Lightning Hit skill",
+      "Renamed from Overcharge in 1.0.0: <code>+50%</code> Shock effect, and reflects your Shocks right back to you"
+    ],
+    [
+      "Convert self-Shock into Crit & Mana Regen",
+      "[[Berek's Respite]] (<code>30 ex</code>) adds <b>15–25% inc Critical Damage Bonus while Shocked</b>; [[Flesh Withstands]] (<code>d=20</code> [[Witch]]/[[Druid]]) adds <b>30% inc Mana Regen Rate</b>"
+    ],
+    [
+      "Contain incoming damage spikes",
+      "Stack Shock reduction / high EHP pool (or cap Shock magnitude you inflict on yourself); do not leave a huge boss-level Shock active while face-tanking"
+    ]
+  ],
+  "mechanics": [
+    "[[Overamplification]] (`shock_effect_+% = 50`, `shocks_reflected_to_self` in PoB2 `sup_dex.lua`) guarantees reliable self-Shock on demand without relying on enemies to hit you with Lightning.",
+    "[[Berek's Respite]] also grants `+(10–20)` Str/Dex and `+(10–20)%` Fire/Lightning Res, making it an easy swap on any crit [[Stormweaver]] or [[Lich]] spellcaster — completely independent of its Wind/Ignited Ground line."
+  ],
+  "caveats": [
+    "<b>Lethal upside:</b> being Shocked increases the damage you take — a <code>+50%</code> amplified Shock reflected onto yourself can easily get you one-shot in high maps.",
+    "Do not blindly add [[Shackles of the Wretched]]: its 6-second Shock lockout disables [[Berek's Respite]] and [[Flesh Withstands]] most of the time, and reflects your Curses back onto you.",
+    "Single-item/gem ladder sample only ([[Berek's Respite]] <code>128/248,328</code>; [[Overamplification]] <code>45/5,535</code> on [[Stormweaver]]); combo itself not checked."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ailments-on-me-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

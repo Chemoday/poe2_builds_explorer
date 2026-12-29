@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "selfail-shackles-cycle-flesh-withstands",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Shackles of the Wretched 6s Ailment Firewall",
+  "short": "Only 8 characters on the entire ladder wear Shackles of the Wretched (0.003%): each Elemental Ailment taken triggers 6 seconds of hard immunity — letting Overamplification pulse safely at a cost.",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Lich",
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH37",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item/gem only, NOT combo, chars not opened): Shackles of the Wretched 8/248,328 (0.003%!), Overamplification 5,544/248,328 (Stormweaver 45/5,535). Flesh Withstands is a passive notable, not checked. Shackles has no cached price in prices.json so left out of keyUniques.",
+  "tags": [
+    "Ultra-Rare",
+    "Self-Ailment",
+    "Ailment Immunity",
+    "Curse-Free"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Shackles of the Wretched",
+    "Overamplification",
+    "Flesh Withstands"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Witch",
+    "Lich",
+    "Druid",
+    "Shaman",
+    "Shackles of the Wretched",
+    "Overamplification",
+    "Flesh Withstands"
+  ],
+  "flow": [
+    [
+      "Run a Curse-free hit build with [[Shackles of the Wretched]]",
+      "Gloves give <code>You cannot be Chilled/Frozen/Ignited/Shocked for 6 seconds after being...</code> — rotating immunity against all 4 Elemental Ailments"
+    ],
+    [
+      "Pair with [[Overamplification]] (+50% Shock)",
+      "Your first Shock reflects onto you, immediately triggering <b>6s of Shock immunity</b> while keeping <code>+50%</code> Shock effect on enemies"
+    ],
+    [
+      "Pick up cheap conditional bonuses",
+      "[[Flesh Withstands]] (<code>d=20</code> [[Witch]]/[[Druid]]) grants <code>+21%</code> Stun & Ailment Threshold baseline plus brief spikes on incoming Ignite, Freeze, or Shock"
+    ]
+  ],
+  "mechanics": [
+    "At <code>8/248,328</code> characters, [[Shackles of the Wretched]] is one of the rarest gloves on the ladder — mostly because players miss how cleanly it neutralizes [[Overamplification]]'s self-Shock on <b>Curse-free</b> [[Stormweaver]] / [[Shaman]] builds.",
+    "During the 6-second post-ailment immunity window, [[Overamplification]] continues delivering <b>+50% Shock effect</b> on targets without reflecting another Shock onto you."
+  ],
+  "caveats": [
+    "<b>Huge downside:</b> <code>Curses you inflict are reflected back to you</code> — do not cast Despair, Conductivity, or Hypothermia while wearing these gloves unless you invest in Curse mitigation.",
+    "You still take the <b>initial</b> ailment proc (including a brief initial Shock/Freeze hit) before the 6s immunity window starts, and you cannot sustain 100% uptime on <code>while Shocked/Ignited</code> uniques.",
+    "Single-item ladder sample only (<code>8/248,328</code>); verify exact interaction between reflected Shock and 6s immunity in-game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-ailments-on-me-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

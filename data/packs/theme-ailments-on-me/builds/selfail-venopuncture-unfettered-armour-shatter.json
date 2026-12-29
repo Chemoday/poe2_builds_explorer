@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "selfail-venopuncture-unfettered-armour-shatter",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Venopuncture + Unfettered Bleed-to-Armour Shatter",
+  "short": "Anoint Unfettered (Contempt + Envy + Despair) for Unaffected by Bleeding + 50% Armour while Bleeding, then pair with Venopuncture (1 ex, 1.0.0 Shatter on Bleeding kills) and Vale Dweller.",
+  "classes": [
+    "Huntress",
+    "Warrior",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Ritualist",
+    "Titan",
+    "Blood Mage"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH37",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Venopuncture 121/248,328 (0.05%), Icefang Orbit 116/248,328 (0.05%). Unfettered (anoint-only) and Vale Dweller are passive notables, not checked. Grounded in poe2.sqlite (which matches patch_feed 1.0.0 Venopuncture Shatter line). Cached prices: Venopuncture 1 ex, Icefang Orbit 1 ex.",
+  "tags": [
+    "Off-Meta",
+    "Self-Ailment",
+    "1.0.0 Rebalance",
+    "Bleed & Shatter"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Venopuncture",
+    "Unfettered",
+    "Icefang Orbit",
+    "Vale Dweller"
+  ],
+  "keyUniques": [
+    "Venopuncture",
+    "Icefang Orbit"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Warrior",
+    "Titan",
+    "Witch",
+    "Blood Mage",
+    "Venopuncture",
+    "Icefang Orbit",
+    "Unfettered",
+    "Vale Dweller"
+  ],
+  "flow": [
+    [
+      "Ignore Bleed damage via [[Unfettered]]",
+      "Anoint-only notable (<code>Contempt + Envy + Despair</code>): <b>Unaffected by Bleeding</b>, <code>50% inc Armour while Bleeding</code>, <code>10% inc MS while Sprinting</code>"
+    ],
+    [
+      "Double down with [[Vale Dweller]]",
+      "Adds another <code>50% inc Armour while Bleeding</code> and <code>50% reduced Magnitude of Bleeding on You</code>"
+    ],
+    [
+      "Shatter & Chill via [[Venopuncture]]",
+      "<code>1 ex</code> ring (1.0.0 rebalance): <b>Bleeding Enemies you Kill with Hits Shatter</b>, plus Hits against/while Bleeding contribute to Chill Magnitude"
+    ]
+  ],
+  "mechanics": [
+    "[[Unfettered]] is an <b>anoint-only</b> notable (`recipe: Contempt, Envy, Despair`) — accessible on any class including [[Witch]] / [[Blood Mage]] casters and [[Huntress]] / [[Ritualist]] attackers without spending tree pathing points.",
+    "Patch <code>1.0.0</code> replaced [[Venopuncture]]'s old <code>10–20% chance to inflict bleeding on Hit</code> with <b><code>Bleeding Enemies you Kill with Hits Shatter</code></b>, enabling clean corpse removal on any Bleed-capable Physical or [[Blood Mage]] Hit skill.",
+    "[[Icefang Orbit]] (<code>1 ex</code>) is the Poison twin: <code>40–60%</code> total inc Poison Magnitude (dual explicit rolls in `poe2.sqlite`) plus Chill contribution on Hits against/while Poisoned."
+  ],
+  "caveats": [
+    "[[Venopuncture]] <b>does not apply Bleeding by itself</b> in <code>1.0.0</code> — you must supply Bleed chance/skills separately.",
+    "Self-Chill from [[Venopuncture]] / [[Icefang Orbit]] slows you down if you take Hits while Bleeding/Poisoned unless mitigated or paired with [[Sierran Inheritance]] (reverse Chill!).",
+    "Single-item ladder sample only ([[Venopuncture]] <code>121/248,328</code>, [[Icefang Orbit]] <code>116/248,328</code>); [[Unfettered]] and [[Vale Dweller]] not checked."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ailments-on-me-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

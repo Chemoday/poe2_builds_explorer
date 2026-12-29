@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "selfail-sierran-flurry-chill-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sierran Inheritance Reverse-Chill + Flurry Caster",
+  "short": "Sierran Inheritance turns all incoming Hit damage into Chill on you and reverses Chill's effect into speed — pairing straight with Flurry (10% inc Cast Speed while Chilled) and 15–30% ES Recharge Rate.",
+  "classes": [
+    "Sorceress",
+    "Witch",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Stormweaver",
+    "Chronomancer",
+    "Lich",
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH37",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29, single-item only, NOT combo, chars not opened): Sierran Inheritance 201/248,328 (0.08%; Stormweaver 6/5,535 = 0.11%), Kaom's Roots 307/248,328 (0.12%). Flurry is a passive notable (d=19 from Witch/Druid), not checked. Sierran Inheritance has no cached price in prices.json so left out of keyUniques.",
+  "tags": [
+    "Off-Meta",
+    "Self-Ailment",
+    "Reverse Chill",
+    "Caster"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Sierran Inheritance",
+    "Flurry",
+    "Icefang Orbit",
+    "Venopuncture"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Sorceress",
+    "Stormweaver",
+    "Chronomancer",
+    "Witch",
+    "Lich",
+    "Druid",
+    "Shaman",
+    "Sierran Inheritance",
+    "Flurry",
+    "Icefang Orbit",
+    "Venopuncture",
+    "Kaom's Roots"
+  ],
+  "flow": [
+    [
+      "Equip [[Sierran Inheritance]]",
+      "<code>All Damage taken from Hits Contributes to Magnitude of Chill inflicted on you</code> — and <b><code>The Effect of Chill on you is reversed</code></b>"
+    ],
+    [
+      "Stack Cast Speed with [[Flurry]]",
+      "<code>d=19</code> from both [[Witch]] and [[Druid]]: <code>20% inc Cold Damage</code>, <b><code>10% inc Cast Speed while Chilled</code></b>, <code>5% reduced MS penalty</code> on Cold Skills"
+    ],
+    [
+      "Scale ES recovery on the same chest",
+      "Built-in <code>50–80% inc EV/ES</code>, <code>+30–40% Lightning Res</code>, and <b><code>15–30% inc Energy Shield Recharge Rate</code></b> (at the cost of <code>-15% Cold Res</code>)"
+    ]
+  ],
+  "mechanics": [
+    "Because [[Sierran Inheritance]] reverses Chill directly on the chest, every incoming Hit turns into a <b>positive speed boost</b> rather than a slow — without needing [[Kaom's Roots]] to cancel it.",
+    "[[Icefang Orbit]] (<code>1 ex</code>) and [[Venopuncture]] (<code>1 ex</code>) offer alternate self-Chill angles if you take Hits while Poisoned or Bleeding, and also scale Chill Magnitude from your own Hits against Poisoned/Bleeding targets."
+  ],
+  "caveats": [
+    "Penalty of <code>-15% to Cold Resistance</code> plus a unique Body Armour slot means lower raw ES ceiling than a top rare chest.",
+    "Do not rely on [[Kaom's Roots]] without testing in-game whether <code>unaffected by Slows</code> interacts awkwardly with reversed Chill — and remember Chill only exists <i>after</i> you take a Hit.",
+    "Single-item ladder sample only (<code>201/248,328</code>; [[Stormweaver]] <code>6/5,535</code>); [[Flurry]] itself not checked on poe.ninja."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ailments-on-me-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "gemini",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

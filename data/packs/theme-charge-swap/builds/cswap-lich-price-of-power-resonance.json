@@ -67,12 +67,12 @@
     "Patch <code>1.0.0</code> clarified [[Price of Power]]'s text: it strictly works on Spells that do not already consume Power Charges — no double dipping on native Power spenders."
   ],
   "caveats": [
-    "[[Combat Frenzy]] cooldown is slow for spam-casting on single-target bosses unless paired with extra-charge procs or another Frenzy/Power source.",
+    "<b>Headline risk:</b> [[Combat Frenzy]] yields only 1 Charge every <code>6.4s</code> at L17 (<code>7.3s</code> at L8), so without extra-charge procs or a long-duration prepay spell, <b>40% more Damage</b> covers only one cast every ~6 seconds.",
     "[[Resonance]] turns every Power Charge gain into Endurance — do not add [[Powertread]] or [[Redflare Conduit]] expecting extra Power Charges.",
     "Single-gem ladder sample only (<code>2/4,752</code> [[Lich]]); actual combo with [[Resonance]] was not checkable on poe.ninja."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 3,
     "boss": 2,
