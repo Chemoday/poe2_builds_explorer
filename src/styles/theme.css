@@ -868,17 +868,29 @@ a {
   color: var(--trap);
   border-color: color-mix(in srgb, var(--trap) 45%, var(--line));
 }
-.cmt-pill-works.on {
+.btn.cmt-pill {
+  font-size: 11.5px;
+  padding: 4px 10px;
+}
+.btn.cmt-pill-note.active {
+  color: var(--tech);
+  border-color: color-mix(in srgb, var(--tech) 60%, var(--line));
+  background: color-mix(in srgb, var(--tech) 14%, var(--panel));
+}
+.btn.cmt-pill-works.active {
   color: var(--detail-full);
-  border-color: color-mix(in srgb, var(--detail-full) 55%, var(--line));
+  border-color: color-mix(in srgb, var(--detail-full) 60%, var(--line));
+  background: color-mix(in srgb, var(--detail-full) 14%, var(--panel));
 }
-.cmt-pill-outdated.on {
+.btn.cmt-pill-outdated.active {
   color: var(--detail-partial);
-  border-color: color-mix(in srgb, var(--detail-partial) 55%, var(--line));
+  border-color: color-mix(in srgb, var(--detail-partial) 60%, var(--line));
+  background: color-mix(in srgb, var(--detail-partial) 14%, var(--panel));
 }
-.cmt-pill-broken.on {
+.btn.cmt-pill-broken.active {
   color: var(--trap);
-  border-color: color-mix(in srgb, var(--trap) 55%, var(--line));
+  border-color: color-mix(in srgb, var(--trap) 60%, var(--line));
+  background: color-mix(in srgb, var(--trap) 14%, var(--panel));
 }
 .sc-grid {
   display: grid;

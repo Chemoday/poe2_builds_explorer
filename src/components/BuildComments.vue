@@ -241,8 +241,8 @@ onBeforeUnmount(() => {
               v-for="tag in COMMENT_TAGS"
               :key="tag"
               type="button"
-              class="pill"
-              :class="{ on: draftTag === tag, [`cmt-pill-${tag}`]: true }"
+              class="btn btn-sm cmt-pill"
+              :class="[`cmt-pill-${tag}`, { active: draftTag === tag }]"
               @click="draftTag = tag"
             >
               {{ m.commentTags[tag] }}
