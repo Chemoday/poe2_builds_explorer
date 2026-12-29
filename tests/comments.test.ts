@@ -2,10 +2,13 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import {
+  COMMENT_AUTHOR_MAX_LENGTH,
   COMMENT_MAX_LENGTH,
+  anonymousAliasFromUid,
   canDeleteComment,
   isSafeBuildDocId,
   normalizeAuthorName,
+  resolveAuthorLabel,
   summarizeComments,
   validateCommentDraft,
 } from '../src/utils/comments'
@@ -28,10 +31,21 @@ describe('firebase comments helpers', () => {
     })
   })
 
-  it('normalizes author names and enforces delete permissions', () => {
-    expect(normalizeAuthorName('   ')).toBe('Player')
+  it('normalizes author names, derives anonymous aliases, and enforces delete permissions', () => {
+    expect(normalizeAuthorName('   ')).toBe('Anonymous')
     expect(normalizeAuthorName('Alice   Smith')).toBe('Alice Smith')
-    expect(normalizeAuthorName('a'.repeat(120))).toHaveLength(80)
+    expect(normalizeAuthorName('a'.repeat(120))).toHaveLength(COMMENT_AUTHOR_MAX_LENGTH)
+
+    const alias1 = anonymousAliasFromUid('uid-abc-123')
+    const alias2 = anonymousAliasFromUid('uid-abc-123')
+    const aliasOther = anonymousAliasFromUid('uid-xyz-999')
+    expect(alias1).toMatch(/^Exile-[0-9a-f]{4}$/)
+    expect(alias1).toBe(alias2)
+    expect(alias1).not.toBe(aliasOther)
+
+    expect(resolveAuthorLabel('   ', 'uid-abc-123')).toBe(alias1)
+    expect(resolveAuthorLabel('  My  Nick  ', 'uid-abc-123')).toBe('My Nick')
+    expect(resolveAuthorLabel('x'.repeat(60), 'uid-abc-123')).toHaveLength(COMMENT_AUTHOR_MAX_LENGTH)
 
     expect(canDeleteComment('u1', null, 'admin')).toBe(false)
     expect(canDeleteComment('u1', 'u1', '')).toBe(true)

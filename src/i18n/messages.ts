@@ -85,7 +85,9 @@ export interface Messages {
   commentsSignInGoogle: string
   commentsSigningIn: string
   commentsSignOut: string
-  commentsSignedInAs: string
+  commentsSignedInAnon: string
+  commentsNicknameLabel: string
+  commentsNicknamePlaceholder: string
   commentTagLabel: string
   commentTags: Record<'note' | 'works' | 'outdated' | 'broken', string>
   commentPlaceholder: string
@@ -218,11 +220,13 @@ export const MESSAGES: Messages = {
   commentsShow: 'Show',
   commentsHide: 'Hide',
   commentsUnconfigured: 'Comments are not configured yet (set VITE_FIREBASE_* variables to enable Google Sign-In + Firestore).',
-  commentsSignInHint: 'Sign in with Google to post a comment or tag this card.',
+  commentsSignInHint: 'Sign in with Google for spam protection. Your Google name, email, and avatar are never shown or stored.',
   commentsSignInGoogle: 'Sign in with Google',
   commentsSigningIn: 'Signing in…',
   commentsSignOut: 'Sign out',
-  commentsSignedInAs: 'Signed in as',
+  commentsSignedInAnon: 'Verified privately · posting as',
+  commentsNicknameLabel: 'Public nickname (optional):',
+  commentsNicknamePlaceholder: 'Leave empty for anonymous alias',
   commentTagLabel: 'Comment tag',
   commentTags: {
     note: 'Note',

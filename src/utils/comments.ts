@@ -2,7 +2,7 @@ export type CommentTag = 'note' | 'works' | 'outdated' | 'broken'
 
 export const COMMENT_TAGS: CommentTag[] = ['note', 'works', 'outdated', 'broken']
 export const COMMENT_MAX_LENGTH = 1000
-export const COMMENT_AUTHOR_MAX_LENGTH = 80
+export const COMMENT_AUTHOR_MAX_LENGTH = 32
 export const BUILD_ID_SAFE_RE = /^[a-zA-Z0-9._-]{1,120}$/
 
 export interface BuildComment {
@@ -30,9 +30,25 @@ export function isSafeBuildDocId(buildId: string): boolean {
 }
 
 export function normalizeAuthorName(displayName: string | null | undefined): string {
-  const cleaned = String(displayName || 'Player').replace(/\s+/g, ' ').trim()
-  if (!cleaned) return 'Player'
+  const cleaned = String(displayName || '').replace(/\s+/g, ' ').trim()
+  if (!cleaned) return 'Anonymous'
   return cleaned.slice(0, COMMENT_AUTHOR_MAX_LENGTH)
+}
+
+export function anonymousAliasFromUid(uid: string): string {
+  let hash = 0x811c9dc5
+  for (let i = 0; i < uid.length; i++) {
+    hash ^= uid.charCodeAt(i)
+    hash = Math.imul(hash, 0x01000193)
+  }
+  const hex = (hash >>> 0).toString(16).padStart(8, '0').slice(-4)
+  return `Exile-${hex}`
+}
+
+export function resolveAuthorLabel(nickname: string | null | undefined, uid: string): string {
+  const cleaned = String(nickname || '').replace(/\s+/g, ' ').trim()
+  if (cleaned) return cleaned.slice(0, COMMENT_AUTHOR_MAX_LENGTH)
+  return uid ? anonymousAliasFromUid(uid) : 'Anonymous'
 }
 
 export function validateCommentDraft(

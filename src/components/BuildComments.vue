@@ -4,8 +4,10 @@ import type { Messages } from '../i18n/messages'
 import { FIREBASE_ADMIN_UID, isFirebaseConfigured } from '../config/firebase'
 import type { BuildComment, CommentTag } from '../utils/comments'
 import {
+  COMMENT_AUTHOR_MAX_LENGTH,
   COMMENT_MAX_LENGTH,
   COMMENT_TAGS,
+  anonymousAliasFromUid,
   canDeleteComment,
   formatCommentDate,
   summarizeComments,
@@ -34,10 +36,33 @@ const posting = ref(false)
 const signingIn = ref(false)
 const deletingId = ref<string | null>(null)
 const errorMsg = ref('')
+const LS_NICK = 'poe2_build_atlas_comment_nick_v1'
+
+function readNick(): string {
+  try {
+    return localStorage.getItem(LS_NICK) || ''
+  } catch {
+    return ''
+  }
+}
+
+function writeNick(val: string) {
+  try {
+    const trimmed = val.trim().slice(0, COMMENT_AUTHOR_MAX_LENGTH)
+    if (trimmed) localStorage.setItem(LS_NICK, trimmed)
+    else localStorage.removeItem(LS_NICK)
+  } catch {
+    // Ignore storage errors
+  }
+}
+
 const draftTag = ref<CommentTag>('note')
 const draftText = ref('')
+const nickname = ref(readNick())
 const comments = ref<BuildComment[]>([])
 const user = ref<CommentUser | null>(null)
+
+const anonAlias = computed(() => (user.value ? anonymousAliasFromUid(user.value.uid) : 'Anonymous'))
 
 let unsubAuth: (() => void) | null = null
 let activeLoadToken = 0
@@ -116,7 +141,8 @@ async function handleSubmit() {
   posting.value = true
   errorMsg.value = ''
   try {
-    const created = await postBuildComment(props.buildId, user.value, draftTag.value, check.text)
+    writeNick(nickname.value)
+    const created = await postBuildComment(props.buildId, user.value, nickname.value, draftTag.value, check.text)
     comments.value = [created, ...comments.value]
     draftText.value = ''
     draftTag.value = 'note'
@@ -186,7 +212,7 @@ onBeforeUnmount(() => {
       <template v-else>
         <div class="comments-auth">
           <template v-if="user">
-            <span class="comments-user">{{ m.commentsSignedInAs }} <b>{{ user.displayName }}</b></span>
+            <span class="comments-user">{{ m.commentsSignedInAnon }} <b>{{ nickname.trim() || anonAlias }}</b></span>
             <button class="btn" @click="handleSignOut">{{ m.commentsSignOut }}</button>
           </template>
           <template v-else>
@@ -198,6 +224,18 @@ onBeforeUnmount(() => {
         </div>
 
         <form v-if="user" class="comments-form" @submit.prevent="handleSubmit">
+          <div class="comments-nick-row">
+            <label class="comments-hint" :for="`cmt-nick-${buildId}`">{{ m.commentsNicknameLabel }}</label>
+            <input
+              :id="`cmt-nick-${buildId}`"
+              v-model="nickname"
+              type="text"
+              class="comments-nick-input"
+              :maxlength="COMMENT_AUTHOR_MAX_LENGTH"
+              :placeholder="`${m.commentsNicknamePlaceholder} (${anonAlias})`"
+              @change="writeNick(nickname)"
+            />
+          </div>
           <div class="comments-tags" role="group" :aria-label="m.commentTagLabel">
             <button
               v-for="tag in COMMENT_TAGS"

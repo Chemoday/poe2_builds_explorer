@@ -1,10 +1,9 @@
 import { FIREBASE_CONFIG, isFirebaseConfigured } from '../config/firebase'
 import type { BuildComment, CommentTag } from '../utils/comments'
-import { isSafeBuildDocId, isValidCommentTag, normalizeAuthorName } from '../utils/comments'
+import { isSafeBuildDocId, isValidCommentTag, normalizeAuthorName, resolveAuthorLabel } from '../utils/comments'
 
 export interface CommentUser {
   uid: string
-  displayName: string
 }
 
 interface LazyClients {
@@ -38,10 +37,8 @@ async function getClients(): Promise<LazyClients> {
 
 function toCommentUser(user: import('firebase/auth').User | null): CommentUser | null {
   if (!user) return null
-  return {
-    uid: user.uid,
-    displayName: normalizeAuthorName(user.displayName),
-  }
+  // Intentionally never read displayName, email, or photoURL from the Google account.
+  return { uid: user.uid }
 }
 
 export async function subscribeAuthUser(onChange: (user: CommentUser | null) => void): Promise<() => void> {
@@ -79,7 +76,7 @@ export async function fetchBuildComments(buildId: string): Promise<BuildComment[
     out.push({
       id: docSnap.id,
       uid: String(data.uid || ''),
-      authorName: normalizeAuthorName(typeof data.authorName === 'string' ? data.authorName : 'Player'),
+      authorName: normalizeAuthorName(typeof data.authorName === 'string' ? data.authorName : 'Anonymous'),
       tag: isValidCommentTag(data.tag) ? data.tag : 'note',
       text: String(data.text || ''),
       createdAtMs,
@@ -91,6 +88,7 @@ export async function fetchBuildComments(buildId: string): Promise<BuildComment[
 export async function postBuildComment(
   buildId: string,
   user: CommentUser,
+  nickname: string,
   tag: CommentTag,
   text: string,
 ): Promise<BuildComment> {
@@ -99,7 +97,7 @@ export async function postBuildComment(
   const ref = fsMod.collection(db, 'builds', buildId, 'comments')
   const payload = {
     uid: user.uid,
-    authorName: normalizeAuthorName(user.displayName),
+    authorName: resolveAuthorLabel(nickname, user.uid),
     tag,
     text,
     createdAt: fsMod.serverTimestamp(),
