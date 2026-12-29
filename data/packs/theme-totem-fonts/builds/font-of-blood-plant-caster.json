@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "font-of-blood-plant-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "A Well of Blood for the Gardener",
+  "short": "Put a Totem next to you, and the hits of your plants give you Life back.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Oracle"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 1,614 Oracles use Font of Blood in any build, while 970 use Thrashing Vines. 184 characters in the whole league use Font of Blood (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Druid",
+    "Leech",
+    "Totem",
+    "Plants"
+  ],
+  "primaryIcons": [
+    "Font of Blood",
+    "Thrashing Vines",
+    "Dark Effigy",
+    "Font of Mana"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "Font of Blood",
+    "Thrashing Vines",
+    "Dark Effigy",
+    "Font of Mana",
+    "Unnamed Heartwood",
+    "Entangle"
+  ],
+  "flow": [
+    [
+      "[[Dark Effigy]] or another Totem",
+      "You need only its circle"
+    ],
+    [
+      "[[Font of Blood]]",
+      "Leech 12% of your Physical damage as Life"
+    ],
+    [
+      "[[Thrashing Vines]]",
+      "Physical spell: vines keep hitting the area"
+    ],
+    [
+      "[[Unnamed Heartwood]]",
+      "One more Totem"
+    ],
+    [
+      "[[Font of Mana]] on the second Totem",
+      "The same for Mana"
+    ]
+  ],
+  "mechanics": [
+    "The data of [[Font of Blood]] says Physical damage and does not ask for an Attack. So a Physical spell should Leech too.",
+    "[[Thrashing Vines]] and [[Entangle]] are Physical spells and work alone for 8 seconds. You can stand in the circle while they hit.",
+    "Simple count: a hit for 2,000 Physical damage gives up to 240 Life over one second, less against high level monsters.",
+    "Both Fonts are normal support gems. You need no unique item for it."
+  ],
+  "caveats": [
+    "Test first: stand in the circle with low Life and use only the vines.",
+    "Only one Life Leech works at a time, so one big hit is better than ten small ones. That is why [[Thrashing Vines]] lead here, not [[Entangle]].",
+    "You must stay within 4 metres of the Totem, and it stands about 8 seconds.",
+    "Do not convert the Physical damage of your spells to another type."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-totem-fonts-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

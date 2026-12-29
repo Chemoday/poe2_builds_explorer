@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-ammo-juggler",
+  "title": "Ammo Juggler: One Bolt Loads the Next",
+  "description": "5 crossbow builds where one type of Ammunition makes another one stronger, or where the reload itself is the damage. Combos were counted on the live poe.ninja ladder on 2026-12-29, three characters were opened. Nothing was tested in game or in PoB2.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}

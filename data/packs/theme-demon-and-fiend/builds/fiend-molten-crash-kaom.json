@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "fiend-molten-crash-kaom",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Meteor Bear",
+  "short": "Jump into a pack as a burning beast. A support adds three more burning cracks to every landing.",
+  "classes": [
+    "Warrior",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 38 characters use Molten Crash with Kaom's Madness, 8 of 9,942 Titans among them. Molten Crash itself is known: 1,176 characters (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Talisman",
+    "Bear",
+    "Fire"
+  ],
+  "primaryIcons": [
+    "Molten Crash",
+    "Fury of the King",
+    "Kaom's Madness"
+  ],
+  "keyUniques": [
+    "Fury of the King",
+    "Kaom's Madness"
+  ],
+  "entities": [
+    "Warrior",
+    "Druid",
+    "Titan",
+    "Shaman",
+    "Molten Crash",
+    "Fury of the King",
+    "Kaom's Madness",
+    "Furious Wellspring"
+  ],
+  "flow": [
+    [
+      "[[Fury of the King]]",
+      "A talisman that gives Molten Crash"
+    ],
+    [
+      "[[Molten Crash]]",
+      "Leap, two Slams, Molten Fissures"
+    ],
+    [
+      "[[Kaom's Madness]]",
+      "3 additional fissures"
+    ],
+    [
+      "Spend Rage",
+      "More fissures, up to 8"
+    ],
+    [
+      "Each fissure branches twice",
+      "The whole screen burns"
+    ]
+  ],
+  "mechanics": [
+    "The talisman brings its own weapon damage: 503-589 to 647-713 added Fire damage, for about 1 ex.",
+    "It also gives Exposure to enemies in your Presence, so you need no extra curse for that.",
+    "The jump is your movement and your attack at the same time.",
+    "A Shaman refills the Rage with [[Furious Wellspring]]."
+  ],
+  "caveats": [
+    "[[Kaom's Madness]] costs 20% of the damage, 20% of the speed and 30% of the area. It costs about 93 ex.",
+    "The jump has 0.65 seconds of added attack time since 1.0.0. Attack speed on gear is important.",
+    "The aftershocks of this skill deal 70% less damage. Do not build a Titan around them here.",
+    "Not tested: how many fissures can hit one boss at the same time."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-demon-and-fiend-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

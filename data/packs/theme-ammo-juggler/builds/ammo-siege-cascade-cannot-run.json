@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "ammo-siege-cascade-cannot-run",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Rain on Those Who Cannot Run",
+  "short": "First stop the enemies with ice or Pin. Then drop a bolt on each of them, for double damage.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician",
+    "Gemling Legionnaire"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 25 characters use Siege Cascade with Permafrost Bolts, 2 of them Tacticians. Pin is the known way: 26 of 2,792 Tacticians have Siege Cascade with Right Where We Want Them, and 2 have it with Strategic Embankments (poe.ninja, 2026-12-29). One Gemling was opened: there Siege Cascade is only a side skill. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Freeze",
+    "Pin"
+  ],
+  "primaryIcons": [
+    "Siege Cascade",
+    "Permafrost Bolts",
+    "Strategic Embankments",
+    "Siege Ballista"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Gemling Legionnaire",
+    "Siege Cascade",
+    "Permafrost Bolts",
+    "Strategic Embankments",
+    "Siege Ballista",
+    "Right Where We Want Them",
+    "Suppressing Fire"
+  ],
+  "flow": [
+    [
+      "[[Permafrost Bolts]]",
+      "Freeze the pack"
+    ],
+    [
+      "[[Right Where We Want Them]]",
+      "Or Pin: any projectile hit builds it"
+    ],
+    [
+      "[[Siege Cascade]]",
+      "One bolt near every enemy in the area"
+    ],
+    [
+      "100% more damage",
+      "Against enemies that are Immobilised"
+    ],
+    [
+      "[[Strategic Embankments]] + [[Siege Ballista]]",
+      "25% more damage against them"
+    ]
+  ],
+  "mechanics": [
+    "Immobilised means Frozen, Pinned, Heavy Stunned or Electrocuted. Any of them opens the double damage.",
+    "The explosion of [[Siege Cascade]] deals 543% of weapon damage at gem level 20, so 1086% against an enemy who cannot move.",
+    "[[Suppressing Fire]] gives a Tactician 40% more Immobilisation buildup. It helps both the ice and the Pin.",
+    "The skill finds its targets itself. You only choose the area."
+  ],
+  "caveats": [
+    "[[Siege Cascade]] cannot Freeze by itself, and it loads one bolt. Without the first gun it is a slow skill.",
+    "Bosses are Immobilised for a short time. Keep the loaded bolt for that moment.",
+    "The Embankment aura has a range: stay near your Ballista."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-ammo-juggler-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

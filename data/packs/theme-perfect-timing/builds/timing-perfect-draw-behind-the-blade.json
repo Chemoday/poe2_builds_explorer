@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "timing-perfect-draw-behind-the-blade",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hold the Sword, Block Everything",
+  "short": "While you hold the draw, all hits against you are blocked. Each hit you take also answers with a slash.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Master at Arms"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 characters in the whole league use Perfect Draw with Deadly Resolve. 31 Masters at Arms and 4 Knights use Perfect Draw (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Sword",
+    "Block",
+    "Armour"
+  ],
+  "primaryIcons": [
+    "Makoto",
+    "Deadly Resolve"
+  ],
+  "keyUniques": [
+    "Makoto"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Master at Arms",
+    "Makoto",
+    "Deadly Resolve",
+    "Weapon Mastery: Determination"
+  ],
+  "flow": [
+    [
+      "[[Makoto]]",
+      "The sword that gives Perfect Draw"
+    ],
+    [
+      "Hold the draw",
+      "Hits against you are Blocked, attackers get the Parried Debuff"
+    ],
+    [
+      "[[Deadly Resolve]]",
+      "1 stage per second of holding, up to 3"
+    ],
+    [
+      "An enemy hits you",
+      "A slash that grows with your Armour"
+    ],
+    [
+      "Release in the window",
+      "Dash and draw for 1102% of weapon damage"
+    ]
+  ],
+  "mechanics": [
+    "You can hold the draw for up to 2.5 seconds, so a boss slam can be waited out with the sword in its sheath.",
+    "The slash of [[Deadly Resolve]] does not use your weapon. At gem level 20 it gets 1% more damage for every 108 Armour: 10,800 Armour doubles it.",
+    "On a Master at Arms, [[Weapon Mastery: Determination]] keeps the Parried Debuff for one more second."
+  ],
+  "caveats": [
+    "A missed release puts the skill on an 8 second cooldown. Then you have no protection: keep a shield skill or a normal dodge ready.",
+    "[[Makoto]] deals Chaos damage to you if you do not time a skill for 4 seconds, and more every second. It costs about 4 div.",
+    "Not tested: whether a blocked hit always releases the slash."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 2,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-perfect-timing-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

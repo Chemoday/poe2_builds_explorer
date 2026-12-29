@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "fiend-savage-fury-cowards-legacy",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hungry Beast, Almost Full Life",
+  "short": "The frenzy eats your Life, and a belt says that this already counts as Low Life. You get the damage with much less danger.",
+  "classes": [
+    "Warrior",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Shaman",
+    "Oracle"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 53 characters in the whole league wear Coward's Legacy with Savage Fury, 1 of 4,984 Shamans and 0 of 9,942 Titans among them (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Talisman",
+    "Low Life",
+    "Onslaught"
+  ],
+  "primaryIcons": [
+    "Savage Fury",
+    "Coward's Legacy",
+    "Execute III",
+    "Direstrike II"
+  ],
+  "keyUniques": [
+    "Coward's Legacy"
+  ],
+  "entities": [
+    "Warrior",
+    "Druid",
+    "Titan",
+    "Shaman",
+    "Oracle",
+    "Savage Fury",
+    "Coward's Legacy",
+    "Execute III",
+    "Direstrike II",
+    "Shockwave Totem"
+  ],
+  "flow": [
+    [
+      "[[Savage Fury]]",
+      "29% more damage and Onslaught, lose 3% Life per second"
+    ],
+    [
+      "[[Coward's Legacy]]",
+      "Low Life counts from 75% of maximum Life"
+    ],
+    [
+      "Your Life falls below 75%",
+      "Low Life bonuses are on"
+    ],
+    [
+      "[[Execute III]]",
+      "30% more damage while you are on Low Life"
+    ],
+    [
+      "[[Direstrike II]]",
+      "70% increased Attack damage while you are on Low Life"
+    ]
+  ],
+  "mechanics": [
+    "Low Life is normally 35%. With the belt you keep up to three quarters of your Life and still get every bonus.",
+    "The frenzy lowers your Life by itself. You do not have to reserve or spend anything.",
+    "[[Savage Fury]] is a persistent Buff, so [[Direstrike II]] can be linked to it.",
+    "The belt costs about 17 ex."
+  ],
+  "caveats": [
+    "Leech and regeneration can lift you above 75% and switch the bonuses off. Your recovery should be close to the 3% loss, not far above it.",
+    "The frenzy ends when you return to human form. Use skills of one animal and [[Shockwave Totem]], which works in animal form.",
+    "The belt puts Despair on you: lower Chaos Resistance."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-demon-and-fiend-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

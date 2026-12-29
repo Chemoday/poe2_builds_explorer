@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-totem-fonts",
+  "title": "Totem Fonts: The Totem Helps, You Fight",
+  "description": "5 builds where a Totem is not your damage. It stands near you and gives damage, Leech or protection, and you do the fighting. Combos were counted on the live poe.ninja ladder on 2026-12-29, three Tacticians were opened. Nothing was tested in game or in PoB2.",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-29"
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "demon-claws-on-a-witch",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Demon Borrows the Wolf's Claws",
+  "short": "Druid passives that work while you are shapeshifted should also work for a demon. The Witch start is not far away.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rarity could not be checked: the ladder filter does not know these passives. In our own sample 1 of 19 Infernalists has one of them, Conall the Hunted. Demon Form itself is popular: 5,911 of 15,540 Infernalists (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Witch",
+    "Caster",
+    "Shapeshift",
+    "Penetration"
+  ],
+  "primaryIcons": [
+    "Demon Form",
+    "Piercing Claw",
+    "Hidden Forms"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Demon Form",
+    "Piercing Claw",
+    "Hidden Forms",
+    "Spirit of the Wolf",
+    "Conall the Hunted",
+    "Mastered Darkness"
+  ],
+  "flow": [
+    [
+      "[[Demon Form]]",
+      "You are Shapeshifted"
+    ],
+    [
+      "[[Hidden Forms]] (<code>d=19</code>)",
+      "8% of damage as an extra random element"
+    ],
+    [
+      "[[Piercing Claw]] (<code>d=19</code>)",
+      "15% Elemental Penetration"
+    ],
+    [
+      "[[Spirit of the Wolf]] (<code>d=23</code>)",
+      "12% Penetration and 6% Skill Speed"
+    ],
+    [
+      "[[Conall the Hunted]] (<code>d=17</code>)",
+      "Immune to Bleeding while Shapeshifted"
+    ]
+  ],
+  "mechanics": [
+    "The keyword says: Shapeshifting changes you into a non-human form. It does not ask for an animal. Passives with the words Animal form do not work here.",
+    "Penetration and extra damage help every Elemental spell, so you keep your usual main skill.",
+    "One of these passives can be an anoint, so you need not walk to all of them.",
+    "[[Mastered Darkness]] removes the limit of Demonflame. The longer you stay a demon, the longer the claws work."
+  ],
+  "caveats": [
+    "They do nothing while you are a human. If your build spends little time as a demon, skip this.",
+    "Test first: compare the damage in the skill window before and after you enter the form.",
+    "The distances are shortest paths from the Witch start, not a finished tree."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-demon-and-fiend-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

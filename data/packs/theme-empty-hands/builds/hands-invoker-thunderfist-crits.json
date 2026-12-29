@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "hands-invoker-thunderfist-crits",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Thunder Under the Fists",
+  "short": "Each punch calls lightning on everyone around you. The Invoker turns those Critical Hits into damage that ignores resistances.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Invoker"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "staff"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 11 of 1,045 Invokers wear Thunderfist, 84 characters in the whole league, and 82 of these have Hollow Palm Technique (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Monk",
+    "Unarmed",
+    "Lightning"
+  ],
+  "primaryIcons": [
+    "Thunderfist",
+    "Hollow Palm Technique",
+    "Crackling Palm"
+  ],
+  "keyUniques": [
+    "Thunderfist"
+  ],
+  "entities": [
+    "Monk",
+    "Invoker",
+    "Thunderfist",
+    "Hollow Palm Technique",
+    "Crackling Palm",
+    "Sunder my Enemies...",
+    "I am the Thunder..."
+  ],
+  "flow": [
+    [
+      "[[Hollow Palm Technique]] (<code>d=13</code>)",
+      "Fast punches without a weapon"
+    ],
+    [
+      "[[Thunderfist]]",
+      "Crackling Palm: every punch calls bolts around you"
+    ],
+    [
+      "The bolts",
+      "15% base Critical Hit chance"
+    ],
+    [
+      "[[Sunder my Enemies...]]",
+      "Critical Hits ignore Elemental Resistances"
+    ],
+    [
+      "[[I am the Thunder...]]",
+      "15% of damage as extra Lightning"
+    ]
+  ],
+  "mechanics": [
+    "At level 20 a bolt deals 73% of attack damage plus 28-539 Lightning damage, to all enemies around you.",
+    "The gloves also add 1 to 77-111 Lightning damage to Unarmed Melee Hits, and cost about 2 ex.",
+    "Energy Shield on your armour gives Critical Hit chance through the keystone. So one stat gives defence and damage."
+  ],
+  "caveats": [
+    "The bolts come only from Unarmed Melee Hits. Keep both hands empty.",
+    "The rolls of [[Thunderfist]] are very wide: 1-111% increased defences. Look at the numbers before you buy.",
+    "You fight at melee range. Freeze or Stun the pack before it reaches you."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-empty-hands-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

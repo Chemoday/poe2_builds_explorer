@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "font-three-elements-one-totem",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Totem, Three Elements",
+  "short": "While a Totem stands anywhere, you deal extra fire, cold and lightning damage. Use the cheapest one.",
+  "classes": [
+    "Warrior",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer",
+    "Smith of Kitava",
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Font of Anger is rare: 27 of 9,942 Titans, 10 of 798 Warbringers, 8 of 2,893 Smiths of Kitava and 17 of 4,984 Shamans, 291 characters in the league. The ladder filter does not know the three passives, so the full combo could not be counted (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Totem",
+    "Extra damage",
+    "Attack or spell"
+  ],
+  "primaryIcons": [
+    "Ngamahu's Scorching",
+    "Tasalio's Torrent",
+    "Valako's Tempest",
+    "Shockwave Totem",
+    "Font of Anger"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Druid",
+    "Titan",
+    "Warbringer",
+    "Smith of Kitava",
+    "Shaman",
+    "Ngamahu's Scorching",
+    "Tasalio's Torrent",
+    "Valako's Tempest",
+    "Shockwave Totem",
+    "Font of Anger",
+    "Dark Effigy"
+  ],
+  "flow": [
+    [
+      "[[Ngamahu's Scorching]]",
+      "10% of damage as extra Fire"
+    ],
+    [
+      "[[Tasalio's Torrent]]",
+      "10% as extra Cold"
+    ],
+    [
+      "[[Valako's Tempest]]",
+      "10% as extra Lightning"
+    ],
+    [
+      "[[Shockwave Totem]]",
+      "30 Mana, stands 12 seconds"
+    ],
+    [
+      "[[Font of Anger]]",
+      "15% more as extra Fire, for attacks near it"
+    ]
+  ],
+  "mechanics": [
+    "The three passives ask only that you have a Totem. It can stand behind you, and its own damage is not important.",
+    "They say Damage, not Attack damage: spells get the same 30%.",
+    "From the Warrior start they are 12, 11 and 13 points away, from the Druid start 16, 11 and 13.",
+    "Each of them also makes one Ailment on you 50% shorter."
+  ],
+  "caveats": [
+    "Place the Totem again every 12 seconds. If you forget it, all the bonuses are gone.",
+    "[[Font of Anger]] works in a circle of 4 metres and only for attacks. The passives have no range.",
+    "[[Shockwave Totem]] needs a Martial Weapon. A caster takes [[Dark Effigy]] or another Totem."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-totem-fonts-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "hands-facebreaker-perfect-strike",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Punch, Perfectly Timed",
+  "short": "Gloves let your bare fist use mace skills. Hold the punch, release it in the right moment and send a wave of fire.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 1 character in the whole league uses Facebreaker with Perfect Strike. He was opened: a Titan with Tasalio's Rhythm, but his main skill is Hammer of the Gods. 32 of 9,942 Titans wear Facebreaker (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Unarmed",
+    "Strength",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "Facebreaker",
+    "Perfect Strike",
+    "Tasalio's Rhythm",
+    "Assailum"
+  ],
+  "keyUniques": [
+    "Facebreaker",
+    "Tasalio's Rhythm",
+    "Assailum"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Smith of Kitava",
+    "Facebreaker",
+    "Perfect Strike",
+    "Tasalio's Rhythm",
+    "Assailum",
+    "Stampede"
+  ],
+  "flow": [
+    [
+      "[[Facebreaker]]",
+      "Empty hands count as a One Handed Mace"
+    ],
+    [
+      "Stack Strength",
+      "1% more Unarmed damage per 5 Strength"
+    ],
+    [
+      "[[Perfect Strike]]",
+      "A mace skill, 1132% on a perfect release"
+    ],
+    [
+      "[[Tasalio's Rhythm]]",
+      "15% more damage per stack"
+    ],
+    [
+      "[[Assailum]]",
+      "The helmet makes the timing easy"
+    ]
+  ],
+  "mechanics": [
+    "400 Strength gives 80% more damage, and also 400 Armour from the same gloves.",
+    "A skill with a huge multiplier needs a good base. Defeated bosses add 3-4 Physical damage each to the gloves.",
+    "Gloves, helmet and Lineage support together cost about 20 ex."
+  ],
+  "caveats": [
+    "Both hands must be empty: no shield, no focus.",
+    "The more bosses you have defeated, the stronger the gloves are. A new character starts weak.",
+    "Slow on normal packs. Take [[Stampede]] or another area skill for them."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 2,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-empty-hands-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

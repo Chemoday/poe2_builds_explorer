@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "hands-gathering-storm-bell",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Ring the Bell with Your Fist",
+  "short": "Put a bell on the ground and dash through it with perfect timing. It explodes in a much bigger wave.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist",
+    "Invoker"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 1 of 2,451 Martial Artists and 1 of 1,045 Invokers use Gathering Storm with Hollow Palm Technique (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Monk",
+    "Unarmed",
+    "Combo"
+  ],
+  "primaryIcons": [
+    "Gathering Storm",
+    "Tempest Bell",
+    "Hollow Palm Technique"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Invoker",
+    "Gathering Storm",
+    "Tempest Bell",
+    "Hollow Palm Technique",
+    "Martial Adept"
+  ],
+  "flow": [
+    [
+      "[[Hollow Palm Technique]]",
+      "Quarterstaff skills with empty hands"
+    ],
+    [
+      "Fast strikes",
+      "Build 4 Combo"
+    ],
+    [
+      "[[Tempest Bell]]",
+      "Drop the bell"
+    ],
+    [
+      "[[Gathering Storm]]",
+      "Perfect Timing explodes the bell"
+    ],
+    [
+      "Shocked Ground",
+      "Stays where you passed"
+    ]
+  ],
+  "mechanics": [
+    "1.0.0 fixed a bug: before it the bell did not explode from [[Gathering Storm]] with [[Hollow Palm Technique]]. Now the two work together.",
+    "The perfect dash itself deals 1014% of weapon damage at gem level 20.",
+    "[[Martial Adept]] gives a second Combo each time, so the next bell comes twice as fast.",
+    "Ailments on the bell add damage of their type to its waves. Mix cold and lightning strikes before the dash."
+  ],
+  "caveats": [
+    "The dash must be timed well. A normal release does not explode the bell.",
+    "The bell stays for 6 seconds and counts at most 10 hits.",
+    "Fists have a base damage from the gem level, so level your gems first."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-empty-hands-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "hands-amazon-open-weakness-fists",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Amazon Who Dropped Her Spear",
+  "short": "Monk punches with Amazon eyes: extra Accuracy becomes Critical Hits, and you strike faster at a weak spot.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Amazon"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 of 1,256 Amazons use Hollow Palm Technique. In the whole league 160 characters do, 95 of them Martial Artists (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "True Sleeper",
+    "Huntress",
+    "Unarmed",
+    "Critical Hits"
+  ],
+  "primaryIcons": [
+    "Hollow Palm Technique",
+    "Critical Strike",
+    "Predatory Instinct"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Huntress",
+    "Amazon",
+    "Hollow Palm Technique",
+    "Critical Strike",
+    "Predatory Instinct",
+    "In for the Kill",
+    "Stalking Panther",
+    "Penetrate"
+  ],
+  "flow": [
+    [
+      "[[Hollow Palm Technique]] (<code>d=16</code>)",
+      "Use Quarterstaff skills with empty hands"
+    ],
+    [
+      "Evasion and Energy Shield on armour",
+      "More Attack Speed and Critical Hit chance"
+    ],
+    [
+      "[[Critical Strike]]",
+      "25% of the chance to hit above 100% becomes Critical Hit chance"
+    ],
+    [
+      "[[Predatory Instinct]]",
+      "25% more damage to an Open Weakness"
+    ],
+    [
+      "[[In for the Kill]]",
+      "40% increased Skill Speed near it"
+    ]
+  ],
+  "mechanics": [
+    "Your gem level gives the damage: 180-270 Physical at level 20. You save the price of a weapon and put it into armour.",
+    "Every 75 Item Evasion on your armour is 1% more Attack Speed. Every 10 Item Energy Shield is 0.1% Critical Hit chance.",
+    "[[Stalking Panther]] doubles the Evasion from helmet, gloves and boots, so the same armour also protects you better.",
+    "The keystone is 16 points from the Huntress start, for a Monk it is 13."
+  ],
+  "caveats": [
+    "Do not count the doubled Evasion for Attack Speed. The keystone says Item Evasion, and PoB2 also counts it before the doubling.",
+    "[[Penetrate]] takes Accuracy from a weapon. With empty hands it gives nothing.",
+    "[[Predatory Instinct]] works on Rare and Unique enemies only."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": null,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-empty-hands-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

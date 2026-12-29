@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "hands-smith-strength-and-plain-plate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Plain Plate, Bare Fists",
+  "short": "A smith needs no weapon and no fancy armour. Strength makes his fists stronger and his armour thicker.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Smith of Kitava"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 of 2,893 Smiths of Kitava wear Facebreaker, 52 characters in the whole league (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Unarmed",
+    "Strength",
+    "Cheap gear"
+  ],
+  "primaryIcons": [
+    "Facebreaker",
+    "Smith's Masterwork",
+    "Support Straps"
+  ],
+  "keyUniques": [
+    "Facebreaker"
+  ],
+  "entities": [
+    "Warrior",
+    "Smith of Kitava",
+    "Facebreaker",
+    "Smith's Masterwork",
+    "Support Straps",
+    "Geofri's Sanctuary"
+  ],
+  "flow": [
+    [
+      "[[Smith's Masterwork]]",
+      "A Normal Body Armour with passives of your choice"
+    ],
+    [
+      "[[Support Straps]]",
+      "20% increased Strength"
+    ],
+    [
+      "[[Facebreaker]]",
+      "1% more Unarmed damage per 5 Strength"
+    ],
+    [
+      "The same Strength",
+      "+1 Armour each from the gloves"
+    ],
+    [
+      "One Handed Mace skills",
+      "With empty hands"
+    ]
+  ],
+  "mechanics": [
+    "500 Strength is 100% more damage and 500 Armour, from one stat.",
+    "The two most expensive items of a warrior are the weapon and the chest. Here one is empty and the other is a white item.",
+    "The other passives of the armour cover the holes: 75% Fire Resistance, no extra damage from Critical Hits, or 15% more maximum Life.",
+    "The gloves cost about 9 ex."
+  ],
+  "caveats": [
+    "With empty hands you have no Block chance. Take Armour for elements early.",
+    "The Titan version with [[Geofri's Sanctuary]] is better known. Take this one if you want cheap gear and safety.",
+    "The base damage of the gloves is 8-12 Physical, more for every boss you have defeated."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-empty-hands-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

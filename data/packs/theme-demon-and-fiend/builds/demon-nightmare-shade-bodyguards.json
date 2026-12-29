@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "demon-nightmare-shade-bodyguards",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bodyguards from a Nightmare",
+  "short": "Your shadows turn into demons that cannot die. A part of the damage you take goes to the nearest one.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 34 of 16,797 Infiltrators use Nightmare, and 24 of them have Perfect Crime. The skill is common elsewhere: 1,616 characters in the league (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Shadow",
+    "Shades",
+    "Defence"
+  ],
+  "primaryIcons": [
+    "Nightmare",
+    "Perfect Crime"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Nightmare",
+    "Perfect Crime"
+  ],
+  "flow": [
+    [
+      "Create Shades",
+      "10 Glory for each"
+    ],
+    [
+      "[[Nightmare]]",
+      "At 100 Glory all Shades become invulnerable demons"
+    ],
+    [
+      "They walk and attack alone",
+      "15 seconds"
+    ],
+    [
+      "[[Perfect Crime]]",
+      "20% of hit damage is taken by your nearest Shade first"
+    ],
+    [
+      "You stay behind them",
+      "Traps, bombs or ranged attacks"
+    ]
+  ],
+  "mechanics": [
+    "Normal Shades cannot move and can be killed. The demons are invulnerable and fight for you.",
+    "Enemies attack a Shade as if it were you, so they also pull attention away from you.",
+    "It takes no place in your damage links: the demons deal their own damage."
+  ],
+  "caveats": [
+    "Test first: whether an invulnerable demon still counts as your nearest Shade for [[Perfect Crime]]. If not, keep one normal Shade near you.",
+    "You need ten new Shades for each use, so it is a tool for big fights.",
+    "As demons they no longer copy your attacks."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-demon-and-fiend-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

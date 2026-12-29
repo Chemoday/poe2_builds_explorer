@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "font-beast-shockwave-totem",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Wolf Brings a Totem",
+  "short": "One Totem can be placed without leaving your animal form. Hang the useful supports on it and keep fighting.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Oracle"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 17 of 4,984 Shamans use Font of Anger, while 235 use Shockwave Totem. 8 of 1,614 Oracles use Shockwave Totem (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Druid",
+    "Talisman",
+    "Totem"
+  ],
+  "primaryIcons": [
+    "Shockwave Totem",
+    "Font of Anger",
+    "Tukohama's Fury"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Oracle",
+    "Shockwave Totem",
+    "Font of Anger",
+    "Tukohama's Fury",
+    "Tasalio's Torrent",
+    "Savage Fury",
+    "Font of Blood"
+  ],
+  "flow": [
+    [
+      "Animal form",
+      "Bear, Wolf or Wyvern"
+    ],
+    [
+      "[[Shockwave Totem]]",
+      "Can be used while Shapeshifted"
+    ],
+    [
+      "[[Font of Anger]]",
+      "15% of attack damage as extra Fire near it"
+    ],
+    [
+      "[[Tukohama's Fury]] (<code>d=14</code>)",
+      "3 Rage each time you place it"
+    ],
+    [
+      "[[Tasalio's Torrent]] (<code>d=11</code>)",
+      "10% of damage as extra Cold while it stands"
+    ]
+  ],
+  "mechanics": [
+    "Most other skills turn you back into a human. This one says in its text that it works in animal form.",
+    "For [[Savage Fury]] it is even more useful: the frenzy ends if you return to human form.",
+    "The Totem also breaks Jagged Ground that your bear Slams leave.",
+    "Take [[Font of Blood]] instead of the damage if you need Life: Leech of 12% of your Physical damage."
+  ],
+  "caveats": [
+    "Choose one Font first, then test two on one Totem.",
+    "It needs a Martial Weapon, a talisman is fine.",
+    "The circle is 4 metres. Place it where the boss stands, not where you were."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-totem-fonts-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

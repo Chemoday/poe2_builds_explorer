@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "font-tactician-embankments",
+  "legacyId": null,
+  "kind": "build",
+  "title": "A Small Fortress of Buffs",
+  "short": "Each kind of Totem gives you a different buff. Build two or three different ones and shoot from the middle.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 14 of 2,792 Tacticians have Strategic Embankments. 7 use Siege Ballista with Mortar Cannon; three of these were opened, and two have the passive. One of them freezes with Permafrost Bolts and finishes with Fragmentation Rounds (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Totem",
+    "Aura"
+  ],
+  "primaryIcons": [
+    "Strategic Embankments",
+    "Mortar Cannon",
+    "Siege Ballista",
+    "Artillery Ballista"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Strategic Embankments",
+    "Mortar Cannon",
+    "Siege Ballista",
+    "Artillery Ballista",
+    "Shockwave Totem",
+    "Spell Totem",
+    "Dark Effigy",
+    "Cannons, Ready!",
+    "Artillery Strike"
+  ],
+  "flow": [
+    [
+      "[[Strategic Embankments]]",
+      "Your Totems get Embankment Auras"
+    ],
+    [
+      "[[Mortar Cannon]]",
+      "25% of damage as extra Fire"
+    ],
+    [
+      "[[Siege Ballista]]",
+      "25% more damage against Immobilised enemies"
+    ],
+    [
+      "[[Artillery Ballista]]",
+      "20% increased Skill Speed"
+    ],
+    [
+      "Stand inside",
+      "Your own crossbow does the damage"
+    ]
+  ],
+  "mechanics": [
+    "Other Totems give other auras: [[Shockwave Totem]] 30% increased area, [[Spell Totem]] 50% increased Critical Hit chance, [[Dark Effigy]] 40% increased Damage over Time.",
+    "[[Cannons, Ready!]] gives one more Totem, and [[Artillery Strike]] (<code>d=20</code>) one more Ballista. That is how you get three.",
+    "You pay Mana when a Totem uses a skill since 1.0.0. If they stand only for the aura, choose cheap ones.",
+    "The aura also works for other players near your Totems."
+  ],
+  "caveats": [
+    "Two Totems of the same kind are a waste here: take different kinds.",
+    "The auras have a range and the Totems live about 12 seconds. On fast maps you leave them behind: use this for bosses and rare monsters.",
+    "With [[Cannons, Ready!]] your Totems shoot only when you shoot."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-totem-fonts-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

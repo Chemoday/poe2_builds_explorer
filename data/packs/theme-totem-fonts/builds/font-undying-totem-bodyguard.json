@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "font-undying-totem-bodyguard",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Bodyguard Who Cannot Die",
+  "short": "Your Totem takes more than a third of every hit for you. If you place it often enough, it cannot be killed.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Wooden Wall is known: 166 of 798 Warbringers have it. The ladder filter does not know the other passives, so the full combo could not be counted (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Warrior",
+    "Totem",
+    "Defence"
+  ],
+  "primaryIcons": [
+    "Wooden Wall",
+    "Hinekora's Protection",
+    "Ancestral Blockade",
+    "Shockwave Totem"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Wooden Wall",
+    "Hinekora's Protection",
+    "Ancestral Blockade",
+    "Shockwave Totem",
+    "Tawhoa's Cultivation",
+    "Rongokurai's Grace",
+    "Urgent Totems II",
+    "Tawhoa's Tending"
+  ],
+  "flow": [
+    [
+      "[[Wooden Wall]]",
+      "30% of hit damage goes to your nearest Totem"
+    ],
+    [
+      "[[Ancestral Blockade]] (<code>d=15</code>)",
+      "8% more goes there"
+    ],
+    [
+      "[[Hinekora's Protection]] (<code>d=19</code>)",
+      "Totems cannot die if they were Summoned Recently"
+    ],
+    [
+      "Place a Totem every 4 seconds",
+      "It is always fresh"
+    ],
+    [
+      "[[Tawhoa's Cultivation]] (<code>d=16</code>)",
+      "Resistances and Life regeneration while it stands"
+    ]
+  ],
+  "mechanics": [
+    "Recently means the last 4 seconds. For that time the Totem takes 38% of each hit and cannot die from it.",
+    "[[Tawhoa's Cultivation]] gives +10% to all Elemental Resistances, +1% to their maximum and 1% Life per second.",
+    "[[Rongokurai's Grace]] (<code>d=18</code>) lets 25% of your Armour work against Elemental damage while you have a Totem.",
+    "[[Urgent Totems II]] makes the placing fast. [[Shockwave Totem]] costs 30 Mana since 1.0.0."
+  ],
+  "caveats": [
+    "Test first: whether a Totem that is already at its last Life still takes the full 38%, or the rest comes back to you.",
+    "You must press the button every 4 seconds, also when you run away.",
+    "Damage over time is not a hit. Bleeding and Poison still go to you.",
+    "Do not mix it with [[Tawhoa's Tending]]: that build wants its Totems to die.",
+    "The distances are shortest paths from the Warrior start, not a finished tree."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-totem-fonts-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "timing-perfect-opener-for-slams",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Perfect Hit, Then Ten Seconds of Slams",
+  "short": "Start the fight with a well-timed hit. It gives Endurance Charges and makes all your other attacks stronger.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer",
+    "Smith of Kitava"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 0 of 9,942 Titans use Perfect Strike with Perfection, but 29 characters in the whole league do. 4 characters combine Perfect Strike with Ancestral Warrior Totem (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Mace",
+    "Endurance Charges",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "Perfect Strike",
+    "Perfection",
+    "Perfected Endurance",
+    "Ancestral Warrior Totem"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Smith of Kitava",
+    "Perfect Strike",
+    "Perfection",
+    "Perfected Endurance",
+    "Ancestral Warrior Totem"
+  ],
+  "flow": [
+    [
+      "[[Perfect Strike]]",
+      "The opener, not the main skill"
+    ],
+    [
+      "[[Perfection]]",
+      "8% more damage per stack for everything, 10 seconds"
+    ],
+    [
+      "[[Perfected Endurance]]",
+      "At least 1 Endurance Charge per timed hit"
+    ],
+    [
+      "Your usual Slams",
+      "24% more damage at 3 stacks"
+    ],
+    [
+      "[[Ancestral Warrior Totem]]",
+      "Costs 3 Endurance Charges, now you have them"
+    ]
+  ],
+  "mechanics": [
+    "The keyword text says it directly: the bonus of [[Perfection]] is not limited to the skills it supports. Your main skill keeps all its sockets.",
+    "The opener uses the same mace as your Slams, so no weapon swap is needed.",
+    "Two rewards from one button: damage and charges. The charges can also stay on you as defence."
+  ],
+  "caveats": [
+    "You need three timed hits for the full bonus. On weak packs you will not have time for that: this is for rare monsters and bosses.",
+    "A failed release removes the whole buff.",
+    "Not tested: whether one new hit renews the time of all three stacks."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-perfect-timing-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

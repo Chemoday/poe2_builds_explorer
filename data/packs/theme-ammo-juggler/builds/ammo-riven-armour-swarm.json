@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ammo-riven-armour-swarm",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Heavy Bolt, a Thousand Small Ones",
+  "short": "The first gun breaks the armour, the second leaves a deep wound. Then every small bolt hits that wound.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Tactician",
+    "Witchhunter",
+    "Gemling Legionnaire"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 24 characters in the whole league use Armour Piercing Rounds, High Velocity Rounds and Rapid Shot together (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Armour Break",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "High Velocity Rounds",
+    "Armour Piercing Rounds",
+    "Rapid Shot",
+    "Ice Shards"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Tactician",
+    "Witchhunter",
+    "Gemling Legionnaire",
+    "High Velocity Rounds",
+    "Armour Piercing Rounds",
+    "Rapid Shot",
+    "Ice Shards",
+    "Full Salvo"
+  ],
+  "flow": [
+    [
+      "[[Armour Piercing Rounds]]",
+      "Break the Armour fast"
+    ],
+    [
+      "[[High Velocity Rounds]]",
+      "One heavy bolt, leaves Riven Armour"
+    ],
+    [
+      "Riven Armour",
+      "Your Attack Hits get 5% of that heavy hit as added damage"
+    ],
+    [
+      "[[Ice Shards]] or [[Rapid Shot]]",
+      "Many small hits per second"
+    ],
+    [
+      "[[Full Salvo]]",
+      "25% increased damage per type of Ammunition"
+    ]
+  ],
+  "mechanics": [
+    "The added damage is flat and does not depend on the skill that hits. The weaker and faster the skill, the more it gains.",
+    "Rough example with the same modifiers on all skills: one bolt of [[Rapid Shot]] gets about 30% more, one bolt of [[Ice Shards]] about twice its damage.",
+    "Make the heavy bolt as big as you can: a Critical Hit leaves a bigger wound.",
+    "Three types of Ammunition in ten seconds give 75% increased damage from [[Full Salvo]]. It is 21 points from the Mercenary start, or an anoint."
+  ],
+  "caveats": [
+    "Only the Physical part of the heavy hit counts. Do not convert [[High Velocity Rounds]] to another element.",
+    "While the wound is open, Armour cannot be broken again. So one heavy bolt per target is enough, then change the gun.",
+    "On normal packs this is too slow. Use your fast gun alone there."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-ammo-juggler-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

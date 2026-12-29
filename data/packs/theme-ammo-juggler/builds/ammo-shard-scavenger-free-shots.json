@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ammo-shard-scavenger-free-shots",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Cash In the Broken Armour",
+  "short": "Use up a broken armour or a Freeze, and for three seconds your heavy bolts cost no ammunition.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter",
+    "Tactician",
+    "Gemling Legionnaire"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 8 characters in the whole league use High Velocity Rounds with Shard Scavenger (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Armour Break",
+    "Spirit"
+  ],
+  "primaryIcons": [
+    "Shard Scavenger",
+    "High Velocity Rounds",
+    "Armour Piercing Rounds",
+    "Fragmentation Rounds"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Tactician",
+    "Gemling Legionnaire",
+    "Shard Scavenger",
+    "High Velocity Rounds",
+    "Armour Piercing Rounds",
+    "Fragmentation Rounds",
+    "Permafrost Bolts"
+  ],
+  "flow": [
+    [
+      "[[Armour Piercing Rounds]]",
+      "Break the Armour"
+    ],
+    [
+      "[[High Velocity Rounds]]",
+      "Uses up the Broken Armour"
+    ],
+    [
+      "[[Shard Scavenger]]",
+      "Reloads the crossbow, 3 seconds without using bolts"
+    ],
+    [
+      "Shoot heavy bolts",
+      "No reload between them"
+    ],
+    [
+      "About 6 seconds later",
+      "It can happen again"
+    ]
+  ],
+  "mechanics": [
+    "The heavy bolt opens the free time by itself: it is the skill that uses up the Broken Armour.",
+    "[[Fragmentation Rounds]] do the same with a Freeze, so ice from [[Permafrost Bolts]] is the second way in.",
+    "[[High Velocity Rounds]] hold one bolt. Skills like this gain the most from free ammunition.",
+    "Your Grenades also get one use back each time."
+  ],
+  "caveats": [
+    "After [[High Velocity Rounds]] the target cannot have its Armour broken again for up to 10 seconds. On a boss change to ice for the next round.",
+    "The buff reserves 30 Spirit.",
+    "At gem level 1 the wait is 7 seconds, at level 20 about 6. Do not expect it to run all the time."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ammo-juggler-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "timing-gathering-storm-opportunity-flask",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Dash That Drinks for You",
+  "short": "Every well-timed dash uses your Life Flask for you. The flask then makes the next dash easier to time.",
+  "classes": [
+    "Monk",
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Invoker",
+    "Acolyte of Chayula",
+    "Assassin"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 19 characters in the whole league use Opportunity with Gathering Storm, 2 Acolytes of Chayula and 1 Invoker among them. Two characters were opened: both also wear Assailum and use Window of Opportunity II, but the dash is not their main skill (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Quarterstaff",
+    "Flask",
+    "Lightning"
+  ],
+  "primaryIcons": [
+    "Gathering Storm",
+    "Opportunity",
+    "Assailum"
+  ],
+  "keyUniques": [
+    "Opportunity",
+    "Assailum"
+  ],
+  "entities": [
+    "Monk",
+    "Shadow",
+    "Invoker",
+    "Acolyte of Chayula",
+    "Assassin",
+    "Gathering Storm",
+    "Opportunity",
+    "Assailum"
+  ],
+  "flow": [
+    [
+      "[[Gathering Storm]]",
+      "Hold, release, dash through the pack"
+    ],
+    [
+      "[[Opportunity]]",
+      "Used when you release with Perfect Timing"
+    ],
+    [
+      "While the flask works",
+      "80-120% longer window"
+    ],
+    [
+      "[[Assailum]]",
+      "100-150% longer window all the time"
+    ],
+    [
+      "Next dash",
+      "Healed and easier to time again"
+    ]
+  ],
+  "mechanics": [
+    "The perfect dash deals 1014% of weapon damage at gem level 20 and sends shockwaves from the enemies you pass.",
+    "[[Opportunity]] recovers 100-150% more, uses 50-75% fewer charges, and its effect does not end at full Life. So the longer window stays with you.",
+    "[[Gathering Storm]] has the longest base window of these skills: 0.4 seconds. It is a good skill to learn the timing.",
+    "Both uniques together cost about 6 ex."
+  ],
+  "caveats": [
+    "You cannot drink [[Opportunity]] by hand. If you are stunned or must run, it does not save you. Keep a normal Life Flask in the other slot.",
+    "The skill has 0.8 seconds of added attack time since 1.0.0, so you stand and hold for a moment before each dash.",
+    "Bosses with long immune phases give you no charges back."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-perfect-timing-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

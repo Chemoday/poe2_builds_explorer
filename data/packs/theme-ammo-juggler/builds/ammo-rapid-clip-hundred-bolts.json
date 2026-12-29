@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "ammo-rapid-clip-hundred-bolts",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Reload Is the Damage",
+  "short": "Every bolt you reload makes the gun stronger for a moment. So take the gun that reloads a hundred at once.",
+  "classes": [
+    "Mercenary",
+    "Ranger"
+  ],
+  "ascendancies": [
+    "Witchhunter",
+    "Gemling Legionnaire",
+    "Deadeye"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 148 characters use Rapid Shot with Rapid Clip, 5 of them with Belmund's Bandolier. 4,356 use Rapid Shot (poe.ninja, 2026-12-29). Only the gem lists were counted, not the links. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Fire",
+    "Reload"
+  ],
+  "primaryIcons": [
+    "Rapid Shot",
+    "Rapid Clip",
+    "Belmund's Bandolier"
+  ],
+  "keyUniques": [
+    "Belmund's Bandolier"
+  ],
+  "entities": [
+    "Mercenary",
+    "Ranger",
+    "Witchhunter",
+    "Gemling Legionnaire",
+    "Deadeye",
+    "Rapid Shot",
+    "Rapid Clip",
+    "Belmund's Bandolier",
+    "Emergency Reload",
+    "Fresh Clip"
+  ],
+  "flow": [
+    [
+      "[[Rapid Shot]]",
+      "Holds 100 bolts, shoots very fast"
+    ],
+    [
+      "[[Rapid Clip]]",
+      "2% more damage per bolt reloaded in the last 4 seconds"
+    ],
+    [
+      "Reload often",
+      "Not only when the clip is empty"
+    ],
+    [
+      "[[Belmund's Bandolier]]",
+      "100-150% more bolts in each clip"
+    ],
+    [
+      "[[Emergency Reload]]",
+      "An instant reload when you need it"
+    ]
+  ],
+  "mechanics": [
+    "The gem data shows no upper limit for [[Rapid Clip]]. With 1.6 attacks per second you shoot about 9 bolts per second, so steady reloading gives about 70% more damage on average.",
+    "More attack speed counts twice: you shoot faster, and you reload more bolts.",
+    "If you save the reload for a boss, a full clip of 100 gives 200% more damage for 4 seconds.",
+    "[[Belmund's Bandolier]] also has 50-75% increased Reload speed and costs about 2 ex."
+  ],
+  "caveats": [
+    "[[Rapid Clip]] and [[Fresh Clip]] belong to one family. Use only one of them.",
+    "[[Rapid Shot]] costs Mana for every bolt. Plan Mana leech or a lower cost first.",
+    "Not tested: whether bolts from [[Emergency Reload]] count for the bonus."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-ammo-juggler-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

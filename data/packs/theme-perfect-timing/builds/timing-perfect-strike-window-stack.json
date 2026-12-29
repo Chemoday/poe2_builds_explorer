@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "timing-perfect-strike-window-stack",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Perfect Strike: Buy Time, Sell Damage",
+  "short": "A helmet makes the release window long. Supports then trade that extra time for much more damage.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Smith of Kitava"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 1 character in the whole league uses Assailum with Perfect Strike. 23 of 9,942 Titans and 6 of 2,893 Smiths of Kitava use Perfect Strike at all, 2 Titans add Tasalio's Rhythm (poe.ninja, 2026-12-29). Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Mace",
+    "Fire",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "Perfect Strike",
+    "Assailum",
+    "Tasalio's Rhythm",
+    "Window of Opportunity II"
+  ],
+  "keyUniques": [
+    "Assailum",
+    "Tasalio's Rhythm"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Smith of Kitava",
+    "Perfect Strike",
+    "Assailum",
+    "Tasalio's Rhythm",
+    "Window of Opportunity II",
+    "Perfection"
+  ],
+  "flow": [
+    [
+      "[[Perfect Strike]]",
+      "Hold, release in the window, a wave of Fire"
+    ],
+    [
+      "[[Assailum]]",
+      "100-150% longer window"
+    ],
+    [
+      "[[Window of Opportunity II]]",
+      "45% more damage, 35% shorter window"
+    ],
+    [
+      "[[Tasalio's Rhythm]]",
+      "15% more damage per stack, up to 3"
+    ],
+    [
+      "[[Perfection]]",
+      "8% more damage per stack, up to 3"
+    ]
+  ],
+  "mechanics": [
+    "The perfect hit of [[Perfect Strike]] deals 1132% of weapon damage at gem level 20. The three supports together multiply it by about 2.6 with full stacks.",
+    "The base window is 0.3 seconds. [[Tasalio's Rhythm]] itself gives a 100% longer window, but each stack makes it 50% shorter again. That is why the helmet belongs to the build.",
+    "In 1.0.0 you can charge [[Perfect Strike]] while you walk.",
+    "The helmet costs about 1 ex and the Lineage support about 9 ex."
+  ],
+  "caveats": [
+    "One failed release removes all stacks of [[Tasalio's Rhythm]] and [[Perfection]]. Learn the rhythm with the helmet alone, then add supports one by one.",
+    "Not tested: how long the window is with three stacks and all modifiers.",
+    "The skill uses only 30% of your attack speed. For fast maps you need a second skill."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 2,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-perfect-timing-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

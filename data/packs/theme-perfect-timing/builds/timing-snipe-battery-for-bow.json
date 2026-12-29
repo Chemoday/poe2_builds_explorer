@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "timing-snipe-battery-for-bow",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Snipe as a Battery for Your Bow",
+  "short": "Release Snipe in the right moment a few times. For the next seconds every arrow you shoot deals more damage.",
+  "classes": [
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Amazon"
+  ],
+  "category": "bow",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 4 of 3,702 Pathfinders and 4 of 1,256 Amazons use Snipe with Perfection. Among Deadeyes it is better known: 81 of 12,620 use Perfection (poe.ninja, 2026-12-29). Characters were not opened. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Bow",
+    "Cold",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "Snipe",
+    "Perfection",
+    "Assailum"
+  ],
+  "keyUniques": [
+    "Assailum"
+  ],
+  "entities": [
+    "Ranger",
+    "Huntress",
+    "Pathfinder",
+    "Amazon",
+    "Snipe",
+    "Perfection",
+    "Assailum"
+  ],
+  "flow": [
+    [
+      "[[Snipe]]",
+      "The timed shot, also uses up a Freeze"
+    ],
+    [
+      "[[Perfection]]",
+      "8% more damage per stack, up to 3"
+    ],
+    [
+      "Your main bow skill",
+      "24% more damage for 10 seconds"
+    ],
+    [
+      "One Snipe before it ends",
+      "Start again"
+    ]
+  ],
+  "mechanics": [
+    "[[Perfection]] works for all your damage, not only for [[Snipe]]. It takes one socket in a skill that you use rarely.",
+    "[[Snipe]] does not break Stealth before the release, so you can prepare the first shot in safety.",
+    "On a Frozen enemy the perfect shot also explodes for 2337% of weapon damage at gem level 20. The battery is a real finisher too."
+  ],
+  "caveats": [
+    "The window is 0.3 seconds. [[Assailum]] makes it longer for about 1 ex.",
+    "Do not use the buff on normal packs: they die before you have three stacks.",
+    "Not tested: how the bonus works with Poison that is already on the enemy."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-perfect-timing-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

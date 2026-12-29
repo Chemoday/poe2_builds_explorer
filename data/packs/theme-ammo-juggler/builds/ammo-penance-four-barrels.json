@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "ammo-penance-four-barrels",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Four Barrels, No Reload",
+  "short": "Shoot one heavy bolt from each gun in turn. While you use one, the others load themselves.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter",
+    "Tactician",
+    "Gemling Legionnaire"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 33 characters use Penance. 2 of them have High Velocity Rounds with Fragmentation Rounds and 3 have Siege Cascade (poe.ninja, 2026-12-29). Characters were not opened, so the rotation itself is not confirmed. Not tested in game or in PoB2.",
+  "tags": [
+    "Rare on ladder",
+    "Crossbow",
+    "Rotation",
+    "Boss"
+  ],
+  "primaryIcons": [
+    "Penance",
+    "High Velocity Rounds",
+    "Fragmentation Rounds",
+    "Siege Cascade",
+    "Explosive Shot"
+  ],
+  "keyUniques": [
+    "Penance"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Tactician",
+    "Gemling Legionnaire",
+    "Penance",
+    "High Velocity Rounds",
+    "Fragmentation Rounds",
+    "Siege Cascade",
+    "Explosive Shot",
+    "Full Salvo"
+  ],
+  "flow": [
+    [
+      "[[Penance]]",
+      "Inactive Ammunition Skills get a bolt every second"
+    ],
+    [
+      "[[High Velocity Rounds]]",
+      "First heavy bolt"
+    ],
+    [
+      "[[Fragmentation Rounds]]",
+      "Second"
+    ],
+    [
+      "[[Siege Cascade]]",
+      "Third"
+    ],
+    [
+      "[[Explosive Shot]]",
+      "Fourth, and the first gun is loaded again"
+    ],
+    [
+      "[[Full Salvo]]",
+      "4 types: 100% increased damage"
+    ]
+  ],
+  "mechanics": [
+    "Skills with one bolt in the clip lose most of their time to the reload. This crossbow does the reload in the background.",
+    "Four different types in ten seconds give 100% increased damage from [[Full Salvo]], 21 points from the Mercenary start.",
+    "[[Penance]] has 250-300% increased Physical damage and also makes Impaled enemies explode. It costs about 7 ex."
+  ],
+  "caveats": [
+    "It is a rotation of four buttons. If you like one-button builds, take another card.",
+    "The crossbow has 20-30% reduced Attack Speed, so each shot is slow.",
+    "Not tested: whether a clip with one bolt can hold more than one through Overload."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 4,
+    "budget": null,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-ammo-juggler-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
