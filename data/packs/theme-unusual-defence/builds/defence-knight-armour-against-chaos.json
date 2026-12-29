@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-knight-armour-against-chaos",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Armour That Stops Chaos",
+  "short": "New 1.0.0 boots and two cheap rings let up to 90% of your Armour work against Chaos Hits.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 2 characters wear Duskblight with Blackheart. The boots alone are popular: 3,132, among them 397 of 20,294 Knights (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja was limiting imports that day. Cached prices: boots 1 ex, ring 3 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Armour",
+    "Chaos",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Duskblight",
+    "Blackheart"
+  ],
+  "keyUniques": [
+    "Duskblight",
+    "Blackheart"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Duskblight",
+    "Blackheart"
+  ],
+  "flow": [
+    [
+      "[[Duskblight]]",
+      "40-50% of Armour also applies to Chaos damage"
+    ],
+    [
+      "Two [[Blackheart]] rings",
+      "10-20% each"
+    ],
+    [
+      "Big shield, big Armour",
+      "60-90% of it now covers Chaos"
+    ],
+    [
+      "Chaos Resistance",
+      "Still works on top"
+    ]
+  ],
+  "mechanics": [
+    "Chaos Hits remove twice as much Energy Shield, so a Knight with an Energy Shield layer feels them most. Armour that already exists now covers that hole.",
+    "The boots are not a sacrifice: 20-25% Movement Speed, 120-150% increased Armour and Evasion. Half of your Evasion even counts as Chaos damage reduction, so mixed bases are fine.",
+    "The rings also have a 25% chance to Intimidate for 4 seconds on Hit."
+  ],
+  "caveats": [
+    "Armour works against <b>Hits</b>. Poison and other Chaos damage over time go straight through.",
+    "Armour is weakest against very large Hits, and boss Chaos Hits are large. Do not drop Chaos Resistance.",
+    "Two ring slots without Resistances or a big Life roll are a real cost. Start with the boots only."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

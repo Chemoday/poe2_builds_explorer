@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-deadeye-always-low-life-evasion",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Healthy, but Counted as Dying",
+  "short": "Three cheap uniques read Low Life. The belt says you are on Low Life. The rest is Evasion.",
+  "classes": [
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Deadeye",
+    "Amazon"
+  ],
+  "category": "bow",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "The helmet and the belt are a known pair: 343 characters. All three together: 4 characters of about 248,000, and 4 of the Deadeyes wear body and belt (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja was limiting imports that day. Cached prices: 1 ex, 1 ex, 10 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Low Life",
+    "Evasion",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "Coward's Legacy",
+    "Starkonja's Head",
+    "The Auspex"
+  ],
+  "keyUniques": [
+    "Coward's Legacy",
+    "Starkonja's Head",
+    "The Auspex"
+  ],
+  "entities": [
+    "Ranger",
+    "Huntress",
+    "Deadeye",
+    "Amazon",
+    "Coward's Legacy",
+    "Starkonja's Head",
+    "The Auspex",
+    "Mist Raven",
+    "Despair"
+  ],
+  "flow": [
+    [
+      "[[Coward's Legacy]], 1.0.0 version",
+      "Always counts as on Low Life"
+    ],
+    [
+      "[[Starkonja's Head]]",
+      "150% increased Global Evasion on Low Life"
+    ],
+    [
+      "[[The Auspex]]",
+      "Chance to Deflect is Lucky on Low Life"
+    ],
+    [
+      "Deflect",
+      "Prevents 40% of the Hit"
+    ]
+  ],
+  "mechanics": [
+    "The helmet line is one of the largest Evasion bonuses in the game and is meant for people about to die. With the new belt it is permanent.",
+    "Lucky Deflect rolls twice: a 60% chance becomes 84%. Evade first, Deflect second, and both come from the same stat through Deflection Rating.",
+    "Total price for all three is about 12 ex, so this is a good shell for a new bow or spear character. [[The Auspex]] also grants the [[Mist Raven]] skill."
+  ],
+  "caveats": [
+    "[[The Auspex]] has 100% increased Attribute Requirements.",
+    "[[Despair]] from the belt lowers Chaos Resistance, and Chaos is what kills Evasion characters.",
+    "Old belts still need 75% Life. Read the text before you buy."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

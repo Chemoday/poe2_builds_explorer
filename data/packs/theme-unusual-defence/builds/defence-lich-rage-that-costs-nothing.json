@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-lich-rage-that-costs-nothing",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Free Rage for a Lich",
+  "short": "Gloves that drain 5% of your Life every second. A Lich whose Life cannot change never pays.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 5 of 4,756 Liches wear Death Articulated, 3 wear Bursting Decay (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja was limiting imports that day, so we do not know whether they have Eternal Life. Not tested in game.",
+  "tags": [
+    "Rare on ladder",
+    "Rage",
+    "Attack",
+    "Downside Removed"
+  ],
+  "primaryIcons": [
+    "Eternal Life",
+    "Death Articulated",
+    "Bursting Decay"
+  ],
+  "keyUniques": [
+    "Death Articulated"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "Eternal Life",
+    "Death Articulated",
+    "Bursting Decay"
+  ],
+  "flow": [
+    [
+      "[[Eternal Life]]",
+      "Life cannot change while you have Energy Shield"
+    ],
+    [
+      "[[Death Articulated]]",
+      "Lose 5% of Life per second: nothing happens"
+    ],
+    [
+      "Regenerate 5 Rage per second",
+      "No inherent loss of Rage"
+    ],
+    [
+      "30 Rage, always",
+      "30% more Attack damage"
+    ]
+  ],
+  "mechanics": [
+    "Rage gives 1% more Attack damage per point, 30 points by default. Everyone else has to keep hitting to hold it. You are full 6 seconds after you enter the map.",
+    "The drain belongs to the same family: [[Bursting Decay]] also takes 5% Life per second and adds Physical damage equal to 3% of maximum Life to Attacks. Both downsides are blocked by the same node.",
+    "This is an attack Lich, for example with a quarterstaff, spear or bow. Chaos Resistance (17-23%) on the gloves is a welcome extra."
+  ],
+  "caveats": [
+    "At zero Energy Shield the node stops and the drain is real. Keep recovery ready.",
+    "Rage does nothing for spells, and most Lich nodes are for spells.",
+    "Both items are expensive: gloves about 1.9 div, [[Bursting Decay]] about 8 div. Paying Life <b>costs</b> is still not free, see the Eternal Life trap card in the Witch pack."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

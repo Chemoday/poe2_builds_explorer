@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-trap-unlucky-is-seven-percent",
+  "legacyId": null,
+  "kind": "trap",
+  "title": "Trap: Unlucky Damage Is Only 7 Percent Less",
+  "short": "Damage of enemies hitting you is Unlucky. It sounds like a third less. For most monsters it is about one fifteenth.",
+  "classes": [
+    "Duelist",
+    "Ranger",
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Pathfinder",
+    "Amazon"
+  ],
+  "category": "trap",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Own calculation from PoB2 monster data. 18 characters wear The Sunken Vessel, 0 together with The Burrower (poe.ninja, 2026-12-29). Not tested in game.",
+  "tags": [
+    "Trap",
+    "Unlucky",
+    "Defence"
+  ],
+  "primaryIcons": [
+    "The Sunken Vessel",
+    "The Burrower",
+    "The Barrow Dweller"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Duelist",
+    "Ranger",
+    "Huntress",
+    "Master at Arms",
+    "Pathfinder",
+    "Amazon",
+    "The Sunken Vessel",
+    "The Burrower",
+    "The Barrow Dweller"
+  ],
+  "flow": [
+    [
+      "Usual monster damage",
+      "80% to 120% of the average"
+    ],
+    [
+      "Unlucky",
+      "Two rolls, the lower one counts"
+    ],
+    [
+      "New average",
+      "93% instead of 100%"
+    ],
+    [
+      "The highest roll",
+      "Unchanged, only less frequent"
+    ]
+  ],
+  "mechanics": [
+    "Two rolls between 80 and 120, lower one kept, average 93.3. In the PoB2 minion and spectre data 598 of 643 monsters have this 20% spread, 40 have 30% (average 90).",
+    "[[The Sunken Vessel]] (Physical), [[The Burrower]] (Lightning) and [[The Barrow Dweller]] (everything on Low Life) all use this line. Treat it as a small bonus and choose the item for its other lines.",
+    "It is useful when the range is wide. Player-like Lightning skills with a range such as 1 to 100 lose about a third."
+  ],
+  "caveats": [
+    "Those other lines can be good: [[The Sunken Vessel]] has a 33% chance to avoid Projectiles, [[The Barrow Dweller]] a 50% chance to Avoid Death.",
+    "Boss ranges are not in this data. The 7% is a model, not an in-game test."
+  ],
+  "profile": {
+    "dmg": null,
+    "surv": null,
+    "clear": null,
+    "boss": null,
+    "budget": null,
+    "novelty": null
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-master-coin-flip-with-death",
+  "legacyId": null,
+  "kind": "build",
+  "title": "A Coin Flip With Death",
+  "short": "An old body armour gives a 50% chance to Avoid Death from Hits. The 1.0.0 belt switches on its second line for good.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "True Sleeper: 0 characters wear both. The Barrow Dweller itself is worn by 1 character on the whole ladder of about 248,000 (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja was limiting imports that day. Not tested in game. Cached prices: armour 1 ex, belt 10 ex.",
+  "tags": [
+    "True Sleeper",
+    "Low Life",
+    "Avoid Death",
+    "Budget"
+  ],
+  "primaryIcons": [
+    "The Barrow Dweller",
+    "Coward's Legacy",
+    "Pain Attunement"
+  ],
+  "keyUniques": [
+    "The Barrow Dweller",
+    "Coward's Legacy"
+  ],
+  "entities": [
+    "Duelist",
+    "Master at Arms",
+    "Knight",
+    "The Barrow Dweller",
+    "Coward's Legacy",
+    "Pain Attunement",
+    "Despair"
+  ],
+  "flow": [
+    [
+      "[[Coward's Legacy]], 1.0.0 version",
+      "You always count as on Low Life"
+    ],
+    [
+      "[[The Barrow Dweller]]",
+      "Enemy damage against you is Unlucky on Low Life"
+    ],
+    [
+      "The same armour",
+      "50% chance to Avoid Death from Hits"
+    ],
+    [
+      "Real Life stays full",
+      "You only <i>count</i> as low"
+    ]
+  ],
+  "mechanics": [
+    "Before 1.0.0 the belt worked at 75% Life or below. Now it always works, so <i>while you are on Low Life</i> becomes a plain bonus. The price is that you are Cursed with [[Despair]] and lose 10-20 Strength.",
+    "The death roll does not need Low Life at all: every killing Hit has a 50% chance not to kill. Nothing else we found on a body armour does this.",
+    "[[Pain Attunement]] fits the same switch: 20% more damage for 8 seconds after an enemy Hits you on Low Life. It also gives Hits against you 50% more Critical Damage Bonus, so decide with care."
+  ],
+  "caveats": [
+    "Buy the right belt: old copies were not changed and still say <i>75% of maximum Life</i>.",
+    "A coin flip is not a plan. Damage over time is not a Hit and ignores the roll.",
+    "Unlucky is weaker than it sounds, about 7% less on average. See the trap card. [[Despair]] lowers your Chaos Resistance."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 5,
+    "novelty": 5
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

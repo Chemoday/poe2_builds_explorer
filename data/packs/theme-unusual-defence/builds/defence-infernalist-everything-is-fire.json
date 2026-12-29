@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-infernalist-everything-is-fire",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Make Everything Fire",
+  "short": "If 75-85% of a Physical Hit arrives as Fire, one resistance does the work of four.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 1 of 15,477 Infernalists wears Cloak of Flame and Xoph's Blood together; 15 the cloak, 9 the amulet (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja was limiting imports that day. Cached prices: cloak 15 ex, amulet 38 ex, belt 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Taken As",
+    "Fire",
+    "Physical Defence"
+  ],
+  "primaryIcons": [
+    "Cloak of Flame",
+    "Xoph's Blood",
+    "Altered Flesh",
+    "Molten Tenet"
+  ],
+  "keyUniques": [
+    "Cloak of Flame",
+    "Xoph's Blood",
+    "Molten Tenet"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Cloak of Flame",
+    "Xoph's Blood",
+    "Altered Flesh",
+    "Molten Tenet",
+    "Avatar of Fire"
+  ],
+  "flow": [
+    [
+      "[[Altered Flesh]]",
+      "15% of Physical and 20% of Cold and Lightning taken as Fire"
+    ],
+    [
+      "[[Cloak of Flame]]",
+      "50% of Physical taken as Fire"
+    ],
+    [
+      "[[Xoph's Blood]]",
+      "10-20% of all Non-Fire taken as Fire"
+    ],
+    [
+      "Fire Resistance",
+      "The only number you have to push"
+    ]
+  ],
+  "mechanics": [
+    "Physical Hits are hard for a Witch, who has little Armour. Here 75-85% of them meet your Fire Resistance instead.",
+    "[[Xoph's Blood]] brings 50-100% Fire Resistance by itself, so gear can spend its suffixes elsewhere. It also gives [[Avatar of Fire]] and takes 25% Fire Resistance from enemies near you.",
+    "[[Molten Tenet]] closes the circle for 1 ex: 10% of the Fire damage you prevent is Recouped as Life."
+  ],
+  "caveats": [
+    "[[Avatar of Fire]] means you deal no Non-Fire damage. Play Fire spells or do not wear the amulet.",
+    "The sum of 75-85% assumes that the three lines add up; check with the defence panel in PoB2.",
+    "The [[Cloak of Flame]] has only 30-50 Energy Shield, a big loss for an Energy Shield Witch."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}

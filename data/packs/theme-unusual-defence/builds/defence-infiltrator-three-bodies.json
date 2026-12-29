@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "defence-infiltrator-three-bodies",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Three Bodies Before Yours",
+  "short": "A Shade takes 20% of every Hit, a companion 15%, and a Lineage support 10% more. You keep the rest.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "tech",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 7 of 16,906 Infiltrators have Starkonja's Head with Scapegoat, 14 have Scapegoat with Romira's Requital (poe.ninja, 2026-12-29). Characters were not opened: poe.ninja was limiting imports that day. Cached price of the helmet: 1 ex.",
+  "tags": [
+    "Rare on ladder",
+    "Damage Sharing",
+    "Shade",
+    "Companion"
+  ],
+  "primaryIcons": [
+    "Perfect Crime",
+    "Scapegoat",
+    "Starkonja's Head",
+    "Romira's Requital"
+  ],
+  "keyUniques": [
+    "Starkonja's Head"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Perfect Crime",
+    "Scapegoat",
+    "Starkonja's Head",
+    "Romira's Requital",
+    "Shroud"
+  ],
+  "flow": [
+    [
+      "[[Perfect Crime]]",
+      "20% of Hits taken by your nearest Shade"
+    ],
+    [
+      "[[Scapegoat]]",
+      "A Hit creates that Shade by itself"
+    ],
+    [
+      "[[Starkonja's Head]]",
+      "15% taken by a Damageable Companion"
+    ],
+    [
+      "[[Romira's Requital]]",
+      "10% more, and 200% of it Recouped as Life"
+    ]
+  ],
+  "mechanics": [
+    "Together that is 45% if the lines add up, or 39% if they apply one after another. Either way it covers every damage type, which few layers do.",
+    "[[Scapegoat]] solves the usual problem of Shades: you do not have to cast one, the first Hit makes it.",
+    "[[Romira's Requital]] returns 200% of the damage it moved as Life over time, so the third body also heals you."
+  ],
+  "caveats": [
+    "The first Hit of a fight finds no Shade. Open with [[Shroud]] or stay at range.",
+    "The companion has 30% less Life with [[Romira's Requital]]. When it dies, both of its parts are gone until it Revives.",
+    "Only a <b>Damageable</b> Companion works. Check the text of the one you choose."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-unusual-defence-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [],
+  "deepGuide": null
+}
