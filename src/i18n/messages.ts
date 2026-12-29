@@ -37,16 +37,20 @@ export interface Messages {
   matchAny: string
   matchModeTitle: string
   profileLabels: Record<ProfileKey, string>
+  profileShortLabels: Record<ProfileKey, string>
+  profileHints: Record<ProfileKey, { title: string; summary: string; scale: string[] }>
   flowTitle: string
   mechanicsTitle: string
   caveatsTitle: string
   ratingsTitle: string
+  ratingsHeaderTitle: string
   pricesTitle: string
   priceNoFeed: string
   priceFloorNote: string
   entitiesTitle: string
   linksTitle: string
   pobLinksLabel: string
+  proximatePobLabel: string
   liveBuildsLabel: string
   guideLinksLabel: string
   pobTreeSectionTitle: string
@@ -174,16 +178,94 @@ export const MESSAGES: Messages = {
     budget: 'Budget',
     novelty: 'Novelty',
   },
+  profileShortLabels: {
+    dmg: 'DMG',
+    surv: 'DEF',
+    clear: 'CLR',
+    boss: 'BOS',
+    budget: 'BDG',
+    novelty: 'NOV',
+  },
+  profileHints: {
+    dmg: {
+      title: 'Damage / Synergy (1–5)',
+      summary: 'Evaluates the starter core only. Text-only brief cards cap at 4; PoB2 or live proof unlocks 5.',
+      scale: [
+        '5 — Proven top scaling (PoB2 / live)',
+        '4 — 2+ clean more multipliers',
+        '3 — Working baseline + 1 synergy',
+        '2 — Weak scaling, nerfed, or low base',
+        '1 — Utility / tank-only concept',
+      ],
+    },
+    surv: {
+      title: 'Defense / Survivability (1–5)',
+      summary: 'PoE2-aware: Chaos deals 2× to ES; Bleed/Poison bypass ES.',
+      scale: [
+        '5 — ≥30k EHP + Chaos ≥60% (or CI) + Bleed/Poison answer',
+        '4 — 20–30k EHP, CI+ES, or 2 strong layers',
+        '3 — 12–20k EHP or capped res + 1 layer + flasks',
+        '2 — <12k EHP or clear hole (Chaos/Bleed/self-dmg)',
+        '1 — Glass cannon without mitigation',
+      ],
+    },
+    clear: {
+      title: 'Clear / Mapping (1–5)',
+      summary: 'Speed and smoothness across packs. Caps at 4 without live proof.',
+      scale: [
+        '5 — Screen-wide 1-click + high mobility (live proven)',
+        '4 — Fast AoE / chain / explode, minimal setup',
+        '3 — Average 2-button or short delay',
+        '2 — Slow/narrow melee or heavy ramp',
+        '1 — Pure bosser',
+      ],
+    },
+    boss: {
+      title: 'Bossing / Single-Target (1–5)',
+      summary: 'Sustained single-target without corpses or pack density. Caps at 4 without PoB2/live proof.',
+      scale: [
+        '5 — Proven overlap / high ST w/o on-kill',
+        '4 — Strong ST with reliable uptime',
+        '3 — Solid, but positional / ramp / mana-gated',
+        '2 — Drops off without on-kill or corpses',
+        '1 — Pack-only clear',
+      ],
+    },
+    budget: {
+      title: 'Budget (higher = cheaper, 1–5)',
+      summary: 'Measures the working starter core without chase luxuries (>~20 div upgrades excluded).',
+      scale: [
+        '5 — ≤1 div incl. confirmed starter rares',
+        '4 — 1–5 div, or cheap uniques + ordinary rares',
+        '3 — 5–10 div, or high ES + Spirit + +levels rares',
+        '2 — 10–20 div mandatory core',
+        '1 — >20 div mandatory core (Over budget)',
+      ],
+    },
+    novelty: {
+      title: 'Novelty / Rarity (1–5)',
+      summary: 'Based on live combo rarity on the ladder (single-item checks cap at 4).',
+      scale: [
+        '5 — True Sleeper (0 live combo w/ control check)',
+        '4 — Rare live combo or fresh 1.0.0–1.0.1 tech',
+        '3 — Rare on ladder (<1%) or skill twist',
+        '2 — Popular off-top (1–5% of ascendancy)',
+        '1 — League Meta (≥5% of ascendancy / top archetype)',
+      ],
+    },
+  },
   flowTitle: 'Core Loop',
   mechanicsTitle: 'Mechanics & Synergies',
   caveatsTitle: 'Caveats / Verify In-Game',
   ratingsTitle: 'Qualitative Rating (no fake DPS)',
+  ratingsHeaderTitle: 'Qualitative Rating',
   pricesTitle: 'Key Unique / Lineage Prices',
   priceNoFeed: 'no feed',
   priceFloorNote: 'floor / random roll',
   entitiesTitle: 'Referenced Entities',
   linksTitle: 'Reference Links / PoB',
   pobLinksLabel: 'PoB',
+  proximatePobLabel: 'Proximate PoB',
   liveBuildsLabel: 'Live builds',
   guideLinksLabel: 'Guides',
   pobTreeSectionTitle: 'PoB2 & Full Tree',

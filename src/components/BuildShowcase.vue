@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, BuildCommunityStats, EntityEntry, GuideTab, PricesData, SortMode, VoteKind } from '../types/atlas'
-import { formatScoreLabel } from '../utils/scoring'
+import { formatScoreLabel, scoreOf } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
 import { emptyCommunityStats } from '../utils/communityStats'
@@ -52,8 +52,44 @@ function clearShareState() {
   shareState.value = 'idle'
 }
 
-watch(() => props.build.id, clearShareState)
-onBeforeUnmount(clearShareState)
+const openMenu = ref<'live' | 'pob' | 'guide' | null>(null)
+const linksWrapEl = ref<HTMLElement | null>(null)
+
+function closeMenus() {
+  openMenu.value = null
+}
+
+function toggleMenu(name: 'live' | 'pob' | 'guide') {
+  openMenu.value = openMenu.value === name ? null : name
+}
+
+function onDocClick(ev: MouseEvent) {
+  if (!openMenu.value || !linksWrapEl.value) return
+  if (ev.target instanceof Node && !linksWrapEl.value.contains(ev.target)) {
+    openMenu.value = null
+  }
+}
+
+function onDocKeydown(ev: KeyboardEvent) {
+  if (ev.key === 'Escape' && openMenu.value) openMenu.value = null
+}
+
+if (typeof document !== 'undefined') {
+  document.addEventListener('click', onDocClick)
+  document.addEventListener('keydown', onDocKeydown)
+}
+
+watch(() => props.build.id, () => {
+  clearShareState()
+  closeMenus()
+})
+onBeforeUnmount(() => {
+  clearShareState()
+  if (typeof document !== 'undefined') {
+    document.removeEventListener('click', onDocClick)
+    document.removeEventListener('keydown', onDocKeydown)
+  }
+})
 
 async function shareBuild() {
   if (typeof window === 'undefined') return
@@ -137,10 +173,13 @@ watch(
   },
 )
 
+const avgScore = computed(() => scoreOf(props.build, 'total'))
+
 const groupedLinks = computed(() => groupReferenceLinks(props.build.referenceLinks))
 const hasHeaderLinks = computed(
   () => groupedLinks.value.pob.length > 0 || groupedLinks.value.live.length > 0 || groupedLinks.value.guide.length > 0,
 )
+const showActionsBar = computed(() => firebaseReady || hasHeaderLinks.value)
 
 const pricedItems = computed(() => {
   if (!props.prices) return []
@@ -163,35 +202,69 @@ function classBadgeClass(cls: string): string {
     }"
   >
     <div class="sc-head">
-      <div>
-        <div class="sc-meta">
-          <span class="badge b-round">{{ build.kind === 'trap' ? '⚠' : build.legacyId ? `#${build.legacyId}` : '•' }}</span>
-          <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreText }}</span>
-          <span class="badge" :class="`b-${build.category}`">{{ m.categories[build.category] }}</span>
-          <span
-            v-for="sc in build.secondaryCategories"
-            :key="sc"
-            class="badge badge-sec"
-            :class="`b-${sc}`"
-          >
-            {{ m.categories[sc] }}
-          </span>
-          <span class="badge" :class="`b-detail-${build.detailLevel === 'note' ? 'brief' : build.detailLevel}`">
-            {{ detailBadgeLabel(build.detailLevel, build.missingSections.length, m) }}
-          </span>
-          <span v-if="build.isNewPatch" class="badge b-new">1.0</span>
-          <span class="badge b-round">{{ build.round }}</span>
-          <span v-for="c in build.classes" :key="c" class="badge b-cls" :class="classBadgeClass(c)">{{ c }}</span>
-          <span v-for="a in build.ascendancies" :key="a" class="badge b-round">{{ a }}</span>
+      <div class="sc-head-top">
+        <div class="sc-head-main">
+          <div class="sc-meta">
+            <span class="badge b-round">{{ build.kind === 'trap' ? '⚠' : build.legacyId ? `#${build.legacyId}` : '•' }}</span>
+            <span v-if="sortMode !== 'default'" class="sort-badge">{{ scoreText }}</span>
+            <span class="badge" :class="`b-${build.category}`">{{ m.categories[build.category] }}</span>
+            <span
+              v-for="sc in build.secondaryCategories"
+              :key="sc"
+              class="badge badge-sec"
+              :class="`b-${sc}`"
+            >
+              {{ m.categories[sc] }}
+            </span>
+            <span class="badge" :class="`b-detail-${build.detailLevel === 'note' ? 'brief' : build.detailLevel}`">
+              {{ detailBadgeLabel(build.detailLevel, build.missingSections.length, m) }}
+            </span>
+            <span v-if="build.isNewPatch" class="badge b-new">1.0</span>
+            <span class="badge b-round">{{ build.round }}</span>
+            <span v-for="c in build.classes" :key="c" class="badge b-cls" :class="classBadgeClass(c)">{{ c }}</span>
+            <span v-for="a in build.ascendancies" :key="a" class="badge b-round">{{ a }}</span>
+          </div>
+          <h2 class="sc-title">{{ build.title }}</h2>
+          <p class="sc-sub"><RichText :text="build.short" :entities="entities" /></p>
+          <div class="provenance-line">
+            <span>Patch: <b>{{ build.provenance.patchVerified }}</b></span>
+            <span>{{ build.provenance.verifiedInGame ? m.verifiedInGameYes : m.verifiedInGameNo }}</span>
+            <span>Updated: {{ build.provenance.updatedAt }}</span>
+            <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
+          </div>
         </div>
-        <h2 class="sc-title">{{ build.title }}</h2>
-        <p class="sc-sub"><RichText :text="build.short" :entities="entities" /></p>
-        <div class="provenance-line">
-          <span>Patch: <b>{{ build.provenance.patchVerified }}</b></span>
-          <span>{{ build.provenance.verifiedInGame ? m.verifiedInGameYes : m.verifiedInGameNo }}</span>
-          <span>Updated: {{ build.provenance.updatedAt }}</span>
-          <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
+
+        <div class="sc-head-side">
+          <div class="sc-nav">
+            <button class="btn" :disabled="index <= 0" @click="emit('prev')">←</button>
+            <span style="font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums">{{ index + 1 }}/{{ total }}</span>
+            <button class="btn" :disabled="index >= total - 1" @click="emit('next')">→</button>
+            <button
+              class="btn share-btn"
+              :class="{ 'is-copied': shareState === 'copied', 'is-error': shareState === 'error' }"
+              :title="m.shareBtnTitle"
+              :aria-label="m.shareBtnTitle"
+              @click="shareBuild"
+            >
+              <UiIcon :name="shareState === 'copied' ? 'action:check' : 'action:share'" />
+              <span>{{ shareState === 'copied' ? m.shareCopied : shareState === 'error' ? m.shareFailed : m.shareBtn }}</span>
+            </button>
+            <button class="star-btn" :class="{ on: isFav }" style="font-size:20px" @click="emit('toggleFav')">
+              {{ isFav ? '★' : '☆' }}
+            </button>
+          </div>
+
+          <div v-if="build.kind === 'build'" class="sc-rating-box">
+            <div class="sc-rating-head">
+              <span class="sc-rating-title">{{ m.ratingsHeaderTitle }}</span>
+              <span v-if="avgScore !== null" class="sc-rating-avg">★ {{ avgScore.toFixed(1) }}</span>
+            </div>
+            <RatingBars :profile="build.profile" :m="m" compact />
+          </div>
         </div>
+      </div>
+
+      <div v-if="showActionsBar" class="sc-actions-bar">
         <div v-if="firebaseReady" class="react-row">
           <button
             type="button"
@@ -232,64 +305,101 @@ function classBadgeClass(cls: string): string {
           <span v-if="buildStats.comments > 0" class="react-cmt-count">{{ buildStats.comments }} {{ m.commentsTitle.split(' ')[0].toLowerCase() }}</span>
           <span v-if="voteError" class="react-err">{{ voteError }}</span>
         </div>
-        <div v-if="hasHeaderLinks" class="ref-links-wrap">
-          <div v-if="groupedLinks.pob.length || groupedLinks.guide.length" class="ref-group">
-            <span v-if="groupedLinks.pob.length" class="ref-group-lbl">{{ m.pobLinksLabel }}</span>
+
+        <div v-if="hasHeaderLinks" ref="linksWrapEl" class="sc-links-right">
+          <template v-if="groupedLinks.pob.length === 1">
             <a
-              v-for="ln in groupedLinks.pob"
-              :key="ln.safeUrl"
-              :href="ln.safeUrl"
+              :href="groupedLinks.pob[0].safeUrl"
               target="_blank"
               rel="noopener noreferrer"
-              class="ref-pill ref-pob"
+              class="btn btn-sm ref-pob-btn"
+              :title="groupedLinks.pob[0].displayLabel"
             >
-              {{ ln.displayLabel }} ↗
+              <span>{{ m.proximatePobLabel }}</span>
+              <UiIcon name="action:external" />
             </a>
-            <span v-if="groupedLinks.guide.length" class="ref-group-lbl">{{ m.guideLinksLabel }}</span>
-            <a
-              v-for="ln in groupedLinks.guide"
-              :key="ln.safeUrl"
-              :href="ln.safeUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ref-pill ref-guide"
+          </template>
+          <div v-else-if="groupedLinks.pob.length > 1" class="links-dropdown">
+            <button
+              type="button"
+              class="btn btn-sm ref-pob-btn"
+              :aria-expanded="openMenu === 'pob'"
+              @click.stop="toggleMenu('pob')"
             >
-              {{ ln.displayLabel }} ↗
-            </a>
+              <span>{{ m.proximatePobLabel }} ({{ groupedLinks.pob.length }})</span>
+              <UiIcon name="action:chevron-down" />
+            </button>
+            <div v-if="openMenu === 'pob'" class="links-menu" role="menu">
+              <a
+                v-for="ln in groupedLinks.pob"
+                :key="ln.safeUrl"
+                :href="ln.safeUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="links-menu-item"
+                role="menuitem"
+                @click="closeMenus"
+              >
+                <span>{{ ln.displayLabel }}</span>
+                <UiIcon name="action:external" />
+              </a>
+            </div>
           </div>
-          <div v-if="groupedLinks.live.length" class="ref-group ref-group-live">
-            <span class="ref-group-lbl">{{ m.liveBuildsLabel }}</span>
-            <a
-              v-for="ln in groupedLinks.live"
-              :key="ln.safeUrl"
-              :href="ln.safeUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ref-pill ref-ninja"
+
+          <div v-if="groupedLinks.live.length" class="links-dropdown">
+            <button
+              type="button"
+              class="btn btn-sm ref-live-btn"
+              :aria-expanded="openMenu === 'live'"
+              @click.stop="toggleMenu('live')"
             >
-              {{ ln.displayLabel }} ↗
-            </a>
+              <span>{{ m.liveBuildsLabel }} ({{ groupedLinks.live.length }})</span>
+              <UiIcon name="action:chevron-down" />
+            </button>
+            <div v-if="openMenu === 'live'" class="links-menu" role="menu">
+              <a
+                v-for="ln in groupedLinks.live"
+                :key="ln.safeUrl"
+                :href="ln.safeUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="links-menu-item"
+                role="menuitem"
+                @click="closeMenus"
+              >
+                <span>{{ ln.displayLabel }}</span>
+                <UiIcon name="action:external" />
+              </a>
+            </div>
+          </div>
+
+          <div v-if="groupedLinks.guide.length" class="links-dropdown">
+            <button
+              type="button"
+              class="btn btn-sm ref-guide-btn"
+              :aria-expanded="openMenu === 'guide'"
+              @click.stop="toggleMenu('guide')"
+            >
+              <span>{{ m.guideLinksLabel }} ({{ groupedLinks.guide.length }})</span>
+              <UiIcon name="action:chevron-down" />
+            </button>
+            <div v-if="openMenu === 'guide'" class="links-menu" role="menu">
+              <a
+                v-for="ln in groupedLinks.guide"
+                :key="ln.safeUrl"
+                :href="ln.safeUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="links-menu-item"
+                role="menuitem"
+                @click="closeMenus"
+              >
+                <span>{{ ln.displayLabel }}</span>
+                <UiIcon name="action:external" />
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-
-      <div class="sc-nav">
-        <button class="btn" :disabled="index <= 0" @click="emit('prev')">←</button>
-        <span style="font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums">{{ index + 1 }}/{{ total }}</span>
-        <button class="btn" :disabled="index >= total - 1" @click="emit('next')">→</button>
-        <button
-          class="btn share-btn"
-          :class="{ 'is-copied': shareState === 'copied', 'is-error': shareState === 'error' }"
-          :title="m.shareBtnTitle"
-          :aria-label="m.shareBtnTitle"
-          @click="shareBuild"
-        >
-          <UiIcon :name="shareState === 'copied' ? 'action:check' : 'action:share'" />
-          <span>{{ shareState === 'copied' ? m.shareCopied : shareState === 'error' ? m.shareFailed : m.shareBtn }}</span>
-        </button>
-        <button class="star-btn" :class="{ on: isFav }" style="font-size:20px" @click="emit('toggleFav')">
-          {{ isFav ? '★' : '☆' }}
-        </button>
       </div>
     </div>
 
@@ -343,11 +453,6 @@ function classBadgeClass(cls: string): string {
         </div>
 
         <div>
-          <div v-if="build.kind === 'build'" class="card-box">
-            <h3>{{ m.ratingsTitle }}</h3>
-            <RatingBars :profile="build.profile" :m="m" />
-          </div>
-
           <div v-if="pricedItems.length" class="card-box">
             <h3>
               {{ m.pricesTitle }}

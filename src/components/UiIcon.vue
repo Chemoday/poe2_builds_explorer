@@ -64,6 +64,10 @@ const paths = computed<string[]>(() => {
       return ['M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z', 'M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3']
     case 'action:thumb-down':
       return ['M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10z', 'M17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17']
+    case 'action:chevron-down':
+      return ['M6 9l6 6 6-6']
+    case 'action:external':
+      return ['M15 3h6v6', 'M10 14L21 3', 'M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6']
     default:
       return ['M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z']
   }

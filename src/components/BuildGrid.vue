@@ -3,7 +3,7 @@ import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
 import type { BuildCard, BuildCommunityStats, EntityEntry, SortMode } from '../types/atlas'
 import { shortAscendancy } from '../utils/ascendancy'
-import { formatScoreLabel } from '../utils/scoring'
+import { PROFILE_KEYS, formatScoreLabel, scoreOf } from '../utils/scoring'
 import EntityIcon from './EntityIcon.vue'
 
 const props = defineProps<{
@@ -26,6 +26,15 @@ function classBadgeClass(cls: string): string {
 
 function scoreLabel(b: BuildCard): string {
   return formatScoreLabel(b, props.sortMode, props.communityStats)
+}
+
+function avgScore(b: BuildCard): number | null {
+  return scoreOf(b, 'total')
+}
+
+function barWidth(v: number | null): string {
+  if (typeof v !== 'number') return '0%'
+  return `${Math.max(0, Math.min(5, v)) * 20}%`
 }
 </script>
 
@@ -65,6 +74,27 @@ function scoreLabel(b: BuildCard): string {
       </div>
       <h3>{{ b.title }}</h3>
       <p>{{ b.short }}</p>
+      <div v-if="b.kind === 'build'" class="preview-rating">
+        <span class="pr-avg" :title="m.ratingsHeaderTitle">
+          {{ avgScore(b) !== null ? `★ ${avgScore(b)!.toFixed(1)}` : '—' }}
+        </span>
+        <div class="pr-cells">
+          <div
+            v-for="k in PROFILE_KEYS"
+            :key="k"
+            class="pr-cell"
+            :title="`${m.profileHints[k].title}: ${typeof b.profile[k] === 'number' ? `${b.profile[k]}/5` : 'unrated'} — ${m.profileHints[k].summary}`"
+          >
+            <div class="pr-top">
+              <span>{{ m.profileShortLabels[k] }}</span>
+              <b>{{ typeof b.profile[k] === 'number' ? b.profile[k] : '—' }}</b>
+            </div>
+            <div class="pr-track">
+              <div v-if="typeof b.profile[k] === 'number'" class="pr-fill" :style="{ width: barWidth(b.profile[k]) }"></div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="nav-icons">
         <EntityIcon
           v-for="ico in b.primaryIcons.slice(0, 5)"
