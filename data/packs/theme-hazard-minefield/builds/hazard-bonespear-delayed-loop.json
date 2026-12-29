@@ -81,6 +81,7 @@
   "caveats": [
     "The enemy must still be there after 2 seconds. Good on bosses, bad on fast maps.",
     "How many spears reach one boss is unknown: each covers only 0.6 metres.",
+    "The skill has a rule: 80% less damage if something other than you destroys the spear in its first 0.5 seconds. Check that a rearmed spear does not fall under it.",
     "How long a Hazard needs to arm again was not measured. This decides whether the loop feels like a burst or a drizzle."
   ],
   "profile": {
