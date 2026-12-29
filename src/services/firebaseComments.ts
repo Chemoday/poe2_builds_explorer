@@ -4,6 +4,7 @@ import type { BuildComment, CommentTag } from '../utils/comments'
 import { isSafeBuildDocId, isValidCommentTag, normalizeAuthorName, resolveAuthorLabel } from '../utils/comments'
 import {
   applyCommentDelta,
+  applyGuideRequestDelta,
   applyVoteDelta,
   emptyCommunityStats,
   isValidVoteKind,
@@ -118,6 +119,39 @@ export async function toggleBuildVote(
     }
     tx.set(statsRef, nextStats)
     return { vote: newVote, stats: nextStats }
+  })
+}
+
+export async function fetchUserGuideRequest(buildId: string, uid: string): Promise<boolean> {
+  if (!isSafeBuildDocId(buildId) || !uid) return false
+  const { fsMod, db } = await getClients()
+  const snap = await fsMod.getDoc(fsMod.doc(db, 'builds', buildId, 'guideRequests', uid))
+  return snap.exists()
+}
+
+export async function toggleGuideRequest(
+  buildId: string,
+  uid: string,
+): Promise<{ requested: boolean; stats: BuildCommunityStats }> {
+  if (!isSafeBuildDocId(buildId)) throw new Error('Invalid build ID.')
+  const { fsMod, db } = await getClients()
+  const reqRef = fsMod.doc(db, 'builds', buildId, 'guideRequests', uid)
+  const statsRef = fsMod.doc(db, 'stats', buildId)
+
+  return fsMod.runTransaction(db, async (tx) => {
+    const [reqSnap, statsSnap] = await Promise.all([tx.get(reqRef), tx.get(statsRef)])
+    const wasRequested = reqSnap.exists()
+    const requested = !wasRequested
+    const prevStats = statsSnap.exists() ? normalizeCommunityStats(statsSnap.data()) : emptyCommunityStats()
+    const nextStats = applyGuideRequestDelta(prevStats, requested ? 1 : -1)
+
+    if (requested) {
+      tx.set(reqRef, { requested: true, updatedAt: fsMod.serverTimestamp() })
+    } else {
+      tx.delete(reqRef)
+    }
+    tx.set(statsRef, nextStats)
+    return { requested, stats: nextStats }
   })
 }
 

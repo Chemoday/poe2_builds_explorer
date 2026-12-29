@@ -26,6 +26,7 @@ export interface BuildCommunityStats {
   dislikes: number
   broken: number
   comments: number
+  guideRequests: number
 }
 export type DetailFilter = 'all' | 'full' | 'partial' | 'brief' | 'incomplete'
 export type GuideTab = 'overview' | 'skills' | 'gear' | 'tree' | 'prog' | 'dont'

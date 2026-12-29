@@ -3,7 +3,7 @@ import type { BuildCommunityStats, CommunitySortKey, SortMode, VoteKind } from '
 export const VOTE_KINDS: VoteKind[] = ['like', 'dislike', 'broken']
 
 export function emptyCommunityStats(): BuildCommunityStats {
-  return { likes: 0, dislikes: 0, broken: 0, comments: 0 }
+  return { likes: 0, dislikes: 0, broken: 0, comments: 0, guideRequests: 0 }
 }
 
 export function isValidVoteKind(value: unknown): value is VoteKind {
@@ -26,6 +26,7 @@ export function normalizeCommunityStats(raw: unknown): BuildCommunityStats {
     dislikes: nonNegInt(obj.dislikes),
     broken: nonNegInt(obj.broken),
     comments: nonNegInt(obj.comments),
+    guideRequests: nonNegInt(obj.guideRequests),
   }
 }
 
@@ -50,6 +51,13 @@ export function applyCommentDelta(prev: BuildCommunityStats, delta: 1 | -1): Bui
   return {
     ...prev,
     comments: Math.max(0, prev.comments + delta),
+  }
+}
+
+export function applyGuideRequestDelta(prev: BuildCommunityStats, delta: 1 | -1): BuildCommunityStats {
+  return {
+    ...prev,
+    guideRequests: Math.max(0, prev.guideRequests + delta),
   }
 }
 

@@ -46,20 +46,23 @@ service cloud.firestore {
 
     function validStatsCreate(data) {
       return data.keys().hasAll(['likes', 'dislikes', 'broken', 'comments'])
-        && data.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments'])
+        && data.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments', 'guideRequests'])
         && data.likes is int && data.likes >= 0 && data.likes <= 1
         && data.dislikes is int && data.dislikes >= 0 && data.dislikes <= 1
         && data.broken is int && data.broken >= 0 && data.broken <= 1
-        && data.comments is int && data.comments >= 0 && data.comments <= 1;
+        && data.comments is int && data.comments >= 0 && data.comments <= 1
+        && (!('guideRequests' in data) || (data.guideRequests is int && data.guideRequests >= 0 && data.guideRequests <= 1));
     }
 
     function validStatsUpdate(oldData, newData) {
       return newData.keys().hasAll(['likes', 'dislikes', 'broken', 'comments'])
-        && newData.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments'])
+        && newData.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments', 'guideRequests'])
+        && (!('guideRequests' in oldData) || 'guideRequests' in newData)
         && stepByAtMostOne(oldData.likes, newData.likes)
         && stepByAtMostOne(oldData.dislikes, newData.dislikes)
         && stepByAtMostOne(oldData.broken, newData.broken)
-        && stepByAtMostOne(oldData.comments, newData.comments);
+        && stepByAtMostOne(oldData.comments, newData.comments)
+        && stepByAtMostOne(oldData.get('guideRequests', 0), newData.get('guideRequests', 0));
     }
 
     match /builds/{buildId}/comments/{commentId} {
@@ -87,7 +90,23 @@ service cloud.firestore {
       allow delete: if isSignedIn() && request.auth.uid == uid;
     }
 
-    // Aggregate counters per active build (only builds with >= 1 vote or comment exist here).
+    match /builds/{buildId}/guideRequests/{uid} {
+      allow read: if isSignedIn() && request.auth.uid == uid;
+
+      allow create: if isSignedIn()
+        && request.auth.uid == uid
+        && validBuildId(buildId)
+        && request.resource.data.keys().hasAll(['requested', 'updatedAt'])
+        && request.resource.data.keys().hasOnly(['requested', 'updatedAt'])
+        && request.resource.data.requested == true
+        && request.resource.data.updatedAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Aggregate counters per active build (only builds with >= 1 vote, comment, or guide request exist here).
     match /stats/{buildId} {
       allow read: if true;
       allow create: if isSignedIn() && validBuildId(buildId) && validStatsCreate(request.resource.data);

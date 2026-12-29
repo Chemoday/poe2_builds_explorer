@@ -103,6 +103,10 @@ export interface Messages {
   voteDislike: string
   voteBroken: string
   voteSignInHint: string
+  guideRequestBtn: string
+  guideRequestedBtn: string
+  guideRequestSignInHint: string
+  guideRequestCancelHint: string
   footerDb: string
   footerImg: string
   footerRepoLabel: string
@@ -330,6 +334,10 @@ export const MESSAGES: Messages = {
   voteDislike: 'Dislike',
   voteBroken: 'Not working',
   voteSignInHint: 'Sign in with Google to vote (private, never shown)',
+  guideRequestBtn: 'Request full guide',
+  guideRequestedBtn: 'Requested',
+  guideRequestSignInHint: 'Sign in with Google to request a full guide (private, never shown)',
+  guideRequestCancelHint: 'Click to withdraw your request',
   footerDb: 'Entity & icon data generated from local poe2.sqlite (1.0.0) + patch overrides (1.0.0–1.0.1).',
   footerImg: 'Icons via cdn.poe2db.tw with offline SVG fallback.',
   footerRepoLabel: 'GitHub',

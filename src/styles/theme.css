@@ -539,7 +539,8 @@ a {
   font-size: 11.5px;
   color: var(--muted);
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -1204,8 +1205,41 @@ a {
   color: #cfe0f5;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px 12px;
   align-items: center;
+  justify-content: space-between;
+}
+.incomplete-banner-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+.incomplete-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.btn.guide-req-btn {
+  color: color-mix(in srgb, var(--ele) 86%, var(--txt));
+  border-color: color-mix(in srgb, var(--ele) 38%, var(--line));
+  background: color-mix(in srgb, var(--ele) 9%, var(--panel));
+  white-space: nowrap;
+}
+.btn.guide-req-btn:hover {
+  color: #cdeeff;
+  border-color: color-mix(in srgb, var(--ele) 66%, var(--line));
+  background: color-mix(in srgb, var(--ele) 16%, var(--panel));
+}
+.btn.guide-req-btn.active {
+  color: #e0f5ff;
+  border-color: var(--ele);
+  background: color-mix(in srgb, var(--ele) 24%, var(--panel));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ele) 30%, transparent);
 }
 
 /* Flow */

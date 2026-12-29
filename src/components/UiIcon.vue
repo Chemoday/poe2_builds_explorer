@@ -68,6 +68,8 @@ const paths = computed<string[]>(() => {
       return ['M6 9l6 6 6-6']
     case 'action:external':
       return ['M15 3h6v6', 'M10 14L21 3', 'M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6']
+    case 'action:file-plus':
+      return ['M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z', 'M14 2v6h6', 'M12 18v-6', 'M9 15h6']
     default:
       return ['M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z']
   }

@@ -8,7 +8,14 @@ import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
 import { emptyCommunityStats } from '../utils/communityStats'
 import { isFirebaseConfigured } from '../config/firebase'
-import { fetchUserVote, getCurrentAuthUser, signInWithGoogle, toggleBuildVote } from '../services/firebaseComments'
+import {
+  fetchUserGuideRequest,
+  fetchUserVote,
+  getCurrentAuthUser,
+  signInWithGoogle,
+  toggleBuildVote,
+  toggleGuideRequest,
+} from '../services/firebaseComments'
 import { logAtlasEvent } from '../services/firebaseAnalytics'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
@@ -120,6 +127,56 @@ const myVote = ref<VoteKind | null>(null)
 const voting = ref(false)
 const voteError = ref('')
 
+const showGuideRequestBtn = computed(
+  () => props.build.detailLevel === 'brief' || props.build.detailLevel === 'partial',
+)
+const myGuideRequested = ref(false)
+const requestingGuide = ref(false)
+const guideRequestError = ref('')
+
+async function refreshMyGuideRequest() {
+  if (!firebaseReady || !activeUid.value || !showGuideRequestBtn.value) {
+    myGuideRequested.value = false
+    return
+  }
+  const targetBuildId = props.build.id
+  const targetUid = activeUid.value
+  try {
+    const requested = await fetchUserGuideRequest(targetBuildId, targetUid)
+    if (props.build.id === targetBuildId && activeUid.value === targetUid) {
+      myGuideRequested.value = requested
+    }
+  } catch {
+    // Ignore guide request fetch errors silently
+  }
+}
+
+async function onToggleGuideRequest() {
+  if (!firebaseReady || requestingGuide.value || !showGuideRequestBtn.value) return
+  requestingGuide.value = true
+  guideRequestError.value = ''
+  try {
+    let uid = activeUid.value
+    if (!uid) {
+      const existing = await getCurrentAuthUser()
+      uid = existing?.uid ?? (await signInWithGoogle()).uid
+      activeUid.value = uid
+    }
+    const res = await toggleGuideRequest(props.build.id, uid)
+    myGuideRequested.value = res.requested
+    emit('updateStats', props.build.id, res.stats)
+    void logAtlasEvent('request_full_guide', {
+      build_id: props.build.id,
+      build_kind: props.build.kind,
+      requested: res.requested,
+    })
+  } catch (err) {
+    guideRequestError.value = err instanceof Error ? err.message : String(err)
+  } finally {
+    requestingGuide.value = false
+  }
+}
+
 async function refreshMyVote() {
   if (!firebaseReady || !activeUid.value) {
     myVote.value = null
@@ -137,6 +194,7 @@ async function refreshMyVote() {
 function onCommentsAuthChange(uid: string | null) {
   activeUid.value = uid
   void refreshMyVote()
+  void refreshMyGuideRequest()
 }
 
 async function castVote(kind: VoteKind) {
@@ -169,7 +227,9 @@ watch(
   () => props.build.id,
   () => {
     voteError.value = ''
+    guideRequestError.value = ''
     void refreshMyVote()
+    void refreshMyGuideRequest()
   },
 )
 
@@ -402,11 +462,28 @@ function classBadgeClass(cls: string): string {
       </div>
     </div>
 
-    <div v-if="build.detailLevel === 'brief' || build.detailLevel === 'partial'" class="incomplete-banner">
-      <span>{{ m.incompleteBanner }}</span>
-      <span v-if="build.missingSections.length">
-        <b>{{ m.missingSectionsLabel }}</b> {{ build.missingSections.join(', ') }}
-      </span>
+    <div v-if="showGuideRequestBtn" class="incomplete-banner">
+      <div class="incomplete-banner-main">
+        <span>{{ m.incompleteBanner }}</span>
+        <span v-if="build.missingSections.length">
+          <b>{{ m.missingSectionsLabel }}</b> {{ build.missingSections.join(', ') }}
+        </span>
+      </div>
+      <div v-if="firebaseReady" class="incomplete-banner-actions">
+        <button
+          type="button"
+          class="btn btn-sm react-btn guide-req-btn"
+          :class="{ active: myGuideRequested }"
+          :disabled="requestingGuide"
+          :title="activeUid ? (myGuideRequested ? m.guideRequestCancelHint : m.guideRequestBtn) : m.guideRequestSignInHint"
+          @click="onToggleGuideRequest"
+        >
+          <UiIcon :name="myGuideRequested ? 'action:check' : 'action:file-plus'" />
+          <span>{{ myGuideRequested ? m.guideRequestedBtn : m.guideRequestBtn }}</span>
+          <b>{{ buildStats.guideRequests }}</b>
+        </button>
+        <span v-if="guideRequestError" class="react-err">{{ guideRequestError }}</span>
+      </div>
     </div>
 
     <DeepGuideTabs
