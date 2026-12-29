@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "monk-hollow-form-shield-wall",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hollow Form: Let Your Images Build the Walls",
+  "short": "A Monk with a mace and a tower shield. Hollow Form images raise Shield Walls for you, and a Shockwave Totem slam shatters them for double damage. 281 of 248,322 characters carry this pair.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29): Hollow Form + Shield Wall 281/248,322 (0.11%), 255/2,451 Martial Artists (10.4%), so it is known inside the ascendancy and rare outside it. Opened 3 characters. foursteps (L96, 116.6k EHP, 8,317 ES) and Hyrax_Quake (L97, 145.9k EHP, 9,900 ES) use Chaos Inoculation without Mageblood or Headhunter and anchor survivability. PoB2 does not show usable damage for the images, so damage scores are provisional.",
+  "tags": [
+    "Rare on ladder",
+    "Shield",
+    "Hollow Form",
+    "Slam",
+    "Chaos Inoculation"
+  ],
+  "primaryIcons": [
+    "Hollow Form",
+    "Shield Wall",
+    "Shockwave Totem"
+  ],
+  "keyUniques": [],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Hollow Form",
+    "Shield Wall",
+    "Shockwave Totem",
+    "Sunder",
+    "Colossal Shield",
+    "Greatest Defence",
+    "Ahn's Citadel",
+    "Kaom's Madness",
+    "Whirling Assault",
+    "Devour",
+    "Vorana's Siege",
+    "Styrn's Ferocity"
+  ],
+  "flow": [
+    [
+      "Put [[Shield Wall]] inside [[Hollow Form]]",
+      "You channel; each image performs the socketed Melee Attack once. Your own channel deals no damage"
+    ],
+    [
+      "Consume a Power Charge while channelling",
+      "<code>+2</code> images per charge"
+    ],
+    [
+      "Slam near the walls with [[Shockwave Totem]] or [[Sunder]]",
+      "Slams shatter every segment at once: <code>100% more</code> Shield Wall damage when slammed"
+    ],
+    [
+      "Scale the shield, not the weapon",
+      "Shield Wall uses the Physical damage and Armour of your shield, so one item is both armour and damage"
+    ]
+  ],
+  "mechanics": [
+    "[[Hollow Form]] copies need a <b>Melee Attack</b>, and [[Shield Wall]] has that tag. It is a non-weapon attack based on the off-hand shield, so a Monk can use it with any one-handed melee weapon that adds Skill Levels.",
+    "Images pay <code>80%</code> of the Mana cost of the copied skill. A level 20 [[Shield Wall]] costs <code>92</code> Mana, so Mana is a real limit.",
+    "Of 255 Martial Artists with both skills, 236 also carry [[Shockwave Totem]]. Two of the three opened characters put [[Shield Wall]] and [[Sunder]] together inside [[Hollow Form]]; the third keeps [[Sunder]] outside.",
+    "Shield damage comes from the tree too: [[Colossal Shield]] (<code>50%</code> increased Damage with Shield Skills and <code>50%</code> increased defences from the shield) and [[Greatest Defence]] (Attack Damage per Armour and Evasion on the shield).",
+    "Expensive option used by 39 characters: [[Ahn's Citadel]] + [[Kaom's Madness]] turn the wall into several fissures. Both supports are cheap (about 0.07 and 0.25 div).",
+    "More common version in the same ascendancy: [[Whirling Assault]] inside [[Hollow Form]] (434 of 2,451 Martial Artists)."
+  ],
+  "caveats": [
+    "You cannot gain Power Charges while channelling [[Hollow Form]]. Fill them first, for example with [[Devour]] from a talisman in the second weapon set.",
+    "Do not let something else break a fresh wall: a segment not destroyed by you deals <code>80%</code> less damage during its first 0.5 seconds. Whether a Totem slam counts as yours was not tested.",
+    "Only two Shield Walls can stand at once. Whether walls made by images share that limit is not known.",
+    "[[Vorana's Siege]] is on all three opened characters and costs about 38 div. 138 of the 255 play without it; start with [[Styrn's Ferocity]] (about 0.26 div), as foursteps does alongside it.",
+    "Put damage supports on the [[Hollow Form]] link only if they support the socketed attack: the channel itself never hits."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "monk-builds-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "foursteps (Lv96 Martial Artist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Fourlegs-5061/foursteps",
+      "kind": "ninja"
+    },
+    {
+      "label": "Hyrax_Quake (Lv97 Martial Artist)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/CaptainSexbot-0350/Hyrax_Quake",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}

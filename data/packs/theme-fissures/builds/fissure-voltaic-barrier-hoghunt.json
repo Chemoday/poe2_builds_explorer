@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "fissure-voltaic-barrier-hoghunt",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Voltaic Barrier: A Slow Club That Never Slows Down",
+  "short": "Ahn's Citadel turns the electric wall into a fissure, Kaom's Madness adds three more. The wall hits every 0.25 seconds whatever your weapon speed is, so a heavy critical club like Hoghunt loses nothing.",
+  "classes": [
+    "Shadow"
+  ],
+  "ascendancies": [
+    "Infiltrator"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [],
+  "round": "TH1",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja (2026-12-29): Voltaic Barrier with Hoghunt 2/248,322, both Infiltrators and both opened (Sloth L98, EthicalVoltaic L93). Voltaic Barrier + Ahn's Citadel + Kaom's Madness: 242/16,797 Infiltrators (1.4%), 3,070/248,322 overall (1.2%). PoB2 on their pages shows 138k and 81k DPS for the wall, both with Mageblood; not recalculated by us.",
+  "tags": [
+    "Rare on ladder",
+    "Runic Ward",
+    "Fissure",
+    "Critical",
+    "Lightning"
+  ],
+  "primaryIcons": [
+    "Voltaic Barrier",
+    "Hoghunt",
+    "Ahn's Citadel"
+  ],
+  "keyUniques": [
+    "Hoghunt",
+    "Pragmatism"
+  ],
+  "entities": [
+    "Shadow",
+    "Infiltrator",
+    "Voltaic Barrier",
+    "Hoghunt",
+    "Ahn's Citadel",
+    "Target: Cadigan's Forge",
+    "Kaom's Madness",
+    "Rampart Raptor",
+    "Incendiary Shot",
+    "Pragmatism",
+    "Acolyte of Chayula",
+    "Herald of Chayula",
+    "Mageblood"
+  ],
+  "flow": [
+    [
+      "Allocate [[Target: Cadigan's Forge]] and wear a body armour with high Armour and Evasion",
+      "<code>+1</code> maximum Runic Ward per 5 Armour and Evasion on it, and the chosen skill has <code>100%</code> increased Ward Cost Efficiency"
+    ],
+    [
+      "Link [[Voltaic Barrier]] with [[Ahn's Citadel]] and [[Kaom's Madness]]",
+      "Citadel makes the wall a fissure and <code>65%</code> longer; Kaom adds <code>3</code> fissures for <code>20%</code> less damage"
+    ],
+    [
+      "Swing it with [[Hoghunt]]",
+      "<code>+15%</code> to Critical Hit Chance; all Physical damage becomes Lightning"
+    ],
+    [
+      "Shoot through the wall from the second weapon set",
+      "Projectiles that cross it trigger Voltaic Beam on Hit; both opened players use [[Rampart Raptor]] with [[Incendiary Shot]]"
+    ]
+  ],
+  "mechanics": [
+    "[[Voltaic Barrier]] lasts 6 seconds and damages every <code>0.25</code> s for <code>62%</code> weapon damage at level 20. The interval is a fixed value, so <code>10%</code> reduced Attack Speed on [[Hoghunt]] and <code>20%</code> less speed from [[Kaom's Madness]] should only slow the placement (by game data, not tested in game).",
+    "Order matters: [[Kaom's Madness]] supports only skills that create fissures, and [[Voltaic Barrier]] becomes one only through [[Ahn's Citadel]]. Both are cheap: about 0.07 and 0.25 div.",
+    "It deals <code>300%</code> more Electrocute buildup, so it also stops enemies. It can never Shock; take Shock from another skill.",
+    "[[Pragmatism]] gives <code>200-260%</code> increased Armour and Evasion on the body armour, which feeds the Ward from the ascendancy (about 2 div).",
+    "The same three gems are <b>meta</b> on [[Acolyte of Chayula]], but as a helper: all five opened Acolytes with the wall use it next to dagger skills and [[Herald of Chayula]] explosions."
+  ],
+  "caveats": [
+    "Very fragile: the two opened characters have <code>7.9k</code> and <code>8.1k</code> EHP. For a safer version, the third opened Infiltrator plays the wall with a dagger, 5,649 ES and 46.8k EHP.",
+    "A level 20 wall costs <code>108</code> Runic Ward before Cost Efficiency. The ascendancy halves that for the chosen skill. If your Ward does not cover it, use a lower gem level or add Ward on gear.",
+    "Only one Voltaic Barrier can be active. How many of the four fissures can hit the same enemy at once was not tested.",
+    "[[Voltaic Barrier]] cannot be used with a Talisman or unarmed.",
+    "Both opened characters wear [[Mageblood]]. Expect lower results without it. [[Pragmatism]] forbids using Charms."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 2,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-fissures-2026-12-29",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-29",
+    "updatedBy": "atlas-zira",
+    "pobCodePath": null
+  },
+  "referenceLinks": [
+    {
+      "label": "Sloth (Lv98 Infiltrator)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/mandox1-5690/Sloth",
+      "kind": "ninja"
+    },
+    {
+      "label": "EthicalVoltaic (Lv93 Infiltrator)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Okarinnn-3659/EthicalVoltaic",
+      "kind": "ninja"
+    }
+  ],
+  "deepGuide": null
+}
