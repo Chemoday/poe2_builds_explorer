@@ -16,6 +16,7 @@ import type {
 import { formatScoreLabel, scoreOf } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
+import { getCanonicalBuildUrl } from '../utils/seo'
 import {
   IMPROVE_REASONS,
   currentImproveStatsOf,
@@ -124,7 +125,9 @@ onBeforeUnmount(() => {
 
 async function shareBuild() {
   if (typeof window === 'undefined') return
-  const url = buildShareUrl(window.location.href, props.build.id)
+  const url = import.meta.env.PROD
+    ? getCanonicalBuildUrl(props.build.id)
+    : buildShareUrl(window.location.href, props.build.id)
   const ok = await copyShareText(url)
   if (ok) {
     void logAtlasEvent('share_build', {

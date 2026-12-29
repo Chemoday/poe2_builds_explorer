@@ -28,6 +28,7 @@ import {
 } from '../utils/categoryFilter'
 import { sortBuilds } from '../utils/scoring'
 import { buildShareUrl, parseAtlasHash } from '../utils/shareLink'
+import { buildPathUrl, getAppRootPathname, getAtlasBasePrefix, getInitialBuildIdFromPage } from '../utils/seo'
 
 const LS_FAV = 'poe2_build_atlas_favs_v1'
 const LS_IMPORTS = 'poe2_build_atlas_imports_v1'
@@ -299,7 +300,15 @@ export function useAtlasStore() {
   function syncFromHash() {
     if (typeof window === 'undefined') return
     const parsed = parseAtlasHash(window.location.hash)
-    if (parsed.kind === 'empty') return
+    if (parsed.kind === 'empty') {
+      const pageBuildId = getInitialBuildIdFromPage()
+      if (pageBuildId) {
+        resetFilters()
+        filters.selectedId = pageBuildId
+        filters.view = 'focus'
+      }
+      return
+    }
 
     if (parsed.kind === 'slug') {
       resetFilters()
@@ -331,7 +340,8 @@ export function useAtlasStore() {
 
   function pushHash() {
     if (typeof window === 'undefined') return
-    const base = window.location.pathname + window.location.search
+    const appRoot = getAppRootPathname(window.location.pathname)
+    const base = appRoot + window.location.search
     const hasFilters =
       filters.className !== 'all' ||
       filters.ascendancy !== 'all' ||
@@ -342,8 +352,10 @@ export function useAtlasStore() {
 
     if (!hasFilters) {
       if (filters.selectedId) {
-        const bareUrl = buildShareUrl(base, filters.selectedId)
-        history.replaceState(null, '', bareUrl)
+        const nextUrl = import.meta.env.PROD
+          ? `${buildPathUrl(appRoot, filters.selectedId)}${window.location.search}`
+          : buildShareUrl(base, filters.selectedId)
+        history.replaceState(null, '', nextUrl)
       } else {
         history.replaceState(null, '', base)
       }
@@ -405,12 +417,13 @@ export function useAtlasStore() {
     loading.value = true
     loadError.value = null
     try {
+      const dataPrefix = getAtlasBasePrefix()
       const [mRes, cRes, eRes, pRes, prRes] = await Promise.all([
-        fetch('./data/manifest.json'),
-        fetch('./data/classes.json'),
-        fetch('./data/entities.json'),
-        fetch('./data/packs.json'),
-        fetch('./data/prices.json'),
+        fetch(`${dataPrefix}data/manifest.json`),
+        fetch(`${dataPrefix}data/classes.json`),
+        fetch(`${dataPrefix}data/entities.json`),
+        fetch(`${dataPrefix}data/packs.json`),
+        fetch(`${dataPrefix}data/prices.json`),
       ])
       for (const r of [mRes, cRes, eRes, pRes, prRes]) {
         if (!r.ok) throw new Error(`HTTP ${r.status} loading ${r.url}`)

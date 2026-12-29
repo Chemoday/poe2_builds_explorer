@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted, watch } from 'vue'
 import { useAtlasStore } from './composables/useAtlasStore'
 import { useTooltip } from './composables/useTooltip'
 import { initAnalytics, logAtlasEvent } from './services/firebaseAnalytics'
+import { getInitialBuildIdFromPage, updateDocumentSeo } from './utils/seo'
 import AtlasHeader from './components/AtlasHeader.vue'
 import FilterBar from './components/FilterBar.vue'
 import BuildSidebar from './components/BuildSidebar.vue'
@@ -77,7 +78,14 @@ let lastTrackedBuildId = ''
 watch(
   () => store.selectedBuild.value,
   (build) => {
-    if (!build || build.id === lastTrackedBuildId) return
+    if (!build) {
+      updateDocumentSeo(null)
+      return
+    }
+    if (getInitialBuildIdFromPage() || window.location.pathname.includes('/builds/') || window.location.hash) {
+      updateDocumentSeo(build)
+    }
+    if (build.id === lastTrackedBuildId) return
     lastTrackedBuildId = build.id
     void logAtlasEvent('view_build', {
       build_id: build.id,
