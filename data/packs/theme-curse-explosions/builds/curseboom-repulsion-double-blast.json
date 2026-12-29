@@ -87,15 +87,9 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/curseboom-repulsion-double-blast.txt"
+    "pobCodePath": null
   },
-  "referenceLinks": [
-    {
-      "label": "Proximate PoB2: Sorceress / Chronomancer (class/ascendancy shell only, no live gear)",
-      "url": "https://poe.ninja/poe2/pob/3500a",
-      "kind": "pob"
-    }
-  ],
+  "referenceLinks": [],
   "deepGuide": {
     "skills": [],
     "gear": [],
