@@ -41,7 +41,19 @@ const emit = defineEmits<{
   (e: 'setView', v: 'focus' | 'grid'): void
 }>()
 
-const sortKeys: SortMode[] = ['default', 'total', 'clear', 'boss', 'surv', 'dmg', 'budget', 'novelty']
+const sortKeys: SortMode[] = [
+  'default',
+  'liked',
+  'commented',
+  'broken',
+  'total',
+  'clear',
+  'boss',
+  'surv',
+  'dmg',
+  'budget',
+  'novelty',
+]
 
 function classBtnCls(name: string, activeName: string) {
   return {

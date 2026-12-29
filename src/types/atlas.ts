@@ -18,7 +18,16 @@ export type BuildCategory =
 export type CategoryMatchMode = 'and' | 'or'
 
 export type ProfileKey = 'dmg' | 'surv' | 'clear' | 'boss' | 'budget' | 'novelty'
-export type SortMode = 'default' | 'total' | ProfileKey
+export type CommunitySortKey = 'liked' | 'commented' | 'broken'
+export type SortMode = 'default' | 'total' | ProfileKey | CommunitySortKey
+export type VoteKind = 'like' | 'dislike' | 'broken'
+
+export interface BuildCommunityStats {
+  likes: number
+  dislikes: number
+  broken: number
+  comments: number
+}
 export type DetailFilter = 'all' | 'full' | 'partial' | 'brief' | 'incomplete'
 export type GuideTab = 'overview' | 'skills' | 'gear' | 'tree' | 'prog' | 'dont'
 

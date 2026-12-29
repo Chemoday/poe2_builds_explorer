@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { onBeforeUnmount, onMounted, watch } from 'vue'
 import { useAtlasStore } from './composables/useAtlasStore'
 import { useTooltip } from './composables/useTooltip'
 import { initAnalytics, logAtlasEvent } from './services/firebaseAnalytics'
@@ -9,11 +9,9 @@ import BuildSidebar from './components/BuildSidebar.vue'
 import BuildGrid from './components/BuildGrid.vue'
 import BuildShowcase from './components/BuildShowcase.vue'
 import EntityTooltip from './components/EntityTooltip.vue'
-import ImportModal from './components/ImportModal.vue'
 
 const store = useAtlasStore()
 const tip = useTooltip()
-const showImport = ref(false)
 
 function selectBuild(id: string) {
   store.filters.selectedId = id
@@ -40,7 +38,6 @@ function stepBuild(delta: number) {
 function onKeydown(ev: KeyboardEvent) {
   if (ev.key === 'Escape') {
     tip.hide(true)
-    showImport.value = false
     return
   }
   const tag = (document.activeElement as HTMLElement | null)?.tagName
@@ -129,7 +126,6 @@ onBeforeUnmount(() => {
       :m="store.t.value"
       :active-stat="store.activeStat.value"
       :stats="store.stats.value"
-      @open-import="showImport = true"
       @stat-click="store.applyStatFilter"
     />
 
@@ -174,6 +170,7 @@ onBeforeUnmount(() => {
         :builds="store.filteredBuilds.value"
         :entities="store.entities.value"
         :fav-ids="store.favIds.value"
+        :community-stats="store.communityStats.value"
         :sort-mode="store.filters.sort"
         :m="store.t.value"
         @open="openFromGrid"
@@ -186,6 +183,7 @@ onBeforeUnmount(() => {
           :selected-id="store.selectedBuild.value?.id || ''"
           :entities="store.entities.value"
           :fav-ids="store.favIds.value"
+          :community-stats="store.communityStats.value"
           :sort-mode="store.filters.sort"
           :m="store.t.value"
           @select="selectBuild"
@@ -198,6 +196,7 @@ onBeforeUnmount(() => {
           :total="store.filteredBuilds.value.length"
           :entities="store.entities.value"
           :prices="store.prices.value"
+          :community-stats="store.communityStats.value"
           :is-fav="store.favIds.value.has(store.selectedBuild.value.id)"
           :guide-tab="store.filters.guideTab"
           :sort-mode="store.filters.sort"
@@ -206,20 +205,12 @@ onBeforeUnmount(() => {
           @next="stepBuild(1)"
           @toggle-fav="store.toggleFav(store.selectedBuild.value!.id)"
           @set-guide-tab="store.filters.guideTab = $event"
+          @update-stats="store.setBuildStats"
         />
       </div>
     </main>
 
     <EntityTooltip :entities="store.entities.value" />
-
-    <ImportModal
-      v-if="showImport"
-      :m="store.t.value"
-      :imported-packs="store.importedPacks.value"
-      :on-import="store.addImportedPack"
-      @close="showImport = false"
-      @remove-pack="store.removeImportedPack"
-    />
 
     <footer class="footer">
       <span>{{ store.t.value.footerDb }}</span>

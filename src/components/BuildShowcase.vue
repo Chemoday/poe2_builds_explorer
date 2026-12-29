@@ -2,10 +2,13 @@
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import type { Messages } from '../i18n/messages'
 import { detailBadgeLabel } from '../i18n/messages'
-import type { BuildCard, EntityEntry, GuideTab, PricesData, SortMode } from '../types/atlas'
+import type { BuildCard, BuildCommunityStats, EntityEntry, GuideTab, PricesData, SortMode, VoteKind } from '../types/atlas'
 import { formatScoreLabel } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
+import { emptyCommunityStats } from '../utils/communityStats'
+import { isFirebaseConfigured } from '../config/firebase'
+import { fetchUserVote, getCurrentAuthUser, signInWithGoogle, toggleBuildVote } from '../services/firebaseComments'
 import { logAtlasEvent } from '../services/firebaseAnalytics'
 import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
@@ -21,6 +24,7 @@ const props = defineProps<{
   total: number
   entities: Record<string, EntityEntry>
   prices: PricesData | null
+  communityStats?: Record<string, BuildCommunityStats>
   isFav: boolean
   guideTab: GuideTab
   sortMode: SortMode
@@ -32,6 +36,7 @@ const emit = defineEmits<{
   (e: 'next'): void
   (e: 'toggleFav'): void
   (e: 'setGuideTab', tab: GuideTab): void
+  (e: 'updateStats', buildId: string, stats: BuildCommunityStats): void
 }>()
 
 const tip = useTooltip()
@@ -68,7 +73,69 @@ async function shareBuild() {
   }, 1800)
 }
 
-const scoreText = computed(() => formatScoreLabel(props.build, props.sortMode))
+const scoreText = computed(() => formatScoreLabel(props.build, props.sortMode, props.communityStats))
+
+const firebaseReady = isFirebaseConfigured()
+const buildStats = computed<BuildCommunityStats>(
+  () => props.communityStats?.[props.build.id] ?? emptyCommunityStats(),
+)
+const activeUid = ref<string | null>(null)
+const myVote = ref<VoteKind | null>(null)
+const voting = ref(false)
+const voteError = ref('')
+
+async function refreshMyVote() {
+  if (!firebaseReady || !activeUid.value) {
+    myVote.value = null
+    return
+  }
+  const targetBuildId = props.build.id
+  try {
+    const v = await fetchUserVote(targetBuildId, activeUid.value)
+    if (props.build.id === targetBuildId) myVote.value = v
+  } catch {
+    // Ignore vote fetch errors silently
+  }
+}
+
+function onCommentsAuthChange(uid: string | null) {
+  activeUid.value = uid
+  void refreshMyVote()
+}
+
+async function castVote(kind: VoteKind) {
+  if (!firebaseReady || voting.value) return
+  voting.value = true
+  voteError.value = ''
+  try {
+    let uid = activeUid.value
+    if (!uid) {
+      const existing = await getCurrentAuthUser()
+      uid = existing?.uid ?? (await signInWithGoogle()).uid
+      activeUid.value = uid
+    }
+    const res = await toggleBuildVote(props.build.id, uid, kind)
+    myVote.value = res.vote
+    emit('updateStats', props.build.id, res.stats)
+    void logAtlasEvent('vote_build', {
+      build_id: props.build.id,
+      build_kind: props.build.kind,
+      vote: res.vote ?? 'cleared',
+    })
+  } catch (err) {
+    voteError.value = err instanceof Error ? err.message : String(err)
+  } finally {
+    voting.value = false
+  }
+}
+
+watch(
+  () => props.build.id,
+  () => {
+    voteError.value = ''
+    void refreshMyVote()
+  },
+)
 
 const groupedLinks = computed(() => groupReferenceLinks(props.build.referenceLinks))
 const hasHeaderLinks = computed(
@@ -124,6 +191,46 @@ function classBadgeClass(cls: string): string {
           <span>{{ build.provenance.verifiedInGame ? m.verifiedInGameYes : m.verifiedInGameNo }}</span>
           <span>Updated: {{ build.provenance.updatedAt }}</span>
           <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
+        </div>
+        <div v-if="firebaseReady" class="react-row">
+          <button
+            type="button"
+            class="btn btn-sm react-btn react-like"
+            :class="{ active: myVote === 'like' }"
+            :disabled="voting"
+            :title="activeUid ? m.voteLike : m.voteSignInHint"
+            @click="castVote('like')"
+          >
+            <UiIcon name="action:thumb-up" />
+            <span>{{ m.voteLike }}</span>
+            <b>{{ buildStats.likes }}</b>
+          </button>
+          <button
+            type="button"
+            class="btn btn-sm react-btn react-dislike"
+            :class="{ active: myVote === 'dislike' }"
+            :disabled="voting"
+            :title="activeUid ? m.voteDislike : m.voteSignInHint"
+            @click="castVote('dislike')"
+          >
+            <UiIcon name="action:thumb-down" />
+            <span>{{ m.voteDislike }}</span>
+            <b>{{ buildStats.dislikes }}</b>
+          </button>
+          <button
+            type="button"
+            class="btn btn-sm react-btn react-broken"
+            :class="{ active: myVote === 'broken' }"
+            :disabled="voting"
+            :title="activeUid ? m.voteBroken : m.voteSignInHint"
+            @click="castVote('broken')"
+          >
+            <UiIcon name="cat:trap" />
+            <span>{{ m.voteBroken }}</span>
+            <b>{{ buildStats.broken }}</b>
+          </button>
+          <span v-if="buildStats.comments > 0" class="react-cmt-count">{{ buildStats.comments }} {{ m.commentsTitle.split(' ')[0].toLowerCase() }}</span>
+          <span v-if="voteError" class="react-err">{{ voteError }}</span>
         </div>
         <div v-if="hasHeaderLinks" class="ref-links-wrap">
           <div v-if="groupedLinks.pob.length || groupedLinks.guide.length" class="ref-group">
@@ -293,6 +400,12 @@ function classBadgeClass(cls: string): string {
       </div>
     </template>
 
-    <BuildComments :build-id="build.id" :is-trap="build.kind === 'trap'" :m="m" />
+    <BuildComments
+      :build-id="build.id"
+      :is-trap="build.kind === 'trap'"
+      :m="m"
+      @update-stats="(id, st) => emit('updateStats', id, st)"
+      @auth-change="onCommentsAuthChange"
+    />
   </article>
 </template>

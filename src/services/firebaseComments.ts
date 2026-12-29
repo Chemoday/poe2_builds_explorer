@@ -1,6 +1,14 @@
 import { FIREBASE_CONFIG, isFirebaseConfigured } from '../config/firebase'
+import type { BuildCommunityStats, VoteKind } from '../types/atlas'
 import type { BuildComment, CommentTag } from '../utils/comments'
 import { isSafeBuildDocId, isValidCommentTag, normalizeAuthorName, resolveAuthorLabel } from '../utils/comments'
+import {
+  applyCommentDelta,
+  applyVoteDelta,
+  emptyCommunityStats,
+  isValidVoteKind,
+  normalizeCommunityStats,
+} from '../utils/communityStats'
 
 export interface CommentUser {
   uid: string
@@ -46,6 +54,11 @@ export async function subscribeAuthUser(onChange: (user: CommentUser | null) => 
   return authMod.onAuthStateChanged(auth, (user) => onChange(toCommentUser(user)))
 }
 
+export async function getCurrentAuthUser(): Promise<CommentUser | null> {
+  const { auth } = await getClients()
+  return toCommentUser(auth.currentUser)
+}
+
 export async function signInWithGoogle(): Promise<CommentUser> {
   const { authMod, auth } = await getClients()
   const provider = new authMod.GoogleAuthProvider()
@@ -59,6 +72,53 @@ export async function signInWithGoogle(): Promise<CommentUser> {
 export async function signOutGoogle(): Promise<void> {
   const { authMod, auth } = await getClients()
   await authMod.signOut(auth)
+}
+
+export async function fetchAllCommunityStats(): Promise<Record<string, BuildCommunityStats>> {
+  const { fsMod, db } = await getClients()
+  const snap = await fsMod.getDocs(fsMod.query(fsMod.collection(db, 'stats'), fsMod.limit(500)))
+  const out: Record<string, BuildCommunityStats> = {}
+  for (const docSnap of snap.docs) {
+    out[docSnap.id] = normalizeCommunityStats(docSnap.data())
+  }
+  return out
+}
+
+export async function fetchUserVote(buildId: string, uid: string): Promise<VoteKind | null> {
+  if (!isSafeBuildDocId(buildId) || !uid) return null
+  const { fsMod, db } = await getClients()
+  const snap = await fsMod.getDoc(fsMod.doc(db, 'builds', buildId, 'votes', uid))
+  if (!snap.exists()) return null
+  const raw = snap.data().vote
+  return isValidVoteKind(raw) ? raw : null
+}
+
+export async function toggleBuildVote(
+  buildId: string,
+  uid: string,
+  clicked: VoteKind,
+): Promise<{ vote: VoteKind | null; stats: BuildCommunityStats }> {
+  if (!isSafeBuildDocId(buildId)) throw new Error('Invalid build ID.')
+  const { fsMod, db } = await getClients()
+  const voteRef = fsMod.doc(db, 'builds', buildId, 'votes', uid)
+  const statsRef = fsMod.doc(db, 'stats', buildId)
+
+  return fsMod.runTransaction(db, async (tx) => {
+    const [voteSnap, statsSnap] = await Promise.all([tx.get(voteRef), tx.get(statsRef)])
+    const rawOld = voteSnap.exists() ? voteSnap.data().vote : null
+    const oldVote: VoteKind | null = isValidVoteKind(rawOld) ? rawOld : null
+    const newVote: VoteKind | null = oldVote === clicked ? null : clicked
+    const prevStats = statsSnap.exists() ? normalizeCommunityStats(statsSnap.data()) : emptyCommunityStats()
+    const nextStats = applyVoteDelta(prevStats, oldVote, newVote)
+
+    if (newVote === null) {
+      tx.delete(voteRef)
+    } else {
+      tx.set(voteRef, { vote: newVote, updatedAt: fsMod.serverTimestamp() })
+    }
+    tx.set(statsRef, nextStats)
+    return { vote: newVote, stats: nextStats }
+  })
 }
 
 export async function fetchBuildComments(buildId: string): Promise<BuildComment[]> {
@@ -91,10 +151,12 @@ export async function postBuildComment(
   nickname: string,
   tag: CommentTag,
   text: string,
-): Promise<BuildComment> {
+): Promise<{ comment: BuildComment; stats: BuildCommunityStats }> {
   if (!isSafeBuildDocId(buildId)) throw new Error('Invalid build ID for comments.')
   const { fsMod, db } = await getClients()
-  const ref = fsMod.collection(db, 'builds', buildId, 'comments')
+  const commentsCol = fsMod.collection(db, 'builds', buildId, 'comments')
+  const newCommentRef = fsMod.doc(commentsCol)
+  const statsRef = fsMod.doc(db, 'stats', buildId)
   const payload = {
     uid: user.uid,
     authorName: resolveAuthorLabel(nickname, user.uid),
@@ -102,19 +164,44 @@ export async function postBuildComment(
     text,
     createdAt: fsMod.serverTimestamp(),
   }
-  const created = await fsMod.addDoc(ref, payload)
+
+  const nextStats = await fsMod.runTransaction(db, async (tx) => {
+    const statsSnap = await tx.get(statsRef)
+    const prevStats = statsSnap.exists() ? normalizeCommunityStats(statsSnap.data()) : emptyCommunityStats()
+    const updated = applyCommentDelta(prevStats, 1)
+    tx.set(newCommentRef, payload)
+    tx.set(statsRef, updated)
+    return updated
+  })
+
   return {
-    id: created.id,
-    uid: payload.uid,
-    authorName: payload.authorName,
-    tag,
-    text,
-    createdAtMs: Date.now(),
+    comment: {
+      id: newCommentRef.id,
+      uid: payload.uid,
+      authorName: payload.authorName,
+      tag,
+      text,
+      createdAtMs: Date.now(),
+    },
+    stats: nextStats,
   }
 }
 
-export async function deleteBuildComment(buildId: string, commentId: string): Promise<void> {
-  if (!isSafeBuildDocId(buildId) || !commentId) return
+export async function deleteBuildComment(
+  buildId: string,
+  commentId: string,
+): Promise<BuildCommunityStats | null> {
+  if (!isSafeBuildDocId(buildId) || !commentId) return null
   const { fsMod, db } = await getClients()
-  await fsMod.deleteDoc(fsMod.doc(db, 'builds', buildId, 'comments', commentId))
+  const commentRef = fsMod.doc(db, 'builds', buildId, 'comments', commentId)
+  const statsRef = fsMod.doc(db, 'stats', buildId)
+
+  return fsMod.runTransaction(db, async (tx) => {
+    const statsSnap = await tx.get(statsRef)
+    tx.delete(commentRef)
+    if (!statsSnap.exists()) return null
+    const updated = applyCommentDelta(normalizeCommunityStats(statsSnap.data()), -1)
+    tx.set(statsRef, updated)
+    return updated
+  })
 }

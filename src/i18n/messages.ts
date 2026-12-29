@@ -98,6 +98,10 @@ export interface Messages {
   commentsDelete: string
   commentEmpty: string
   commentTooLong: string
+  voteLike: string
+  voteDislike: string
+  voteBroken: string
+  voteSignInHint: string
   footerDb: string
   footerImg: string
 }
@@ -134,6 +138,9 @@ export const MESSAGES: Messages = {
     dmg: 'Damage / Synergy ↓',
     budget: 'Budget / Cheaper ↓',
     novelty: 'Novelty ↓',
+    liked: 'Most liked ↓',
+    commented: 'Most commented ↓',
+    broken: 'Most reported broken ↓',
   },
   searchPlaceholder: 'Search: Ice Nova, Shattered Moon, Liminal Coil, Deadeye…',
   viewFocus: 'Focus',
@@ -242,6 +249,10 @@ export const MESSAGES: Messages = {
   commentsDelete: 'Delete',
   commentEmpty: 'Write a comment or pick a status tag (Works / Outdated / Broken).',
   commentTooLong: 'Comment must be 1000 characters or fewer.',
+  voteLike: 'Like',
+  voteDislike: 'Dislike',
+  voteBroken: 'Not working',
+  voteSignInHint: 'Sign in with Google to vote (private, never shown)',
   footerDb: 'Entity & icon data generated from local poe2.sqlite (1.0.0) + patch overrides (1.0.0–1.0.1).',
   footerImg: 'Icons via cdn.poe2db.tw with offline SVG fallback.',
 }

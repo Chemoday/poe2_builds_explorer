@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import type { Messages } from '../i18n/messages'
+import type { BuildCommunityStats } from '../types/atlas'
 import { FIREBASE_ADMIN_UID, isFirebaseConfigured } from '../config/firebase'
 import type { BuildComment, CommentTag } from '../utils/comments'
 import {
@@ -27,6 +28,11 @@ const props = defineProps<{
   buildId: string
   isTrap: boolean
   m: Messages
+}>()
+
+const emit = defineEmits<{
+  (e: 'updateStats', buildId: string, stats: BuildCommunityStats): void
+  (e: 'authChange', uid: string | null): void
 }>()
 
 const configured = isFirebaseConfigured()
@@ -76,6 +82,7 @@ async function ensureAuthListener() {
   try {
     unsubAuth = await subscribeAuthUser((u) => {
       user.value = u
+      emit('authChange', u?.uid ?? null)
     })
   } catch (err) {
     errorMsg.value = err instanceof Error ? err.message : String(err)
@@ -142,8 +149,9 @@ async function handleSubmit() {
   errorMsg.value = ''
   try {
     writeNick(nickname.value)
-    const created = await postBuildComment(props.buildId, user.value, nickname.value, draftTag.value, check.text)
-    comments.value = [created, ...comments.value]
+    const { comment, stats } = await postBuildComment(props.buildId, user.value, nickname.value, draftTag.value, check.text)
+    comments.value = [comment, ...comments.value]
+    emit('updateStats', props.buildId, stats)
     draftText.value = ''
     draftTag.value = 'note'
   } catch (err) {
@@ -157,8 +165,9 @@ async function handleDelete(commentId: string) {
   deletingId.value = commentId
   errorMsg.value = ''
   try {
-    await deleteBuildComment(props.buildId, commentId)
+    const updated = await deleteBuildComment(props.buildId, commentId)
     comments.value = comments.value.filter((c) => c.id !== commentId)
+    if (updated) emit('updateStats', props.buildId, updated)
   } catch (err) {
     errorMsg.value = err instanceof Error ? err.message : String(err)
   } finally {

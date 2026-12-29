@@ -16,7 +16,6 @@ const props = defineProps<{
 }>()
 
 const emit = defineEmits<{
-  (e: 'openImport'): void
   (e: 'statClick', target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): void
 }>()
 
@@ -34,9 +33,6 @@ function isSelected(target: 'all' | 'full' | 'incomplete' | 'trap' | 'fav'): boo
         <p class="hero-sub">{{ m.subtitle }}</p>
       </div>
       <div class="hero-actions">
-        <div class="hero-btns">
-          <button class="btn primary" @click="emit('openImport')">{{ m.importBtn }}</button>
-        </div>
         <div class="stats-row">
           <button
             type="button"

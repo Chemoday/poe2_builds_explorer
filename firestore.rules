@@ -11,8 +11,16 @@ service cloud.firestore {
       return isSignedIn() && request.auth.uid == 'REPLACE_WITH_YOUR_ADMIN_UID';
     }
 
+    function validBuildId(buildId) {
+      return buildId.matches('^[a-zA-Z0-9._-]{1,120}$');
+    }
+
     function validTag(tag) {
       return tag in ['note', 'works', 'outdated', 'broken'];
+    }
+
+    function validVote(vote) {
+      return vote in ['like', 'dislike', 'broken'];
     }
 
     function validCommentData(data) {
@@ -28,23 +36,65 @@ service cloud.firestore {
         && data.createdAt == request.time;
     }
 
+    function isNonNegInt(v) {
+      return v is int && v >= 0;
+    }
+
+    function stepByAtMostOne(oldVal, newVal) {
+      return isNonNegInt(newVal) && newVal >= oldVal - 1 && newVal <= oldVal + 1;
+    }
+
+    function validStatsCreate(data) {
+      return data.keys().hasAll(['likes', 'dislikes', 'broken', 'comments'])
+        && data.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments'])
+        && data.likes is int && data.likes >= 0 && data.likes <= 1
+        && data.dislikes is int && data.dislikes >= 0 && data.dislikes <= 1
+        && data.broken is int && data.broken >= 0 && data.broken <= 1
+        && data.comments is int && data.comments >= 0 && data.comments <= 1;
+    }
+
+    function validStatsUpdate(oldData, newData) {
+      return newData.keys().hasAll(['likes', 'dislikes', 'broken', 'comments'])
+        && newData.keys().hasOnly(['likes', 'dislikes', 'broken', 'comments'])
+        && stepByAtMostOne(oldData.likes, newData.likes)
+        && stepByAtMostOne(oldData.dislikes, newData.dislikes)
+        && stepByAtMostOne(oldData.broken, newData.broken)
+        && stepByAtMostOne(oldData.comments, newData.comments);
+    }
+
     match /builds/{buildId}/comments/{commentId} {
-      // Everyone can read comments and in-game feedback tags.
       allow read: if true;
 
-      // Only Google-authenticated users can post well-formed comments.
       allow create: if isSignedIn()
-        && buildId.matches('^[a-zA-Z0-9._-]{1,120}$')
+        && validBuildId(buildId)
         && validCommentData(request.resource.data);
 
-      // No arbitrary edits; delete and re-post instead.
       allow update: if false;
 
-      // Authors can delete their own comments; admin can moderate any comment.
       allow delete: if isSignedIn() && (resource.data.uid == request.auth.uid || isAdmin());
     }
 
-    // Deny everything else by default.
+    match /builds/{buildId}/votes/{uid} {
+      allow read: if isSignedIn() && request.auth.uid == uid;
+
+      allow create, update: if isSignedIn()
+        && request.auth.uid == uid
+        && validBuildId(buildId)
+        && request.resource.data.keys().hasOnly(['vote', 'updatedAt'])
+        && validVote(request.resource.data.vote)
+        && request.resource.data.updatedAt == request.time;
+
+      allow delete: if isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Aggregate counters per active build (only builds with >= 1 vote or comment exist here).
+    match /stats/{buildId} {
+      allow read: if true;
+      allow create: if isSignedIn() && validBuildId(buildId) && validStatsCreate(request.resource.data);
+      allow update: if isSignedIn() && validBuildId(buildId) && validStatsUpdate(resource.data, request.resource.data);
+      allow delete: if false;
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }

@@ -3,6 +3,7 @@ import { MESSAGES } from '../i18n/messages'
 import type {
   BuildCard,
   BuildCategory,
+  BuildCommunityStats,
   BuildPack,
   CategoryMatchMode,
   ClassMeta,
@@ -13,6 +14,8 @@ import type {
   PricesData,
   SortMode,
 } from '../types/atlas'
+import { isFirebaseConfigured } from '../config/firebase'
+import { fetchAllCommunityStats } from '../services/firebaseComments'
 import {
   BUILD_CATEGORY_ORDER,
   cardCategories,
@@ -56,6 +59,8 @@ export function useAtlasStore() {
   const builtInPacks = ref<BuildPack[]>([])
   const importedPacks = ref<BuildPack[]>(readStorage<BuildPack[]>(LS_IMPORTS, []))
   const favIds = ref<Set<string>>(new Set(readStorage<string[]>(LS_FAV, [])))
+  const communityStats = ref<Record<string, BuildCommunityStats>>({})
+  let communityStatsLoaded = false
 
   const filters = reactive({
     categories: [] as BuildCategory[],
@@ -160,7 +165,7 @@ export function useAtlasStore() {
       }
       return matchesNonCategoryFilters(b, q, warningsMode)
     })
-    return sortBuilds(matched, filters.sort)
+    return sortBuilds(matched, filters.sort, communityStats.value)
   })
 
   const dimCategories = computed<BuildCategory[]>(() => {
@@ -398,6 +403,24 @@ export function useAtlasStore() {
     history.replaceState(null, '', s ? `${base}#${s}` : base)
   }
 
+  function setBuildStats(buildId: string, stats: BuildCommunityStats) {
+    communityStats.value = {
+      ...communityStats.value,
+      [buildId]: stats,
+    }
+  }
+
+  async function loadCommunityStats() {
+    if (communityStatsLoaded || !isFirebaseConfigured()) return
+    communityStatsLoaded = true
+    try {
+      communityStats.value = await fetchAllCommunityStats()
+    } catch {
+      // Non-fatal: sorting gracefully falls back to 0 counts if Firestore is blocked or rules pending
+      communityStatsLoaded = false
+    }
+  }
+
   async function loadData() {
     loading.value = true
     loadError.value = null
@@ -421,6 +444,7 @@ export function useAtlasStore() {
       if (!filters.selectedId && allBuilds.value.length) {
         filters.selectedId = allBuilds.value[0].id
       }
+      void loadCommunityStats()
     } catch (err) {
       loadError.value = err instanceof Error ? err.message : String(err)
     } finally {
@@ -441,6 +465,9 @@ export function useAtlasStore() {
     allPacks,
     allBuilds,
     favIds,
+    communityStats,
+    setBuildStats,
+    loadCommunityStats,
     filters,
     availableClasses,
     availableAscendancies,
