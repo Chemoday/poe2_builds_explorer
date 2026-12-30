@@ -9,8 +9,7 @@
     "Warrior"
   ],
   "ascendancies": [
-    "Titan",
-    "Warbringer"
+    "Titan"
   ],
   "category": "physical",
   "secondaryCategories": [
@@ -19,7 +18,7 @@
   "round": "TH5",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 27,500 with every bonus up, about 15,300 without them (no Block, no broken Armour, no Scavenged Plating stacks). Cyclone hits about 8 times and Sandblast about 6-7 times per second, so with 40% ring chance that is about 6 Thorns hits per second on one enemy. These are estimates, not tested in game. Rare on ladder: 1 of 9,826 Titans has Prized Pain and Cyclone (poe.ninja, 2026-12-30). His Thorns hit is about 20,000 in PoB2.",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 17,700 with every bonus up, about 9,400 without them (no Block, no broken Armour, no Scavenged Plating stacks). EHP is 24,000 to 27,000. With better gear, but without Mageblood: 16,000 to 31,000 per hit and 40,000 to 49,000 EHP. Cyclone hits about 8 times and Sandblast about 6-7 times per second, so with 40% ring chance that is about 6 Thorns hits per second on one enemy. These are estimates, not tested in game. Rare on ladder: 1 of 9,826 Titans has Prized Pain and Cyclone (poe.ninja, 2026-12-30). He reaches 64,000 EHP, with Mageblood.",
   "tags": [
     "Untested idea",
     "Thorns",
@@ -30,7 +29,12 @@
   "referenceLinks": [
     {
       "label": "Proximate PoB2: Warrior / Titan (starter tree, gems and gear)",
-      "url": "https://poe.ninja/poe2/pob/35539",
+      "url": "https://poe.ninja/poe2/pob/355ca",
+      "kind": "pob"
+    },
+    {
+      "label": "Proximate PoB2: Warrior / Titan (level 96, better gear, no Mageblood)",
+      "url": "https://poe.ninja/poe2/pob/355cb",
       "kind": "pob"
     },
     {
@@ -53,7 +57,6 @@
   "entities": [
     "Warrior",
     "Titan",
-    "Warbringer",
     "Prized Pain",
     "The Brass Dome",
     "Briarpatch",
@@ -76,9 +79,15 @@
     "Retaliation",
     "Hulking Form",
     "Stone Skin",
-    "Turtle Charm",
-    "Renly's Training",
-    "Mysterious Lineage"
+    "Mysterious Lineage",
+    "Prism Guard",
+    "Chillproof",
+    "Heatproof",
+    "Sturdy Metal",
+    "Barbaric Strength",
+    "Crushing Impacts",
+    "Ritualist",
+    "Heart of the Well"
   ],
   "flow": [
     [
@@ -108,18 +117,22 @@
     "Weapon damage does nothing for Thorns. Buy the fastest cheap one-handed sword.",
     "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
     "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
-    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 36 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
-    "Why Titan: [[Hulking Form]] makes small passives 50% stronger, and [[Stone Skin]] gives 50% more Armour from the body armour. [[Warbringer]] with [[Turtle Charm]] and [[Renly's Training]] deals about 28% less (19,700 per hit), but has 75% Block."
+    "Survival: Armour normally stops only Physical hits. [[Prism Guard]], [[Chillproof]] and [[Heatproof]] make it work against Elemental hits too, and [[Sturdy Metal]] adds much more Armour. In our starter this more than doubles EHP, from 12,000 to 27,000.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]], [[Retaliation]], then the four survival passives above and [[Barbaric Strength]], 57 points in total. Put the rest into Armour, Life and Critical Damage Bonus.",
+    "How to grow: increased Critical Hit Chance on helmet, gloves, amulet and jewels works for Thorns too. It can bring them from 42% to 100% critical hits. Prized Pain with 25% chance instead of 20% gives a quarter more ring hits.",
+    "Why Titan: [[Hulking Form]] makes small passives 50% stronger, and [[Stone Skin]] gives 50% more Armour from the body armour. Against bosses you can trade [[Mysterious Lineage]] for [[Crushing Impacts]]: 25% more Damage while the boss is Heavy Stunned.",
+    "The other choice is [[Ritualist]]: with the same gear one hit is about 30% weaker, but three rings work on 75% of hits instead of 40%, so the damage per second is about 30% higher. EHP is less than half of the Titan's."
   ],
   "caveats": [
     "Test first: that two rings add up to about 40% chance, and that every tick of a sand disk can roll it. Live Thorns players use the rings with [[Sandblast]], but PoB2 does not show this damage.",
+    "Life is only about 2,500. Armour does not stop Poison, Burning or other damage over time, so one very big hit or strong damage over time can still kill you.",
+    "The starter has no Chaos Resistance. Get it to 75% before high maps, together with the critical hit modifiers it is the best upgrade. [[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%.",
     "[[Retaliation]] works only if you blocked in the last few seconds. On a boss that rarely hits you, count on the lower number.",
-    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
-    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes. [[Heart of the Well]] is 50 ex or more. We have no reliable price for the rune Legacy of Briarpatch."
   ],
   "profile": {
-    "dmg": 5,
-    "surv": 3,
+    "dmg": 4,
+    "surv": 4,
     "clear": 5,
     "boss": 4,
     "budget": 4,
@@ -185,7 +198,7 @@
     "treeStages": [
       {
         "stage": "Shortest paths from the Warrior start",
-        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "goal": "57 points for all of them. Then Armour, Life and Critical Damage Bonus. The PoB2 tree uses 105 points.",
         "nodes": [
           {
             "name": "Thornhide",
@@ -211,6 +224,31 @@
             "name": "Revenge",
             "distance": "d=19",
             "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": "d=7",
+            "note": "80% increased Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Barbaric Strength",
+            "distance": "d=13",
+            "note": "35% increased Critical Damage Bonus. Can be anointed: Guilt, Despair, Envy"
+          },
+          {
+            "name": "Prism Guard",
+            "distance": "d=15",
+            "note": "+30% of Armour also applies to Elemental Damage. Can be anointed: Suffering, Despair, Ire"
+          },
+          {
+            "name": "Chillproof",
+            "distance": "d=16",
+            "note": "+30% of Armour also applies to Cold Damage. Can be anointed: Paranoia, Disgust, Disgust"
+          },
+          {
+            "name": "Heatproof",
+            "distance": "d=16",
+            "note": "+30% of Armour also applies to Fire Damage. Can be anointed: Disgust, Disgust, Greed"
           }
         ]
       },
@@ -236,8 +274,24 @@
         ]
       }
     ],
-    "progression": [],
+    "progression": [
+      {
+        "tier": "Step 1 · Start",
+        "items": "Brass Dome, Briarpatch, two Prized Pain, Thorns on belt and shield, 65%+ Elemental Resistances",
+        "result": "9,400 to 17,700 per hit, 24,000 to 27,000 EHP"
+      },
+      {
+        "tier": "Step 2 · Maps",
+        "items": "75% Chaos Resistance, 30%+ increased Critical Hit Chance on helmet and gloves",
+        "result": "11,200 to 21,900 per hit, 39,000 to 47,000 EHP"
+      },
+      {
+        "tier": "Step 3 · Endgame",
+        "items": "[[Heart of the Well]], three Rubies with Thorns and critical modifiers, rune Legacy of Briarpatch in the boots, [[Shockproof]]",
+        "result": "Every Thorns hit is critical: 16,000 to 30,900 per hit, 40,500 to 49,500 EHP"
+      }
+    ],
     "dontTake": []
   },
-  "revision": 1
+  "revision": 2
 }
