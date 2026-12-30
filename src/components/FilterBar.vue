@@ -11,6 +11,8 @@ const props = defineProps<{
   classes: ClassMeta[]
   ascendancies: string[]
   packs: BuildPack[]
+  selectedIndex: number
+  totalFiltered: number
   filters: {
     categories: BuildCategory[]
     categoryMode: CategoryMatchMode
@@ -38,6 +40,7 @@ const emit = defineEmits<{
   (e: 'setQuery', v: string): void
   (e: 'setView', v: 'focus' | 'grid'): void
   (e: 'resetFilters'): void
+  (e: 'backToList'): void
 }>()
 
 const mobileOpen = ref(false)
@@ -120,6 +123,16 @@ function classBtnCls(name: string, activeName: string) {
           {{ m.viewGrid }}
         </button>
       </div>
+    </div>
+
+    <div v-if="filters.view === 'focus'" class="mobile-back-bar">
+      <button type="button" class="btn btn-sm mobile-back-btn" @click="emit('backToList')">
+        <span aria-hidden="true">←</span>
+        <span>{{ m.backToListBtn }}</span>
+      </button>
+      <span v-if="totalFiltered > 0" class="mobile-back-count">
+        {{ selectedIndex + 1 }}/{{ totalFiltered }}
+      </span>
     </div>
 
     <div id="atlas-filters-drawer" class="controls-stack">

@@ -72,8 +72,26 @@ export function useAtlasStore() {
   const favIds = ref<Set<string>>(new Set(readStorage<string[]>(LS_FAV, [])))
   const communityStats = ref<Record<string, BuildCommunityStats>>({})
   const improveStats = ref<Record<string, BuildImproveStats>>({})
+  const userPickedView = ref(false)
   let communityStatsLoaded = false
   let improveStatsLoaded = false
+
+  function isMobileViewport(): boolean {
+    return typeof window !== 'undefined' && window.matchMedia('(max-width: 768px)').matches
+  }
+
+  function hasBuildTargetInUrl(): boolean {
+    if (typeof window === 'undefined') return false
+    const parsed = parseAtlasHash(window.location.hash)
+    if (parsed.kind === 'slug') return true
+    if (parsed.kind === 'params' && parsed.params.get('id')) return true
+    return Boolean(getInitialBuildIdFromPage())
+  }
+
+  function setView(view: 'focus' | 'grid', explicit = true) {
+    if (explicit) userPickedView.value = true
+    filters.view = view
+  }
 
   const filters = reactive({
     categories: [] as BuildCategory[],
@@ -338,8 +356,8 @@ export function useAtlasStore() {
     if (sort) filters.sort = sort as SortMode
   }
 
-  function pushHash() {
-    if (typeof window === 'undefined') return
+  function buildCurrentUrl(includeSelectedId = true): string {
+    if (typeof window === 'undefined') return ''
     const appRoot = getAppRootPathname(window.location.pathname)
     const base = appRoot + window.location.search
     const hasFilters =
@@ -351,19 +369,16 @@ export function useAtlasStore() {
       filters.sort !== 'default'
 
     if (!hasFilters) {
-      if (filters.selectedId) {
-        const nextUrl = import.meta.env.PROD
+      if (includeSelectedId && filters.view === 'focus' && filters.selectedId) {
+        return import.meta.env.PROD
           ? `${buildPathUrl(appRoot, filters.selectedId)}${window.location.search}`
           : buildShareUrl(base, filters.selectedId)
-        history.replaceState(null, '', nextUrl)
-      } else {
-        history.replaceState(null, '', base)
       }
-      return
+      return base
     }
 
     const params = new URLSearchParams()
-    if (filters.selectedId) params.set('id', filters.selectedId)
+    if (includeSelectedId && filters.view === 'focus' && filters.selectedId) params.set('id', filters.selectedId)
     if (filters.className !== 'all') params.set('class', filters.className)
     if (filters.ascendancy !== 'all') params.set('asc', filters.ascendancy)
     const catStr = serializeCategoryHash(filters.categories, filters.favOnly)
@@ -373,7 +388,18 @@ export function useAtlasStore() {
     if (filters.detail !== 'all') params.set('detail', filters.detail)
     if (filters.sort !== 'default') params.set('sort', filters.sort)
     const s = params.toString()
-    history.replaceState(null, '', s ? `${base}#${s}` : base)
+    return s ? `${base}#${s}` : base
+  }
+
+  function pushHash(mode: 'replace' | 'push' = 'replace', state: Record<string, unknown> | null = null) {
+    if (typeof window === 'undefined') return
+    const nextUrl = buildCurrentUrl(true)
+    const nextState = state ?? history.state
+    if (mode === 'push') {
+      history.pushState(nextState, '', nextUrl)
+    } else {
+      history.replaceState(nextState, '', nextUrl)
+    }
   }
 
   function setBuildStats(buildId: string, stats: BuildCommunityStats) {
@@ -433,6 +459,9 @@ export function useAtlasStore() {
       entities.value = (await eRes.json()) as Record<string, EntityEntry>
       builtInPacks.value = (await pRes.json()) as BuildPack[]
       prices.value = (await prRes.json()) as PricesData
+      if (!userPickedView.value && !hasBuildTargetInUrl() && isMobileViewport()) {
+        filters.view = 'grid'
+      }
       syncFromHash()
       if (!filters.selectedId && allBuilds.value.length) {
         filters.selectedId = allBuilds.value[0].id
@@ -482,6 +511,11 @@ export function useAtlasStore() {
     applyStatFilter,
     toggleFav,
     resetFilters,
+    setView,
+    userPickedView,
+    isMobileViewport,
+    hasBuildTargetInUrl,
+    buildCurrentUrl,
     addImportedPack,
     removeImportedPack,
     syncFromHash,

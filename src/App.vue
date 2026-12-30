@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useAtlasStore } from './composables/useAtlasStore'
 import { useTooltip } from './composables/useTooltip'
 import { initAnalytics, logAtlasEvent } from './services/firebaseAnalytics'
@@ -13,6 +13,14 @@ import EntityTooltip from './components/EntityTooltip.vue'
 
 const store = useAtlasStore()
 const tip = useTooltip()
+
+interface ListReturnState {
+  view: 'grid' | 'focus'
+  scrollY: number
+  usedPushState: boolean
+}
+
+const listReturnState = ref<ListReturnState | null>(null)
 
 function scrollToShowcase() {
   if (typeof window === 'undefined') return
@@ -31,24 +39,84 @@ function scrollToShowcase() {
   })
 }
 
-function selectBuild(id: string) {
+function restoreScrollY(scrollY: number) {
+  if (typeof window === 'undefined') return
+  void nextTick(() => {
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: Math.max(0, scrollY), behavior: 'auto' })
+    })
+  })
+}
+
+function selectBuild(id: string, fromSidebar = false) {
+  if (fromSidebar && typeof window !== 'undefined' && window.matchMedia('(max-width: 768px)').matches) {
+    listReturnState.value = { view: 'focus', scrollY: window.scrollY, usedPushState: false }
+  }
   store.filters.selectedId = id
   tip.hide(true)
-  store.pushHash()
+  store.pushHash('replace', {
+    atlasView: 'focus',
+    atlasBuildId: id,
+    atlasFromList: Boolean(listReturnState.value?.usedPushState),
+  })
   if (typeof window !== 'undefined' && window.matchMedia('(max-width: 1080px)').matches) {
     scrollToShowcase()
   }
 }
 
 function openFromGrid(id: string) {
+  const prevScrollY = typeof window !== 'undefined' ? window.scrollY : 0
+  if (typeof window !== 'undefined') {
+    history.replaceState(
+      { ...(history.state || {}), atlasView: 'grid', atlasScrollY: prevScrollY },
+      '',
+      store.buildCurrentUrl(false),
+    )
+  }
+  listReturnState.value = { view: 'grid', scrollY: prevScrollY, usedPushState: true }
   store.filters.selectedId = id
-  store.filters.view = 'focus'
-  store.pushHash()
+  store.setView('focus', true)
+  tip.hide(true)
+  store.pushHash('push', {
+    atlasView: 'focus',
+    atlasBuildId: id,
+    atlasFromList: true,
+  })
   if (typeof window !== 'undefined' && window.matchMedia('(max-width: 1080px)').matches) {
     scrollToShowcase()
   } else {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
+}
+
+function onSetView(view: 'focus' | 'grid') {
+  listReturnState.value = null
+  store.setView(view, true)
+  store.pushHash('replace', {
+    atlasView: view,
+    atlasBuildId: store.filters.selectedId,
+  })
+  if (view === 'grid' && typeof window !== 'undefined') {
+    restoreScrollY(0)
+  }
+}
+
+function backToList() {
+  tip.hide(true)
+  const ret = listReturnState.value
+  if (ret?.view === 'grid' && ret.usedPushState && typeof window !== 'undefined') {
+    history.back()
+    return
+  }
+  if (ret?.view === 'focus') {
+    listReturnState.value = null
+    restoreScrollY(ret.scrollY)
+    return
+  }
+  listReturnState.value = null
+  store.setView('grid', true)
+  store.pushHash('replace', { atlasView: 'grid', atlasScrollY: 0 })
+  restoreScrollY(0)
 }
 
 function stepBuild(delta: number) {
@@ -83,6 +151,30 @@ function onGlobalClick() {
 
 function onHashChange() {
   store.syncFromHash()
+}
+
+function onPopState(ev: PopStateEvent) {
+  tip.hide(true)
+  const st = ev.state as { atlasView?: 'grid' | 'focus'; atlasBuildId?: string; atlasScrollY?: number } | null
+  if (st?.atlasView === 'grid') {
+    listReturnState.value = null
+    store.setView('grid', true)
+    restoreScrollY(typeof st.atlasScrollY === 'number' ? st.atlasScrollY : 0)
+    return
+  }
+  if (st?.atlasView === 'focus' && st.atlasBuildId) {
+    store.filters.selectedId = st.atlasBuildId
+    store.setView('focus', true)
+    if (window.matchMedia('(max-width: 1080px)').matches) {
+      scrollToShowcase()
+    }
+    return
+  }
+  store.syncFromHash()
+  if (!store.hasBuildTargetInUrl() && store.isMobileViewport()) {
+    listReturnState.value = null
+    store.filters.view = 'grid'
+  }
 }
 
 watch(
@@ -134,6 +226,7 @@ onMounted(() => {
   document.addEventListener('keydown', onKeydown)
   document.addEventListener('click', onGlobalClick)
   window.addEventListener('hashchange', onHashChange)
+  window.addEventListener('popstate', onPopState)
   updateControlsHeight()
   const controlsEl = document.querySelector('.controls')
   if (controlsEl && typeof ResizeObserver !== 'undefined') {
@@ -146,6 +239,7 @@ onBeforeUnmount(() => {
   document.removeEventListener('keydown', onKeydown)
   document.removeEventListener('click', onGlobalClick)
   window.removeEventListener('hashchange', onHashChange)
+  window.removeEventListener('popstate', onPopState)
   controlsObserver?.disconnect()
   controlsObserver = null
 })
@@ -167,6 +261,8 @@ onBeforeUnmount(() => {
       :classes="store.availableClasses.value"
       :ascendancies="store.availableAscendancies.value"
       :packs="store.allPacks.value"
+      :selected-index="Math.max(0, store.filteredBuilds.value.findIndex((b) => b.id === store.selectedBuild.value?.id))"
+      :total-filtered="store.filteredBuilds.value.length"
       :filters="store.filters"
       @clear-categories="store.clearCategories"
       @toggle-category="store.toggleCategoryFilter"
@@ -178,8 +274,9 @@ onBeforeUnmount(() => {
       @set-detail="store.filters.detail = $event"
       @set-sort="store.filters.sort = $event"
       @set-query="store.filters.query = $event"
-      @set-view="store.filters.view = $event"
+      @set-view="onSetView"
       @reset-filters="store.resetFilters()"
+      @back-to-list="backToList"
     />
 
     <main class="app">
@@ -218,7 +315,7 @@ onBeforeUnmount(() => {
           :improve-stats="store.improveStats.value"
           :sort-mode="store.filters.sort"
           :m="store.t.value"
-          @select="selectBuild"
+          @select="selectBuild($event, true)"
           @toggle-fav="store.toggleFav"
         />
         <BuildShowcase

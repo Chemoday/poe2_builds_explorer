@@ -28,6 +28,7 @@ export interface Messages {
   viewGrid: string
   filtersBtn: string
   filtersCloseBtn: string
+  backToListBtn: string
   buildListHeading: string
   statsBuilds: string
   statsFull: string
@@ -167,6 +168,7 @@ export const MESSAGES: Messages = {
   viewGrid: 'Grid',
   filtersBtn: 'Filters',
   filtersCloseBtn: 'Done',
+  backToListBtn: 'Back to list',
   buildListHeading: 'Build list',
   statsBuilds: 'Builds',
   statsFull: 'Full',
