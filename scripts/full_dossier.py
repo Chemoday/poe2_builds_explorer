@@ -239,6 +239,7 @@ if nf.is_file():
     for n in seen_names:
         if n in asc or n in (card.get("classes") or []) or len(n) < 5: continue
         for r in nd.execute("select patch,body from changes where patch like '1.%' and instr(body,?)>0", (n,)):
+            if "mods found on Prospero's Coin" in r["body"] and n != "Prospero's Coin": continue  # the notable's own numbers did not change
             tail = r["body"].split(" > "); b = tail[-1]
             if not about(n, b):
                 if len(tail) < 2 or not (about(n, tail[-2]) or tail[-2].rstrip(".").endswith(": " + n) or tail[-2] == n): continue
@@ -384,11 +385,11 @@ if xml and not A.no_pob:
         jobs = [(x0, [["x", w[0], [[w[2]["skill_id"], k]] if k > 1 else []] for w in what if w[3] == k]) for k in passes]
         got = {(k, n): r for k, res in zip(passes, fast_pob.eval_parallel(jobs, lean=True)) for n, r in enumerate(res[2])}; seen_k = collections.Counter()
         for i, a_, e, k, ss, st in what:
-            row = got[(k, seen_k[k])]; seen_k[k] += 1; v = 0 if "WRONG" in row.get("flag", "") else row.get("AverageDamage", 0)
-            if v: FACT["hits"].append([v, i, f"{a_[0]}{' ' + ss['label'] if ss.get('label') else ''}", [[e["skill_id"], k]] if k > 1 else [], st])
-            if v: H.append(f"{a_[0]}{' / ' + ss['label'] if ss.get('label') else ''}: {v:,.0f} average hit (group {i}, part {k})")
-        H = sorted(H, key=lambda s: -float(re.search(r": ([\d,]+) ", s)[1].replace(",", "")))
-        if H: H.insert(0, "Average damage of ONE hit on the reference gear" + (", target Frozen" if fz else "") + ". Compare sizes only; PoB2 knows no trigger or cooldown rate.")
+            row = got[(k, seen_k[k])]; seen_k[k] += 1; v = 0 if "WRONG" in row.get("flag", "") else row.get("AverageDamage", 0); dot = 0 if "WRONG" in row.get("flag", "") else row.get("TotalDotDPS", 0)
+            if v or dot > 1000: FACT["hits"].append([max(v, dot), i, f"{a_[0]}{' ' + ss['label'] if ss.get('label') else ''}", [[e["skill_id"], k]] if k > 1 else [], st])
+            if v or dot > 1000: H.append(f"{a_[0]}{' / ' + ss['label'] if ss.get('label') else ''}: {v:,.0f} average hit" + (f" + {dot:,.0f} damage over time per second (Ignite {row.get('IgniteDPS', 0):,.0f})" if dot > 1000 else "") + f" (group {i}, part {k})")
+        H = sorted(H, key=lambda s: -max(float(x.replace(",", "")) for x in re.findall(r"([\d,]+) (?:average|damage over)", s)))
+        if H: H.insert(0, "Average damage of ONE hit, and damage over time per second, on the reference gear" + (", target Frozen" if fz else "") + ". Compare sizes only; PoB2 knows no trigger or cooldown rate.")
     except Exception as ex: ERR.add("PoB2 hits failed: " + cut(ex, 160))
 sec(1, "MEASURED IN PoB2", H)
 

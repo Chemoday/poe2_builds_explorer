@@ -48,7 +48,7 @@ DEFAULT_POB_DATA = Path(
 
 JEWEL_BASES = {"Ruby", "Sapphire", "Emerald", "Diamond", "Time-Lost Ruby", "Time-Lost Sapphire", "Time-Lost Emerald"}
 PROBE_KEYS = (
-    "AverageDamage", "CritChance", "Speed", "TotalDPS", "Cooldown", "ManaCost",
+    "AverageDamage", "IgniteDPS", "TotalDotDPS", "CritChance", "Speed", "TotalDPS", "Cooldown", "ManaCost", "CombinedDPS",
 )
 CORE_KEYS = (
     "TotalEHP", "Life", "EnergyShield", "Mana", "ManaRegenRecovery",
@@ -123,7 +123,19 @@ class GameLookup:
         self.con.close()
 
     def unique(self, name: str) -> sqlite3.Row | None:
-        return self.con.execute("SELECT * FROM uniques WHERE name = ?", (name,)).fetchone()
+        row = self.con.execute("SELECT * FROM uniques WHERE name = ?", (name,)).fetchone()
+        if row and self.base_item(row["base_type"]) is None:  # the database has only the item class as base: take PoB2's text
+            for p in (self.pob_data / "Uniques").rglob("*.lua"):
+                m = re.search(r"\[\[\s*\n" + re.escape(name) + r"\n(.+?)\n\]\]", p.read_text(encoding="utf-8", errors="ignore"), re.S)
+                if not m:
+                    continue
+                lines = [re.sub(r"\{[^}]*\}", "", x) if not x.startswith("Source") else x for x in m[1].split("\n")]
+                n = next((i for i, x in enumerate(lines) if x.startswith("Implicits:")), None)
+                if n is None:
+                    continue
+                k = int(lines[n].split(":")[1])
+                return {**dict(row), "base_type": lines[0], "implicits_json": json.dumps(lines[n + 1:n + 1 + k]), "explicits_json": json.dumps(lines[n + 1 + k:])}  # type: ignore[return-value]
+        return row
 
     def base_item(self, name: str) -> sqlite3.Row | None:
         return self.con.execute("SELECT * FROM base_items WHERE name = ?", (name,)).fetchone()
@@ -337,6 +349,8 @@ def build_item_text(
             return None, "remove"
         base_type = urow["base_type"]
         brow = gl.base_item(base_type)
+        if not brow:
+            errors.append(f"[{slot_name}] base '{base_type}' of '{uname}' is not in the game data: PoB2 would equip nothing, give the item as raw text")
         imps = [mid_roll_mod(x) for x in json.loads(urow["implicits_json"] or "[]")]
         exps = [mid_roll_mod(x) for x in json.loads(urow["explicits_json"] or "[]")]
         rolls = spec.get("rolls") or {}
@@ -637,6 +651,8 @@ def apply_recipe_to_xml(
                         g.attrib["nameSpec"] = new_nm
                         g.attrib.pop("gemId", None)
                         g.attrib.pop("skillId", None)
+                        g.attrib.pop("variantId", None)
+                        g.attrib.update(gem_ids(new_nm, gl.pob_data))
                         g.attrib["level"] = str(int(ed.get("level", g.attrib.get("level", "1"))))
             elif op in ("set_level", "set_quality"):
                 target = str(ed.get("gem", ""))
@@ -796,6 +812,18 @@ def parse_stats(xml: str) -> dict[str, Any]:
     return out
 
 
+def gem_ids(name: str, pob_data: Path) -> dict[str, str]:
+    """PoB2 ids of a gem, so that a swapped gem is written like a normal one."""
+    f = pob_data / "Gems.lua"
+    txt = f.read_text(encoding="utf-8", errors="ignore") if f.is_file() else ""
+    for block in txt.split('\n\t["')[1:]:
+        if f'name = "{name}"' not in block[:200]:
+            continue
+        got = {k: m[1] for k in ("gameId", "variantId", "grantedEffectId") if (m := re.search(k + r' = "([^"]+)"', block))}
+        return {"gemId": got.get("gameId", ""), "variantId": got.get("variantId", ""), "skillId": got.get("grantedEffectId", "")}
+    return {}
+
+
 def merge_variant(base_recipe: dict[str, Any], var: dict[str, Any]) -> dict[str, Any]:
     r = copy.deepcopy(base_recipe)
     for k in ("level", "weaponSet", "mainSocketGroup", "config", "gemLevelCap", "gemQuality"):
@@ -857,6 +885,11 @@ def private_cache() -> None:
         os.environ["POE2BRAIN_POB_SOCKET"] = str(sock)
 
 
+def damage(p: dict[str, Any]) -> float:
+    """What a probe is worth: the average hit, or the damage over time per second when that is larger (Ignite builds)."""
+    return max(p.get("AverageDamage", 0.0), p.get("TotalDotDPS", 0.0))
+
+
 def split_probes(xml: str, probes: list[Any]) -> list[tuple[dict[str, int], list[int]]]:
     """Group probes that can share one load: (skill id -> part, probe numbers)."""
     passes: list[tuple[dict[str, int], list[int]]] = []
@@ -906,7 +939,7 @@ def eval_probes_single_engine(svc: Any, xml: str, probes: list[Any], slot: str, 
                     found = g
                     break
             d = {}
-            for r in [res] + [ask(found, k) for k in (() if lean else ("dps", "CritChance", "Cooldown", "ManaCost"))]:
+            for r in [res] + [ask(found, k) for k in (("dps",) if lean else ("dps", "CritChance", "Cooldown", "ManaCost"))]:
                 d.update({o["key"]: o["value"] for o in r.get("matchedOutputs") or []})
             row: dict[str, Any] = {"label": label, "group": group, "skill": res.get("activeSkillName", "?")}
             if want and row["skill"] not in want:
@@ -1005,7 +1038,7 @@ def main() -> None:
             result["core"] = core
             result["meta"] = meta
             result["probes"] = probe_rows
-            base_hits = {p["label"]: p.get("AverageDamage", 0.0) for p in probe_rows}
+            base_hits = {p["label"]: damage(p) for p in probe_rows}
 
             # Post-flight checks
             lvl = int(meta.get("level", recipe.get("level", 1)))
@@ -1028,11 +1061,11 @@ def main() -> None:
                 for vp in v_rows:
                     bh = base_hits.get(vp["label"], 0.0)
                     if bh:
-                        deltas[vp["label"]] = round((vp.get("AverageDamage", 0.0) - bh) / bh * 100.0, 1)
+                        deltas[vp["label"]] = round((damage(vp) - bh) / bh * 100.0, 1)
                 result["variants"].append({
                     "name": name,
                     "ehp": round(done[part][0].get("TotalEHP", 0)),
-                    "probes": {vp["label"]: vp.get("AverageDamage", 0) for vp in v_rows},
+                    "probes": {vp["label"]: damage(vp) for vp in v_rows},
                     "deltas_pct": deltas,
                 })
     finally:
@@ -1069,13 +1102,16 @@ def main() -> None:
             f"DEX {rs['dex']['value']} ({rs['dex']['source']}) | "
             f"INT {rs['int']['value']} ({rs['int']['source']})"
         )
+    def dot(p: dict[str, Any]) -> str:
+        return f"DoT={p['TotalDotDPS']:,.0f}/s (Ignite {p.get('IgniteDPS', 0):,.0f}) " if p.get("TotalDotDPS", 0) > 1000 else ""
+
     for p in result["probes"][:10]:
         flag = f" [{p['flag']}]" if p.get("flag") else ""
         lines.append(
-            f"  probe {p['label']:<8} G{p['group']:<2} {p['skill']:<20} avg={p.get('AverageDamage',0):>10,.0f} "
+            f"  probe {p['label']:<8} G{p['group']:<2} {p['skill']:<20} avg={p.get('AverageDamage',0):>10,.0f} {dot(p)}"
             f"crit={p.get('CritChance',0):>4.1f}% cd={p.get('Cooldown',0):.2f}s{flag}"
         )
-    for v in result["variants"][:8]:
+    for v in result["variants"][:20]:
         if v.get("errors"):
             lines.append(f"  var {v['name']}: ERR {v['errors'][0]}")
         else:
