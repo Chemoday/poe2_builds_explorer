@@ -178,6 +178,11 @@ def build_root_index_html(template: str, builds: list[dict], site_url: str) -> s
         "</main>"
     )
     out = replace_tag_attr(template, r'<div id="app">.*?</div>', f'<div id="app">{static_root}</div>')
+    out = re.sub(
+        r"Explore(?:\s+\d+)?\s+Path of Exile 2 builds",
+        f"Explore {count} Path of Exile 2 builds",
+        out,
+    )
     out = replace_tag_attr(
         out,
         r'(<link\s+rel="canonical"\s+href=")[^"]*(")',
@@ -357,6 +362,7 @@ def main() -> int:
 
     builds: list[dict] = []
     seen: set[str] = set()
+    seo_warnings: list[str] = []
     for pack in packs:
         for b in pack.get("builds") or []:
             bid = str(b.get("id") or "")
@@ -365,7 +371,11 @@ def main() -> int:
             if bid in seen:
                 raise ValueError(f"Duplicate build id: {bid!r}")
             seen.add(bid)
+            if not strip_markup(b.get("short") or "") and b.get("status") != "deprecated":
+                seo_warnings.append(f"Empty short description: {bid}")
             builds.append(b)
+    for w in seo_warnings:
+        print(f"SEO WARN: {w}", file=sys.stderr)
 
     fallback_date = ""
     raw_dates = [str((b.get("provenance") or {}).get("updatedAt") or "") for b in builds]

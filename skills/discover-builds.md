@@ -121,10 +121,13 @@ Before writing any card, try to **break** every synergy:
    python3 - <pack-id> <<'PY'
    import glob, json, re, sys
    cyr = re.compile(r"[\u0400-\u04FF]+")
+   seo_id = re.compile(r"^[a-z0-9][a-z0-9-]*$")
    for p in sorted(glob.glob(f"data/packs/{sys.argv[1]}/builds/*.json")):
        txt = open(p, encoding="utf-8").read()
        d = json.loads(txt)
        if cyr.search(txt): print("CYRILLIC", d["id"], set(cyr.findall(txt)))
+       if not seo_id.match(d["id"]): print("BAD SEO ID", d["id"])
+       if not (d.get("short") or "").strip(): print("EMPTY SHORT", d["id"])
        if "True Sleeper" in txt: print("CHECK LIVE LADDER PROOF", d["id"])
        sec = d.get("secondaryCategories") or []
        if sec and (len(sec) != len(set(sec)) or d["category"] in sec): print("BAD SECONDARY", d["id"], d["category"], sec)
@@ -136,7 +139,7 @@ Before writing any card, try to **break** every synergy:
    cd /home/chemoday/projects/poe2char/my_tools/build_atlas
    npm run verify
    ```
-   Fix any missing entities, unlinked tokens, override warnings, or test failures before committing.
+   This runs `sync`, `vitest`, `vue-tsc`, `vite build`, and `npm run seo` (`scripts/generate_seo.py`). Confirm `SEO OK:` prints the updated build page count, `noindex` count (deprecated only), and `sitemap.xml` URL count with zero `SEO WARN:` lines. Fix any missing entities, unlinked tokens, override warnings, SEO warnings/errors, or test failures before committing. (The root `meta description` build count is auto-updated in `dist/index.html` by `generate_seo.py`.)
 6. Stage and commit **only** the intended new/updated pack files, overrides (if changed), and regenerated `public/data/*.json` (never use `git add -A`).
 
 ---

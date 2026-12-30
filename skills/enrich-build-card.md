@@ -35,8 +35,10 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 - Check `data/entity_overrides.json` for patch-drift items (`Astral Projection`, `Atziri's Allure`, `Rakiata's Flow`, `Mórrigan's Insight`).
 - Review `secondaryCategories` against the enriched `skills`/`gear`/`mechanics` (unique canonical categories excluding the primary `category`).
 - Re-score `profile` (`dmg/surv/clear/boss/budget/novelty`) using the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md) (all 6 axes on the same working starter version without chase luxuries; unlock `5` only with live ladder / PoB2 proof).
+- Keep SEO fields valid for `scripts/generate_seo.py`: unique `id` matching `^[a-z0-9][a-z0-9-]*$`, non-empty plain-English `short` (feeds `<meta name="description">`, OG, and JSON-LD), valid `provenance.updatedAt` (`YYYY-MM-DD`, feeds `sitemap.xml` `<lastmod>`), and `https://` `referenceLinks` (rendered into static HTML).
 - Run `npm run verify` — confirm:
   - `SYNC OK` with `0` missing entities/tokens;
   - `fullCount` incremented by `+1` and `incomplete_queue.json` shrunk by `-1` (per card);
-  - Vitest + `vue-tsc` + `vite build` all green.
+  - Vitest + `vue-tsc` + `vite build` all green;
+  - `SEO OK:` passes with updated `dist/builds/<id>/index.html` and zero `SEO WARN:` lines (`skills` and `gear` from `deepGuide` are injected into the static HTML page; priority bumps from `0.6` to `0.8` in `sitemap.xml`).
 - Commit only the updated card file (`data/packs/<packId>/builds/<build-id>.json`) and regenerated `public/data/*.json` if tracked.

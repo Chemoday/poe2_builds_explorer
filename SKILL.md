@@ -11,9 +11,10 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 1. **Default language:** UI, code, and skill docs are **English-only** (`lang="en"`); all PoE2 entity names are strictly **English**. Preserve existing Russian prose when editing migrated cards unless asked to translate.
 2. **Never fabricate URLs, DPS, or prices.** Only attach `poe.ninja` links extracted from `builds.sqlite` (or explicitly verified sources). Never invent a `poe.ninja` URL for a theory/sleeper build.
 3. **One build per file.** Edit only `data/packs/<packId>/builds/<build-id>.json` for the target card — never rewrite unrelated cards.
-4. **Always verify before finishing:** run `npm run verify` (`sync` + `vitest` + `vue-tsc` + `vite build`).
-5. **Patch drift awareness:** check `data/entity_overrides.json` and `~/.cache/poe2brain/patch_feed/notes.sqlite` for `1.0.0–1.0.1` updates before trusting stale `poe2.sqlite` tooltip lines.
-6. **Selective git commits only:** never run `git add -A`; stage only the exact files changed for the task (plus regenerated `public/data/*.json` only when their content actually changed).
+4. **Always verify before finishing:** run `npm run verify` (`sync` + `vitest` + `vue-tsc` + `vite build` + `npm run seo` via `scripts/generate_seo.py`).
+5. **SEO metadata requirements (enforced by `scripts/generate_seo.py`):** every card `id` must be unique and match `^[a-z0-9][a-z0-9-]*$` (lowercase ASCII, digits, hyphens only); keep `short` non-empty in plain English (feeds `<meta name="description">`, OG, and JSON-LD); keep `provenance.updatedAt` in `YYYY-MM-DD` (feeds `sitemap.xml` `<lastmod>`); `status: "deprecated"` cards automatically get `noindex,follow` and are excluded from `sitemap.xml` and root links.
+6. **Patch drift awareness:** check `data/entity_overrides.json` and `~/.cache/poe2brain/patch_feed/notes.sqlite` for `1.0.0–1.0.1` updates before trusting stale `poe2.sqlite` tooltip lines.
+7. **Selective git commits only:** never run `git add -A`; stage only the exact files changed for the task (plus regenerated `public/data/*.json` only when their content actually changed).
 
 ## Unified Qualitative Rating Rubric (`profile`, `1–5` or `null`)
 - **Single-version rule:** all 6 axes evaluate the **same working starter version without chase luxuries** (`Mageblood` and `Headhunter` are never core). If a mandatory item > ~20 div defines the build, mark `Over budget` + `budget: 1`.
