@@ -112,6 +112,11 @@ export function useAtlasStore() {
   const t = computed(() => MESSAGES)
 
   const allPacks = computed(() => [...builtInPacks.value, ...importedPacks.value])
+  const packMetaById = computed(() => {
+    const map = new Map<string, { title: string; id: string }>()
+    for (const p of allPacks.value) map.set(p.id, { title: p.title, id: p.id })
+    return map
+  })
   const allBuilds = computed<BuildCard[]>(() => allPacks.value.flatMap((p) => p.builds))
 
   const availableClasses = computed<ClassMeta[]>(() => {
@@ -157,9 +162,12 @@ export function useAtlasStore() {
       return false
     }
     if (q) {
+      const packMeta = packMetaById.value.get(b.packId)
       const hay = [
         b.title,
         b.short,
+        packMeta?.title || '',
+        packMeta?.id || b.packId,
         ...b.classes,
         ...b.ascendancies,
         ...b.tags,

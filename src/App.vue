@@ -13,6 +13,7 @@ import EntityTooltip from './components/EntityTooltip.vue'
 
 const store = useAtlasStore()
 const tip = useTooltip()
+const filterBarRef = ref<InstanceType<typeof FilterBar> | null>(null)
 
 interface ListReturnState {
   view: 'grid' | 'focus'
@@ -155,6 +156,9 @@ function onHashChange() {
 
 function onPopState(ev: PopStateEvent) {
   tip.hide(true)
+  if (filterBarRef.value?.consumePopIfHandled()) {
+    return
+  }
   const st = ev.state as { atlasView?: 'grid' | 'focus'; atlasBuildId?: string; atlasScrollY?: number } | null
   if (st?.atlasView === 'grid') {
     listReturnState.value = null
@@ -255,6 +259,7 @@ onBeforeUnmount(() => {
     />
 
     <FilterBar
+      ref="filterBarRef"
       :m="store.t.value"
       :categories="store.availableCategories.value"
       :dim-categories="store.dimCategories.value"

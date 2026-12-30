@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "theme-thorns",
-  "title": "Theme: Thorns, Block & Retaliation",
+  "title": "Thorns, Block & Retaliation",
   "description": "Builds that kill with Thorns, Block and Retaliation. The newer cards deal Thorns with your own fast hits, so you do not have to wait until enemies attack you.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",

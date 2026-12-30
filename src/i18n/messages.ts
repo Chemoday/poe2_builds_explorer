@@ -16,6 +16,11 @@ export interface Messages {
   ascAll: string
   roundAll: string
   packAll: string
+  packSearchPlaceholder: string
+  packGroupClasses: string
+  packGroupTopics: string
+  packEmpty: string
+  packClearTitle: string
   detailAll: string
   detailFull: string
   detailPartial: string
@@ -142,6 +147,11 @@ export const MESSAGES: Messages = {
   ascAll: 'Asc: Any',
   roundAll: 'Round: All',
   packAll: 'Pack: All',
+  packSearchPlaceholder: 'Search packs…',
+  packGroupClasses: 'Classes',
+  packGroupTopics: 'Topics',
+  packEmpty: 'No packs match.',
+  packClearTitle: 'Clear pack filter',
   detailAll: 'Detail: All',
   detailFull: 'Full guide',
   detailPartial: 'Partial',

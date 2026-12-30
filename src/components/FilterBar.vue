@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import type { Messages } from '../i18n/messages'
 import type { BuildCategory, BuildPack, CategoryMatchMode, ClassMeta, DetailFilter, SortMode } from '../types/atlas'
 import UiIcon from './UiIcon.vue'
+import PackPicker from './PackPicker.vue'
 
 const props = defineProps<{
   m: Messages
@@ -44,6 +45,15 @@ const emit = defineEmits<{
 }>()
 
 const mobileOpen = ref(false)
+const packPickerRef = ref<InstanceType<typeof PackPicker> | null>(null)
+
+watch(mobileOpen, (isOpen) => {
+  if (!isOpen) packPickerRef.value?.close()
+})
+
+defineExpose({
+  consumePopIfHandled: () => packPickerRef.value?.consumePopIfHandled() ?? false,
+})
 
 const activeFilterCount = computed(() => {
   let n = 0
@@ -160,10 +170,14 @@ function classBtnCls(name: string, activeName: string) {
           <option v-for="a in ascendancies" :key="a" :value="a">{{ a }}</option>
         </select>
 
-        <select v-if="packs.length > 1" class="sel sel-pack" :value="filters.packId" @change="emit('setPack', ($event.target as HTMLSelectElement).value)">
-          <option value="all">{{ m.packAll }}</option>
-          <option v-for="p in packs" :key="p.id" :value="p.id">{{ p.title }}</option>
-        </select>
+        <PackPicker
+          v-if="packs.length > 1"
+          ref="packPickerRef"
+          :packs="packs"
+          :model-value="filters.packId"
+          :m="m"
+          @update:model-value="emit('setPack', $event)"
+        />
 
         <div class="search-wrap desktop-only-control">
           <input

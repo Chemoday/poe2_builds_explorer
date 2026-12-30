@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "theme-charms-flasks",
-  "title": "Theme: Charms, Flasks & Radical Belts",
+  "title": "Charms, Flasks & Radical Belts",
   "description": "6 cross-class Charm, Flask, and Belt cards across Ranger, Druid, Huntress, Sorceress, Witch, Mercenary, Duelist, and Warrior (no duplicates of existing Charm/Flask cards): 2 live-sample refs (goolook, msflakkez), 4 off-meta Waistgate/Birthright/Cradle/Goregirdle-Soul Tether engines (PoE2 1.0.0–1.0.1). Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",

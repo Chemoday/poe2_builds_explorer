@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "theme-companions",
-  "title": "Theme: Companions, Commands & Djinn",
+  "title": "Companions, Commands & Djinn",
   "description": "5 cross-class Companion/Command cards across Sorceress, Duelist, Shadow, Huntress, Ranger, Druid, and Mercenary (no duplicates of existing cards): 1 Pro Proof ref, 4 off-meta Djinn/Squire/Keeper/Feral Invocation engines (PoE2 1.0.0–1.0.1). Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
