@@ -192,6 +192,25 @@ def validate_card(card: dict, pack_id: str, valid_asc: set[str]) -> list[str]:
         v = prof.get(k)
         if v is not None and (not isinstance(v, (int, float)) or v < 0 or v > 5):
             errs.append(f"{cid}: profile.{k}={v!r} out of range [0..5]")
+    scaling = card.get("scaling")
+    if scaling is not None:
+        if not isinstance(scaling, dict):
+            errs.append(f"{cid}: scaling must be an object or null")
+        else:
+            st = scaling.get("status")
+            sv = scaling.get("value")
+            bs = scaling.get("basis")
+            note = scaling.get("note")
+            if st not in ("rated", "not_calculable"):
+                errs.append(f"{cid}: invalid scaling.status {st!r}")
+            if st == "not_calculable" and sv is not None:
+                errs.append(f"{cid}: scaling.value must be null when status is 'not_calculable'")
+            if st == "rated" and (isinstance(sv, bool) or not isinstance(sv, int) or sv < 1 or sv > 5):
+                errs.append(f"{cid}: scaling.value={sv!r} must be integer [1..5] when status is 'rated'")
+            if bs is not None and bs not in ("est", "pob2", "live"):
+                errs.append(f"{cid}: invalid scaling.basis {bs!r}")
+            if not isinstance(note, str):
+                errs.append(f"{cid}: scaling.note must be a string")
     return errs
 
 

@@ -47,6 +47,10 @@ export interface Messages {
   profileLabels: Record<ProfileKey, string>
   profileShortLabels: Record<ProfileKey, string>
   profileHints: Record<ProfileKey, { title: string; summary: string; scale: string[] }>
+  scalingLabel: string
+  scalingNotCalculable: string
+  scalingHint: { title: string; summary: string; scale: string[] }
+  scalingBasisLabels: Record<'est' | 'pob2' | 'live', string>
   flowTitle: string
   mechanicsTitle: string
   caveatsTitle: string
@@ -167,6 +171,7 @@ export const MESSAGES: Messages = {
     dmg: 'Damage / Synergy ↓',
     budget: 'Budget / Cheaper ↓',
     novelty: 'Novelty ↓',
+    scaling: 'Scaling ↓',
     liked: 'Most liked ↓',
     commented: 'Most commented ↓',
     broken: 'Most reported broken ↓',
@@ -282,6 +287,24 @@ export const MESSAGES: Messages = {
         '1 — League Meta (≥5% of ascendancy / top archetype)',
       ],
     },
+  },
+  scalingLabel: 'Scaling',
+  scalingNotCalculable: 'Cannot be calculated',
+  scalingHint: {
+    title: 'Scaling (optional, 1–5)',
+    summary:
+      'Optional upgrade potential score (excluded from star average). Calculated as 1 + yes answers to 4 checklist questions:',
+    scale: [
+      '1. Damage scales with normal mods (crit, +gem levels, % inc/more), not fixed by the gimmick',
+      '2. Defense also scales with normal mods',
+      '3. At least 4 gear slots are free of mandatory uniques',
+      '4. Main scaling lever is far from its cap',
+    ],
+  },
+  scalingBasisLabels: {
+    est: 'est',
+    pob2: 'PoB2',
+    live: 'live',
   },
   flowTitle: 'Core Loop',
   mechanicsTitle: 'Mechanics & Synergies',

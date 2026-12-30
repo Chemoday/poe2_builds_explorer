@@ -26,8 +26,13 @@ export function computeDetail(card: Pick<BuildCard, 'kind' | 'deepGuide'>): {
   return { detailLevel: 'partial', missingSections: missing }
 }
 
-export function scoreOf(card: Pick<BuildCard, 'kind' | 'profile'>, mode: SortMode): number | null {
+export function scoreOf(card: Pick<BuildCard, 'kind' | 'profile' | 'scaling'>, mode: SortMode): number | null {
   if (card.kind !== 'build' || mode === 'default' || isCommunitySortMode(mode)) return null
+  if (mode === 'scaling') {
+    const s = card.scaling
+    if (!s || s.status !== 'rated' || typeof s.value !== 'number') return null
+    return s.value
+  }
   const p = card.profile
   if (!p) return null
   if (mode === 'total') {
@@ -44,7 +49,7 @@ export function scoreAxisCount(card: Pick<BuildCard, 'kind' | 'profile'>): numbe
 }
 
 export function formatScoreLabel(
-  card: Pick<BuildCard, 'id' | 'kind' | 'profile' | 'detailLevel' | 'status' | 'revision'>,
+  card: Pick<BuildCard, 'id' | 'kind' | 'profile' | 'scaling' | 'detailLevel' | 'status' | 'revision'>,
   mode: SortMode,
   statsMap?: Record<string, BuildCommunityStats>,
   improveStatsMap?: Record<string, BuildImproveStats>,
@@ -63,6 +68,9 @@ export function formatScoreLabel(
     if (mode === 'liked') return `▲ ${n}`
     if (mode === 'commented') return `💬 ${n}`
     return `⚠ ${n}`
+  }
+  if (mode === 'scaling' && card.scaling?.status === 'not_calculable') {
+    return 'N/A'
   }
   const v = scoreOf(card, mode)
   if (v === null) return '—'

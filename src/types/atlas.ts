@@ -18,7 +18,16 @@ export type CategoryMatchMode = 'and' | 'or'
 
 export type ProfileKey = 'dmg' | 'surv' | 'clear' | 'boss' | 'budget' | 'novelty'
 export type CommunitySortKey = 'liked' | 'commented' | 'broken' | 'fullRequested' | 'improveRequested'
-export type SortMode = 'default' | 'total' | ProfileKey | CommunitySortKey
+export type SortMode = 'default' | 'total' | 'scaling' | ProfileKey | CommunitySortKey
+export type ScalingStatus = 'rated' | 'not_calculable'
+export type ScalingBasis = 'est' | 'pob2' | 'live'
+
+export interface BuildScaling {
+  value: number | null
+  status: ScalingStatus
+  basis: ScalingBasis | null
+  note: string
+}
 export type VoteKind = 'like' | 'dislike' | 'broken'
 export type ImproveReason = 'weak_damage' | 'too_expensive' | 'has_mistake' | 'unclear' | 'new_twist'
 
@@ -136,6 +145,7 @@ export interface BuildCard {
   mechanics: string[]
   caveats: string[]
   profile: BuildProfile
+  scaling?: BuildScaling | null
   provenance: BuildProvenance
   deepGuide: DeepGuide | null
   detailLevel: DetailLevel

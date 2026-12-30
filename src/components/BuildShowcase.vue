@@ -40,6 +40,7 @@ import { useTooltip } from '../composables/useTooltip'
 import EntityIcon from './EntityIcon.vue'
 import RichText from './RichText.vue'
 import RatingBars from './RatingBars.vue'
+import HoverTooltip from './HoverTooltip.vue'
 import DeepGuideTabs from './DeepGuideTabs.vue'
 import BuildComments from './BuildComments.vue'
 import UiIcon from './UiIcon.vue'
@@ -416,6 +417,29 @@ function classBadgeClass(cls: string): string {
               <span v-if="avgScore !== null" class="sc-rating-avg">★ {{ avgScore.toFixed(1) }}</span>
             </div>
             <RatingBars :profile="build.profile" :m="m" compact />
+            <div v-if="build.scaling" class="sc-scaling-row">
+              <div class="sc-scaling-head">
+                <HoverTooltip
+                  :title="m.scalingHint.title"
+                  :body="m.scalingHint.summary"
+                  :lines="m.scalingHint.scale"
+                >
+                  <span class="rating-lbl-tip sc-scaling-lbl">{{ m.scalingLabel }}</span>
+                </HoverTooltip>
+                <span class="sc-scaling-val-wrap">
+                  <span v-if="build.scaling.basis" class="badge b-round sc-scaling-basis">
+                    {{ m.scalingBasisLabels[build.scaling.basis] }}
+                  </span>
+                  <span v-if="build.scaling.status === 'not_calculable'" class="badge sc-scaling-na">
+                    {{ m.scalingNotCalculable }}
+                  </span>
+                  <b v-else-if="typeof build.scaling.value === 'number'" class="sc-scaling-val">
+                    {{ build.scaling.value }}/5
+                  </b>
+                </span>
+              </div>
+              <p v-if="build.scaling.note" class="sc-scaling-note">{{ build.scaling.note }}</p>
+            </div>
           </div>
         </div>
       </div>

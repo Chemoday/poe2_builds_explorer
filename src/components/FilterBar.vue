@@ -83,6 +83,7 @@ const sortKeys: SortMode[] = [
   'dmg',
   'budget',
   'novelty',
+  'scaling',
 ]
 
 function classBtnCls(name: string, activeName: string) {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { computeDetail, scoreOf, sortBuilds } from '../src/utils/scoring'
+import { computeDetail, formatScoreLabel, scoreOf, sortBuilds } from '../src/utils/scoring'
 import { validateImportedPack, safeHttpsUrl } from '../src/utils/security'
 import type { BuildCard } from '../src/types/atlas'
 
@@ -116,5 +116,41 @@ describe('scoring and detailLevel', () => {
     const bad = validateImportedPack({ id: 'BAD ID', title: 'X', classes: ['FakeClass'] })
     expect(bad.pack).toBeNull()
     expect(bad.error).toBeTruthy()
+  })
+
+  it('keeps optional scaling out of total average and sorts rated scaling first', () => {
+    const high = makeCard({
+      id: 's-high',
+      profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
+      scaling: { value: 5, status: 'rated', basis: 'est', note: 'Open rare slots' },
+    })
+    const low = makeCard({
+      id: 's-low',
+      profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
+      scaling: { value: 2, status: 'rated', basis: 'pob2', note: 'Locked uniques' },
+    })
+    const na = makeCard({
+      id: 's-na',
+      profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
+      scaling: { value: null, status: 'not_calculable', basis: 'est', note: 'PoB2 ignores trigger overlap' },
+    })
+    const unset = makeCard({
+      id: 's-unset',
+      profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
+    })
+
+    expect(scoreOf(high, 'total')).toBe(3)
+    expect(scoreOf(high, 'scaling')).toBe(5)
+    expect(scoreOf(na, 'scaling')).toBeNull()
+    expect(scoreOf(unset, 'scaling')).toBeNull()
+    expect(formatScoreLabel(na, 'scaling')).toBe('N/A')
+    expect(formatScoreLabel(unset, 'scaling')).toBe('—')
+    expect(formatScoreLabel(high, 'scaling')).toBe('5/5')
+    expect(sortBuilds([unset, na, low, high], 'scaling').map((x) => x.id)).toEqual([
+      's-high',
+      's-low',
+      's-unset',
+      's-na',
+    ])
   })
 })
