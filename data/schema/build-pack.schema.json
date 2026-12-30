@@ -133,7 +133,7 @@
       "additionalProperties": false,
       "properties": {
         "value": { "type": ["integer", "null"], "minimum": 1, "maximum": 5 },
-        "status": { "enum": ["rated", "not_calculable"] },
+        "status": { "enum": ["rated", "not_calculable", "limited"] },
         "basis": { "enum": ["est", "pob2", "live", null] },
         "note": { "type": "string" }
       }

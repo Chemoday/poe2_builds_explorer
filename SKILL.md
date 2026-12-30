@@ -37,12 +37,8 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 | **`dmg`** *(cap `4` w/o PoB2/live proof)* | proven top scaling (PoB2/live; unmodeled mechanics can't prove `5`) | 2+ clean `more` multipliers *(default `3` on `brief`)* | working baseline + 1 synergy | weak scaling / nerfed / low base | utility/tank-only concept | unassessable |
 
 ### Optional `scaling` Field (Separate from `profile` & Star Average)
-- Stored as top-level optional `"scaling": { "value": 1..5 | null, "status": "rated" | "not_calculable", "basis": "est" | "pob2" | "live" | null, "note": "one plain English phrase" }`.
-- Excluded from `total` average and preview cards (`.pr-cells`); shown only in the opened showcase and sortable via `Scaling ↓`.
-- **Fast default (`basis: "est"`): `value = 1 + yes_count` across 4 yes/no questions** (leave field omitted if unassessed):
-  1. Damage scales with normal mods (crit, `+gem levels`, `% inc/more`), not fixed by the gimmick?
-  2. Defense also scales with normal mods?
-  3. At least `4` gear slots are free of mandatory uniques (upgradeable with ordinary purchases)?
-  4. Main scaling lever is far from its cap?
-- Use `"status": "not_calculable", "value": null` with a plain-English `note` for mechanics PoB2 cannot model reliably (e.g., Thorns triggers, unmodeled minions/spectres, trigger overlap) when requested or when no reliable estimate exists.
-- Optional `+20 div` on-top-of-starter check (`basis: "pob2"` with 1–2 swaps at the **same character level**, or `basis: "live"` with two same-combo characters differing in gear): geometric mean `sqrt(DPS_ratio * EHP_ratio)` (`1: <1.15×`, `2: 1.15–1.3×`, `3: 1.3–1.6×`, `4: 1.6–2.2×`, `5: ≥2.2×`, preliminary).
+- Stored as top-level optional `"scaling": { "value": 1..5 | null, "status": "rated" | "not_calculable" | "limited", "basis": "est" | "pob2" | "live" | null, "note": "one plain English phrase" }`.
+- Excluded from `total` average and preview cards (`.pr-cells`); shown only in the opened showcase and sortable via `Scaling ↓` (only `rated` builds rank above `limited`, `not_calculable`, and unset cards).
+- **`status: "rated"` (numeric `1–5`):** ONLY set when backed by a real comparison (`+20 div` on top of starter at the **same character level**) — either two PoB2 runs (`basis: "pob2"`) or two similar live characters differing in gear (`basis: "live"`). Preliminary geometric-mean bands `sqrt(DPS_ratio * EHP_ratio)`: `1: <1.15×`, `2: 1.15–1.3×`, `3: 1.3–1.6×`, `4: 1.6–2.2×`, `5: ≥2.2×`. (Do NOT score with the retired 4-question binary checklist — the 20-card calibration showed it clusters everything at 4–5.)
+- **`status: "limited"` (`value: null`, `basis: null`):** default when no real comparison was run — write one plain-English phrase describing **what limits growth** (e.g., `"Weapon slot is locked to Nebuloch."`). Never write `"No main damaging skill specified"` to the player; if a card lacks a main skill, fix the card instead.
+- **`status: "not_calculable"` (`value: null`):** mechanics PoB2 cannot model reliably (e.g., Thorns from your own hits, Impale, Necrotic Poison, skill copies, Shade/Totem explosions) with a short plain-English reason in `note`.

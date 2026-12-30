@@ -129,6 +129,11 @@ describe('scoring and detailLevel', () => {
       profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
       scaling: { value: 2, status: 'rated', basis: 'pob2', note: 'Locked uniques' },
     })
+    const limited = makeCard({
+      id: 's-lim',
+      profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
+      scaling: { value: null, status: 'limited', basis: null, note: 'Weapon slot is locked to Nebuloch.' },
+    })
     const na = makeCard({
       id: 's-na',
       profile: { dmg: 3, surv: 3, clear: 3, boss: 3, budget: 3, novelty: 3 },
@@ -141,15 +146,18 @@ describe('scoring and detailLevel', () => {
 
     expect(scoreOf(high, 'total')).toBe(3)
     expect(scoreOf(high, 'scaling')).toBe(5)
+    expect(scoreOf(limited, 'scaling')).toBeNull()
     expect(scoreOf(na, 'scaling')).toBeNull()
     expect(scoreOf(unset, 'scaling')).toBeNull()
+    expect(formatScoreLabel(limited, 'scaling')).toBe('—')
     expect(formatScoreLabel(na, 'scaling')).toBe('N/A')
     expect(formatScoreLabel(unset, 'scaling')).toBe('—')
     expect(formatScoreLabel(high, 'scaling')).toBe('5/5')
-    expect(sortBuilds([unset, na, low, high], 'scaling').map((x) => x.id)).toEqual([
+    expect(sortBuilds([unset, limited, na, low, high], 'scaling').map((x) => x.id)).toEqual([
       's-high',
       's-low',
       's-unset',
+      's-lim',
       's-na',
     ])
   })

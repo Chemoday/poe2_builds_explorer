@@ -424,16 +424,18 @@ function classBadgeClass(cls: string): string {
                   :body="m.scalingHint.summary"
                   :lines="m.scalingHint.scale"
                 >
-                  <span class="rating-lbl-tip sc-scaling-lbl">{{ m.scalingLabel }}</span>
+                  <span class="rating-lbl-tip sc-scaling-lbl">
+                    {{ build.scaling.status === 'limited' ? m.scalingNoteLabel : m.scalingLabel }}
+                  </span>
                 </HoverTooltip>
                 <span class="sc-scaling-val-wrap">
-                  <span v-if="build.scaling.basis" class="badge b-round sc-scaling-basis">
+                  <span v-if="build.scaling.basis && build.scaling.status === 'rated'" class="badge b-round sc-scaling-basis">
                     {{ m.scalingBasisLabels[build.scaling.basis] }}
                   </span>
                   <span v-if="build.scaling.status === 'not_calculable'" class="badge sc-scaling-na">
                     {{ m.scalingNotCalculable }}
                   </span>
-                  <b v-else-if="typeof build.scaling.value === 'number'" class="sc-scaling-val">
+                  <b v-else-if="build.scaling.status === 'rated' && typeof build.scaling.value === 'number'" class="sc-scaling-val">
                     {{ build.scaling.value }}/5
                   </b>
                 </span>

@@ -19,7 +19,7 @@ export type CategoryMatchMode = 'and' | 'or'
 export type ProfileKey = 'dmg' | 'surv' | 'clear' | 'boss' | 'budget' | 'novelty'
 export type CommunitySortKey = 'liked' | 'commented' | 'broken' | 'fullRequested' | 'improveRequested'
 export type SortMode = 'default' | 'total' | 'scaling' | ProfileKey | CommunitySortKey
-export type ScalingStatus = 'rated' | 'not_calculable'
+export type ScalingStatus = 'rated' | 'not_calculable' | 'limited'
 export type ScalingBasis = 'est' | 'pob2' | 'live'
 
 export interface BuildScaling {

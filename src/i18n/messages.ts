@@ -49,6 +49,7 @@ export interface Messages {
   profileHints: Record<ProfileKey, { title: string; summary: string; scale: string[] }>
   scalingLabel: string
   scalingNotCalculable: string
+  scalingNoteLabel: string
   scalingHint: { title: string; summary: string; scale: string[] }
   scalingBasisLabels: Record<'est' | 'pob2' | 'live', string>
   flowTitle: string
@@ -290,15 +291,16 @@ export const MESSAGES: Messages = {
   },
   scalingLabel: 'Scaling',
   scalingNotCalculable: 'Cannot be calculated',
+  scalingNoteLabel: 'What limits growth',
   scalingHint: {
     title: 'Scaling (optional, 1–5)',
     summary:
-      'Optional upgrade potential score (excluded from star average). Calculated as 1 + yes answers to 4 checklist questions:',
+      'Optional upgrade potential (+20 div on top of starter at the same character level). Excluded from the star average.',
     scale: [
-      '1. Damage scales with normal mods (crit, +gem levels, % inc/more), not fixed by the gimmick',
-      '2. Defense also scales with normal mods',
-      '3. At least 4 gear slots are free of mandatory uniques',
-      '4. Main scaling lever is far from its cap',
+      '1–5 score: set only with a real comparison (2 PoB2 runs or 2 similar live builds)',
+      'Bands (sqrt of DPS ratio × EHP ratio): 1 <1.15× · 2 1.15–1.3× · 3 1.3–1.6× · 4 1.6–2.2× · 5 ≥2.2×',
+      'What limits growth: plain-English note without a number when no comparison was run',
+      'Cannot be calculated: PoB2 cannot model the core mechanic reliably',
     ],
   },
   scalingBasisLabels: {
