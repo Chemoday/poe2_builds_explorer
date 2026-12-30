@@ -116,6 +116,9 @@ a {
   color: var(--muted);
   max-width: 720px;
 }
+.hero-sub-mobile {
+  display: none;
+}
 .hero-actions {
   display: flex;
   flex-direction: column;
@@ -2124,6 +2127,12 @@ a {
   .hero-sub {
     font-size: 12px;
     margin-top: 4px;
+  }
+  .hero-sub-desktop {
+    display: none;
+  }
+  .hero-sub-mobile {
+    display: block;
   }
   .hero-actions {
     width: 100%;

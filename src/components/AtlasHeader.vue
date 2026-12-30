@@ -28,7 +28,8 @@ function isSelected(target: 'all' | 'full' | 'incomplete' | 'fav'): boolean {
       <div class="hero-left">
         <div class="kicker">{{ m.kicker }}</div>
         <h1>{{ m.title }}</h1>
-        <p class="hero-sub">{{ m.subtitle }}</p>
+        <p class="hero-sub hero-sub-desktop">{{ m.subtitle }}</p>
+        <p class="hero-sub hero-sub-mobile">{{ m.subtitleMobile }}</p>
       </div>
       <div class="hero-actions">
         <div class="stats-row">

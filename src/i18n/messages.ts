@@ -4,6 +4,7 @@ export interface Messages {
   kicker: string
   title: string
   subtitle: string
+  subtitleMobile: string
   importBtn: string
   shareBtn: string
   shareBtnTitle: string
@@ -128,6 +129,7 @@ export const MESSAGES: Messages = {
   title: 'PoE2 Build Atlas',
   subtitle:
     'Hover any highlighted item, gem, support, keystone, or mechanic (click to pin). Use ←/→ or ↑/↓ to browse cards.',
+  subtitleMobile: 'Tap any highlighted item, gem, support, keystone, or mechanic to inspect.',
   importBtn: '+ Import JSON',
   shareBtn: 'Share',
   shareBtnTitle: 'Copy direct link to this build',

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, watch } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useAtlasStore } from './composables/useAtlasStore'
 import { useTooltip } from './composables/useTooltip'
 import { initAnalytics, logAtlasEvent } from './services/firebaseAnalytics'
@@ -14,21 +14,29 @@ import EntityTooltip from './components/EntityTooltip.vue'
 const store = useAtlasStore()
 const tip = useTooltip()
 
+function scrollToShowcase() {
+  if (typeof window === 'undefined') return
+  void nextTick(() => {
+    requestAnimationFrame(() => {
+      const showcaseEl = document.querySelector('.showcase') as HTMLElement | null
+      if (!showcaseEl) return
+      const controlsEl = document.querySelector('.controls') as HTMLElement | null
+      const offset =
+        controlsEl && getComputedStyle(controlsEl).position === 'sticky'
+          ? Math.ceil(controlsEl.getBoundingClientRect().height) + 10
+          : 10
+      const top = showcaseEl.getBoundingClientRect().top + window.scrollY - offset
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' })
+    })
+  })
+}
+
 function selectBuild(id: string) {
   store.filters.selectedId = id
   tip.hide(true)
   store.pushHash()
   if (typeof window !== 'undefined' && window.matchMedia('(max-width: 1080px)').matches) {
-    requestAnimationFrame(() => {
-      const showcaseEl = document.querySelector('.showcase') as HTMLElement | null
-      if (!showcaseEl) return
-      const controlsEl = document.querySelector('.controls') as HTMLElement | null
-      const offset = controlsEl && getComputedStyle(controlsEl).position === 'sticky'
-        ? Math.ceil(controlsEl.getBoundingClientRect().height) + 10
-        : 10
-      const top = showcaseEl.getBoundingClientRect().top + window.scrollY - offset
-      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' })
-    })
+    scrollToShowcase()
   }
 }
 
@@ -36,7 +44,11 @@ function openFromGrid(id: string) {
   store.filters.selectedId = id
   store.filters.view = 'focus'
   store.pushHash()
-  window.scrollTo({ top: 0, behavior: 'smooth' })
+  if (typeof window !== 'undefined' && window.matchMedia('(max-width: 1080px)').matches) {
+    scrollToShowcase()
+  } else {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 }
 
 function stepBuild(delta: number) {
