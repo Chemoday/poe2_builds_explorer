@@ -165,5 +165,11 @@
       "url": "https://poe.ninja/poe2/pob/34ca0",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB gives no damage for Totems that explode when they die."
+  }
 }

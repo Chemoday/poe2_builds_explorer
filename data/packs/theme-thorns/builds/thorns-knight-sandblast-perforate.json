@@ -232,5 +232,11 @@
     "progression": [],
     "dontTake": []
   },
-  "revision": 1
+  "revision": 1,
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB shows the damage of one Thorns hit, but not how often your own hits trigger it."
+  }
 }

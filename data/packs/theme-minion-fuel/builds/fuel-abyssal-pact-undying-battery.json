@@ -95,5 +95,11 @@
     "pobCodePath": null
   },
   "referenceLinks": [],
-  "deepGuide": null
+  "deepGuide": null,
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not have the main skill of this build."
+  }
 }

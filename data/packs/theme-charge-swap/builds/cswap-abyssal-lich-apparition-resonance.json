@@ -116,5 +116,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB gives no damage for the spells that Abyssal Apparition repeats."
   }
 }

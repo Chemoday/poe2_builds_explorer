@@ -180,5 +180,11 @@
       "url": "https://poe.ninja/poe2/pob/34c9a",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not count Aftershocks of Molten Fissures, and they are the main damage of this build."
+  }
 }

@@ -12,7 +12,10 @@
     "Pathfinder"
   ],
   "category": "bow",
-  "secondaryCategories": ["chaos", "tech"],
+  "secondaryCategories": [
+    "chaos",
+    "tech"
+  ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
@@ -504,5 +507,11 @@
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/aho1192-1007/uwalover",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not know Necrotic Poison, and that is the main damage of this build."
+  }
 }

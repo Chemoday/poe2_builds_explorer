@@ -134,5 +134,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB counts one Volcano. It does not add the others or the eruptions caused by your Slam."
   }
 }

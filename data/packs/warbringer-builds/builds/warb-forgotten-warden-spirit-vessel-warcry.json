@@ -148,5 +148,11 @@
       "url": "https://poe.ninja/poe2/pob/34c98",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB gives no damage for Spirit Vessel minions that use your Slams and Warcries."
+  }
 }

@@ -133,5 +133,11 @@
       "url": "https://poe.ninja/poe2/pob/34bfb",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not know Spectral Fire, which stores your Ignite damage and explodes later."
+  }
 }

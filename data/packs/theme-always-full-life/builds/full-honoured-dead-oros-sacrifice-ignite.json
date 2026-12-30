@@ -229,5 +229,11 @@
     "dontTake": [
       "Resolute Technique — disables Critical Hits, so The Honoured Dead breaks no Armour."
     ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not include the effects of The Honoured Dead and Oro's Sacrifice yet."
   }
 }

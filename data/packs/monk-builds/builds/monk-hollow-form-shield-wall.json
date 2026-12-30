@@ -200,5 +200,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB gives no usable damage for the Shield Walls raised by Hollow Form images."
   }
 }

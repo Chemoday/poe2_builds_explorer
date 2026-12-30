@@ -279,5 +279,11 @@
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zooney88-4070/Zooneyaa",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB shows zero damage for Bloodmoon Crystals, because they depend on the Bleed left on the enemy."
+  }
 }

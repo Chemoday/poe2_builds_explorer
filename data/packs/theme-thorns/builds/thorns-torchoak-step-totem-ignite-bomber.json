@@ -115,5 +115,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not read the Thorns and the Ignite that Torchoak Step gives to Totems."
   }
 }

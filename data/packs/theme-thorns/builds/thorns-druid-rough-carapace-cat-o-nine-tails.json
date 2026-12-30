@@ -123,5 +123,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB shows the damage of one Thorns hit, but not how often enemies hit you."
   }
 }

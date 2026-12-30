@@ -205,5 +205,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not count Impale, and Impale is the main damage of this build."
   }
 }

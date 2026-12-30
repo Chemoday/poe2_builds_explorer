@@ -131,5 +131,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB does not read the Thorns that Serle's Grit adds for each Runic Plate."
   }
 }

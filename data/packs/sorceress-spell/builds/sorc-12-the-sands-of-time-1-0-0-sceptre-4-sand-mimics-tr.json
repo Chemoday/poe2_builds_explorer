@@ -119,5 +119,11 @@
       "url": "https://poe.ninja/poe2/pob/34c0e",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB gives no damage for the spells that Sand Mimics repeat."
+  }
 }
