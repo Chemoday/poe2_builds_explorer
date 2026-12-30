@@ -111,5 +111,11 @@
       "url": "https://poe.ninja/poe2/pob/34c12",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The weapon slot is taken by The Dark Defiler, and the bonus depends on how many minions stay alive."
+  }
 }

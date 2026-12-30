@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "No Energy Shield, Paid Twice",
-  "short": "The mask forbids Energy Shield and regenerates Life for every point you would have. Crimson Power pays for the same armour again.",
+  "short": "The mask forbids Energy Shield and regenerates Life for every point you would have. Crimson Power pays for the same armour again. You attack with Exsanguinate, which costs Life.",
   "classes": [
     "Witch"
   ],
@@ -36,9 +36,19 @@
     "Blood Mage",
     "Mask of the Stitched Demon",
     "Crimson Power",
-    "Sanguimancy"
+    "Sanguimancy",
+    "Exsanguinate",
+    "Considered Casting",
+    "Zenith II",
+    "Heft",
+    "Deep Cuts II",
+    "Physical Mastery"
   ],
   "flow": [
+    [
+      "Damage: [[Exsanguinate]]",
+      "Blood tendrils jump between enemies and leave Corrupted Blood"
+    ],
     [
       "Body armour with high Energy Shield",
       "One big number"
@@ -57,6 +67,8 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Exsanguinate]], a Physical spell. Its tendrils chain between enemies. Its cost is paid with Life, and the mask gives this Life back every second.",
+    "Exsanguinate links: [[Considered Casting]], [[Zenith II]], [[Heft]], [[Deep Cuts II]], [[Physical Mastery]]. A live level 97 Blood Mage uses the first four. Physical Mastery replaces his Lineage support.",
     "Energy Shield gear is the cheap part of a Witch's shopping list. Here its size counts for Life and for regeneration, while the shield itself stays at zero.",
     "3,000 maximum Energy Shield would give 150 Life per second. PoB2 calculates it this way: the maximum is kept for the formula and only the current shield is set to 0.",
     "The mask itself has 120-160% increased Energy Shield and 17-23% Chaos Resistance, which this Life build needs."
@@ -87,6 +99,11 @@
       "label": "Proximate PoB2: Witch / Blood Mage (Ascendancy skeleton, no live gear)",
       "url": "https://poe.ninja/poe2/pob/34c8e",
       "kind": "pob"
+    },
+    {
+      "label": "Exsanguinate links: Mochaletsgooo (Blood Mage L97, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/theMackavelii-0885/Mochaletsgooo",
+      "kind": "ninja"
     }
   ],
   "deepGuide": {
@@ -112,5 +129,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Life is your only pool. Energy Shield always stays at zero."
   }
 }

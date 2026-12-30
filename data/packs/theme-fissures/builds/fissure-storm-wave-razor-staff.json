@@ -84,5 +84,11 @@
     "pobCodePath": null
   },
   "referenceLinks": [],
-  "deepGuide": null
+  "deepGuide": null,
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Almost all damage comes from one item: a rare staff with the new base."
+  }
 }

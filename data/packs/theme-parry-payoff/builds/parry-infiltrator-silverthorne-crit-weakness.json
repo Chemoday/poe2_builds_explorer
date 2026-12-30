@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Silverthorne Parry: 10 Critical Weakness Stacks & Armour Break",
-  "short": "Parry attacks to pile 10 Critical Weakness stacks and break Armour, priming targets for heavy follow-up crits.",
+  "short": "Parry attacks to pile 10 Critical Weakness stacks and break Armour, priming targets for heavy follow-up crits. Null Trap then deals the damage.",
   "classes": [
     "Shadow"
   ],
@@ -59,9 +59,19 @@
     "Target: Cadigan's Forge",
     "Stolen Sight",
     "Leave No Trace",
-    "Expert Planning"
+    "Expert Planning",
+    "Null Trap",
+    "Chaos Attunement",
+    "Brutality II",
+    "Calculated Traps",
+    "Multitrap",
+    "Concentrated Area"
   ],
   "flow": [
+    [
+      "Damage: [[Null Trap]]",
+      "Throw it at the Parried enemy and detonate it: Chaos hits with +10% Critical Hit Chance from the stacks"
+    ],
     [
       "Equip [[Silverthorne]] (1 ex)",
       "Parrying applies <b>10 stacks of [[Critical Weakness]]</b> and grants <code>100% inc Parry Damage</code>"
@@ -76,6 +86,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Null Trap]]. It deals Chaos damage in an area and also triggers Grasp of Darkness on every enemy it hits.",
+    "How to play: Parry a hit, throw Null Trap at the same enemy, then detonate it. Critical Weakness lasts 8 seconds and helps every hit, not only attacks with your weapon.",
+    "Null Trap links: [[Chaos Attunement]], [[Brutality II]], [[Calculated Traps]], [[Multitrap]], [[Concentrated Area]]. The live player uses the first four and an expensive Lineage support as the fifth.",
     "[[Silverthorne]] (<code>1 ex</code> cached) turns every successful [[Parry]] into an offensive primer: <code>10 stacks</code> of [[Critical Weakness]], <code>100% increased Parry Damage</code>, <code>60–100% inc Evasion</code>, and <code>+(10–15)% all Elemental Resistances</code>.",
     "Confirmed via <code>poe2 wiki supports</code>: [[Parry]] accepts [[Shattering Parry]] (Breaks Armour when inflicting Parried), [[Deadly Resolve]], [[Steadfast II]], [[Surprise Attack]], and [[Reprieve]] — all used live by <i>Mullematsch</i> (L94 [[Infiltrator]], <code>17,596 EHP</code>).",
     "[[Consistent Intake]] (<code>d=13</code> from [[Shadow]]) prevents Critical Hits against you while Parrying and adds <code>15% inc Parried Debuff Magnitude</code>; [[Reverberating Parry]] (<code>d=21</code>) widens Parry AoE by <code>20%</code>."
@@ -193,5 +206,11 @@
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Mullematsch-1240/Mullematsch",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Critical Weakness stops at 10 stacks, and Silverthorne gives all of them at once."
+  }
 }

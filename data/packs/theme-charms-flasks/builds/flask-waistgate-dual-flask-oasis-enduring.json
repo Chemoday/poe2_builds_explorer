@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Waistgate Dual-Flask + Oasis (+120 Spirit on Shaman!)",
-  "short": "Carry two Life or two Mana Flasks with Waistgate, drop Charms for stronger flasks via Oasis, and gain extra Spirit on Shaman.",
+  "short": "Carry two Life or two Mana Flasks with Waistgate, drop Charms for stronger flasks via Oasis, and gain extra Spirit on Shaman. On a Shaman the damage comes from Tornado.",
   "classes": [
     "Druid",
     "Ranger",
@@ -34,6 +34,11 @@
       "label": "Proximate PoB2: Druid / Shaman (BFS passive skeleton, no live gear)",
       "url": "https://poe.ninja/poe2/pob/34c47",
       "kind": "pob"
+    },
+    {
+      "label": "Tornado links: live Shaman L95 (other belt)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Unclemedved-4089/%D0%A5%D1%83%D0%B8%D1%82%D0%B0%D0%92%D0%B0%D1%88%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7",
+      "kind": "ninja"
     }
   ],
   "primaryIcons": [
@@ -59,9 +64,22 @@
     "Enduring Elixirs",
     "Revered Resin",
     "Olroth's Resolve",
-    "Briskwrap"
+    "Briskwrap",
+    "Ice Nova",
+    "Tornado",
+    "Zenith II",
+    "Considered Casting",
+    "Swift Affliction II",
+    "Catalysing Elements",
+    "Physical Mastery",
+    "Elemental Conflux",
+    "Withering Presence"
   ],
   "flow": [
+    [
+      "Damage: [[Tornado]] on Chilled Ground",
+      "[[Ice Nova]] with a Cold Infusion leaves the ground, Tornado absorbs it and adds Cold damage"
+    ],
     [
       "Equip [[Waistgate]] (1 ex)",
       "Allows equipping two Life Flasks or two Mana Flasks in either slot (+20–30% recovery rate)"
@@ -76,6 +94,10 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Tornado]]. It deals Physical damage over time and pulls enemies in. When it stands on Shocked, Ignited or Chilled Ground, it takes that element and deals extra damage.",
+    "Why two Mana Flasks: [[Zenith II]] makes Tornado stronger while you are above 90% Mana. Two flasks help you stay there.",
+    "Tornado links: [[Considered Casting]], [[Swift Affliction II]], [[Zenith II]], [[Catalysing Elements]], [[Physical Mastery]]. A live level 95 Shaman uses these five.",
+    "Use the 120 extra Spirit for [[Elemental Conflux]] and [[Withering Presence]]. The same Shaman runs both.",
     "[[Waistgate]] unlocks double-utility flask loadouts (e.g., two Life Flasks — one instant panic + one [[Olroth's Resolve]] Guard burst — or two Mana Flasks on Archmage builds), amplified by [[Oasis]] (<code>30% more</code> multiplier).",
     "On [[Pathfinder]], [[Enduring Elixirs]] prevents Life Flasks from ending at Full Life (do not queue), while [[Shaman]] turns [[Oasis]]'s Charm restriction into free Spirit via [[Sacred Flow]]."
   ],
@@ -128,5 +150,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "You have no Charms, so Freeze, Bleeding and other ailments must be solved with other gear."
   }
 }

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Charge Regulation + Charge-Retention Spenders",
-  "short": "Keep Charge Regulation running for steady Speed, Crit, and defences while retention tools multiply separate Charge-spending skills.",
+  "short": "Keep Charge Regulation running for steady Speed, Crit, and defences while retention tools multiply separate Charge-spending skills. The main attack is Falling Thunder.",
   "classes": [
     "Monk",
     "Sorceress",
@@ -36,6 +36,11 @@
       "label": "Proximate PoB2: Monk / Invoker (BFS passive skeleton, no live gear)",
       "url": "https://poe.ninja/poe2/pob/34c41",
       "kind": "pob"
+    },
+    {
+      "label": "Falling Thunder links: DrGrape (Martial Artist L98)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/calyp1soo-9621/DrGrape",
+      "kind": "ninja"
     }
   ],
   "primaryIcons": [
@@ -65,9 +70,18 @@
     "Spell Totem",
     "Powertread",
     "Serpent's Egg",
-    "Thirst for Power"
+    "Thirst for Power",
+    "Siphoning Strike",
+    "Nova Projectiles",
+    "Elemental Armament II",
+    "Concentrated Area",
+    "Ricochet II"
   ],
   "flow": [
+    [
+      "Damage: [[Falling Thunder]] with a Quarterstaff",
+      "[[Siphoning Strike]] on a Shocked enemy gives Power Charges, Falling Thunder spends them for lightning projectiles"
+    ],
     [
       "Maintain passive buffs with [[Charge Regulation]]",
       "<code>30 Spirit</code> persistent buff consumes 1 of each Charge every <code>10s</code> (<code>12.4s</code> at 20% quality) for Speed, Crit, and <b>18–20% more</b> Armour/EV/ES"
@@ -82,6 +96,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Falling Thunder]], a Quarterstaff Slam. It spends Power Charges to fire lightning projectiles, so every kept or doubled Charge is more damage.",
+    "How to play: Shock the enemy, hit it with [[Siphoning Strike]] to get a Power Charge, then slam with Falling Thunder.",
+    "Falling Thunder links: [[Perpetual Charge]], [[Nova Projectiles]], [[Elemental Armament II]], [[Concentrated Area]], [[Ricochet II]]. A live level 98 Martial Artist uses the last four. We swapped his fifth support for Perpetual Charge.",
     "On [[Monk]] / [[Invoker]], [[Charge Regulation]] (<code>30%</code> share) and [[Perpetual Charge]] (<code>27%</code> share) are proven meta tools — the off-meta twist here is combining [[The Fabled Stag]] (<code>d=17</code> [[Shadow]]/[[Ranger]], anointable) + [[Heightened Charges]] for burst spenders, or taking [[Powertread]] + [[Spell Totem]] on [[Stormweaver]] / [[Shaman]] (<code>0.11%</code> [[Powertread]] on [[Stormweaver]]).",
     "Patch <code>1.0.0</code> shifted [[Charge Regulation]]'s Power bonus from <code>more</code> to <b><code>27–30% increased</code> Critical Hit Chance</b> and lowered Frenzy Skill Speed to <code>18–19%</code>, leaving Endurance's <b><code>18–20% more</code> Armour, Evasion and Energy Shield</b> as its strongest scaling line."
   ],
@@ -135,5 +152,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Damage per slam stops growing when you reach your maximum number of Power Charges."
   }
 }

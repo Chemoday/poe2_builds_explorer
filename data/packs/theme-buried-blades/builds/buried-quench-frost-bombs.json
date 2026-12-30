@@ -87,5 +87,11 @@
     "pobCodePath": null
   },
   "referenceLinks": [],
-  "deepGuide": null
+  "deepGuide": null,
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The extra Cold damage from Quench is a fixed 20%. Better gear does not raise it."
+  }
 }

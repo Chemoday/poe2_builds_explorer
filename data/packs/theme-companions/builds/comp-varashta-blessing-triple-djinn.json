@@ -188,5 +188,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The bonus from Varashta's Blessing stops at 30% more damage with three Djinn."
   }
 }

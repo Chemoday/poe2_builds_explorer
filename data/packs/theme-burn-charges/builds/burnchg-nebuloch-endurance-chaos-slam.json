@@ -268,5 +268,11 @@
       "Purity of Lightning to fix The Leviathan — 'You have no Lightning Resistance' forces Lightning Res to 0% regardless of aura bonuses.",
       "Resolute Technique if you want Nebuloch's Critical Hit Chance roll to do anything."
     ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The weapon slot is taken by Nebuloch, so you cannot switch to a stronger rare mace."
   }
 }

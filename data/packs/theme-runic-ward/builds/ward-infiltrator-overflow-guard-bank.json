@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "The Guard Bank",
-  "short": "Overfill your Runic Ward, drink a flask, and it turns half of that ward into twice as much Guard.",
+  "short": "Overfill your Runic Ward, drink a flask, and it turns half of that ward into twice as much Guard. Shrapnel Trap deals the damage and does not spend your ward.",
   "classes": [
     "Shadow"
   ],
@@ -36,9 +36,20 @@
     "Infiltrator",
     "Olroth's Resolve",
     "Animus Exchange",
-    "Target: Cadigan's Forge"
+    "Target: Cadigan's Forge",
+    "Shrapnel Trap",
+    "Conductive Runes",
+    "Heft",
+    "Brutality II",
+    "Magnified Area II",
+    "Multitrap",
+    "Concentrated Area"
   ],
   "flow": [
+    [
+      "Damage: [[Shrapnel Trap]]",
+      "Throw traps into the pack. They cost no Runic Ward, so the bank stays full"
+    ],
     [
       "[[Target: Cadigan's Forge]] + Runeforged armour",
       "1,000 or more Runic Ward"
@@ -57,6 +68,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Shrapnel Trap]]. It sprays metal around it when an enemy steps close. Do not use [[Conductive Runes]] here: that skill spends the Runic Ward you want to save.",
+    "How to play: throw traps, use Animus Exchange every 4 seconds, and drink the flask before a dangerous phase.",
+    "Shrapnel Trap links: [[Heft]], [[Brutality II]], [[Magnified Area II]], [[Multitrap]], [[Concentrated Area]]. A live level 91 Infiltrator uses these five.",
     "1.0.0 rewrote the flask: it now counts <b>current</b> ward, not maximum. That makes Overflow (up to 1.5 times maximum) worth real protection.",
     "[[Animus Exchange]] spends up to 800 Life at gem level 20 and returns 70% of it as ward, every 4 seconds. The flask itself heals the Life instantly.",
     "Guard takes Hits before Life and Energy Shield. Runic Ward waits behind them for the hit that would kill you. The two layers do not overlap."
@@ -87,6 +101,11 @@
       "label": "Proximate PoB2: Shadow / Infiltrator (Ascendancy skeleton, no live gear)",
       "url": "https://poe.ninja/poe2/pob/34c80",
       "kind": "pob"
+    },
+    {
+      "label": "Shrapnel Trap links: KubXS (Infiltrator L91)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Militoff-8479/KubXS",
+      "kind": "ninja"
     }
   ],
   "deepGuide": {
@@ -107,5 +126,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Guard cannot exceed 200% of your maximum Life."
   }
 }

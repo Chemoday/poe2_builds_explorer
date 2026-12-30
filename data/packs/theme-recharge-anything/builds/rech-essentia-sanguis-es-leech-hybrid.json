@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Essentia Sanguis: Life Leech -> ES Leech (dead_class L100 Ref)",
-  "short": "Convert abundant Physical and Attack Life Leech straight into Energy Shield Leech to keep large ES or CI pools topped up.",
+  "short": "Convert abundant Physical and Attack Life Leech straight into Energy Shield Leech to keep large ES or CI pools topped up. Eviscerate with a sword does the killing and the leeching.",
   "classes": [
     "Witch",
     "Monk",
@@ -71,9 +71,20 @@
     "Crystalline Phylactery",
     "Rupture the Flesh",
     "Eternal Life",
-    "Soulless Form"
+    "Soulless Form",
+    "Engage",
+    "Eviscerate",
+    "Momentum",
+    "Close Combat II",
+    "Execute III",
+    "Heft",
+    "Life Leech III"
   ],
   "flow": [
+    [
+      "Damage: [[Eviscerate]] with a Sword",
+      "Parry, then [[Engage]] for a Frenzy Charge, then teleport between enemies"
+    ],
     [
       "Equip [[Essentia Sanguis]] (10 ex)",
       "Converts Life Leech -> Energy Shield Leech (+1–30–50 Lightning to Attacks, +25–35% Light Res)"
@@ -88,6 +99,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Eviscerate]], a Sword attack that spends Frenzy Charges to jump between enemies. Its Physical damage is also what you leech, so more damage means more Energy Shield back.",
+    "How to play: Parry an enemy, hit it with [[Engage]] to get a Frenzy Charge, then use Eviscerate. Kills make it last longer.",
+    "Eviscerate links: [[Momentum]], [[Close Combat II]], [[Execute III]], [[Heft]], [[Life Leech III]]. The live level 100 player uses the first four. Life Leech III replaces his Lineage support.",
     "In PoE2, native ES Leech is scarce on the tree — [[Essentia Sanguis]] unlocks every abundant Physical/Attack Life Leech source to fuel a giant ES pool (or `CI` tank), adding useful Int and Lightning Resistance in one glove slot.",
     "<code>dead_class</code> clears L100 on <code>Eviscerate</code> (<code>25,685 EHP</code>) pairing [[Essentia Sanguis]] with [[Nascent Hope]] and `Shavronne's Satchel`."
   ],
@@ -190,5 +204,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The glove slot is taken by Essentia Sanguis, and leech stops while there is nothing to hit."
   }
 }

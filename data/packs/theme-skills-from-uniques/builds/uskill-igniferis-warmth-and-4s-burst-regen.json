@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Igniferis (1.0.0 Buff): Warmth Recoup Aura + 8× 4s Life Burst",
-  "short": "Igniferis grants a free Warmth Recoup aura and compresses Life Regen into massive four-second bursts instead of steady healing.",
+  "short": "Igniferis grants a free Warmth Recoup aura and compresses Life Regen into massive four-second bursts instead of steady healing. Shield Wall deals the damage.",
   "classes": [
     "Warrior",
     "Duelist",
@@ -30,7 +30,13 @@
     "Granted Skill",
     "Recoup"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Shield Wall base: TheWizardxSeadubs (Smith of Kitava L100, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TheWizardOfOsu-4980/TheWizardxSeadubs",
+      "kind": "ninja"
+    }
+  ],
   "primaryIcons": [
     "Igniferis",
     "Midnight Braid",
@@ -48,9 +54,20 @@
     "Blood Mage",
     "Igniferis",
     "Midnight Braid",
-    "Hinekora's Will"
+    "Hinekora's Will",
+    "Infernal Cry",
+    "Shield Wall",
+    "Ahn's Citadel",
+    "Heavy Swing",
+    "Heft",
+    "Concentrated Area",
+    "Fire Attunement"
   ],
   "flow": [
+    [
+      "Damage: [[Shield Wall]] with a big Shield",
+      "Raise the wall, then shatter it with [[Infernal Cry]] or a Slam"
+    ],
     [
       "Equip [[Igniferis]] (1 ex)",
       "1.0.0: every 4s recover 4 Life per 0.5 Life Regen/s (8× burst instead of steady regen!)"
@@ -65,6 +82,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Shield Wall]] on a [[Smith of Kitava]]. You raise an earthen wall, and any Slam, Warcry or Shield Charge breaks it. Every piece explodes.",
+    "How to play: raise a wall in the pack, shout [[Infernal Cry]], repeat. The wall also stands between you and the enemies while you wait for the next heal.",
+    "Shield Wall links: [[Ahn's Citadel]], [[Heavy Swing]], [[Heft]], [[Concentrated Area]], [[Fire Attunement]]. Ahn's Citadel costs about 20 ex. Three live level 100 Smiths play Shield Wall, none of them with Igniferis.",
     "In <code>1.0.0</code>, [[Igniferis]] jumped from <code>5×</code> to <b><code>8×</code></b> Life Regen stored into a 4-second recovery pulse (affecting existing items too!), turning 500 Life Regen/s into <b>4,000 Life every 4s vs 2,000 steady over 4s (2× average regeneration)</b> — while free Persistent Aura <code>Warmth</code> (0 Spirit, <code>1.0.0</code>) supplies Life Regen, Life/Mana Recoup, and Recoup Speed to you and nearby allies."
   ],
   "caveats": [
@@ -86,5 +106,11 @@
     "updatedBy": "gemini",
     "pobCodePath": null
   },
-  "deepGuide": null
+  "deepGuide": null,
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The amulet slot is taken by Igniferis, and this amulet adds no damage."
+  }
 }

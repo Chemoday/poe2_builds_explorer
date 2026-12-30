@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Helmetless Sorrowshroud Infinite Shades + Perfect Crime / Nightmare",
-  "short": "Take off your helmet and your Shades become permanent and invulnerable, so you can keep a whole group of them.",
+  "short": "Take off your helmet and your Shades become permanent and invulnerable, so you can keep a whole group of them. Shadow Assault makes all of them attack with you.",
   "classes": [
     "Shadow"
   ],
@@ -66,9 +66,18 @@
     "Resilient Shades II",
     "Volatile Shades",
     "Ambushing",
-    "Blade of Night"
+    "Blade of Night",
+    "Rapid Attacks II",
+    "Close Combat II",
+    "Heft",
+    "Execute III",
+    "Elemental Armament II"
   ],
   "flow": [
+    [
+      "Damage: [[Shadow Assault]] with a Dagger",
+      "Three fast strikes. After the last one every Shade teleports to the target and repeats the dash"
+    ],
     [
       "[[Sorrowshroud]] (~2 ex) + Empty Helmet",
       "Infinite [[Shade]] duration + Shades cannot be damaged by enemies!"
@@ -87,6 +96,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Shadow Assault]]. The last of its three strikes creates a Shade that dashes through enemies, and all your other Shades teleport to the target and repeat this dash. More Shades means more dashes.",
+    "How to play: use Shadow Assault several times until you reach the Shade limit, then just keep attacking. When you are Ambushing, the skill starts with the last strike at once.",
+    "Shadow Assault links: [[Rapid Attacks II]], [[Close Combat II]], [[Heft]], [[Execute III]], [[Elemental Armament II]]. They fit the skill by its tags. We found no live Shadow player with this skill in our sample.",
     "1.0.0's [[Sorrowshroud]] (~2 ex, <code>Ascetic Garb</code>) gives 180–240% Evasion/ES, +30–50% [[Ambushing]] Crit, <b>infinite [[Shade]] duration</b>, and <b>Shades cannot be damaged by enemies while you have no Equipped Helmet</b>.",
     "Stacking Shade Limit via [[Nightwalker]] (~1 ex, +2 Limit + [[Shadowstep]]), [[Deceptive Coin]] (<code>d=17</code>, +1 Limit + 25% Unlucky enemy damage), and [[Dissimulation]] (<code>d=17</code>, +1 Limit) pushes you to <b>7 permanent spectral clones</b> — each permanently applying [[Haunted]] in 2m via [[Whispers from the Dark]] (<code>d=15</code>), turning Spectral via [[Veil Beyond Death]] (<code>d=19</code>), and Echoing Ambushing Melee hits like [[Shadow Assault]] ([[Dark Torture]] + [[Inner Rage]]).",
     "<b>High-priority hypothesis to test in-game:</b> [[Perfect Crime]] reads <code>20% of Damage from Hits is taken from your nearest Shade's Life before you</code> — confirm whether enemy-invulnerable [[Sorrowshroud]] Shades also ignore redirected damage (yielding a permanent 20% Hit mitigation!) or still take it (triggering [[Substitution]] <code>d=15</code> Recoup + [[Volatile Shades]] explosions!)."
@@ -168,5 +180,11 @@
       "url": "https://poe.ninja/poe2/pob/34c0a",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The helmet slot must stay empty, and the number of Shades stops at seven."
+  }
 }

@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Zerphi's Genesis Flask↔Charm Perpetual Reciprocity",
-  "short": "Zerphi's Genesis feeds half of spent Charm charges into Life Flasks and back again, sustaining Corrupted Charms continuously.",
+  "short": "Zerphi's Genesis feeds half of spent Charm charges into Life Flasks and back again, sustaining Corrupted Charms continuously. You fight with Rake, a spear dash.",
   "classes": [
     "Huntress"
   ],
@@ -30,6 +30,11 @@
       "label": "Proximate PoB2: Huntress / Ritualist (Ascendancy skeleton, no live gear)",
       "url": "https://poe.ninja/poe2/pob/34bd3",
       "kind": "pob"
+    },
+    {
+      "label": "Rake links: angry_river (Ritualist L96, other items)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hortenz-7879/angry_river",
+      "kind": "ninja"
     }
   ],
   "primaryIcons": [
@@ -51,9 +56,19 @@
     "Sanguis Heroum",
     "Bounty",
     "Nascent Hope",
-    "Cast on Charm Use"
+    "Cast on Charm Use",
+    "Rake",
+    "Heft",
+    "Heavy Swing",
+    "Deep Cuts II",
+    "Ancestral Call II",
+    "Swift Affliction II"
   ],
   "flow": [
+    [
+      "Damage: [[Rake]] with a rare Spear",
+      "Dash from pack to pack. Rake makes every enemy it hits Bleed"
+    ],
     [
       "Use Life Flask / Charm",
       "[[Zerphi's Genesis]] transfers 50% consumed charges back & forth"
@@ -68,6 +83,9 @@
     ]
   ],
   "mechanics": [
+    "Damage: [[Rake]] does the killing. Dash into the pack and keep dashing, the Bleed finishes what the hit leaves alive.",
+    "Rake links: [[Heft]], [[Heavy Swing]], [[Deep Cuts II]], [[Ancestral Call II]], [[Swift Affliction II]]. A live level 96 Ritualist uses these five, without this belt.",
+    "Why Rake here: you stand in melee range, so you take many hits. That is when Charms and Life Flasks are used and the belt has something to refill.",
     "[[Zerphi's Genesis]] (Heavy Belt, Trialmaster drop) turns Charm triggers and Life Flask taps into a feedback loop: <code>50% of Charges consumed</code> flows both ways, plus <code>25–50% inc Corrupted Charm duration</code>.",
     "Pairs smoothly with Ritualist's [[Intricate Sigils]] and [[Mind Phylacteries]] for constant recovery & [[Cast on Charm Use]] uptime."
   ],
@@ -114,5 +132,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The belt slot is taken by Zerphi's Genesis, and this belt adds no damage."
   }
 }

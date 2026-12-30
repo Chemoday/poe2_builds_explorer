@@ -167,5 +167,11 @@
       "url": "https://poe.ninja/poe2/pob/34bc5",
       "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The helmet slot is taken by Alpha's Howl."
+  }
 }

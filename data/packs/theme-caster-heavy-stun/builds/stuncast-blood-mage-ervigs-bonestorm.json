@@ -153,5 +153,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The weapon slot is taken by Ervig's Cane, so you cannot switch to a rare staff with more spell levels."
   }
 }

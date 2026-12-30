@@ -293,5 +293,11 @@
       "Any rare or unique Body Armour — disables Smith's Masterwork and Heatproofing.",
       "Ignite immunity — shuts off Molten Carapace and Forged in Flame bonuses."
     ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Smith's Masterwork allows only a Normal body armour, so you cannot upgrade this slot with better modifiers."
   }
 }

@@ -176,5 +176,11 @@
     ],
     "progression": [],
     "dontTake": []
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Both weapon slots are taken by Agnar and Greentusk."
   }
 }
