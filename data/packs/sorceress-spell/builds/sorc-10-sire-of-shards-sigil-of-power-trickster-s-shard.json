@@ -4,83 +4,463 @@
   "legacyId": 10,
   "kind": "build",
   "title": "Sire of Shards + Sigil of Power + Trickster's Shard",
-  "short": "A staff fires every projectile spell in a full circle, and a mimic then casts the same spell again.",
+  "short": "Lay a Sigil of Power with a unique staff, then cast Frostbolt while mimics recast it and freezes drop Comets.",
   "classes": [
     "Sorceress"
   ],
   "ascendancies": [
-    "Stormweaver",
     "Chronomancer"
   ],
   "category": "elemental",
-  "secondaryCategories": ["staff"],
+  "secondaryCategories": [
+    "staff",
+    "trigger"
+  ],
   "round": "R2",
   "isNewPatch": false,
-  "status": "partial",
-  "statusNote": "Ball Lightning / Frostbolt / Fireball are flagged unmodeled_spread_projectiles (8.0×) in poe2 discover structural.",
+  "status": "needs_test",
+  "statusNote": "poe.ninja, Conquerors of Wraeclast SC, read 2026-12-30: Chronomancer 2,217, [[Sire of Shards]] 56, with [[Trickster's Shard]] 17 (0.8%), with [[Frostbolt]] 8. All five opened characters keep [[Sire of Shards]] in weapon set 2 for [[Sigil of Power]] and cast with another weapon, so this card no longer casts through the circle staff. PoB2 figures are average hits, not DPS; the full build is not tested in game. The user confirmed in game on 2026-12-30 that [[Sigil of Power]] stays after the weapon swap.",
   "tags": [
-    "Discover #107",
     "Lineage",
-    "Spread",
-    "Clear"
+    "Weapon Swap",
+    "Freeze",
+    "Comet"
   ],
   "primaryIcons": [
     "Sire of Shards",
     "Trickster's Shard",
-    "Ball Lightning"
+    "Comet"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Sire of Shards",
+    "Blueflame Bracers"
+  ],
   "entities": [
     "Sire of Shards",
     "Sigil of Power",
     "Trickster's Shard",
-    "Ball Lightning",
     "Frostbolt",
-    "Fireball",
+    "Comet",
+    "Snap",
+    "Cast on Elemental Ailment",
+    "Frostflame",
+    "Blueflame Bracers",
     "Snakepit",
-    "Stormweaver",
     "Chronomancer"
   ],
   "flow": [
     [
-      "Sire of Shards (Staff)",
-      "Sigil of Power + +4 Projectiles in a circle"
+      "[[Sigil of Power]] (set 2, [[Sire of Shards]])",
+      "Place it, stand in it, spend mana for up to 4 stages"
     ],
     [
-      "Ball Lightning / Frostbolt / Fireball",
-      "8.0× unmodeled spread in discover!"
+      "[[Frostbolt]] (set 1, rare staff)",
+      "[[Trickster's Shard]] mimics cast it again"
     ],
     [
-      "Snakepit (Ring)",
-      "Fork (left) or Chain +1 (right)"
+      "[[Blueflame Bracers]] + [[Frostflame]]",
+      "Cold hits Ignite, the Ignite Freezes"
     ],
     [
-      "Trickster's Shard (Lineage)",
-      "Fractured Mimic repeats the spell"
+      "[[Cast on Elemental Ailment]] + [[Comet]]",
+      "Freezes charge it and it casts Comet for you"
+    ],
+    [
+      "[[Snap]]",
+      "Burst a Frozen enemy or your own Frostbolt"
     ]
   ],
   "mechanics": [
-    "`poe2 discover` signal #107: [[Sire of Shards]] (+4 circular projectiles + [[Sigil of Power]]) combined with skills flagged `unmodeled_spread_projectiles` ([[Ball Lightning]], [[Frostbolt]], [[Fireball]]).",
-    "The Lineage support [[Trickster's Shard]] spawns a Fractured Mimic that additionally casts your non-instant spell!"
+    "[[Sire of Shards]] gives [[Sigil of Power]]: at gem level 19 it is 14% more Spell Damage per stage, 4 stages (56%), 11.8s duration, 10s cooldown, radius 3 m, Limit 1. Each stage needs 50% of your maximum Mana spent while inside it.",
+    "[[Trickster's Shard]] creates Fractured Mimics that cast the supported spell with 50% less Damage. Limit 4, duration 5s; at the limit they all finish casting and disappear. How fast mimics appear is not in the game data.",
+    "[[Blueflame Bracers]] convert 100% of Fire Damage to Cold and let Cold Damage contribute to Ignite. [[Frostflame]] then latches ice on the Ignited enemy and Freezes it.",
+    "[[Cast on Elemental Ailment]] gains 10 Energy per Power of enemies you Freeze. [[Comet]] has a 2.4s base cast time, so it needs 240 Energy: about 12 Power of frozen enemies per Comet with gem level 19, 20% quality, [[Boundless Energy II]] and the average refund of [[Energy Retention]] (computed, not measured)."
   ],
   "caveats": [
-    "In PoB2 single-projectile DPS is heavily understated relative to the real shotgun/spread (verify in game!)."
+    "Casting with [[Sire of Shards]] in a circle loses: in PoB2 a [[Frostbolt]] hit is 74% lower and a [[Comet]] hit 78% lower than with the rare staff, and the 4 extra projectiles fly away in other directions. They can still tag packs around you in a tight room, but a single target loses.",
+    "Spirit is 190 of 192. A lower Spirit roll on body armour or amulet switches off a persistent buff.",
+    "Physical maximum hit is only about 11,600.",
+    "[[Snakepit]] says Spell projectiles cannot Pierce, while [[Frostbolt]] is a piercing projectile. How they interact was not verified in game.",
+    "Bleeding and Poison: none. Freeze: [[Nascent Hope]]. Stun: [[Dampening Shield]] only. Chill immunity of the reference boots is not in the PoB2 code.",
+    "Mana does not sustain in PoB2: casting [[Frostbolt]] nonstop costs about 211 more Mana per second than you regenerate. You depend on [[Mana Remnants]], [[Atmospheric Mana]] and a Mana Flask, which PoB2 does not count.",
+    "Lightning Resistance is exactly 75% with no overcap, so a map with Elemental Weakness pushes it below the cap."
   ],
   "profile": {
     "dmg": 3,
-    "surv": 3,
+    "surv": 4,
     "clear": 4,
     "boss": 3,
-    "budget": 4,
+    "budget": 3,
     "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-27",
-    "updatedBy": "migration",
-    "pobCodePath": null
+    "updatedAt": "2026-12-30",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/sorc-10-sire-of-shards-sigil-of-power-trickster-s-shard.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Sigil of Power",
+        "role": "Buff, first button",
+        "meta": "Weapon set 2 only, granted by [[Sire of Shards]]",
+        "coreGems": [
+          "Sigil of Power"
+        ],
+        "altGems": [],
+        "notes": "Press it first and stand inside. The five opened players all run it from set 2 and fight with set 1. The Sigil stays after the swap (confirmed in game by the user, 2026-12-30). It is not included in any PoB2 number below."
+      },
+      {
+        "name": "Frostbolt",
+        "role": "Main button: freezes and feeds the triggers",
+        "meta": "Cast in weapon set 1",
+        "coreGems": [
+          "Frostbolt",
+          "Trickster's Shard",
+          "Sione's Temper",
+          "Vilenta's Propulsion",
+          "Rapid Casting II",
+          "Rising Tempest"
+        ],
+        "altGems": [
+          "Considered Casting"
+        ],
+        "notes": "Average hit: 15,175 projectile, 25,817 explosion (explodes on terrain). [[Trickster's Shard]]: mimics repeat it at 50% less Damage. [[Sione's Temper]]: each cast gives a Wildshard, 20% per Wildshard to fire 8 extra projectiles in a circle, then they reset. [[Vilenta's Propulsion]]: 75% of Cast Speed changes also change Projectile Speed. [[Rapid Casting II]]: 20% increased Cast Speed. [[Rising Tempest]]: 12% more Elemental Damage for each element type used in the last 8s. Frostbolt also has +10% chance of 8 projectiles in a circle (1.0.0, was 40% more Projectile Speed). [[Considered Casting]] instead of Rapid Casting II gives +35% hit but 15% less Cast Speed, so fewer casts and mimics."
+      },
+      {
+        "name": "Cast on Elemental Ailment",
+        "role": "Automatic damage",
+        "meta": "Persistent, 100 Spirit",
+        "coreGems": [
+          "Cast on Elemental Ailment",
+          "Comet",
+          "Boundless Energy II",
+          "Energy Retention",
+          "Fluke",
+          "Rising Tempest"
+        ],
+        "altGems": [],
+        "notes": "The biggest hit of the build: [[Comet]] 83,728, and 167,455 when it consumes a Fire Infusion. Trigger rate is not modelled, so this is not DPS. [[Boundless Energy II]]: 45% increased Energy. [[Energy Retention]]: 35% chance to refund half the Energy cost. [[Fluke]]: triggered damage rolls from 40% less to 60% more, and recovers 0 to 20% of cost. [[Rising Tempest]] is not counted in the PoB2 numbers. Comet since 1.0.0: 2.4s base cast time (was 1s plus 1s total cast time). Ignite energy now scales with the share of the Ailment Threshold dealt (1.0.0)."
+      },
+      {
+        "name": "Snap",
+        "role": "Second button: burst",
+        "meta": "Both sets",
+        "coreGems": [
+          "Snap",
+          "Elemental Focus",
+          "Considered Casting",
+          "Rising Tempest",
+          "Magnified Area I"
+        ],
+        "altGems": [],
+        "notes": "Average hit 81,219 Cold (32,533 Lightning from a Shocked enemy). Use it on a Frozen enemy, or on your own Frostbolt for the 3.2 m blast; it leaves an Infusion Remnant. [[Elemental Focus]]: 25% more Elemental Damage, and its drawback (no ailments) costs nothing because the Cold blast never Freezes, Shocks or Ignites. Without it the hit is 20% lower. [[Considered Casting]]: 35% more Damage, 15% less Cast Speed. [[Magnified Area I]]: 35% increased Area of Effect."
+      },
+      {
+        "name": "Frostflame",
+        "role": "Freeze engine",
+        "meta": "Granted by [[Blueflame Bracers]]",
+        "coreGems": [
+          "Frostflame",
+          "Deep Freeze",
+          "Freeze",
+          "Living Lightning II",
+          "Rising Tempest"
+        ],
+        "altGems": [],
+        "notes": "Volatile Ice hits every 0.5s while the Ignite lasts and builds Freeze. [[Freeze]]: 50% more Freeze Buildup. [[Deep Freeze]]: 50% longer Freeze. [[Living Lightning II]] only triggers from Lightning damage (limit 8, 30s). Frostflame gets a small Lightning part from the Greater Storm Rune and [[Heart of the Well]]; without them the link does nothing."
+      },
+      {
+        "name": "Frost Bomb and Elemental Weakness",
+        "role": "Boss setup",
+        "meta": "Both sets; gem level 19 or higher",
+        "coreGems": [
+          "Frost Bomb",
+          "Potent Exposure",
+          "Magnified Area I",
+          "Cooldown Recovery I",
+          "Spell Echo",
+          "Elemental Weakness",
+          "Heightened Curse",
+          "Ritualistic Curse",
+          "Cursed Ground",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "[[Frost Bomb]]: 30% Exposure rising 2% per pulse to 50%, 30% more with [[Potent Exposure]], leaves a Cold Infusion; hit 23,627. The Infusion is collected automatically (1.0.0) but disappears if you move very far away (1.0.0c). [[Spell Echo]] repeats it once but gives 30% less Cast Speed. [[Cooldown Recovery I]]: 30% faster cooldown. [[Elemental Weakness]] now lasts 8.4 to 9s (1.0.0, was 6.4 to 7.4). [[Heightened Curse]]: 25% stronger; [[Cursed Ground]]: a zone, limit 2; [[Ritualistic Curse]]: 50% larger but 30% more delay. At gem level 17 both skills stop working above enemy level 78."
+      },
+      {
+        "name": "Mana Remnants and Siphon Elements",
+        "role": "Sustain and Infusions",
+        "meta": "Persistent, 30 Spirit each",
+        "coreGems": [
+          "Mana Remnants",
+          "Remnant Potency",
+          "Siphon Elements",
+          "Harmonic Remnants II",
+          "Abundant Remnants II",
+          "Atmospheric Mana"
+        ],
+        "altGems": [],
+        "notes": "[[Siphon Elements]] drops Fire Remnants on Ignite (needed for the double Comet) and Cold Remnants on Freeze. [[Harmonic Remnants II]]: 60% longer pickup range. [[Abundant Remnants II]]: 35% chance of an extra Remnant. [[Remnant Potency]]: 25% stronger. Links: [[Mana Remnants]] uses only [[Remnant Potency]], [[Siphon Elements]] uses all four. [[Atmospheric Mana]] costs 30 more Spirit (the sum is 100 + 30 + 30 + 30 = 190): after reaching Low Mana you can keep casting for a short time."
+      },
+      {
+        "name": "Temporal Rift and Frost Wall",
+        "role": "Defence",
+        "meta": "Temporal Rift from [[Footprints in the Sand]]",
+        "coreGems": [
+          "Temporal Rift",
+          "Cooldown Recovery II",
+          "Frost Wall",
+          "Spell Cascade",
+          "Magnified Area II",
+          "Rising Tempest",
+          "Considered Casting"
+        ],
+        "altGems": [
+          "Freezing Shards"
+        ],
+        "notes": "[[Temporal Rift]] returns you to your oldest afterimage, restores Life, Mana and Energy Shield, and removes damage delayed by [[Phased Form]]; 5.1s cooldown with [[Cooldown Recovery II]]. [[Frost Wall]] blocks packs; [[Spell Cascade]] gives extra walls at 30% less Damage and 20% less area; Ice Crystal Life is 100% increased (was 400%). [[Freezing Shards]] is granted by the Gelid Staff, set 1 only, as an extra Freeze tool."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set 2",
+        "tier": "Core, buy first",
+        "choice": "[[Sire of Shards]] (from 1 ex, 8,082 listings, 2026-12-30)",
+        "alt": "none",
+        "notes": "Only for [[Sigil of Power]]. Its own mods (50-60% more Spell Damage, +4 projectiles in a circle) do nothing for set 1. Needs 46 Int by itself; Sigil level 19 needs 147 Int. Two Greater Resolve Runes on the reference."
+      },
+      {
+        "slot": "Weapon set 1",
+        "tier": "Core",
+        "choice": "Rare Gelid Staff: 72% more Spell Damage, +3 Cold Spell Skills, Gain 46% as Extra Fire, Cast Speed, Spell Crit Chance, Crit Damage",
+        "alt": "Any rare two-hand staff with +levels and more Spell Damage",
+        "notes": "Runes: [[Hedgewitch Assandra's Rune of Wisdom]] (+1 all Spell Skills, roughly 33 to 67 ex in cached prices) and Greater Storm Rune. Rare price not verified. PoB2 upgrade test (82% more, +4 Cold, 52% Extra Fire, better suffixes, amulet +2) gave +44% Frostbolt and +51% Comet and Snap hit."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "[[Blueflame Bracers]] (1 ex cached)",
+        "alt": "none",
+        "notes": "The freeze engine: converts Fire to Cold, Cold contributes to Ignite, grants [[Frostflame]], +20-30% Fire and Cold Resistance. Needs 24 Str and 24 Int. Without them PoB2 EHP falls from 25,111 to 20,635."
+      },
+      {
+        "slot": "Ring 1 (left)",
+        "tier": "Recommended",
+        "choice": "[[Snakepit]] (15 ex cached)",
+        "alt": "Rare ring",
+        "notes": "Left slot: Spell projectiles Fork and cannot Chain; in either slot they cannot Pierce. In PoB2 removing it costs 4% hit. Check the Frostbolt behaviour in game."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Core rare",
+        "choice": "Vile Robe: +52 Spirit, % and flat Energy Shield, Fire, Cold, Chaos Resistance; 2 Greater Iron Runes",
+        "alt": "48% reduced Bleeding duration in one suffix",
+        "notes": "Spirit here plus +40 on the amulet is required. Needs 121 Int. Rare price not verified."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core rare",
+        "choice": "Jade Amulet: +40 Spirit, % and flat Energy Shield, +1 Spell Skills, Chaos Resistance, Crit Damage; anoint [[Rhythm of Ice]]",
+        "alt": "+2 Spell Skills as the upgrade",
+        "notes": "[[Rhythm of Ice]]: 20% increased Cold Damage, 5% chance per monster Power for your Freeze to be consumable one more time. Recipe: Guilt, Ire, Guilt."
+      },
+      {
+        "slot": "Helmet, Boots",
+        "tier": "Rare",
+        "choice": "Kamasan Tiara: Life, Energy Shield, resists. Sandsworn Sandals: 25% Movement Speed, Energy Shield, resists",
+        "alt": "Immune to Chill boots like the reference",
+        "notes": "Needs 107 and 101 Int. These close 75% Fire, Cold, Lightning and Chaos Resistance."
+      },
+      {
+        "slot": "Ring 2, Belt",
+        "tier": "Rare",
+        "choice": "Pearl Ring: Life, Mana, Cold Damage, resists, Cast Speed. Rawhide Belt with 2 Charm Slots: Life, Mana, resists",
+        "alt": "none",
+        "notes": "Mana raises the cost of a Sigil stage as well as your pool."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "[[Nascent Hope]] (9 ex), [[Forsaken Bangle]] (14 ex), [[Beira's Anguish]] (1 ex)",
+        "alt": "Any charm for the same ailment",
+        "notes": "Frozen, Chaos hit and Ignited. Cached prices."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Optional",
+        "choice": "[[Heart of the Well]] (50 ex) and [[Prism of Belief]] with +Frostbolt levels (1 ex cached is for any roll)",
+        "alt": "Rare Sapphires",
+        "notes": "Without both, the Frostbolt hit is 27% lower and the Comet hit 8% lower in PoB2. The price of a Frostbolt Prism was not verified. Reference mods: Heart of the Well has four desecrated mods; the Honour Lens Sapphire has a crafted 12-18% Energy Shield mod and a useless Minion Critical Damage mod. Do not copy the minion mod."
+      },
+      {
+        "slot": "Reference crafted mods",
+        "tier": "Info",
+        "choice": "Helmet: fractured Energy Shield, Life and Lightning Resistance plus desecrated Energy Shield",
+        "alt": "Ordinary rare",
+        "notes": "Also on the reference: boots with fractured Immune to Chill and desecrated Energy Shield, amulet with desecrated % Energy Shield. The PoB2 code uses ordinary mid-tier rolls instead."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "[[Chronomancer]]: the four nodes of the reference player.",
+        "nodes": [
+          {
+            "name": "Footprints in the Sand",
+            "note": "Grants [[Temporal Rift]]."
+          },
+          {
+            "name": "Phased Form",
+            "note": "Take 30% less Damage; 4s after an enemy hit, take 30% of that hit."
+          },
+          {
+            "name": "Quicksand Hourglass",
+            "note": "Sands of Time: 60% increased Skill Speed falling to 1% over 10s and back, area moving the opposite way."
+          },
+          {
+            "name": "Apex of the Moment",
+            "note": "Enemies in your Presence are Slowed by 20%."
+          }
+        ]
+      },
+      {
+        "stage": "Early maps",
+        "goal": "Energy Shield first. d = steps from the Sorceress start.",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "note": "30% increased Energy Shield, +10 Int.",
+            "distance": 5
+          },
+          {
+            "name": "Dampening Shield",
+            "note": "28% Energy Shield; adds 12% of it to Stun Threshold.",
+            "distance": 7
+          },
+          {
+            "name": "Elemental Force",
+            "note": "+3% Elemental Resistances, 20% Elemental Damage.",
+            "distance": 8
+          },
+          {
+            "name": "Critical Overload",
+            "note": "Crit damage and Spell Damage after a crit.",
+            "distance": 10
+          }
+        ]
+      },
+      {
+        "stage": "Damage and triggers",
+        "goal": "Weapon set 1 points belong to the casting staff.",
+        "nodes": [
+          {
+            "name": "Echoing Frost",
+            "note": "Set 1: 30% Elemental Damage after Chilling.",
+            "distance": 11
+          },
+          {
+            "name": "Potent Incantation",
+            "note": "Set 1. 1.0.1: 25% Spell Damage (was 30%), no more 5% reduced Cast Speed, plus 25% Mana Cost Efficiency on Low Mana.",
+            "distance": 11
+          },
+          {
+            "name": "Dynamism",
+            "note": "Set 1: 40% Damage if you Triggered recently, Meta Skills gain 15% increased Energy.",
+            "distance": 13
+          },
+          {
+            "name": "Empowering Infusions",
+            "note": "35% Spell Damage after consuming an Infusion. 1.0.1 changed the jewel socket links here and at Everlasting Infusions.",
+            "distance": 15
+          }
+        ]
+      },
+      {
+        "stage": "Late",
+        "goal": "Levels, Mana and Archon.",
+        "nodes": [
+          {
+            "name": "Endless Blizzard",
+            "note": "+1 to all Cold Skills.",
+            "distance": 17
+          },
+          {
+            "name": "Archon of the Storm",
+            "note": "Elemental Archon after spending 100% of maximum Mana.",
+            "distance": 19
+          },
+          {
+            "name": "Master of Hexes",
+            "note": "Set 2: stronger but shorter curses.",
+            "distance": 16
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Campaign to level 60",
+        "items": "Level with any cold spells. [[Sigil of Power]] comes from [[Sire of Shards]]; [[Cast on Elemental Ailment]] needs level 59 and 100 Spirit.",
+        "result": "Not tested."
+      },
+      {
+        "tier": "First purchases (under 1 div)",
+        "items": "[[Sire of Shards]] 1 ex, [[Blueflame Bracers]] 1 ex, charms 24 ex, [[Sione's Temper]] 108 ex, [[Trickster's Shard]] 70 ex (no Trade2 listing by name on 2026-12-30, cached price), [[Hedgewitch Assandra's Rune of Wisdom]] roughly 33 to 67 ex, [[Snakepit]] 15 ex, [[Heart of the Well]] 50 ex, [[Prism of Belief]] 1 ex.",
+        "result": "About 337 ex in cache prices of 2026-12-29 (1 div = 423 ex cached, 349.6 ex live on 2026-12-30). Rares not included."
+      },
+      {
+        "tier": "Map entry",
+        "items": "Rare body and amulet with Spirit first, then the Gelid Staff, then resists on the other slots. Frost Bomb and Elemental Weakness at level 19.",
+        "result": "Rare prices not verified."
+      },
+      {
+        "tier": "PoB2 code (level 92)",
+        "items": "The affordable version in the export.",
+        "result": "EHP 25,111, Life 1,621, Energy Shield 6,507, Mana 881, Spirit 190/192, resists 75/75/75/75, max hit 11,629 Physical and 27,854 Chaos. Int 154 (needs 150 in PoB2), Str 27 (gloves need 24), Dex 19 (three Dex supports need 15)."
+      },
+      {
+        "tier": "Upgrade",
+        "items": "Better staff, then +2 Spell Skills amulet with more Energy Shield.",
+        "result": "PoB2: +44% Frostbolt, +51% Comet and Snap hit, EHP 25,917. Price not verified."
+      }
+    ],
+    "dontTake": [
+      "Do not fight with [[Sire of Shards]] active: the circle spreads the projectiles and the hit is 74-78% lower in PoB2.",
+      "Do not put [[Elemental Focus]] on [[Frostbolt]], [[Comet]] or [[Frostflame]]: they could no longer Freeze or Ignite.",
+      "Do not use [[Mórrigan's Insight]] or [[Sevira's Malice]] on Frostbolt: both stop it from Freezing.",
+      "Do not leave [[Frost Bomb]] or [[Elemental Weakness]] at gem level 17: no effect above enemy level 78.",
+      "[[Chaos Inoculation]] (d=16) sets Life to 1. The PoB2 code is not built for it: Life 1,621 is part of its budget.",
+      "Do not copy the Minion mod on the reference jewel; there are no minions.",
+      "Stormweaver is not covered: 162 players use [[Sire of Shards]] there but only 2 with [[Trickster's Shard]], and none was opened.",
+      "[[Ball Lightning]] and [[Fireball]] were dropped from the idea: 0 Chronomancers play Sire of Shards with Ball Lightning, and the old 8x spread claim was never a damage number."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "A better staff and amulet gave +44 to 51% hit in PoB2 but almost no EHP; their price is not verified."
+  },
+  "referenceLinks": [
+    {
+      "label": "Czrekdziej L92 Frostbolt (tree reference)",
+      "kind": "ninja",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Kaloryferpl-6061/Czrekdziej"
+    },
+    {
+      "label": "ZischBrutzelPutt L96 Ice Nova / Comet",
+      "kind": "ninja",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Koragao-7408/ZischBrutzelPutt"
+    },
+    {
+      "label": "L94 Frostbolt with Trickster's Shard",
+      "kind": "ninja",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Chockys-8610/%E0%B8%8B%E0%B8%AD%E0%B8%8B%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%B6%E0%B8%81%E0%B8%84%E0%B8%B1%E0%B8%81"
+    }
+  ]
 }

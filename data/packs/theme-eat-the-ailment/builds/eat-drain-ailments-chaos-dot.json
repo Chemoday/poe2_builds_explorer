@@ -51,13 +51,12 @@
     "Contagion",
     "Profane Ritual",
     "Radiant Grief",
-    "Shaper of Storms",
-    "Shaper of Winter"
+    "Shaper of Storms"
   ],
   "flow": [
     [
       "Supply a zero-button ailment fuel",
-      "[[Radiant Grief]] (1 ex) passively Ignites nearby enemies via Radiance; or use [[Shaper of Storms]] / [[Shaper of Winter]]"
+      "[[Radiant Grief]] (1 ex) passively Ignites nearby enemies via Radiance; or use [[Shaper of Storms]]"
     ],
     [
       "Link [[Drain Ailments]] to a non-Ailment DoT Spell",
