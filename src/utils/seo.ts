@@ -3,6 +3,16 @@ import type { BuildCard } from '../types/atlas'
 export const DEFAULT_SITE_URL = 'https://chemoday.github.io/poe2_builds_explorer/'
 const SAFE_SLUG_RE = /^[a-zA-Z0-9._-]+$/
 
+export function isLocalhostHostname(hostname: string): boolean {
+  const h = hostname.trim().toLowerCase()
+  return h === 'localhost' || h === '127.0.0.1' || h === '::1' || h === '[::1]'
+}
+
+export function isLocalhostRuntime(): boolean {
+  if (typeof window === 'undefined') return false
+  return isLocalhostHostname(window.location.hostname)
+}
+
 export function getAtlasBasePrefix(): string {
   if (typeof document === 'undefined') return './'
   const meta = document.querySelector('meta[name="atlas-base"]') as HTMLMetaElement | null

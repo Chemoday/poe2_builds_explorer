@@ -16,7 +16,7 @@ import type {
 import { formatScoreLabel, scoreOf } from '../utils/scoring'
 import { groupReferenceLinks } from '../utils/referenceLinks'
 import { buildShareUrl, copyShareText } from '../utils/shareLink'
-import { getCanonicalBuildUrl } from '../utils/seo'
+import { getCanonicalBuildUrl, isLocalhostRuntime } from '../utils/seo'
 import {
   IMPROVE_REASONS,
   currentImproveStatsOf,
@@ -330,6 +330,10 @@ watch(
   },
 )
 
+const showLocalPobPath = computed(
+  () => isLocalhostRuntime() && Boolean(props.build.provenance.pobCodePath),
+)
+
 const avgScore = computed(() => scoreOf(props.build, 'total'))
 
 const groupedLinks = computed(() => groupReferenceLinks(props.build.referenceLinks))
@@ -387,7 +391,7 @@ function classBadgeClass(cls: string): string {
             <span>{{ build.provenance.verifiedInGame ? m.verifiedInGameYes : m.verifiedInGameNo }}</span>
             <span>Updated: {{ build.provenance.updatedAt }}</span>
             <span v-if="buildRev > 1" class="badge b-round">{{ m.improveRevLabel }} {{ buildRev }}</span>
-            <span v-if="build.provenance.pobCodePath"><code>{{ build.provenance.pobCodePath }}</code></span>
+            <span v-if="showLocalPobPath"><code>{{ build.provenance.pobCodePath }}</code></span>
           </div>
         </div>
 
@@ -661,7 +665,7 @@ function classBadgeClass(cls: string): string {
       :tab="guideTab"
       :entities="entities"
       :pob-links="groupedLinks.pob"
-      :pob-code-path="build.provenance.pobCodePath"
+      :pob-code-path="showLocalPobPath ? build.provenance.pobCodePath : null"
       :m="m"
       @set-tab="emit('setGuideTab', $event)"
     />

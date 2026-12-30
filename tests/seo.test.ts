@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   buildPathUrl,
   getAppRootPathname,
+  isLocalhostHostname,
   truncateDescription,
 } from '../src/utils/seo'
 
@@ -33,5 +34,13 @@ describe('SEO URL and metadata helpers', () => {
     const truncated = truncateDescription(longText, 160)
     expect(truncated.length).toBeLessThanOrEqual(160)
     expect(truncated.endsWith('…')).toBe(true)
+  })
+
+  it('detects localhost hostnames only', () => {
+    expect(isLocalhostHostname('localhost')).toBe(true)
+    expect(isLocalhostHostname('127.0.0.1')).toBe(true)
+    expect(isLocalhostHostname('[::1]')).toBe(true)
+    expect(isLocalhostHostname('chemoday.github.io')).toBe(false)
+    expect(isLocalhostHostname('localhost.example.com')).toBe(false)
   })
 })
