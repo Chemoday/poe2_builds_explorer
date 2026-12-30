@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-shaman-bear-rampage-carapace",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Hedgehog Bear",
+  "short": "Run over packs as a spiky bear. In animal form your Life itself turns into Thorns.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 18,600 with every bonus up, about 11,800 without them (no Block, no broken Armour, no Scavenged Plating stacks). Shred gives about 1.5 Thorns hits per second on one enemy, up to about 4 while Barbs II is charged. These are estimates, not tested in game. Not seen on ladder: 0 of 4,955 Shamans have Prized Pain and Rampage, 2 wear the ring at all (poe.ninja, 2026-12-30).",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Not seen on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Shaman (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/35545",
+      "kind": "pob"
+    }
+  ],
+  "primaryIcons": [
+    "Rough Carapace",
+    "Rampage",
+    "Shred",
+    "Prized Pain"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Shred",
+    "Barbs II",
+    "Rampage",
+    "Rough Carapace",
+    "Ferocious Roar",
+    "Quill Burst",
+    "Magnified Area II",
+    "Rapid Attacks II",
+    "Lifetap",
+    "Cooldown Recovery II",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Wisdom of the Maji",
+    "Turning of the Seasons",
+    "Retaliation",
+    "Prolonged Duration II"
+  ],
+  "flow": [
+    [
+      "1. Take [[Rough Carapace]]",
+      "In animal form you gain Physical Thorns equal to 8% of your maximum Life"
+    ],
+    [
+      "2. Roar with [[Ferocious Roar]]",
+      "It gives Rage, and your next attacks break Armour, which feeds [[Scavenged Plating]]"
+    ],
+    [
+      "3. Run with [[Rampage]]",
+      "The bear slams 2.2 metres around it while running. Rage makes the run longer"
+    ],
+    [
+      "4. Finish Rares as a wolf with [[Shred]]",
+      "Four fast bites per second. After an enemy hits you, [[Barbs II]] makes the next 6 hits deal Thorns"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Rampage]] + [[Quill Burst]], [[Magnified Area II]], [[Rapid Attacks II]], [[Lifetap]]. [[Shred]] + [[Rapid Attacks II]], [[Barbs II]], [[Quill Burst]]. [[Ferocious Roar]] + [[Cooldown Recovery II]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapon damage does nothing for Thorns. Buy the fastest cheap talisman.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Rough Carapace]] first, about 38 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Shaman: [[Wisdom of the Maji]] turns on the Bonded lines of runes. Emergent Instinct gives 30% increased Thorns, Legacy of Edyrn's Tusks 35%. [[Turning of the Seasons]] adds 10% extra damage."
+  ],
+  "caveats": [
+    "The most fragile build of this series: a talisman needs both hands, so there is no shield and no Block. EHP in the starter is only about 4,600. Get Life and Chaos Resistance before high maps.",
+    "[[Magma Barrier]] is here only to carry [[Thornskin I]]. Without a shield its Block does nothing.",
+    "[[Retaliation]] is not useful here, because you do not block.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-shaman-bear-rampage-carapace.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Rampage",
+        "role": "Clear and movement",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Quill Burst",
+          "Magnified Area II",
+          "Rapid Attacks II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": "Run through packs."
+      },
+      {
+        "name": "Shred",
+        "role": "Rares and bosses",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Barbs II",
+          "Quill Burst"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Ferocious Roar",
+        "role": "Rage and Armour Break",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Use it before a Rare."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Carries Thornskin I",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Druid start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=19",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=16",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          },
+          {
+            "name": "Rough Carapace",
+            "distance": "d=10",
+            "note": "Physical Thorns equal to 8% of maximum Life while Shapeshifted"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Shaman)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "Ascendancy",
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols"
+          },
+          {
+            "name": "Turning of the Seasons",
+            "distance": "Ascendancy",
+            "note": "Gain 10% of Damage as Extra Damage of a random Element"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

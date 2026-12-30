@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-titan-stampede-bramble-trail",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Bramble Stampede",
+  "short": "Run through the map and leave thorny plants under every step. Your Thorns bonuses make both the plants and your hits stronger.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 27,500 with every bonus up, about 15,300 without them (no Block, no broken Armour, no Scavenged Plating stacks). On one enemy about 1 Thorns hit per second comes from Stampede or Volcanic Fissure, plus about 2-3 from Sandblast. Damage of the plants is not counted. These are estimates, not tested in game. Rare on ladder: 1 of 9,826 Titans has Prized Pain and Brambleslam (poe.ninja, 2026-12-30). His Thorns hit is about 17,000 in PoB2.",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Rare on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/3553b",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: Awerman (Titan L94, Volcanic Fissure + Brambleslam)",
+      "url": "https://poe.ninja/poe2/profile/Razor13-2862/conquerorsofwraeclast/character/Awerman",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Stampede",
+    "Brambleslam",
+    "Prized Pain",
+    "The Brass Dome"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Stampede",
+    "Volcanic Fissure",
+    "Sandblast",
+    "Brambleslam",
+    "Leap Slam",
+    "Magnified Area II",
+    "Lifetap",
+    "Quill Burst",
+    "Rapid Attacks II",
+    "Expanse",
+    "Prolonged Duration II",
+    "Eroding Sands",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "Earthbreaker",
+    "Hulking Form",
+    "Stone Skin"
+  ],
+  "flow": [
+    [
+      "1. Link [[Brambleslam]] to your slams",
+      "Each slam grows 3 plants that hurt and slow enemies who touch them"
+    ],
+    [
+      "2. Run with [[Stampede]]",
+      "Every footstep hits, and the final slam blows up the ground behind you"
+    ],
+    [
+      "3. Drop [[Volcanic Fissure]] on Rares",
+      "It stays for 12 seconds, use [[Leap Slam]] on it to set off more hits"
+    ],
+    [
+      "4. Two [[Prized Pain]] do the rest",
+      "About 40% of the slam hits also deal your full Thorns"
+    ],
+    [
+      "5. Boss: swap to a sword and use [[Sandblast]]",
+      "The slams build Glory for it"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Stampede]] and [[Volcanic Fissure]] + [[Brambleslam]], [[Magnified Area II]], [[Lifetap]]. [[Leap Slam]] + [[Quill Burst]], [[Rapid Attacks II]], [[Lifetap]]. [[Sandblast]] + [[Expanse]], [[Prolonged Duration II]], [[Eroding Sands]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapons: a fast one-handed mace for the slams and a fast sword in the second weapon set for [[Sandblast]]. Their damage does not matter for Thorns.",
+    "[[Stampede]] uses movement speed instead of attack speed, so movement speed is damage here.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 36 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Titan: [[Earthbreaker]] gives slams 35% chance to hit again, [[Hulking Form]] makes small passives 50% stronger."
+  ],
+  "caveats": [
+    "Test first: that each footstep of [[Stampede]] and each [[Volcanic Fissure]] eruption can use the ring chance.",
+    "Only increased Thorns helps the plants. Flat Thorns from gear does not, they use the damage of your mace.",
+    "Later upgrade: Kaom's Madness on [[Volcanic Fissure]] creates many more fissures, about 97 ex in our price list. All three live players we looked at link it.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 5,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-titan-stampede-bramble-trail.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Stampede",
+        "role": "Clear and movement",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Brambleslam",
+          "Magnified Area II",
+          "Quill Burst",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": "Run through packs."
+      },
+      {
+        "name": "Volcanic Fissure",
+        "role": "Rares and bosses",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Brambleslam",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": "Stays for 12 seconds."
+      },
+      {
+        "name": "Leap Slam",
+        "role": "Jump on the fissure",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Quill Burst",
+          "Rapid Attacks II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Sandblast",
+        "role": "Damage around you for 10-20 seconds",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Expanse",
+          "Prolonged Duration II",
+          "Eroding Sands"
+        ],
+        "altGems": [],
+        "notes": "Needs 100 Glory. It also breaks Armour."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Warrior start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=16",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=16",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=19",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills"
+          },
+          {
+            "name": "Stone Skin",
+            "distance": "Ascendancy",
+            "note": "50% more Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Earthbreaker",
+            "distance": "Ascendancy",
+            "note": "35% chance for Slam Skills to cause an Aftershock"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

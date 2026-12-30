@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-ritualist-three-rings-spear",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Three Rings of Pain",
+  "short": "Three Prized Pain rings turn about three of four spear hits into Thorns hits.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 17,600 with every bonus up, about 9,500 without them (no Block, no broken Armour, no Scavenged Plating stacks). Rapid Assault makes six stabs about once per second, so with 75% ring chance that is about 4-5 Thorns hits per second on one enemy. These are estimates, not tested in game. Thorns Ritualists are known: 224 of 15,157 wear Prized Pain, most with a sword and Sandblast. Nobody combines the ring with Rapid Assault (poe.ninja, 2026-12-30).",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Huntress / Ritualist (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/35544",
+      "kind": "pob"
+    }
+  ],
+  "primaryIcons": [
+    "Prized Pain",
+    "Unfurled Finger",
+    "Rapid Assault",
+    "Whirling Slash"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Rapid Assault",
+    "Sandblast",
+    "Unfurled Finger",
+    "Mystic Attunement",
+    "Whirling Slash",
+    "Barbs II",
+    "Quill Burst",
+    "Rapid Attacks II",
+    "Lifetap",
+    "Undermine",
+    "Magnified Area II",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "Prolonged Duration II"
+  ],
+  "flow": [
+    [
+      "1. Take [[Unfurled Finger]]",
+      "It gives a third ring slot, so you can wear three [[Prized Pain]]"
+    ],
+    [
+      "2. Take [[Mystic Attunement]]",
+      "Rings give 25% more: 20% chance becomes 25%, and three rings reach about 75%"
+    ],
+    [
+      "3. Pack: [[Whirling Slash]]",
+      "A round slash and a whirlwind around you hit the whole pack"
+    ],
+    [
+      "4. Rare or boss: [[Rapid Assault]]",
+      "Six fast stabs. [[Barbs II]] and [[Quill Burst]] add Thorns after an enemy hits you"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Rapid Assault]] + [[Barbs II]], [[Quill Burst]], [[Rapid Attacks II]], [[Lifetap]]. [[Whirling Slash]] + [[Undermine]], [[Rapid Attacks II]], [[Magnified Area II]], [[Lifetap]].",
+    "Breaking Armour: the last stab of [[Rapid Assault]] slows the enemy (Maim), then [[Whirling Slash]] with [[Undermine]] uses that up and breaks 35% of its Armour. This feeds [[Scavenged Plating]].",
+    "Core gear: three [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapon damage does nothing for Thorns. Buy the fastest cheap spear.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 51 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns. The Huntress starts far away, so plan these points early.",
+    "Why Ritualist: no other ascendancy has a third ring slot and stronger rings."
+  ],
+  "caveats": [
+    "Three rings add 30% of the Mana cost as an extra Life cost.",
+    "Safer and stronger on bosses, but common: a sword with [[Sandblast]] instead of the spear.",
+    "Test first: that three rings add up to about 75% and each of the six stabs can use it.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-ritualist-three-rings-spear.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Rapid Assault",
+        "role": "Rares and bosses",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Barbs II",
+          "Quill Burst",
+          "Rapid Attacks II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Whirling Slash",
+        "role": "Clear",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Undermine",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Huntress start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=27",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=28",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=29",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=33",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=33",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Ritualist)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "+1 Ring Slot"
+          },
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "25% increased bonuses gained from Equipped Rings and Amulets"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

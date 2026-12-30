@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-titan-cyclone-sandblast-rings",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spinning Spikes",
+  "short": "Spin through packs and let your Thorns kill everything you touch. Weapon damage does not matter, only how often you hit.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 27,500 with every bonus up, about 15,300 without them (no Block, no broken Armour, no Scavenged Plating stacks). Cyclone hits about 8 times and Sandblast about 6-7 times per second, so with 40% ring chance that is about 6 Thorns hits per second on one enemy. These are estimates, not tested in game. Rare on ladder: 1 of 9,826 Titans has Prized Pain and Cyclone (poe.ninja, 2026-12-30). His Thorns hit is about 20,000 in PoB2.",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Rare on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Titan (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/35539",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: a Titan with Cyclone, Sandblast and two Prized Pain (L96, Mageblood)",
+      "url": "https://poe.ninja/poe2/profile/mandarinto-5449/conquerorsofwraeclast/character/%D0%81%D0%B6%D0%98%D0%B2%D0%B8%D0%BA%D0%B0",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Prized Pain",
+    "Cyclone",
+    "Sandblast",
+    "The Brass Dome"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Warrior",
+    "Titan",
+    "Warbringer",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Cyclone",
+    "Sandblast",
+    "Revenge",
+    "Lifetap",
+    "Rapid Attacks II",
+    "Magnified Area II",
+    "Expanse",
+    "Prolonged Duration II",
+    "Eroding Sands",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "Hulking Form",
+    "Stone Skin",
+    "Turtle Charm",
+    "Renly's Training",
+    "Mysterious Lineage"
+  ],
+  "flow": [
+    [
+      "1. Get Thorns from gear",
+      "[[The Brass Dome]] + [[Revenge]], Thorns on belt and shield, [[Briarpatch]] for critical hits"
+    ],
+    [
+      "2. Wear two [[Prized Pain]]",
+      "Now about 40% of your melee hits also deal your full Thorns damage"
+    ],
+    [
+      "3. Hold [[Cyclone]]",
+      "You move while you hit everything around you, and each hit builds Glory"
+    ],
+    [
+      "4. Use [[Sandblast]] at full Glory",
+      "A 3 metre sand disk follows you for 10 seconds, hits every 0.15 seconds and breaks Armour"
+    ],
+    [
+      "5. Keep spinning",
+      "Broken Armour gives [[Scavenged Plating]] stacks, and those are even more Thorns"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Cyclone]] + [[Lifetap]], [[Rapid Attacks II]], [[Magnified Area II]]. [[Sandblast]] + [[Expanse]], [[Prolonged Duration II]], [[Eroding Sands]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapon damage does nothing for Thorns. Buy the fastest cheap one-handed sword.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 36 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Titan: [[Hulking Form]] makes small passives 50% stronger, and [[Stone Skin]] gives 50% more Armour from the body armour. [[Warbringer]] with [[Turtle Charm]] and [[Renly's Training]] deals about 28% less (19,700 per hit), but has 75% Block."
+  ],
+  "caveats": [
+    "Test first: that two rings add up to about 40% chance, and that every tick of a sand disk can roll it. Live Thorns players use the rings with [[Sandblast]], but PoB2 does not show this damage.",
+    "[[Retaliation]] works only if you blocked in the last few seconds. On a boss that rarely hits you, count on the lower number.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 5,
+    "surv": 3,
+    "clear": 5,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-titan-cyclone-sandblast-rings.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Cyclone",
+        "role": "Main button",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Lifetap",
+          "Rapid Attacks II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Hold it and move."
+      },
+      {
+        "name": "Sandblast",
+        "role": "Damage around you for 10-20 seconds",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Expanse",
+          "Prolonged Duration II",
+          "Eroding Sands"
+        ],
+        "altGems": [],
+        "notes": "Needs 100 Glory. It also breaks Armour."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Warrior start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=16",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=16",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=19",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Titan)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills"
+          },
+          {
+            "name": "Stone Skin",
+            "distance": "Ascendancy",
+            "note": "50% more Armour from Equipped Body Armour"
+          },
+          {
+            "name": "Mysterious Lineage",
+            "distance": "Ascendancy",
+            "note": "15% more Maximum Life"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

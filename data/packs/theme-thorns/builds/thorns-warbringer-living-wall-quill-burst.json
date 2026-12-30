@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-warbringer-living-wall-quill-burst",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Living Wall",
+  "short": "Walk into a pack with your shield up. Every hit you take or deal sends spikes back at the enemies around you.",
+  "classes": [
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 19,900 with every bonus up, about 10,800 without them (no Block, no broken Armour, no Scavenged Plating stacks). Resonating Shield alone gives about 1.5-2 Thorns hits per second on one enemy. Every enemy that hits you takes one more, so the damage grows with the size of the pack. These are estimates, not tested in game. 8 of 764 Warbringers use Resonating Shield with Quill Burst (poe.ninja, 2026-12-30).",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Warrior / Warbringer (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/3553a",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: Stacheldraht_CoW (Warbringer, Resonating Shield + Quill Burst)",
+      "url": "https://poe.ninja/poe2/profile/Mj%C3%B6llnyr-6549/conquerorsofwraeclast/character/Stacheldraht_CoW",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Crown of the Pale King",
+    "Resonating Shield",
+    "Quill Burst",
+    "Prized Pain"
+  ],
+  "keyUniques": [
+    "Crown of the Pale King",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Warrior",
+    "Warbringer",
+    "Crown of the Pale King",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Resonating Shield",
+    "Quill Burst",
+    "Shield Charge",
+    "Lifetap",
+    "Magnified Area II",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "Renly's Training",
+    "Turtle Charm",
+    "Imploding Impacts",
+    "Prolonged Duration II",
+    "Anvil's Weight"
+  ],
+  "flow": [
+    [
+      "1. Wear [[Crown of the Pale King]]",
+      "Your Thorns now answer every hit, also arrows and spells"
+    ],
+    [
+      "2. Jump in with [[Shield Charge]]",
+      "Your shield is up during the charge, so you block on the way"
+    ],
+    [
+      "3. Hold [[Resonating Shield]]",
+      "You can walk while you use it. Waves of 2.3 metres hit and break Armour"
+    ],
+    [
+      "4. Let them hit you",
+      "Each answer charges [[Quill Burst]]: your next 3 hits each deal your Thorns in a 1.5 metre area"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Resonating Shield]] + [[Quill Burst]], [[Lifetap]], [[Magnified Area II]]. [[Shield Charge]] + [[Quill Burst]], [[Lifetap]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes. The helmet slot is [[Crown of the Pale King]].",
+    "Any one-handed weapon works: both attacks use the shield.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 36 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Warbringer: [[Renly's Training]] and [[Turtle Charm]] give 75% Block, and a blocked hit still deals only 15% damage to you. [[Imploding Impacts]] lets you break Armour below zero, so Physical Thorns hit harder."
+  ],
+  "caveats": [
+    "This build needs enemies that attack you. Against one slow boss it is the weakest build of this series.",
+    "Test first: that a blocked hit still makes your Thorns answer while you hold [[Resonating Shield]].",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes. [[Crown of the Pale King]] is 1 ex."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 5,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 2
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-warbringer-living-wall-quill-burst.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Resonating Shield",
+        "role": "Main button",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Quill Burst",
+          "Lifetap",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Hold it and walk."
+      },
+      {
+        "name": "Shield Charge",
+        "role": "Movement",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Quill Burst",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": "Start every pack with it."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Warrior start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=16",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=16",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=19",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Warbringer)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Renly's Training",
+            "distance": "Ascendancy",
+            "note": "35% Base Chance to Block from the shield"
+          },
+          {
+            "name": "Turtle Charm",
+            "distance": "Ascendancy",
+            "note": "Maximum Block chance is 75%, you take 15% of damage from Blocked Hits"
+          },
+          {
+            "name": "Anvil's Weight",
+            "distance": "Ascendancy",
+            "note": "Break Armour equal to 10% of Hit Damage dealt"
+          },
+          {
+            "name": "Imploding Impacts",
+            "distance": "Ascendancy",
+            "note": "You can Break Enemy Armour to below 0"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

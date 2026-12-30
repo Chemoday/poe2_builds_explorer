@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-oracle-inevitable-crit-fissures",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Fated Thorns",
+  "short": "Every Thorns hit is a critical hit. Crack the ground, leap on the cracks and let the spikes do the killing.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Oracle"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 22,700 with every bonus up, about 12,300 without them (no Block, no broken Armour, no Scavenged Plating stacks). Forced Outcome adds about 22% to the average hit. On one enemy about 2-3 Thorns hits per second come from Sandblast and about 1 from the slams. These are estimates, not tested in game. Rare on ladder: 2 of 1,606 Oracles wear Prized Pain (poe.ninja, 2026-12-30). One of them, level 88, has a Thorns hit of about 26,000 in PoB2.",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Rare on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Druid / Oracle (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/35541",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: Thornsbog (Oracle L88, Thorns)",
+      "url": "https://poe.ninja/poe2/profile/hytman4you-7205/conquerorsofwraeclast/character/Thornsbog",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Forced Outcome",
+    "Volcanic Fissure",
+    "Prized Pain",
+    "Sandblast"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Druid",
+    "Oracle",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Forced Outcome",
+    "Sandblast",
+    "Volcanic Fissure",
+    "Brambleslam",
+    "Leap Slam",
+    "Rapid Attacks II",
+    "Magnified Area II",
+    "Lifetap",
+    "Quill Burst",
+    "Expanse",
+    "Prolonged Duration II",
+    "Eroding Sands",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "The Lesser Harm"
+  ],
+  "flow": [
+    [
+      "1. Take [[Forced Outcome]]",
+      "Every hit that can be critical now is. The damage is steady, with no weak hits"
+    ],
+    [
+      "2. Slam [[Volcanic Fissure]]",
+      "It leaves a hot crack for 12 seconds, and [[Brambleslam]] adds plants"
+    ],
+    [
+      "3. Jump on it with [[Leap Slam]]",
+      "A different slam on the crack sets off a wide Aftershock"
+    ],
+    [
+      "4. Two [[Prized Pain]]",
+      "About 40% of these hits also deal your full Thorns"
+    ],
+    [
+      "5. Boss: swap to a sword and use [[Sandblast]]",
+      "The slams build Glory for it"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Volcanic Fissure]] + [[Brambleslam]], [[Rapid Attacks II]], [[Magnified Area II]], [[Lifetap]]. [[Leap Slam]] + [[Quill Burst]], [[Rapid Attacks II]], [[Lifetap]]. [[Sandblast]] + [[Expanse]], [[Prolonged Duration II]], [[Eroding Sands]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapons: a fast one-handed mace for the slams and a fast sword in the second weapon set for [[Sandblast]].",
+    "How to grow: Thorns critical hit chance. When the first roll fails, you lose half of the Critical Damage Bonus, so a higher chance means more damage.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 36 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Oracle: guaranteed critical hits, and the Druid starts close to the Thorns passives."
+  ],
+  "caveats": [
+    "[[Forced Outcome]] sounds stronger than it is: re-rolled critical hits are weaker, so the gain is about 22%, not double.",
+    "Test first: that each eruption of [[Volcanic Fissure]] can use the ring chance.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-oracle-inevitable-crit-fissures.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Volcanic Fissure",
+        "role": "Main slam",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Brambleslam",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": "Stays for 12 seconds."
+      },
+      {
+        "name": "Leap Slam",
+        "role": "Jump on the fissure",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Quill Burst",
+          "Rapid Attacks II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Sandblast",
+        "role": "Damage around you for 10-20 seconds",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Expanse",
+          "Prolonged Duration II",
+          "Eroding Sands"
+        ],
+        "altGems": [],
+        "notes": "Needs 100 Glory. It also breaks Armour."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Druid start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=12",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=19",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=16",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=19",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=19",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Oracle)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Forced Outcome",
+            "distance": "Ascendancy",
+            "note": "Inevitable Critical Hits"
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Damage of Enemies Hitting you is Unlucky"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "theme-thorns",
   "title": "Theme: Thorns, Block & Retaliation",
-  "description": "6 cross-class Thorns, Block, and Retaliation cards across Warrior, Druid, Monk, Duelist, Huntress, and Ranger (no duplicates of warb-dreadroar): 6 off-meta Runic Tempering/Torchoak Step/Rough Carapace/Barbs/Parry/Aegis engines grounded in PoE2 1.0.0–1.0.1. Live poe.ninja not checked.",
+  "description": "Builds that kill with Thorns, Block and Retaliation. The newer cards deal Thorns with your own fast hits, so you do not have to wait until enemies attack you.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-martial-artist-dreadfist-runes",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Tattooed in Thorns",
+  "short": "Runes tattooed on your body give extra Thorns, and your gloves turn every melee critical hit into a Thorns hit.",
+  "classes": [
+    "Monk"
+  ],
+  "ascendancies": [
+    "Martial Artist"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 20,400 with every bonus up, about 11,500 without them (no Block, no broken Armour, no Scavenged Plating stacks). With 40% ring chance and 9% critical hits that is about 6-7 Thorns hits per second on one enemy. These are estimates, not tested in game. Rare on ladder: 5 of 2,455 Martial Artists wear Dreadfist and use Cyclone (poe.ninja, 2026-12-30).",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Rare on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Monk / Martial Artist (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/3553c",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: Kanehiro (Martial Artist, Dreadfist and Sandblast)",
+      "url": "https://poe.ninja/poe2/profile/phuongng2710-5635/conquerorsofwraeclast/character/Kanehiro",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: Faytconq (Martial Artist, Thorns)",
+      "url": "https://poe.ninja/poe2/profile/DarkHvN-3179/conquerorsofwraeclast/character/Faytconq",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Dreadfist",
+    "Runic Meridians",
+    "Prized Pain",
+    "Cyclone"
+  ],
+  "keyUniques": [
+    "Dreadfist",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Monk",
+    "Martial Artist",
+    "Dreadfist",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Cyclone",
+    "Way of the Stonefist",
+    "Runic Meridians",
+    "Sandblast",
+    "Lifetap",
+    "Rapid Attacks II",
+    "Magnified Area II",
+    "Expanse",
+    "Prolonged Duration II",
+    "Eroding Sands",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation"
+  ],
+  "flow": [
+    [
+      "1. Take [[Way of the Stonefist]]",
+      "[[Dreadfist]] changes: every melee critical hit now also deals your Thorns, and it gains Cold Thorns"
+    ],
+    [
+      "2. Take [[Runic Meridians]]",
+      "5 more rune sockets. Fill them with Greater Tempered Rune, each gives 31 to 52 Physical Thorns"
+    ],
+    [
+      "3. Add two [[Prized Pain]]",
+      "They work next to the gloves, so also normal hits can deal Thorns"
+    ],
+    [
+      "4. Spin with [[Cyclone]], then [[Sandblast]]",
+      "Fast hits build Glory, the sand disk follows you and breaks Armour"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Cyclone]] + [[Lifetap]], [[Rapid Attacks II]], [[Magnified Area II]]. [[Sandblast]] + [[Expanse]], [[Prolonged Duration II]], [[Eroding Sands]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes. Gloves are [[Dreadfist]].",
+    "Weapon damage does nothing for Thorns. Buy the fastest cheap one-handed sword. Critical hit chance on it is useful here.",
+    "How to grow: critical hit chance. At 9% the gloves add little, at 40% they alone match two rings.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 51 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns. The Monk starts far away, so plan these points early.",
+    "Why Martial Artist: only this ascendancy changes [[Dreadfist]] and gives the extra rune sockets."
+  ],
+  "caveats": [
+    "Without [[Way of the Stonefist]] the gloves do not have the Thorns line. Do not play it on another ascendancy.",
+    "Test first: that two rings add up to about 40% chance, and that every tick of a sand disk can roll it. Live Thorns players use the rings with [[Sandblast]], but PoB2 does not show this damage.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes. [[Dreadfist]] is 1 ex."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 5,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 3
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-martial-artist-dreadfist-runes.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Cyclone",
+        "role": "Main button",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Lifetap",
+          "Rapid Attacks II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Hold it and move."
+      },
+      {
+        "name": "Sandblast",
+        "role": "Damage around you for 10-20 seconds",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Expanse",
+          "Prolonged Duration II",
+          "Eroding Sands"
+        ],
+        "altGems": [],
+        "notes": "Needs 100 Glory. It also breaks Armour."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Monk start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=27",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=34",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=31",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=34",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=34",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Martial Artist)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Way of the Stonefist",
+            "distance": "Ascendancy",
+            "note": "Gloves become Fists of Stone with stronger modifiers"
+          },
+          {
+            "name": "Runic Meridians",
+            "distance": "Ascendancy",
+            "note": "5 more rune sockets"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

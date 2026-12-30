@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-witchhunter-eviscerate-explosions",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Thorns That Explode",
+  "short": "Jump between enemies, kill them with Thorns and watch the bodies blow up the rest of the pack.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 17,000 with every bonus up, about 8,900 without them (no Block, no broken Armour, no Scavenged Plating stacks). Cyclone and Sandblast give about 6 Thorns hits per second on one enemy. Explosions are not counted. These are estimates, not tested in game. Not seen on ladder: 0 of 1,333 Witchhunters wear Prized Pain (poe.ninja, 2026-12-30).",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Not seen on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Mercenary / Witchhunter (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/35543",
+      "kind": "pob"
+    }
+  ],
+  "primaryIcons": [
+    "Eviscerate",
+    "Zealous Inquisition",
+    "Prized Pain",
+    "Blood Rage"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Cyclone",
+    "Sandblast",
+    "Blood Rage",
+    "Eviscerate",
+    "Zealous Inquisition",
+    "Perpetual Charge",
+    "Rapid Attacks II",
+    "Magnified Area II",
+    "Lifetap",
+    "Rage III",
+    "Charge Profusion II",
+    "Cooldown Recovery II",
+    "Expanse",
+    "Prolonged Duration II",
+    "Eroding Sands",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "Pitiless Killer"
+  ],
+  "flow": [
+    [
+      "1. Hold [[Cyclone]]",
+      "Fast hits build Rage and Glory"
+    ],
+    [
+      "2. Press [[Blood Rage]]",
+      "It turns all Rage into Frenzy Charges"
+    ],
+    [
+      "3. Press [[Eviscerate]]",
+      "You teleport between enemies in a 6 metre circle. Each charge adds jumps, each kill makes the circle bigger"
+    ],
+    [
+      "4. Bodies explode",
+      "[[Zealous Inquisition]]: 10% of your kills explode for all of their Life, 20% for Undead and Demons"
+    ],
+    [
+      "5. Rares and bosses: [[Sandblast]]",
+      "The sand disk follows you, hits all the time and breaks Armour"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Eviscerate]] + [[Perpetual Charge]], [[Rapid Attacks II]], [[Magnified Area II]], [[Lifetap]]. [[Cyclone]] + [[Rage III]], [[Rapid Attacks II]], [[Magnified Area II]], [[Lifetap]]. [[Blood Rage]] + [[Charge Profusion II]], [[Cooldown Recovery II]]. [[Sandblast]] + [[Expanse]], [[Prolonged Duration II]], [[Eroding Sands]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapon damage does nothing for Thorns. Buy the fastest cheap one-handed sword.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 43 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Witchhunter: Thorns are fast area damage, so many enemies die at once and many bodies can explode. [[Pitiless Killer]] also kills weak enemies early (Culling Strike)."
+  ],
+  "caveats": [
+    "Test first: that kills by Thorns make bodies explode and that Culling Strike works with Thorns. The passives say \"enemies you kill\", which should include Thorns.",
+    "Test first: that two rings add up to about 40% chance, and that every tick of a sand disk can roll it. Live Thorns players use the rings with [[Sandblast]], but PoB2 does not show this damage.",
+    "Four buttons are a lot. For easy maps [[Cyclone]] alone is enough.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 5,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-witchhunter-eviscerate-explosions.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Eviscerate",
+        "role": "Big clear",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Perpetual Charge",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": "Needs Frenzy Charges."
+      },
+      {
+        "name": "Cyclone",
+        "role": "Filler, builds Rage and Glory",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Rage III",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Blood Rage",
+        "role": "Rage into Frenzy Charges",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Charge Profusion II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Sandblast",
+        "role": "Damage around you for 10-20 seconds",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Expanse",
+          "Prolonged Duration II",
+          "Eroding Sands"
+        ],
+        "altGems": [],
+        "notes": "Needs 100 Glory. It also breaks Armour."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Mercenary start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=19",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=20",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=21",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=25",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=25",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Witchhunter)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy",
+            "note": "10% chance for Enemies you Kill to Explode, dealing 100% of their maximum Life"
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": "Ascendancy",
+            "note": "Culling Strike"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}

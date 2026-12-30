@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "thorns-knight-sandblast-perforate",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Sandstorm Knight",
+  "short": "A sand disk around you hits many times per second and deals your Thorns. The Knight can call it again even with nobody left to hit.",
+  "classes": [
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Knight"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH5",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "One Thorns hit in our level 90 starter PoB2: about 17,000 with every bonus up, about 8,900 without them (no Block, no broken Armour, no Scavenged Plating stacks). Sandblast gives about 2-3 and Perforate about 1-3 Thorns hits per second on one enemy. These are estimates, not tested in game. Not seen on ladder: 0 Knights have Prized Pain and Perforate, 2 of 21,691 wear the ring (poe.ninja, 2026-12-30). Sandblast itself is common: 1,949 Knights.",
+  "tags": [
+    "Untested idea",
+    "Thorns",
+    "Melee",
+    "Fast clear",
+    "Not seen on ladder"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate PoB2: Duelist / Knight (starter tree, gems and gear)",
+      "url": "https://poe.ninja/poe2/pob/35540",
+      "kind": "pob"
+    },
+    {
+      "label": "Live: SirWakaWaka (Knight L90, Thorns)",
+      "url": "https://poe.ninja/poe2/profile/caiocaldeira-5714/conquerorsofwraeclast/character/SirWakaWaka",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Sandblast",
+    "Prized Pain",
+    "Perforate",
+    "The Brass Dome"
+  ],
+  "keyUniques": [
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch"
+  ],
+  "entities": [
+    "Duelist",
+    "Knight",
+    "Prized Pain",
+    "The Brass Dome",
+    "Briarpatch",
+    "Scavenged Plating",
+    "Sandblast",
+    "Perforate",
+    "Lead the Crusade",
+    "Expanse",
+    "Prolonged Duration II",
+    "Eroding Sands",
+    "Barbs II",
+    "Quill Burst",
+    "Rapid Attacks II",
+    "Lifetap",
+    "Revenge",
+    "Vengeance",
+    "Thornskin II",
+    "Magma Barrier",
+    "Thornskin I",
+    "Thornhide",
+    "Spiked Armour",
+    "Retaliation",
+    "Righteous Bastion"
+  ],
+  "flow": [
+    [
+      "1. Take [[Lead the Crusade]]",
+      "Skills that need Glory gain 3 Glory every 2 seconds by themselves"
+    ],
+    [
+      "2. Start [[Sandblast]]",
+      "A 3 metre disk follows you for 10 seconds, hits every 0.15 seconds and breaks Armour"
+    ],
+    [
+      "3. Stab with [[Perforate]]",
+      "Three quick stabs and a drill. The hits build Glory for the next disk"
+    ],
+    [
+      "4. Two [[Prized Pain]]",
+      "About 40% of all these hits also deal your full Thorns"
+    ],
+    [
+      "5. Repeat",
+      "The next disk should be ready soon after the old one ends"
+    ]
+  ],
+  "mechanics": [
+    "Links: [[Sandblast]] + [[Expanse]], [[Prolonged Duration II]], [[Eroding Sands]]. [[Perforate]] + [[Barbs II]], [[Quill Burst]], [[Rapid Attacks II]], [[Lifetap]].",
+    "Core gear: two [[Prized Pain]] rings (each gives 15-25% chance to deal your Thorns to enemies you hit with melee attacks), [[Briarpatch]] (+25% Thorns critical hit chance) and [[The Brass Dome]] (its huge Armour becomes Thorns through [[Revenge]]). Then Thorns on the belt and shield, Life and resistances. On rares you can have at most three prefixes and three suffixes.",
+    "Weapon damage does nothing for Thorns. Buy the fastest cheap one-handed sword.",
+    "Mana: [[Lifetap]] makes the attack cost Life, and [[Vengeance]] leeches 10% of your Thorns damage back as Life.",
+    "Spirit: 120. [[Scavenged Plating]] + [[Thornskin II]] (70) and [[Magma Barrier]] + [[Thornskin I]] (50). The campaign gives 100, the rest must come from the amulet.",
+    "Tree: [[Thornhide]], [[Vengeance]], [[Spiked Armour]], [[Revenge]] and [[Retaliation]] first, about 43 points. Then take Critical Damage Bonus: with 31% base Thorns critical hit chance it adds more than plain increased Thorns.",
+    "Why Knight: free Glory keeps the sand disk going between packs and on bosses. [[Righteous Bastion]] turns 25% of blocked damage into Guard, and you block to power [[Retaliation]] anyway.",
+    "[[Lead the Crusade]] lets you choose: 15% more Damage while Surrounded for maps, or 15% more Damage near a single Rare or boss. This is not in our numbers."
+  ],
+  "caveats": [
+    "[[Expanse]] doubles the disk area but adds an 8 second cooldown. If the disk ends before the next one is ready, use more duration.",
+    "Test first: that two rings add up to about 40% chance, and that every tick of a sand disk can roll it. Live Thorns players use the rings with [[Sandblast]], but PoB2 does not show this damage.",
+    "[[The Brass Dome]] lowers your maximum Elemental Resistances by 5-10%, and the starter has no Chaos Resistance. Fix Chaos Resistance next.",
+    "Prices checked 2026-12-29/30 in our price list, not on Trade2: [[Prized Pain]] 5 ex each, [[The Brass Dome]] 4 ex, [[Briarpatch]] 1 ex, Emergent Instinct about 11 ex. We have no price for the rune Legacy of Edyrn's Tusks. You can start without both runes."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 4,
+    "clear": 4,
+    "boss": 4,
+    "budget": 4,
+    "novelty": 4
+  },
+  "provenance": {
+    "source": "theme-thorns-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "zira",
+    "pobCodePath": "my_tools/build_atlas/data/pob/thorns-knight-sandblast-perforate.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Sandblast",
+        "role": "Damage around you for 10-20 seconds",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Expanse",
+          "Prolonged Duration II",
+          "Eroding Sands"
+        ],
+        "altGems": [],
+        "notes": "Needs 100 Glory. It also breaks Armour."
+      },
+      {
+        "name": "Perforate",
+        "role": "Filler, builds Glory",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Barbs II",
+          "Quill Burst",
+          "Rapid Attacks II",
+          "Lifetap"
+        ],
+        "altGems": [],
+        "notes": ""
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Up to 430-640 Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "70 Spirit with the support."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Thorns",
+        "meta": "Gem level 20",
+        "coreGems": [
+          "Thornskin I"
+        ],
+        "altGems": [],
+        "notes": "50 Spirit with the support."
+      }
+    ],
+    "gear": [],
+    "treeStages": [
+      {
+        "stage": "Shortest paths from the Duelist start",
+        "goal": "Take these first, then Critical Damage Bonus, Life and Armour. The PoB2 tree uses 105 points.",
+        "nodes": [
+          {
+            "name": "Thornhide",
+            "distance": "d=19",
+            "note": "+6% to Thorns Critical Hit Chance. Can be anointed: Ire, Greed, Fear"
+          },
+          {
+            "name": "Spiked Armour",
+            "distance": "d=20",
+            "note": "Thorns Damage has 50% chance to ignore Enemy Armour. Can be anointed: Despair, Guilt, Disgust"
+          },
+          {
+            "name": "Vengeance",
+            "distance": "d=21",
+            "note": "10% of Thorns Damage Leeched as Life. Can be anointed: Guilt, Fear, Envy"
+          },
+          {
+            "name": "Retaliation",
+            "distance": "d=25",
+            "note": "75% increased Thorns damage if you've Blocked Recently. Can be anointed: Ire, Fear, Suffering"
+          },
+          {
+            "name": "Revenge",
+            "distance": "d=25",
+            "note": "Physical Thorns equal to 10% of the Armour on your body armour. Can be anointed: Ire, Disgust, Isolation"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy nodes (Knight)",
+        "goal": "Take them in this order.",
+        "nodes": [
+          {
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy",
+            "note": "Skills which require Glory generate 3 Glory every 2 seconds"
+          },
+          {
+            "name": "Righteous Bastion",
+            "distance": "Ascendancy",
+            "note": "Gain Guard for 4 seconds equal to 25% of Damage Blocked"
+          }
+        ]
+      }
+    ],
+    "progression": [],
+    "dontTake": []
+  },
+  "revision": 1
+}
