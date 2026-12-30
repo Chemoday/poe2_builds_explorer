@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-radiant-grief-fireflower-bijouborne-charm-loop",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Walking Ignite: Radiant Grief Radiance + Fireflower (Bijouborne Charm Loop as an Extra)",
+  "short": "Walk up and Radiance ignites everything nearby; the Bijouborne charm belt adds an automatic Living Bomb on top.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "poe.ninja ladder, Softcore Trade, read 2026-12-30: 4,952 Shamans. Radiant Grief + Fireflower: 1,624 (33%, the core is meta). The whole card combo with Bijouborne + Cast on Charm Use: 9 (0.18%), 6 of them on Runeseeker's Call (about 245 div), so the exact combo is rare. Damage is the Radiance Ignite, not the charm loop. PoB2 starter (L92, no item above about 20 div): Radiance Ignite 221,028 damage per second, Living Bomb 21,055 per explosion, EHP 11,337. Not tested in game. The one optional button is Elemental Weakness. Three ladder players of the combo without Runeseeker's Call or Collapsing Horizon show 13,327 to 54,205 Radiance Ignite in PoB2: the staff is the difference.",
+  "tags": [
+    "Rare on ladder",
+    "sc_trade",
+    "0-Button",
+    "Charm Loop",
+    "Ignite"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: IntColdRF (Shaman L96, now on Runeseeker's Call)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Intwine-3791/IntColdRF",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: EyyyImWalkinHere (Shaman L97, Frostbolt on Charm)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/paranoiaxssr-6720/EyyyImWalkinHere",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: smurk_CW (Shaman L95, Thunderstorm on Charm)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/smurk7-5452/smurk_CW",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: _BonC_ (Shaman L96, Ice Nova on Charm)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BCCard-9256/_BonC_",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Radiant Grief",
+    "Fireflower",
+    "Collapsing Horizon",
+    "Bijouborne"
+  ],
+  "keyUniques": [
+    "Radiant Grief",
+    "Fireflower",
+    "Collapsing Horizon",
+    "Blueflame Bracers",
+    "Bijouborne",
+    "Cracklecreep"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Radiant Grief",
+    "Radiance",
+    "Fireflower",
+    "Collapsing Horizon",
+    "Blueflame Bracers",
+    "Frostflame",
+    "Cracklecreep",
+    "Cloak of Flame",
+    "Bijouborne",
+    "Cast on Charm Use",
+    "Living Bomb",
+    "Ngamahu's Chosen",
+    "Elevore",
+    "Elemental Weakness",
+    "Enfeeble",
+    "Withering Presence",
+    "Elemental Conflux",
+    "Magnum Opus",
+    "Wisdom of the Maji",
+    "Mind Over Matter"
+  ],
+  "flow": [
+    [
+      "[[Radiant Grief]] -> [[Radiance]]",
+      "Walk up to enemies: the aura ignites them. This is the damage"
+    ],
+    [
+      "[[Withering Presence]] + [[Enfeeble]]",
+      "Both work by themselves while you stand near the pack or boss"
+    ],
+    [
+      "[[Elemental Weakness]] (optional button)",
+      "Cast on rares and bosses: without it the Ignite is 30.6% lower"
+    ],
+    [
+      "[[Fireflower]] -> Ruby Charm -> [[Cast on Charm Use]]",
+      "The charm belt casts [[Living Bomb]] as an extra explosion"
+    ]
+  ],
+  "mechanics": [
+    "[[Radiance]] (up to Level 20 from [[Radiant Grief]], level 19 in the PoB2 code) ignites in a 2.4 metre base radius. Increases to Light Radius also raise its area, and the helmet makes them raise Ignite Magnitude.",
+    "[[Blueflame Bracers]] convert 100% of Fire Damage to Cold, and cold damage from hits also contributes to Flammability and Ignite Magnitude. They also grant [[Frostflame]].",
+    "[[Fireflower]]: <code>+(1-4) to Level of all Fire Skills</code> and <code>Take 100 Fire Damage when you Ignite an Enemy</code>. At 76% Fire Resistance that is 24 damage per Ignite if it is mitigated as ordinary Fire damage (not verified in game): 30 fresh Ignites are about 720 of 1,745 life. Recovery: [[Cannibalism II]] (3% of maximum life on kill, about 52), [[Cracklecreep]] (3.1-6 life per second), life flask. On a boss you have no kills.",
+    "[[Cast on Charm Use]] gains <code>2 Energy per Charm charge used</code>. Charms regain charges from killed monsters (half of their Power), so the loop slows or stops on a long boss fight. Whether the Fireflower damage counts as a Hit that uses a Ruby Charm is not verified; monster Fire hits use it in any case.",
+    "[[Withering Presence]] supplies Withered: 5% increased damage over time taken per stack, up to 10. Without it the Ignite is 33.3% lower. The stacks build up over time inside your Presence (4 metres).",
+    "The staff gives <code>You can apply an additional Curse</code>, so [[Enfeeble]] (aura) and [[Elemental Weakness]] both apply.",
+    "PoB2 settings behind every number: 10 Withered stacks, enemy Ignited and Chilled, Been Hit Recently. Radiance supplies Ignite, [[Withering Presence]] supplies Withered after a ramp; a reliable Chill source is not verified (without it -3.6%)."
+  ],
+  "caveats": [
+    "<b>Low EHP:</b> 11,337 on the starter, physical maximum hit about 5,000. Three swaps add EHP at almost no damage cost: rare body instead of [[Cloak of Flame]] (already in the starter, +1,936), plain rare belt instead of [[Bijouborne]] (about +680 to +990, depends on the rolls; you lose [[Living Bomb]]), rare ring instead of [[Cracklecreep]] (+914, you lose Ignite spread).",
+    "<b>Weapon dependence:</b> without [[Collapsing Horizon]] the starter's Ignite falls by 69.6%. Do not buy the rest and skip the staff.",
+    "<b>Bosses:</b> charm charges come from kills, so [[Living Bomb]] may stop; self-damage from [[Fireflower]] has no on-kill recovery there.",
+    "<b>[[Elevore]]</b> sets <code>Charms use no Charges</code>. [[Cast on Charm Use]] counts charges used, so expect no Energy; not verified in game.",
+    "<b>Bleeding, Freeze, Stun:</b> no immunity in the tree or items. Carry a Thawing or Staunching Charm in the second slot; both fit as a third charm (each costs 40 Spirit)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth sits in a corrupted staff whose price is not verified."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "my_tools/build_atlas/data/pob/cwdt-radiant-grief-fireflower-bijouborne-charm-loop.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Radiance",
+        "role": "Main damage",
+        "meta": "Granted by [[Radiant Grief]]. Weapon set 1. Persistent, no button.",
+        "coreGems": [
+          "Swift Affliction I",
+          "Magnified Area II",
+          "Ignite III",
+          "Scouring Flame",
+          "Cold Attunement"
+        ],
+        "altGems": [
+          "Concentrated Area"
+        ],
+        "notes": "PoB2: 221,028 Ignite damage per second on the starter (the hit itself shows 0). [[Swift Affliction I]]: 30% more magnitude of damaging ailments, shorter duration. [[Magnified Area II]]: 45% more area, your clear. [[Ignite III]]: 50% more Flammability Magnitude and Ignites deal damage 30% faster. [[Scouring Flame]]: 50% more Ignite magnitude. [[Cold Attunement]]: 25% of damage as extra Cold, but 50% less Fire and Lightning; safe only because [[Blueflame Bracers]] turn Fire into Cold. Boss swap: [[Concentrated Area]] instead of [[Cold Attunement]], +18.7% but half the area. The reference player links [[Frostfire]] here: it prevents this skill from Freezing and pays only against Frozen targets, and we found nothing else in the build that freezes."
+      },
+      {
+        "name": "Cast on Charm Use",
+        "role": "Automatic extra",
+        "meta": "Granted by [[Bijouborne]]. No button.",
+        "coreGems": [
+          "Living Bomb",
+          "Elemental Focus",
+          "Magnified Area II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Frostbolt",
+          "Ice Nova",
+          "Thunderstorm"
+        ],
+        "notes": "PoB2: [[Living Bomb]] 21,055 per explosion. This is per explosion, not per second: trigger rate, Energy needed and charge supply are not modelled. The seed explodes after the enemy takes damage equal to 200% of its Ailment Threshold, or dies; limit 1 seed. [[Elemental Focus]]: 25% more Elemental damage, cannot inflict ailments (fine, Radiance ignites). [[Magnified Area II]]: 45% more area. [[Efficiency II]]: 40% less cost. Other ladder players socket Frostbolt, Ice Nova or Thunderstorm; we did not compare them."
+      },
+      {
+        "name": "Frostflame",
+        "role": "Passive extra",
+        "meta": "Granted by [[Blueflame Bracers]].",
+        "coreGems": [
+          "Zenith II",
+          "Embitter"
+        ],
+        "altGems": [],
+        "notes": "Enemies you Ignite get Volatile Ice, which deals Cold damage over the Ignite. PoB2 counts 0 for it, so its value is not verified. [[Zenith II]]: 30% more damage above 90% mana (Mind Over Matter drains mana when you are hit). [[Embitter]]: damage gained becomes extra Cold. The reference player also links [[Freeze]], [[Ice Bite II]] and [[Controlled Destruction]]; Volatile Ice is a Hit, so they are legal, but their value is not measured."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Damage (Withered)",
+        "meta": "Spirit 30. Aura.",
+        "coreGems": [
+          "Clarity I",
+          "Chaos Mastery",
+          "Cannibalism II"
+        ],
+        "altGems": [],
+        "notes": "Withered: up to +50% damage over time taken. [[Cannibalism II]] is your main recovery on maps. [[Clarity I]]: 30% mana regeneration. [[Chaos Mastery]]: +1 level."
+      },
+      {
+        "name": "Elemental Conflux",
+        "role": "Damage",
+        "meta": "Spirit 60.",
+        "coreGems": [
+          "Cold Mastery"
+        ],
+        "altGems": [],
+        "notes": "Greatly more damage of one random Element, changing every 8 seconds. Removing it costs 20% of the PoB2 number; how PoB2 averages the random element is not verified, so real damage will swing."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Defence aura",
+        "meta": "Spirit 60.",
+        "coreGems": [
+          "Enfeeble",
+          "Magnified Area II",
+          "Ritualistic Curse"
+        ],
+        "altGems": [
+          "Elemental Weakness"
+        ],
+        "notes": "[[Enfeeble]] makes enemies deal less damage (about 1,060 EHP in PoB2). [[Ritualistic Curse]]: 50% more area, 30% longer delay. Curse gems need level 18+ in endgame: at 17 the effect stops at enemy level 78."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Optional button",
+        "meta": "Manual curse, weapon set 1.",
+        "coreGems": [
+          "Efficiency II",
+          "Heightened Curse",
+          "Magnified Area II",
+          "Focused Curse",
+          "Hex Bloom"
+        ],
+        "altGems": [],
+        "notes": "Lowers enemy Elemental Resistances; without it the starter deals 30.6% less. Press it on rares and bosses. [[Heightened Curse]]: 25% more magnitude. [[Focused Curse]]: half the delay. [[Hex Bloom]]: spreads on death. 178 mana at gem level 20; the PoB2 code uses level 19."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Utility, off in the starter",
+        "meta": "Spirit 30.",
+        "coreGems": [
+          "Harmonic Remnants II",
+          "Remnant Potency",
+          "Abundant Remnants II",
+          "Clarity II"
+        ],
+        "altGems": [],
+        "notes": "Switched off in the PoB2 code: with a mid-roll Fireflower the pool is 232 and all supports need about 235. It fits today with [[Remnant Potency]] as its only support (215 of 232), but then a third charm does not. All supports need a 15 Spirit [[Fireflower]] roll. Weapon set 1."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Skip",
+        "meta": "Button the loop does not need.",
+        "coreGems": [
+          "Eternal Mark",
+          "Charged Mark",
+          "Efficiency II",
+          "Lifetap",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "On the reference player. It pays out only when the marked target is Frozen, and no Freeze source is modelled, so treat it as idle. It sets no damage in the starter."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Core, buy first",
+        "choice": "[[Collapsing Horizon]] (normal copy)",
+        "alt": "Corrupted copy with +5 levels",
+        "notes": "Cached 15 ex (2026-12-29), Trade2 not checked. +(2-4) Elemental skill levels, 100% increased Elemental Damage, +1 Curse (implicit). Needs 84 Dexterity. Runes: [[Soul Core of Puhuarte]] (40% Ignite Magnitude, 33 ex) and [[Greater Desert Rune]]. The corrupted copy like the reference one gives +39.4% damage; its price is not verified."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "[[Radiant Grief]]",
+        "alt": "none",
+        "notes": "4 ex (Trade2, 2026-12-30). Grants Radiance, +(30-50) life, +(25-35)% Fire Resistance, +30% Light Radius. Check the granted skill level: a low-level copy destroys the build. The reference uses a Saqawal's Rune of Erosion (25% increased Exposure Effect)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "[[Fireflower]] anointed [[Magnum Opus]]",
+        "alt": "Rare amulet: -26.1% damage, +973 EHP",
+        "notes": "About 23 ex (Trade2, 2026-12-30). Anoint Ferocity, Despair, Isolation: Charms get 100% increased Effect per empty charm slot. It changes no PoB2 number and is wasted if you fill all slots. The reference copy is corrupted with 25% Xoph's catalyst quality."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "[[Blueflame Bracers]]",
+        "alt": "none",
+        "notes": "About 2 ex (2026-12-30). +(20-30)% Fire and Cold Resistance, grants Frostflame. With the starter links, removing them costs 65.8% damage and 600 EHP. The reference rune is Courtesan Mannan's Rune of Cruelty (20% increased damaging ailment magnitude)."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Rare Energy Shield armour: life, ES, Cold, Lightning, Chaos Resistance",
+        "alt": "[[Cloak of Flame]] (10 ex)",
+        "notes": "The rare gives 11,337 EHP and capped resists; Cloak gives 9,401, leaves Cold at 69% and Lightning at 49% with this gear, but a higher physical maximum hit (7,002 against 5,038). Same damage. Runes: Greater Glacial + Greater Storm."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Life, mana, movement speed; Cold, Lightning, Chaos Resistance",
+        "alt": "Stun Threshold suffix if resists allow",
+        "notes": "Runeforged Luxurious Slippers need 93 Intelligence in base data; price not verified. The reference mana mod is desecrated."
+      },
+      {
+        "slot": "Ring 1",
+        "tier": "Cheap unique",
+        "choice": "[[Cracklecreep]]",
+        "alt": "Rare life and resistance ring",
+        "notes": "1 ex. +(20-30)% Fire Resistance and fire damage, life regeneration, your Ignites spread within 1.5 metres (clear; not modelled by PoB2). The rare ring gives +914 EHP for -0.3% damage."
+      },
+      {
+        "slot": "Ring 2",
+        "tier": "Rare",
+        "choice": "Topaz Ring: life, fire and cold damage; all resistances, Cold, Chaos",
+        "alt": "Any resistance ring",
+        "notes": "Fix resists here. The reference ring is corrupted with six desecrated mods (life, fire, cold damage, all resistances, rarity, cold)."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Idea of the card, optional",
+        "choice": "[[Bijouborne]]",
+        "alt": "Rare life and resistance belt (about +680 to +990 EHP, no Living Bomb)",
+        "notes": "1 ex (2026-12-30). Grants Cast on Charm Use, extra Charm Slots, 20-30% more charges gained, 10-50% shorter Charm effects. A plain belt loses no Radiance damage."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "Ruby Charm plus one of Thawing or Staunching Charm",
+        "alt": "[[Ngamahu's Chosen]] (1 ex)",
+        "notes": "Ruby Charm feeds the loop. [[Bijouborne]] gives 5 slots (1 base + 2 + 2; the 1.0.0 maximum is 6). The PoB2 code fills two and leaves three empty. Four of seven opened ladder players wear a magic Ruby Charm. Every further charm costs 40 Spirit ([[Sacred Flow]]) and [[Magnum Opus]] effect. You have 47 Spirit free, so a third charm fits (185 of 192), a fourth does not."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Cheap",
+        "choice": "Rare Sapphires and a Time-Lost Emerald",
+        "alt": "[[Heart of the Well]], Pale Sovereign's Demand",
+        "notes": "The two uniques of the reference (50 ex and 8.6 div cached) add nothing to the PoB2 Ignite over ordinary rares and only 58 EHP. Skip them."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Shaman",
+        "nodes": [
+          {
+            "name": "Turning of the Seasons",
+            "distance": "ascendancy",
+            "note": "10% of damage as extra damage of a random Element; enemies in your Presence have Exposure. The 15-18% in the 1.0.1 notes is a Prospero's Coin mod, not this node"
+          },
+          {
+            "name": "Sacred Flow",
+            "distance": "ascendancy",
+            "note": "+40 Spirit per empty Charm slot: three empty slots give 120 of the 232 Spirit. The 15-20 in the 1.0.1 notes is a Prospero's Coin mod, not this node"
+          },
+          {
+            "name": "Reactive Growth",
+            "distance": "ascendancy",
+            "note": "10% less Elemental Damage taken, 10% less per matching Adaptation"
+          },
+          {
+            "name": "Wisdom of the Maji",
+            "distance": "ascendancy",
+            "note": "Bonded rune modifiers work"
+          }
+        ]
+      },
+      {
+        "stage": "Early",
+        "goal": "Defence and area near the Druid start",
+        "nodes": [
+          {
+            "name": "Devoted Protector",
+            "distance": "d=5",
+            "note": "15% increased Armour; part of it applies to Elemental Damage"
+          },
+          {
+            "name": "Radial Force",
+            "distance": "d=7",
+            "note": "10% increased Area of Effect"
+          },
+          {
+            "name": "Bolstering Presence",
+            "distance": "d=8",
+            "note": "Auras 12% more magnitude"
+          }
+        ]
+      },
+      {
+        "stage": "Maps",
+        "goal": "Life pool and Ignite",
+        "nodes": [
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All damage is taken from Mana first; 50% less Mana Recovery Rate. Worth 2,726 EHP"
+          },
+          {
+            "name": "Zealot's Oath",
+            "distance": "d=13",
+            "note": "Optional, NOT in the PoB2 code (level 92 has 116 points, the code uses 115, so there is room for it). Regeneration overflows into Energy Shield, but Energy Shield no longer recharges; PoB2 shows no EHP change"
+          },
+          {
+            "name": "Slow Burn",
+            "distance": "d=14",
+            "note": "20% Ignite Magnitude and duration"
+          },
+          {
+            "name": "Firestarter",
+            "distance": "d=14",
+            "note": "1.0.1: your Ignited enemies have -15% Fire Resistance (was -5%)"
+          },
+          {
+            "name": "Illuminated Crown",
+            "distance": "d=15",
+            "note": "20% Light Radius: area and, with Radiant Grief, Ignite Magnitude"
+          }
+        ]
+      },
+      {
+        "stage": "Endgame",
+        "goal": "Finish the tree: the PoB2 code uses 115 points at level 92. Dropped from the level 96 reference for no loss in PoB2: the Climate Change branch (4 points, needs Frozen targets) and Zealot's Oath",
+        "nodes": [
+          {
+            "name": "Molten Carapace",
+            "distance": "d=19",
+            "note": "+2% maximum Fire Resistance while Ignited"
+          },
+          {
+            "name": "Harmony of Elements",
+            "distance": "d=19",
+            "note": "Weapon set 1: +1% max Elemental Resistances, 25% Exposure Effect"
+          },
+          {
+            "name": "Burnout",
+            "distance": "d=24",
+            "note": "1.0.1: now also +1 to all Fire Skill levels"
+          },
+          {
+            "name": "Impending Doom",
+            "distance": "d=24",
+            "note": "Weapon set 2 point: does nothing while you stay in set 1"
+          },
+          {
+            "name": "Magnum Opus",
+            "distance": "anoint",
+            "note": "Ferocity, Despair, Isolation"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Before maps",
+        "items": "Any leveling setup; save for the four uniques",
+        "result": "Not a leveling guide; not verified."
+      },
+      {
+        "tier": "1. Switch",
+        "items": "[[Collapsing Horizon]] 15 ex, [[Fireflower]] about 23 ex, [[Radiant Grief]] 4 ex, [[Blueflame Bracers]] 2 ex, then [[Cracklecreep]] 1 ex",
+        "result": "The Ignite works. Cap resistances with rares and check 84 Dexterity, 147 Intelligence, 38 Strength."
+      },
+      {
+        "tier": "2. Starter (PoB2 code)",
+        "items": "Puhuarte core 33 ex, rare body, boots, ring, [[Bijouborne]] 1 ex, charms",
+        "result": "221,028 Ignite per second, 11,337 EHP, resists 76/76/76, Chaos 54%, Spirit 185/232. Rare prices not verified."
+      },
+      {
+        "tier": "3. Upgrade",
+        "items": "Corrupted [[Collapsing Horizon]] with higher levels; [[Concentrated Area]] for bosses",
+        "result": "Corrupted staff: +39.4% damage in PoB2. Price not verified."
+      },
+      {
+        "tier": "Out of budget",
+        "items": "Runeseeker's Call, about 245 div",
+        "result": "6 of 9 ladder players of this combo use it. Not part of this guide."
+      }
+    ],
+    "dontTake": [
+      "Do not remove [[Blueflame Bracers]] while [[Radiance]] is linked to [[Cold Attunement]]: the support cuts Fire damage by 50% (-65.8% Ignite in PoB2).",
+      "Do not link [[Elemental Focus]] to [[Radiance]]: it cannot inflict ailments, so no Ignite.",
+      "[[Frostfire]] on [[Radiance]] gives nothing here unless something else Freezes the target.",
+      "[[Blood Magic]] (d=14) removes your Mana, which breaks [[Mind Over Matter]].",
+      "[[Chaos Inoculation]] would set life to 1; this is a life build.",
+      "If you take [[Zealot's Oath]], Energy Shield no longer recharges. The PoB2 code leaves it out.",
+      "1.0.0 removed the old [[Radiant Grief]] effect that ignited enemies in your Presence; old guides do not apply. It grants the Radiance skill now.",
+      "Do not fill more than three charm slots: each empty one pays 40 Spirit through [[Sacred Flow]], and the fourth charm switches auras off.",
+      "Do not judge the build from the reference player's 636,715 Ignite: that copy of the staff is corrupted (+5 levels, 111% Elemental Damage)."
+    ]
+  }
+}

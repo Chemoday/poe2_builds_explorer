@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-reverie-rite-of-restoration-radiance-loop",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Reverie Demon Form Toads: Despair with Doedre's Undoing",
+  "short": "Despair spawns exploding Witchtoads while Reverie's always-on Life Flask keeps Demon Form alive.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "League Meta, not a sleeper. poe.ninja ladder, Softcore Trade, read 2026-12-31: Reverie + Doedre's Undoing on 1,762 of 15,897 Infernalists (11%); only 243 of them wear Mageblood. About 80% play a mana version, about 20-25% the Chaos version described here. No Infernalist there runs Reverie with Radiance, so the earlier self-hit idea was dropped. PoB2 numbers are calculations; nothing was tested in game.",
+  "tags": [
+    "League Meta",
+    "sc_trade",
+    "1.0.0 Rebalance",
+    "Demon Form",
+    "Curse",
+    "Witchtoads"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: BeWitchMapU",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gabeomap86-1443/BeWitchMapU",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Mystykas (rare helmet, 15k EHP)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/mystickas-2160/Mystykas",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: craqenoid",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/craq-5191/craqenoid",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Reverie",
+    "Doedre's Undoing",
+    "Despair",
+    "Demon Form"
+  ],
+  "keyUniques": [
+    "Reverie",
+    "Windscream"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Reverie",
+    "Doedre's Undoing",
+    "Despair",
+    "Demon Form",
+    "Windscream",
+    "Rite of Restoration",
+    "Beidat's Hand",
+    "Beidat's Will",
+    "Execute III",
+    "Spell Cascade",
+    "Overabundance I",
+    "Elemental Weakness",
+    "Archmage",
+    "Pyromantic Pact",
+    "Mind Over Matter",
+    "Eldritch Battery",
+    "Blasphemy",
+    "Withering Presence",
+    "Convalescence",
+    "Consecrate",
+    "Prism of Belief",
+    "The Vertex",
+    "Imminent Doom",
+    "Demonic Possession",
+    "Cooldown Recovery II",
+    "Second Wind III",
+    "Ritualistic Curse",
+    "Withering Disintegration",
+    "Sigil of Power",
+    "Spring Well",
+    "Multitasking",
+    "Sanguis Heroum",
+    "Nascent Hope",
+    "Uhtred's Chalice",
+    "Chaos Inoculation",
+    "Blood Magic",
+    "Beidat's Gaze",
+    "Mastered Darkness",
+    "Radiance",
+    "Fireflower",
+    "Temporal Chains",
+    "Mana Remnants",
+    "Heightened Curse",
+    "Magnified Area II",
+    "Prolonged Duration II",
+    "Rapid Casting II",
+    "Slow Potency",
+    "Chaos Mastery",
+    "Clarity I",
+    "Raw Power",
+    "Dampening Shield",
+    "Spiral into Insanity",
+    "Potent Incantation",
+    "Zone of Control",
+    "Lingering Horror",
+    "Void",
+    "Dark Entries",
+    "Wither Away",
+    "Altered Flesh"
+  ],
+  "flow": [
+    [
+      "Curse the ground",
+      "The cast curse leaves Cursed Ground that spawns Witchtoads; each leap explodes as <b>Dark Consequences</b>"
+    ],
+    [
+      "[[Demon Form]]",
+      "Up to 30% more Spell damage, paid with a Life drain that stops growing at 10 Demonflame"
+    ],
+    [
+      "[[Reverie]] + a magic Life Flask",
+      "The Flask applies constantly and pays the drain; [[Rite of Restoration]] adds regeneration and defences"
+    ],
+    [
+      "[[Beidat's Hand]] + [[Beidat's Will]]",
+      "66% of Life reserved: more Energy Shield and Spirit, permanent Low Life for [[Execute III]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>Damage is the toad explosion only.</b> The affordable PoB2 starter hits for <code>112,960</code> per explosion; the reference player <code>BeWitchMapU</code> hits for <code>604,891</code>. Gem levels make most of that gap.",
+    "PoB2 models up to 3 Cursed Ground areas ([[Spell Cascade]] places three, [[Overabundance I]] raises the limit from 2 to 3) with one toad each per <code>0.25 s</code>, so up to 12 toads in the first second. An area stops after 4 toads, so keeping that rate means recasting about every second. It is a spawn rate, not boss DPS.",
+    "[[Reverie]] (from 10 ex on Trade2, 2026-12-31) makes a non-unique Life Flask apply constantly, with <code>60-70% less</code> recovery since <code>1.0.0</code> (was 40-60%).",
+    "[[Demon Form]] at gem level 20 drains <code>185</code> Life a second at full stacks (PoB2 on the reference).",
+    "The more common version (about 80%) uses [[Elemental Weakness]] + [[Doedre's Undoing]] with [[Archmage]], [[Pyromantic Pact]], [[Mind Over Matter]] and [[Eldritch Battery]] (seen at 566,890-629,423 average hit). It is a different tree and is not covered here.",
+    "Flask maths (from texts, not modelled): a 20% quality Ultimate Life Flask with <code>Sapping</code> gives about 720 Life a second; after Reverie's penalty about <code>217-289</code>, before belt and tree bonuses. That covers the 163-185 drain.",
+    "Without the Flask, the starter's roughly 690 unreserved Life would run out about 9 seconds into Demon Form.",
+    "Starter defences (PoB2): EHP <code>14,445</code>, Life 2,033, ES 5,616, Chaos Res 75%, maximum hit Physical 7,128 and Chaos 13,996. Bleeding, Freeze and Stun are answered by charms; Poison is not.",
+    "Starter budget: Spirit 146 of 181 ([[Blasphemy]] 60, [[Withering Presence]] 30, [[Convalescence]] 30, plus support costs). Str 62/57 ([[Consecrate]]), Dex 32/30 (green supports), Int 171/157 ([[Despair]] level 20).",
+    "Reference crafting you should not expect on a starter: a fractured, Sanctified staff with a crafted <code>more Spell Damage</code> and a desecrated <code>extra Chaos</code> mod; fractured maximum Quality on the amulet; desecrated and crafted ring mods; a corrupted Vertex with mutated lines."
+  ],
+  "caveats": [
+    "The affordable starter is a mapping entry point: about a fifth of the reference player's hit. Buy gem levels before anything else.",
+    "Flask sustain under [[Reverie]] is read from item and skill texts. PoB2 does not model it, and it was not tested in game.",
+    "[[Reverie]] disables pressing Life Flasks and blocks instant recovery: there is no emergency heal. It also gives <code>-10%</code> Fire Resistance.",
+    "Only about a third of your Life is unreserved, and no Poison answer is in the setup.",
+    "Single-target damage depends on how many toads reach the boss; poe.ninja DPS of 5-12 million assumes every one does."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth is gated by gem levels: a +3 curse The Vertex costs 18-20 div and the Despair Prism is not listed."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/cwdt-reverie-rite-of-restoration-radiance-loop.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Despair",
+        "role": "Main button: lays the toad ground",
+        "meta": "Both weapon sets; gem level 19+ (20 on the reference)",
+        "coreGems": [
+          "Doedre's Undoing",
+          "Imminent Doom",
+          "Spell Cascade",
+          "Execute III",
+          "Overabundance I"
+        ],
+        "altGems": [
+          "Heightened Curse"
+        ],
+        "notes": "Damage comes from the toad explosion, <b>Dark Consequences</b> (radius 1.6 m, base crit 7%). Average hit in PoB2: starter <code>112,960</code>; the reference's staff <code>+55.7%</code>; [[Prism of Belief]] <code>+32.5%</code>; [[The Vertex]] +3 <code>+57.8%</code>; all three <code>+226%</code> (about 368,000). Withered is not counted. [[Doedre's Undoing]]: Cursed Ground (limit 2) that spawns a Witchtoad every 0.25 s, up to 4 per area; this is all the damage. [[Spell Cascade]]: two extra areas per cast; drawback: cascades are 20% smaller and PoB2 data lists 30% less damage for them (no effect on the toad hit in PoB2, not verified in game). [[Overabundance I]]: +1 to the limit, so all three areas stay; drawback: 50% less duration. [[Imminent Doom]]: Doom Blast shortly after the curse is removed (its damage is not shown by PoB2); drawback: 60% less curse duration. [[Execute III]]: 30% more while you are on Low Life, which the two Beidat nodes make permanent (-23.1% without it), and a separate 30% more against Low Life enemies; costs more Mana. The checker flags [[Execute III]] and [[Overabundance I]] as not supporting the curse itself, but they act on the toads and the area. About 9 s base duration minus 60% and 50% leaves roughly 2 s, but each area is empty after 4 toads (1 s): recast about every second."
+      },
+      {
+        "name": "Demon Form",
+        "role": "Damage and cast speed, turn on first",
+        "meta": "From [[Demonic Possession]]; 15 s cooldown that does not tick in form",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Second Wind III"
+        ],
+        "altGems": [],
+        "notes": "3% more Spell damage per Demonflame, maximum 10 (-23.2% starter hit without it). It reverts at 1 Life, on reactivation, or if you use a skill that is not a Spell. [[Cooldown Recovery II]]: 40% increased Cooldown Recovery (30% before 1.0.0). [[Second Wind III]]: an extra use and Life back on use; drawback: 40% less cooldown recovery and a higher cost."
+      },
+      {
+        "name": "Rite of Restoration",
+        "role": "Recovery and defence zone",
+        "meta": "Granted by [[Reverie]]; 10 s cooldown",
+        "coreGems": [
+          "Magnified Area II",
+          "Prolonged Duration II",
+          "Rapid Casting II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Gains a stage for every 35% of maximum Mana spent inside it (about 340 on the starter), up to 4. At level 19: about 20.6 Life regeneration a second and 14% more Armour, Evasion and Energy Shield per stage. PoB2 counts none of this in EHP or damage."
+      },
+      {
+        "name": "Sigil of Power",
+        "role": "Boss damage zone",
+        "meta": "Weapon set 1 only; granted by the Chiming Staff",
+        "coreGems": [
+          "Magnified Area II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "A stage for every 50% of maximum Mana spent inside, up to 4. Disabling it on the reference costs 13.1% of the hit."
+      },
+      {
+        "name": "Temporal Chains",
+        "role": "Automatic slow",
+        "meta": "Aura through [[Blasphemy]], 60 Spirit",
+        "coreGems": [
+          "Blasphemy",
+          "Ritualistic Curse",
+          "Magnified Area II",
+          "Slow Potency",
+          "Heightened Curse"
+        ],
+        "altGems": [],
+        "notes": "Use level 18 or higher: at 17 it stops working on enemies above level 78, and the reference's level 13 gem does nothing on maps. [[Ritualistic Curse]] widens it (drawback: 30% more activation delay). Allowed next to your cast curse because [[Windscream]] grants Whispers of Doom."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Automatic Withered aura",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Chaos Mastery",
+          "Prolonged Duration II",
+          "Clarity I"
+        ],
+        "altGems": [],
+        "notes": "With [[Withering Disintegration]] Withered also raises Chaos hit damage taken; you deal no damage over time. PoB2 numbers above do not include it."
+      },
+      {
+        "name": "Convalescence",
+        "role": "Energy Shield panic button",
+        "meta": "30 Spirit; 30 s cooldown",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Prolonged Duration II",
+          "Rapid Casting II"
+        ],
+        "altGems": [],
+        "notes": "Starts Energy Shield Recharge at once and keeps it from being interrupted. It is a Spell, so Demon Form stays."
+      },
+      {
+        "name": "Consecrate",
+        "role": "Optional safety ground",
+        "meta": "Weapon set 2 only; from a swap Sanctified Staff",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "5% of maximum Life regeneration and 50% reduced Curse effect on you for 8 s. The swap staff's stats apply only while set 2 is active."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Body Armour",
+        "tier": "core",
+        "choice": "[[Reverie]] (from 10 ex: Shoe6301_#5152, Overclouds#8343, 2026-12-31)",
+        "alt": "None: the build stops without it",
+        "notes": "100-150% Armour/ES, +17-23% Chaos Res, -10% Fire Res. Starter runes: Greater Desert Rune (2 ex), Greater Body Rune (9 ex). The reference has a corrupted 3-socket copy with two Perfect Desert Runes."
+      },
+      {
+        "slot": "Life Flask",
+        "tier": "core",
+        "choice": "Magic <b>Ultimate Life Flask</b> with increased amount or Life recovered",
+        "alt": "Lower-level Life Flask while leveling",
+        "notes": "Good prefixes: <code>Sapping</code> (93-100% increased Life Recovered, removes 15% from Mana) or <code>Saturated</code> (76-80% amount; still about 194 Life a second at the worst Reverie roll, without the Mana drain). Recovery rate also helps. No Instant recovery mods (blocked), no unique flask (does not apply). Charge mods are likely wasted."
+      },
+      {
+        "slot": "Weapon (set 1)",
+        "tier": "core",
+        "choice": "Rare <b>Chiming Staff</b>: +5 Chaos Spell Skills, 67% more Spell Damage, 57% of Damage as extra Lightning (7 chaos, Derma#0089, Trade2 2026-12-31)",
+        "alt": "Entry: +4 Chaos levels and 50% or more 'more Spell Damage' from 1 chaos (isaaccb99#1497); upgrade: the reference's Sanctified staff (+55.7%, price not verified)",
+        "notes": "Removing all staff mods on the reference costs 87.8%. Runes: Hedgewitch Assandra's Rune of Wisdom (51 ex, +1 spells, 14% of the hit) and Jiquani's Soul Core of Malediction (price not verified, +1 curses). 'More Spell Damage' and the Chaos levels are the two mods to buy: a staff with two extra-damage mods instead of the multiplier was 40% weaker. The base grants [[Sigil of Power]]."
+      },
+      {
+        "slot": "Boots",
+        "tier": "core",
+        "choice": "[[Windscream]] (8 ex)",
+        "alt": "None at the same effect",
+        "notes": "Curse skills 10-20% cast speed, no activation delay, an extra Curse (delay doubled, but zero stays zero). 15-20% movement speed since 1.0.0 (was 10-20%). -30.8% on the reference without it."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "starter",
+        "choice": "Rare <b>Ancestral Tiara</b>: Life, Energy Shield, Lightning/Cold/Chaos Res",
+        "alt": "[[The Vertex]] with <b>+3 to Level of all Curse Skills</b>: 18 div (Haze#4904), 20 div (NIKINTOSS#5964, Siglius#6920), 2026-12-31",
+        "notes": "A late upgrade: +57.8% hit but about 4,300 less EHP in PoB2. Copies without the curse-level line are cheap and useless. <code>Mystykas</code> reaches 423,359 with a rare tiara. Removing it costs the reference 53.6%."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "upgrade",
+        "choice": "Rare amulet with <b>+3 to Level of all Spell Skills</b>, Life, Resistances; anoint [[Spring Well]]",
+        "alt": "A copy with +1 or +2 while you save",
+        "notes": "[[Spring Well]] (Guilt, Guilt, Despair): 30% increased Life Recovery from Flasks, 10% of it also to Mana. Trade2 2026-12-31: +3 spell levels with Life from 6 chaos (Bluethunder501st#0395) to 10 chaos (andypopo888#2801). The reference anoints [[Multitasking]] (Paranoia, Disgust, Fear) for duration and cooldowns. Emotion prices not verified."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "starter",
+        "choice": "Rare <b>Opulent Gloves</b>: Energy Shield, Life, resists",
+        "alt": "Any ES gloves",
+        "notes": "Rune: Fenumus' Rune of Draining (price not verified)."
+      },
+      {
+        "slot": "Rings",
+        "tier": "starter",
+        "choice": "Rare Topaz and Prismatic Ring: Chaos damage, Life, Mana, resists, Chaos Res, Intelligence",
+        "alt": "Cast speed once Intelligence is covered",
+        "notes": "Starter reaches 75% Chaos Res, the reference 53%."
+      },
+      {
+        "slot": "Belt",
+        "tier": "starter",
+        "choice": "Rare <b>Rawhide Belt</b> with 2 Charm slots",
+        "alt": "Add Flask Life Recovery mods",
+        "notes": "The base implicit increases Life Recovery from Flasks."
+      },
+      {
+        "slot": "Charms",
+        "tier": "starter",
+        "choice": "[[Sanguis Heroum]] (3 ex, Bleeding), [[Nascent Hope]] (9 ex, Freeze), a magic <b>Stone Charm</b> (Stun)",
+        "alt": "Ordinary Staunching and Thawing Charms",
+        "notes": "Needs 3 slots (1 base + 2 on the belt)."
+      },
+      {
+        "slot": "Jewel",
+        "tier": "upgrade",
+        "choice": "Rare Sapphire: increased Chaos Damage, Energy Shield",
+        "alt": "[[Prism of Belief]] with +2 to Despair (+32.5%)",
+        "notes": "No buyout for the Despair roll was listed on 2026-12-31; the cached 1 ex price is for a random skill."
+      },
+      {
+        "slot": "Mana Flask",
+        "tier": "starter",
+        "choice": "Magic <b>Transcendent Mana Flask</b>",
+        "alt": "[[Uhtred's Chalice]] (122 ex cached)",
+        "notes": "The Chalice can overflow Mana but drains 5% Life a second while you have no Runic Ward."
+      },
+      {
+        "slot": "Weapon (set 2)",
+        "tier": "starter",
+        "choice": "Rare <b>Sanctified Staff</b> with low attribute requirements",
+        "alt": "Skip it",
+        "notes": "Only there for [[Consecrate]]."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Leveling and early tree",
+        "goal": "Spell damage and Energy Shield from the Witch start",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": 5,
+            "note": "20% spell damage, +10 Int"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": 7,
+            "note": "ES, plus 12% of ES to Stun and Ailment Threshold"
+          },
+          {
+            "name": "Spiral into Insanity",
+            "distance": 11,
+            "note": "29% Chaos damage"
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": 11,
+            "note": "25% spell damage (was 30%); 1.0.1 removed its cast speed penalty"
+          }
+        ]
+      },
+      {
+        "stage": "Curses and Chaos",
+        "goal": "Toad damage and curse area",
+        "nodes": [
+          {
+            "name": "Zone of Control",
+            "distance": 12,
+            "note": "Curse area and magnitude"
+          },
+          {
+            "name": "Lingering Horror",
+            "distance": 12,
+            "note": "Chaos damage, 15% duration: longer ground"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": 16,
+            "note": "Withered adds Chaos hit damage; no damage over time"
+          },
+          {
+            "name": "Void",
+            "distance": 16,
+            "note": "29% Chaos damage, -3% enemy Chaos Res"
+          },
+          {
+            "name": "Dark Entries",
+            "distance": 20,
+            "note": "+1 to all Chaos skills"
+          },
+          {
+            "name": "Wither Away",
+            "distance": 20,
+            "note": "Withered on entering your Presence"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "Demon Form first, reservation nodes once the Flask sustain works",
+        "nodes": [
+          {
+            "name": "Demonic Possession",
+            "distance": 0,
+            "note": "Grants Demon Form"
+          },
+          {
+            "name": "Altered Flesh",
+            "distance": 0,
+            "note": "15% Physical, 20% Lightning and 20% Cold damage taken as Fire (before 1.0.0: 20% Physical as Chaos)"
+          },
+          {
+            "name": "Beidat's Hand",
+            "distance": 0,
+            "note": "Reserves 33% Life (was 25%); +1 max ES per 8 max Life"
+          },
+          {
+            "name": "Beidat's Will",
+            "distance": 0,
+            "note": "Reserves 33% Life (was 25%); +1 Spirit per 25 max Life"
+          }
+        ]
+      },
+      {
+        "stage": "Anoint",
+        "goal": "Too far to path to",
+        "nodes": [
+          {
+            "name": "Spring Well",
+            "distance": 22,
+            "note": "Guilt, Guilt, Despair"
+          },
+          {
+            "name": "Multitasking",
+            "distance": 21,
+            "note": "Paranoia, Disgust, Fear (reference's choice)"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Entry",
+        "items": "Reverie, a magic Life Flask, Doedre's Undoing (57 ex), Windscream, a +4 Chaos staff (1 chaos), charms",
+        "result": "Demon Form stays up if the Flask pays the drain. Test this before reserving Life."
+      },
+      {
+        "tier": "Starter (PoB2 level 92)",
+        "items": "+5 Chaos staff (about 160 ex), +3 spell amulet (about 180 ex), Hedgewitch rune (51 ex), rare tiara, gloves, rings, belt, jewel; Spring Well anoint. Priced parts: about 480 ex = 1.4 div (1 chaos = 23 ex)",
+        "result": "112,960 average hit (PoB2 shows about 1.36 million DPS at 12 toads a second on one target; not boss DPS), 14,445 EHP, 75% all Resistances including Chaos."
+      },
+      {
+        "tier": "First upgrades",
+        "items": "A staff with higher 'more Spell Damage' and extra Chaos damage (reference staff, price not verified)",
+        "result": "+55.7% hit, about 176,000."
+      },
+      {
+        "tier": "Late (about 20 div)",
+        "items": "The Vertex with +3 curse levels, 18-20 div",
+        "result": "With the staff above: +144% over the starter, about 276,000; EHP drops to about 10,100."
+      },
+      {
+        "tier": "Luxury",
+        "items": "Prism of Belief (+2 Despair, not listed 2026-12-31) and higher gem levels",
+        "result": "All three: about 368,000 in PoB2. Ladder players without Mageblood are seen at 423,000-830,000."
+      }
+    ],
+    "dontTake": [
+      "Buttons in order: [[Demon Form]] → [[Rite of Restoration]] where you will stand → [[Sigil of Power]] on bosses → recast [[Despair]] about every second on the targets. [[Convalescence]] when Energy Shield drops. Do not use non-Spell skills.",
+      "[[Eldritch Battery]] (d=14, 5 steps from this tree): turns your Energy Shield into Mana and doubles costs. It belongs to the mana version.",
+      "[[Chaos Inoculation]] (d=16, 1 step from this tree): maximum Life becomes 1, which breaks Demon Form and the reservations.",
+      "[[Mind Over Matter]] (d=13) and [[Blood Magic]] (d=18): the first halves Mana recovery, the second removes Mana, so [[Rite of Restoration]] cannot gain stages.",
+      "[[Beidat's Gaze]] as a third Beidat node reserves 99% of Life. [[Mastered Darkness]] removes the Demonflame cap, so the drain never stops growing.",
+      "Removing a Beidat node: you leave Low Life and lose the self bonus of [[Execute III]].",
+      "Instant Life Flasks (Seething and similar) and unique Life Flasks under [[Reverie]].",
+      "The old [[Radiance]] + [[Fireflower]] self-hit idea: no Infernalist on the ladder runs Reverie with Radiance.",
+      "Copying the reference blindly: its PoB2 spends 13 more Spirit than it has, its [[Temporal Chains]] level 13 does nothing on maps, and it carries a [[Pyromantic Pact]] gem group without the ascendancy node (PoB2 still adds 1.6% for it).",
+      "[[Mana Remnants]]: spawns from Elemental Ailments, which this setup barely applies. The starter leaves it off.",
+      "A [[The Vertex]] without the curse-level line, or a [[Prism of Belief]] for another skill."
+    ]
+  }
+}

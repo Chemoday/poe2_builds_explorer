@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-queens-procession-gloomform-sprint-loop",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Queen's Procession + Gloomform: Sprint Mapper with Hammer of the Gods",
+  "short": "Sprint through maps as a locust swarm that shatters packs, then drop a giant ancestral hammer on the boss.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "This is meta, not a hidden tech. poe.ninja ladder (Softcore Trade, read 2026-12-31): 9,074 of 15,490 Ritualists (59%) run Gloomform + Queen's Procession, all of them with Shadow Illusion; 3,051 of those 9,074 (34%) wear Mageblood (257,517 ex), which this starter does not use. The starter PoB2 code is our own life-based version, not a copy of a player, and is not tested in game. Prices here are the poe2scout cache of 2026-12-30 (1 div = 360 ex); Trade2 (2026-12-31) lists 2,993 Twisted Empyrean; normal copies were seen from 2 div. Other prices were not checked there.",
+  "tags": [
+    "League Meta",
+    "sc_trade",
+    "1.0.1 Rework",
+    "Sprint",
+    "0-Button Mapping",
+    "Life Starter"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: beeees (L94, no Mageblood, reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/OneEyedEntity-3298/beeees",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: MAymuuunnnnn (L97, chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ITRIJealousy-3260/MAymuuunnnnn",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Quaes_Inago (L97, chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/natac-9905/Quaes_Inago",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Queen's Procession",
+    "Herald of Ice",
+    "Hammer of the Gods",
+    "Gloomform"
+  ],
+  "keyUniques": [
+    "Gloomform",
+    "Crown of Eyes",
+    "Twisted Empyrean"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Devotion to the King",
+    "Queen's Procession",
+    "Gloomform",
+    "Shadow Illusion",
+    "Blind",
+    "Unwavering Stance",
+    "Cooldown Recovery II",
+    "Magnified Area II",
+    "Culling Strike II",
+    "Abundant Remnants II",
+    "Amanamu's Tithe",
+    "Arvil's Wheel",
+    "Astramentis",
+    "Berserk",
+    "Blasphemy",
+    "Blood of the Warrior",
+    "Brittle Armour",
+    "Chaos Attunement",
+    "Chaos Inoculation",
+    "Close Combat II",
+    "Cold Mastery",
+    "Concentrated Area",
+    "Coward's Legacy",
+    "Cradle of Blood",
+    "Crown of Eyes",
+    "Echoing Cry",
+    "Elemental Armament II",
+    "Elemental Conflux",
+    "Elemental Focus",
+    "Elemental Penetration",
+    "Elemental Weakness",
+    "Embitter",
+    "Flesh Crucible",
+    "Giant's Blood",
+    "Hammer of the Gods",
+    "Harmonic Remnants II",
+    "Heart of the Well",
+    "Heft",
+    "Herald of Ice",
+    "Ice Bite II",
+    "Infernal Empowerment",
+    "Innervate",
+    "Living Lightning II",
+    "Longshot II",
+    "Mana Remnants",
+    "Mind Over Matter",
+    "Mystic Attunement",
+    "Mystical Rage",
+    "Nightscale",
+    "Parry",
+    "Prolonged Duration II",
+    "Purity of Fire",
+    "Rage",
+    "Rageforged I",
+    "Raging Cry",
+    "Rapid Attacks II",
+    "Remnant Potency",
+    "Resolute Technique",
+    "Ritualistic Curse",
+    "Sacred Flame",
+    "Siren's Scales",
+    "Soul Core of Zantipi",
+    "Soul Drain",
+    "Starborn Onslaught",
+    "Sunder",
+    "Temporal Mastery",
+    "Tireless",
+    "Twisted Empyrean",
+    "Uhtred's Rite",
+    "Unfurled Finger",
+    "War Banner",
+    "Whispers of the Damned",
+    "Winter's Bite",
+    "Zerphi's Infamy"
+  ],
+  "flow": [
+    [
+      "Sprint with [[Queen's Procession]]",
+      "Swarm hits everything within 3.5m about every 0.2s; you stay in weapon set 2"
+    ],
+    [
+      "[[Herald of Ice]] clears the rest",
+      "Enemies shattered by the swarm explode"
+    ],
+    [
+      "Boss: [[Hammer of the Gods]]",
+      "Heavy Stun for Glory, then one huge slam from the sky"
+    ]
+  ],
+  "mechanics": [
+    "<b>Mapping:</b> [[Queen's Procession]] turns sprinting into an Attack that Hits all enemies within 3.5m every 0.3s; Cooldown Recovery shortens that interval (PoB2 starter: 0.2s, about 5 hits per second, only while sprinting and touching enemies). It inflicts 2 Impales with 200% more magnitude. [[Herald of Ice]] explodes enemies you Shatter.",
+    "<b>Bosses:</b> the swarm is not the boss damage. [[Hammer of the Gods]] from weapon set 2 is. Its Glory comes from Heavy Stunning enemies.",
+    "<b>Self-hit:</b> when the swarm hits anything you take 74 to 110 Physical damage at skill level 19 (before mitigation, about 5 times per second) and gain 1 Swarm's Advance (max 50, 2% more swarm damage each). [[Gloomform]]'s [[Shadow Illusion]] triggers if you are Hit while Sprinting; players run the pair for this. <code>1.0.1</code>: it has no cooldown in this case, although the patch notes said the tooltip would still show 1s. PoB2 does not calculate the explosion.",
+    "<b>Weapon set:</b> the swarm's damage does follow your weapon since <code>1.0.1</code>. PoB2 starter: 9,135 per hit with the mace in set 2, under 800 with the dagger in set 1. Sprint in set 2."
+  ],
+  "caveats": [
+    "<b>You can stun yourself:</b> swarm self-hits build Heavy Stun with 300% more buildup (<code>1.0.1</code>), and the buildup cannot empty while you have Swarm's Advance. Advance is lost 4s after you stop sprinting, so break the sprint from time to time. How many hits it takes to fall over is not verified. Normally any Hit while sprinting knocks you down, but the skill's own text says that damage from other sources does not Heavy Stun you or stop this sprint.",
+    "<b>Defence is the weak point:</b> the starter has 6,710 EHP, 3,190 Physical maximum hit and 40% Chaos Resistance in PoB2. A [[Flesh Crucible]] that rolled [[Mind Over Matter]] raises this to 11,521 EHP and 5,442.",
+    "<b>No life recovery:</b> PoB2 shows 0 Life regeneration in the starter. Use an ordinary life flask; [[Blood of the Warrior]] (90% less Life recovered) is made for the Chaos Inoculation players.",
+    "<b>[[Berserk]] is off in the starter:</b> it costs 0.1% of maximum Life per Rage per second (about 118 Life per second at 44 Rage). Turning it on adds 31% to the hammer.",
+    "<b>Optimistic PoB2 settings:</b> 44 [[Rage]], War Banner with 50 Valour, enemy Chilled, Bleeding and Ignited, you moving, Critical Hit Recently. No Bleeding source was identified in this code, 44 is the starter's maximum Rage (30 + 14 from the tree), and Valour blocks Rage gain by the game's own definition. Without banner and Bleeding the hammer does 20% less; at 30 Rage 14% less, at 0 Rage 56% less.",
+    "<b>Attributes:</b> the mace sets the needs. With one Soul Core of Zantipi PoB2 asks 267 Strength and 179 Intelligence (starter: 350 and 314); Dexterity 69 to 75 comes from Herald of Ice (starter: 96). Recheck Strength after every ring or amulet swap.",
+    "Not verified in game: that the swarm self-hit triggers [[Shadow Illusion]], and how often Heavy Stun knocks you down.",
+    "<b>DB drift:</b> <code>poe2.sqlite</code> still says [[Queen's Procession]] damage is not based on your weapon."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 1
+  },
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "A Mind Over Matter jewel adds 72% EHP; the Legacy rune adds 22% damage, the reference mace 73%."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/cwdt-queens-procession-gloomform-sprint-loop.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Queen's Procession",
+        "role": "Mapping damage (ascendancy, both weapon sets, use in set 2)",
+        "meta": "9,135 average per hit, 0.2s interval in PoB2",
+        "coreGems": [
+          "Queen's Procession",
+          "Cooldown Recovery II",
+          "Magnified Area II",
+          "Culling Strike II",
+          "Living Lightning II",
+          "Elemental Armament II"
+        ],
+        "altGems": [
+          "Amanamu's Tithe"
+        ],
+        "notes": "Just sprint; there is no button to press. Players opened on 2026-12-31 show 16,993 to 59,341 per hit. [[Cooldown Recovery II]]: 40% increased Cooldown Recovery, so hits come more often (30% before <code>1.0.0</code>). [[Magnified Area II]]: 45% increased area. [[Culling Strike II]]: culls Rares and Uniques and raises the threshold. [[Living Lightning II]]: hits with Lightning damage (from your rings) release chaining bolts; without Lightning damage it does nothing. [[Elemental Armament II]]: 25% more Elemental Attack damage. Players use [[Amanamu's Tithe]] in that slot (Abyssal modifier for 20s on cull; 514 ex in the cache of 2026-12-31). <code>1.0.1</code>: damage now based on your weapon (was unarmed), 2 Impales at 200% more magnitude, radius 3.5m (was 3m), self-hits with 300% more Stun buildup."
+      },
+      {
+        "name": "Herald of Ice",
+        "role": "Clear: the second half of mapping",
+        "meta": "54,175 average per explosion",
+        "coreGems": [
+          "Herald of Ice",
+          "Elemental Armament II",
+          "Brittle Armour",
+          "Embitter",
+          "Magnified Area II",
+          "Elemental Penetration"
+        ],
+        "altGems": [],
+        "notes": "Passive. Shattering an enemy with a non-Herald Attack Hit causes a 1.6m explosion (before area bonuses). [[Elemental Armament II]]: 25% more. [[Brittle Armour]]: hits on Frozen targets break Armour, and fully broken Armour adds Cold damage taken. [[Embitter]]: all gained damage becomes extra Cold (its limit: no other element of gained damage, fine here). [[Magnified Area II]]: 45% bigger explosions. [[Elemental Penetration]]: 30% penetration."
+      },
+      {
+        "name": "Hammer of the Gods",
+        "role": "Boss damage (weapon set 2 only)",
+        "meta": "403,782 average hit + 43,998 Ignite per second (not DPS)",
+        "coreGems": [
+          "Hammer of the Gods",
+          "Concentrated Area",
+          "Elemental Armament II",
+          "Rageforged I",
+          "Rapid Attacks II",
+          "Heft"
+        ],
+        "altGems": [
+          "Zerphi's Infamy",
+          "Elemental Focus"
+        ],
+        "notes": "Order on a boss: keep sprinting and hitting until the boss is Heavy Stunned (this gives Glory; 20 needed), use the warcry, cast the hammer at the boss. It lands after 2.5s. Glory starts to drain after 15s without gain and is not gained while a hammer is pending. [[Concentrated Area]]: 30% more area damage, 50% less area (aim matters). [[Elemental Armament II]]: 25% more. [[Rageforged I]]: spends 10 Rage for 35% more. [[Rapid Attacks II]]: 20% attack speed (25% before <code>1.0.0</code>). [[Heft]]: 30% more maximum Physical hit damage. The reference uses [[Zerphi's Infamy]] instead (50% more damage and area, but 50 Glory, gained from Life spent; 1,235 ex, too dear for the start). [[Elemental Focus]] gives a bigger hit but no ailments, so no Ignite. <code>1.0.0</code>: Hammerfall duration cannot be scaled. Mace plus sceptre is not dual wielding, so the 30% less damage of two maces does not apply. Sword users on the ladder kill bosses with Eviscerate instead (278,000 to 293,000 average hit on the two opened)."
+      },
+      {
+        "name": "Sunder",
+        "role": "Second mace slam (weapon set 2)",
+        "meta": "108,601 average wave + 12,760 Ignite per second",
+        "coreGems": [
+          "Sunder",
+          "Concentrated Area",
+          "Elemental Armament II",
+          "Innervate",
+          "Rapid Attacks II",
+          "Ice Bite II"
+        ],
+        "altGems": [],
+        "notes": "Use on tough Rares while the hammer has no Glory. Hitting a target with Fully Broken Armour applies Sundered Armour (25% additional increased Physical damage taken). [[Concentrated Area]]: more damage, half the area. [[Innervate]]: 25% extra Lightning for 5s after you Shock. [[Ice Bite II]]: 30% extra Cold buff after you Freeze. [[Rapid Attacks II]]: faster slam."
+      },
+      {
+        "name": "Shadow Illusion",
+        "role": "Granted by Gloomform; fires from sprint self-hits",
+        "meta": "PoB2 does not calculate its damage",
+        "coreGems": [
+          "Shadow Illusion",
+          "Elemental Armament II",
+          "Magnified Area II",
+          "Chaos Attunement",
+          "Close Combat II"
+        ],
+        "altGems": [],
+        "notes": "Automatic. The same explosion also comes from a Shade left by a dodge roll when an enemy destroys it. [[Elemental Armament II]] and [[Chaos Attunement]] (20% extra Chaos, costs more Mana) add damage, [[Magnified Area II]] area, [[Close Combat II]] up to 30% more within 1m. Removing Gloomform changes the reference's hammer by only 1.8%: the body armour is here for Evasion, Blind and this skill."
+      },
+      {
+        "name": "Whispers of the Damned",
+        "role": "Warcry before the hammer",
+        "meta": "6s cooldown, Empowers attacks by nearby enemy Power",
+        "coreGems": [
+          "Whispers of the Damned",
+          "Infernal Empowerment",
+          "Tireless",
+          "Raging Cry",
+          "Echoing Cry"
+        ],
+        "altGems": [
+          "Uhtred's Rite"
+        ],
+        "notes": "Press before a slam. [[Raging Cry]] gives 4 Rage per 5 enemy Power, one of your Rage sources. [[Infernal Empowerment]]: corpses of enemies killed by empowered melee attacks combust. [[Tireless]]: 25% chance not to use up an empowered attack. [[Echoing Cry]]: the cry echoes twice with a growing area, each weaker and only after you travel; sprinting covers that. <code>1.0.0c</code>: [[Whispers of the Damned]] also empowers triggered attacks."
+      },
+      {
+        "name": "Buffs and aura",
+        "role": "Spirit set",
+        "meta": "142 of 200 reserved in weapon set 2 (150 pool in set 1)",
+        "coreGems": [
+          "Blasphemy",
+          "Elemental Weakness",
+          "War Banner",
+          "Mana Remnants",
+          "Siren's Scales",
+          "Purity of Fire"
+        ],
+        "altGems": [
+          "Berserk",
+          "Elemental Conflux",
+          "Ritualistic Curse",
+          "Prolonged Duration II",
+          "Cold Mastery",
+          "Remnant Potency",
+          "Abundant Remnants II",
+          "Harmonic Remnants II"
+        ],
+        "notes": "[[Blasphemy]] + [[Elemental Weakness]] (60 Spirit): without it the hammer does 17% less. Level it to 18+: at 17 the curse stops at enemy level 78. [[Ritualistic Curse]] is 50% larger curse area with 30% more delay. [[War Banner]] (30, with [[Prolonged Duration II]]): needs 100 Glory from attack hits, then place it at the boss. [[Mana Remnants]] (30): Remnants restore Mana. [[Siren's Scales]] (from [[Nightscale]], with [[Cold Mastery]]): drains Mana, reduces Physical and Cold Hit damage taken. [[Purity of Fire]] comes from [[Sacred Flame]], set 2 only. [[Berserk]] (30) and [[Elemental Conflux]] (60) are disabled in the code."
+      },
+      {
+        "name": "Starborn Onslaught",
+        "role": "Optional leap slam from Twisted Empyrean (weapon set 2)",
+        "meta": "small next to the hammer",
+        "coreGems": [
+          "Starborn Onslaught",
+          "Longshot II",
+          "Soul Drain"
+        ],
+        "altGems": [],
+        "notes": "Glory from Freezing or Chilling. [[Longshot II]]: up to 35% more beyond 7m. [[Soul Drain]]: Mana on cull. <code>1.0.0</code>: 1.5s added attack time (was 1.2s total)."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Body Armour",
+        "tier": "core",
+        "choice": "[[Gloomform]] (1 ex)",
+        "alt": "none: it grants Shadow Illusion",
+        "notes": "100-150% increased Evasion and ES, Evasion doubled while Sprinting, enemies in your Presence Blinded. Runes: Greater Glacial, Greater Body."
+      },
+      {
+        "slot": "Weapon set 2 main hand",
+        "tier": "core",
+        "choice": "[[Twisted Empyrean]] (1,228 ex) with [[Soul Core of Zantipi]] (63 ex)",
+        "alt": "rare two-hand mace: cheaper, about a third less damage",
+        "notes": "80-100% increased Physical, 150-200 to 350-400 Cold, 300-400 Mana, added Cold from maximum Mana, converts Mace Fire damage to Cold. The PoB2 code uses a normal copy with average rolls, 20% quality, Zantipi and a Greater Iron Rune. Best rune swap: Legacy of Twisted Empyrean instead of the Iron Rune gives +22% hammer (493,240), price unknown. The reference's corrupted Runemastered copy with 3 sockets gives +73% (699,424), price not verified. Without Zantipi PoB2 asks 449 Strength, out of reach. A rare Massive Greathammer in PoB2: swarm 6,537, Sunder 80,415, Herald 41,380; its hammer could not be calculated."
+      },
+      {
+        "slot": "Weapon set 2 off hand",
+        "tier": "core",
+        "choice": "[[Sacred Flame]] (150 ex)",
+        "alt": "a rare sceptre with Spirit (not measured)",
+        "notes": "Purity of Fire, 40-60% extra Fire. 50% reduced Spirit since <code>1.0.0</code>. Holding it beside a two-hand mace needs [[Giant's Blood]]."
+      },
+      {
+        "slot": "Weapon set 1",
+        "tier": "optional",
+        "choice": "[[Winter's Bite]] (12 ex) + [[Arvil's Wheel]] (1 ex)",
+        "alt": "any dagger and shield",
+        "notes": "Not used in the loop: the swarm does under 800 per hit here. Arvil's Wheel also makes you lose 1% Life on kill."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "core",
+        "choice": "[[Crown of Eyes]] (59 ex)",
+        "alt": "rare helmet (large damage loss)",
+        "notes": "Spell damage increases also apply to Attacks. Removing it costs the reference 39.9% of its hammer."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "core",
+        "choice": "[[Nightscale]] (1 ex)",
+        "alt": "rare gloves",
+        "notes": "Grants Siren's Scales, 30-40% increased Critical Hit chance (30-50 before <code>1.0.0</code>), Cold Resistance."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "upgrade",
+        "choice": "rare Stellar Amulet: Life, Spirit, Spell damage, attributes, Strength, resist; anoint [[Mystical Rage]]",
+        "alt": "[[Astramentis]] (650 ex): only +1% hammer, poor value here",
+        "notes": "Anoint recipe: Isolation, Greed, Envy. Every Rage grants 2% increased Spell damage, which Crown of Eyes turns into Attack damage. [[Temporal Mastery]] (Paranoia, Fear, Disgust; 16% Cooldown Recovery) is faster (0.17s) but weaker per hit. With Astramentis your Spirit pool drops to 150, which still fits."
+      },
+      {
+        "slot": "Rings x3",
+        "tier": "core",
+        "choice": "rares: Life, Mana, added Lightning and Physical, resists, Strength",
+        "alt": "players use Mnemonic, Gold and Topaz bases",
+        "notes": "[[Unfurled Finger]] gives the third slot; [[Mystic Attunement]] gives 25% more from rings and amulet."
+      },
+      {
+        "slot": "Belt",
+        "tier": "core",
+        "choice": "rare Long Belt: Life, Armour, Mana, Strength, resists, 2 Charm slots",
+        "alt": "[[Coward's Legacy]] (61 ex, one player without Mageblood; not measured)",
+        "notes": "Charms: Thawing Charm against Freeze, Staunching Charm against Bleeding; Stone Charm if you keep falling over."
+      },
+      {
+        "slot": "Boots",
+        "tier": "core",
+        "choice": "rare: Life, Movement Speed, resists",
+        "alt": "-",
+        "notes": "Removing the reference's boots costs 4.3%."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "upgrade",
+        "choice": "two rare Rubies (Attack and Elemental damage, Rage on Melee Hit, crit damage)",
+        "alt": "[[Flesh Crucible]] with [[Mind Over Matter]] (from 124 ex); [[Heart of the Well]] (from 50 ex)",
+        "notes": "The Crucible keystone is random: buy only Mind Over Matter. The price of that exact roll is not verified."
+      },
+      {
+        "slot": "Flasks",
+        "tier": "optional",
+        "choice": "ordinary life flask and mana flask",
+        "alt": "[[Blood of the Warrior]], [[Cradle of Blood]] (387 ex): +12% hammer while its effect is active",
+        "notes": "The reference's flasks serve a 1-Life character."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Swarm and a third ring (8 points)",
+        "nodes": [
+          {
+            "name": "Devotion to the King",
+            "distance": 0,
+            "note": "Grants Queen's Procession. Take first."
+          },
+          {
+            "name": "Unfurled Finger",
+            "distance": 0,
+            "note": "+1 Ring slot."
+          },
+          {
+            "name": "Mystic Attunement",
+            "distance": 0,
+            "note": "25% increased bonuses from Rings and Amulets."
+          },
+          {
+            "name": "As the Whispers Demand",
+            "distance": 0,
+            "note": "Grants Ritual Sacrifice: 20 Mana, on yourself removes 20% of maximum Life for a random monster modifier (82s at level 20)."
+          }
+        ]
+      },
+      {
+        "stage": "Early",
+        "goal": "Damage while mapping (distance = passives from the Huntress start)",
+        "nodes": [
+          {
+            "name": "Harness the Elements",
+            "distance": 11,
+            "note": "20% increased damage per Elemental Ailment type on the enemy."
+          },
+          {
+            "name": "Marathon Runner",
+            "distance": 15,
+            "note": "12% increased Movement Speed while Sprinting."
+          },
+          {
+            "name": "Killer Instinct",
+            "distance": 16,
+            "note": "40% increased Attack damage on full Life, 60% on low Life."
+          }
+        ]
+      },
+      {
+        "stage": "Weapon switch",
+        "goal": "Enable the mace plus sceptre",
+        "nodes": [
+          {
+            "name": "Iron Reflexes",
+            "distance": 19,
+            "note": "Evasion becomes Armour, so Gloomform's Evasion protects against Physical hits."
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": 18,
+            "note": "Energy Shield becomes Mana, which feeds the mace's added Cold damage. Doubles Mana costs."
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": 20,
+            "note": "Two-hand mace in one hand. Triples weapon attribute requirements and halves Life from Strength."
+          }
+        ]
+      },
+      {
+        "stage": "Finish",
+        "goal": "Rage and attributes",
+        "nodes": [
+          {
+            "name": "Battle Trance",
+            "distance": 21,
+            "note": "+8 maximum Rage."
+          },
+          {
+            "name": "Polymathy",
+            "distance": 22,
+            "note": "7% increased Attributes."
+          },
+          {
+            "name": "Mystical Rage",
+            "distance": 0,
+            "note": "Anoint on the amulet, no passive point."
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Level and map entry",
+        "items": "Gloomform, Nightscale, Crown of Eyes, any two-hand mace with Zantipi or a one-hand mace with shield, rares with Life and resists",
+        "result": "Swarm and Herald of Ice map. 75/75/75 resists before anything else."
+      },
+      {
+        "tier": "Starter (the PoB2 code, level 92), about 1,510 ex = 4.3 div of uniques and Zantipi at 2026-12-30 prices, plus rares",
+        "items": "Buy in this order: Gloomform + Nightscale (2 ex), Crown of Eyes (59), rares, Sacred Flame (150), Twisted Empyrean (1,228) with Zantipi (63)",
+        "result": "6,710 EHP, 75/75/75/40 resists, Spirit 142/200. Swarm 9,135, Herald 54,175, hammer 403,782 per hit."
+      },
+      {
+        "tier": "First upgrade: survival",
+        "items": "Flesh Crucible with Mind Over Matter (from 124 ex) in place of one Ruby",
+        "result": "11,521 EHP, Physical maximum hit 5,442, Chaos 8,992; hammer -4%. The Spirit pool falls to 170 because the reference's copy also rolled less Spirit (random), still enough."
+      },
+      {
+        "tier": "Second upgrade: damage",
+        "items": "Legacy of Twisted Empyrean rune in the mace (price not known), then Berserk once you can pay its Life loss",
+        "result": "Hammer 493,240 with the rune, 646,196 with the rune and Berserk (before the survival jewel). Spirit 172/200."
+      },
+      {
+        "tier": "Endgame of the ladder",
+        "items": "Mageblood (257,517 ex), Kalandra's Touch, Zerphi's Infamy",
+        "result": "Players' PoB2 hammer hits: 2.28M (Wurmlinger, no Mageblood) to 3.2M. Our starter is about a fifth of the lowest."
+      }
+    ],
+    "dontTake": [
+      "Do not take [[Chaos Inoculation]] at the start. In a test on this gear CI plus Mind Over Matter gave about 40% less EHP than Life plus Mind Over Matter. CI pays off with a much bigger Mana pool.",
+      "Do not sprint in weapon set 1: the swarm drops from 9,135 to under 800 per hit.",
+      "Do not turn on [[Berserk]] without a way to pay its Life loss.",
+      "[[Unwavering Stance]] (d=15) halves the Sprint speed bonus (<code>1.0.0</code> rework). It lowers self-Heavy Stun to 35% and stops Light Stun; take it only if you keep falling.",
+      "[[Resolute Technique]] removes crits, which [[Mana Remnants]] uses (most players crit little anyway).",
+      "Do not run all the reference's buffs at once: beeees reserves 232 Spirit of 174 with set 2 active.",
+      "Do not copy the reference's Flesh Crucible setup piece by piece: without that jewel its CI character has 3 EHP.",
+      "Do not use [[Parry]]: it is the shield's default skill in set 1 and takes no part in the loop."
+    ]
+  }
+}

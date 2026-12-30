@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-kaoms-roots-stationary-wake-autobomber",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Kaom's Roots: Crushing Pressure Stop-and-Go Mountain's Wake",
+  "short": "Build Crushing Pressure whenever you pause, then unleash rapid automatic Mountain's Wake slams the moment you move.",
+  "classes": [
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Master at Arms",
+    "Knight",
+    "Titan",
+    "Warbringer"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Pro Proof n=1 in builds.sqlite (Master at Arms L97 sc_trade, 11.5k EHP, wears luxury Mageblood — excluded from keyUniques). Cached Conquerors price: Kaom's Roots 5.0 ex (3-5 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Pro Proof",
+    "sc_trade",
+    "n=1",
+    "1.0.0 New",
+    "Auto-Slam"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Master at Arms L97 ref (11.5k EHP, Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nova1302-1718/%D0%94%D1%83%D0%BD%D0%BA%D0%B0%D0%BA%D0%9C%D0%B0%D0%BA%D0%9B%D0%B0%D1%83%D0%B4",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Kaom's Roots",
+    "Mountain's Wake",
+    "Gifts from Above",
+    "Runic Tempering"
+  ],
+  "keyUniques": [
+    "Kaom's Roots"
+  ],
+  "entities": [
+    "Duelist",
+    "Warrior",
+    "Master at Arms",
+    "Knight",
+    "Titan",
+    "Warbringer",
+    "Kaom's Roots",
+    "Mountain's Wake",
+    "Gifts from Above",
+    "Runic Tempering",
+    "Time of Need",
+    "Magnified Area II",
+    "Heft",
+    "Pure Brutality",
+    "Stun II",
+    "Unwavering Stance"
+  ],
+  "flow": [
+    [
+      "Stand still to load stacks",
+      "[[Kaom's Roots]] (5 ex) grants 1 Crushing Pressure every 0.25s while stationary (max 10)"
+    ],
+    [
+      "Move to fire automatic Slams",
+      "Consumes 1 stack every 0.20s while moving to trigger Level 19 [[Mountain's Wake]]"
+    ],
+    [
+      "Pair with stationary bonuses",
+      "[[Gifts from Above]] drops Consecrated Ground while standing still; [[Time of Need]] clears ailments"
+    ]
+  ],
+  "mechanics": [
+    "New in <code>1.0.0</code>, [[Kaom's Roots]] (<code>Monument Greaves</code>, 5 ex cached) packs <code>+302 max Life</code>, Knockback immunity, Light Stun immunity, Slow immunity, and a unique stop-and-go trigger: gain <code>1 Crushing Pressure</code> every 0.25s while stationary (cap 10), then fire Level 19 [[Mountain's Wake]] (<code>NonWeaponAttack</code>, <code>Slam</code>, <code>Physical</code>, <code>Area</code>, <code>ReserveInAllSets</code>) every <b>0.20s</b> when you move.",
+    "Because <code>Mountain's Wake</code> is a <code>NonWeaponAttack</code>, it works smoothly even alongside shield/retaliation setups like [[Runic Tempering]] or defensive casters. The live <code>Master at Arms</code> L97 snapshot links it with [[Magnified Area II]], [[Heft]], [[Pure Brutality]], and [[Stun II]]."
+  ],
+  "caveats": [
+    "<b>0% Movement Speed on boots:</b> [[Kaom's Roots]] sacrifices the boots Movement Speed slot (you stay slow-immune, not fast). Offset with Weapon/Skill movement tech or Sprint.",
+    "Reference character wears luxury <code>Mageblood</code> (excluded from <code>keyUniques</code>) and sits at only <code>11.5k EHP</code>; check Ele/Chaos Res caps and Bleed/Poison answers without relying on chase flasks.",
+    "Verify real clear flow and single-target DPS in game (<code>NonWeaponAttack</code> Slam scaling differs from weapon-based slams)."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 does not model stop-and-go Crushing Pressure uptime or Mountain's Wake trigger rhythm."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

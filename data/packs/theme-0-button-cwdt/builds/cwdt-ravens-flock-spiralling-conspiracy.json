@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-ravens-flock-spiralling-conspiracy",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Raven's Flock: Spiralling Conspiracy Lich",
+  "short": "A flock of mist ravens circles you and damages everything nearby while curse auras weaken it. You mostly walk.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Lich"
+  ],
+  "category": "staff",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Rare on ladder: 86 of 248,354 characters (0.03%) wear The Raven's Flock, all with Spiralling Conspiracy (poe.ninja, read 2026-12-30). Lich 38, Disciple of Varashta 11, Infernalist 10, Chronomancer 5, Abyssal Lich 4, Blood Mage 2, Ritualist 1. Affordable starter in PoB2 (L92, 30 Ravens, 10 Withered): 69,200 raven damage per second, 23,800 EHP, all four Resistances 75%. Not tested in game by us.",
+  "tags": [
+    "Off-Meta",
+    "Rare on Ladder",
+    "0-Button",
+    "DoT",
+    "Minion"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Sucodesaco (Lich L96, reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Sucodesaco-2360/Sucodesaco",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Hecate_Ravens (Lich L97, Chaos Inoculation)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/geminiscanon-4447/Hecate_Ravens",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: OldDaPa (Lich L97, Chaos Inoculation)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DaPaDaPa-3460/OldDaPa",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "The Raven's Flock",
+    "Spiralling Conspiracy",
+    "Ravenous Swarm",
+    "Blasphemy"
+  ],
+  "keyUniques": [
+    "The Raven's Flock"
+  ],
+  "entities": [
+    "Witch",
+    "Lich",
+    "The Raven's Flock",
+    "Spiralling Conspiracy",
+    "Ravenous Swarm",
+    "Blasphemy",
+    "Despair",
+    "Enfeeble",
+    "Withering Presence",
+    "Rupture the Soul",
+    "Gruelling Madness",
+    "Morior Invictus"
+  ],
+  "flow": [
+    [
+      "[[The Raven's Flock]] -> [[Spiralling Conspiracy]]",
+      "The flock circles you and deals damage over time in an area. It is one minion and it cannot be damaged."
+    ],
+    [
+      "Kills and rare or unique enemies",
+      "Ravens join: one per 1 Power slain, and on a timer while a rare or unique enemy is in your Presence. Up to 30."
+    ],
+    [
+      "[[Blasphemy]] + [[Despair]] + [[Enfeeble]]",
+      "Curse auras lower enemy Chaos Resistance and damage; the [[Lich]] makes cursed enemies explode."
+    ],
+    [
+      "Command: Mad Flight (optional)",
+      "Spend 10 Ravens on a burst attack; the circling aura is weaker until they return."
+    ]
+  ],
+  "mechanics": [
+    "[[The Raven's Flock]] (<code>Perching Staff</code>, level 65, 114 Intelligence) grants [[Spiralling Conspiracy]], 80-120% increased Minion Damage, 8-16% increased Cast Speed, 30-50% increased Spirit Reservation Efficiency and a 10-20% chance for minions to inflict [[Gruelling Madness]] on Hit.",
+    "Every active Raven gives 5% <b>more</b> damage over time and 5% more area, up to 30 Ravens: x2.5 damage with a full flock. poe.ninja does not set the count, so ladder DPS figures are for 0 Ravens.",
+    "Starter in PoB2 (10 Withered), raven damage per second: <b>27,700</b> at 0 Ravens, <b>41,500</b> at 10, <b>48,500</b> at 15, <b>55,300</b> at 20, <b>69,200</b> at 30. This is the whole flock.",
+    "[[Gruelling Madness]] comes only from minion <b>Hits</b>. The raven aura is damage over time and does not Hit, so in this setup the [[Ravenous Swarm]] swarms apply it (and Mad Flight attacks). Treat its slow as a side benefit.",
+    "[[Withering Disintegration]] says you deal no damage over time. The raven damage belongs to the minion, so PoB2 keeps it in full; your own [[Essence Drain]] and [[Contagion]] damage over time would be switched off. The starter does not take it, the opened ladder players do.",
+    "<b>Buttons:</b> none are required. Walk into the pack and keep enemies inside the circle. On a boss stay close, let the flock fill, then optionally Command Mad Flight. Turn on [[Ravenous Swarm]], [[Blasphemy]] and [[Withering Presence]] once.",
+    "<b>Budgets (starter):</b> Spirit 158 of 201 reserved (Swarm 30, two curses 60 each, Withering Presence 30, before efficiency). Str 79 of 64 (helmet), Dex 39 of 15 (supports), Int 169 of 157 (Spiralling Conspiracy level 20). Maximum hit: physical 10,500, Chaos 29,300.",
+    "<b>Defence:</b> Energy Shield + life + mana ([[Mind Over Matter]]), 75% Chaos Resistance, [[Enfeeble]]. Freeze: [[Nascent Hope]]. Stun: only the threshold from [[Dampening Shield]]. [[Morgana, the Storm Seer]] (d=17, allocated) prevents Electrocution. Bleeding: Staunching Charm."
+  ],
+  "caveats": [
+    "Everything depends on [[The Raven's Flock]]: [[Spiralling Conspiracy]] cannot come from a gem. Check that the copy you buy grants a high skill level; the numbers here assume level 20.",
+    "Ramp: a full flock takes about 24 s against a lone boss with the starter (one Raven every 800 ms at skill level 25; 1,050 ms at level 20). In maps, kills fill it.",
+    "The 69,200 figure assumes 10 Withered stacks. [[Withering Presence]] alone pulses about every 1.4 s with a duration of about 8 s, which suggests only 5-6 stacks: at 5 stacks PoB2 gives 56,600 (-18%). Not measured in game.",
+    "Open risk: [[Acute Affliction]] (+15% in PoB2) gives its bonus only to effects lasting 1 second or less. The raven aura has no duration and PoB2 counts it as 0; nobody has confirmed the bonus in game. The starter uses [[Swift Affliction II]].",
+    "No Bleeding immunity in this setup: use a Staunching Charm, or accept the risk. Maximum physical hit is only about 10,500.",
+    "Other ascendancies exist on the ladder (Disciple of Varashta, Infernalist, Chronomancer), but [[Lich]] is by far the most played. The opened Chronomancer characters were weaker (0.3k-53k DPS, 10-24k EHP) and nobody used [[Apex of the Moment]] or [[Heart of Ice]], so the old Chronomancer version was removed."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Morior, a +3 amulet and minion rings give 1.23x damage and 1.12x EHP at L92."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30 + PoB2 and live check 2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/cwdt-ravens-flock-spiralling-conspiracy.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Spiralling Conspiracy",
+        "role": "Main damage (69,200/s at 30 Ravens)",
+        "meta": "Granted by The Raven's Flock; weapon set 1 only; no button",
+        "coreGems": [
+          "Swift Affliction II",
+          "Chaos Mastery",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Dialla's Desire",
+          "Acute Affliction"
+        ],
+        "notes": "[[Swift Affliction II]]: 30% more damage over time, 10% less duration (removing it: -23.1%). Since 1.0.0 it also gives 30% more damaging ailment magnitude. [[Chaos Mastery]]: +1 level (-11.3% without). [[Magnified Area II]]: 45% increased area, no damage. [[Dialla's Desire]] is +12.4% but about 139 div in the cache of 2026-12-29: skip. [[Acute Affliction]] (renamed from Swift Affliction III in 1.0.0) is +15.4% in PoB2, but 30% less duration and an unconfirmed condition. Leave [[Concentrated Area]] out: it gives 50% less area and 0% raven damage in PoB2. [[Brutality II]] adds nothing and [[Pure Brutality]] destroys the damage because the ravens are mostly Chaos."
+      },
+      {
+        "name": "Command: Mad Flight",
+        "role": "Optional burst button",
+        "meta": "Command skill of the flock; 10 s cooldown",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Sends 10 Ravens through mirrors: 550% attack damage, mirrors last 5 s, the flock Hits every 0.12 s, 70% of Physical damage becomes Chaos. Its damage is not measured. At 30 Ravens it drops the aura from x2.5 to x2.0 (-20%). With a rare or unique enemy near you, 10 Ravens return in about 8 s at level 25, inside the cooldown. Use it when the flock is full; skip it when you need steady damage."
+      },
+      {
+        "name": "Ravenous Swarm",
+        "role": "Gruelling Madness, Poison, Armour Break",
+        "meta": "30 Spirit; automatic; both weapon sets",
+        "coreGems": [
+          "Withering Touch",
+          "Chaos Mastery",
+          "Deadly Poison II",
+          "Escalating Poison",
+          "Rage III"
+        ],
+        "altGems": [],
+        "notes": "5,700/s for <b>one</b> swarm in PoB2, up to 5 swarms at level 19-20. How their Poisons share the target's limit is not modelled, so do not multiply by 5. [[Deadly Poison II]]: 100% more Poison magnitude, 30% less Hit damage. [[Escalating Poison]]: +1 Poison, 20% less Poison duration. [[Rage III]]: attack speed while not at maximum Rage. [[Withering Touch]] has only a tiny Wither chance here; [[Chaos Mastery]] adds a level. 1.0.0: attacks 40% faster, permanent, 3-5 swarms at levels 4-20, breaks 3-127 Armour per attack. 1.0.0b/c fixed swarms freezing with +gem levels on the weapon and stacking on each other."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse auras: damage and defence",
+        "meta": "60 Spirit per curse before efficiency; both weapon sets",
+        "coreGems": [
+          "Despair",
+          "Enfeeble",
+          "Heightened Curse",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Temporal Chains"
+        ],
+        "notes": "[[Despair]] lowers Chaos Resistance (48% at level 19): without it -18.3% raven damage. [[Enfeeble]] makes enemies deal less damage (29% at level 19). Without both curses EHP falls from 23,800 to 19,500. [[Heightened Curse]]: 25% increased curse magnitude; [[Magnified Area II]]: larger aura. Curses must be level 18+ to work on level 82 monsters. 1.0.0, when cast by hand: [[Enfeeble]] lasts 8-9 s (was 6.2-7.4) and [[Temporal Chains]] 8.4-9 s (was 6.4-7.4)."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Withered on everything nearby",
+        "meta": "30 Spirit; aura",
+        "coreGems": [
+          "Chaos Mastery",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Since 1.0.0 each Withered makes the target take 5% increased damage over time, up to 10 stacks (before: 5% increased Chaos damage). Without any Withered the raven damage is 36% lower. [[Prolonged Duration II]]: 35% more duration, so more stacks stay up. [[Chaos Mastery]]: +1 level, slightly faster pulses."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon (two-handed staff)",
+        "tier": "Core",
+        "choice": "The Raven's Flock, normal copy",
+        "alt": "none",
+        "notes": "21 ex cheapest instant buyout, 3,202 listed (Trade2, 2026-12-30). Needs level 65 and 114 Int. Pick a high granted skill level. Reference copy has Xipocado's Soul Core of Dominion (40% more Command damage mod, for Mad Flight only: 0% to the aura) and two Perfect Body Runes (+150 Energy Shield, about 866 ex each in cache). Skip them at the start. No Shield or Focus is possible."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter, then first big upgrade",
+        "choice": "Rare Sacramental Robe: life, Energy Shield, +45 Spirit, Fire and Cold Resistance, 2 Greater Body Runes",
+        "alt": "Morior Invictus",
+        "notes": "Needs 121 Int. [[Morior Invictus]] is 1,500 ex (4.2 div, 2026-12-30): with a +3 amulet EHP goes 23,800 -> 27,900. Its Spirit, life and Resistances depend on filled sockets; the reference uses 4 Soul Cores of Citaqualotl (103 ex each, cache). No raven damage by itself. It needs 41 Dex and the starter has 39: add 2 Dex on a ring or amulet."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter, then damage upgrade",
+        "choice": "Runeforged Commander Greathelm with +2 to Level of all Minion Skills, life, Armour, Idol of Egrin",
+        "alt": "The same base corrupted for another +2 (reference)",
+        "notes": "Needs 64 Str (the only Strength requirement). [[Idol of Egrin]] (37 ex, cache): cursed enemies take 6% increased damage. The reference helmet has a corruption enchant of +2 on top of the +2 affix and adds 26% raven damage over the starter. Its price is not verified."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core slot",
+        "choice": "Amber Amulet: +Spirit, +2 Minion Skill levels, resistances, anoint Warlord Leader",
+        "alt": "+3 Minion Skill levels",
+        "notes": "[[Warlord Leader]] anoint (Fear, Fear, Paranoia): allies in your Presence deal 40% increased damage, 40% increased Presence area. Emotion prices not verified. The reference amulet is fractured Spirit, Sanctified, with a desecrated defence mod."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter",
+        "choice": "Rare gloves with life, Energy Shield and Resistances, Fenumus' Rune of Draining",
+        "alt": "Plaguefinger (7 ex) or Snake Idol (8 ex)",
+        "notes": "[[Fenumus' Rune of Draining]]: 20% increased Withered magnitude (price not in cache; [[Snake Idol]] instead is -5.4% damage). Normal [[Plaguefinger]] (2026-12-30: 7 ex) helps swarm Poison but adds nothing to the ravens and costs two Resistances. The reference copy has a Vaal outcome with +1 Chaos Skills, which a cheap copy lacks."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Resistances and mana",
+        "choice": "Life, mana (it protects you through Mind Over Matter), Fire/Cold and Chaos Resistance",
+        "alt": "Minion damage rings",
+        "notes": "The reference rings carry crafted 'Minions deal increased Damage' mods and add about 10%. Their desecrated 'if you've Hit Recently' line needs <b>you</b> to hit, which the ravens do not do."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Starter",
+        "choice": "Ornate Belt: life, mana, Resistances, 2 charm slots",
+        "alt": "Belt with +1 Minion Skill level",
+        "notes": "The reference's Command damage mod does nothing for the raven aura."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Starter",
+        "choice": "Sekhema Sandals: movement speed, life, Energy Shield, Resistances",
+        "alt": "Farrul's Rune of the Chase (64 ex)",
+        "notes": "Needs 108 Int. A freeze duration reduction suffix is a good swap."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Later",
+        "choice": "Sapphires: Minions deal damage, Withered magnitude, Energy Shield",
+        "alt": "Pale Sovereign's Demand (skip)",
+        "notes": "Put the best Sapphire into the [[Lich]] phylactery (100% increased effect). [[From Nothing]] is a later upgrade: only the copy that names [[Withering Disintegration]] is useful (it opens [[Dark Entries]] and [[Patient Barrier]] without a path). In the starter it adds about 6% raven damage; removing it cost the reference 10.5%. The 10 ex in the cache is the floor for a random keystone, and a Trade2 search on 2026-12-31 found no securable copy of this one: price unknown, so the starter does not use it. [[Pale Sovereign's Demand]] (3,621 ex, about 10 div, 2026-12-30) did not beat a plain Sapphire in the starter (-1.7%); the reference loses 4.9% without it. Reference Sapphires use Potent Liquid Ferocity for increased prefix effect (price not verified)."
+      },
+      {
+        "slot": "Charms and flasks",
+        "tier": "Starter",
+        "choice": "Nascent Hope (Freeze) and Staunching Charm (Bleeding)",
+        "alt": "Beira's Anguish (Ignite)",
+        "notes": "[[Nascent Hope]] about 9 ex and Beira's Anguish about 1 ex (cache). The reference's Lavianga's Spirits (about 566 ex, cache) is a luxury."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Lich ascendancy (in this order, our advice)",
+        "goal": "Second curse, explosions, mana, jewel",
+        "nodes": [
+          {
+            "name": "Incessant Cacophony",
+            "distance": "ascendancy",
+            "note": "Curses have infinite duration; +1 curse. Needed to run Despair and Enfeeble together."
+          },
+          {
+            "name": "Rupture the Soul",
+            "distance": "ascendancy",
+            "note": "Cursed enemies killed have a 33% chance to explode for a quarter of maximum life as Chaos (about 9,500-11,500 on average). Clear only."
+          },
+          {
+            "name": "Soulless Form",
+            "distance": "ascendancy",
+            "note": "10% of damage bypasses Energy Shield, no inherent mana regeneration, regenerate mana equal to 6% of maximum life per second."
+          },
+          {
+            "name": "Crystalline Phylactery",
+            "distance": "ascendancy",
+            "note": "A non-unique jewel socket with 100% increased effect; 50% more mana cost if you have no Energy Shield."
+          }
+        ]
+      },
+      {
+        "stage": "Early",
+        "goal": "Energy Shield and levels",
+        "nodes": [
+          {
+            "name": "Pure Energy",
+            "distance": "d=5",
+            "note": "30% increased maximum Energy Shield, +10 Int."
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "+10 Int for the staff requirement."
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": "d=7",
+            "note": "28% Energy Shield; 12% of it added to Stun and Ailment Thresholds."
+          },
+          {
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased Energy Shield, 10% reduced mana."
+          }
+        ]
+      },
+      {
+        "stage": "Mid",
+        "goal": "Curses, mana as a second pool",
+        "nodes": [
+          {
+            "name": "Zone of Control",
+            "distance": "d=12",
+            "note": "Larger and stronger curses; cursed enemies are slowed by 15%."
+          },
+          {
+            "name": "Heavy Buffer",
+            "distance": "d=13",
+            "note": "40% increased Energy Shield; 5% of damage bypasses it."
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "Damage is taken from mana before life; 50% less mana recovery rate."
+          },
+          {
+            "name": "Entropic Incarnation",
+            "distance": "d=16",
+            "note": "Minions gain 10% of Physical damage as extra Chaos."
+          },
+          {
+            "name": "Master of Hexes",
+            "distance": "d=16",
+            "note": "18% increased curse magnitudes."
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=16",
+            "note": "Not in the starter. Only an anchor for From Nothing: 0% raven damage in PoB2 for 2 points; its Chaos bonus can only help Hits."
+          }
+        ]
+      },
+      {
+        "stage": "Late",
+        "goal": "Skill levels and size",
+        "nodes": [
+          {
+            "name": "Gigantic Following",
+            "distance": "d=19",
+            "note": "Gigantic minions, 25% reduced minion reservation efficiency. Removing it costs about 17% raven damage in PoB2."
+          },
+          {
+            "name": "Dark Entries",
+            "distance": "d=20",
+            "note": "+1 to all Chaos Skills, raven flock included. Not in the starter: take it with From Nothing."
+          },
+          {
+            "name": "Bringer of Order",
+            "distance": "d=22",
+            "note": "Minions deal 20% increased damage."
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=15",
+            "note": "Only if you add Temporal Chains as a third curse; doubles curse activation delay."
+          }
+        ]
+      },
+      {
+        "stage": "Amulet anoint",
+        "goal": "Free notable",
+        "nodes": [
+          {
+            "name": "Warlord Leader",
+            "distance": "anoint",
+            "note": "Recipe: Fear, Fear, Paranoia."
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Before level 65",
+        "items": "Any levelling setup; Ravenous Swarm from level 10. The staff cannot be worn yet.",
+        "result": "The levelling path is not tested here."
+      },
+      {
+        "tier": "Maps, buy first",
+        "items": "1) The Raven's Flock (21 ex). 2) Body and amulet with Spirit. 3) Resistances to 75%. 4) +2 Minion Skill level helmet and amulet.",
+        "result": "PoB2 L92: 69,200/s at 30 Ravens, 23,800 EHP (2,255 life, 5,200 ES, 1,155 mana), Resistances 75/75/75/75. Rare prices not verified."
+      },
+      {
+        "tier": "First upgrade",
+        "items": "Morior Invictus (4.2 div) and a +3 amulet",
+        "result": "77,900/s (+12.4%), 27,900 EHP."
+      },
+      {
+        "tier": "Damage upgrade",
+        "items": "Add minion damage rings; then a helmet corrupted for +2 extra levels",
+        "result": "85,000/s and 27,000 EHP with rings; 107,300/s and 26,400 EHP with the helmet too. Prices not verified."
+      },
+      {
+        "tier": "Luxury",
+        "items": "Dialla's Desire, Pale Sovereign's Demand, Perfect Body Runes",
+        "result": "Poor value: Dialla's Desire is +12.4% for about 139 div. The level 96 reference in chase gear shows 228,700/s at 30 Ravens."
+      }
+    ],
+    "dontTake": [
+      "[[Chaos Inoculation]] (d=16) with this tree: maximum life becomes 1, so [[Soulless Form]] gives almost no mana regeneration. Two ladder players use it, but with gear built for Energy Shield only.",
+      "[[Essence Drain]] or [[Contagion]] for damage once you own [[Withering Disintegration]]: it turns your damage over time off. The reference keeps an Essence Drain link; its damage over time, and most of its supports, are wasted. It is left disabled in the PoB2 code.",
+      "[[Concentrated Area]] on the ravens: half the area (before other bonuses) and no damage gain in PoB2.",
+      "[[Pure Brutality]] on the ravens: their damage is mostly Chaos.",
+      "Judging the build by poe.ninja DPS: it is calculated with 0 Ravens.",
+      "Investing in Command damage for the circling flock: it only helps Mad Flight.",
+      "Counting on the raven aura to apply [[Gruelling Madness]]: it does not Hit.",
+      "[[Temporal Chains]] in the starter: it needs a third curse, a passive point ([[Whispers of Doom]]) and about 60 more Spirit than the starter body gives. PoB2 shows no damage or EHP gain (-2.2% for the node it replaces). Add it later for the slow."
+    ]
+  }
+}

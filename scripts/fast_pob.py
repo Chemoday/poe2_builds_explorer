@@ -122,6 +122,9 @@ class GameLookup:
     def close(self) -> None:
         self.con.close()
 
+    extra_points = 0  # passive points above level + 24
+    base_links: list[list[str]] = []  # gem groups of the reference player
+
     def unique(self, name: str) -> sqlite3.Row | None:
         row = self.con.execute("SELECT * FROM uniques WHERE name = ?", (name,)).fetchone()
         if row and self.base_item(row["base_type"]) is None:  # the database has only the item class as base: take PoB2's text
@@ -351,8 +354,14 @@ def build_item_text(
         brow = gl.base_item(base_type)
         if not brow:
             errors.append(f"[{slot_name}] base '{base_type}' of '{uname}' is not in the game data: PoB2 would equip nothing, give the item as raw text")
-        imps = [mid_roll_mod(x) for x in json.loads(urow["implicits_json"] or "[]")]
-        exps = [mid_roll_mod(x) for x in json.loads(urow["explicits_json"] or "[]")]
+        imps = [mid_roll_mod(grant_level(x, spec)) for x in json.loads(urow["implicits_json"] or "[]")]
+        exps = [mid_roll_mod(grant_level(x, spec)) for x in json.loads(urow["explicits_json"] or "[]")]
+        runes, enchants = rune_lines(spec, brow["item_class"], slot_name, gl, errors) if brow else ([], [])
+        # the database repeats some lines: a grant without a level (it would reset the skill to level 1) and a wrapped line in two halves
+        granted = [x.split("Grants Skill: ", 1)[1] for x in imps if "Grants Skill: " in x]
+        exps = [x for x in exps if not (x.startswith("Grants Skill: ") and any(g.endswith(x.split(": ", 1)[1]) for g in granted))]
+        exps = [x for i, x in enumerate(exps) if not (i + 1 < len(exps) and f"{x} {exps[i + 1]}" in exps) and not (i and f"{exps[i - 1]} {x}" in exps)]
+        imps = [re.sub(r"Has ([2-9]) Charm Slot$", r"Has \1 Charm Slots", x) for x in imps]
         rolls = spec.get("rolls") or {}
         for k, v in rolls.items():
             exps = [re.sub(r"\d+", str(v), e, count=1) if k.lower() in e.lower() else e for e in exps]
@@ -360,15 +369,20 @@ def build_item_text(
             props = json.loads(brow["properties_json"])
             if props.get("granted_skill") and not any("Grants Skill:" in x for x in imps):
                 imps.append(f"Grants Skill: {props['granted_skill']}")
+        if spec.get("enchant"):  # anoint
+            enchants.append(f"{{enchant}}{spec['enchant']}")
         # Pull LevelReq from base or unique
         lvl_req = urow["req_level"] or (brow["drop_level"] if brow else 0) or 0
         lines = ["Rarity: UNIQUE", uname, base_type]
         if spec.get("quality") is not None:
             lines.append(f"Quality: {int(spec['quality'])}")
+        if runes:
+            lines.append("Sockets: " + " ".join("S" for _ in runes))
+            lines += [f"Rune: {rn}" for rn in runes]
         if lvl_req:
             lines.append(f"LevelReq: {int(lvl_req)}")
-        lines.append(f"Implicits: {len(imps)}")
-        lines.extend(imps)
+        lines.append(f"Implicits: {len(enchants) + len(imps)}")
+        lines.extend(enchants + imps)
         lines.extend(exps)
         return "\n".join(lines), "set"
 
@@ -378,6 +392,8 @@ def build_item_text(
     if not brow:
         errors.append(f"[{slot_name}] unknown rare base: '{bname}'")
         return None, "remove"
+    if not brow["is_live_poe2"]:
+        errors.append(f"[{slot_name}] base '{bname}' does not drop in the live game")
     is_jewel = is_jewel or bname in JEWEL_BASES or brow["item_class"] == "Jewel"
     max_p = int(brow["max_prefixes"] or (2 if is_jewel else 3))
     max_s = int(brow["max_suffixes"] or (2 if is_jewel else 3))
@@ -386,23 +402,11 @@ def build_item_text(
     if len(prefixes) > max_p or len(suffixes) > max_s:
         errors.append(f"[{slot_name}] illegal rare '{bname}': {len(prefixes)}P/{len(suffixes)}S (max {max_p}P/{max_s}S)")
 
-    item_class = brow["item_class"]
-    runes = list(spec.get("runes") or [])
-    rune_enchants: list[str] = []
-    for rn in runes:
-        arow = gl.augment(rn)
-        if not arow:
-            errors.append(f"[{slot_name}] unknown rune/augment: '{rn}'")
-            continue
-        eff = _rune_effect(arow, item_class)
-        if eff:
-            rune_enchants.append(eff)
-
-    enchants = [f"{{enchant}}{{rune}}{ln}" for ln in _combine_rune_lines(rune_enchants)]
+    runes, enchants = rune_lines(spec, brow["item_class"], slot_name, gl, errors)
     if spec.get("enchant"):
         enchants.append(f"{{enchant}}{spec['enchant']}")
 
-    base_imps = [mid_roll_mod(x) for x in (spec["implicits"] if "implicits" in spec else json.loads(brow["implicits_json"] or "[]"))]
+    base_imps = [mid_roll_mod(grant_level(x, spec)) for x in (spec["implicits"] if "implicits" in spec else json.loads(brow["implicits_json"] or "[]"))]
     if spec.get("charmSlots") is not None:
         cs = int(spec["charmSlots"])
         base_imps.insert(0, f"Has {cs} Charm Slot" + ("s" if cs != 1 else ""))
@@ -430,6 +434,26 @@ def build_item_text(
     lines.extend(prefixes)
     lines.extend(suffixes)
     return "\n".join(lines), "set"
+
+
+def rune_lines(spec: dict[str, Any], item_class: str, slot_name: str, gl: GameLookup, errors: list[str]) -> tuple[list[str], list[str]]:
+    """(rune names, enchant lines of their combined effect) of an item spec."""
+    runes = list(spec.get("runes") or [])
+    effects: list[str] = []
+    for rn in runes:
+        arow = gl.augment(rn)
+        if not arow:
+            errors.append(f"[{slot_name}] unknown rune/augment: '{rn}'")
+            continue
+        eff = _rune_effect(arow, item_class)
+        if eff:
+            effects.append(eff)
+    return runes, [f"{{enchant}}{{rune}}{ln}" for ln in _combine_rune_lines(effects)]
+
+
+def grant_level(text: str, spec: dict[str, Any]) -> str:
+    """The level of a skill granted by an item follows the item level, it is not a roll: 19 unless `skillLevel` is given."""
+    return re.sub(r"(Grants Skill: Level )\(\d+-\d+\)", rf"\g<1>{int(spec.get('skillLevel', 19))}", text)
 
 
 def apply_stat_set_overrides(xml: str, overrides: list[list[Any]]) -> str:
@@ -491,6 +515,7 @@ def apply_recipe_to_xml(
                     if v:
                         inputs.append(f'<Input boolean="true" name="{k}"/>')
                 else:
+                    xml = re.sub(rf'<Input (?=[^>]*name="{re.escape(k)}")[^>]*/>\s*', "", xml)  # the later duplicate would win
                     inputs.append(f'<Input name="{k}" number="{v}"/>')
         xml = re.sub(r'(<ConfigSet id="1">)', r"\1" + "".join(inputs), xml, count=1)
 
@@ -738,11 +763,16 @@ def run_preflight_checks(
     build_el = root.find("Build")
     build_lvl = int(build_el.attrib.get("level", "1")) if build_el is not None else 1
     target_lvl = 82 if build_lvl >= 80 else (min(build_lvl, 78) if build_lvl >= 65 else build_lvl)
+    spent, points = tree_points(xml, gl.con)
+    points += gl.extra_points
+    if spent > points:
+        errors.append(f"[Tree] {spent} passive points spent, level {build_lvl} has {points}: drop {spent - points} (dropNodes)")
     smeta = gl.skill_meta_map()
 
     # 1. Charm Slots check
     belt_txt = final_slots.get("Belt", "")
-    charm_mod = re.search(r"Has (\d+) Charm Slot", belt_txt)
+    # "Has (1-2) Charm Slot" is an unrolled range, then the line "Charm Slots: N" has the real number
+    charm_mod = re.search(r"Has (\d+) Charm Slot", belt_txt) or re.search(r"Charm Slots: (\d+)", belt_txt)
     max_charms = 1 + (int(charm_mod.group(1)) if charm_mod else 0)
     active_charms = sum(
         1 for sl in root.findall("./Items/ItemSet/Slot")
@@ -792,7 +822,9 @@ def run_preflight_checks(
         if ok_sets:
             for sup in gems:
                 if sup not in actives and not any(sup in s for s in ok_sets):
-                    errors.append(f"[DEAD LINK G{idx}] '{sup}' cannot support '{' / '.join(actives)}'")
+                    known = any(actives[0] in v and sup in v for v in gl.base_links)  # a real player uses it: the game data may be incomplete
+                    (warnings if known else errors).append(f"[DEAD LINK{'?' if known else ''} G{idx}] '{sup}' cannot support '{' / '.join(actives)}'"
+                                                           + (" by the game data, but the reference uses it: test a variant without it" if known else ""))
 
         g_slot = sk.attrib.get("slot") or ""
         if w_class and active in wt_map and wt_map[active] is not None:
@@ -810,6 +842,21 @@ def parse_stats(xml: str) -> dict[str, Any]:
     for k, v in re.findall(r'<PlayerStat stat="([^"]*)" value="([^"]*)"', xml):
         out[k] = float(v) if re.match(r"^-?\d+(?:\.\d+)?$", v) else v
     return out
+
+
+def tree_points(xml: str, con: sqlite3.Connection) -> tuple[int, int]:
+    """(passive points spent, points a character of this level has). The limit level + 24 is measured: 209 of 362 sampled
+    players spend exactly that, more only with ascendancy bonuses (Oracle, Master at Arms, some Pathfinders).
+    Weapon set 1 and 2 share points, quest reward nodes and ascendancy nodes are free."""
+    spec = re.search(r"(?s)<Spec [^>]*>.*?</Spec>", xml)
+    if not spec:
+        return 0, 0
+    nodes = set((re.search(r'nodes="([^"]*)"', spec[0]) or ["", ""])[1].split(",")) - {""}
+    sets = [set(v.split(",")) & nodes for v in re.findall(r'<WeaponSet\d nodes="([^"]*)"', spec[0])]
+    free = {str(r[0]) for r in con.execute("SELECT node_id FROM passive_nodes WHERE is_ascendancy OR is_class_start OR is_free_allocate")}
+    main = nodes - free - set().union(*sets)
+    level = int((re.search(r'<Build [^>]*level="(\d+)"', xml) or ["", "1"])[1])
+    return len(main) + max((len(s - free) for s in sets), default=0), level + 24
 
 
 def gem_ids(name: str, pob_data: Path) -> dict[str, str]:
@@ -886,8 +933,14 @@ def private_cache() -> None:
 
 
 def damage(p: dict[str, Any]) -> float:
-    """What a probe is worth: the average hit, or the damage over time per second when that is larger (Ignite builds)."""
-    return max(p.get("AverageDamage", 0.0), p.get("TotalDotDPS", 0.0))
+    """What a probe is worth: the average hit, or the damage per second when that is larger (Ignite and minion builds)."""
+    return max(p.get("AverageDamage", 0.0), p.get("TotalDotDPS", 0.0), p.get("MinionDPS", 0.0))
+
+
+def minion_dps(export: str) -> float:
+    """Damage per second of ONE minion (hits and damage over time) of the main skill of an exported build."""
+    m = re.search(r'<MinionStat stat="CombinedDPS" value="([-\d.e+]+)"', export)
+    return round(float(m[1]), 2) if m else 0.0
 
 
 def split_probes(xml: str, probes: list[Any]) -> list[tuple[dict[str, int], list[int]]]:
@@ -911,6 +964,7 @@ def split_probes(xml: str, probes: list[Any]) -> list[tuple[dict[str, int], list
 def eval_probes_single_engine(svc: Any, xml: str, probes: list[Any], slot: str, lean: bool = False) -> tuple[dict[str, float], dict[str, Any], list[dict[str, Any]]]:
     """Load the build once per set of skill parts, then only switch the skill group (0.1 s instead of 2.4 s)."""
     names = group_skills(xml)
+    every = {n for v in names.values() for n in v}
     passes = split_probes(xml, probes)
     core: dict[str, float] = {}
     meta: dict[str, Any] = {}
@@ -924,7 +978,7 @@ def eval_probes_single_engine(svc: Any, xml: str, probes: list[Any], slot: str, 
             meta = {"class": st.class_name, "asc": st.ascendancy_name, "level": st.level, "warnings": list(st.import_warnings)}
         for n in members:
             label, group = str(probes[n][0]), int(probes[n][1])
-            want = names.get(group, [])
+            want = list(names.get(group, []))
 
             def ask(g: int, query: str) -> dict[str, Any]:
                 return svc.bridge.call("calc_breakdown", {"slot": slot, "query": query, "skillGroup": g, "limit": 1})
@@ -935,6 +989,8 @@ def eval_probes_single_engine(svc: Any, xml: str, probes: list[Any], slot: str, 
                     res = ask(g, "average")
                 except Exception:
                     continue
+                if g == group and res.get("activeSkillName") not in every:  # a skill that a support triggers has no gem of its own
+                    want.append(res.get("activeSkillName"))
                 if not want or res.get("activeSkillName") in want:
                     found = g
                     break
@@ -952,6 +1008,14 @@ def eval_probes_single_engine(svc: Any, xml: str, probes: list[Any], slot: str, 
             if row.get("TotalDPS", 0) and row.get("AverageDamage", 0) and row["TotalDPS"] < row["AverageDamage"]:
                 row["flag"] = "NO_TRIGGER_RATE"
             rows[n] = row
+        # minion damage is only in the export of a build whose main skill is that minion skill, so it needs its own load
+        for n in members:
+            row = rows[n]
+            if row["skill"] != "?" and not row.get("flag") and damage(row) <= 0:
+                svc.load_build(target, slot=slot, skill_group=row["group"])
+                dps = minion_dps(svc.export_build(slot, fmt="xml"))
+                if dps > 0:
+                    row["MinionDPS"] = dps
     return core, meta, [rows[n] for n in range(len(probes))]
 
 
@@ -1003,6 +1067,9 @@ def main() -> None:
     errors: list[str] = []
 
     try:
+        ref_spent, ref_points = tree_points(base_xml, gl.con)
+        gl.base_links = list(group_skills(base_xml).values())
+        gl.extra_points = max(0, ref_spent - ref_points)  # ascendancy bonuses the reference really has
         xml, final_slots = apply_recipe_to_xml(base_xml, recipe, gl, warnings, errors)
         req_sources = run_preflight_checks(xml, final_slots, gl, warnings, errors)
 
@@ -1109,7 +1176,7 @@ def main() -> None:
         flag = f" [{p['flag']}]" if p.get("flag") else ""
         lines.append(
             f"  probe {p['label']:<8} G{p['group']:<2} {p['skill']:<20} avg={p.get('AverageDamage',0):>10,.0f} {dot(p)}"
-            f"crit={p.get('CritChance',0):>4.1f}% cd={p.get('Cooldown',0):.2f}s{flag}"
+            f"{'minion=' + format(p['MinionDPS'], ',.0f') + '/s each ' if p.get('MinionDPS') else ''}crit={p.get('CritChance',0):>4.1f}% cd={p.get('Cooldown',0):.2f}s{flag}"
         )
     for v in result["variants"][:20]:
         if v.get("errors"):

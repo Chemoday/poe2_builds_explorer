@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-barrier-invocation-enemy-hit-engine",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Barrier Invocation: Enemy-Hit ES Trigger Engine",
+  "short": "Convert Energy Shield lost from enemy hits into automatic spell barrages paced by Ritual Cadence and Energy refunds.",
+  "classes": [
+    "Sorceress"
+  ],
+  "ascendancies": [
+    "Chronomancer",
+    "Disciple of Varashta"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/362 builds.sqlite rows run Barrier Invocation, 2026-12-29). Grounded in PoB2 Data/Skills/act_int.lua (30 Spirit, 0.2s CD, Enemy Hits only). Cached Conquerors prices: Collapsing Horizon 15.0 ex, Idol of the Martyr 22.6 ex, Greater Rune of Tithing 70.7-95.9 ex. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "CWDT",
+    "Invocation",
+    "Enemy Hits Only"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Barrier Invocation",
+    "Ritual Cadence",
+    "Collapsing Horizon",
+    "Phased Form"
+  ],
+  "keyUniques": [
+    "Collapsing Horizon"
+  ],
+  "entities": [
+    "Sorceress",
+    "Chronomancer",
+    "Disciple of Varashta",
+    "Barrier Invocation",
+    "Ritual Cadence",
+    "Collapsing Horizon",
+    "Idol of the Martyr",
+    "Greater Rune of Tithing",
+    "Phased Form",
+    "Dynamism",
+    "Evocational Practitioner",
+    "Invocated Efficiency",
+    "Energise",
+    "Comet",
+    "Heartbound Loop",
+    "Fireflower",
+    "Demon Stitcher",
+    "Convalescence"
+  ],
+  "flow": [
+    [
+      "Enemy hits damage ES",
+      "[[Barrier Invocation]] (30 Spirit, 0.2s CD) accumulates Energy only from Enemy Hits"
+    ],
+    [
+      "[[Ritual Cadence]] pacing",
+      "Auto-triggers stored spells every 2s at 50% less Energy (no manual button needed)"
+    ],
+    [
+      "Refund & Energy stacking",
+      "[[Collapsing Horizon]] (50% refund) + [[Energise]] (25% chance half) + [[Dynamism]] / [[Idol of the Martyr]]"
+    ]
+  ],
+  "mechanics": [
+    "PoB2 <code>act_int.lua</code> confirms [[Barrier Invocation]] reserves <b>30 Spirit</b> with a <b>0.2s cooldown</b> and can fire socketed spells <b>multiple times in one release</b> when enough Energy is stored (up to max Energy). Pairing [[Ritual Cadence]] makes it fully 0-button (triggers every 2s at 50% less Energy).",
+    "Stack Energy efficiency via [[Collapsing Horizon]] (15 ex, <code>Trigger skills refund half of Energy spent</code> + <code>+2-4 Elemental Skills</code>), [[Energise]] (25% chance half refund), [[Dynamism]] (+15% Meta Energy, +40% dmg), [[Evocational Practitioner]] (+25% Meta Energy on recent Crit), and optional [[Idol of the Martyr]] (22.6 ex, +40% Meta Energy at -25% Spirit) or [[Greater Rune of Tithing]] (~71-96 ex).",
+    "[[Chronomancer]]'s [[Phased Form]] (30% less dmg taken, 30% deferred 4s later) smooths incoming hits while [[Convalescence]] restarts ES recharge inside packs."
+  ],
+  "caveats": [
+    "<b>PoE1 CWDT myth busted:</b> [[Barrier Invocation]] strictly states <i>when your Energy Shield is damaged by <b>Enemy Hits</b></i>. Self-damage uniques ([[Heartbound Loop]], [[Fireflower]], [[Demon Stitcher]]) should <b>not</b> be assumed to generate Energy — verify in game before buying loop gear.",
+    "[[Ritual Cadence]] stops Energy generation <i>while triggering</i>, limiting peak burst cadence vs manual button presses; also check Chaos (2x damage to ES) and Bleed/Poison bypass.",
+    "Expands on <code>sorc-13-ritual-cadence-barrier-elemental-invocation-disc</code> with exact <code>act_int.lua</code> numbers and Energy-refund gearing."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "Trigger rate depends on incoming enemy hit frequency, which PoB2 cannot simulate."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

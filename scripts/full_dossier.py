@@ -239,6 +239,7 @@ if nf.is_file():
     for n in seen_names:
         if n in asc or n in (card.get("classes") or []) or len(n) < 5: continue
         for r in nd.execute("select patch,body from changes where patch like '1.%' and instr(body,?)>0", (n,)):
+            if "granted by the Advanced Thaumaturgy" in r["body"] and "Gemling Legionnaire" not in asc: continue  # alternate quality of one ascendancy, not the gem
             if "mods found on Prospero's Coin" in r["body"] and n != "Prospero's Coin": continue  # the notable's own numbers did not change
             tail = r["body"].split(" > "); b = tail[-1]
             if not about(n, b):
@@ -377,7 +378,7 @@ if xml and not A.no_pob:
         FACT["frozen"] = bool(fz)
         if fz: x0 = x0.replace('<ConfigSet id="1">', '<ConfigSet id="1"><Input boolean="true" name="conditionEnemyFrozen"/>', 1)
         for i, act, sup, st, src, a_ in [(g[0], g[1], g[2], g[3], g[4], a) for g in groups for a in g[1][:2]]:
-            for e in [e for e in eff.get(a_[0], []) if (lv(e, 20).get("attack_damage_pct") or lv(e, 20).get("damage_effectiveness") or any(re.search(r"base_\w*damage", k) for k in lv(e, 20).get("stats") or {}))][:1]:
+            for e in [e for e in eff.get(a_[0], []) if (lv(e, 20).get("attack_damage_pct") or lv(e, 20).get("damage_effectiveness") or any(re.search(r"base_\w*damage", k) for k in lv(e, 20).get("stats") or {}) or "CreatesMinion" in (e["skill_types_json"] or ""))][:1]:
                 sets = [s for s in J(e["stat_sets_json"])]
                 for k, ss in enumerate(sets[:3], 1):
                     what.append((i, a_, e, k, ss, st))
@@ -385,7 +386,8 @@ if xml and not A.no_pob:
         jobs = [(x0, [["x", w[0], [[w[2]["skill_id"], k]] if k > 1 else []] for w in what if w[3] == k]) for k in passes]
         got = {(k, n): r for k, res in zip(passes, fast_pob.eval_parallel(jobs, lean=True)) for n, r in enumerate(res[2])}; seen_k = collections.Counter()
         for i, a_, e, k, ss, st in what:
-            row = got[(k, seen_k[k])]; seen_k[k] += 1; v = 0 if "WRONG" in row.get("flag", "") else row.get("AverageDamage", 0); dot = 0 if "WRONG" in row.get("flag", "") else row.get("TotalDotDPS", 0)
+            row = got[(k, seen_k[k])]; seen_k[k] += 1; v = 0 if "WRONG" in row.get("flag", "") else row.get("AverageDamage", 0); dot = 0 if "WRONG" in row.get("flag", "") else row.get("TotalDotDPS", 0); mi = 0 if "WRONG" in row.get("flag", "") else row.get("MinionDPS", 0)
+            if mi: FACT["hits"].append([mi, i, a_[0], [[e["skill_id"], k]] if k > 1 else [], st]); H.append(f"{a_[0]}: {mi:,.0f} damage over time or hits per second of ONE minion (group {i}, part {k})"); continue
             if v or dot > 1000: FACT["hits"].append([max(v, dot), i, f"{a_[0]}{' ' + ss['label'] if ss.get('label') else ''}", [[e["skill_id"], k]] if k > 1 else [], st])
             if v or dot > 1000: H.append(f"{a_[0]}{' / ' + ss['label'] if ss.get('label') else ''}: {v:,.0f} average hit" + (f" + {dot:,.0f} damage over time per second (Ignite {row.get('IgniteDPS', 0):,.0f})" if dot > 1000 else "") + f" (group {i}, part {k})")
         H = sorted(H, key=lambda s: -max(float(x.replace(",", "")) for x in re.findall(r"([\d,]+) (?:average|damage over)", s)))

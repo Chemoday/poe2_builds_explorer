@@ -63,7 +63,7 @@ def rare(body, slot):
                 else: notes.append(f"{slot}: rune {n} ({price[n]:.0f} ex) left out")
             else: ru.append(n)
     if ru: o["runes"] = ru
-    ch = next((int(m[1]) for x in L if (m := re.search(r"Has (\d) Charm Slot", x))), None)
+    ch = next((int(m[1] or m[2]) for x in L if (m := re.search(r"Has (\d) Charm Slot|Charm Slots: (\d)", x))), None)
     if slot == "Belt" and ch is not None: o["charmSlots"] = ch
     an = next((re.sub(r"\{[^}]*\}", "", x) for x in L if "Allocates " in x), None)
     if an: o["enchant"] = an
@@ -72,7 +72,11 @@ def rare(body, slot):
 
 for m in re.finditer(r'<Slot [^>]*?itemId="([1-9]\d*)"[^>]*?name="([^"]*)"', (re.search(r"(?s)<ItemSet .*?</ItemSet>", xml) or [xml])[0]):
     s = html.unescape(m[2])
-    if not s.startswith(("Flask", "Charm")) and "Jewel" not in s and m[1] in items: recipe_items[s] = rare(items[m[1]], s)
+    if s.startswith(("Flask", "Charm")):  # unique flasks and charms of the reference do not belong to a starter
+        L = [x.strip() for x in html.unescape(items.get(m[1], "")).strip().split("\n")]
+        if L[0].endswith("UNIQUE") and price.get(L[1], 0) > 20:
+            recipe_items[s] = {"normal": L[2]}; notes.append(f"{s}: {L[1]} ({price[L[1]]:.0f} ex) replaced by an ordinary {L[2]}")
+    elif not s.startswith(("Flask", "Charm")) and "Jewel" not in s and m[1] in items: recipe_items[s] = rare(items[m[1]], s)
     elif "Jewel" in s: recipe_items[s] = "remove"
 for i, n in re.findall(r'<Socket itemId="([1-9]\d*)" nodeId="(\d+)"', xml):
     if i in items: jewels[n] = rare(items[i], f"jewel:{n}")
@@ -84,12 +88,29 @@ adj = defaultdict(set)
 for i in N:
     for j in json.loads(N[i]["connections_json"] or "[]"): adj[i].add(str(j)); adj[str(j)].add(i)
 attr = {n for v in re.findall(r'(?:dex|int|str)Nodes="([^"]*)"', xml) for n in v.split(",")}
-drop = []; need = max(0, int(F["level"]) - A.level)
+spent, points = fp.tree_points(xml, db); extra = max(0, spent - points); drop = []; need = max(0, spent - extra - (A.level + 24))
+
+
+def branches(left):
+    """Whole branches from a leaf inwards that can go: no weapon set points, jewels, keystones or class nodes."""
+    out = []
+    bad = lambda i: i in wset or i in jewels or any(N[i][k] for k in ("is_keystone", "is_ascendancy", "is_jewel_socket", "is_class_start"))
+    for i in sorted(left & set(N)):
+        ch, cur = [], i
+        while not bad(cur) and len(adj[cur] & (left - set(ch))) == 1 and len(ch) < 8:
+            ch.append(cur); cur = next(iter(adj[cur] & (left - set(ch))))
+        if ch: out.append(ch)
+    return out
+
+
 while len(drop) < need:
-    left = taken - set(drop)
-    c = [i for i in left if i in N and i not in wset and i not in jewels and not any(N[i][k] for k in ("is_notable", "is_keystone", "is_ascendancy", "is_jewel_socket", "is_class_start")) and len(adj[i] & left) == 1]
-    if not c: notes.append("no more free leaf nodes; level kept higher than the tree allows"); break
-    c.sort(key=lambda i: (i in attr, i)); drop.append(c[0])
+    left = taken - set(drop); rest = need - len(drop)
+    # cut a prefix of a branch: few notables lost per point, attribute nodes last
+    c = [ch[:k] for ch in branches(left) for k in range(1, min(rest, len(ch)) + 1)]
+    if not c: notes.append(f"tree is {rest} points over the limit of level {A.level}: choose dropNodes by hand"); break
+    c.sort(key=lambda ch: (sum(bool(N[i]["is_notable"]) for i in ch) / len(ch), sum(i in attr for i in ch), -len(ch), ch)); drop += c[0]
+    names = [N[i]["name"] for i in c[0] if N[i]["is_notable"]]
+    if names: notes.append(f"dropped the branch of {', '.join(names)} ({len(c[0])} points) for level {A.level}: compare other branches as variants")
 
 hits = sorted(F["hits"], reverse=True); own = [h for h in hits if any(h[2].startswith(n) for n in F.get("names", []))]
 top = (own or hits or [[0, 1, "main", [], "12"]])[0]; hits = (own[:4] + [h for h in hits if h not in own])[:6]  # the card's own skill first, then the biggest hits
@@ -102,13 +123,13 @@ elif "Trap" in top[2] and "Trap" in str(recipe_items.get("Weapon 1 Swap")): ws =
 cfg = [n for n in re.findall(r'<Input boolean="true" name="([^"]*)"', xml)]
 if F["frozen"] and "conditionEnemyFrozen" not in cfg: cfg.append("conditionEnemyFrozen")
 R = {"base": str(D / "ref.xml"), "level": min(A.level, int(F["level"])), "weaponSet": int(ws), "mainSocketGroup": top[1], "config": cfg, "dropNodes": drop, "gemLevelCap": 19,
-     "skillEdits": [{"op": "remove", "group": g, "gem": n} for n, _ in F["dead"] for g, _, s in F["groups"] if n in s],
+     "skillEdits": [],
      "items": recipe_items, "jewels": jewels, "probes": [[h[2][:24], h[1], h[3]] for h in hits] or [["main", 1]], "variants": []}
 
 # engine: fill resistances and attributes
 fp.private_cache()
 from poe2brain.pob.service import get_default_build_service
-svc = get_default_build_service(); gl = fp.GameLookup(fp.DEFAULT_DB, fp.DEFAULT_POB_DATA)
+svc = get_default_build_service(); gl = fp.GameLookup(fp.DEFAULT_DB, fp.DEFAULT_POB_DATA); gl.extra_points = extra; gl.base_links = list(fp.group_skills(xml).values())
 ORDER = ["Belt", "Ring 1", "Ring 2", "Boots", "Gloves", "Helmet", "Body Armour", "Amulet"]
 ARMOUR = ["Body Armour", "Helmet", "Gloves", "Boots"]
 RUNE = {"Fire": "Greater Desert Rune", "Cold": "Greater Glacial Rune", "Lightning": "Greater Storm Rune", "Strength": "Greater Robust Rune", "Dexterity": "Greater Adept Rune", "Intelligence": "Greater Resolve Rune"}

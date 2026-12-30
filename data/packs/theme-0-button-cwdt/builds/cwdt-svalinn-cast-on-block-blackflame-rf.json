@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-svalinn-cast-on-block-blackflame-rf",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Svalinn Block Radiance: Chaos Ignite Walker",
+  "short": "Walk into packs: your helmet's Radiance sets them on Chaos fire while a Lucky Block shield keeps you up.",
+  "classes": [
+    "Huntress"
+  ],
+  "ascendancies": [
+    "Ritualist"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "chaos",
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Meta, not a sleeper (poe.ninja, Conquerors of Wraeclast softcore trade, read 2026-12-31): Cast on Block is used by 1,455 of 15,490 Ritualists (9%); 1,284 wear Svalinn + Radiant Grief + Fireflower, 766 of them with Runeseeker's Call and 518 without. Damage is the Radiance Ignite, not Contagion. PoB2 affordable starter (L91): 185,843 Ignite DPS per enemy inside the radius, 22,754 EHP. Reference MUIMUI_Conquerors (L91): 550,412 and 32,825 EHP. Not tested in game.",
+  "tags": [
+    "League Meta",
+    "sc_trade",
+    "Ignite",
+    "Block"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: MUIMUI_Conquerors",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Planetarian11-5466/MUIMUI_Conquerors",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: sizzlingaoe (L97, rare body armour)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nivam_tekaya-9533/sizzlingaoe",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Juirsalist (L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Juirs-6978/Juirsalist",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Radiant Grief",
+    "Radiance",
+    "Blackflame",
+    "Svalinn"
+  ],
+  "keyUniques": [
+    "Radiant Grief",
+    "Blackflame",
+    "Svalinn",
+    "Fireflower",
+    "Solerai's Radiance"
+  ],
+  "entities": [
+    "Huntress",
+    "Ritualist",
+    "Radiant Grief",
+    "Radiance",
+    "Blackflame",
+    "Svalinn",
+    "Cast on Block",
+    "Contagion",
+    "Fireflower",
+    "Solerai's Radiance",
+    "Blazing Glare",
+    "Raise Shield",
+    "Withering Presence",
+    "Blasphemy",
+    "Despair",
+    "Elemental Conflux",
+    "Impurity",
+    "Flameblast",
+    "Duskblight",
+    "Morior Invictus",
+    "Runeseeker's Call",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Unfurled Finger",
+    "Mystic Attunement",
+    "Intricate Sigils",
+    "Mind Phylacteries",
+    "Magnum Opus",
+    "Iron Reflexes",
+    "Self Immolation",
+    "Molten Carapace",
+    "Scouring Flame",
+    "Swift Affliction II",
+    "Ignite III",
+    "Fire Mastery",
+    "Eternal Flame II"
+  ],
+  "flow": [
+    [
+      "[[Radiant Grief]] -> [[Radiance]]",
+      "A persistent helmet skill Ignites enemies around you. This is the damage. Larger Light Radius means a larger area and a stronger Ignite."
+    ],
+    [
+      "[[Blackflame]] + [[Despair]] + [[Withering Presence]]",
+      "The Ignite deals Chaos damage, the curse aura lowers Chaos Resistance, and Withered raises damage over time taken."
+    ],
+    [
+      "[[Svalinn]] -> [[Cast on Block]] + [[Contagion]]",
+      "Lucky Block is the defence. Blocks charge Contagion, which helps spread effects through packs but deals almost no damage itself."
+    ],
+    [
+      "Hit taken -> [[Blazing Glare]]",
+      "The belt answers with a Fire Nova that Blinds. It is the second damage source."
+    ]
+  ],
+  "mechanics": [
+    "<b>Damage split (PoB2, affordable starter):</b> [[Radiance]] 185,843 Ignite damage per second; [[Flameblast]] 91,213 Ignite or 8,826 per hit (not additive: plan on one Ignite per enemy, stacking rules not verified); [[Blazing Glare]] 15,660 average hit on a 0.73 s cooldown; [[Contagion]] near zero (236-486 per second on the opened live players).",
+    "[[Radiance]] is damage over time that stays on enemies near you, so its number can be read as DPS, but only inside the radius (base 2.4 metres, scaled by Light Radius) and at full debuffs: 10 Withered, [[Despair]] applied, one Rare or Unique nearby.",
+    "[[Blackflame]]: Ignite deals Chaos instead of Fire damage, 80-100% increased Ignite Magnitude, 60-75% reduced Ignite Duration, Withered does not expire on enemies you Ignite. Since 1.0.0 Withered also raises only Fire <i>Hit</i> damage taken (before: all Fire damage).",
+    "Difference from <code>cwdt-radiant-grief-fireflower-bijouborne-charm-loop</code>: same Ignite engine, but this is the tank version with [[Svalinn]] and Lucky Block instead of the charm loop.",
+    "<b>Buttons:</b> 1) In town or at map start switch on [[Radiance]], [[Withering Presence]], [[Blasphemy]] + [[Despair]], [[Elemental Conflux]], [[Impurity]] and [[Cast on Block]]. 2) Walk into packs and stay close; [[Contagion]] and [[Blazing Glare]] fire by themselves. 3) On bosses stay inside the radius, let the curse and Withered build, hold [[Raise Shield]] for blockable hits and dodge-roll the red ones. 4) Optionally channel [[Flameblast]] in safe windows. Everything uses weapon set 1.",
+    "<b>Defence:</b> Lucky Block rolls the chance twice; PoB2 shows 75% effective against attacks and 50% against spells on the reference. A Blocked Hit deals only the Svalinn share (0-20% by roll) but you still take its Stun. You cannot Block while Stunned or Frozen. Bleeding: Staunching Charm. Freeze: add Thawing Charm. Stun: [[Raise Shield]] prevents Light Stun from blocked hits; Heavy Stun is still possible.",
+    "<b>Budgets (starter PoB2):</b> Spirit 145 of 163 ([[Withering Presence]] 30, [[Blasphemy]] 55 at 20% quality, [[Elemental Conflux]] 60). Str 92 of 110 (Champion Cuirass), Dex 45 of 46 ([[Duskblight]]), Int 147 of 163 ([[Contagion]] level 19). Maximum hit: Physical 3,740, Chaos 12,309. PoB2 ticks: Been Hit Recently, enemy Ignited, 10 Withered, one Rare or Unique nearby; the extra Bleeding, Chilled and Crit ticks of the reference change nothing on the starter.",
+    "<b>Odd mods on the reference:</b> wand with a fractured Curse Magnitude and a crafted Intelligence; a crafted and a desecrated Lightning Resistance on the rings; desecrated Decay modifiers on gloves; catalysts on rings and amulet; five sockets on the corrupted Morior. None is needed for the starter."
+  ],
+  "caveats": [
+    "<b>Low Physical maximum hit:</b> 3,740 on the starter, 4,272 on the reference. Lucky Block is a chance, not a cap: unblockable boss skills and damage over time go through.",
+    "[[Fireflower]] deals 100 Fire damage to you on every enemy you Ignite. Keep Fire Resistance at 75% and a Life Flask: the starter has no Life regeneration in PoB2. The game texts do not call it a Hit, so do not count on it to trigger [[Blazing Glare]] (not verified in game).",
+    "The reference tree has [[Self Immolation]] (your Ignites are reflected back to you). PoB2 does not price the damage of your own reflected Ignite; it is not verified. Allocate it last.",
+    "About 60% of the Svalinn + Radiant Grief + Fireflower players wear [[Runeseeker's Call]] (137,542 ex, about 390 div on 2026-12-31). The guide does not need it; it is not priced against a rare here.",
+    "PoB2 does not model trigger rates of [[Cast on Block]] or [[Blazing Glare]], the ramp of Withered, or the spread by [[Contagion]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 1
+  },
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Morior Invictus and the reference wand and gloves give +49% Ignite and +36% EHP; rare prices not verified."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/cwdt-svalinn-cast-on-block-blackflame-rf.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Radiance",
+        "role": "Main damage",
+        "meta": "Persistent, granted by Radiant Grief, weapon set 1",
+        "coreGems": [
+          "Scouring Flame",
+          "Swift Affliction II",
+          "Ignite III",
+          "Fire Mastery",
+          "Eternal Flame II"
+        ],
+        "altGems": [],
+        "notes": "Turn it on once. [[Scouring Flame]]: 50% more Ignite Magnitude (-33% damage without it on the reference); it adds a Runic Ward cost that matters little on a skill you never recast. [[Swift Affliction II]]: 30% more Magnitude, shorter duration (-23%). [[Ignite III]]: Ignites deal damage 30% faster (-14.5%); its Flammability half does nothing, Radiance already Ignites. [[Fire Mastery]]: +1 level (-14%). [[Eternal Flame II]]: 100% longer Ignite, 0% on the sheet, but it offsets the shortening from Blackflame and Swift Affliction."
+      },
+      {
+        "name": "Cast on Block",
+        "role": "Utility trigger",
+        "meta": "Granted by Svalinn, fires when you Block",
+        "coreGems": [
+          "Contagion",
+          "Magnified Area II",
+          "Boundless Energy II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "[[Contagion]] spreads itself, Curses and other Chaos damage-over-time debuffs when its target dies; whether that carries the Blackflame Ignite is not verified in game. [[Magnified Area II]]: 45% more area. [[Boundless Energy II]]: 45% increased Energy, so it triggers sooner. [[Prolonged Duration II]]: 35% longer. Do not count its damage."
+      },
+      {
+        "name": "Blazing Glare",
+        "role": "Second damage and Blind",
+        "meta": "Triggers when you are Hit; granted by Solerai's Radiance",
+        "coreGems": [
+          "Elemental Focus",
+          "Controlled Destruction",
+          "Magnified Area II",
+          "Cooldown Recovery II",
+          "Zenith II"
+        ],
+        "altGems": [],
+        "notes": "[[Elemental Focus]]: 25% more, cannot inflict Elemental Ailments (fine, Radiance does the Igniting). [[Controlled Destruction]]: 30% more Hit damage, no Critical Hits. [[Magnified Area II]]: wider Blind. [[Cooldown Recovery II]]: 40% increased Cooldown Recovery (1 s base). [[Zenith II]]: 30% more only above 90% Mana, which charm use through Mind Phylacteries takes away. Blind also makes your Ignites on those targets deal damage 80-100% faster (belt)."
+      },
+      {
+        "name": "Despair",
+        "role": "Curse aura",
+        "meta": "Reserved through Blasphemy",
+        "coreGems": [
+          "Blasphemy",
+          "Magnified Area II",
+          "Ritualistic Curse",
+          "Hex Bloom"
+        ],
+        "altGems": [],
+        "notes": "Lowers Chaos Resistance, which the converted Ignite uses: -16% damage without it. [[Ritualistic Curse]]: 50% more area but the zone takes 30% longer. [[Hex Bloom]]: spreads the Curse on death. Use gem level 18+ (level 17 stops at enemy level 78)."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Debuff aura",
+        "meta": "Persistent, 30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Chaos Mastery"
+        ],
+        "altGems": [],
+        "notes": "Applies Withered in your Presence over time, up to 10 stacks of 5% increased damage over time taken. Blackflame stops them expiring on Ignited enemies."
+      },
+      {
+        "name": "Elemental Conflux",
+        "role": "Damage buff",
+        "meta": "Persistent, 60 Spirit",
+        "coreGems": [
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "Greatly more damage of one random element at a time. PoB2 uses the average (-20% without it); in play your Ignite swings up and down as the element changes."
+      },
+      {
+        "name": "Impurity",
+        "role": "Chaos Resistance aura",
+        "meta": "Granted by Duskblight",
+        "coreGems": [
+          "Chaos Mastery"
+        ],
+        "altGems": [],
+        "notes": "Turn it on once."
+      },
+      {
+        "name": "Flameblast",
+        "role": "Optional boss button",
+        "meta": "Channelled, only a third of ladder players use it",
+        "coreGems": [
+          "Searing Flame III",
+          "Eternal Flame II",
+          "Ancestral Inferno",
+          "Swift Affliction II",
+          "Controlled Destruction"
+        ],
+        "altGems": [],
+        "notes": "[[Searing Flame III]]: 150% more Ignite Magnitude, 40% less Hit damage. [[Ancestral Inferno]]: Ancestral Boost at most once every 6 s. Its Ignite (91,213) is weaker than Radiance, so skip it while Radiance holds the boss. Flameblast has no cooldown since 1.0.0."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Helmet",
+        "tier": "Core, buy first",
+        "choice": "[[Radiant Grief]] (1 ex)",
+        "alt": "none",
+        "notes": "Grants [[Radiance]]. +25-35% Fire Resistance, +30-50 Life, 30% Light Radius that also scales Ignite Magnitude and area. Reference rune: Idol of Egrin (33 ex). Needs 25 Dex."
+      },
+      {
+        "slot": "Ring 3",
+        "tier": "Core, buy first",
+        "choice": "[[Blackflame]] (4 chaos, Rengo3#1354, 2026-12-31)",
+        "alt": "none",
+        "notes": "Without it the Ignite loses 68% on the reference. Needs the [[Unfurled Finger]] ring slot."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core, buy first",
+        "choice": "[[Fireflower]] +4 Fire Skills (from 11 chaos, fleg123#7573)",
+        "alt": "+3 (3 chaos, Hyperchase#7721, or 55 ex); 2026-12-31",
+        "notes": "-60% damage without it. +10-15 Spirit. Anoint [[Magnum Opus]]. The starter code uses an ordinary +4 copy; +3 loses 26% damage, the reference's corrupted and catalysed copy adds 16%."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core, buy first",
+        "choice": "[[Solerai's Radiance]] (15 ex cached)",
+        "alt": "none",
+        "notes": "Grants [[Blazing Glare]], +30-50% Fire Resistance, Charm Slots (take a 2-slot copy), Blinded targets cannot inflict Damaging Ailments."
+      },
+      {
+        "slot": "Weapon 2",
+        "tier": "Core defence",
+        "choice": "[[Svalinn]] from 2 div, 16% damage taken from Blocked Hits (YoungFox1703#7573, 2026-12-31)",
+        "alt": "5 div with 7% (Joeso#3293). Lower is better",
+        "notes": "Grants [[Raise Shield]] and [[Cast on Block]]; Block is Lucky. PoB2 uses a middle damage-taken roll, not the listed one. Two Ox Idols (17 ex each) add Block chance. Needs 64 Str."
+      },
+      {
+        "slot": "Weapon 1",
+        "tier": "Rare, buy second",
+        "choice": "Any wand with 'Gain % of Damage as Extra Fire', a second extra Cold or Lightning line, more Spell Damage and Light Radius (1 ex: Ringold#4524 Frigid Wand, Trade2 2026-12-31)",
+        "alt": "Reference wand: +27% Radiance in PoB2 (price not verified)",
+        "notes": "A rare wand is half of the reference's damage (-50% with no wand). Runes: Greater Desert Rune, Passion of Aldur (10 ex; turns the wand's Cold and Lightning modifiers into Fire, +4% here). The skill granted by the wand is not used."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Champion Cuirass: +47-50 Spirit, +160-179 Life, % Armour, Cold and Lightning Resistance, Armour applies to Elemental; 2 Greater Body Runes",
+        "alt": "[[Morior Invictus]] from 3 div (shialedank#3190, 2026-12-31)",
+        "notes": "The Spirit prefix is mandatory: without it the reservations do not fit. The reference Morior has, per filled socket, +10-14 Spirit, 15-20% reduced Critical Damage Bonus of Hits against you and +8-10% all Elemental Resistances, on 5 sockets. In PoB2 it changes damage by 0% and raises EHP from 22,754 to 27,024 with four Greater Body Runes. These lines are random: read them before buying."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Rare",
+        "choice": "Ornate Gauntlets: Life, % Armour and Evasion, Cold and Chaos Resistance, Intelligence (needed for [[Contagion]])",
+        "alt": "Reference gloves: +17% Radiance",
+        "notes": "The reference gloves carry desecrated Decay modifiers (faster Ailments, Ignite Magnitude), enabled by Katla's Gloom (220 ex). Starter runes: Courtesan Mannan's Rune of Cruelty, Greater Desert Rune."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Cheap unique",
+        "choice": "[[Duskblight]] (1 ex cached)",
+        "alt": "rare Life / Movement Speed boots",
+        "notes": "Grants [[Impurity]], movement speed, Light Radius, Armour against Chaos. Needs 45 Str and 45 Dex: the only Dex requirement to watch. Reference rune Farrul's Rune of the Chase (64 ex) is optional."
+      },
+      {
+        "slot": "Ring 1 and Ring 2",
+        "tier": "Rare",
+        "choice": "Sapphire and Topaz Ring: Life, Fire Damage, Resistances, 10% Light Radius",
+        "alt": "Chaos Resistance where Fire, Cold and Lightning are capped",
+        "notes": "Light Radius rolls are damage here."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Cheap",
+        "choice": "4 Ruby jewels with Fire, Elemental and Ignite rolls, plus [[Heart of the Well]] (from 50 ex, the price of the worst random roll)",
+        "alt": "[[Pale Sovereign's Demand]] (8.6 div cached)",
+        "notes": "Heart of the Well gives Recover Life on Kill. Pale Sovereign's Demand is worth 18% on the reference; not in the starter."
+      },
+      {
+        "slot": "Charms and flasks",
+        "tier": "Cheap",
+        "choice": "Ruby Charm and Staunching Charm, the other three of five slots left empty; ordinary Life and Mana flasks",
+        "alt": "Thawing Charm in a third slot (two stay empty)",
+        "notes": "[[Magnum Opus]] gives charms 100% increased effect per empty slot, so fewer charms is a choice. Lavianga's Spirits (566 ex) is a luxury."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Third ring and charm sustain",
+        "nodes": [
+          {
+            "name": "Unfurled Finger",
+            "note": "+1 Ring Slot (for Blackflame). Take first."
+          },
+          {
+            "name": "Mystic Attunement",
+            "note": "25% increased bonuses from equipped Rings and Amulets."
+          },
+          {
+            "name": "Intricate Sigils",
+            "note": "+1 Charm Slot, 20% more Charm Charges gained."
+          },
+          {
+            "name": "Mind Phylacteries",
+            "note": "Charms without enough charges can instead consume 20% of maximum Mana (25% before 1.0.0)."
+          }
+        ]
+      },
+      {
+        "stage": "Ignite core",
+        "goal": "Faster and bigger Ignites",
+        "nodes": [
+          {
+            "name": "Arsonist",
+            "distance": 20,
+            "note": "Ignites deal damage 18% faster."
+          },
+          {
+            "name": "Searing Heat",
+            "distance": 21,
+            "note": "Ignites deal damage 10% faster; Flammability part is spare."
+          },
+          {
+            "name": "Fulmination",
+            "distance": 31,
+            "note": "80% Flammability, 40% Hit damage against Ignited."
+          },
+          {
+            "name": "Flamekeeper",
+            "distance": 33,
+            "note": "Fire damage and Ignite Magnitude."
+          },
+          {
+            "name": "Immolation",
+            "distance": 37,
+            "note": "25% Ignite Magnitude, +10 Str."
+          }
+        ]
+      },
+      {
+        "stage": "Defence",
+        "goal": "Armour and Block",
+        "nodes": [
+          {
+            "name": "Iron Reflexes",
+            "distance": 19,
+            "note": "All Evasion becomes Armour."
+          },
+          {
+            "name": "Lay Siege",
+            "distance": 24,
+            "note": "1% increased damage per 1% Chance to Block."
+          },
+          {
+            "name": "Tempered Defences",
+            "distance": 27,
+            "note": "Armour, part of it against Elemental."
+          },
+          {
+            "name": "Core of the Guardian",
+            "distance": 36,
+            "note": "30% increased Block chance."
+          },
+          {
+            "name": "Ancient Aegis",
+            "distance": 37,
+            "note": "60% increased Armour from Body Armour."
+          }
+        ]
+      },
+      {
+        "stage": "Charms and anoint",
+        "goal": "Charm uptime",
+        "nodes": [
+          {
+            "name": "Hunter's Talisman",
+            "distance": 17,
+            "note": "+1 Charm Slot."
+          },
+          {
+            "name": "Magnum Opus",
+            "note": "Anoint with Liquid Emotions: Ferocity, Despair, Isolation. 86% of the sampled non-Runeseeker players use it."
+          }
+        ]
+      },
+      {
+        "stage": "Last, optional",
+        "goal": "Self-Ignite bonuses",
+        "nodes": [
+          {
+            "name": "Molten Carapace",
+            "distance": 34,
+            "note": "While Ignited: 50% Armour, +2% max Fire Resistance, 50% Fire damage."
+          },
+          {
+            "name": "Self Immolation",
+            "distance": 36,
+            "note": "Your Ignites are reflected to you, 40% reduced Ignite Magnitude on you. With the Ignited condition PoB2 shows Radiance +10.8% and EHP 25,017; without it these points add nothing. Reflected damage is not verified."
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Core uniques",
+        "items": "[[Radiant Grief]], [[Blackflame]] (needs the Ascendancy ring), [[Fireflower]], [[Solerai's Radiance]]",
+        "result": "The Ignite engine works. About 360 ex together, most of it Fireflower +4 (11 chaos, about 250 ex)."
+      },
+      {
+        "tier": "Map entry",
+        "items": "[[Svalinn]] (2 div), rare wand, Spirit body armour, [[Duskblight]], cap Resistances",
+        "result": "PoB2 starter: 185,843 Ignite DPS, 22,754 EHP, Life 2,222, Spirit 145/163, Res 76/75/75, Chaos 75. The uniques, runes and the wand with a price add up to about 1,210 ex = 3.4 div; the other rares are not priced."
+      },
+      {
+        "tier": "About 3-10 div",
+        "items": "[[Morior Invictus]] (from 3 div), better [[Svalinn]] roll (5 div)",
+        "result": "Morior: EHP 27,024. Damage does not change."
+      },
+      {
+        "tier": "Upgrade",
+        "items": "Morior Invictus plus a wand and gloves like the reference",
+        "result": "PoB2: +49% Radiance, EHP 31,059. Wand alone +27%, gloves alone +17%. Their price is not verified."
+      }
+    ],
+    "dontTake": [
+      "Keystone Avatar of Fire (1 point from the reference tree): you deal no non-Fire damage, so the Chaos Ignite of [[Blackflame]] stops working.",
+      "Keystone Oasis (2 points): no Charms, which kills [[Mind Phylacteries]] and [[Magnum Opus]].",
+      "Keystone Blood Magic (2 points): no Mana, so [[Zenith II]] and [[Mind Phylacteries]] lose their resource.",
+      "Unwavering Stance (4 points; 18% of sampled players) is a choice, not a mistake: no Light Stun, but no Sprint benefit in full. Blocking alone does not stop Stun.",
+      "Do not treat [[Contagion]] as your damage or spend budget on its levels.",
+      "Do not add [[Overwhelming Presence]] on this starter: 0% to Radiance (it already Ignites), 30 Spirit and a 102 Str requirement. It still lowers enemy Stun Threshold.",
+      "[[Searing Flame III]] in place of [[Eternal Flame II]] on Radiance gives nothing: it is in the same support family as [[Scouring Flame]], only one of them works.",
+      "Do not drop [[Fireflower]], the wand or [[Blackflame]] for Resistances; fix Resistances on rings, gloves and body armour.",
+      "Old guides: [[Radiant Grief]] no longer Ignites by Presence; since 1.0.0 it grants [[Radiance]]. [[Ignite III]] is 50% more Flammability and 30% faster (was 200% and 15%). [[Runeseeker's Call]] rune effect is 100% (was 200%)."
+    ]
+  }
+}

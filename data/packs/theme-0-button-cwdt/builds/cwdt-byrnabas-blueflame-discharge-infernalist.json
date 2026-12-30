@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-byrnabas-blueflame-discharge-infernalist",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Byrnabas + Blueflame Bracers: Infernalist Elemental Discharge Loop",
+  "short": "Storms ignite enemies and a Bloodmarked wand turns each consumed Ignite into a huge Elemental Discharge.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "THIS IS META, not a sleeper: poe.ninja ladder (Conquerors of Wraeclast, SC Trade, read 2026-12-31) shows 4,218 of 15,897 Infernalists (27%) on Byrnabas + Blueflame Bracers. The loop needs a wand with the Bloodforged suffix 'Trigger Elemental Discharge when you Consume Ignite' (all five opened players have it; cheapest about 4 div on Trade2, 2026-12-31). PoB2 numbers are per hit, the trigger chain itself is not modelled and not tested in game.",
+  "tags": [
+    "Meta",
+    "sc_trade",
+    "0-Button",
+    "Tornado",
+    "Bloodmark Wand"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Contansa (reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zeikin-6498/Contansa",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: 黑詭狩獵者二",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/avatar9937-2685/%E9%BB%91%E8%A9%AD%E7%8B%A9%E7%8D%B5%E8%80%85%E4%BA%8C",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: ChiLLLOvechka",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/kin13779-9533/ChiLLLOvechka",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Byrnabas",
+    "Storm Caster",
+    "Blueflame Bracers",
+    "Elemental Discharge"
+  ],
+  "keyUniques": [
+    "Byrnabas",
+    "Blueflame Bracers"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Byrnabas",
+    "Storm Caster",
+    "Blueflame Bracers",
+    "Frostflame",
+    "Elemental Discharge",
+    "Beira's Anguish",
+    "Lundara's Gale",
+    "Vorana's Siege",
+    "Sione's Temper",
+    "Embitter",
+    "Arbiter's Ignition",
+    "Pyromantic Pact",
+    "Archmage",
+    "Eldritch Battery",
+    "Mind Over Matter",
+    "Beidat's Gaze",
+    "Demon Magus",
+    "Frost Bomb",
+    "Lightning Warp",
+    "Romira's Requital",
+    "Tecrod's Revenge",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Temporal Chains",
+    "Mana Remnants",
+    "Elemental Conflux",
+    "Arctic Armour",
+    "Sniper's Mark",
+    "Multitasking",
+    "Dominion",
+    "Cooked",
+    "Uhtred's Chalice",
+    "Heart of the Well",
+    "Pale Sovereign's Demand",
+    "Morrigan's Insight",
+    "Chaos Inoculation",
+    "Pain Attunement",
+    "Elemental Focus",
+    "Fire Attunement",
+    "Lightning Attunement",
+    "Magnified Area II",
+    "Uhtred's Omen",
+    "Atziri's Communion"
+  ],
+  "flow": [
+    [
+      "[[Byrnabas]] -> [[Storm Caster]] + [[Arctic Armour]]",
+      "Tornadoes come by themselves (6 s between them) and Hit for you; the ice barrier bursts when melee Hits you"
+    ],
+    [
+      "[[Blueflame Bracers]] -> Ignite",
+      "Fire is converted to Cold, and Cold Hits also count for Flammability and Ignite"
+    ],
+    [
+      "[[Frostflame]] on the Ignited enemy",
+      "Its ice Hits every 0.5 s; the [[Elemental Discharge]] support on it makes each Hit consume the Ignite"
+    ],
+    [
+      "Bloodmarked wand -> [[Elemental Discharge]]",
+      "Consuming an Ignite triggers a huge Hit (1 s cooldown before Cooldown Recovery) and a new Ignite, so the loop starts again"
+    ]
+  ],
+  "mechanics": [
+    "<b>Damage is the wand's [[Elemental Discharge]] and its Ignite.</b> Affordable starter in PoB2: <code>262,031</code> average hit and <code>797,806</code> Ignite per second. [[Arctic Armour]]: 23,770 hit / 40,906 per second. [[Storm Caster]] tornado: 11,667 per Hit / 28,600 per second. The other skills only set up the trigger. PoB2 settings of the starter: target Ignited, Chilled, Frozen and with Fire, Cold and Lightning Exposure, Critical Hit Recently, Frenzy Charges used, Lifetap.",
+    "Reference player Contansa (live PoB2 check 2026-12-31): <code>3,594,695</code> hit and <code>12,633,968</code> Ignite per second, with PoB settings target Chilled, Bleeding, Ignited, Fire + Cold + Lightning Exposure, Critical Hit Recently, Frenzy Charges used. The Ignite number is reached only while a discharge keeps landing: it is not sustained boss DPS.",
+    "Damage scales with mana and gem levels: [[Archmage]] and [[Pyromantic Pact]] add damage from your mana pool, [[Eldritch Battery]] turns all Energy Shield into mana, and +levels of Spell Skills on wand, focus and amulet raise the Discharge.",
+    "[[Embitter]] makes all damage Gained count as extra Cold, so the Gains from [[Pyromantic Pact]] and [[Archmage]] also feed Ignite through [[Blueflame Bracers]].",
+    "Cooldown: the wand skill has 1 s; the starter has about 0.66 s after Cooldown Recovery, so at most about 1.5 discharges per second if something keeps consuming Ignites.",
+    "<b>Defence.</b> Starter: 1,686 Life, 4,021 mana, 12.3k EHP, maximum hit 5,794 Physical and 20,600 Chaos, Res 75/75/75/75. All damage is taken from mana first, so an empty mana pool leaves about 1,700 Life. What kills: long chains of Hits (mana recovery is 50% less), big Physical Hits, and fighting while drained, which also weakens [[Pyromantic Pact]] (it scales with current mana) and switches off [[Zenith II]]. Bleeding: reduced duration on body plus a Staunching Charm. Freeze: Thawing Charm. Stun: Stone Charm.",
+    "<b>Patch 1.0.0-1.0.1.</b> [[Elemental Discharge]] scales with gem level instead of Intelligence and has no Cost. [[Byrnabas]] and [[Blueflame Bracers]] were reworked. [[Lundara's Gale]] is new. [[Embitter]] cost multiplier 120% -> 100%. [[Swift Affliction II]] now also has 30% more Ailment magnitude. [[Beidat's Gaze]] and [[Beidat's Will]] reserve 33% of Life (was 25%). [[Demon Magus]] casts while moving (1.0.1).",
+    "<b>Prices.</b> Byrnabas 49 ex, Blueflame Bracers 3 ex, Sione's Temper 83 ex, Heart of the Well from 50 ex, Uhtred's Chalice 122 ex and the wand: live check 2026-12-31 (1 div = 352 ex). Other gem, rune and jewel prices: poe2scout cache 2026-12-29 (1 div = 423 ex), not verified live. Rare gear prices are not verified. Buy order: wand, Byrnabas and Blueflame Bracers, rares for Resistances and Spirit, then spell levels.",
+    "<b>How to play.</b> Once: turn on [[Pyromantic Pact]], [[Archmage]], [[Mana Remnants]], [[Arctic Armour]], keep [[Storm Caster]] and [[Frostflame]] active, summon [[Demon Magus]]. In combat: move among enemies so tornadoes and twisters Hit them; on a rare or boss cast [[Sniper's Mark]] and stay close; pick up Remnants and drink the mana flask before the pool is empty.",
+    "<b>Attributes and Spirit (starter).</b> Str 35 from [[Blueflame Bracers]] (have 62), Dex 41 from [[Sniper's Mark]] level 7 (68), Int 157 from [[Archmage]] level 20 (286). Spirit: Archmage 100 + Mana Remnants 30 + Arctic Armour 30 = 160 before small changes; PoB2 reserves 161 of 192."
+  ],
+  "caveats": [
+    "<b>No trigger wand, no build.</b> Without it PoB2 shows -100% of the main damage. The ordinary [[Elemental Discharge]] support is needed to consume the Ignite, but it is not a proven replacement for the wand: PoB2 cannot measure it.",
+    "<b>What consumes the Ignite.</b> [[Frostflame]] alone only Freezes Ignited enemies; its text does not say that it consumes. The [[Elemental Discharge]] support does: the supported spell consumes Elemental Ailments on Hit. Two of the five opened players link it to [[Frostflame]], and the starter does the same. The other three (the reference too) use [[Morrigan's Insight]] there, and the game texts do not explain how their Ignite is consumed. The chain is read from the texts, not tested in game: try it right after you buy the wand.",
+    "<b>Thin defence:</b> the starter has about 1,700 Life and 12.3k EHP in PoB2; [[Mind Over Matter]] makes mana the real pool and halves mana recovery.",
+    "The starter deals about one tenth of the reference's per-hit damage; gem levels, mana and costly supports make the difference.",
+    "<b>DB drift:</b> <code>poe2.sqlite</code> does not show the whole of [[Byrnabas]] / [[Storm Caster]] (Cold and Lightning variants, <code>+1 to Limit of Storm Skills</code>)."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 2,
+    "clear": 4,
+    "boss": 3,
+    "budget": 3,
+    "novelty": 1
+  },
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Spell gem levels on wand and amulet roughly double the Discharge; the amulet price is not verified."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/cwdt-byrnabas-blueflame-discharge-infernalist.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Elemental Discharge",
+        "role": "Main damage (triggered by the wand)",
+        "meta": "Wand skill · weapon set 1 · 1 s cooldown",
+        "coreGems": [
+          "Embitter",
+          "Scouring Flame",
+          "Swift Affliction II",
+          "Concentrated Area",
+          "Execute III"
+        ],
+        "altGems": [
+          "Magnified Area II"
+        ],
+        "notes": "Starter PoB2: <b>262,031</b> hit, <b>797,806</b> Ignite per second. [[Embitter]]: Gained damage becomes extra Cold (removing it: -40% Ignite). [[Scouring Flame]]: 50% more Ignite magnitude for a Runic Ward cost; 1.0.0 removed Cost from triggered skills, so it should be free (not verified). [[Swift Affliction II]]: 30% more Ailment magnitude, shorter duration. [[Concentrated Area]]: 30% more area damage but 50% less area; on maps swap it for [[Magnified Area II]] (not measured). [[Execute III]]: 30% more only against Low Life enemies; the numbers here do not include it. All five together are worth about 4x (unsupported: -75%)."
+      },
+      {
+        "name": "Storm Caster",
+        "role": "Ignite starter and clear",
+        "meta": "Granted by Byrnabas · no button",
+        "coreGems": [
+          "Lundara's Gale",
+          "Sione's Temper",
+          "Execute III",
+          "Embitter",
+          "Projectile Acceleration"
+        ],
+        "altGems": [
+          "Arbiter's Ignition"
+        ],
+        "notes": "[[Lundara's Gale]] (98% of the ladder) triggers Gale twisters every 2.5 s; price not listed. The starter uses [[Execute III]]; the upgrade [[Arbiter's Ignition]] (438 ex) gives Elemental Archon when you Ignite: 25% more Elemental Spell damage, 100% more Flammability; PoB2 does not count it. [[Sione's Temper]] (99% of players use it; 83 ex) and [[Projectile Acceleration]]: the game data cannot confirm that they work on this skill, and they change nothing in the Discharge number."
+      },
+      {
+        "name": "Frostflame",
+        "role": "Freezes Ignited enemies",
+        "meta": "Granted by Blueflame Bracers · always on",
+        "coreGems": [
+          "Elemental Discharge",
+          "Execute III",
+          "Embitter",
+          "Zenith II",
+          "Find Weakness"
+        ],
+        "altGems": [
+          "Morrigan's Insight"
+        ],
+        "notes": "While active, ice latches onto enemies you Ignite and rapidly Freezes them; they cannot be Ignited again until that Ignite ends. Its Volatile Ice Hits every 0.5 s; PoB2 does not calculate its damage. The [[Elemental Discharge]] support makes those Hits consume the Ignite, which fires the wand; the supported skill then cannot Freeze, Shock or Ignite by itself. [[Zenith II]] works only above 90% maximum mana. The reference also uses [[Morrigan's Insight]] (1,336 ex cached): it consumes Freeze for 50% more damage, but its limit text says the supported skill never Freezes, which works against this link. It is also not possible together with the support above, so the starter leaves it out."
+      },
+      {
+        "name": "Arctic Armour",
+        "role": "Second Ignite source and freeze",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Cold Mastery",
+          "Freeze",
+          "Embitter",
+          "Zenith II",
+          "Execute III"
+        ],
+        "altGems": [
+          "Elemental Conflux"
+        ],
+        "notes": "Bursts of Cold damage when melee Hits remove a stage. [[Cold Mastery]] +1 level of Cold skills, [[Freeze]] 50% more Freeze buildup. 1.0.0: one burst now deals 164-246 Cold at gem level 20 (was 101-152 per stage), 300% more Chill magnitude (was 100%), 200% more Freeze buildup. 35% of the ladder uses it; 59% use [[Elemental Conflux]] (60 Spirit, random element), which PoB2 does not measure here."
+      },
+      {
+        "name": "Archmage",
+        "role": "Damage from mana",
+        "meta": "Spirit 100",
+        "coreGems": [
+          "Uhtred's Omen",
+          "Atziri's Communion"
+        ],
+        "altGems": [],
+        "notes": "Non-Channelling Spells gain 4% of damage as extra Lightning per 100 maximum mana and cost more mana. The reference adds [[Uhtred's Omen]] (18.1 div cached) and [[Atziri's Communion]] (245.7 div cached), which reserves Life instead of Spirit. Both are upgrades with prices not verified live; the starter runs Archmage with no support."
+      },
+      {
+        "name": "Pyromantic Pact",
+        "role": "Damage from current mana",
+        "meta": "Ascendancy skill",
+        "coreGems": [
+          "Clarity I"
+        ],
+        "altGems": [],
+        "notes": "Node: Gain 5% of Damage as extra Fire. Skill: Non-Channelling Spells gain 4% of damage as extra Fire per 100 current mana, doubled on High Mana (65% or more); they also cost more mana. 1.0.0 reworked it into this skill."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana sustain",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Remnant Potency",
+          "Abundant Remnants II",
+          "Harmonic Remnants II"
+        ],
+        "altGems": [
+          "Khatal's Rejuvenation"
+        ],
+        "notes": "Remnants spawn on Critical Hits against targets with Elemental Ailments (once per 2 s) or on kills. Your main defence pool is mana, so pick them up. [[Khatal's Rejuvenation]] is 56 div cached: skip."
+      },
+      {
+        "name": "Sniper's Mark",
+        "role": "Frenzy Charges on rares and bosses",
+        "meta": "One button",
+        "coreGems": [
+          "Charged Mark",
+          "Eternal Mark",
+          "Efficiency II",
+          "Lifetap"
+        ],
+        "altGems": [
+          "Potent Exposure"
+        ],
+        "notes": "Mark a rare or unique; the next Critical Hit consumes it for Frenzy Charges (1.0.0: 1 / 2 / 3 by rarity). Crit chance is only about 22%, so it is not instant. [[Lifetap]] pays with Life, [[Eternal Mark]] keeps the mark for one extra activation. The reference's [[Potent Exposure]] is a dead link here (a Mark applies no Exposure)."
+      },
+      {
+        "name": "Demon Magus",
+        "role": "Exposure and curse (reference route)",
+        "meta": "Ascendancy minion · casts by itself",
+        "coreGems": [
+          "Frost Bomb",
+          "Elemental Weakness",
+          "Romira's Requital",
+          "Potent Exposure",
+          "Last Gasp"
+        ],
+        "altGems": [
+          "Blasphemy"
+        ],
+        "notes": "Needs gem level 18+ for [[Frost Bomb]] and [[Elemental Weakness]] (level 17 stops at enemy level 78). [[Romira's Requital]]: 10% of Hit damage you take goes to the minion, which has 30% less Life. 1.0.1: it casts while moving. Only 23% of the ladder takes this; 68% run [[Blasphemy]] instead."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon (set 1)",
+        "tier": "Core, buy first",
+        "choice": "Wand with 'Trigger Elemental Discharge when you Consume Ignite' + Spell Damage + crit",
+        "alt": "The same suffix with +3 to all Spell Skills (about 12 div)",
+        "notes": "Bloodforged suffix from Bloodvial of Komaki (Bloodmark on a suffix, reforge to Bloodforge it; wands and staves, level 65, one Bloodmark per item). Trade2 2026-12-31, 1 div = 352 ex: about 4 div for an Attuned Wand from Caspper#3113 (47% more Spell Damage, 72% Spell crit chance) or a Dueling Wand from Champion64#2368 (30% extra Lightning, 26% Cast Speed); +3 Galvanic Wand from Shuuq#2134 about 12 div. The reference wand (+1 and +3 spell levels, crafted +142-188 mana and +1 level from Celestial Alloy) more than doubles the starter Discharge (+110%)."
+      },
+      {
+        "slot": "Focus (set 1)",
+        "tier": "Core",
+        "choice": "Sacred Focus: +1 Spell levels, mana, Spell Damage, Int, Chaos Res; 2 Owl Idols",
+        "alt": "Focus with 'increased Cooldown Recovery' Bloodforged suffix and 19% more Spell Damage",
+        "notes": "Needs Int 107. Idols give the Cooldown Recovery line used in the numbers. The reference's crafted 'more Spell Damage' line has a Greater Essence of Sorcery tier in the data."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Blueflame Bracers (3 ex) with a Greater Body Rune",
+        "alt": "Upgrade: Cadigan's Epiphany (246 ex) + a Sapphire jewel",
+        "notes": "100% of Fire converted to Cold; Cold Hits count for Ignite; grants [[Frostflame]]; 20-30% Fire and Cold Res (1.0.0: was 10-15%, +20 ES removed). Without them the Discharge loses almost all of its Ignite (-97%), the Hit itself only 1.5%. Str 35. Cadigan's Epiphany turns the socket into a Jewel Socket."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "Byrnabas (49 ex), Cold or Lightning variant",
+        "alt": "-",
+        "notes": "30-40% Cold or Lightning Res, +1 to Limit of Storm Skills, grants [[Storm Caster]], 1-2 Charm Slots. Lightning variant: Cannot be Shocked (reference)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Upgrade next",
+        "choice": "Azure Amulet: +40 Spirit, mana, +1 Spell levels, attributes, Chaos Res; anoint [[Multitasking]]",
+        "alt": "Same with +3 to all Spell Skills (price not verified live)",
+        "notes": "+3 instead of +1 is +36% Discharge per hit. Anoint: [[Multitasking]] = Paranoia + Disgust + Fear (53%; 12% Cooldown Recovery). [[Dominion]] = Contempt + Suffering + Isolation (34%; Archons get no recovery period, 66% weaker). [[Cooked]] = Suffering + Ire + Envy (+6% per hit, 25% reduced Armour, Evasion and Energy Shield)."
+      },
+      {
+        "slot": "Body",
+        "tier": "Rare",
+        "choice": "Vile Robe: +52 Spirit, % and flat Energy Shield, Fire + Lightning Res, reduced Bleeding duration",
+        "alt": "'Corrupted Blood cannot be inflicted on you' fractured suffix",
+        "notes": "Int 121. Energy Shield becomes mana. The Corrupted Blood line on the reference is a fractured Ezomyte Bloodforged suffix."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Rare",
+        "choice": "Ancestral Tiara: Energy Shield, mana, Chaos/Cold/Fire Res",
+        "alt": "Upgrade: 2x Soul Core of Tacati",
+        "notes": "Int 115. The starter reaches 75% Chaos Resistance without the Soul Cores (98 ex each)."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Sekhema Sandals: 25% movement, mana, ES, Int, Res",
+        "alt": "Uhtred's Sidereus (218 ex) to allow Chronomancy mods such as Cooldown Recovery",
+        "notes": "Int 108."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Mnemonic Rings: mana first, then Resistances, Int/Dex, Chaos Res",
+        "alt": "6% increased maximum mana (crafted on the reference)",
+        "notes": "Mana is damage and defence here."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Sapphires: Ignite magnitude, Triggered Spell damage; [[Heart of the Well]] (from 50 ex, the price of the worst random roll)",
+        "alt": "[[Pale Sovereign's Demand]] (8.6 div cached); Potent Liquid Ferocity for increased Effect of Prefixes",
+        "notes": "The starter has [[Heart of the Well]] with average rolls and no Pale Sovereign."
+      },
+      {
+        "slot": "Flasks and charms",
+        "tier": "Utility",
+        "choice": "Ordinary mana flask; Thawing, Staunching and Stone Charm",
+        "alt": "[[Uhtred's Chalice]] (122 ex): mana can overflow, but you lose 5% Life per second while you have no Runic Ward during its effect",
+        "notes": "Byrnabas gives 1-2 charm slots; the reference lists 3 charms, so check which are active. [[Beira's Anguish]] is optional and not used by the reference."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Mana engine and damage",
+        "nodes": [
+          {
+            "name": "Pyromantic Pact",
+            "distance": "Asc",
+            "note": "5% of Damage as extra Fire; grants the skill."
+          },
+          {
+            "name": "Altered Flesh",
+            "distance": "Asc",
+            "note": "15% of Physical, 20% of Lightning and Cold damage taken as Fire. 100% of the ladder."
+          },
+          {
+            "name": "Beidat's Gaze",
+            "distance": "Asc",
+            "note": "Reserves 33% of Life; +1 maximum mana per 6 maximum Life. 95%."
+          },
+          {
+            "name": "Beidat's Will",
+            "distance": "Asc",
+            "note": "Mainstream fourth pick (71%): reserves 33% of Life, +1 Spirit per 25 maximum Life, pays for [[Blasphemy]]."
+          },
+          {
+            "name": "Vassal of K'Tash",
+            "distance": "Asc",
+            "note": "Reference pick instead (16%): [[Demon Magus]]. The starter code uses this."
+          }
+        ]
+      },
+      {
+        "stage": "Early",
+        "goal": "Spell damage and the mana keystones",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% Spell Damage, 10 Int."
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": "d=11",
+            "note": "25% Spell Damage, 25% mana cost efficiency on Low Mana (1.0.1: was 30% Spell Damage and 5% less Cast Speed)."
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "Damage is taken from mana first; 50% less mana recovery."
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "100% of Energy Shield becomes mana; mana costs doubled. Take it together with Mind Over Matter."
+          }
+        ]
+      },
+      {
+        "stage": "Maps",
+        "goal": "Ignite, mana and Resistances",
+        "nodes": [
+          {
+            "name": "All Natural",
+            "distance": "d=14",
+            "note": "+5% elemental Res, 30% Elemental Damage."
+          },
+          {
+            "name": "Firestarter",
+            "distance": "d=14",
+            "note": "80% Flammability; Ignited enemies -15% Fire Res (1.0.1: was -5%)."
+          },
+          {
+            "name": "Arcane Intensity",
+            "distance": "d=16",
+            "note": "3% Spell Damage per 100 maximum mana."
+          },
+          {
+            "name": "Raw Mana",
+            "distance": "d=16",
+            "note": "8% maximum mana."
+          },
+          {
+            "name": "Burnout",
+            "distance": "d=20",
+            "note": "+1 Fire skill levels (1.0.1), Ignites deal damage 15% faster."
+          }
+        ]
+      },
+      {
+        "stage": "Anoint",
+        "goal": "Save the points",
+        "nodes": [
+          {
+            "name": "Multitasking",
+            "distance": "anoint",
+            "note": "Paranoia + Disgust + Fear: 15% Skill Effect Duration, 12% Cooldown Recovery."
+          },
+          {
+            "name": "Dominion",
+            "distance": "anoint",
+            "note": "Contempt + Suffering + Isolation: for Archon from [[Arbiter's Ignition]]; damage effect not measurable in PoB2."
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Before the wand",
+        "items": "Level the Infernalist on any Spell setup; collect Byrnabas (49 ex), Blueflame Bracers (3 ex), mana and Resistance rares",
+        "result": "Not this build yet: the main damage does not exist without the trigger wand."
+      },
+      {
+        "tier": "1. Buy the wand (~4 div)",
+        "items": "Bloodmarked trigger wand (about 1,408 ex), Byrnabas 49, Blueflame Bracers 3, Sione's Temper 83, Heart of the Well from 50: about 1,600 ex = 4.5 div plus Lundara's Gale (no price found) and the rares. Then focus, amulet, body so Resistances are 75% and Spirit covers Archmage + Mana Remnants + Arctic Armour (161 of 192 reserved)",
+        "result": "PoB2 starter at level 92: 262,031 Discharge hit, 797,806 Ignite per second, 12.3k EHP, Res 75/75/75/75. Check in game that the wand really fires."
+      },
+      {
+        "tier": "2. Spell levels",
+        "items": "Amulet with +3 to Spell Skills (price not verified); later the +3 wand (~12 div)",
+        "result": "Amulet alone +36%; wand, amulet and better jewels together +114% per hit (PoB2)."
+      },
+      {
+        "tier": "3. Endgame",
+        "items": "Lineage supports ([[Sione's Temper]], [[Arbiter's Ignition]], then [[Uhtred's Omen]] and [[Atziri's Communion]] if the price makes sense), crafted mana wand, Pale Sovereign's Demand",
+        "result": "Toward the reference: 3.6M hit and 12.6M Ignite per second in PoB2 (not sustained DPS)."
+      }
+    ],
+    "dontTake": [
+      "Do not buy the uniques first and skip the wand: without 'Trigger Elemental Discharge when you Consume Ignite' the main damage is gone.",
+      "[[Chaos Inoculation]] (d=16): maximum Life becomes 1, so [[Beidat's Gaze]] gives almost no mana.",
+      "[[Pain Attunement]] (d=19) without a way to be on Low Life: the bonus needs a Hit taken on Low Life, but the drawback (50% more Critical Damage Bonus against you) is always there. The starter drops it; the reference reserves Life with [[Atziri's Communion]].",
+      "[[Elemental Focus]] on any link that must Ignite or Freeze: it blocks Elemental Ailments.",
+      "[[Fire Attunement]] and [[Lightning Attunement]] on the Discharge or on Ignite sources: they cut Cold damage by 50%, and your damage is converted to Cold.",
+      "Do not add supports that Consume Ignite or Freeze to other links without testing: they compete with the loop. [[Morrigan's Insight]] also stops the supported skill from Freezing.",
+      "Do not read the PoB2 Ignite per second as boss DPS: it assumes a discharge keeps landing."
+    ]
+  }
+}

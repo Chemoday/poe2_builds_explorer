@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-legacy-of-bristleboar-rage-regen-recoup",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Legacy of Bristleboar: Hit-to-Rage Regen & Recoup Tank",
+  "short": "Taking hits stacks Rage automatically to feed flat Life regeneration and damage-taken Recoup via Spiteful Floret.",
+  "classes": [
+    "Druid",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Warbringer",
+    "Smith of Kitava"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/362 builds.sqlite rows for Bristleboar or Legacy of Bristleboar, 2026-12-29) and 0 existing Atlas cards. Cached price: Bristleboar chest 1.0 ex; Legacy of Bristleboar Rune has NO price feed in poe2scout cache. Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "CWDT",
+    "Rage",
+    "Recovery"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Legacy of Bristleboar",
+    "Bristleboar",
+    "Legacy of Spiteful Floret",
+    "Berserk"
+  ],
+  "keyUniques": [
+    "Legacy of Bristleboar",
+    "Bristleboar"
+  ],
+  "entities": [
+    "Druid",
+    "Warrior",
+    "Shaman",
+    "Warbringer",
+    "Smith of Kitava",
+    "Legacy of Bristleboar",
+    "Bristleboar",
+    "Legacy of Spiteful Floret",
+    "Spiteful Floret",
+    "Berserk",
+    "Blood of the Warrior",
+    "Wisdom of the Maji",
+    "Primal Hunger",
+    "Ignore Pain",
+    "Vengeful Fury",
+    "Heartbound Loop"
+  ],
+  "flow": [
+    [
+      "Enemy hits -> [[Legacy of Bristleboar]] / [[Bristleboar]]",
+      "Grants +5 Rage when Hit by an Enemy (chest adds +30 on Crit Hit & +15-20 max Rage)"
+    ],
+    [
+      "Flat Life Regen per Rage",
+      "Every Rage grants 1 Life Regeneration/s; Bonded adds +3 Max Rage on [[Shaman]]"
+    ],
+    [
+      "Optional [[Spiteful Floret]] / [[Berserk]]",
+      "5% Damage taken Recouped as Life per 5 Rage, scaling passive tankiness with zero buttons"
+    ]
+  ],
+  "mechanics": [
+    "Reworked in <code>1.0.0</code>, [[Legacy of Bristleboar]] (Body Armour Rune, <code>limit_count: 1</code>) and the budget [[Bristleboar]] chest (1 ex cached) replaced their old Crit-only line with <code>Every Rage also grants 1 Life Regeneration per second</code> alongside <code>Gain 5 Rage when Hit by an Enemy</code>.",
+    "Pair with [[Ignore Pain]] (<code>+3 Rage when Hit</code>) or [[Vengeful Fury]] (<code>+5 Rage when Hit</code>, +1% Armour per Rage) plus [[Blood of the Warrior]] (1 ex, 15-30% Recoup & no inherent Rage loss) and either [[Spiteful Floret]] or [[Legacy of Spiteful Floret]] Rune (<code>Talisman</code>: 5% Recoup per 5 Rage; <code>1.0.0</code> bonded line is <code>+10 Strength</code>).",
+    "For self-hit tests, [[Heartbound Loop]] (1 ex, 300 Phys on Minion Death) can only work if PoE2 counts it as an Enemy Hit — verify in game before building around minion-death Rage fueling."
+  ],
+  "caveats": [
+    "<b>No price feed</b> for [[Legacy of Bristleboar]] Rune (only [[Bristleboar]] chest is confirmed at 1 ex; chest comes with <code>50% reduced Evasion Rating</code>).",
+    "Do <b>not</b> allocate [[Primal Hunger]] (<code>No Rage effect</code>) if you want [[Berserk]] / damage bonuses from Rage — test whether it suppresses Life Regen/Recoup lines too.",
+    "[[Berserk]] drains Life whenever you are not losing Rage; pair with steady recovery and capped Chaos Res before pushing high tiers."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 2,
+    "boss": 2,
+    "budget": null,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Defensive engine only; relies on a separate main skill for damage."
+  },
+  "provenance": {
+    "source": "theme-0-button-cwdt-2026-12-30",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-30",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
