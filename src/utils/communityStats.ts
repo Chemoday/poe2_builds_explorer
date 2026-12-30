@@ -11,6 +11,11 @@ import type {
 export const VOTE_KINDS: VoteKind[] = ['like', 'dislike', 'broken']
 export const IMPROVE_REASONS: ImproveReason[] = [
   'weak_damage',
+  'low_defense',
+  'slow_clear',
+  'weak_bossing',
+  'bad_sustain',
+  'clunky_rotation',
   'too_expensive',
   'has_mistake',
   'unclear',
@@ -41,6 +46,11 @@ export function emptyImproveStats(buildId: string, rev: number): BuildImproveSta
     rev: normalizeBuildRevision(rev),
     total: 0,
     weak_damage: 0,
+    low_defense: 0,
+    slow_clear: 0,
+    weak_bossing: 0,
+    bad_sustain: 0,
+    clunky_rotation: 0,
     too_expensive: 0,
     has_mistake: 0,
     unclear: 0,
@@ -92,16 +102,36 @@ export function normalizeImproveStats(
   if (!raw || typeof raw !== 'object') return base
   const obj = raw as Record<string, unknown>
   const weak_damage = nonNegInt(obj.weak_damage)
+  const low_defense = nonNegInt(obj.low_defense)
+  const slow_clear = nonNegInt(obj.slow_clear)
+  const weak_bossing = nonNegInt(obj.weak_bossing)
+  const bad_sustain = nonNegInt(obj.bad_sustain)
+  const clunky_rotation = nonNegInt(obj.clunky_rotation)
   const too_expensive = nonNegInt(obj.too_expensive)
   const has_mistake = nonNegInt(obj.has_mistake)
   const unclear = nonNegInt(obj.unclear)
   const new_twist = nonNegInt(obj.new_twist)
-  const total = weak_damage + too_expensive + has_mistake + unclear + new_twist
+  const total =
+    weak_damage +
+    low_defense +
+    slow_clear +
+    weak_bossing +
+    bad_sustain +
+    clunky_rotation +
+    too_expensive +
+    has_mistake +
+    unclear +
+    new_twist
   return {
     buildId: typeof obj.buildId === 'string' && obj.buildId ? obj.buildId : base.buildId,
     rev: normalizeBuildRevision(obj.rev ?? base.rev),
     total,
     weak_damage,
+    low_defense,
+    slow_clear,
+    weak_bossing,
+    bad_sustain,
+    clunky_rotation,
     too_expensive,
     has_mistake,
     unclear,
@@ -118,8 +148,7 @@ export function applyImproveDelta(
   if (oldReason === newReason) return next
   if (oldReason) next[oldReason] = Math.max(0, next[oldReason] - 1)
   if (newReason) next[newReason] += 1
-  next.total =
-    next.weak_damage + next.too_expensive + next.has_mistake + next.unclear + next.new_twist
+  next.total = IMPROVE_REASONS.reduce((sum, key) => sum + next[key], 0)
   return next
 }
 

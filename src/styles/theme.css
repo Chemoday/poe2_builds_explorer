@@ -1205,6 +1205,7 @@ a {
   left: 0;
   right: auto;
   min-width: 245px;
+  max-height: 400px;
 }
 .improve-menu-head {
   display: flex;

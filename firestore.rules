@@ -49,20 +49,49 @@ service cloud.firestore {
     }
 
     function validImproveReason(reason) {
-      return reason in ['weak_damage', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'];
+      return reason in [
+        'weak_damage',
+        'low_defense',
+        'slow_clear',
+        'weak_bossing',
+        'bad_sustain',
+        'clunky_rotation',
+        'too_expensive',
+        'has_mistake',
+        'unclear',
+        'new_twist'
+      ];
     }
 
     function improveReasonSum(data) {
-      return data.weak_damage + data.too_expensive + data.has_mistake + data.unclear + data.new_twist;
+      return data.weak_damage
+        + data.get('low_defense', 0)
+        + data.get('slow_clear', 0)
+        + data.get('weak_bossing', 0)
+        + data.get('bad_sustain', 0)
+        + data.get('clunky_rotation', 0)
+        + data.too_expensive
+        + data.has_mistake
+        + data.unclear
+        + data.new_twist;
     }
 
     function validImproveStatsShape(docId, data) {
       return data.keys().hasAll(['buildId', 'rev', 'total', 'weak_damage', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'])
-        && data.keys().hasOnly(['buildId', 'rev', 'total', 'weak_damage', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'])
+        && data.keys().hasOnly([
+          'buildId', 'rev', 'total',
+          'weak_damage', 'low_defense', 'slow_clear', 'weak_bossing', 'bad_sustain',
+          'clunky_rotation', 'too_expensive', 'has_mistake', 'unclear', 'new_twist'
+        ])
         && validBuildId(data.buildId)
         && validRev(data.rev)
         && docId == data.buildId + '__r' + string(data.rev)
         && isNonNegInt(data.weak_damage)
+        && isNonNegInt(data.get('low_defense', 0))
+        && isNonNegInt(data.get('slow_clear', 0))
+        && isNonNegInt(data.get('weak_bossing', 0))
+        && isNonNegInt(data.get('bad_sustain', 0))
+        && isNonNegInt(data.get('clunky_rotation', 0))
         && isNonNegInt(data.too_expensive)
         && isNonNegInt(data.has_mistake)
         && isNonNegInt(data.unclear)
@@ -75,6 +104,11 @@ service cloud.firestore {
       return validImproveStatsShape(docId, data)
         && data.total <= 1
         && data.weak_damage <= 1
+        && data.get('low_defense', 0) <= 1
+        && data.get('slow_clear', 0) <= 1
+        && data.get('weak_bossing', 0) <= 1
+        && data.get('bad_sustain', 0) <= 1
+        && data.get('clunky_rotation', 0) <= 1
         && data.too_expensive <= 1
         && data.has_mistake <= 1
         && data.unclear <= 1
@@ -87,6 +121,11 @@ service cloud.firestore {
         && newData.rev == oldData.rev
         && stepByAtMostOne(oldData.total, newData.total)
         && stepByAtMostOne(oldData.weak_damage, newData.weak_damage)
+        && stepByAtMostOne(oldData.get('low_defense', 0), newData.get('low_defense', 0))
+        && stepByAtMostOne(oldData.get('slow_clear', 0), newData.get('slow_clear', 0))
+        && stepByAtMostOne(oldData.get('weak_bossing', 0), newData.get('weak_bossing', 0))
+        && stepByAtMostOne(oldData.get('bad_sustain', 0), newData.get('bad_sustain', 0))
+        && stepByAtMostOne(oldData.get('clunky_rotation', 0), newData.get('clunky_rotation', 0))
         && stepByAtMostOne(oldData.too_expensive, newData.too_expensive)
         && stepByAtMostOne(oldData.has_mistake, newData.has_mistake)
         && stepByAtMostOne(oldData.unclear, newData.unclear)

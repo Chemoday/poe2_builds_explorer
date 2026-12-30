@@ -126,10 +126,16 @@ describe('community reactions and sorting', () => {
     expect(st.total).toBe(1)
     expect(st.weak_damage).toBe(1)
 
-    // Switching reason keeps total at 1 and moves count cleanly
-    st = applyImproveDelta(st, 'weak_damage', 'unclear')
+    // Switching to new reason keys keeps total accurate
+    st = applyImproveDelta(st, 'weak_damage', 'low_defense')
     expect(st.total).toBe(1)
     expect(st.weak_damage).toBe(0)
+    expect(st.low_defense).toBe(1)
+
+    // Switching reason keeps total at 1 and moves count cleanly
+    st = applyImproveDelta(st, 'low_defense', 'unclear')
+    expect(st.total).toBe(1)
+    expect(st.low_defense).toBe(0)
     expect(st.unclear).toBe(1)
 
     // Same reason is idempotent
@@ -144,16 +150,26 @@ describe('community reactions and sorting', () => {
     expect(st.unclear).toBe(0)
     st = applyImproveDelta(st, 'has_mistake', null)
     expect(st.total).toBe(0)
-    st = applyImproveDelta(st, 'too_expensive', null)
-    expect(st.total).toBe(0)
     expect(st.too_expensive).toBe(0)
+    st = applyImproveDelta(st, 'slow_clear', null)
+    expect(st.total).toBe(0)
+    expect(st.slow_clear).toBe(0)
 
-    const norm = normalizeImproveStats({ weak_damage: 2.8, unclear: -1, has_mistake: 1, total: 99 }, 'x', 3)
+    const norm = normalizeImproveStats(
+      { weak_damage: 2.8, low_defense: 1, slow_clear: 2, unclear: -1, has_mistake: 1, total: 99 },
+      'x',
+      3,
+    )
     expect(norm).toEqual({
       buildId: 'x',
       rev: 3,
-      total: 3,
+      total: 6,
       weak_damage: 2,
+      low_defense: 1,
+      slow_clear: 2,
+      weak_bossing: 0,
+      bad_sustain: 0,
+      clunky_rotation: 0,
       too_expensive: 0,
       has_mistake: 1,
       unclear: 0,

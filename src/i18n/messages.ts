@@ -1,4 +1,4 @@
-import type { BuildCategory, DetailLevel, ProfileKey, SortMode } from '../types/atlas'
+import type { BuildCategory, DetailLevel, ImproveReason, ProfileKey, SortMode } from '../types/atlas'
 
 export interface Messages {
   kicker: string
@@ -127,7 +127,7 @@ export interface Messages {
   improveWithdrawBtn: string
   improveRevLabel: string
   improveRulesPendingErr: string
-  improveReasons: Record<'weak_damage' | 'too_expensive' | 'has_mistake' | 'unclear' | 'new_twist', string>
+  improveReasons: Record<ImproveReason, string>
   footerDb: string
   footerImg: string
   footerRepoLabel: string
@@ -398,6 +398,11 @@ export const MESSAGES: Messages = {
   improveRulesPendingErr: 'Improve requests are not available yet. Please try again later.',
   improveReasons: {
     weak_damage: 'Weak damage',
+    low_defense: 'Defense is low',
+    slow_clear: 'Clear is low',
+    weak_bossing: 'Weak bossing',
+    bad_sustain: 'Sustain / mana issues',
+    clunky_rotation: 'Clunky / hard to play',
     too_expensive: 'Too expensive',
     has_mistake: 'Has a mistake',
     unclear: 'Unclear how to build',

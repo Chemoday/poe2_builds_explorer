@@ -29,7 +29,17 @@ export interface BuildScaling {
   note: string
 }
 export type VoteKind = 'like' | 'dislike' | 'broken'
-export type ImproveReason = 'weak_damage' | 'too_expensive' | 'has_mistake' | 'unclear' | 'new_twist'
+export type ImproveReason =
+  | 'weak_damage'
+  | 'low_defense'
+  | 'slow_clear'
+  | 'weak_bossing'
+  | 'bad_sustain'
+  | 'clunky_rotation'
+  | 'too_expensive'
+  | 'has_mistake'
+  | 'unclear'
+  | 'new_twist'
 
 export interface BuildCommunityStats {
   likes: number
@@ -44,6 +54,11 @@ export interface BuildImproveStats {
   rev: number
   total: number
   weak_damage: number
+  low_defense: number
+  slow_clear: number
+  weak_bossing: number
+  bad_sustain: number
+  clunky_rotation: number
   too_expensive: number
   has_mistake: number
   unclear: number
