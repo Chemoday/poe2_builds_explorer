@@ -25,6 +25,9 @@ export interface Messages {
   searchPlaceholder: string
   viewFocus: string
   viewGrid: string
+  filtersBtn: string
+  filtersCloseBtn: string
+  buildListHeading: string
   statsBuilds: string
   statsFull: string
   statsIncomplete: string
@@ -160,6 +163,9 @@ export const MESSAGES: Messages = {
   searchPlaceholder: 'Search: Ice Nova, Shattered Moon, Liminal Coil, Deadeye…',
   viewFocus: 'Focus',
   viewGrid: 'Grid',
+  filtersBtn: 'Filters',
+  filtersCloseBtn: 'Done',
+  buildListHeading: 'Build list',
   statsBuilds: 'Builds',
   statsFull: 'Full',
   statsIncomplete: 'Partial',

@@ -18,6 +18,18 @@ function selectBuild(id: string) {
   store.filters.selectedId = id
   tip.hide(true)
   store.pushHash()
+  if (typeof window !== 'undefined' && window.matchMedia('(max-width: 1080px)').matches) {
+    requestAnimationFrame(() => {
+      const showcaseEl = document.querySelector('.showcase') as HTMLElement | null
+      if (!showcaseEl) return
+      const controlsEl = document.querySelector('.controls') as HTMLElement | null
+      const offset = controlsEl && getComputedStyle(controlsEl).position === 'sticky'
+        ? Math.ceil(controlsEl.getBoundingClientRect().height) + 10
+        : 10
+      const top = showcaseEl.getBoundingClientRect().top + window.scrollY - offset
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' })
+    })
+  }
 }
 
 function openFromGrid(id: string) {
@@ -155,6 +167,7 @@ onBeforeUnmount(() => {
       @set-sort="store.filters.sort = $event"
       @set-query="store.filters.query = $event"
       @set-view="store.filters.view = $event"
+      @reset-filters="store.resetFilters()"
     />
 
     <main class="app">

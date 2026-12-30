@@ -1,9 +1,10 @@
 <script setup lang="ts">
+import { computed, ref } from 'vue'
 import type { Messages } from '../i18n/messages'
 import type { BuildCategory, BuildPack, CategoryMatchMode, ClassMeta, DetailFilter, SortMode } from '../types/atlas'
 import UiIcon from './UiIcon.vue'
 
-defineProps<{
+const props = defineProps<{
   m: Messages
   categories: BuildCategory[]
   dimCategories: BuildCategory[]
@@ -36,7 +37,24 @@ const emit = defineEmits<{
   (e: 'setSort', v: SortMode): void
   (e: 'setQuery', v: string): void
   (e: 'setView', v: 'focus' | 'grid'): void
+  (e: 'resetFilters'): void
 }>()
+
+const mobileOpen = ref(false)
+
+const activeFilterCount = computed(() => {
+  let n = 0
+  if (props.filters.className !== 'all') n++
+  if (props.filters.ascendancy !== 'all') n++
+  if (props.filters.packId !== 'all') n++
+  n += props.filters.categories.length
+  if (props.filters.favOnly) n++
+  if (props.filters.detail !== 'all') n++
+  if (props.filters.sort !== 'default') n++
+  return n
+})
+
+const hasAnyFilterOrQuery = computed(() => activeFilterCount.value > 0 || props.filters.query.trim().length > 0)
 
 const sortKeys: SortMode[] = [
   'default',
@@ -63,8 +81,48 @@ function classBtnCls(name: string, activeName: string) {
 </script>
 
 <template>
-  <nav class="controls">
-    <div class="controls-stack">
+  <nav class="controls" :class="{ 'mobile-open': mobileOpen }">
+    <div class="mobile-toolbar">
+      <input
+        class="search-input mobile-search"
+        type="search"
+        :value="filters.query"
+        :placeholder="m.searchPlaceholder"
+        @input="emit('setQuery', ($event.target as HTMLInputElement).value)"
+      />
+      <button
+        type="button"
+        class="btn mobile-filter-toggle"
+        :class="{ active: mobileOpen || activeFilterCount > 0 }"
+        :aria-expanded="mobileOpen"
+        aria-controls="atlas-filters-drawer"
+        @click="mobileOpen = !mobileOpen"
+      >
+        <span>{{ m.filtersBtn }}</span>
+        <span v-if="activeFilterCount > 0" class="filter-count">{{ activeFilterCount }}</span>
+        <UiIcon name="action:chevron-down" />
+      </button>
+      <div class="mobile-view-toggle">
+        <button
+          type="button"
+          class="btn mobile-view-btn"
+          :class="{ active: filters.view === 'focus' }"
+          @click="emit('setView', 'focus')"
+        >
+          {{ m.viewFocus }}
+        </button>
+        <button
+          type="button"
+          class="btn mobile-view-btn"
+          :class="{ active: filters.view === 'grid' }"
+          @click="emit('setView', 'grid')"
+        >
+          {{ m.viewGrid }}
+        </button>
+      </div>
+    </div>
+
+    <div id="atlas-filters-drawer" class="controls-stack">
       <!-- Primary row: Class -> Ascendancy -> Pack -> Search -->
       <div class="controls-row">
         <div class="pill-group">
@@ -89,12 +147,12 @@ function classBtnCls(name: string, activeName: string) {
           <option v-for="a in ascendancies" :key="a" :value="a">{{ a }}</option>
         </select>
 
-        <select v-if="packs.length > 1" class="sel" :value="filters.packId" @change="emit('setPack', ($event.target as HTMLSelectElement).value)">
+        <select v-if="packs.length > 1" class="sel sel-pack" :value="filters.packId" @change="emit('setPack', ($event.target as HTMLSelectElement).value)">
           <option value="all">{{ m.packAll }}</option>
           <option v-for="p in packs" :key="p.id" :value="p.id">{{ p.title }}</option>
         </select>
 
-        <div class="search-wrap">
+        <div class="search-wrap desktop-only-control">
           <input
             class="search-input"
             type="search"
@@ -177,8 +235,8 @@ function classBtnCls(name: string, activeName: string) {
           <option v-for="sk in sortKeys" :key="sk" :value="sk">{{ m.sortModes[sk] }}</option>
         </select>
 
-        <div class="spacer"></div>
-        <div class="pill-group">
+        <div class="spacer desktop-only-control"></div>
+        <div class="pill-group desktop-only-control">
           <button class="btn" :class="{ active: filters.view === 'focus' }" @click="emit('setView', 'focus')">
             {{ m.viewFocus }}
           </button>
@@ -186,6 +244,21 @@ function classBtnCls(name: string, activeName: string) {
             {{ m.viewGrid }}
           </button>
         </div>
+      </div>
+
+      <div class="mobile-drawer-actions">
+        <button
+          v-if="hasAnyFilterOrQuery"
+          type="button"
+          class="btn"
+          @click="emit('resetFilters')"
+        >
+          {{ m.resetFilters }}
+        </button>
+        <div class="spacer"></div>
+        <button type="button" class="btn primary" @click="mobileOpen = false">
+          {{ m.filtersCloseBtn }}
+        </button>
       </div>
     </div>
   </nav>

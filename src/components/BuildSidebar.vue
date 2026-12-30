@@ -42,6 +42,9 @@ function barWidth(v: number | null): string {
 
 <template>
   <aside class="sidebar">
+    <div class="sidebar-mobile-head">
+      <span>{{ m.buildListHeading }} ({{ builds.length }})</span>
+    </div>
     <div
       v-for="b in builds"
       :key="b.id"
