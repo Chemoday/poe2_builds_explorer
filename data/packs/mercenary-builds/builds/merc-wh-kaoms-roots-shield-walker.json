@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-kaoms-roots-shield-walker",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Walking Earthquake (Kaom's Roots Shield Witchhunter)",
+  "short": "Hold your shield, stand for a moment to charge your boots, then walk through the pack while the ground slams around you five times a second.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Theory with PoB2 numbers, not tested in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). Across all classes 15 of 523 sampled builds wear Kaom's Roots, and on two Titans Mountain's Wake is the main skill. The live ladder was not checked for Witchhunter. Trade2 on 2026-12-31: Kaom's Roots from 2 ex (MuroT#8886), a one-hand mace with +3 to Level of all Melee Skills from 1 ex (prism#1967), Decree of Acuity from 13 ex (imkappa#5804). A mace with +4 starts at 4 div (Do1be#3330). Complete rares with Life and Resistances are unpriced.",
+  "tags": [
+    "Off-Meta",
+    "Concept",
+    "Shield",
+    "Tank",
+    "Slam",
+    "Few Buttons",
+    "No Crossbow",
+    "Low Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Kaom's Roots",
+    "Mountain's Wake",
+    "Resonating Shield",
+    "Sorcery Ward"
+  ],
+  "keyUniques": [
+    "Kaom's Roots",
+    "Decree of Acuity"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Sorcery Ward",
+    "Pitiless Killer",
+    "Zealous Inquisition",
+    "Kaom's Roots",
+    "Mountain's Wake",
+    "Decree of Acuity",
+    "Resonating Shield",
+    "Magma Barrier",
+    "Close Combat II",
+    "Heft",
+    "Brutality II",
+    "Magnified Area II",
+    "Physical Mastery",
+    "Compound Fracture",
+    "Rapid Attacks II",
+    "Concentrated Area",
+    "Leap Slam"
+  ],
+  "flow": [
+    [
+      "1. Put on the boots",
+      "[[Kaom's Roots]] give 1 Crushing Pressure every 0.25 seconds while you stand, up to 15. While you walk, every 0.2 seconds one Pressure triggers [[Mountain's Wake]] around you"
+    ],
+    [
+      "2. Support the slam",
+      "Put [[Close Combat II]], [[Heft]], [[Brutality II]], [[Magnified Area II]] and [[Physical Mastery]] into [[Mountain's Wake]]. It ignores weapon damage, so stack + to Level of all Melee Skills on the mace, gloves and amulet"
+    ],
+    [
+      "3. Free hand: a shield",
+      "An Armour / Evasion Targe with [[Resonating Shield]] + [[Compound Fracture]], [[Magnified Area II]], [[Rapid Attacks II]]. You can hold it while standing and while walking. [[Magma Barrier]] for 30 Spirit adds Block chance"
+    ],
+    [
+      "4. Spend 8 Ascendancy points",
+      "[[Obsessive Rituals]] and [[Ceremonial Ablution]] 4: [[Sorcery Ward]] absorbs every type of Hit. [[Pitiless Killer]] 2 for Culling Strike. [[Zealous Inquisition]] 2 for corpse explosions"
+    ],
+    [
+      "5. Tree and gear",
+      "About 75 points into Attack, Physical and Area damage, the rest into Life, Armour, Evasion and Block. [[Decree of Acuity]] on the head, rares with Life and Resistances elsewhere"
+    ],
+    [
+      "6. Fight",
+      "Hold the shield and stand 3.75 seconds for a full charge. Walk through the pack or circle the boss for 3 seconds: 15 slams. Stop and repeat. Short steps work too, with fewer slams each time"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why it fits this class.</b> The slam needs no weapon, no attack button and no aiming, so both hands and most gear slots can go into defence. That Armour and Evasion feeds [[Sorcery Ward]], which only the Witchhunter has.",
+    "<b>PoB2, level 97, plain rares, +3 mace.</b> One slam averages 48k on an enemy with Fully Broken Armour, which [[Resonating Shield]] can apply. Defence with a full Ward: 64k EHP, 6.8k largest Physical Hit, 41% Block, 75% to all four Resistances.",
+    "<b>What that means as DPS.</b> PoB2 does not simulate the boots. Our arithmetic: about 240k per second while walking and about 107k averaged over a full stop-and-go cycle, if every slam hits.",
+    "<b>Checked against other ascendancies.</b> Same gear and planner (slam / EHP / largest Physical Hit): Witchhunter 48k / 64k / 6.8k, Master at Arms 56k / 48k / 3.6k, defensive Titan 42k / 53k / 4.4k, damage Titan 77k / 32k / 4.2k. So Witchhunter is the toughest of them, not the strongest. Culling and explosions are not included.",
+    "<b>Culling five times a second.</b> [[Pitiless Killer]] works on every slam, so a low enemy dies on the next step, and the kill can explode.",
+    "<b>Levels are the main upgrade.</b> Each extra Melee level adds about 15% to the slam: 56k with a +4 mace, 64k with +5. [[Concentrated Area]] instead of [[Magnified Area II]] gives about 30% more on bosses but a smaller circle."
+  ],
+  "caveats": [
+    "<b>Stop-and-go is the price.</b> Pressure grows only while you stand and is spent whenever you walk, also between packs. Expect to stop before each pack, so mapping is slower than with Leap Slam builds.",
+    "<b>Test in game first.</b> Raise [[Resonating Shield]], stand still and check that Crushing Pressure grows. Then walk with the shield raised and check that the slams fire. We have not seen either ourselves.",
+    "<b>An empty Ward changes everything.</b> Without [[Sorcery Ward]] the build has 26k EHP and a 3.0k largest Physical Hit, below the rivals above. Step out until it recharges.",
+    "<b>Boss damage is modest.</b> About 107k average is enough for T15 packs, but long bosses will be slow. Use [[Concentrated Area]] and small circles.",
+    "<b>The circle is small.</b> The base radius is 2 metres, so you fight at arm's length.",
+    "<b>No Movement Speed on the boots.</b> Slows cannot affect you, but you need [[Leap Slam]] or another movement skill to travel. We do not know how leaping changes Crushing Pressure.",
+    "<b>Active blocking has a limit.</b> Red-flash boss attacks and damage over time ignore it, and blocking too much can Heavy Stun you.",
+    "<b>The tree is a draft.</b> It comes from a simple planner, not a finished optimisation."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 2,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2: 48k average per slam, 64k EHP with a full Ward, 26k with an empty one. About 107k average DPS over a cycle by our arithmetic."
+  },
+  "provenance": {
+    "source": "witchhunter-live-discussion-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-kaoms-roots-shield-walker.txt"
+  },
+  "deepGuide": null,
+  "revision": 1
+}
