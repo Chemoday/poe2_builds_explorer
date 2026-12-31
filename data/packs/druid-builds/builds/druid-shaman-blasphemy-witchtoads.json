@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-blasphemy-witchtoads",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Witchtoad Aura (Blasphemy + Doedre's Undoing Shaman)",
+  "short": "Walk into packs and let a curse aura spawn exploding Witchtoads around you, while your huge Spirit makes every toad hit harder.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "The aura version is a theory: nobody has confirmed in game that Doedre's Undoing spawns Witchtoads from a Blasphemy aura. Two live Infernalists (L97 and L95) link the two gems, which shows the link is accepted, not that toads appear. The same gem on a self-cast Despair is played by a live Shaman (HRU_Kotvep, L97, 546 Spirit, expensive gear), so the purchase is not wasted if the aura fails. Doedre's Undoing + Threaded Light: 13 of 4,939 Shamans (poe.ninja, 2026-12-31). Uniques on 2026-12-31 (poe2scout exact): Doedre's Undoing 71.3 ex, Threaded Light 1 ex, Forgotten Warden 2 ex, Bijouborne 2 ex. Rares unpriced.",
+  "tags": [
+    "Off-Meta",
+    "0-Button",
+    "600 Spirit",
+    "Blasphemy",
+    "Curses",
+    "Chaos",
+    "Player request",
+    "Low Budget"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Live: Infernalist L97 with Doedre's Undoing inside Blasphemy",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Nomind-6556/%E9%9D%92%E6%98%A5%E7%8C%AA%E5%A4%B4%E5%A5%B3%E5%B7%AB%E6%A2%A6%E4%B8%8D%E5%88%B0%E6%97%A0%E9%99%90%E8%87%AA%E4%BC%A4%E6%81%B6%E9%AD%94",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: Infernalist L95 with Doedre's Undoing inside Blasphemy",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%E6%96%87%E6%96%87%E7%9A%84%E6%AD%A6%E7%A5%9E-2671/%E6%96%87%E6%96%87%E4%B8%A8%E8%80%81%E5%B8%88%E4%B8%A8%E5%8D%8A%E5%A4%9C%E4%B9%A6%E9%A6%99",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: HRU_Kotvep (Shaman L97, self-cast Witchtoads, expensive gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Kotvep-5140/HRU_Kotvep",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Doedre's Undoing",
+    "Blasphemy",
+    "Despair",
+    "Threaded Light"
+  ],
+  "keyUniques": [
+    "Threaded Light",
+    "Forgotten Warden",
+    "Bijouborne"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Sacred Flow",
+    "Wisdom of the Maji",
+    "Blasphemy",
+    "Despair",
+    "Doedre's Undoing",
+    "Concentrated Area",
+    "Heightened Curse",
+    "Spell Cascade",
+    "Overabundance II",
+    "Withering Presence",
+    "Time of Need",
+    "Convalescence",
+    "Overwhelming Presence",
+    "Threaded Light",
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Lunar Assault",
+    "Freeze",
+    "Rapid Attacks II",
+    "Feeding Frenzy II",
+    "Bijouborne",
+    "Idol of Maxarius",
+    "Prism Guardian",
+    "Grip of Kulemak",
+    "Alpha's Howl",
+    "Sylvan's Effigy"
+  ],
+  "flow": [
+    [
+      "1. Build the Spirit",
+      "Keep every Charm slot empty: [[Sacred Flow]] gives +40 Spirit per empty slot. [[Bijouborne]] has up to 4 slots, [[Idol of Maxarius]] in the body armour and the campaign Clan Relic add one each"
+    ],
+    [
+      "2. Turn the curse into an aura",
+      "[[Blasphemy]] + [[Despair]] + [[Doedre's Undoing]] + [[Concentrated Area]] + [[Heightened Curse]], about 106 Spirit in PoB2"
+    ],
+    [
+      "3. Hold a Wand and [[Threaded Light]]",
+      "+levels on the Wand and 8-12% increased Spell Damage per 10 Spirit. Reserved Spirit counts too, confirmed in game"
+    ],
+    [
+      "4. Let the wolf freeze the pack",
+      "[[Forgotten Warden]] summons [[Spirit Vessel]] for free. Socket [[Lunar Assault]] with [[Freeze]], [[Rapid Attacks II]] and [[Feeding Frenzy II]]"
+    ],
+    [
+      "5. Walk into enemies",
+      "Enemies run to you and enter the aura. No button is needed if toads spawn from it; otherwise cast [[Despair]] on yourself about once per second"
+    ]
+  ],
+  "mechanics": [
+    "<b>What deals the damage.</b> [[Doedre's Undoing]] spawns Witchtoads that leap at nearby enemies and explode with Dark Consequences, an area Chaos Spell. That is why [[Threaded Light]] scales it: in PoB2 one toad hits for 6,911 with the focus and 1,988 without it.",
+    "<b>Numbers, PoB2 on a real L88 Shaman tree with its own body armour and boots, 405 Spirit.</b> PoB2 has no spawn rule for a [[Blasphemy]] aura and simply assumes one toad per second. A normal cursed zone spawns one per 0.25 s, so one aura would give about 27,600 DPS (6,911 x 4). This is our estimate, not a PoB2 result.",
+    "<b>Boss version, one button.</b> Self-cast [[Despair]] + [[Doedre's Undoing]] + [[Spell Cascade]] + [[Overabundance II]] + [[Concentrated Area]] fills 3 zones and reaches the ceiling of 12 toads per second at about one cast per second: 88,149 DPS in PoB2 on the same character. Faster casting adds nothing.",
+    "<b>Spirit plan (405 with a Wand, gem level 19).</b> [[Blasphemy]] setup about 106, [[Withering Presence]] 30, [[Time of Need]] 30, [[Convalescence]] 30, [[Overwhelming Presence]] 30 = about 226. About 179 stays for more defence. The unused part still raises Spell Damage through [[Threaded Light]].",
+    "<b>Why a Wand and not a Spirit sceptre.</b> For self-cast toads a Wand with 405 Spirit gave 88,149 DPS, [[Sylvan's Effigy]] with 581 Spirit gave 37,896 (PoB2). Spell levels are worth more here than extra Spirit.",
+    "<b>What covers the empty Charm slots.</b> [[Time of Need]] removes Curses and Elemental Ailments every 8.2 s at gem level 19, and enemies frozen by [[Spirit Vessel]] do not hit you."
+  ],
+  "caveats": [
+    "<b>Test the aura first.</b> Put [[Doedre's Undoing]] into [[Blasphemy]], walk into a pack and press nothing. If no toads appear, move the gem to a self-cast [[Despair]].",
+    "<b>More curses may not mean more toads.</b> It is unknown whether each curse in [[Blasphemy]] gets its own zone, and extra curses also need a higher curse limit. Check with one curse before paying for more.",
+    "<b>Defence is not solved.</b> The tested character has about 7,400 EHP, 49/36/38% Elemental and 63% Chaos Resistance after swapping [[Prism Guardian]] for [[Threaded Light]]. Cap Elemental Resistances on rares before maps. Bleeding and Stun have no answer here.",
+    "<b>Never wear [[Alpha's Howl]] with [[Forgotten Warden]].</b> Its Packleader line forbids non-Pack Companions, so [[Spirit Vessel]] stops working.",
+    "<b>Skip [[Grip of Kulemak]].</b> Cast Speed does not speed up the toads and the ring reduces your Presence area.",
+    "<b>Do not use a Spell Totem for the curse.</b> It was tried in game: enemies run to you, not to the Totem."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 has no spawn rate for Witchtoads from a Blasphemy aura."
+  },
+  "provenance": {
+    "source": "shaman-imba-brainstorm-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "revision": 1
+}
