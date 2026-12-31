@@ -18,7 +18,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). The live ladder was not checked. Trade2 on 2026-12-31: Marohi Erqi from 3 chaos (Surgefro#3987), Meginord's Girdle from 1 regal (gibson7603#7630), Apron of Emiran from 1 ex (GreenSouls#2296), Decree of Acuity from 13 ex (imkappa#5804), upgraded Hoghunt from 2 chaos (Darkbeast0106#3414). The price badge uses poe2scout and can differ from these listings. Rares unpriced.",
+  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). Live ladder: not verified yet. Every item of the starter was on Trade2 on 2026-12-31: about 0.6 div together, plus about 1.1 div for the anoint. Gems are not priced. Price badges use poe2scout and can differ from these listings.",
   "tags": [
     "Off-Meta",
     "Concept",
@@ -70,7 +70,14 @@
     "Meginord's Girdle",
     "Apron of Emiran",
     "Aggravation",
-    "Glorious Carnage"
+    "Glorious Carnage",
+    "Heft",
+    "Concentrated Area",
+    "Bleed IV",
+    "Obsessive Rituals",
+    "Sorcery Ward",
+    "Meginord's Pride",
+    "Eternal Rage"
   ],
   "flow": [
     [
@@ -83,40 +90,44 @@
     ],
     [
       "3. Weapon set 1: the hits",
-      "[[Marohi Erqi]]. [[Hammer of the Gods]] + [[Bleed III]], [[Brutality II]], [[Heavy Swing]], [[Deep Cuts II]], [[Glorious Carnage]] for Rares and bosses. [[Sunder]] + [[Bleed III]], [[Brutality II]], [[Heavy Swing]], [[Deep Cuts II]], [[Fist of War II]] for packs. The mace needs 239 Strength"
+      "[[Marohi Erqi]]. [[Hammer of the Gods]] + [[Bleed III]], [[Brutality II]], [[Heavy Swing]], [[Deep Cuts II]], [[Heft]] for Rares and bosses. [[Sunder]] + [[Bleed III]], [[Brutality II]], [[Heavy Swing]], [[Deep Cuts II]], [[Fist of War II]] for packs. The mace needs 239 Strength"
     ],
     [
       "4. Weapon set 2: the shield",
-      "An Armour / Evasion Targe and any cheap one-hand weapon or Sceptre. [[Resonating Shield]] + [[Compound Fracture]], [[Magnified Area II]], [[Rapid Attacks II]]. [[Magma Barrier]] for 30 Spirit adds Block chance. Bind each skill to its own weapon set in the skill panel"
+      "An Armour / Evasion Targe and a cheap Sceptre with 100+ Spirit. [[Resonating Shield]] + [[Compound Fracture]], [[Magnified Area II]], [[Rapid Attacks II]]. Bind each skill to its own weapon set in the skill panel"
     ],
     [
-      "5. Belt and armour",
+      "5. Spirit",
+      "The campaign gives 100 Spirit: [[Eternal Rage]] in both sets, about 30% stronger hits. The Sceptre in set 2 pays for [[Magma Barrier]]"
+    ],
+    [
+      "6. Belt and armour",
       "[[Meginord's Girdle]] gives the hammer 10 Glory per second for about 4 seconds after you use a Life Flask, and the hammer needs only 20. [[Decree of Acuity]] and rares with Life and Resistances fill the rest"
     ],
     [
-      "6. Packs",
+      "7. Packs",
       "Swing [[Sunder]] once, then hold [[Resonating Shield]]: you block every blockable Hit, move slowly and finish what is still alive"
     ],
     [
-      "7. Rares and bosses",
-      "Enter with 20 Glory and drop [[Hammer of the Gods]] while walking. After the impact hold the shield and drink the Life Flask: 2 seconds later the next hammer is ready. Keep blocking until the Bleeding is 4 seconds old and one shield Hit has Aggravated it, then swing again"
+      "8. Rares and bosses",
+      "Open with [[Sunder]], so the target already Bleeds, then drop [[Hammer of the Gods]] while walking. After the impact hold the shield and drink the Life Flask: 2 seconds later the next hammer is ready. Keep blocking until the Bleeding is 4 seconds old and one shield Hit has Aggravated it, then swing again"
     ]
   ],
   "mechanics": [
     "<b>Why the swap works.</b> Game text: the Magnitude of Bleeding is 30% of the Hit's Physical damage per second and \"is not further affected by any modifiers to the damage you deal\". After the Hit your damage tree has done its job.",
-    "<b>PoB2, level 97, ordinary rares.</b> [[Hammer of the Gods]] leaves 298k Bleed DPS for about 6.6 seconds, [[Sunder]] 128k. The shield set has 69k EHP. All four Resistances are 75% in both sets. No jewels, runes on the mace or gem level bonuses are counted.",
-    "<b>The shield doubles the Bleed.</b> [[Aggravation]] in the tank tree costs about 3k EHP. Our arithmetic: 4 seconds at 298k and 2.6 seconds at 595k, about 2.7 million damage from one hammer. A full cycle takes about 9-10 seconds, so expect roughly 280k average DPS on a boss. If the target is Heavy Stunned, [[Compound Fracture]] can double the Bleeding from the first shield Hit.",
-    "<b>Honest comparison: Titan does this better.</b> Same gear, same simple planner, legal points, PoB2 (Bleed DPS / EHP while swinging / EHP with the shield): Witchhunter 298k / 6.5k / 69k, Titan 305k / 18.5k / 83k, Master at Arms 262k / 9k / 37k, Smith of Kitava 192k / 19k / 74k. Titan still needs about 7 more Strength for the mace. Witchhunter keeps [[Judge, Jury, and Executioner]], [[Pitiless Killer]] and corpse explosions, which these numbers do not include.",
+    "<b>PoB2, level 97, starter from items on sale.</b> With 30 Rage [[Hammer of the Gods]] leaves 441k Bleed DPS for about 6.6 seconds on a fresh target and 522k if it was already Bleeding. [[Sunder]] leaves 156k. The shield set has 89k EHP. All Elemental Resistances are 75%, Chaos 46%. No jewels are counted.",
+    "<b>The shield doubles the Bleed.</b> [[Aggravation]] sits in the tank tree. Our arithmetic: 4 seconds at 441k and 2.6 seconds at 882k, about 4 million damage from one hammer. A full cycle takes about 9-10 seconds, so expect roughly 400k average DPS on a boss. If the target is Heavy Stunned, [[Compound Fracture]] can double the Bleeding from the first shield Hit.",
+    "<b>Honest comparison: Titan does this better.</b> An earlier PoB2 run on equal gear, before Rage and campaign rewards were added (Bleed DPS / EHP while swinging / EHP with the shield): Witchhunter 298k / 6.5k / 69k, Titan 305k / 18.5k / 83k, Master at Arms 262k / 9k / 37k, Smith of Kitava 192k / 19k / 74k. Rage raises all of them equally. Witchhunter keeps [[Judge, Jury, and Executioner]], [[Pitiless Killer]] and corpse explosions, which these numbers do not include.",
     "<b>The Accuracy penalty is covered.</b> The hammer always hits. For [[Sunder]] PoB2 shows 100% chance to hit at 2 metres and 94% at 9 metres against a level 82 enemy, thanks to the damage tree and the reversed Blind of [[Decree of Acuity]].",
     "<b>Faster mace.</b> [[Hoghunt]] on the Runemastered Felled Greatclub base drops the hammer in 2 seconds instead of 3 and needs far less Strength. With two Greater Iron Runes it leaves about 22% less Bleed than [[Marohi Erqi]]. Four Perfect Iron Runes close the gap, but the four-socket copies we saw on characters were corrupted.",
-    "<b>Glass version for 1 ex.</b> [[Apron of Emiran]] Aggravates every Bleed at once, so the hammer deals about 600k per second from the start. The shield set falls to about 39k EHP.",
-    "<b>Next upgrades.</b> Runes on the mace, [[Pragmatism]], levels to Melee Skills on the amulet and damage jewels in the shared part of the tree. [[Lightning Coil]] raises the largest Physical Hit you survive, but only after you fix the Resistances it takes away."
+    "<b>Glass version for 1 ex.</b> [[Apron of Emiran]] Aggravates every Bleed at once, so the hammer deals about 880k per second from the start. The shield set falls to about 44k EHP, and you must find Fire, Lightning and Chaos Resistance elsewhere.",
+    "<b>Next upgrades.</b> Runes with increased Physical Damage in the mace, +3 to Level of all Melee Skills on the amulet (+8% Bleed) and damage jewels in the shared part of the tree. [[Lightning Coil]] raises the largest Physical Hit you survive, but only after you fix the Resistances it takes away."
   ],
   "caveats": [
-    "<b>The swing is the dangerous moment.</b> The hammer takes about 3 seconds with [[Marohi Erqi]] and [[Sunder]] about 2.2. In set 1 you have only about 6.5k EHP and survive a Physical Hit of about 2,400. You can walk while dropping the hammer, so start it away from danger.",
+    "<b>The swing is the dangerous moment.</b> The hammer takes about 3.1 seconds with [[Marohi Erqi]] and [[Sunder]] about 2.4. In set 1 you have only about 7.4k EHP and survive a Physical Hit of about 3,000. You can walk while dropping the hammer, so start it away from danger.",
     "<b>Test in game first: does the hammer keep set 1?</b> It lands 2.5 seconds after the swing. If you switch to the shield earlier, it may use the weaker set. Try both ways on one enemy and compare the Bleeding. If it loses damage, wait for the impact.",
     "<b>Moving targets can walk out.</b> The impact area is about 2.4 metres and the fall time cannot be shortened. Heavy Stunned or slow enemies are the best targets.",
-    "<b>Flask charges are the limit on bosses.</b> The belt adds 50% to charges used, so a full Ultimate Life Flask gives 5 hammers. Take Gains Charges per Second on the flask. No Glory builds while a hammer is still falling. Sources disagree whether the belt works for 4 seconds after use or only during the 3-second flask effect; both are enough for one hammer.",
+    "<b>Flask charges are the limit on bosses.</b> The belt adds 50% to charges used, so a full Ultimate Life Flask gives 5 hammers. Take Gains Charges per Second on the flask. No Glory builds while a hammer is still falling. The belts on sale say 10 Glory per second if you have used a Life Flask Recently, which is 4 seconds; the 1.0.0 patch note says only during the flask. Both are enough for one hammer.",
     "<b>Do not count on [[Sorcery Ward]] in long fights.</b> Its size follows the active weapon set, so the damage set may shrink it. With an empty barrier the [[Obsessive Rituals]] layout has 38k EHP instead of 104k.",
     "<b>[[Bleed IV]] is a trap.</b> It makes the skill unable to inflict Bleeding by itself. Use [[Bleed III]].",
     "<b>Shattered Moon does not fit the second set.</b> Its Bloodmoon Crystals deal about 9% of the remaining Bleeding, but the target must be Frozen. Even with Vestige of Darkness one [[Sunder]] builds under 1% Freeze on a pinnacle boss (PoB2).",
@@ -133,9 +144,9 @@
   },
   "scaling": {
     "value": null,
-    "status": "not_calculable",
+    "status": "limited",
     "basis": null,
-    "note": "PoB2: hammer 298k Bleed DPS (595k Aggravated), Sunder 128k, 69k EHP in the shield set, 6.5k in the hit set. About 280k average on a boss by our arithmetic."
+    "note": "Marohi Erqi is already the final weapon, so growth comes from small steps: +8% Bleed for a +3 Melee amulet, then jewels and runes."
   },
   "provenance": {
     "source": "witchhunter-live-discussion-2026-12-31",
@@ -145,6 +156,318 @@
     "updatedBy": "atlas-sari",
     "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-weapon-master-bleed-and-shield.txt"
   },
-  "deepGuide": null,
-  "revision": 4
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Hammer of the Gods",
+        "role": "The big Bleed",
+        "meta": "Weapon set 1, needs 20 Glory",
+        "coreGems": [
+          "Bleed III",
+          "Brutality II",
+          "Heavy Swing",
+          "Deep Cuts II",
+          "Heft"
+        ],
+        "altGems": [
+          "Concentrated Area",
+          "Close Combat II"
+        ],
+        "notes": "Loss of Bleed in PoB2 if you remove one: [[Deep Cuts II]] about -29%, [[Heavy Swing]] -25%, [[Brutality II]] -23%, [[Heft]] -18%. [[Concentrated Area]] instead of [[Heft]] gives 6% more but halves a small circle. The hammer falls for 2.5 seconds and nothing shortens it."
+      },
+      {
+        "name": "Sunder",
+        "role": "Packs and the opening Bleed",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Bleed III",
+          "Brutality II",
+          "Heavy Swing",
+          "Deep Cuts II",
+          "Fist of War II"
+        ],
+        "altGems": [],
+        "notes": "156k Bleed DPS. Costs 176 of 697 Mana, so do not spam it. It hits in front of you."
+      },
+      {
+        "name": "Resonating Shield",
+        "role": "Hold while the enemy Bleeds",
+        "meta": "Weapon set 2",
+        "coreGems": [
+          "Compound Fracture",
+          "Magnified Area II",
+          "Rapid Attacks II"
+        ],
+        "altGems": [],
+        "notes": "Almost no damage of its own. Its Hits Aggravate old Bleeding through [[Aggravation]], or at once on a Heavily Stunned target."
+      },
+      {
+        "name": "Eternal Rage",
+        "role": "Damage buff",
+        "meta": "100 Spirit, both sets",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "About +30% to every hit in set 1. The Bleeding keeps the size of the Hit that caused it."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and a counter-hit",
+        "meta": "30 Spirit, set 2",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Paid by the Sceptre in weapon set 2. Not active in set 1."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set 1",
+        "tier": "Core",
+        "choice": "Marohi Erqi",
+        "alt": "Hoghunt, Runemastered: a faster hammer (2 instead of 3 seconds) with about 22% less Bleed",
+        "notes": "6 chaos with 676% Physical Damage (shadow2A#2474, 2026-12-31, corrupted). The code uses an average 650% roll. Avoid copies with 42% reduced Attack Speed. Needs 239 Strength; the starter has 282."
+      },
+      {
+        "slot": "Weapon set 2, main hand",
+        "tier": "Core",
+        "choice": "Sceptre with 100+ Spirit",
+        "alt": "Any +Spirit Sceptre",
+        "notes": "111 Spirit for 1 transmute (PapaDi#1225, 2026-12-31)."
+      },
+      {
+        "slot": "Shield",
+        "tier": "Core",
+        "choice": "Armour / Evasion Targe with Life, Fire and Cold Resistance",
+        "alt": "Any Targe with higher Armour and Evasion",
+        "notes": "In the code: Grand Targe, +151 Life, 35% Fire, 33% Cold, 1 ex (evilchicken041#9396, 2026-12-31). Weapon set 2."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "Meginord's Girdle",
+        "alt": "None: without it the hammer waits for Heavy Stuns",
+        "notes": "1 ex with 47 Strength and 40% Cold Resistance (k1reall#1965, 2026-12-31). Take a copy with the 'generate 10 Glory' line."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Decree of Acuity",
+        "alt": "Rare Life helmet (less Armour and Evasion, so a smaller Ward)",
+        "notes": "207% Armour and Evasion copy: 5 ex (RRadeoNN#0177, 2026-12-31). You are Blind, but the effect is reversed, so it helps you."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Armour / Evasion base with +200 or more Life and Resistances",
+        "alt": "Apron of Emiran, 1 ex (deararete#2848): double Bleed at once, half the EHP",
+        "notes": "In the code: Death Mail, +272 Life in total, 10 ex (Asuna#8806, 2026-12-31). Sockets: 2 Greater Storm Runes."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Rare",
+        "choice": "Added Physical Damage, Life, Resistances",
+        "alt": "",
+        "notes": "11 to 25 Physical, 82 Life, 36% Fire, 30% Cold, 22% Chaos: 1 chaos (ponask7#2347, 2026-12-31). Socket: Greater Glacial Rune."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "30% Movement Speed, Life, Fire and Lightning Resistance",
+        "alt": "",
+        "notes": "159 Life, 32% Fire, 31% Lightning: 1 chaos (Flip2022#5030, 2026-12-31). Socket: Greater Resolve Rune (+12 Intelligence)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare",
+        "choice": "Life, all Attributes, Fire Resistance, anointed Crushing Verdict",
+        "alt": "+3 to Level of all Melee Skills, 3 div (Twok3altima#1840): +8% Bleed",
+        "notes": "98 Life, 19 to all Attributes, 39% Fire: 1 ex (Slargash#7870, 2026-12-31). Anoint: Envy, Suffering, Ire, about 1.1 div."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rares",
+        "choice": "Added Physical Damage, Life, Lightning Resistance, Strength and Intelligence",
+        "alt": "",
+        "notes": "6 to 17 Physical, 91 Life, 25% Cold, 39% Lightning: 1 chaos (Fireyz#5416). 91 Life, 27 Strength, 26 Intelligence, 24% Cold, 33% Lightning: 3 ex (sk2-2kszzz#6943), 2026-12-31."
+      },
+      {
+        "slot": "Flasks and Charm",
+        "tier": "Basic",
+        "choice": "Ultimate Life Flask with Gains Charges per Second, Ultimate Mana Flask, Staunching Charm",
+        "alt": "Thawing Charm (Freeze)",
+        "notes": "The Life Flask is part of the rotation: it starts the Glory."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "8 points",
+        "nodes": [
+          {
+            "name": "Weapon Master",
+            "distance": 0,
+            "note": "100 weapon set points: take it first, nothing works without it"
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": 0,
+            "note": "Culling Strike"
+          },
+          {
+            "name": "Judge, Jury, and Executioner",
+            "distance": 0,
+            "note": "Decimating Strike on healthy enemies"
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": 0,
+            "note": "Corpse explosions"
+          }
+        ]
+      },
+      {
+        "stage": "Shared",
+        "goal": "About 29 points on the main path, active in both sets. Set attribute nodes to Strength until the mace fits (239)",
+        "nodes": []
+      },
+      {
+        "stage": "Weapon set 1: hits",
+        "goal": "About 88 weapon set points",
+        "nodes": [
+          {
+            "name": "Heavy Weaponry",
+            "distance": 10,
+            "note": "Melee Damage and 15 Strength"
+          },
+          {
+            "name": "Cruel Methods",
+            "distance": 11,
+            "note": "Physical Damage"
+          },
+          {
+            "name": "Bloodletting",
+            "distance": 11,
+            "note": "Bleeding deals damage faster"
+          },
+          {
+            "name": "Staggering Wounds",
+            "distance": 12,
+            "note": "Bleeding Magnitude"
+          },
+          {
+            "name": "Overwhelm",
+            "distance": 12,
+            "note": "25% Two Handed Damage"
+          },
+          {
+            "name": "Perfectly Placed Knife",
+            "distance": 15,
+            "note": "30% Attack Damage against Bleeding enemies"
+          },
+          {
+            "name": "Bleeding Out",
+            "distance": 16,
+            "note": "Faster and longer Bleeding"
+          },
+          {
+            "name": "Barbed Head",
+            "distance": 19,
+            "note": "Bleeding deals damage 12% faster"
+          }
+        ]
+      },
+      {
+        "stage": "Weapon set 2: shield",
+        "goal": "About 88 weapon set points",
+        "nodes": [
+          {
+            "name": "Backup Plan",
+            "distance": 9,
+            "note": "Armour and Evasion in every situation"
+          },
+          {
+            "name": "Aggravation",
+            "distance": 15,
+            "note": "Must have: shield Hits Aggravate Bleeding older than 4 seconds"
+          },
+          {
+            "name": "Insulated Treads",
+            "distance": 15,
+            "note": "Armour, Evasion, Ailment Threshold"
+          },
+          {
+            "name": "Strong Chin",
+            "distance": 15,
+            "note": "Armour, Evasion, Stun Threshold"
+          },
+          {
+            "name": "Shield Expertise",
+            "distance": 16,
+            "note": "Block chance and recovery"
+          },
+          {
+            "name": "Spiked Shield",
+            "distance": 16,
+            "note": "50% more from the shield's own defences"
+          },
+          {
+            "name": "Knight of Chitus",
+            "distance": 17,
+            "note": "Block and Deflection"
+          },
+          {
+            "name": "Knight of Tarcus",
+            "distance": 17,
+            "note": "Armour against Elemental damage"
+          }
+        ]
+      },
+      {
+        "stage": "Anoint",
+        "goal": "Active in both sets",
+        "nodes": [
+          {
+            "name": "Crushing Verdict",
+            "distance": 15,
+            "note": "50% Attack Damage. +7% Bleed in PoB2"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Before the swap",
+        "items": "Level with [[Sunder]] and any two-hand mace",
+        "result": "[[Marohi Erqi]] needs level 60 and 239 Strength"
+      },
+      {
+        "tier": "First purchase",
+        "items": "[[Marohi Erqi]], [[Meginord's Girdle]], a Targe and a Sceptre",
+        "result": "About 110 ex. Test the weapon swap on one enemy before you buy more"
+      },
+      {
+        "tier": "Starter",
+        "items": "Rares for 75% Elemental Resistances in both sets, [[Decree of Acuity]], then the anoint",
+        "result": "PoB2 at level 97: 441k Bleed DPS, 89k EHP with the shield, 7.4k while swinging. About 1.7 div in total"
+      },
+      {
+        "tier": "Next",
+        "items": "+3 Melee amulet for 3 div, Physical runes in the mace",
+        "result": "About +8% and +5% Bleed. Replace the lost Fire Resistance"
+      },
+      {
+        "tier": "Choice",
+        "items": "[[Apron of Emiran]] once you survive comfortably",
+        "result": "880k Bleed DPS, 44k EHP with the shield"
+      }
+    ],
+    "dontTake": [
+      "[[Bleed IV]]: the skill can no longer inflict Bleeding by itself. Use [[Bleed III]].",
+      "[[Glorious Carnage]] on the hammer: it gives Glory for kills, and the belt already covers that. [[Heft]] adds 23% Bleed instead.",
+      "[[Obsessive Rituals]] here: [[Sorcery Ward]] follows the active weapon set and halves the Armour you rely on while blocking.",
+      "[[Meginord's Pride]]: it adds a 30 Glory requirement to the supported skill.",
+      "Damage on the shield side: [[Resonating Shield]] only blocks and Aggravates.",
+      "Patch 1.0.0: the hammer's fall time can no longer be shortened, so old 'faster hammer' setups do not work."
+    ]
+  },
+  "revision": 5
 }

@@ -18,7 +18,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Theory with PoB2 numbers, not tested in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). Across all classes 15 of 523 sampled builds wear Kaom's Roots, and on two Titans Mountain's Wake is the main skill. The live ladder was not checked for Witchhunter. Trade2 on 2026-12-31: Kaom's Roots from 2 ex (MuroT#8886), a one-hand mace with +3 to Level of all Melee Skills from 1 ex (prism#1967), Decree of Acuity from 13 ex (imkappa#5804). A mace with +4 starts at 4 div (Do1be#3330). Complete rares with Life and Resistances are unpriced.",
+  "statusNote": "Theory with PoB2 numbers, not tested in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). Across all classes 15 of 523 sampled builds wear Kaom's Roots, and on two Titans Mountain's Wake is the main skill. Live ladder for Witchhunter: not verified yet. Every item of the starter was on Trade2 on 2026-12-31: about 1.6 div together, plus about 1.1 div for the anoint. Gems are not priced.",
   "tags": [
     "Off-Meta",
     "Concept",
@@ -29,7 +29,13 @@
     "No Crossbow",
     "Low Budget"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "Same boots on a Titan with Mountain's Wake as main skill (not a Witchhunter)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/yuk_wing-0129/%E8%BF%91%E6%88%B0%E7%9A%84%E8%A9%B1%E5%B0%8D%E6%88%91%E6%9C%89%E5%88%A9",
+      "kind": "ninja"
+    }
+  ],
   "primaryIcons": [
     "Kaom's Roots",
     "Mountain's Wake",
@@ -62,7 +68,13 @@
     "Concentrated Area",
     "Leap Slam",
     "Rage III",
-    "Shield Wall"
+    "Shield Wall",
+    "Pragmatism",
+    "Crushing Verdict",
+    "Rageforged II",
+    "Compound Fracture",
+    "Armour Implosion",
+    "Eternal Rage"
   ],
   "flow": [
     [
@@ -75,36 +87,40 @@
     ],
     [
       "3. Free hand: a shield",
-      "An Armour / Evasion Targe with [[Resonating Shield]] + [[Rage III]], [[Magnified Area II]], [[Rapid Attacks II]]. You can hold it while standing and while walking. Its Hits build Rage, which boosts the slams. [[Magma Barrier]] for 30 Spirit adds Block chance and a burst of lava when you block"
+      "An Armour / Evasion Targe with [[Resonating Shield]] + [[Rage III]], [[Magnified Area II]], [[Rapid Attacks II]]. You can hold it while standing and while walking"
     ],
     [
-      "4. Spend 8 Ascendancy points",
+      "4. Spend 100 Spirit",
+      "[[Eternal Rage]] keeps your Rage up: 30 Rage is 30% more Attack damage, also for the slams. The campaign already gives you those 100 Spirit. With 30 more Spirit add [[Magma Barrier]]"
+    ],
+    [
+      "5. Spend 8 Ascendancy points",
       "[[Obsessive Rituals]] and [[Ceremonial Ablution]] 4: [[Sorcery Ward]] absorbs every type of Hit. [[Pitiless Killer]] 2 for Culling Strike. [[Zealous Inquisition]] 2 for corpse explosions"
     ],
     [
-      "5. Tree and gear",
+      "6. Tree and gear",
       "About 75 points into Attack, Physical and Area damage, the rest into Life, Armour, Evasion and Block. [[Decree of Acuity]] on the head, rares with Life and Resistances elsewhere"
     ],
     [
-      "6. Fight",
+      "7. Fight",
       "Hold the shield and stand 3.75 seconds for a full charge. Walk through the pack or circle the boss for 3 seconds: 15 slams. Stop and repeat. Short steps work too, with fewer slams each time"
     ]
   ],
   "mechanics": [
     "<b>Why it fits this class.</b> The slam needs no weapon, no attack button and no aiming, so both hands and most gear slots can go into defence. That Armour and Evasion feeds [[Sorcery Ward]], which only the Witchhunter has.",
-    "<b>PoB2, level 97, plain rares, +3 mace.</b> One slam averages 48k without Rage and 63k with 30 Rage on an enemy with Fully Broken Armour, which [[Resonating Shield]] can apply. Defence with a full Ward: 64k EHP, 6.8k largest Physical Hit, 41% Block, 75% to all four Resistances.",
-    "<b>What that means as DPS.</b> PoB2 does not simulate the boots. Our arithmetic with full Rage: about 310k per second while walking and about 140k averaged over a full stop-and-go cycle, if every slam hits.",
-    "<b>Checked against other ascendancies.</b> Same gear and planner, no Rage (slam / EHP / largest Physical Hit): Witchhunter 48k / 64k / 6.8k, Master at Arms 56k / 48k / 3.6k, defensive Titan 42k / 53k / 4.4k, damage Titan 77k / 32k / 4.2k. Rage helps all of them equally. So Witchhunter is the toughest, not the strongest. Culling and explosions are not included.",
+    "<b>PoB2, level 97, starter from items on sale.</b> One slam averages 59k with 30 Rage on an enemy with Fully Broken Armour, which [[Resonating Shield]] can apply. Defence with a full Ward: 52k EHP, 6.9k largest Physical Hit, 33% Block, 75% Elemental and 43% Chaos Resistance.",
+    "<b>What that means as DPS.</b> PoB2 does not simulate the boots. Our arithmetic: about 296k per second while walking and about 131k averaged over a full stop-and-go cycle, if every slam hits.",
+    "<b>Checked against other ascendancies.</b> Same starter gear and planner (slam / EHP / largest Physical Hit): Witchhunter 59k / 52k / 6.9k, Master at Arms 61k / 63k / 4.3k, defensive Titan 53k / 52k / 4.8k, damage Titan 91k / 37k / 4.6k. So Witchhunter is not the strongest and not the tankiest by EHP. It survives the biggest single Hit while the Ward is full, and adds Culling Strike and corpse explosions, which these numbers do not include. Both Titans still miss 3 Dexterity.",
     "<b>Culling five times a second.</b> [[Pitiless Killer]] works on every slam, so a low enemy dies on the next step, and the kill can explode.",
-    "<b>Levels are the main upgrade.</b> Each extra Melee level adds about 15% to the slam: a +4 mace gives 56k instead of 48k before Rage, +5 gives 64k. [[Concentrated Area]] instead of [[Magnified Area II]] gives about 30% more on bosses but a smaller circle.",
-    "<b>Optional button for the pause.</b> Place [[Shield Wall]] while you stand. The skill text says your Slams shatter it, for double damage. With [[Heft]] and [[Brutality II]] PoB2 shows 23k per segment before that doubling, but it costs 204 of your 472 Mana, so save it for Rares and bosses."
+    "<b>Levels are the main upgrade.</b> Each extra Melee level adds about 16% to the slam: a +4 mace gives 69k, a +4 mace with a +3 amulet 80k. [[Concentrated Area]] instead of [[Magnified Area II]] gives 77k on the starter, but a smaller circle.",
+    "<b>Optional button for the pause.</b> Place [[Shield Wall]] while you stand. The skill text says your Slams shatter it, for double damage. In an earlier PoB2 setup with [[Heft]] and [[Brutality II]] it showed about 23k per segment before that doubling and cost 204 Mana, so save it for Rares and bosses."
   ],
   "caveats": [
     "<b>Stop-and-go is the price.</b> Pressure grows only while you stand and is spent whenever you walk, also between packs. Expect to stop before each pack, so mapping is slower than with Leap Slam builds.",
     "<b>Test in game first.</b> Raise [[Resonating Shield]], stand still and check that Crushing Pressure grows. Then walk with the shield raised and check that the slams fire. We have not seen either ourselves.",
-    "<b>An empty Ward changes everything.</b> Without [[Sorcery Ward]] the build has 26k EHP and a 3.0k largest Physical Hit, below the rivals above. Step out until it recharges.",
-    "<b>Boss damage is modest.</b> About 140k average is enough for T15 packs, but long bosses will be slow. Use [[Concentrated Area]] and small circles.",
-    "<b>Rage needs a target.</b> [[Rage III]] gives 5 Rage per Hit, at most once every 0.5 seconds, and Rage starts to fall 4 seconds after the last gain. Expect full Rage on bosses, not at the start of every pack.",
+    "<b>An empty Ward changes everything.</b> Without [[Sorcery Ward]] the starter has 24k EHP and a 3.4k largest Physical Hit, below the rivals above. Step out until it recharges.",
+    "<b>Boss damage is modest.</b> About 131k average (170k with [[Concentrated Area]]) is enough for T15 packs, but long bosses will be slow. Use small circles.",
+    "<b>Rage is assumed full.</b> The numbers use 30 Rage. [[Eternal Rage]] regenerates about 4.8 per second, so give it a few seconds after entering a map. Without Rage the slam averages 45k.",
     "<b>The circle is small.</b> The base radius is 2 metres, so you fight at arm's length.",
     "<b>No Movement Speed on the boots.</b> Slows cannot affect you, but you need [[Leap Slam]] or another movement skill to travel. We do not know how leaping changes Crushing Pressure.",
     "<b>Active blocking has a limit.</b> Red-flash boss attacks and damage over time ignore it, and blocking too much can Heavy Stun you.",
@@ -120,9 +136,9 @@
   },
   "scaling": {
     "value": null,
-    "status": "not_calculable",
+    "status": "limited",
     "basis": null,
-    "note": "PoB2: 48k average per slam, 63k with 30 Rage, 64k EHP with a full Ward, 26k with an empty one. About 140k average DPS over a cycle by our arithmetic."
+    "note": "+ to Level of all Melee Skills is the only big lever: about +35% slam for roughly 6 div, then a +5 mace already costs 55 div."
   },
   "provenance": {
     "source": "witchhunter-live-discussion-2026-12-31",
@@ -132,6 +148,295 @@
     "updatedBy": "atlas-sari",
     "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-kaoms-roots-shield-walker.txt"
   },
-  "deepGuide": null,
-  "revision": 2
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Mountain's Wake",
+        "role": "All of the damage",
+        "meta": "Granted by the boots, triggers while you walk",
+        "coreGems": [
+          "Close Combat II",
+          "Heft",
+          "Brutality II",
+          "Magnified Area II",
+          "Physical Mastery"
+        ],
+        "altGems": [
+          "Concentrated Area"
+        ],
+        "notes": "Loss of the average hit in PoB2 if you remove one: [[Brutality II]] -23%, [[Heft]] -15%, [[Close Combat II]] -15%, [[Physical Mastery]] -14%, [[Magnified Area II]] 0% but 45% more area. For a boss swap it for [[Concentrated Area]] (+30%)."
+      },
+      {
+        "name": "Resonating Shield",
+        "role": "Block everything and break Armour",
+        "meta": "Hold it, also while walking",
+        "coreGems": [
+          "Rage III",
+          "Magnified Area II",
+          "Rapid Attacks II"
+        ],
+        "altGems": [
+          "Efficiency II"
+        ],
+        "notes": "Its own damage is small. While you hold it, blockable Hits are blocked. Its Hits break Armour, which the slam numbers count on, and carry Culling Strike."
+      },
+      {
+        "name": "Eternal Rage",
+        "role": "Damage buff",
+        "meta": "100 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "All your campaign Spirit. About +30% to the slam."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "More Block",
+        "meta": "30 Spirit, later",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Off in the starter code, because it needs 130 Spirit in total. With +40 Spirit on the amulet EHP goes from 52k to 56k."
+      },
+      {
+        "name": "Leap Slam",
+        "role": "Travel",
+        "meta": "No damage role",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "The boots have no Movement Speed. Not in the code. How a leap changes Crushing Pressure is not verified."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Kaom's Roots with a level 19 skill, 0.25 / 0.20 seconds, 15 Pressure",
+        "alt": "Level 18 copy: 14% weaker slam, from 3 ex (TidalSnake#1420)",
+        "notes": "Level 19 with 264 Life: 8 ex (Rahuli0#3128, 2026-12-31). The skill level follows the item level: we saw 19 on item level 82 and 18 on item level 81. Avoid rolls like 0.28 / 0.22."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "Core",
+        "choice": "Any one-hand mace with +3 to Level of all Melee Skills",
+        "alt": "+4 mace, 3 div (Hanzarot#2146): +16%",
+        "notes": "1 ex (prism#1967, 2026-12-31). Damage and Attack Speed on the mace do nothing for the slam. A level 78 base needs 163 Strength."
+      },
+      {
+        "slot": "Shield",
+        "tier": "Core",
+        "choice": "Armour / Evasion Targe with Life, Fire and Cold Resistance",
+        "alt": "Any Targe with higher Armour and Evasion",
+        "notes": "In the code: Grand Targe, +151 Life, 35% Fire, 33% Cold, 1 ex (evilchicken041#9396, 2026-12-31). Socket: Greater Robust Rune (+12 Strength)."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Decree of Acuity",
+        "alt": "Rare Life helmet (less Armour and Evasion, so a smaller Ward)",
+        "notes": "207% Armour and Evasion copy: 5 ex (RRadeoNN#0177, 2026-12-31). You are Blind, but the effect is reversed, so it helps you."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Armour / Evasion base with +200 or more Life, Fire, Cold and Chaos Resistance",
+        "alt": "Pragmatism (cached 183 ex)",
+        "notes": "In the code: Death Mail, +272 Life in total, 10 ex (Asuna#8806, 2026-12-31). [[Pragmatism]] gave less EHP than this rare in the same setup, so it is not an upgrade by itself. Sockets: Greater Storm Rune and Greater Glacial Rune."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "+2 to Level of all Melee Skills and high Life",
+        "alt": "+2 Melee with Cold and Lightning Resistance: 2 div (IgorMarqx#7651)",
+        "notes": "+2 with 138 Life and a Lightning rune: 4 chaos (RinKio259#6446, 2026-12-31). The two levels are worth about a third more slam damage."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "+2 to Level of all Melee Skills, Life, Lightning Resistance, anointed Crushing Verdict",
+        "alt": "+3 Melee, or +2 with +40 Spirit: 5 div (Phalia#3580)",
+        "notes": "+2 Melee, 98 Life, 25% Lightning: 5 chaos (CresentSun#4826). +3 with 121 Life: 3 div (Twok3altima#1840), 2026-12-31. The anoint [[Crushing Verdict]] is Envy, Suffering, Ire: about 1.1 div, almost all of it the Suffering."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rares",
+        "choice": "Life, Strength, Intelligence, Resistances",
+        "alt": "",
+        "notes": "In the code: a Sapphire Ring with 91 Life, 27 Strength, 26 Intelligence, 24% Cold, 33% Lightning for 3 ex (sk2-2kszzz#6943) and a Gold Ring with 92 Life, 39% Fire, 19% Chaos for 1 chaos (Tote Gunz#3318), 2026-12-31. The attributes matter as much as the Resistances."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Rares",
+        "choice": "Life and three Elemental Resistances",
+        "alt": "Same with Flask charges per second: 35 chaos (Cratos#2770)",
+        "notes": "97 Life, 33% Fire, 31% Cold, 40% Lightning: 1 div (CarsontheSage#1376, 2026-12-31). The most expensive rare of the starter: buy a weaker one first if Resistances allow it."
+      },
+      {
+        "slot": "Flasks and Charm",
+        "tier": "Basic",
+        "choice": "Ultimate Life Flask, Ultimate Mana Flask, Staunching Charm (Bleeding)",
+        "alt": "Thawing Charm (Freeze), Antidote Charm (Poison)",
+        "notes": "Plain copies in the code. Belts bought here have 1 Charm Slot."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "8 points",
+        "nodes": [
+          {
+            "name": "Obsessive Rituals",
+            "distance": 0,
+            "note": "[[Sorcery Ward]]. Costs half of your Armour and Evasion"
+          },
+          {
+            "name": "Ceremonial Ablution",
+            "distance": 0,
+            "note": "The Ward also takes Physical and Chaos Hits"
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": 0,
+            "note": "Culling Strike"
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": 0,
+            "note": "Corpse explosions"
+          }
+        ]
+      },
+      {
+        "stage": "First points",
+        "goal": "Area damage and the first defence",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": 5,
+            "note": "Armour and Evasion"
+          },
+          {
+            "name": "Feel no Pain",
+            "distance": 7,
+            "note": "Armour, Evasion and Stun Threshold"
+          },
+          {
+            "name": "Devastation",
+            "distance": 9,
+            "note": "Attack Area Damage and 12% area"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": 9,
+            "note": "Armour and Evasion in every situation"
+          }
+        ]
+      },
+      {
+        "stage": "Damage",
+        "goal": "About 75 points in total",
+        "nodes": [
+          {
+            "name": "Cruel Methods",
+            "distance": 11,
+            "note": "Physical Damage and more Armour Break"
+          },
+          {
+            "name": "Unexpected Finesse",
+            "distance": 15,
+            "note": "Attack Damage"
+          },
+          {
+            "name": "Crushing Judgement",
+            "distance": 16,
+            "note": "25% Attack Area Damage"
+          },
+          {
+            "name": "Nimble Strength",
+            "distance": 18,
+            "note": "Attack Damage"
+          }
+        ]
+      },
+      {
+        "stage": "Defence",
+        "goal": "About 42 points",
+        "nodes": [
+          {
+            "name": "Insulated Treads",
+            "distance": 15,
+            "note": "Armour, Evasion, Ailment Threshold"
+          },
+          {
+            "name": "Strong Chin",
+            "distance": 15,
+            "note": "Armour, Evasion, Stun Threshold"
+          },
+          {
+            "name": "Knight of Chitus",
+            "distance": 17,
+            "note": "Block and Deflection"
+          },
+          {
+            "name": "Vigilance",
+            "distance": 18,
+            "note": "Block, +2% maximum Block, Life when you Block"
+          },
+          {
+            "name": "Knight of Izaro",
+            "distance": 19,
+            "note": "Armour against Elemental damage"
+          }
+        ]
+      },
+      {
+        "stage": "Anoint and attributes",
+        "goal": "Needs: 163 Strength, 67 Dexterity, 48 Intelligence",
+        "nodes": [
+          {
+            "name": "Crushing Verdict",
+            "distance": 15,
+            "note": "Anoint. 50% Attack Damage; the slower attacks do not slow the boots. Set attribute nodes to 22 Strength, 4 Dexterity, 3 Intelligence"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Before the swap",
+        "items": "Level as a normal mace Witchhunter. The boots need level 54",
+        "result": "The skill comes with the level printed on your copy. Do not swap before you can also wear the +2 gloves and +3 mace"
+      },
+      {
+        "tier": "First purchase",
+        "items": "[[Kaom's Roots]], +3 mace, +2 gloves, Targe",
+        "result": "About 85 ex together. Test on one pack whether Pressure grows with the shield raised"
+      },
+      {
+        "tier": "Starter",
+        "items": "[[Decree of Acuity]], +2 amulet, rares for 75% Elemental Resistances, then the anoint",
+        "result": "PoB2 at level 97: 59k per slam, 52k EHP, 2,870 Life. About 2.8 div in total"
+      },
+      {
+        "tier": "Next 6 div",
+        "items": "+4 mace, then +3 amulet",
+        "result": "80k per slam. Replace the 25% Lightning Resistance of the old amulet elsewhere"
+      },
+      {
+        "tier": "Later",
+        "items": "Amulet with Spirit for [[Magma Barrier]], better Targe and body armour",
+        "result": "Defence grows both your Armour and the Ward. A +5 mace starts at 55 div, so it is not a target"
+      }
+    ],
+    "dontTake": [
+      "Mace damage, Attack Speed on the mace or 'increased Melee Damage' as a goal: [[Mountain's Wake]] ignores the weapon.",
+      "[[Rageforged II]]: it spends Rage on every slam, and 15 slams would empty the Rage that the numbers count on.",
+      "[[Compound Fracture]]: it only Aggravates Bleeding, and this build has none.",
+      "[[Armour Implosion]] on the slam: it consumes the Fully Broken Armour that boosts every following slam.",
+      "[[Pragmatism]] as an automatic upgrade: with these rares it lowered EHP.",
+      "Patch 1.0.0: [[Sorcery Ward]] is capped at 5,000 (was 32,000), so old 'huge Ward' guides are outdated. [[Brutality II]] now gives 30% extra Physical and halves Elemental damage."
+    ]
+  },
+  "revision": 3
 }
