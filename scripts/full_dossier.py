@@ -76,7 +76,7 @@ bdb = ro(CACHE / "builds.sqlite") if (CACHE / "builds.sqlite").is_file() else No
 asc = card.get("ascendancies") or []; ref = None; sample = []
 if bdb:
     q = "select * from builds where ascendancy_name in (%s)" % ",".join("?" * len(asc)) if asc else "select * from builds"
-    linked = {l["url"].rstrip("/").split("/")[-1].lower() for l in card.get("referenceLinks") or [] if l.get("kind") == "ninja"}
+    linked = {__import__("urllib.parse").parse.unquote(l["url"].rstrip("/").split("/")[-1]).lower() for l in card.get("referenceLinks") or [] if l.get("kind") == "ninja"}
     rows = []
     for r in bdb.execute(q, asc):
         blob = " ".join(str(r[k]) for k in ("active_skills_json", "support_gems_json", "unique_items_json", "passive_notables_json", "ascendancy_notables_json"))

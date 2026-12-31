@@ -453,7 +453,9 @@ def rune_lines(spec: dict[str, Any], item_class: str, slot_name: str, gl: GameLo
 
 def grant_level(text: str, spec: dict[str, Any]) -> str:
     """The level of a skill granted by an item follows the item level, it is not a roll: 19 unless `skillLevel` is given."""
-    return re.sub(r"(Grants Skill: Level )\(\d+-\d+\)", rf"\g<1>{int(spec.get('skillLevel', 19))}", text)
+    if "skillLevel" in spec:
+        return re.sub(r"(Grants Skill: Level )(?:\(\d+-\d+\)|\d+)", rf"\g<1>{int(spec['skillLevel'])}", text)
+    return re.sub(r"(Grants Skill: Level )\(\d+-\d+\)", r"\g<1>19", text)
 
 
 def apply_stat_set_overrides(xml: str, overrides: list[list[Any]]) -> str:
@@ -609,6 +611,13 @@ def apply_recipe_to_xml(
     )
     xml = re.sub(r"(?s)\s*<RuneSlot [^>]*/>", "", xml)
 
+    # Augments with a limit count over the whole character
+    used = [r for i in item_specs.values() if isinstance(i, dict) for r in (i.get("runes") or [])]
+    for name in sorted(set(used)):
+        row = gl.augment(name)
+        if row is not None and row["limit_count"] and used.count(name) > row["limit_count"]:
+            errors.append(f"[Rune] {name}: {used.count(name)} used, limit {row['limit_count']}")
+
     # Tree edits
     drop = {str(x) for x in (recipe.get("dropNodes") or [])}
     add = [str(x) for x in (recipe.get("addNodes") or [])]
@@ -626,11 +635,13 @@ def apply_recipe_to_xml(
     # Gem level cap & quality
     if recipe.get("gemLevelCap") is not None:
         cap = int(recipe["gemLevelCap"])
-        xml = re.sub(
-            r'(<Gem [^>]*corruptLevel="0"[^>]*level=")(\d+)(")',
-            lambda m: m.group(1) + str(min(int(m.group(2)), cap)) + m.group(3),
-            xml,
-        )
+        def cap_gem(m: re.Match[str]) -> str:
+            # A starter uses ordinary gems: no corrupted levels or quality over 20
+            g = re.sub(r'(\bcorruptLevel=")[^"]*(")', r"\g<1>0\2", m.group(0))
+            g = re.sub(r'(\bcorrupted=")true(")', r"\g<1>false\2", g)
+            g = re.sub(r'(\blevel=")(\d+)(")', lambda k: k.group(1) + str(min(int(k.group(2)), cap)) + k.group(3), g)
+            return re.sub(r'(\bquality=")(\d+)(")', lambda k: k.group(1) + str(min(int(k.group(2)), 20)) + k.group(3), g)
+        xml = re.sub(r"<Gem [^>]*>", cap_gem, xml)
     if recipe.get("gemQuality") is not None:
         q = int(recipe["gemQuality"])
         xml = re.sub(r'(<Gem [^>]*quality=")\d+(")', rf"\g<1>{q}\2", xml)
@@ -686,6 +697,11 @@ def apply_recipe_to_xml(
                 for g in sk.findall("Gem"):
                     if g.attrib.get("nameSpec") == target:
                         g.attrib[key] = val
+            elif op == "set_corrupted":  # a deliberately corrupted gem, e.g. for "+1 to Level of all Corrupted Skill Gems"
+                for g in sk.findall("Gem"):
+                    if g.attrib.get("nameSpec") == str(ed.get("gem", "")):
+                        g.attrib["corrupted"] = "true"
+                        g.attrib["level"] = str(int(ed.get("level", g.attrib.get("level", "1"))))
             else:
                 errors.append(f"[skillEdit] unknown op: '{op}'")
         xml = ET.tostring(root, encoding="unicode")

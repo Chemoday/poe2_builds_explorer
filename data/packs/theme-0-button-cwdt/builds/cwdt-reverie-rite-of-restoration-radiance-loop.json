@@ -136,7 +136,7 @@
     ]
   ],
   "mechanics": [
-    "<b>Damage is the toad explosion only.</b> The affordable PoB2 starter hits for <code>112,960</code> per explosion; the reference player <code>BeWitchMapU</code> hits for <code>604,891</code>. Gem levels make most of that gap.",
+    "<b>Damage is the toad explosion only.</b> The affordable PoB2 starter hits for <code>112,960</code> per explosion; the reference player <code>BeWitchMapU</code> hits for <code>604,891</code>. Gem levels make most of that gap. The starter number uses a corrupted level 20 [[Despair]] (5 sockets, 15 chaos on Trade2, qwertyPOE2POE2#2842, 2026-12-31); with an ordinary level 19 gem it is <code>97,413</code> (-14%).",
     "PoB2 models up to 3 Cursed Ground areas ([[Spell Cascade]] places three, [[Overabundance I]] raises the limit from 2 to 3) with one toad each per <code>0.25 s</code>, so up to 12 toads in the first second. An area stops after 4 toads, so keeping that rate means recasting about every second. It is a spawn rate, not boss DPS.",
     "[[Reverie]] (from 10 ex on Trade2, 2026-12-31) makes a non-unique Life Flask apply constantly, with <code>60-70% less</code> recovery since <code>1.0.0</code> (was 40-60%).",
     "[[Demon Form]] at gem level 20 drains <code>185</code> Life a second at full stacks (PoB2 on the reference).",

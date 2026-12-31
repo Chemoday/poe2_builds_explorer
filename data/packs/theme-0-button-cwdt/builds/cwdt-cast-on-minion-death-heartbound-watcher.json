@@ -3,125 +3,554 @@
   "id": "cwdt-cast-on-minion-death-heartbound-watcher",
   "legacyId": null,
   "kind": "build",
-  "title": "Cast on Minion Death: The Watcher in the Dark Spirit Battery",
-  "short": "Turn dying minions into Energy for automatic spells while The Watcher in the Dark funds Spirit and adds death explosions.",
+  "title": "Cast on Minion Death: Decompose-Fed Comet Infernalist",
+  "short": "Decompose your own reviving minion, and its death calls down Comets for you.",
   "classes": [
-    "Witch",
-    "Druid",
-    "Sorceress"
+    "Witch"
   ],
   "ascendancies": [
-    "Infernalist",
-    "Shaman",
-    "Stormweaver"
+    "Infernalist"
   ],
   "category": "trigger",
   "secondaryCategories": [
-    "staff",
     "elemental"
   ],
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Cast on Minion Death seen on 7/362 builds.sqlite rows (2026-12-29), e.g., non-chase Infernalist L97 ref (13.3k EHP), KalanDDRain (Infernalist L92, 14.0k EHP), Yennefer_cow (Stormweaver L97, 16.5k EHP). The Watcher in the Dark has 0/362 snapshot hits (cached 4.0 ex!). Live poe.ninja not checked.",
+  "statusNote": "Live check 2026-12-31 (poe.ninja, Conquerors of Wraeclast SC Trade): [[Cast on Minion Death]] on 1,749 characters; 1,127 of 15,897 Infernalists (7%); 224 of those (1.4%) also run [[Comet]]. 82% of Infernalists with this trigger use Elemental Discharge instead, which is a different build. So: popular trigger, minority Comet version. The old [[The Watcher in the Dark]] core was dropped (46 of 248,337 characters, 5 of them with this trigger). The four opened players checked for it all use the Spectre Blood Elemental, as do 50% of the group. Starter PoB2 code: 181k average per triggered Comet, 350k Fire-Infused, Demon Form off, 14.8k EHP. Trigger rate is not modelled and nothing was tested in game.",
   "tags": [
-    "Pro Proof",
     "sc_trade",
-    "0-Button",
-    "CWDT",
+    "One-Button",
+    "Trigger",
+    "Comet",
     "Minions"
   ],
   "referenceLinks": [
     {
-      "label": "Infernalist L97 ref (13.3k EHP, non-chase, Bitter Dead)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/13272019960-7531/%E5%A5%94%E6%B3%A2%E9%9C%B8%E7%9A%84%E9%9C%B8",
+      "label": "poe.ninja: 茉莉仙桃 (reference, wears Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/M4tch4-1149/%E8%8C%89%E8%8E%89%E4%BB%99%E6%A1%83",
       "kind": "ninja"
     },
     {
-      "label": "KalanDDRain (Infernalist L92, 14.0k EHP, Bitter Dead)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/936629230-2693/KalanDDRain",
+      "label": "poe.ninja: nodoidaaaaaa (no Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nandaaa-5896/nodoidaaaaaa",
       "kind": "ninja"
     },
     {
-      "label": "Yennefer_cow (Stormweaver L97, 16.5k EHP, Arc)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DaGlockSaint-9136/Yennefer_cow",
+      "label": "poe.ninja: BiggerComet",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/d9sys-1242/BiggerComet",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: AquaMikor",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/AquaMiko-4410/AquaMikor",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: COW_PDT",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/pdtien97-7518/COW_PDT",
       "kind": "ninja"
     }
   ],
   "primaryIcons": [
     "Cast on Minion Death",
-    "The Watcher in the Dark",
-    "Heartbound Loop",
-    "Bitter Dead"
+    "Comet",
+    "Decompose",
+    "Sacrifice"
   ],
   "keyUniques": [
-    "The Watcher in the Dark"
+    "Atziri's Splendour",
+    "Prism of Belief"
   ],
   "entities": [
     "Witch",
-    "Druid",
-    "Sorceress",
     "Infernalist",
-    "Shaman",
-    "Stormweaver",
     "Cast on Minion Death",
+    "Comet",
+    "Living Bomb",
+    "Decompose",
+    "Sacrifice",
+    "Grim Feast",
+    "Elemental Weakness",
+    "Archmage",
+    "Pyromantic Pact",
+    "Demon Form",
+    "Atziri's Splendour",
+    "Prism of Belief",
+    "Idol of the Martyr",
+    "Mind Over Matter",
+    "Eldritch Battery",
     "The Watcher in the Dark",
     "Heartbound Loop",
-    "Barrier Invocation",
-    "Bitter Dead",
-    "Arc",
-    "Comet",
-    "Frost Bomb",
-    "Decompose",
-    "Death's Hand",
-    "Keelhaul",
-    "Idol of the Martyr",
-    "Legacy of Bristleboar"
+    "Mageblood",
+    "Freezing Mark",
+    "Powered by Verisium",
+    "Spell Cascade",
+    "Concentrated Area",
+    "Efficiency II"
   ],
   "flow": [
     [
-      "[[The Watcher in the Dark]] (4 ex)",
-      "+133 Spirit, +1 Minion Skills, and 11% max Life Phys explosion on minion death"
+      "[[Decompose]] + [[Sacrifice]]",
+      "Your own Spectre (Blood Elemental) is used as the Corpse. This is the button that feeds the trigger."
     ],
     [
-      "[[Cast on Minion Death]] (30 Spirit)",
-      "Persistent minion deaths fill Energy to auto-cast [[Bitter Dead]], [[Arc]], [[Comet]], or [[Frost Bomb]]"
+      "[[Cast on Minion Death]]",
+      "Each Persistent Minion killed gives Energy; at full Energy the socketed [[Comet]] fires (with [[Living Bomb]] for Fire Infusions)."
     ],
     [
-      "Optional [[Heartbound Loop]] (1 ex)",
-      "300 Phys self-damage per minion death + 10-15% faster Minion Revive (test on-hit synergies carefully)"
+      "[[Grim Feast]]",
+      "Collect the Grim Remnant, use Grim Resurrection to revive the Spectre, Decompose again."
     ]
   ],
   "mechanics": [
-    "[[Cast on Minion Death]] (<code>act_int.lua</code>: 30 Spirit, 7/362 snapshot hits) cannot socket minion-creating spells, preventing trivial infinite single-link loops — so live builds feed it dying persistent minions to trigger [[Bitter Dead]] (<code>Infernalist</code> refs with [[Keelhaul]] / [[Death's Hand]]), [[Arc]] (<code>Yennefer_cow</code>), or [[Frost Bomb]].",
-    "The new <code>1.0.0</code> [[The Watcher in the Dark]] (<code>Rotwood Oar</code>, just <b>4 ex</b> cached!) solves Spirit pressure with <code>+133 Spirit</code>, buffs Minion damage 112%, and adds a 2m <b>11% max Life Phys explosion on every minion death</b>.",
-    "Distinct from <code>theme-minion-fuel/fuel-bunkerbuster-minion-death-trigger</code> (Bunkerbuster focus) and <code>witch-infernalist-hound-bomb-cast-on-minion-death</code> (Hellhound focus): this card pairs the 4-ex Spirit battery staff with cross-class triggers and [[Heartbound Loop]] rules."
+    "<b>Damage is [[Comet]].</b> PoB2 average per triggered Comet on the starter: <b>180,517</b> (+13,627/s Ignite), <b>349,783</b> Fire-Infused (+44,416/s), with [[Demon Form]] off. These are per cast, not DPS: trigger rate, Cascade overlap and Infusion uptime are not modelled.",
+    "<b>Energy, and why the Spectre is a Blood Elemental:</b> [[Cast on Minion Death]] gains 50 base Energy per killed minion, scaled by how tough that minion is (PoB2 data: 1 Energy per 2% of its relative defensiveness), +54% at gem level 19. Blood Elemental has 3.38 times normal Life, an ordinary Sand Spirit 1.32. The spells need 240 Energy for [[Comet]] (2.4 s) plus 60 for [[Living Bomb]] (0.6 s). Estimate, if defensiveness simply follows Life: about 169 base, so roughly one death per full trigger with Dynamism and Meta Skill Energy on jewels. Not measured in game.",
+    "<b>The loop:</b> [[Sacrifice]] lets your Undead Reviving Minions be used in place of Corpses and [[Decompose]] consumes a Corpse. That the consumed minion counts as killed for the trigger is what the players' setups imply; no skill text states it.",
+    "<b>Mana is damage:</b> [[Archmage]] adds Lightning and [[Pyromantic Pact]] adds Fire based on Mana, and both add Mana cost. [[Mind Over Matter]] makes the same pool your buffer.",
+    "<b>Paying for Comet:</b> the tree turns 48% of spell Mana costs into Life costs and [[Atziri's Splendour]] another 50% for corrupted gems, while [[Eldritch Battery]] doubles only the Mana part. PoB2 cost per [[Comet]]: corrupted level 20 <b>379 Life + 15 Mana</b>, ordinary level 19 168 Life + 374 Mana. The starter has 2,783 Life and no Life regeneration, so the instant Life Flask pays for the spells, and [[Gorge]] refills it: 10 Life and 10 Mana Flask charges per consumed Corpse. Whether a triggered cast pays the full cost was not checked in game.",
+    "<b>Play order:</b> keep [[Archmage]], [[Pyromantic Pact]], [[Sacrifice]], [[Grim Feast]] and the Spectre on. Curse with [[Elemental Weakness]], press [[Decompose]] on your Spectre, pick up the Remnant, press Grim Resurrection, repeat. On bosses add [[Demon Form]].",
+    "<b>Requirements and defences (starter):</b> Int 157 (set by [[Comet]] level 20) of 242, Str 20 of 107, Dex 46 of 67; Spirit 292/313 (Archmage 91, Blood Elemental 67, Sacrifice 60, Cast on Minion Death 30, Grim Feast 30, Pyromantic Pact with Herbalism I 14). Bleeding: Staunching Charm. Freeze: Thawing Charm. Stun: no dedicated answer. Chaos: 62% resistance.",
+    "<b>PoB2 conditions:</b> Been Hit and Critical Hit Recently, enemy Chilled, Ignited and Bleeding, 1 Rare or Unique nearby. Comet supplies Chill and crits; Ignite comes mainly from Fire damage; this build has <b>no Bleeding source</b>, the box is kept only to match the reference."
   ],
   "caveats": [
-    "<b>Do NOT expect [[Heartbound Loop]] to fuel [[Barrier Invocation]]:</b> <code>Barrier Invocation</code> specifically requires <i>Enemy Hits</i>, whereas <code>Heartbound Loop</code> is self-damage on Minion Death. Test any on-hit trigger (e.g., [[Legacy of Bristleboar]]) in game before committing.",
-    "<code>Very underlevelled Minions</code> incur an Energy generation penalty on [[Cast on Minion Death]]. Also note [[The Watcher in the Dark]] has <code>18% reduced Cast Speed</code> and occupies both weapon hands (no Shield/Focus)."
+    "<b>Not zero-button:</b> you press [[Decompose]] and Grim Resurrection. No minion alive and no Corpse means no Comet, so on a lone boss your own Spectre is the only fuel.",
+    "<b>Trigger rate is not measured:</b> count how many [[Comet]] casts one death gives you before buying upgrades.",
+    "<b>One thing to test first:</b> [[Sacrifice]] asks for Undead minions and PoB2 lists Blood Elemental as a Construct, but the Spectre skill itself is flagged as creating Undead minions. Three of the four opened players, the reference among them, run it with [[Sacrifice]] and [[Decompose]], so it should work. If [[Decompose]] will not take the Spectre, use an Undead one (Sand Spirit, 53 Spirit, much less Energy per death). The data also names no place where Blood Elemental can be bound.",
+    "<b>Spirit:</b> 292 of 313 reserved. [[Idol of the Martyr]] reduces Spirit by 25% (to about 235) and breaks this starter.",
+    "<b>Low Life:</b> 2,783 Life behind [[Mind Over Matter]]; if Mana runs out you are fragile. Stun has no dedicated answer.",
+    "The reference player wears [[Mageblood]] and Voices; its 1,259,117 average Comet and 12,207 EHP do not describe the starter."
   ],
   "profile": {
     "dmg": 3,
-    "surv": 3,
+    "surv": 2,
     "clear": 3,
     "boss": 3,
-    "budget": 4,
-    "novelty": 3
+    "budget": 2,
+    "novelty": 2
   },
   "scaling": {
-    "value": null,
-    "status": "not_calculable",
-    "basis": null,
-    "note": "PoB2 cannot model persistent minion death-cycle trigger rates or Watchers' death blasts."
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "[[Prism of Belief]] with +3 to Comet alone gives +47%; Mageblood, Voices and the rest separate the starter from the reference (1.26M, counted with 10 Demonflame)."
   },
   "provenance": {
     "source": "theme-0-button-cwdt-2026-12-30",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-30",
-    "updatedBy": "atlas-lave",
-    "pobCodePath": null
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-bench",
+    "pobCodePath": "data/pob/cwdt-cast-on-minion-death-heartbound-watcher.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Cast on Minion Death",
+        "role": "Trigger (30 Spirit). Holds the damage spells.",
+        "meta": "Passive; fires when Energy is full",
+        "coreGems": [
+          "Comet",
+          "Living Bomb",
+          "Spell Cascade",
+          "Concentrated Area",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Elemental Penetration",
+          "Elemental Focus"
+        ],
+        "notes": "Supports apply to what is socketed. [[Spell Cascade]]: one extra cast on each side of the target, but 30% less damage and less area (without it each single [[Comet]] is 43% stronger). [[Concentrated Area]]: 30% more area damage (+30% here), but 50% less area, so clear gets tighter. [[Efficiency II]]: 40% less cost, no damage. Alternatives: Elemental Penetration adds only about 2% in PoB2; Elemental Focus gives a little less than Concentrated Area and removes Ignite; Cold Attunement lowers damage here (it gives less Fire and Lightning). Cannot socket spells that create minions. Quality gives triggered skill damage."
+      },
+      {
+        "name": "Comet",
+        "role": "The damage",
+        "meta": "Triggered",
+        "coreGems": [
+          "Comet"
+        ],
+        "altGems": [],
+        "notes": "Gem level 19: 685 to 1,027 base Cold damage, 13% crit, 2.4 s base cast time (patch 1.0.0; it was 1 s plus 1 s added total cast time), 2.8 m radius. Consumes a Fire Infusion if possible: 3.4 m radius and about double the damage in PoB2. 40% increased damage against Frozen enemies."
+      },
+      {
+        "name": "Living Bomb",
+        "role": "Fire Infusion source",
+        "meta": "Triggered with Comet",
+        "coreGems": [
+          "Living Bomb"
+        ],
+        "altGems": [],
+        "notes": "Explodes after the enemy takes damage equal to 200% of its Ailment Threshold, or dies, and leaves a Fire Infusion Remnant. It adds 60 to the Energy needed. Removing it changed nothing in PoB2 on the reference, because PoB2 does not model Infusion supply: it is there for the Fire-Infused [[Comet]]. 1.0.0: one seed per enemy, Infusions collected automatically. 1.0.0c: they vanish if you move very far; [[Spell Cascade]] can support it. 1.0.1: quality gives 30% more Ignite Magnitude."
+      },
+      {
+        "name": "Decompose",
+        "role": "Fuel button",
+        "meta": "Press to consume the Spectre",
+        "coreGems": [
+          "Decompose",
+          "Magnified Area II",
+          "Fire Mastery",
+          "Encroaching Ground",
+          "Gorge"
+        ],
+        "altGems": [
+          "Zenith II"
+        ],
+        "notes": "Comes from rare boots with the league suffix 'Grants Skill: Decompose' (from 1 ex on Trade2). Also on the Acrid Wand base, [[Cursecarver]] and [[Corpsewade]]; those cost more damage or resistances than they save. 0 Mana, 0.8 s cast. [[Gorge]]: Flask charges per consumed Corpse, the useful one. Magnified Area II and Encroaching Ground (10% more radius per second, up to 50%; changed in 1.0.0) only enlarge the gas cloud. [[Zenith II]] is close to dead: the skill costs nothing and its damage is not your damage."
+      },
+      {
+        "name": "Sacrifice",
+        "role": "Makes your minion a Corpse (60 Spirit)",
+        "meta": "Persistent",
+        "coreGems": [
+          "Sacrifice"
+        ],
+        "altGems": [],
+        "notes": "Your minions gain 40% maximum Life but revive 42% more slowly at level 18. The reference uses Uhtred's Exodus (98 div) only for levels; skip it."
+      },
+      {
+        "name": "Grim Feast",
+        "role": "Revives the fuel (30 Spirit)",
+        "meta": "Press Grim Resurrection",
+        "coreGems": [
+          "Grim Feast",
+          "Cooldown Recovery II",
+          "Harmonic Remnants II",
+          "Abundant Remnants II"
+        ],
+        "altGems": [
+          "Remnant Potency"
+        ],
+        "notes": "A dying reviving minion leaves a Remnant storing 35% of its maximum Life for 8 s; Grim Resurrection (1 s cooldown) revives minions up to that total. Cooldown Recovery II (40% in 1.0.0, was 30%), Harmonic Remnants II (collect from 60% further) and Abundant Remnants II (35% extra Remnant). Do not add Remnant Resonance: it delays the effect."
+      },
+      {
+        "name": "Spectre",
+        "role": "The fuel",
+        "meta": "One Blood Elemental (67 Spirit)",
+        "coreGems": [],
+        "altGems": [
+          "Essence Harvest",
+          "Sacrificial Lamb II",
+          "Last Gasp"
+        ],
+        "notes": "Blood Elemental: 3.38 times normal Life, which is what the trigger's Energy scales with. On the ladder it is the most common Spectre of this group (50% of 223), ahead of Bloodthief Wasp (37%). Essence Harvest: you Recoup 8% of maximum Mana when it dies. Sacrificial Lamb II: your skills pick this minion first and it always counts as Detonatable. Check the Undead question in the caveats. Many players add Demon Magus from the ascendancy (59%)."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse before the fight",
+        "meta": "Cast on bosses and dense packs",
+        "coreGems": [
+          "Elemental Weakness",
+          "Heightened Curse",
+          "Focused Curse",
+          "Ritualistic Curse",
+          "Efficiency II",
+          "Hayoxi's Fulmination"
+        ],
+        "altGems": [],
+        "notes": "Level 19: -58% Elemental Resistances, 160 to 169 base Mana, 1.5 s delay. Use level 18+ or it stops at enemy level 78. Without it Comet loses about 38%. Heightened 25% stronger; Focused 50% less delay; Ritualistic 30% more delay but 50% bigger area (its drawback: slower). Hayoxi's: curse gets a short cooldown and leaves cursed ground that curses anything inside (max 2)."
+      },
+      {
+        "name": "Archmage",
+        "role": "Damage buff (100 Spirit)",
+        "meta": "Keep on",
+        "coreGems": [
+          "Archmage"
+        ],
+        "altGems": [
+          "Atmospheric Mana",
+          "Lightning Mastery"
+        ],
+        "notes": "Non-channelling spells gain 4% of damage as extra Lightning per 100 maximum Mana; at level 19 it costs 6.2% of maximum Mana extra. Without it Comet loses about 28%. Atmospheric Mana (keeps the buff for a short time after reaching Low Mana) costs 27 more Spirit and adds no damage: add it only with spare Spirit. Lightning Mastery shows 0% in PoB2."
+      },
+      {
+        "name": "Pyromantic Pact",
+        "role": "Damage buff (ascendancy)",
+        "meta": "Keep on",
+        "coreGems": [
+          "Pyromantic Pact",
+          "Fire Mastery",
+          "Herbalism I"
+        ],
+        "altGems": [],
+        "notes": "Non-channelling spells gain 4% of damage as extra Fire per 100 current Mana, doubled on High Mana, and cost extra Mana (6.2% of maximum at level 19, also doubled on High Mana)."
+      },
+      {
+        "name": "Demon Form",
+        "role": "Boss boost (ascendancy)",
+        "meta": "Optional, on bosses",
+        "coreGems": [
+          "Demon Form",
+          "Cooldown Recovery II",
+          "Second Wind II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "3% more Spell damage per Demonflame, up to 10. You lose Life: at level 18 about 14 per second per stack. 15 s cooldown (Cooldown Recovery II +40% rate, Second Wind II adds uses but 40% less recovery). PoB2 numbers assume 0 Demonflame."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Optional utility",
+        "meta": "Mark a boss",
+        "coreGems": [
+          "Freezing Mark",
+          "Cooldown Recovery II",
+          "Eternal Mark"
+        ],
+        "altGems": [
+          "Charged Mark",
+          "Mark of Siphoning II",
+          "Powered by Verisium"
+        ],
+        "notes": "Freezing the marked target gives 30% of damage as extra Cold for 10 s; not counted in the numbers above. Mark of Siphoning II leeches from Attack damage, so it does nothing here. [[Powered by Verisium]] spends Runic Ward for Infusions."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "core",
+        "choice": "Dueling Wand: +4 to Level of all Cold Spell Skills, 44% more Spell Damage, 78% increased Elemental Damage; socket Hedgewitch Assandra's Rune of Wisdom",
+        "alt": "+4 Cold and 45% more Spell Damage without a rune: 1 chaos (abulbob#2013), 24% less damage",
+        "notes": "Live 2026-12-31: 11 chaos (gulicc#0684). Runner-up with 47% crit and [[Idol of the Martyr]] already socketed: 5 chaos (XrotterdamX#8023). The rune gives +1 to Level of all Spell Skills (without it -13%). No Acrid Wand with Cold levels was listed."
+      },
+      {
+        "slot": "Sceptre",
+        "tier": "core",
+        "choice": "Chronal Sceptre with about 78% increased Spirit and 100+ maximum Mana",
+        "alt": "One 59% Spirit sceptre: 1 ex (sully115#4447), then drop Grim Feast or Archmage",
+        "notes": "Live 2026-12-31: 78% Spirit, +106 Mana, 32% Mana regeneration for 1 div (heimda11r#3619); 82% and +118 Mana for 5 div (K1llswitch69er#7740)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "core",
+        "choice": "+3 to Level of all Spell Skills, +35 Spirit, attributes; anoint Barbaric Strength",
+        "alt": "+2 to Level with +33 Spirit: from 15 chaos (Khadafii#4465), 13% less damage",
+        "notes": "Live +3 lot: 140 chaos, about 9 div (Wabbit#0702, 2026-12-31): the biggest purchase, buy it last. Barbaric Strength (Guilt + Despair + Envy): about +4% here and +15 Strength, but skills have 10% increased Mana Cost. All Natural and Potent Incantation are equal within 1%. The reference's Tukohama's Brew adds no damage."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "core",
+        "choice": "[[Atziri's Splendour]] with 3x Soul Core of Citaqualotl, 2x Soul Core of Tacati, 1x Soul Core of Zalatl",
+        "alt": "Rare Energy Shield body (loses the sockets)",
+        "notes": "Armour 5 ex, Citaqualotl 68 ex, Tacati 99 ex (cache). Only Soul Cores fit. Its +1 to Level of all Corrupted Skill Gems is why you buy a corrupted [[Comet]]. The limit of 1 on Zalatl counts per augment, so one of each kind is legal."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "core",
+        "choice": "Rare: Life, Mana, Energy Shield, Fire Resistance, Int, crit",
+        "alt": "Raven-Touched helmet is a luxury",
+        "notes": "The reference's Zarokh's Gift socket comes from a Raven-Touched Shard (79,137 ex)."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "core",
+        "choice": "Rare Sirenscale Gloves: Life, Mana, Energy Shield, resistance, crit; 2x Greater Body Rune",
+        "alt": "Runeforged version if you use Powered by Verisium",
+        "notes": "Runes 9 ex each. Rare price not verified."
+      },
+      {
+        "slot": "Boots",
+        "tier": "core",
+        "choice": "Rare with 'Grants Skill: Decompose', 30%+ movement speed, Life, Lightning and Cold Resistance",
+        "alt": "[[Corpsewade]] triggers Decompose as you walk, but costs 21% Cold and Lightning Resistance and 3k EHP here",
+        "notes": "Core of the loop. Live 2026-12-31: 35% speed, +127 Life, +43% Lightning, +32% Cold for 5 chaos (replaydin#7841); 25% speed, +138 Life, +45% Lightning, +37% Cold for 7 chaos (Strevlok#2374)."
+      },
+      {
+        "slot": "Rings",
+        "tier": "core",
+        "choice": "Breach Ring and Gold Ring: maximum Mana, Life, Fire/Lightning/Chaos Resistance, Mana regeneration",
+        "alt": "Cast speed is wasted on triggered Comet: take Intelligence instead (+2-3% damage)",
+        "notes": "Price not verified."
+      },
+      {
+        "slot": "Belt and charms",
+        "tier": "core",
+        "choice": "Rare Utility Belt (Life, Mana, resistances, 2 slots); Thawing Charm and Staunching Charm",
+        "alt": "Stone Charm against Stun",
+        "notes": "Freeze and Bleeding answers."
+      },
+      {
+        "slot": "Flasks",
+        "tier": "core",
+        "choice": "Instant Life flask, Transcendent Mana Flask",
+        "alt": "Uhtred's Chalice (122 ex): Mana can overflow, but Life drains without Runic Ward",
+        "notes": "Cached price."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "core",
+        "choice": "Five rare jewels in the normal sockets: Elemental and Cold damage, crit bonus, Meta Skill Energy",
+        "alt": "Liquid-crafted jewels (see notes)",
+        "notes": "Reference mods 'increased Effect of Prefixes' come from Potent Liquid Ferocity; 'Elemental Exposure on Hit with Ruby and Emerald' from Potent Liquid Melancholy (no gain in our PoB2 run). Prices not verified."
+      },
+      {
+        "slot": "Jewel",
+        "tier": "luxury",
+        "choice": "[[Prism of Belief]] with +3 to Comet",
+        "alt": "Rare jewel",
+        "notes": "+47% Comet on the starter, the best single upgrade. No Comet copy was listed on 2026-12-31; the cached 1 ex is the price of a random skill."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "luxury",
+        "choice": "Against the Darkness, Megalomaniac",
+        "alt": "Rare jewels",
+        "notes": "Together with Prism they give no more damage than Prism alone ; the reference's gain comes from its own rolls. Cache: 805 ex and 173 ex. Skip on a budget."
+      },
+      {
+        "slot": "Wand augment",
+        "tier": "luxury",
+        "choice": "[[Idol of the Martyr]]: Meta Skills 40% increased Energy, 25% reduced Spirit (limit 1)",
+        "alt": "In the sceptre: 25% stronger Aura Skills, 40% smaller Presence",
+        "notes": "About 34 ex. It replaces the Assandra rune (-13% damage) and lowers Spirit from 313 to about 235 while 292 is reserved. Worth it only if you drop [[Archmage]] or gain about 75 Spirit; then 40% more Energy means fewer deaths per Comet."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Core",
+        "goal": "Mana pool that attacks and defends",
+        "nodes": [
+          {
+            "name": "Mind Over Matter",
+            "distance": 13,
+            "note": "All damage is taken from Mana first; 50% less Mana recovery"
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": 14,
+            "note": "Energy Shield becomes Mana; Mana costs doubled"
+          },
+          {
+            "name": "Raw Mana",
+            "distance": 16,
+            "note": "8% maximum Mana, 10% more Mana cost"
+          },
+          {
+            "name": "Dynamism",
+            "distance": 13,
+            "note": "40% damage if you triggered recently; Meta Skills 15% more Energy"
+          }
+        ]
+      },
+      {
+        "stage": "Damage",
+        "goal": "Cold, crit and triggered spell damage",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": 5,
+            "note": "20% Spell Damage, +10 Int"
+          },
+          {
+            "name": "Critical Overload",
+            "distance": 10,
+            "note": "Critical spell bonus"
+          },
+          {
+            "name": "Arcane Intensity",
+            "distance": 16,
+            "note": "3% Spell Damage per 100 maximum Mana"
+          },
+          {
+            "name": "Glaciation",
+            "distance": 17,
+            "note": "6% extra Cold, 18% Cold penetration"
+          },
+          {
+            "name": "Endless Blizzard",
+            "distance": 17,
+            "note": "+1 to Cold Skills"
+          },
+          {
+            "name": "Heavy Frost",
+            "distance": 19,
+            "note": "Hits ignore non-negative resistances of Frozen enemies"
+          },
+          {
+            "name": "Invocated Efficiency",
+            "distance": 19,
+            "note": "Triggered Spells deal 40% increased damage"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "Infernalist",
+        "nodes": [
+          {
+            "name": "Pyromantic Pact",
+            "distance": 0,
+            "note": "5% of damage as extra Fire and the Pyromantic Pact skill"
+          },
+          {
+            "name": "Altered Flesh",
+            "distance": 0,
+            "note": "15% of Physical, 20% of Lightning and 20% of Cold damage taken as Fire"
+          },
+          {
+            "name": "Demonic Possession",
+            "distance": 0,
+            "note": "Demon Form"
+          }
+        ]
+      },
+      {
+        "stage": "Anoint",
+        "goal": "Amulet notable",
+        "nodes": [
+          {
+            "name": "Barbaric Strength",
+            "distance": 0,
+            "note": "Guilt + Despair + Envy: 35% increased Critical Damage Bonus, +15 Strength, 10% increased Mana Cost. About +4% damage in PoB2"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": 0,
+            "note": "Alternative: Melancholy + Ferocity + Contempt for a Sinister jewel socket"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Levelling",
+        "items": "Any Cold spell. Cast on Minion Death needs level 27, Comet 42, Sacrifice and Archmage 59.",
+        "result": "Level with something else until the loop parts are unlocked."
+      },
+      {
+        "tier": "Buy first",
+        "items": "Boots with Decompose (from 1 ex), Dueling Wand with +4 Cold (1 chaos), a 78% Spirit sceptre (1 div), then resistances to 75/75/75.",
+        "result": "The loop works; test how many deaths one Comet needs."
+      },
+      {
+        "tier": "Starter (PoB code, level 92)",
+        "items": "Starter gear above, [[Atziri's Splendour]] with cores, the 11 chaos wand with its rune, +3 amulet (about 9 div). A corrupted level 20 Comet (1 div). Roughly 14 div with the named lots; the other rares are not priced.",
+        "result": "180,517 average Comet, 349,783 Fire-Infused ([[Demon Form]] off; about 234,000 at 10 Demonflame), 14,792 EHP, max hit 6,422 Physical / 14,855 Chaos, resists 75/75/75/62, Spirit 292/313."
+      },
+      {
+        "tier": "Upgrade",
+        "items": "[[Prism of Belief]] with +3 to Comet.",
+        "result": "About 266,000 average Comet (+47%). None was listed on the day of the check."
+      },
+      {
+        "tier": "Chase",
+        "items": "[[Mageblood]], Voices, Raven-Touched helmet, lineage supports (Dialla's Desire 151 div, Uhtred's Exodus 98 div, Khatal's Rejuvenation 56 div, Vorana's Siege 34 div, Uhtred's Augury 27 div).",
+        "result": "Reference level (1,259,117 average Comet). Not part of this guide's budget."
+      }
+    ],
+    "dontTake": [
+      "[[The Watcher in the Dark]] as the core: 46 of 248,337 characters wear it and 5 of them use this trigger (2.9k to 39k DPS, 2026-12-31).",
+      "[[Heartbound Loop]] as fuel: it is self-damage on minion death, not a way to kill minions, and no player check supports it here.",
+      "Chaos Inoculation (d=16): Maximum Life becomes 1.",
+      "Blood Magic: no Mana, so [[Archmage]], [[Pyromantic Pact]] scaling and [[Mind Over Matter]] stop working.",
+      "Sorceress or Shaman versions of the old card: not checked, and this guide's numbers are Infernalist only.",
+      "Copying the reference links that do little: the second Archmage from its Absent Amulet has no supports; Mark of Siphoning II needs Attack damage; Zenith II on a free Decompose; Vorana's Siege and Efficiency II show 0% in PoB2.",
+      "Explosive Transmutation and Siphon Elements (30 Spirit each) on the starter: the reference runs them, but they do not fit next to the Spectre.",
+      "Mixing in Elemental Discharge setups: that is a different build.",
+      "[[Idol of the Martyr]] in this starter: Spirit falls below what is reserved.",
+      "[[Cursecarver]] as the main wand to get Decompose (1 regal): without +4 Cold levels Comet does less than half the damage."
+    ]
+  },
+  "detailLevel": "full"
 }

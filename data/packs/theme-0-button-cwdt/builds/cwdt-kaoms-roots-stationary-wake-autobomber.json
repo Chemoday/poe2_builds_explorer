@@ -3,17 +3,13 @@
   "id": "cwdt-kaoms-roots-stationary-wake-autobomber",
   "legacyId": null,
   "kind": "build",
-  "title": "Kaom's Roots: Crushing Pressure Stop-and-Go Mountain's Wake",
-  "short": "Build Crushing Pressure whenever you pause, then unleash rapid automatic Mountain's Wake slams the moment you move.",
+  "title": "Kaom's Roots: Stop-and-Go Mountain's Wake Titan",
+  "short": "Stand still to charge your boots, then walk and they slam the ground for you, over and over.",
   "classes": [
-    "Duelist",
     "Warrior"
   ],
   "ascendancies": [
-    "Master at Arms",
-    "Knight",
-    "Titan",
-    "Warbringer"
+    "Titan"
   ],
   "category": "physical",
   "secondaryCategories": [
@@ -23,92 +19,416 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Pro Proof n=1 in builds.sqlite (Master at Arms L97 sc_trade, 11.5k EHP, wears luxury Mageblood — excluded from keyUniques). Cached Conquerors price: Kaom's Roots 5.0 ex (3-5 ex). Live poe.ninja not checked.",
+  "statusNote": "Live check 2026-12-31 (Softcore Trade ladder): [[Kaom's Roots]] on 294 of 248,337 characters (0.12%), 27 of them Titans. 64% of the 294 list [[Mountain's Wake]] as a main skill, but most of those deal their main damage with another skill. Among 11 opened players the Wake was the real damage on 1 (AnkerArme, Titan L96). Affordable starter in PoB2: 429,914 average hit, 17,223 EHP, L92. Not tested in game.",
   "tags": [
-    "Pro Proof",
+    "Rare on ladder",
     "sc_trade",
-    "n=1",
+    "PoB2 starter",
     "1.0.0 New",
     "Auto-Slam"
   ],
   "referenceLinks": [
     {
-      "label": "Master at Arms L97 ref (11.5k EHP, Mageblood)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nova1302-1718/%D0%94%D1%83%D0%BD%D0%BA%D0%B0%D0%BA%D0%9C%D0%B0%D0%BA%D0%9B%D0%B0%D1%83%D0%B4",
+      "label": "poe.ninja: AnkerArme (the build this guide follows, wears Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/AnnihilatorARES-1668/AnkerArme",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: ПочтиТрапа (same boots, Eviscerate is the damage)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/koss__123-4781/%D0%9F%D0%BE%D1%87%D1%82%D0%B8%D0%A2%D1%80%D0%B0%D0%BF%D0%B0",
       "kind": "ninja"
     }
   ],
   "primaryIcons": [
     "Kaom's Roots",
     "Mountain's Wake",
-    "Gifts from Above",
-    "Runic Tempering"
+    "Giant's Blood",
+    "Constricting Command"
   ],
   "keyUniques": [
-    "Kaom's Roots"
+    "Kaom's Roots",
+    "Constricting Command"
   ],
   "entities": [
-    "Duelist",
-    "Warrior",
-    "Master at Arms",
-    "Knight",
-    "Titan",
-    "Warbringer",
-    "Kaom's Roots",
-    "Mountain's Wake",
+    "Armour Breaker",
+    "Avatar of Fire",
+    "Battle Dance",
+    "Battle Fever",
+    "Battle Trance",
+    "Break Posture",
+    "Close Combat II",
+    "Constricting Command",
+    "Crushing Impacts",
+    "Crushing Verdict",
+    "Efficiency II",
+    "Enraged Warcry II",
+    "Eternal Rage",
+    "Frantic Fighter",
+    "Giant's Blood",
     "Gifts from Above",
-    "Runic Tempering",
-    "Time of Need",
-    "Magnified Area II",
+    "Heavy Armour",
     "Heft",
+    "Herald of Ash",
+    "Honourless",
+    "Hulking Form",
+    "In Your Face",
+    "In the Thick of It",
+    "Intimidate",
+    "Kaom's Roots",
+    "Leap Slam",
+    "Mageblood",
+    "Magnified Area II",
+    "Mountain's Wake",
+    "Paranoia",
+    "Perfect Opportunity",
+    "Physical Mastery",
+    "Polished Iron",
     "Pure Brutality",
-    "Stun II",
-    "Unwavering Stance"
+    "Rageforged I",
+    "Rageforged II",
+    "Rapid Attacks II",
+    "Relentless",
+    "Rigwald's Ferocity",
+    "Scavenged Plating",
+    "Shattering Blow",
+    "Smash",
+    "Stone Skin",
+    "Sturdy Metal",
+    "Sunder",
+    "Time of Need",
+    "Titan",
+    "Unwavering Stance",
+    "Uruk's Smelting",
+    "Uul-Netol's Embrace",
+    "Vorana's Siege",
+    "Warrior",
+    "Zarokh's Gift"
   ],
   "flow": [
     [
-      "Stand still to load stacks",
-      "[[Kaom's Roots]] (5 ex) grants 1 Crushing Pressure every 0.25s while stationary (max 10)"
+      "Stand still",
+      "[[Kaom's Roots]] gain 1 Crushing Pressure every 0.25s while stationary, up to 15 (3.75s from empty)"
     ],
     [
-      "Move to fire automatic Slams",
-      "Consumes 1 stack every 0.20s while moving to trigger Level 19 [[Mountain's Wake]]"
+      "Walk",
+      "1 Pressure is spent every 0.20s while moving to trigger [[Mountain's Wake]]: 15 slams over 3s. [[Battle Dance]] adds damage exactly while you walk"
     ],
     [
-      "Pair with stationary bonuses",
-      "[[Gifts from Above]] drops Consecrated Ground while standing still; [[Time of Need]] clears ailments"
+      "Fill the wait",
+      "While standing, break armour with [[Armour Breaker]], shout [[Intimidate]], then walk through the pack or around the boss"
     ]
   ],
   "mechanics": [
-    "New in <code>1.0.0</code>, [[Kaom's Roots]] (<code>Monument Greaves</code>, 5 ex cached) packs <code>+302 max Life</code>, Knockback immunity, Light Stun immunity, Slow immunity, and a unique stop-and-go trigger: gain <code>1 Crushing Pressure</code> every 0.25s while stationary (cap 10), then fire Level 19 [[Mountain's Wake]] (<code>NonWeaponAttack</code>, <code>Slam</code>, <code>Physical</code>, <code>Area</code>, <code>ReserveInAllSets</code>) every <b>0.20s</b> when you move.",
-    "Because <code>Mountain's Wake</code> is a <code>NonWeaponAttack</code>, it works smoothly even alongside shield/retaliation setups like [[Runic Tempering]] or defensive casters. The live <code>Master at Arms</code> L97 snapshot links it with [[Magnified Area II]], [[Heft]], [[Pure Brutality]], and [[Stun II]]."
+    "<b>Where the damage comes from:</b> [[Mountain's Wake]] is a non-weapon attack. Its base physical damage belongs to the skill the boots grant and grows with its level (531% of base damage at level 19, 584% at level 20). The damage of your maces is not used.",
+    "<b>What scales it:</b> it carries the Melee gem tag, so <code>+ to Level of all Melee Skills</code> on two mauls, amulet and gloves is the main stat. Global <code>Gain % of Damage as Extra Physical Damage</code> on the mauls works too. <code>increased Melee Damage</code> does <b>not</b>: PoB2 shows 0.0% change without it.",
+    "<b>My change to the reference tree:</b> 12 points of Melee Damage that do nothing for the Wake went to [[Battle Dance]] (+17% hit while moving), [[In the Thick of It]] (2.5% Life per second while Surrounded) and [[Heavy Armour]]. Nobody was seen playing this exact tree.",
+    "<b>Damage split</b> (PoB2 average hit, starter, L92): [[Mountain's Wake]] 429,914; [[Sunder]] wave 23,752; [[Leap Slam]] 21,953; [[Armour Breaker]] 15,965; [[Sunder]] shockwave 7,633. Only the Wake matters; the rest are movement and setup.",
+    "<b>This is one hit, not DPS.</b> PoB2 does not simulate the trigger. My estimate if all 15 slams hit: about 6.4M per cycle of 3.75s standing and 3s walking, about 0.95M per second. The radius is small (2 metres, 2.9 in PoB2 with [[Magnified Area II]]), so expect less.",
+    "<b>Two mauls:</b> [[Giant's Blood]] lets you wield a two-handed mace in each hand and triples the attribute requirements of martial weapons (two Anvil Mauls ask 402 Strength); inherent Life from Strength is halved.",
+    "<b>Titan:</b> [[Hulking Form]] 50% increased effect of small passives; [[Crushing Impacts]] 25% more damage against Heavy Stunned enemies (with [[Perfect Opportunity]] the hit is 39% higher on such a target) and your hits are Crushing Blows (the PoB2 numbers above do not assume a Heavy Stunned target); [[Stone Skin]] 50% more Armour from the body armour. Colossal Capacity only adds inventory.",
+    "<b>Surrounded on a lone boss:</b> being Surrounded needs 5 enemies. [[Constricting Command]] requires 2–4 fewer, so <b>only a roll of 4</b> counts a single boss. That turns on [[Frantic Fighter]] (100% increased Attack Damage while Surrounded). In PoB2 a roll of 3 against one enemy costs 30% of the hit, and [[In the Thick of It]] stops healing you."
   ],
   "caveats": [
-    "<b>0% Movement Speed on boots:</b> [[Kaom's Roots]] sacrifices the boots Movement Speed slot (you stay slow-immune, not fast). Offset with Weapon/Skill movement tech or Sprint.",
-    "Reference character wears luxury <code>Mageblood</code> (excluded from <code>keyUniques</code>) and sits at only <code>11.5k EHP</code>; check Ele/Chaos Res caps and Bleed/Poison answers without relying on chase flasks.",
-    "Verify real clear flow and single-target DPS in game (<code>NonWeaponAttack</code> Slam scaling differs from weapon-based slams)."
+    "<b>Stop-and-go:</b> no Pressure is gained while walking and none is spent while standing. In a boss fight you must keep alternating, inside a small radius.",
+    "<b>Weak defence for the damage:</b> the starter has 17,223 EHP, Chaos Resistance 54%, physical max hit 4,365 and chaos max hit 6,874. The reference player has 32,180 EHP on far more expensive gear.",
+    "<b>0% Movement Speed on boots:</b> [[Kaom's Roots]] stops slows but gives no speed. [[Leap Slam]] is your movement tool.",
+    "<b>Buy a 4 roll:</b> a [[Constricting Command]] with 2 or 3 does not make you Surrounded against one enemy.",
+    "<b>Not verified:</b> trigger rhythm in game, whether [[Leap Slam]] spends or blocks Pressure and the price of complete rares."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 4,
     "surv": 3,
     "clear": 3,
     "boss": 3,
-    "budget": 4,
+    "budget": 3,
     "novelty": 4
   },
   "scaling": {
     "value": null,
-    "status": "not_calculable",
+    "status": "limited",
     "basis": null,
-    "note": "PoB2 does not model stop-and-go Crushing Pressure uptime or Mountain's Wake trigger rhythm."
+    "note": "The big steps are +6 mauls and lineage gems that cost 122 to 246 div each."
   },
   "provenance": {
     "source": "theme-0-button-cwdt-2026-12-30",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-30",
-    "updatedBy": "atlas-lave",
-    "pobCodePath": null
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": "data/pob/cwdt-kaoms-roots-stationary-wake-autobomber.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Mountain's Wake",
+        "role": "All of the damage",
+        "meta": "Granted by the boots, triggers while you walk; works in both weapon sets",
+        "coreGems": [
+          "Close Combat II",
+          "Heft",
+          "Pure Brutality",
+          "Physical Mastery",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Uul-Netol's Embrace",
+          "Rigwald's Ferocity",
+          "Vorana's Siege"
+        ],
+        "notes": "Loss of average hit in PoB2 if you remove one: [[Pure Brutality]] -23% (30% more Physical; drawback: no other damage types, so elemental and chaos extras are dead), [[Heft]] -15% (30% more maximum Physical), [[Close Combat II]] -15% (30% more Attack Damage within 1 m, fading to nothing at 3.5 m), [[Physical Mastery]] -13% (+1 level), [[Magnified Area II]] 0% but 45% more area, which is what lets slams reach. The three lineage gems are on the reference and are not in the starter: they are very expensive. Do not add [[Rageforged I]] or [[Rageforged II]]: they spend 10 Rage per use, and 15 slams would drain the Rage that PoB2 assumes you keep."
+      },
+      {
+        "name": "Armour Breaker",
+        "role": "Setup while standing",
+        "meta": "Weapon set II, about 16,000 average hit",
+        "coreGems": [
+          "Uruk's Smelting",
+          "Break Posture",
+          "Rapid Attacks II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "With the target's armour fully broken PoB2 gives the Wake +25% (not in the starter number). [[Uruk's Smelting]] adds 5% permanent increased Physical damage taken on fully broken targets (18 ex cached), [[Break Posture]] makes Daze last 8s, [[Rapid Attacks II]] 20% attack speed, [[Efficiency II]] 40% less cost. How fast you fully break a boss is not verified."
+      },
+      {
+        "name": "Intimidate",
+        "role": "Warcry",
+        "meta": "8s cooldown",
+        "coreGems": [
+          "Efficiency II",
+          "Enraged Warcry II"
+        ],
+        "altGems": [],
+        "notes": "Intimidates nearby enemies for 8s and empowers your next melee attacks with shockwaves. [[Enraged Warcry II]] can spend 15 Rage to skip the cooldown; that lowers your Rage, and with it your damage, so do not spam it. PoB2 shows no gain to the Wake from it."
+      },
+      {
+        "name": "Leap Slam",
+        "role": "Movement",
+        "meta": "Weapon set II, about 22,000 average hit",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "Your gap closer on boots without Movement Speed. It takes at least 0.65s."
+      },
+      {
+        "name": "Sunder",
+        "role": "Optional ranged hit while standing",
+        "meta": "Weapon set II, about 23,800 average hit",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "A fissure in front of you. Small next to the Wake; use it when the enemy is out of reach."
+      },
+      {
+        "name": "Eternal Rage",
+        "role": "Damage buff",
+        "meta": "100 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Constantly regenerates Rage; each Rage is 1% more Attack Damage. Without it the Wake loses 32% in PoB2."
+      },
+      {
+        "name": "Time of Need",
+        "role": "Cleanse",
+        "meta": "30 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Periodically heals you and removes curses and elemental ailments, including Freeze."
+      },
+      {
+        "name": "Herald of Ash",
+        "role": "Clear",
+        "meta": "30 Spirit, weapon set II",
+        "coreGems": [
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Enemies overkilled by at least 20% of their maximum Life explode and ignite. No effect on a boss."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Kaom's Roots, level 18–19 skill, 0.25/0.20 rates, 15 stacks",
+        "alt": "Corrupted copies with 0.21/0.17 and level 20",
+        "notes": "From 2 ex (2026-12-31): kotatu_GG#9778, +308 Life, level 18, the level used in the code. A level 19 copy hits 15% harder, level 20 (corrupted) 32%. Rolls differ, some are 0.30/0.24: check them. They also give Life (275, the average roll, in the code), no Knockback, no Light Stun, no slows. Heavy Stun is still possible: [[Polished Iron]] on the tree adds Stun Threshold from armour."
+      },
+      {
+        "slot": "Weapons (both, set II)",
+        "tier": "Core",
+        "choice": "Two two-handed maces with +5 to Level of all Melee Skills and Gain 31–32% as Extra Physical Damage",
+        "alt": "+6 mauls (reference)",
+        "notes": "2026-12-31: It iz Jay#8058, Anvil Maul, 31%, 15 chaos; YumiKo66750#1653, Anvil Maul, 29% and +32 Strength, 1 div. The code needs that Strength (403 of 402). +3 instead of +5 costs 43% of the hit, +6 adds 32%."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "+3 to Level of all Melee Skills, maximum Life, anointed Zarokh's Gift (Melancholy, Ferocity, Contempt)",
+        "alt": "+2 with Life and Spirit, 3 div (DiVReY#1368)",
+        "notes": "2026-12-31: with 101–139 Life 4–5 div (kekmaster361#2207, AcoLyte#4353); without Life from 24 chaos (nomling#7374). +2 instead of +3 costs 13%. The PoB2 code also has all Attributes and Strength on it; price of that exact rare not verified."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Constricting Command with 'Require 4 fewer enemies to be Surrounded'",
+        "alt": "Rare Life helmet (single-target and Surrounded bonuses are lost)",
+        "notes": "From 9 chaos with a 4 roll (Sprouze#2486, DracoExile#0628, 2026-12-31); 2 and 3 rolls are cheaper and do not work on a lone boss. Needs 54 Dexterity."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Important",
+        "choice": "+2 to Level of all Melee Skills, high Life, added Physical damage, Resistances",
+        "alt": "+1 Melee",
+        "notes": "+2 with +157 Life: 4 chaos (JKATS#4899); with +142 Life and 27% Cold Resistance 10 chaos (WellBrained#7786), 2026-12-31. The code has two Resistances: price not verified."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Important",
+        "choice": "Rare Armour chest with Life and +Spirit",
+        "alt": "Reference has a corrupted 4-socket chest",
+        "notes": "+52 Spirit is what lets the three buffs fit: 160 reserved of 164."
+      },
+      {
+        "slot": "Rings and Belt",
+        "tier": "Rares",
+        "choice": "Life, Resistances, Strength; added Physical damage on rings; belt with 2 Charm Slots",
+        "alt": "",
+        "notes": "Starter in PoB2: Resistances 75/75/75/54, Strength 403 of 402 needed (mauls), Dexterity 59 of 54 ([[Constricting Command]]), Intelligence 44 of 39 ([[Time of Need]])."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Rares",
+        "choice": "Rubies with increased Attack Damage and increased Global Physical Damage",
+        "alt": "Heart of the Well (from 50 ex, random floor; -2% if removed from the reference)",
+        "notes": "Skip increased Melee Damage: it does nothing for the Wake."
+      },
+      {
+        "slot": "Runes",
+        "tier": "Upgrade",
+        "choice": "Resistance runes on armour; in the mauls Farrul's Rune of the Hunt and Jiquani's Soul Core of Quaking",
+        "alt": "Any cheap rune in the mauls",
+        "notes": "Limit 1 of each per character. PoB2: one of each +23%, Farrul alone +7%. Unverified in game: the soul core raises 'Slam Skill Gems', and the Wake comes from an item, not a gem. Their prices are not verified, so the starter code does not include them. Local mace damage runes do nothing for the Wake."
+      },
+      {
+        "slot": "Charms and Flasks",
+        "tier": "Basic",
+        "choice": "Sanguis Heroum (Bleeding), a Thawing Charm (Freeze), ordinary Life and Mana flasks",
+        "alt": "Lavianga's Spirits, 1.6 div",
+        "notes": "Sanguis Heroum cached 3 ex."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Early",
+        "goal": "Armour, Surrounded area and Life",
+        "nodes": [
+          {
+            "name": "Relentless",
+            "distance": 5,
+            "note": "Armour, Life regeneration, Strength"
+          },
+          {
+            "name": "Sturdy Metal",
+            "distance": 7,
+            "note": "80% increased Armour from body armour"
+          },
+          {
+            "name": "Paranoia",
+            "distance": 11,
+            "note": "50% increased Surrounded area"
+          }
+        ]
+      },
+      {
+        "stage": "Core",
+        "goal": "Turn on two mauls and Surrounded damage",
+        "nodes": [
+          {
+            "name": "Giant's Blood",
+            "distance": 16,
+            "note": "Take only when Strength can cover the tripled requirement"
+          },
+          {
+            "name": "Frantic Fighter",
+            "distance": 16,
+            "note": "100% increased Attack Damage while Surrounded"
+          },
+          {
+            "name": "Battle Trance",
+            "distance": 17,
+            "note": "+8 maximum Rage"
+          },
+          {
+            "name": "Battle Dance",
+            "distance": 17,
+            "note": "35% increased Attack Damage while moving, with three 15% nodes on the way: +17% hit for 5 points. The slams only trigger while you move. Drawback: 5% increased Movement Speed Penalty from using Skills while moving. Not on the reference tree"
+          },
+          {
+            "name": "In the Thick of It",
+            "distance": 12,
+            "note": "Regenerate 2.5% of maximum Life per second while Surrounded: 3 points past Paranoia. Not on the reference tree"
+          }
+        ]
+      },
+      {
+        "stage": "Late",
+        "goal": "More damage; anoint",
+        "nodes": [
+          {
+            "name": "Crushing Verdict",
+            "distance": 15,
+            "note": "50% increased Attack Damage"
+          },
+          {
+            "name": "Battle Fever",
+            "distance": 15,
+            "note": "25% increased Physical Damage"
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": 0,
+            "note": "Anoint on the amulet (Melancholy → Ferocity → Contempt): a Sinister Jewel Socket, no passive points"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "Before the swap",
+        "items": "Level and gear a normal Titan; [[Mountain's Wake]] needs no mace damage but the boots do need levels and Life",
+        "result": "The skill's level 18 needs character level 78 and level 19 needs 84 by skill data; how the item handles lower levels is not verified"
+      },
+      {
+        "tier": "First purchase",
+        "items": "[[Kaom's Roots]], then two +5 Melee mauls once [[Giant's Blood]] and 402 Strength are ready",
+        "result": "The engine works"
+      },
+      {
+        "tier": "Second",
+        "items": "+3 Melee amulet, +2 Melee gloves, [[Constricting Command]] with a 4 roll, rares for 75% Resistances",
+        "result": "PoB2 starter at L92: 429,914 average hit, 17,223 EHP, 2,975 Life. Boots, mauls, amulet and gloves come to about 7 div, the 4-roll helmet adds 9 chaos; the other rares are not included"
+      },
+      {
+        "tier": "Later",
+        "items": "Farrul and Quaking in the mauls, then the reference's +6 mauls, [[Rigwald's Ferocity]] and [[Uul-Netol's Embrace]]",
+        "result": "The reference reaches 1,073,564 average hit and 32,180 EHP. Cached: Rigwald about 122 div and Uul-Netol about 246 div on the live check"
+      }
+    ],
+    "dontTake": [
+      "increased Melee Damage on jewels or as a reason to path: it does not apply to [[Mountain's Wake]]. The reference tree has several such nodes ([[Shattering Blow]], [[In Your Face]], [[Honourless]]). The starter drops 12 such points and spends them on [[Battle Dance]], [[In the Thick of It]] and [[Heavy Armour]].",
+      "[[Uul-Netol's Embrace]] next to [[Pure Brutality]] without testing: Pure Brutality deals no chaos damage, and the two work against each other.",
+      "[[Unwavering Stance]] (one node from the starter tree): the boots already give 'Cannot be Light Stunned', and the reworked 1.0.0 keystone halves your Sprint bonus.",
+      "[[Avatar of Fire]]: converts 75% to Fire and deals no non-Fire damage, while [[Pure Brutality]] removes non-Physical damage.",
+      "[[Mageblood]]: on the reference, but it added 0% damage in PoB2.",
+      "[[Scavenged Plating]] (on the reference): 30 Spirit for no damage; it only stacks when you fully break armour. The starter disables it.",
+      "[[Gifts from Above]] as a core ring: its Consecrated Ground exists only while you stand still, and it takes a ring slot you need for Resistances and Strength.",
+      "Patch 1.0.0 to 1.0.1 changes that touch this build: [[Kaom's Roots]] are new; Brutality III is now [[Pure Brutality]] and lost 'ignore enemy Physical Damage reduction'; [[Close Combat II]] (1.0.0c) also boosts attacks that are neither melee nor projectile; [[Armour Breaker]] attack speed 80% to 100%, Dual Wielding bonus 40% to 30%; [[Sunder]] attack speed 40% to 100% of base, with 0.7s added attack time; [[Leap Slam]] now +0.65s added attack time; [[Rapid Attacks II]] 25% to 20%; [[Herald of Ash]] ignites with 30–49% of overkill damage; [[Intimidate]] (1.0.1) shockwave stun buildup 70% to 100% more, 7 shockwaves at level 20 instead of 5; [[Vorana's Siege]] 20% to 25% more against Isolated; [[Unwavering Stance]] reworked."
+    ]
+  }
 }
