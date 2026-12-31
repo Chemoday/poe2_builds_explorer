@@ -78,7 +78,10 @@
     "Herald of Ash",
     "Berserk",
     "Bounty Hunter",
-    "Taste for Blood"
+    "Taste for Blood",
+    "Daresso's Defiance",
+    "Ferocity",
+    "Combat Frenzy"
   ],
   "flow": [
     [
@@ -105,17 +108,19 @@
   "mechanics": [
     "<b>Why only a Witchhunter.</b> The clear comes from [[Zealous Inquisition]], and its explosion scales with monster Life, not with your weapon. On another ascendancy [[Killjoy]] has no 100% Life explosion to double.",
     "<b>Why it chains.</b> An enemy killed by the explosion should count as your kill and roll again. The doubled roll matters most in dense packs of Undead and Demons.",
-    "<b>PoB2, modified copy of the live L97 character.</b> Lineage supports except [[Esh's Prowess]] were removed, belt, one ring and three jewels replaced with plain rares: 407k DPS for [[Thunderous Impact]], 22k EHP, 75/75/75% Elemental and 37% Chaos Resistance, 1,908 Life. Explosions are not in this number. The maces and amulet are still the character's own.",
-    "<b>What the gloves cost.</b> The same setup with good rare gloves shows 524k DPS, so [[Killjoy]] gives up about 22%. It has to win that back through explosions.",
+    "<b>PoB2, modified copy of the live L97 character.</b> Lineage supports except [[Esh's Prowess]] were removed, belt, one ring and three jewels replaced with plain rares. One landing of [[Thunderous Impact]] averages about 329k damage. PoB2 shows 407k DPS because it assumes 1.24 slams per second, but [[Leap Slam]] itself runs at 1.11 per second, so expect about 363k. Defence: 22k EHP, 75/75/75% Elemental and 37% Chaos Resistance, 1,908 Life. Explosions are not included. The maces and amulet are still the character's own.",
+    "<b>What the gloves cost.</b> Good rare gloves give about 29% more slam damage than [[Killjoy]] in the same PoB2 setup. The gloves have to win that back through explosions.",
     "<b>Spirit.</b> The copied setup is 28 Spirit short. Removing [[Berserk]] leaves 2 free and does not change the PoB2 numbers.",
-    "<b>Healing on kill.</b> [[Killjoy]] gives 25-35 Life per kill. If doubling works, that and passives such as [[Bounty Hunter]] (1% Life and Mana) and [[Taste for Blood]] (20 Life) also pay twice."
+    "<b>Healing on kill.</b> [[Killjoy]] gives 25-35 Life per kill. If doubling works, that and passives such as [[Bounty Hunter]] (1% Life and Mana) and [[Taste for Blood]] (20 Life) also pay twice.",
+    "<b>Cheap body armour.</b> [[Daresso's Defiance]] (1 ex) replaces [[Pragmatism]] (about 370 ex) at 14k EHP in PoB2, and needs more Resistances on rares. Its Daresso's Dance adds Deflection and Skill Speed, but you must spend Frenzy Charges for it, for example with [[Ferocity]] on [[Leap Slam]] and [[Combat Frenzy]]."
   ],
   "caveats": [
     "<b>Test before buying the rest.</b> Buy only [[Killjoy]] and count explosions over a few hundred kills with and without it. About 10% means no doubling: put rare gloves back and keep the proven [[Thunderstep]] build.",
     "<b>The first explosion may use up the corpse.</b> If so, two successful rolls still make one explosion. The chance to see at least one still rises to 19%.",
     "<b>Life Flasks stop healing.</b> [[Killjoy]] blocks their Life recovery. On a boss without extra monsters you rely on leech, regeneration and [[Sorcery Ward]].",
+    "<b>Mana runs out on a lone target.</b> One [[Leap Slam]] costs 113 Mana here, about 125 per second against a 657 pool. Get Mana Leech on a mace and Mana on kill from [[Bounty Hunter]].",
     "<b>Bosses get nothing from the explosion.</b> Only the slam works there, so this is a map clearing build first.",
-    "<b>Do not drop [[Pragmatism]] for a cheap body.</b> With rare body armour the PoB2 copies fell to about 4-6k EHP. Damage over time also ignores [[Sorcery Ward]].",
+    "<b>Do not use a random rare body armour.</b> PoB2 copies with a rare body and a culling helmet fell to about 4-6k EHP. Damage over time also ignores [[Sorcery Ward]].",
     "<b>[[Killjoy]] takes the glove slot.</b> It cannot be combined with culling gloves such as Horror's Flight. Use [[Pitiless Killer]] for Culling Strike."
   ],
   "profile": {
@@ -130,7 +135,7 @@
     "value": null,
     "status": "not_calculable",
     "basis": null,
-    "note": "PoB2 models neither the Killjoy line nor chained explosions; 407k is the slam only."
+    "note": "PoB2 models neither the Killjoy line nor chained explosions; about 363k is the slam only, corrected to the real leap rate."
   },
   "provenance": {
     "source": "witchhunter-brainstorm-2026-12-31",
@@ -141,5 +146,5 @@
     "pobCodePath": null
   },
   "deepGuide": null,
-  "revision": 1
+  "revision": 2
 }
