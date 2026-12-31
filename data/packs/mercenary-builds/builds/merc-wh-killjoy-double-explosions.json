@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Double Pop Leaper (Killjoy + Zealous Inquisition Witchhunter)",
-  "short": "Jump into a pack, slam on landing, and let every kill roll the Witchhunter corpse explosion twice so packs wipe themselves out.",
+  "short": "Jump into a pack and every landing slams up to four times in a row. Each kill then rolls the Witchhunter corpse explosion twice, so packs wipe themselves out.",
   "classes": [
     "Mercenary"
   ],
@@ -18,7 +18,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Theory: nobody has confirmed in game that Killjoy makes Zealous Inquisition roll twice. The 1.0.1 patch note confirms doubling only for the Death's Dagger trigger and the Bloodstalker heal. Rare on ladder (poe.ninja, 2026-12-31): 0 of 1,292 Witchhunters wear Killjoy, 2 characters on the whole ladder do. The base without the gloves is proven: 59 Witchhunters play Thunderstep with Zealous Inquisition. Every item of the starter was on Trade2 on 2026-12-31: about 1.7 div together, plus about 1.1 div for the anoint. Gems are not priced.",
+  "statusNote": "Theory: nobody has confirmed in game that Killjoy makes Zealous Inquisition roll twice. The 1.0.1 patch note confirms doubling only for the Death's Dagger trigger and the Bloodstalker heal. Two player guides say that Surefooted Sigil turns on the extra Aftershocks of Thunderous Impact; the item text says Agility gives the benefits of Sprinting, but no patch note confirms it. That pair is common: 4 of 5 sampled Thunderstep Witchhunters wear the amulet. Rare on ladder (poe.ninja, 2026-12-31): 0 of 1,292 Witchhunters wear Killjoy, 2 characters on the whole ladder do. Every item of the starter was on Trade2 on 2026-12-31: about 1.7 div together. The anoint, runes and most gems are not priced.",
   "tags": [
     "Off-Meta",
     "1-Button",
@@ -26,7 +26,8 @@
     "Corpse Explosion",
     "On Kill",
     "Melee",
-    "Low Budget Test"
+    "Low Budget Test",
+    "Aftershock"
   ],
   "referenceLinks": [
     {
@@ -48,12 +49,13 @@
   "primaryIcons": [
     "Killjoy",
     "Thunderstep",
-    "Leap Slam",
-    "Zealous Inquisition"
+    "Surefooted Sigil",
+    "Leap Slam"
   ],
   "keyUniques": [
     "Killjoy",
     "Thunderstep",
+    "Surefooted Sigil",
     "Decree of Acuity"
   ],
   "entities": [
@@ -68,80 +70,97 @@
     "Obsessive Rituals",
     "Ceremonial Ablution",
     "Sorcery Ward",
-    "Pragmatism",
     "Decree of Acuity",
     "Esh's Prowess",
     "Elemental Armament II",
     "Lightning Attunement",
-    "Magnified Area II",
     "Execute III",
     "Rapid Attacks II",
     "Holy Descent",
     "Innervate",
     "Herald of Thunder",
-    "Herald of Ash",
     "Berserk",
-    "Bounty Hunter",
-    "Taste for Blood",
-    "Daresso's Defiance",
-    "Ferocity",
-    "Combat Frenzy",
     "Lightning Mastery",
     "Concentrated Area",
     "Crushing Verdict",
     "Rageforged II",
     "Efficiency II",
-    "Eternal Rage"
+    "Surefooted Sigil",
+    "Rage III",
+    "Berserk",
+    "Attrition",
+    "Close Combat II",
+    "Xibaqua's Rending",
+    "Frantic Fighter",
+    "Thrill of Battle",
+    "In the Thick of It",
+    "Impact Force",
+    "Tolerant Equipment",
+    "No Mercy",
+    "Witchbane",
+    "Constricting Command",
+    "Battle Trance",
+    "Magnified Area II",
+    "Eternal Rage",
+    "Medved's Felling"
   ],
   "flow": [
     [
-      "1. Take the explosion",
-      "[[Zealous Inquisition]]: each enemy you kill has a 10% chance to explode for 100% of its maximum Life as Physical Damage, 20% for Undead and Demons. Minion kills do not count"
+      "1. Slam by landing",
+      "[[Thunderstep]] triggers [[Thunderous Impact]] each time a leap lands. Supports: [[Lightning Attunement]], [[Elemental Armament II]], [[Close Combat II]], [[Lightning Mastery]] and [[Concentrated Area]] ([[Magnified Area II]] for maps)"
     ],
     [
-      "2. Roll it twice",
-      "[[Killjoy]] says On-Kill Effects happen twice. If that covers the explosion, the chance becomes 19%, or 36% against Undead and Demons"
+      "2. Slam four times",
+      "If you Sprinted Recently, a level 21 to 30 [[Thunderous Impact]] adds 3 Aftershocks with the same damage and about 76% more area. [[Surefooted Sigil]] gives Agility on every landing, which should count as Sprinting"
     ],
     [
-      "3. Slam by landing",
-      "[[Thunderstep]] triggers [[Thunderous Impact]] each time a leap lands. Supports: [[Lightning Mastery]], [[Lightning Attunement]], [[Elemental Armament II]], [[Magnified Area II]], [[Execute III]]. Buy a copy with a level 19 skill"
+      "3. Keep Rage full for free",
+      "[[Leap Slam]] at gem level 7 with [[Rage III]], [[Rapid Attacks II]], [[Holy Descent]], [[Efficiency II]] and [[Xibaqua's Rending]]. Rage does not fall for 4 seconds after you gain some, so you do not need [[Eternal Rage]]"
     ],
     [
-      "4. Press one button",
-      "[[Leap Slam]] at gem level 7 with [[Rapid Attacks II]], [[Holy Descent]], [[Efficiency II]] and [[Innervate]]. One mace with + to Level of all Melee Skills and a shield. Jump from pack to pack"
+      "4. Spend the Spirit",
+      "The 100 campaign Spirit now fits [[Berserk]], [[Attrition]] and [[Herald of Thunder]]"
     ],
     [
-      "5. Stay alive",
-      "[[Obsessive Rituals]] and [[Ceremonial Ablution]] make [[Sorcery Ward]] absorb every type of Hit. A Targe, an Armour / Evasion body and [[Decree of Acuity]] feed it. Spend your 100 campaign Spirit on [[Eternal Rage]]"
+      "5. Blow the pack up twice",
+      "[[Zealous Inquisition]]: each kill has a 10% chance to explode for 100% of monster Life, 20% for Undead and Demons. [[Killjoy]] says On-Kill Effects happen twice, so the chance becomes 19% or 36% if that covers it"
+    ],
+    [
+      "6. Stay alive",
+      "[[Obsessive Rituals]] and [[Ceremonial Ablution]] make [[Sorcery Ward]] absorb every type of Hit. A Targe, an Armour / Evasion body and [[Decree of Acuity]] feed it"
     ]
   ],
   "mechanics": [
-    "<b>Why only a Witchhunter.</b> The clear comes from [[Zealous Inquisition]], and its explosion scales with monster Life, not with your weapon. On another ascendancy [[Killjoy]] has no 100% Life explosion to double.",
-    "<b>Checked against other ascendancies.</b> PoB2, same starter gear and planner, mace and shield (slam DPS / EHP / largest Physical Hit): Witchhunter 72k / 43k / 6.9k, Master at Arms 78k / 45k / 4.0k, damage Titan 51k / 37k / 4.1k. Damage and EHP are close to Master at Arms. The Witchhunter survives a much bigger single Hit while [[Sorcery Ward]] is full, and only he has the corpse explosion. Culling and explosions are not included in these numbers.",
-    "<b>Two maces instead of a shield.</b> Slam DPS goes from 72k to 114k, but EHP falls from 43k to 20k and Fire Resistance needs a new source. Start with the shield: 3 of 5 sampled [[Thunderstep]] Witchhunters use a shield or buckler.",
-    "<b>Why it chains.</b> An enemy killed by the explosion should count as your kill and roll again. The doubled roll matters most in dense packs of Undead and Demons.",
-    "<b>PoB2, level 97, starter from items on sale.</b> One landing averages 59k with 30 Rage. [[Leap Slam]] lands about 1.12 times per second, so expect about 66k per second, plus the explosions. Defence with a full Ward: 43k EHP, 6.9k largest Physical Hit, 75% Elemental and 43% Chaos Resistance, 2,611 Life.",
-    "<b>What the gloves cost.</b> Rare gloves with +2 to Level of all Melee Skills give 36% more slam damage than [[Killjoy]] and cost about 4 chaos. [[Killjoy]] has to win that back through explosions.",
-    "<b>Spirit.</b> The campaign gives 100 Spirit, exactly enough for [[Eternal Rage]]: about +30% slam damage. [[Herald of Thunder]] or [[Herald of Ash]] needs 30 more, for example from the amulet.",
-    "<b>Healing on kill.</b> [[Killjoy]] gives 25-35 Life per kill. If doubling works, that and passives such as [[Bounty Hunter]] (1% Life and Mana) and [[Taste for Blood]] (20 Life) also pay twice.",
-    "<b>Mana is solved by a low gem level.</b> The boots deal the damage, so [[Leap Slam]] can stay at level 7. With [[Efficiency II]] it costs 30 Mana instead of 79 at level 19. The live level 97 character does the same."
+    "<b>Why the Aftershocks matter so much.</b> [[Thunderous Impact]] text: extra Aftershocks if you've Sprinted Recently, 2 at skill level 11-20, 3 at 21-30, 4 at 31-35. An Aftershock deals the same damage in the same area. The starter is level 23, so one landing can hit up to 4 times.",
+    "<b>If the amulet does not count.</b> Sprint by hand before a leap: Recently means 4 seconds. Then you can wear a +3 Melee amulet instead of [[Surefooted Sigil]] for +58% damage per hit.",
+    "<b>PoB2, level 97, starter from items on sale, Pinnacle boss, Shocked by your own ground.</b> One hit averages 125k alone with a boss and 197k while Surrounded in a pack. With all 4 hits that is about 500k and 786k per landing. At 1.2-1.3 landings per second on the spot: 150k per second with single hits, about 600k with Aftershocks, about 1M in a pack.",
+    "<b>What changed from the first version.</b> The old starter did 71k per hit with the same Shock and had no Aftershocks. The price stayed at about 1.7 div and EHP is 37k alone and 43k in a pack, against 43k before.",
+    "<b>Surrounded is where packs help you.</b> With 5 enemies within 3 metres, [[Frantic Fighter]] gives 100% Attack Damage, [[Thrill of Battle]] 20% Attack Speed and [[In the Thick of It]] 2.5% Life per second. You land in the middle of packs anyway. This is +57% damage per hit.",
+    "<b>Why Rage III replaces Eternal Rage.</b> Gaining Rage stops its decay for 4 seconds and only one Hit every 0.5 seconds can give it. [[Leap Slam]] lands more often than that. [[Berserk]] then makes each Rage 58% stronger. The starter holds 54 Rage: 30 base, 14 from the tree, 10 from the mace.",
+    "<b>Berserk costs Life.</b> At 54 Rage it burns about 5.4% of Life per second. Consecrated Ground from [[Holy Descent]] gives 5% back and [[In the Thick of It]] another 2.5%.",
+    "<b>A third explosion.</b> [[Xibaqua's Rending]] blows up corpses around the landing spot, each for 10% of monster Life as Fire Damage. It does nothing on a boss without corpses.",
+    "<b>Bleeding immunity comes with the tree.</b> [[Tolerant Equipment]] makes you immune to Bleeding if the helmet has more Armour than Evasion. [[Decree of Acuity]] does. Damage over time ignores [[Sorcery Ward]], so this closes a real hole.",
+    "<b>Checked against other ascendancies.</b> PoB2, same starter gear, trees from the same planner (one hit in a pack / EHP / largest Physical Hit): Witchhunter 197k / 43k / 6.9k, Master at Arms 203k / 33k / 3.8k, Titan 216k / 45k / 4.3k. The slam itself works on anyone. The Witchhunter has the corpse explosion, survives bigger single Hits while [[Sorcery Ward]] is full, and has [[No Mercy]] for bosses.",
+    "<b>Boss version of the ascendancy.</b> Swap [[Zealous Inquisition]] and [[Pitiless Killer]] for [[Witchbane]] and [[No Mercy]]. Enemies have Concentration equal to 30% of their Life and lose it with your damage, so after the first 30% of the boss you deal up to 40% more damage. PoB2 does not count it."
   ],
   "caveats": [
-    "<b>Test before buying the rest.</b> Buy only [[Killjoy]] and count explosions over a few hundred kills with and without it. About 10% means no doubling: put rare gloves back and keep the proven [[Thunderstep]] build.",
-    "<b>Watch [[Sorcery Ward]].</b> While it is empty, the starter drops from 43k to 18k EHP and from 6.9k to 3.2k largest Physical Hit. Step back until it recharges.",
+    "<b>Test the four hits first.</b> With [[Thunderstep]] and [[Surefooted Sigil]] on, leap twice in place and count the shockwaves of the second landing. Four means it works. One means Agility does not count: sprint by hand and change the amulet.",
+    "<b>Then test Killjoy.</b> Count explosions over a few hundred kills with and without it. About 10% means no doubling: wear +2 Melee gloves, which give +37% damage for 4 chaos.",
+    "<b>Aftershocks need the enemy to stay.</b> They come after the first hit in the same place. Moving bosses will avoid some of them, so do not expect the full 600k.",
+    "<b>Rage needs a start.</b> [[Rage III]] gives 5 per hit, so 54 Rage takes about 9 seconds of fighting. Between far packs it starts to fall after 4 seconds.",
+    "<b>Watch [[Sorcery Ward]].</b> While it is empty, the starter falls to about 17k EHP and a 3.0k largest Physical Hit. Step back until it recharges.",
     "<b>The first explosion may use up the corpse.</b> If so, two successful rolls still make one explosion. The chance to see at least one still rises to 19%.",
-    "<b>Life Flasks stop healing.</b> [[Killjoy]] blocks their Life recovery. On a boss without extra monsters you rely on leech, regeneration and [[Sorcery Ward]].",
-    "<b>Check the skill level on the boots.</b> Level 18 and 19 copies cost 2-4 chaos, level 20 starts at 35 div. A level 20 copy adds 17%, so skip it until everything else is done.",
-    "<b>Bosses get nothing from the explosion.</b> Only the slam works there, so this is a map clearing build first.",
-    "<b>Damage over time ignores [[Sorcery Ward]].</b> Bring a Staunching Charm for Bleeding, and leave ground effects by leaping away.",
-    "<b>[[Killjoy]] takes the glove slot.</b> It cannot be combined with culling gloves such as Horror's Flight. Use [[Pitiless Killer]] for Culling Strike.",
-    "<b>The tree is a draft.</b> It comes from a simple planner, not a finished optimisation."
+    "<b>Life Flasks stop healing.</b> [[Killjoy]] blocks their Life recovery. If Life keeps falling, turn off [[Berserk]] first: that costs 19% damage.",
+    "<b>Concentrated Area is small.</b> The hit reaches about 2.4 metres with the sprint bonus. [[Magnified Area II]] in its place reaches about 3.9 metres for 23% less damage: use it in maps.",
+    "<b>Check the skill level on the boots.</b> With level 19 boots, a +3 mace and [[Lightning Mastery]] you are at 23. Below 21 you lose one Aftershock. Level 20 boots add 17% but start at 35 div.",
+    "<b>Bosses get nothing from the explosions.</b> Only the slam works there.",
+    "<b>[[Constricting Command]] is a trap until the roll is 4.</b> Only 4 fewer enemies makes a lone boss count as Surrounded. No such copy was listed on 2026-12-31, and swapping out [[Decree of Acuity]] cuts EHP by about 40%."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 4,
     "surv": 4,
     "clear": 4,
-    "boss": 2,
+    "boss": 3,
     "budget": 4,
     "novelty": 4
   },
@@ -149,7 +168,7 @@
     "value": null,
     "status": "limited",
     "basis": null,
-    "note": "Melee levels scale well (+36% slam for about 6 div), but the next step, level 20 boots, costs 35 div. Explosions scale with the monster, not with your gear."
+    "note": "Cheap levels scale well: +2 Melee gloves, a second +3 mace and a +3 amulet all multiply the slam. Level 31 adds one more Aftershock, but needs level 20 boots and +5 maces, far above 20 div. Explosions scale with the monster, not with your gear."
   },
   "provenance": {
     "source": "witchhunter-brainstorm-2026-12-31",
@@ -166,17 +185,18 @@
         "role": "All of the slam damage",
         "meta": "Granted by the boots, triggers on every landing",
         "coreGems": [
-          "Lightning Mastery",
           "Lightning Attunement",
           "Elemental Armament II",
-          "Magnified Area II",
-          "Execute III"
+          "Close Combat II",
+          "Lightning Mastery",
+          "Concentrated Area"
         ],
         "altGems": [
-          "Concentrated Area",
-          "Esh's Prowess"
+          "Magnified Area II",
+          "Esh's Prowess",
+          "Execute III"
         ],
-        "notes": "Loss of slam damage in PoB2 if you remove one: [[Lightning Attunement]] -24%, [[Elemental Armament II]] -17%, [[Lightning Mastery]] -15%, [[Magnified Area II]] 0% but 45% more area. [[Execute III]] works on Low Life enemies and is not in the number. [[Esh's Prowess]] (cached 235 ex) gives the same average as [[Lightning Mastery]], so it is not needed. For bosses [[Concentrated Area]] instead of [[Magnified Area II]] gives +30%."
+        "notes": "Damage lost in PoB2 if you remove one: [[Lightning Attunement]] 23%, [[Close Combat II]] 23%, [[Concentrated Area]] 23%, [[Elemental Armament II]] 17%, [[Lightning Mastery]] 15%. [[Close Combat II]] gives its full 30% only to enemies right next to you. [[Execute III]] helps only against Low Life enemies. [[Esh's Prowess]] gives the same average as [[Lightning Mastery]]."
       },
       {
         "name": "Leap Slam",
@@ -184,32 +204,42 @@
         "meta": "Gem level 7 is enough",
         "coreGems": [
           "Rapid Attacks II",
+          "Rage III",
           "Holy Descent",
           "Efficiency II",
-          "Innervate"
+          "Xibaqua's Rending"
         ],
         "altGems": [
-          "Thrill of the Kill II"
+          "Medved's Felling",
+          "Innervate"
         ],
-        "notes": "30 Mana, 1.12 leaps per second. [[Holy Descent]] leaves Consecrated Ground, which heals you, since [[Killjoy]] stops Life Flasks. [[Innervate]] adds 25% Lightning damage for 5 seconds after you Shock with the leap: not counted in the numbers."
+        "notes": "29 Mana. 1.2 landings per second alone, 1.3 while Surrounded, slower on long jumps. [[Rage III]] holds your Rage and [[Holy Descent]] pays for [[Berserk]]. [[Xibaqua's Rending]] costs about 19 ex; use [[Innervate]] on bosses. Upgrade: [[Medved's Felling]] (about 4 div) gives 20% of maximum Rage per hit and Attack Speed for Rage."
       },
       {
-        "name": "Eternal Rage",
+        "name": "Berserk",
         "role": "Damage buff",
-        "meta": "100 Spirit",
+        "meta": "30 Spirit",
         "coreGems": [],
         "altGems": [],
-        "notes": "About +30% slam damage at 30 Rage. Uses all campaign Spirit."
+        "notes": "58% stronger Rage at level 19, more with quality: +24% damage at 54 Rage in PoB2. Burns Life while Rage is not falling."
+      },
+      {
+        "name": "Attrition",
+        "role": "Boss damage",
+        "meta": "30 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "1% more Hit damage per second against a Rare or Unique enemy in your Presence. Not in the numbers. The starter meets the attributes for level 12."
       },
       {
         "name": "Herald of Thunder",
         "role": "More clear",
-        "meta": "30 Spirit, later",
+        "meta": "30 Spirit",
         "coreGems": [],
         "altGems": [
           "Herald of Ash"
         ],
-        "notes": "Needs an amulet or body with +30 Spirit. Kills of Shocked enemies release lightning bolts. [[Herald of Ash]] explodes overkilled enemies instead."
+        "notes": "Kills of Shocked enemies release lightning bolts. [[Thunderous Impact]] leaves Shocked Ground, so packs are Shocked anyway. Level 12 in the code."
       }
     ],
     "gear": [
@@ -218,49 +248,49 @@
         "tier": "Core",
         "choice": "Thunderstep with a level 19 Thunderous Impact",
         "alt": "Level 18: 15% weaker slam, 2 chaos (F3ngch3n#6093)",
-        "notes": "Level 19: 4 chaos (Frytter#2367) uncorrupted, 3 chaos (Mackadoodle#3270) corrupted, 2026-12-31. Level 20 from 35 div (vugiasonhy#1005): not worth it early."
+        "notes": "Level 19: 4 chaos (Slipperyslope1#2428, uncorrupted) or 4 chaos (zhuzong12#8946, corrupted), 2026-12-31. Level 20 from 35 div (vugiasonhy#1005): not worth it early."
       },
       {
         "slot": "Gloves",
         "tier": "Core",
         "choice": "Killjoy",
-        "alt": "+2 Melee gloves with 138 Life, 4 chaos (RinKio259#6446): +36% slam, no doubled explosions",
+        "alt": "+2 Melee gloves with 138 Life, 4 chaos (RinKio259#6446): +37% damage per hit, no doubled explosions",
         "notes": "1 ex with 90 Life (Oroboruz7#9619, 2026-12-31). This slot is the experiment of the build: test it, then decide. The +2 Melee pair needs 48 Intelligence, the starter has 33: move 3 attribute nodes."
       },
       {
         "slot": "Weapon",
         "tier": "Core",
-        "choice": "One-hand mace with +3 to Level of all Melee Skills and Attack Speed",
-        "alt": "+4 mace, 3 div (Hanzarot#2146): +17%",
-        "notes": "+3, 15% Attack Speed and 14 Mana per kill: 2 chaos (BRR#1487, 2026-12-31). Its damage does nothing for the slam; Attack Speed makes you leap faster. Needs 163 Strength."
+        "choice": "One-hand mace with +3 to Level of all Melee Skills and Maximum Rage",
+        "alt": "+4 mace, 3 div (mVzz_#5446)",
+        "notes": "In the code: +3 Melee and +10 Maximum Rage, 5 ex (Krupiu#8823, 2026-12-31). Its damage does nothing for the slam. With [[Berserk]] the 10 Rage beat 15% Attack Speed. Needs 163 Strength."
       },
       {
         "slot": "Shield",
         "tier": "Core",
         "choice": "Armour / Evasion Targe with Life, Fire and Cold Resistance",
         "alt": "Any Targe with higher Armour and Evasion",
-        "notes": "In the code: Grand Targe, +151 Life, 35% Fire, 33% Cold, 1 ex (evilchicken041#9396, 2026-12-31)."
+        "notes": "In the code: Grand Targe, +151 Life, 35% Fire, 33% Cold, 1 ex (evilchicken041#9396, 2026-12-31), with a Greater Robust Rune for Strength."
       },
       {
         "slot": "Helmet",
         "tier": "Core",
         "choice": "Decree of Acuity",
-        "alt": "Rare Life helmet (less Armour and Evasion, so a smaller Ward)",
-        "notes": "207% Armour and Evasion copy: 5 ex (RRadeoNN#0177, 2026-12-31). You are Blind, but the effect is reversed, so it helps you."
+        "alt": "Constricting Command with 4 fewer enemies, only for bosses",
+        "notes": "207% Armour and Evasion copy: 5 ex (RRadeoNN#0177, 2026-12-31). The effect of Blind on you is reversed, so it helps you. It has more Armour than Evasion, which [[Tolerant Equipment]] needs."
       },
       {
         "slot": "Body Armour",
         "tier": "Rare",
         "choice": "Armour / Evasion base with +200 or more Life, Fire, Cold and Chaos Resistance",
-        "alt": "Pragmatism (cached 183 ex)",
-        "notes": "In the code: Death Mail, +272 Life in total, 10 ex (Asuna#8806, 2026-12-31). [[Pragmatism]] gave less EHP than this rare in the same setup, so it is not an upgrade by itself. Sockets: 2 Greater Glacial Runes."
+        "alt": "Any Armour / Evasion rare with the same Resistances",
+        "notes": "In the code: Death Mail, +272 Life in total, 10 ex (Asuna#8806, 2026-12-31). Sockets: Greater Storm Rune and Greater Glacial Rune."
       },
       {
         "slot": "Amulet",
         "tier": "Core",
-        "choice": "+2 to Level of all Melee Skills, Life, Lightning Resistance, anointed Crushing Verdict",
-        "alt": "+3 Melee",
-        "notes": "+2 Melee, 98 Life, 25% Lightning: 5 chaos (CresentSun#4826). +3 with 121 Life: 3 div (Twok3altima#1840), 2026-12-31. The anoint [[Crushing Verdict]] is Envy, Suffering, Ire: about 1.1 div, almost all of it the Suffering."
+        "choice": "Surefooted Sigil, anointed Impact Force",
+        "alt": "+3 Melee amulet if you sprint by hand, 3 div (Twok3altima#1840)",
+        "notes": "1 ex (jabless777#7489, 2026-12-31). The anoint is Fear, Ire, Fear; its price was not checked. [[Crushing Verdict]] gives the same damage per second, so take the cheaper one."
       },
       {
         "slot": "Rings",
@@ -277,10 +307,17 @@
         "notes": "97 Life, 33% Fire, 31% Cold, 40% Lightning: 1 div (CarsontheSage#1376, 2026-12-31)."
       },
       {
+        "slot": "Jewels",
+        "tier": "Rares",
+        "choice": "Attack Damage, Lightning Damage, Attack Speed",
+        "alt": "Ruby with Maximum Rage",
+        "notes": "Two Emeralds with 10% Lightning, 11-12% Attack Damage and 2% Attack Speed: 3 chaos each (sufilhaam#0604, PANDA___#5948, 2026-12-31). Together 8% damage per hit."
+      },
+      {
         "slot": "Flasks and Charm",
         "tier": "Basic",
-        "choice": "Ultimate Life Flask, Ultimate Mana Flask, Staunching Charm (Bleeding)",
-        "alt": "Thawing Charm (Freeze), Antidote Charm (Poison)",
+        "choice": "Ultimate Life Flask, Ultimate Mana Flask, Thawing Charm (Freeze)",
+        "alt": "Antidote Charm (Poison)",
         "notes": "Plain copies in the code. Belts bought here have 1 Charm Slot."
       }
     ],
@@ -316,11 +353,6 @@
         "goal": "Early defence and damage",
         "nodes": [
           {
-            "name": "Remorseless",
-            "distance": 5,
-            "note": "Attributes on the way"
-          },
-          {
             "name": "Battle-hardened",
             "distance": 5,
             "note": "Armour and Evasion"
@@ -331,40 +363,66 @@
             "note": "Armour, Evasion and Stun Threshold"
           },
           {
-            "name": "Heavy Weaponry",
-            "distance": 10,
-            "note": "Melee Damage and 15 Strength"
+            "name": "Devastation",
+            "distance": 9,
+            "note": "15% Attack Area Damage, 12% area"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": 9,
+            "note": "Armour and Evasion in every situation"
           }
         ]
       },
       {
-        "stage": "Damage",
-        "goal": "About 75 points in total",
+        "stage": "Surrounded cluster",
+        "goal": "The biggest damage gain, active in packs",
         "nodes": [
           {
-            "name": "Prolonged Assault",
-            "distance": 11,
+            "name": "In the Thick of It",
+            "distance": 12,
+            "note": "2.5% Life per second"
+          },
+          {
+            "name": "Thrill of Battle",
+            "distance": 13,
+            "note": "20% Attack Speed"
+          },
+          {
+            "name": "Frantic Fighter",
+            "distance": 16,
+            "note": "100% Attack Damage"
+          },
+          {
+            "name": "Last Stand",
+            "distance": 16,
+            "note": "25% Attack Damage while Surrounded"
+          }
+        ]
+      },
+      {
+        "stage": "Rage and slam damage",
+        "goal": "+14 Maximum Rage",
+        "nodes": [
+          {
+            "name": "Blazing Arms",
+            "distance": 12,
             "note": "16% Attack Damage"
           },
           {
-            "name": "Catalysis",
+            "name": "Unexpected Finesse",
+            "distance": 15,
+            "note": "20% Attack Damage"
+          },
+          {
+            "name": "Crushing Judgement",
             "distance": 16,
-            "note": "Elemental Damage with Attacks"
+            "note": "25% Attack Area Damage"
           },
           {
-            "name": "Primal Sundering",
+            "name": "Battle Trance",
             "distance": 17,
-            "note": "12% Elemental Penetration and Attack area"
-          },
-          {
-            "name": "Flash Storm",
-            "distance": 17,
-            "note": "15% Lightning Penetration"
-          },
-          {
-            "name": "Surging Currents",
-            "distance": 18,
-            "note": "15% Lightning Penetration"
+            "note": "+8 to Maximum Rage"
           },
           {
             "name": "Sand in the Eyes",
@@ -374,44 +432,55 @@
         ]
       },
       {
-        "stage": "Defence",
-        "goal": "About 42 points",
+        "stage": "Penetration",
+        "goal": "42% is enough against 50% boss Resistance",
         "nodes": [
           {
-            "name": "Backup Plan",
-            "distance": 9,
-            "note": "Armour and Evasion in every situation"
+            "name": "Forces of Nature",
+            "distance": 16,
+            "note": "15% Elemental Penetration for Attacks"
           },
           {
-            "name": "Saqawal's Hide",
-            "distance": 10,
-            "note": "Armour, Evasion, Lightning Resistance"
+            "name": "Flash Storm",
+            "distance": 17,
+            "note": "15% Lightning Penetration"
+          }
+        ]
+      },
+      {
+        "stage": "Defence",
+        "goal": "Armour and Evasion for the Ward",
+        "nodes": [
+          {
+            "name": "Defiance",
+            "distance": 12,
+            "note": "More on Low Life"
           },
           {
-            "name": "Saqawal's Talon",
-            "distance": 10,
-            "note": "Armour, Evasion, Cold Resistance"
-          },
-          {
-            "name": "Escape Velocity",
+            "name": "Insulated Treads",
             "distance": 15,
-            "note": "Evasion and Movement Speed"
+            "note": "Armour, Evasion and Ailment Threshold"
           },
           {
-            "name": "Staunch Deflection",
-            "distance": 20,
-            "note": "Deflected Hits cannot inflict Bleeding"
+            "name": "Strong Chin",
+            "distance": 15,
+            "note": "Armour, Evasion and Stun Threshold"
+          },
+          {
+            "name": "Tolerant Equipment",
+            "distance": 17,
+            "note": "Bleeding immunity with [[Decree of Acuity]]"
           }
         ]
       },
       {
         "stage": "Anoint and attributes",
-        "goal": "Needs: 163 Strength, 67 Dexterity",
+        "goal": "Needs: 163 Strength, 82 Dexterity",
         "nodes": [
           {
-            "name": "Crushing Verdict",
-            "distance": 15,
-            "note": "Anoint. 50% Attack Damage, 5% less Attack Speed. Set every attribute node to Strength"
+            "name": "Impact Force",
+            "distance": 20,
+            "note": "Anoint. 25% Attack Area Damage. Its Aftershock line does not apply to a triggered slam"
           }
         ]
       }
@@ -419,39 +488,45 @@
     "progression": [
       {
         "tier": "First test",
-        "items": "[[Thunderstep]], [[Leap Slam]], [[Zealous Inquisition]] on any gear",
-        "result": "The base already works: jump and slam. About 73 ex for level 19 boots"
+        "items": "[[Thunderstep]], [[Surefooted Sigil]], [[Leap Slam]] on any gear",
+        "result": "Count the hits per landing: four or one. About 75 ex for both items"
       },
       {
         "tier": "The bet",
         "items": "[[Killjoy]] for 1 ex",
-        "result": "Count explosions over 200-300 kills. About 19% means doubling works, about 10% means it does not: then wear the +2 Melee gloves"
+        "result": "Count explosions over 200-300 kills. About 19% means doubling works, about 10% means it does not"
       },
       {
         "tier": "Starter",
-        "items": "+3 mace, Targe, [[Decree of Acuity]], +2 amulet, rares for 75% Elemental Resistances, then the anoint",
-        "result": "PoB2 at level 97: 59k per landing, 43k EHP, 2,611 Life. About 2.8 div in total"
+        "items": "+3 mace with Rage, Targe, [[Decree of Acuity]], rares for 75% Elemental Resistances, two jewels, then the anoint",
+        "result": "PoB2 at level 97: 125k per hit on a boss, 197k in a pack, 37-43k EHP, 2,492 Life. About 1.7 div plus the anoint"
       },
       {
-        "tier": "Next 6 div",
-        "items": "+4 mace and +3 amulet",
-        "result": "80k per landing with [[Killjoy]], 108k with +2 Melee gloves. Replace the lost Lightning Resistance"
+        "tier": "If Killjoy fails",
+        "items": "+2 Melee gloves, 4 chaos",
+        "result": "172k per hit on a boss. Needs 48 Intelligence: move 3 attribute nodes"
+      },
+      {
+        "tier": "Pure damage",
+        "items": "A second +3 mace with Rage and +2 Melee gloves",
+        "result": "296k per hit on a boss for about 80 ex, but EHP falls to 16k and you must replace 18% Fire and 22% Cold Resistance"
       },
       {
         "tier": "Later",
-        "items": "Spirit on the amulet for a Herald, two maces if you never drop below a full Ward",
-        "result": "Two maces: +59% slam, half the EHP"
+        "items": "[[Medved's Felling]], +4 maces, level 20 boots",
+        "result": "Faster Rage, then +17% per skill level"
       }
     ],
     "dontTake": [
-      "[[Esh's Prowess]] as a must-have: [[Lightning Mastery]] gives the same average damage in PoB2 for a fraction of the price.",
+      "[[Eternal Rage]]: 100 Spirit for Rage that [[Rage III]] already gives.",
+      "More than 50% Lightning Penetration: a boss has 50% Resistance and it cannot go below 0%. Normal monsters have almost none.",
+      "Aftershock nodes and items with the words Slam Skills you use yourself: [[Thunderous Impact]] is triggered, so they do not apply. PoB2 counts them anyway.",
       "A high level [[Leap Slam]]: it only makes the leap cost more Mana.",
       "Damage on the mace: 1.0.0 patch notes say [[Thunderous Impact]] is not based on your weapon.",
-      "[[Rageforged II]]: it spends Rage on every use, while the numbers count on 30 Rage.",
-      "Old [[Thunderstep]] copies without the granted skill: the 1.0.0 rework does not change existing items.",
-      "Life Flask plans: [[Killjoy]] blocks their Life recovery.",
+      "[[Rageforged II]]: it spends the Rage that your damage counts on.",
+      "Old [[Thunderstep]] or [[Surefooted Sigil]] copies without the new line: read the item before you buy.",
       "Patch 1.0.0: [[Leap Slam]] got 0.65 seconds of added attack time, and [[Sorcery Ward]] is capped at 5,000. Older leap guides overstate both."
     ]
   },
-  "revision": 4
+  "revision": 5
 }
