@@ -3,8 +3,8 @@
   "id": "merc-wh-weapon-master-bleed-and-shield",
   "legacyId": null,
   "kind": "build",
-  "title": "One Swing, Then the Shield (Weapon Master Bleed Witchhunter)",
-  "short": "You own two full passive trees. Swing a huge mace once in the damage tree, then switch to a shield and a tank tree while the enemy bleeds out.",
+  "title": "One Hammer, Then the Shield (Weapon Master Bleed Witchhunter)",
+  "short": "You own two full passive trees. Drop one giant hammer from the damage tree, then switch to a shield and a tank tree while the enemy bleeds out. A Life Flask recharges the hammer.",
   "classes": [
     "Mercenary"
   ],
@@ -18,27 +18,29 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). The live ladder was not checked. Trade2 on 2026-12-31: Marohi Erqi from 3 chaos (Surgefro#3987), Decree of Acuity from 13 ex (imkappa#5804), upgraded Hoghunt from 2 chaos (Darkbeast0106#3414). The price badge uses poe2scout and can differ from these listings. Rares unpriced.",
+  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). The live ladder was not checked. Trade2 on 2026-12-31: Marohi Erqi from 3 chaos (Surgefro#3987), Meginord's Girdle from 1 regal (gibson7603#7630), Apron of Emiran from 1 ex (GreenSouls#2296), Decree of Acuity from 13 ex (imkappa#5804), upgraded Hoghunt from 2 chaos (Darkbeast0106#3414). The price badge uses poe2scout and can differ from these listings. Rares unpriced.",
   "tags": [
     "Off-Meta",
     "Concept",
     "Weapon Swap",
     "Bleeding",
-    "Two-Hand Mace",
     "Shield",
     "Tank",
     "No Crossbow",
-    "Low Budget"
+    "Low Budget",
+    "Two-Hand Mace",
+    "Glory"
   ],
   "referenceLinks": [],
   "primaryIcons": [
     "Marohi Erqi",
-    "Weapon Master",
-    "Sunder",
+    "Meginord's Girdle",
+    "Hammer of the Gods",
     "Resonating Shield"
   ],
   "keyUniques": [
     "Marohi Erqi",
+    "Meginord's Girdle",
     "Decree of Acuity"
   ],
   "entities": [
@@ -65,7 +67,10 @@
     "Rapid Attacks II",
     "Hoghunt",
     "Lightning Coil",
-    "Untouchable"
+    "Meginord's Girdle",
+    "Apron of Emiran",
+    "Aggravation",
+    "Glorious Carnage"
   ],
   "flow": [
     [
@@ -74,47 +79,52 @@
     ],
     [
       "2. Build two trees",
-      "About 29 shared points, then about 88 per weapon set. Set 1: Physical, Attack, Two Handed and Bleeding damage. Set 2: Life, Armour, Evasion, Deflection and Block"
+      "About 29 shared points, then about 88 per weapon set. Set 1: Physical, Attack, Two Handed and Bleeding damage. Set 2: Life, Armour, Evasion, Deflection, Block and the [[Aggravation]] notable"
     ],
     [
-      "3. Weapon set 1: the hit",
-      "[[Marohi Erqi]] with [[Sunder]] + [[Bleed III]], [[Deep Cuts II]], [[Brutality II]], [[Heavy Swing]], [[Fist of War II]]. Put attribute nodes into Strength: the mace needs 239"
+      "3. Weapon set 1: the hits",
+      "[[Marohi Erqi]]. [[Hammer of the Gods]] + [[Bleed III]], [[Brutality II]], [[Heavy Swing]], [[Deep Cuts II]], [[Glorious Carnage]] for Rares and bosses. [[Sunder]] + [[Bleed III]], [[Brutality II]], [[Heavy Swing]], [[Deep Cuts II]], [[Fist of War II]] for packs. The mace needs 239 Strength"
     ],
     [
       "4. Weapon set 2: the shield",
       "An Armour / Evasion Targe and any cheap one-hand weapon or Sceptre. [[Resonating Shield]] + [[Compound Fracture]], [[Magnified Area II]], [[Rapid Attacks II]]. [[Magma Barrier]] for 30 Spirit adds Block chance. Bind each skill to its own weapon set in the skill panel"
     ],
     [
-      "5. Fight",
-      "Swing [[Sunder]] once, then hold [[Resonating Shield]]: you block every blockable Hit, move slowly and hammer everything around you. Swing again when the Bleeding ends, about every 6 seconds"
+      "5. Belt and armour",
+      "[[Meginord's Girdle]] gives the hammer 10 Glory per second for 4 seconds after you use a Life Flask, and the hammer needs only 20. [[Decree of Acuity]] and rares with Life and Resistances fill the rest"
     ],
     [
-      "6. Rares and bosses",
-      "The first Hit on a healthy enemy Heavy Stuns it, so [[Compound Fracture]] on the shield Aggravates the Bleeding for double damage. Heavy Stuns also give Glory: [[Hammer of the Gods]] leaves a Bleed more than twice as strong"
+      "6. Packs",
+      "Swing [[Sunder]] once, then hold [[Resonating Shield]]: you block every blockable Hit, move slowly and finish what is still alive"
+    ],
+    [
+      "7. Rares and bosses",
+      "Enter with 20 Glory. Drop [[Hammer of the Gods]] while walking, switch to the shield, and hold it. Its Hits Aggravate Bleeding older than 4 seconds, which doubles the rest. Drink the Life Flask about 2 seconds before the Bleeding ends and drop the next hammer"
     ]
   ],
   "mechanics": [
-    "<b>Why the swap works.</b> Game text: the Magnitude of Bleeding is 30% of the Hit's Physical damage per second and \"is not further affected by any modifiers to the damage you deal\". It lasts 8 seconds on monsters. After the Hit your damage tree has done its job.",
-    "<b>PoB2, level 97, ordinary rares and [[Decree of Acuity]].</b> Set 1: 107k Bleed DPS from the first swing, 128k on an enemy that is already Bleeding, 255k while Aggravated or moving. Set 2: about 78k EHP, 75% to all four Resistances. No jewels and no gem level bonuses are counted.",
-    "<b>What Witchhunter really adds.</b> With equal gear, a Master at Arms with 30 weapon set points reached 151k Bleed and 116k EHP where this layout had 180k and 156k. So the gain is about 20% damage and 35% EHP, plus early kills from [[Judge, Jury, and Executioner]] and [[Pitiless Killer]] and corpse explosions.",
-    "<b>Slow weapon, no loss.</b> [[Marohi Erqi]] trades Attack Speed for one of the biggest Physical Hits. You swing once per Bleed, so speed hardly matters, and [[Fist of War II]] is ready again for every swing. PoB2 does not count that support, so the real Bleed should be higher.",
-    "<b>The Accuracy penalty is covered.</b> With about 69% increased Accuracy from the damage tree and [[Decree of Acuity]] (its reversed Blind gives 20% more Accuracy), PoB2 shows 100% chance to hit at 2 metres and 94% at 9 metres against a level 82 enemy.",
-    "<b>Faster alternative.</b> [[Hoghunt]] on the Runemastered Felled Greatclub base swings in about 1.75 seconds instead of 2.25 and needs far less Strength. With four Perfect Iron Runes it matches the Bleed of [[Marohi Erqi]], with two weaker runes it is about 22% behind. It does not Heavy Stun on the first Hit, so the Aggravated Bleeding becomes less reliable.",
-    "<b>The shield finishes.</b> [[Resonating Shield]] deals little damage itself, but its Hits carry Culling Strike from [[Pitiless Killer]].",
-    "<b>Next upgrades.</b> [[Lightning Coil]] costs about 1 ex and raises the largest Physical Hit you survive by about 35-40% in both sets, but only after you fix the Resistances it takes away. Then [[Pragmatism]], levels to Melee Skills on the amulet and damage jewels in the shared part of the tree."
+    "<b>Why the swap works.</b> Game text: the Magnitude of Bleeding is 30% of the Hit's Physical damage per second and \"is not further affected by any modifiers to the damage you deal\". After the Hit your damage tree has done its job.",
+    "<b>PoB2, level 97, ordinary rares.</b> [[Hammer of the Gods]] leaves 298k Bleed DPS for about 6.6 seconds, [[Sunder]] 128k. The shield set has 69k EHP. All four Resistances are 75% in both sets. No jewels, runes on the mace or gem level bonuses are counted.",
+    "<b>The shield doubles the Bleed.</b> [[Aggravation]] in the tank tree costs about 3k EHP. Our arithmetic: 4 seconds at 298k and 2.6 seconds at 595k, about 2.7 million damage from one hammer.",
+    "<b>What Witchhunter really adds.</b> In an earlier test with equal, more expensive gear and [[Sunder]], a Master at Arms with 30 weapon set points reached 151k Bleed and 116k EHP where this layout had 180k and 156k. So the gain is about 20% damage and 35% EHP, plus early kills from [[Judge, Jury, and Executioner]] and [[Pitiless Killer]] and corpse explosions.",
+    "<b>The Accuracy penalty is covered.</b> The hammer always hits. For [[Sunder]] PoB2 shows 100% chance to hit at 2 metres and 94% at 9 metres against a level 82 enemy, thanks to the damage tree and the reversed Blind of [[Decree of Acuity]].",
+    "<b>Faster mace.</b> [[Hoghunt]] on the Runemastered Felled Greatclub base drops the hammer in 2 seconds instead of 3 and needs far less Strength. With two Greater Iron Runes it leaves about 22% less Bleed than [[Marohi Erqi]], with four Perfect Iron Runes the same.",
+    "<b>Glass version for 1 ex.</b> [[Apron of Emiran]] Aggravates every Bleed at once, so the hammer deals about 600k per second from the start. The shield set falls to about 39k EHP.",
+    "<b>Next upgrades.</b> Runes on the mace, [[Pragmatism]], levels to Melee Skills on the amulet and damage jewels in the shared part of the tree. [[Lightning Coil]] raises the largest Physical Hit you survive, but only after you fix the Resistances it takes away."
   ],
   "caveats": [
-    "<b>The swing is the dangerous moment.</b> [[Sunder]] takes about 2.2 seconds, and in set 1 you have only about 7k EHP and survive a Physical Hit of about 2,700. Swing after a dodged boss attack or from the edge of a pack. Moving 35 points of the damage tree into defence barely helped (14k instead of 7k EHP, a third less Bleed). [[Untouchable]] in place of [[Fist of War II]] helps a little: our hand estimate is 9.6k EHP during the swing.",
-    "<b>Do not count on [[Sorcery Ward]] in long fights.</b> Its size follows the active weapon set, so the damage set shrinks it and it needs about 6 seconds to come back. With an empty barrier the [[Obsessive Rituals]] layout has 38k EHP instead of 104k. Take it only if you swing rarely.",
+    "<b>The swing is the dangerous moment.</b> The hammer takes about 3 seconds with [[Marohi Erqi]] and [[Sunder]] about 2.2. In set 1 you have only about 6.5k EHP and survive a Physical Hit of about 2,400. You can walk while dropping the hammer, so start it away from danger.",
+    "<b>Test in game first: does the hammer keep set 1?</b> It lands 2.5 seconds after the swing. If you switch to the shield earlier, it may use the weaker set. Try both ways on one enemy and compare the Bleeding. If it loses damage, wait for the impact.",
+    "<b>Moving targets can walk out.</b> The impact area is about 2.4 metres and the fall time cannot be shortened. Heavy Stunned or slow enemies are the best targets.",
+    "<b>Flask charges are the limit on bosses.</b> The belt adds 50% to charges used, so a full Ultimate Life Flask gives 5 hammers. Take Gains Charges per Second on the flask. No Glory builds while a hammer is still falling.",
+    "<b>Do not count on [[Sorcery Ward]] in long fights.</b> Its size follows the active weapon set, so the damage set may shrink it. With an empty barrier the [[Obsessive Rituals]] layout has 38k EHP instead of 104k.",
     "<b>[[Bleed IV]] is a trap.</b> It makes the skill unable to inflict Bleeding by itself. Use [[Bleed III]].",
-    "<b>Shattered Moon does not fit the second set.</b> Its Bloodmoon Crystals deal about 9% of the remaining Bleeding, which looks perfect here, but the target must be Frozen. Even with Vestige of Darkness one [[Sunder]] builds about 47% Freeze on a Normal monster and under 1% on a pinnacle boss (PoB2).",
-    "<b>Test in game first.</b> Swing once, switch weapon set and check that the Bleeding keeps its damage. The text supports it, but we have not seen it ourselves.",
-    "<b>[[Sunder]] hits in front of you, not around you.</b> Damage around you comes from the shield and is small, so clearing is slower than with Leap Slam builds.",
+    "<b>Shattered Moon does not fit the second set.</b> Its Bloodmoon Crystals deal about 9% of the remaining Bleeding, but the target must be Frozen. Even with Vestige of Darkness one [[Sunder]] builds under 1% Freeze on a pinnacle boss (PoB2).",
     "<b>Active blocking has a limit.</b> Red-flash boss attacks and damage over time ignore it, and blocking too much can Heavy Stun you.",
     "<b>The tree is a draft.</b> It comes from a simple planner, not a finished optimisation."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 4,
     "surv": 3,
     "clear": 2,
     "boss": 3,
@@ -125,7 +135,7 @@
     "value": null,
     "status": "not_calculable",
     "basis": null,
-    "note": "PoB2: 107-128k Bleed DPS (255k Aggravated), 78k EHP in the shield set, 7k in the hit set. Time spent swapping is not modelled."
+    "note": "PoB2: hammer 298k Bleed DPS (595k Aggravated), Sunder 128k, 69k EHP in the shield set, 6.5k in the hit set. Time spent swinging and swapping is not modelled."
   },
   "provenance": {
     "source": "witchhunter-live-discussion-2026-12-31",
@@ -136,5 +146,5 @@
     "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-weapon-master-bleed-and-shield.txt"
   },
   "deepGuide": null,
-  "revision": 2
+  "revision": 3
 }
