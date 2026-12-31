@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Walking Toads: Corpsewade + Sacrifice + Cast on Minion Death Despair",
-  "short": "Walking should feed your own skeletons to your boots, and each death casts a Despair full of exploding Witchtoads.",
+  "short": "Walking feeds your own skeletons to your boots, and each death casts a Despair full of exploding Witchtoads.",
   "classes": [
     "Witch"
   ],
@@ -17,8 +17,8 @@
   ],
   "round": "TH11",
   "isNewPatch": true,
-  "status": "needs_test",
-  "statusNote": "Not tested in game: run the 2-minute test first. poe.ninja ladder, 2026-12-31, all ascendancies: 0 of 248,311 run a Doedre's Undoing curse inside [[Cast on Minion Death]] fed by [[Corpsewade]]. One character wears all three parts, but triggers Comet + Living Bomb and casts Elemental Weakness for the toads by hand. [[Doedre's Undoing]] itself is popular (18,249 characters).",
+  "status": "verified",
+  "statusNote": "Loop confirmed in game by the project owner, 2026-12-31: Corpsewade consumes a skeleton, Despair appears and Witchtoads come out of it. Damage, bosses and exact casts per second are not tested; skeleton revival was reported as very slow. poe.ninja ladder, 2026-12-31, all ascendancies: 0 of 248,311 run a Doedre's Undoing curse inside [[Cast on Minion Death]] fed by [[Corpsewade]]. One character wears all three parts, but triggers Comet + Living Bomb and casts Elemental Weakness for the toads by hand. [[Doedre's Undoing]] itself is popular (18,249 characters).",
   "tags": [
     "Off-Meta",
     "True Sleeper",
@@ -64,12 +64,13 @@
     "Prolonged Duration II",
     "Sanguis Heroum",
     "Skeletal Warrior",
-    "Withering Disintegration"
+    "Withering Disintegration",
+    "Necromantle"
   ],
   "flow": [
     [
-      "Test first (2 minutes)",
-      "[[Corpsewade]], a <b>Rattling Sceptre</b>, [[Sacrifice]] and [[Cast on Minion Death]] with [[Despair]]; no [[Doedre's Undoing]] needed. Walk where there are no enemy corpses and check that [[Despair]] is cast after every eaten skeleton"
+      "Check your own setup",
+      "[[Corpsewade]], a <b>Rattling Sceptre</b>, [[Sacrifice]] and [[Cast on Minion Death]] with [[Despair]]. Walk where there are no enemy corpses: [[Despair]] should follow every eaten skeleton. If it comes only every second time, raise [[Cast on Minion Death]] to 19 with 20% quality"
     ],
     [
       "Walk 1.2 m",
@@ -95,14 +96,15 @@
     "<b>Why Despair.</b> Trigger cost follows cast time: [[Despair]] 0.7 s = 70 Energy, a 2.4 s Comet = 240. Toads cannot refill the trigger: Energy cannot be gained from direct effects of Triggered Skills.",
     "<b>Rate (our 300 s simulation, not a game test).</b> 14 skeletons, 63% increased revival speed from the tree and [[Sacrifice]] 19 (41% slower revival) give 0.7 deaths per second at one step per 1.2 s and 0.9 at 0.6 s. The skeletons run out, then you wait for the shared timer. poe.ninja shows [[Decompose]] at 1.4-2.1 per second on three [[Corpsewade]] wearers, so steps should not be the limit.",
     "<b>Ceiling, only if all 12 toads of every cast hit:</b> about 0.16-0.20 M DPS with no Withered, 0.22-0.28 M at 5 stacks, 0.28-0.36 M at 10. Real damage will be lower.",
+    "<b>Faster revival (calculated).</b> [[Necromantle]] (about 1 ex, Minions Revive 50% faster) cuts the timer from 7.8 to 6.0 s: 0.83-1.02 casts per second with 14 skeletons instead of 0.69-0.91. The price is defence: EHP falls from 19,073 to 12,840 in PoB2. More skeletons help as much: without revival bonuses, going from 6 to 14 raises the rate from about 0.35 to 0.6.",
     "<b>Spirit: 372.</b> [[Cast on Minion Death]] 30 + [[Sacrifice]] 60 + [[Withering Presence]] 30 + 14 skeletons (first two free, 20 for each other) 240 = 360. PoB2 prints only 120 because it does not count the skeletons.",
     "<b>Defence (PoB2).</b> EHP 19,073, maximum hit 9,489 Physical and 18,320 Chaos, Resistances 75/75/75/75, Life 2,087, ES 7,742, Mana 1,204. Attributes Str/Dex/Int 76/58/187; needed 17 ([[Corpsewade]]), 5 (one green support), 147 ([[Cast on Minion Death]] 19).",
     "<b>Infernalist nodes.</b> <b>Beidat's Will</b>: reserves 33% of Life, +1 maximum Spirit per 25 maximum Life. <b>Beidat's Hand</b>: reserves 33% of Life, +1 maximum ES per 8 maximum Life. <b>Altered Flesh</b>: 15% of Physical, 20% of Lightning and 20% of Cold Damage taken as Fire. With both Beidat nodes only about a third of your Life is unreserved.",
     "<b>Core price, 2026-12-31 (1 div = about 360 ex on Trade2).</b> [[Corpsewade]] 1 regal, <b>Rattling Sceptre</b> 1 ex, wand 1 chaos (about 21 ex), amulet 10 chaos, [[Doedre's Undoing]] about 68-84 ex and the Assandra rune about 51-67 ex (cached). Armour, rings and belt: price not checked."
   ],
   "caveats": [
-    "<b>Unproven step 1:</b> it is not confirmed that a skeleton consumed by [[Decompose]] counts as Killed for [[Cast on Minion Death]].",
-    "<b>Unproven step 2:</b> about 76 Energy assumes the skeleton's Minion Power follows its 0.88 Life multiplier. Without 20% quality it is about 68, short of 70, and every cast would need two deaths.",
+    "<b>Slow revival is the real limit (seen in game).</b> [[Sacrifice]] makes minions revive 41% slower: about 12.7 s with no revival bonuses, 7.8 s with the 63% of this tree (calculated). Take [[Restless Dead]] and its small nodes first and bring as many skeletons as Spirit allows.",
+    "<b>Energy per skeleton is calculated:</b> about 76 at gem level 19 with 20% quality, about 68 without quality, and [[Despair]] needs 70. Below 70 every cast needs two deaths.",
     "<b>Enemy corpses can steal the step.</b> If [[Decompose]] eats an enemy corpse, no minion dies and no Energy comes. Which corpse is taken first is not in the data.",
     "<b>Standing still means no damage.</b> On a boss keep circling inside [[Withering Presence]] range; corpses of boss adds can interrupt the chain.",
     "<b>Not verified:</b> whether a triggered [[Despair]] costs Mana, where triggered zones are placed, and how the 1.5 s curse delay interacts with zones replaced by the next cast. Watch all three in the test.",
@@ -125,7 +127,7 @@
   "provenance": {
     "source": "0-button-search-2026-12-31",
     "patchVerified": "1.0.1",
-    "verifiedInGame": false,
+    "verifiedInGame": true,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-zalo",
     "pobCodePath": "data/pob/cwdt-corpsewade-sacrifice-walking-toads.txt"
@@ -233,7 +235,7 @@
         "slot": "Body armour",
         "tier": "Core defence",
         "choice": "<b>Vile Robe</b>: +100 Life, high ES, Fire, Cold and Chaos Resistance",
-        "alt": "Any ES body that keeps the Resistances",
+        "alt": "[[Necromantle]] (about 1 ex) with a Greater Glacial and a Greater Desert Rune: Minions Revive 50% faster, about 6,200 less EHP. Good for low levels and maps, risky on bosses",
         "notes": "Needs Int 121. Runes: Greater Desert Rune, Greater Body Rune. Price not checked."
       },
       {
@@ -285,6 +287,11 @@
         "goal": "Faster revival first, then ES",
         "nodes": [
           {
+            "name": "Restless Dead",
+            "distance": 13,
+            "note": "Minions Revive 25% faster; take it before more damage. With the small nodes the final tree has 63%"
+          },
+          {
             "name": "Raw Power",
             "distance": 5,
             "note": "20% increased Spell Damage, +10 Int"
@@ -298,11 +305,6 @@
             "name": "Dampening Shield",
             "distance": 7,
             "note": "28% increased maximum ES, Stun Threshold from ES"
-          },
-          {
-            "name": "Restless Dead",
-            "distance": 13,
-            "note": "Minions Revive 25% faster; take it before more damage. With the small nodes the final tree has 63%"
           }
         ]
       },
@@ -371,9 +373,9 @@
     ],
     "progression": [
       {
-        "tier": "0. The 2-minute test",
+        "tier": "0. The loop",
         "items": "[[Corpsewade]], Rattling Sceptre, [[Sacrifice]], [[Cast on Minion Death]] + [[Despair]]. Sacrifice needs character level 59",
-        "result": "Answers whether an eaten skeleton counts as Killed and whether one death is enough for 70 Energy. If not, stop before buying anything else."
+        "result": "Confirmed in game on 2026-12-31. Test your own copy before buying more: one eaten skeleton should give one [[Despair]]."
       },
       {
         "tier": "1. Toads",
