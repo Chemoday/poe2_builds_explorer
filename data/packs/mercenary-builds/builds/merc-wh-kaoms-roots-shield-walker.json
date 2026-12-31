@@ -58,10 +58,11 @@
     "Brutality II",
     "Magnified Area II",
     "Physical Mastery",
-    "Compound Fracture",
     "Rapid Attacks II",
     "Concentrated Area",
-    "Leap Slam"
+    "Leap Slam",
+    "Rage III",
+    "Shield Wall"
   ],
   "flow": [
     [
@@ -74,7 +75,7 @@
     ],
     [
       "3. Free hand: a shield",
-      "An Armour / Evasion Targe with [[Resonating Shield]] + [[Compound Fracture]], [[Magnified Area II]], [[Rapid Attacks II]]. You can hold it while standing and while walking. [[Magma Barrier]] for 30 Spirit adds Block chance"
+      "An Armour / Evasion Targe with [[Resonating Shield]] + [[Rage III]], [[Magnified Area II]], [[Rapid Attacks II]]. You can hold it while standing and while walking. Its Hits build Rage, which boosts the slams. [[Magma Barrier]] for 30 Spirit adds Block chance and a burst of lava when you block"
     ],
     [
       "4. Spend 8 Ascendancy points",
@@ -91,17 +92,19 @@
   ],
   "mechanics": [
     "<b>Why it fits this class.</b> The slam needs no weapon, no attack button and no aiming, so both hands and most gear slots can go into defence. That Armour and Evasion feeds [[Sorcery Ward]], which only the Witchhunter has.",
-    "<b>PoB2, level 97, plain rares, +3 mace.</b> One slam averages 48k on an enemy with Fully Broken Armour, which [[Resonating Shield]] can apply. Defence with a full Ward: 64k EHP, 6.8k largest Physical Hit, 41% Block, 75% to all four Resistances.",
-    "<b>What that means as DPS.</b> PoB2 does not simulate the boots. Our arithmetic: about 240k per second while walking and about 107k averaged over a full stop-and-go cycle, if every slam hits.",
-    "<b>Checked against other ascendancies.</b> Same gear and planner (slam / EHP / largest Physical Hit): Witchhunter 48k / 64k / 6.8k, Master at Arms 56k / 48k / 3.6k, defensive Titan 42k / 53k / 4.4k, damage Titan 77k / 32k / 4.2k. So Witchhunter is the toughest of them, not the strongest. Culling and explosions are not included.",
+    "<b>PoB2, level 97, plain rares, +3 mace.</b> One slam averages 48k without Rage and 63k with 30 Rage on an enemy with Fully Broken Armour, which [[Resonating Shield]] can apply. Defence with a full Ward: 64k EHP, 6.8k largest Physical Hit, 41% Block, 75% to all four Resistances.",
+    "<b>What that means as DPS.</b> PoB2 does not simulate the boots. Our arithmetic with full Rage: about 310k per second while walking and about 140k averaged over a full stop-and-go cycle, if every slam hits.",
+    "<b>Checked against other ascendancies.</b> Same gear and planner, no Rage (slam / EHP / largest Physical Hit): Witchhunter 48k / 64k / 6.8k, Master at Arms 56k / 48k / 3.6k, defensive Titan 42k / 53k / 4.4k, damage Titan 77k / 32k / 4.2k. Rage helps all of them equally. So Witchhunter is the toughest, not the strongest. Culling and explosions are not included.",
     "<b>Culling five times a second.</b> [[Pitiless Killer]] works on every slam, so a low enemy dies on the next step, and the kill can explode.",
-    "<b>Levels are the main upgrade.</b> Each extra Melee level adds about 15% to the slam: 56k with a +4 mace, 64k with +5. [[Concentrated Area]] instead of [[Magnified Area II]] gives about 30% more on bosses but a smaller circle."
+    "<b>Levels are the main upgrade.</b> Each extra Melee level adds about 15% to the slam: a +4 mace gives 56k instead of 48k before Rage, +5 gives 64k. [[Concentrated Area]] instead of [[Magnified Area II]] gives about 30% more on bosses but a smaller circle.",
+    "<b>Optional button for the pause.</b> Place [[Shield Wall]] while you stand. The skill text says your Slams shatter it, for double damage. With [[Heft]] and [[Brutality II]] PoB2 shows 23k per segment before that doubling, but it costs 204 of your 472 Mana, so save it for Rares and bosses."
   ],
   "caveats": [
     "<b>Stop-and-go is the price.</b> Pressure grows only while you stand and is spent whenever you walk, also between packs. Expect to stop before each pack, so mapping is slower than with Leap Slam builds.",
     "<b>Test in game first.</b> Raise [[Resonating Shield]], stand still and check that Crushing Pressure grows. Then walk with the shield raised and check that the slams fire. We have not seen either ourselves.",
     "<b>An empty Ward changes everything.</b> Without [[Sorcery Ward]] the build has 26k EHP and a 3.0k largest Physical Hit, below the rivals above. Step out until it recharges.",
-    "<b>Boss damage is modest.</b> About 107k average is enough for T15 packs, but long bosses will be slow. Use [[Concentrated Area]] and small circles.",
+    "<b>Boss damage is modest.</b> About 140k average is enough for T15 packs, but long bosses will be slow. Use [[Concentrated Area]] and small circles.",
+    "<b>Rage needs a target.</b> [[Rage III]] gives 5 Rage per Hit, at most once every 0.5 seconds, and Rage starts to fall 4 seconds after the last gain. Expect full Rage on bosses, not at the start of every pack.",
     "<b>The circle is small.</b> The base radius is 2 metres, so you fight at arm's length.",
     "<b>No Movement Speed on the boots.</b> Slows cannot affect you, but you need [[Leap Slam]] or another movement skill to travel. We do not know how leaping changes Crushing Pressure.",
     "<b>Active blocking has a limit.</b> Red-flash boss attacks and damage over time ignore it, and blocking too much can Heavy Stun you.",
@@ -119,7 +122,7 @@
     "value": null,
     "status": "not_calculable",
     "basis": null,
-    "note": "PoB2: 48k average per slam, 64k EHP with a full Ward, 26k with an empty one. About 107k average DPS over a cycle by our arithmetic."
+    "note": "PoB2: 48k average per slam, 63k with 30 Rage, 64k EHP with a full Ward, 26k with an empty one. About 140k average DPS over a cycle by our arithmetic."
   },
   "provenance": {
     "source": "witchhunter-live-discussion-2026-12-31",
@@ -130,5 +133,5 @@
     "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-kaoms-roots-shield-walker.txt"
   },
   "deepGuide": null,
-  "revision": 1
+  "revision": 2
 }
