@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "theme-0-button-cwdt",
   "title": "0-Button, CWDT & Self-Hit Loops",
-  "description": "12 cross-class 0-button, CWDT, self-hit, and automated trigger builds grounded in PoE2 1.0.0-1.0.1 data, PoB2 Data/Skills/*.lua, cached poe2scout prices, and real builds.sqlite snapshots (no live poe.ninja checks).",
+  "description": "13 cross-class 0-button, CWDT, self-hit, and automated trigger builds grounded in PoE2 1.0.0-1.0.1 data, PoB2 Data/Skills/*.lua, cached poe2scout prices, and real builds.sqlite snapshots (no live poe.ninja checks).",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
 }

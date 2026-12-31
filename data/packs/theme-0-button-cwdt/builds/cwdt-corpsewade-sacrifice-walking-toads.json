@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "cwdt-corpsewade-sacrifice-walking-toads",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Walking Toads: Corpsewade + Sacrifice + Cast on Minion Death Despair",
+  "short": "Every 1.2 m you walk eats one of your skeletons, and each eaten skeleton casts Despair full of exploding Witchtoads.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Infernalist"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "chaos"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Live poe.ninja, 2026-12-31, all ascendancies: 1 of 248,311 has [Corpsewade + Cast on Minion Death + Doedre's Undoing]; that character could not be opened (site rate limit), so whether the curse sits inside the trigger is unknown. None of the 28 opened Cast on Minion Death + Doedre's Undoing characters (84 exist) had it there. Not tested in game.",
+  "tags": [
+    "Off-Meta",
+    "Rare on Ladder",
+    "0-Button",
+    "Trigger",
+    "Chaos",
+    "Low Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Corpsewade",
+    "Cast on Minion Death",
+    "Doedre's Undoing",
+    "Sacrifice"
+  ],
+  "keyUniques": [
+    "Corpsewade"
+  ],
+  "entities": [
+    "Witch",
+    "Infernalist",
+    "Corpsewade",
+    "Decompose",
+    "Sacrifice",
+    "Cast on Minion Death",
+    "Despair",
+    "Doedre's Undoing",
+    "Spell Cascade",
+    "Overabundance II",
+    "Concentrated Area",
+    "Withering Presence",
+    "Restless Dead"
+  ],
+  "flow": [
+    [
+      "Walk 1.2 m",
+      "[[Corpsewade]] triggers [[Decompose]], no button and no listed cooldown"
+    ],
+    [
+      "One skeleton is eaten",
+      "[[Sacrifice]] lets Undead Reviving Minions be used in place of Corpses"
+    ],
+    [
+      "One death fills the trigger",
+      "A level 19, 20% quality [[Cast on Minion Death]] gains about 76 Energy per <b>Skeletal Warrior Minion</b>; [[Despair]] needs 70"
+    ],
+    [
+      "Toads do the killing",
+      "[[Doedre's Undoing]] + [[Spell Cascade]] + [[Overabundance II]]: 3 zones, up to 12 Witchtoads per cast, each exploding for <b>Dark Consequences</b>"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why feed the trigger by walking.</b> Reviving Minions share one revive timer, so skeletons that burn to death (Infernal Legion) die and return in a pack, and PoB2 discards Energy above the maximum. [[Corpsewade]] eats them one at a time: one death, one [[Despair]].",
+    "<b>Why Despair and not Comet.</b> Trigger cost follows cast time: [[Despair]] 0.7 s = 70 Energy, Comet 2.4 s = 240. Damage does not come from the curse but from the toads it spawns.",
+    "<b>Damage (PoB2, level 92 Infernalist, enemy Withered 10 times).</b> 31,600 per toad with a plain wand (+4 Chaos Spell Skills, 20% more Spell Damage; listed at 2 ex) and 45,500 with a good one (44% more, 23% as extra Chaos).",
+    "<b>Rate (estimate from a 300 s simulation, not a game test).</b> 14 skeletons, 63% faster revival from the tree and [[Sacrifice]] level 19 give about 0.7-0.9 deaths per second at 0.6-1.2 s per step. If all 12 toads hit, the ceiling is about 0.27-0.35 M DPS with the cheap wand and 0.38-0.5 M with the good one.",
+    "<b>Spirit.</b> 369 in the PoB2 test: [[Cast on Minion Death]] 30, [[Sacrifice]] 60, [[Withering Presence]] 30, and 20 for each skeleton after the first two, which are free. That leaves room for 14 skeletons.",
+    "<b>Core price, 2026-12-31.</b> [[Corpsewade]] about 1 ex, <b>Rattling Sceptre</b> with 48% increased Spirit 1 ex, wand 2 ex, [[Doedre's Undoing]] about 68-77 ex (cached). Armour and jewellery are extra."
+  ],
+  "caveats": [
+    "<b>Test first:</b> does a skeleton consumed by [[Decompose]] count as Killed for [[Cast on Minion Death]]? About 10 ladder players pair the same boots, [[Sacrifice]] and trigger, which suggests yes, but it is not confirmed here.",
+    "<b>Enemy corpses steal the step.</b> If [[Decompose]] eats an enemy corpse, no minion dies and no Energy comes. Which corpse is taken first is not in the data.",
+    "<b>Standing still stops the build,</b> and when the skeletons run out there is a pause until the shared timer ends. Take revive speed ([[Restless Dead]] and the small nodes) before more damage.",
+    "<b>Do not add a second curse</b> such as Blasphemy + Temporal Chains without an extra curse limit: in PoB2 it pushed out [[Despair]] and its Chaos Resistance penalty.",
+    "<b>Energy per skeleton is calculated, not measured.</b> The stat reads \"50 base Energy when a Minion is killed, modified by the Minion's Power\"; about 76 assumes that Power follows the skeleton's 0.88 Life multiplier. Without 20% quality it is about 68, short of 70, and every cast would need two deaths.",
+    "<b>Cast on Dodge is not a substitute:</b> it gains 2 Energy per metre, about 14 per roll, so one [[Despair]] takes five rolls."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 2,
+    "clear": 3,
+    "boss": 2,
+    "budget": 5,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Toad damage grows with Chaos Spell levels and weapon rolls; casts per second are limited by skeleton count and revive speed."
+  },
+  "provenance": {
+    "source": "0-button-search-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-zalo",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
