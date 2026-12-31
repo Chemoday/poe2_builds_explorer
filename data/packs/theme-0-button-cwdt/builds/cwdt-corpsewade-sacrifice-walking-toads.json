@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Walking Toads: Corpsewade + Sacrifice + Cast on Minion Death Despair",
-  "short": "Every 1.2 m you walk eats one of your skeletons, and each eaten skeleton casts Despair full of exploding Witchtoads.",
+  "short": "Walking should feed your own skeletons to your boots, and each death casts a Despair full of exploding Witchtoads.",
   "classes": [
     "Witch"
   ],
@@ -18,16 +18,22 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Live poe.ninja, 2026-12-31, all ascendancies: 1 of 248,311 has [Corpsewade + Cast on Minion Death + Doedre's Undoing]; that character could not be opened (site rate limit), so whether the curse sits inside the trigger is unknown. None of the 28 opened Cast on Minion Death + Doedre's Undoing characters (84 exist) had it there. Not tested in game.",
+  "statusNote": "Not tested in game: run the 2-minute test first. poe.ninja ladder, 2026-12-31, all ascendancies: 0 of 248,311 run a Doedre's Undoing curse inside [[Cast on Minion Death]] fed by [[Corpsewade]]. One character wears all three parts, but triggers Comet + Living Bomb and casts Elemental Weakness for the toads by hand. [[Doedre's Undoing]] itself is popular (18,249 characters).",
   "tags": [
     "Off-Meta",
-    "Rare on Ladder",
+    "True Sleeper",
     "0-Button",
     "Trigger",
     "Chaos",
     "Low Budget"
   ],
-  "referenceLinks": [],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: BeWitchMapU (tree and jewels only, self-cast toads)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gabeomap86-1443/BeWitchMapU",
+      "kind": "ninja"
+    }
+  ],
   "primaryIcons": [
     "Corpsewade",
     "Cast on Minion Death",
@@ -50,12 +56,24 @@
     "Overabundance II",
     "Concentrated Area",
     "Withering Presence",
-    "Restless Dead"
+    "Restless Dead",
+    "Chaos Mastery",
+    "Infernal Legion I",
+    "Minion Mastery",
+    "Nascent Hope",
+    "Prolonged Duration II",
+    "Sanguis Heroum",
+    "Skeletal Warrior",
+    "Withering Disintegration"
   ],
   "flow": [
     [
+      "Test first (2 minutes)",
+      "[[Corpsewade]], a <b>Rattling Sceptre</b>, [[Sacrifice]] and [[Cast on Minion Death]] with [[Despair]]; no [[Doedre's Undoing]] needed. Walk where there are no enemy corpses and check that [[Despair]] is cast after every eaten skeleton"
+    ],
+    [
       "Walk 1.2 m",
-      "[[Corpsewade]] triggers [[Decompose]], no button and no listed cooldown"
+      "[[Corpsewade]] triggers [[Decompose]]; there is no button"
     ],
     [
       "One skeleton is eaten",
@@ -63,7 +81,7 @@
     ],
     [
       "One death fills the trigger",
-      "A level 19, 20% quality [[Cast on Minion Death]] gains about 76 Energy per <b>Skeletal Warrior Minion</b>; [[Despair]] needs 70"
+      "[[Cast on Minion Death]] 19 with 20% quality: about 76 Energy (calculated), [[Despair]] needs 70"
     ],
     [
       "Toads do the killing",
@@ -71,34 +89,38 @@
     ]
   ],
   "mechanics": [
-    "<b>Why feed the trigger by walking.</b> Reviving Minions share one revive timer, so skeletons that burn to death (Infernal Legion) die and return in a pack, and PoB2 discards Energy above the maximum. [[Corpsewade]] eats them one at a time: one death, one [[Despair]].",
-    "<b>Why Despair and not Comet.</b> Trigger cost follows cast time: [[Despair]] 0.7 s = 70 Energy, Comet 2.4 s = 240. Damage does not come from the curse but from the toads it spawns.",
-    "<b>Damage (PoB2, level 92 Infernalist, enemy Withered 10 times).</b> 31,600 per toad with a plain wand (+4 Chaos Spell Skills, 20% more Spell Damage; listed at 2 ex) and 45,500 with a good one (44% more, 23% as extra Chaos).",
-    "<b>Rate (estimate from a 300 s simulation, not a game test).</b> 14 skeletons, 63% faster revival from the tree and [[Sacrifice]] level 19 give about 0.7-0.9 deaths per second at 0.6-1.2 s per step. If all 12 toads hit, the ceiling is about 0.27-0.35 M DPS with the cheap wand and 0.38-0.5 M with the good one.",
-    "<b>Spirit.</b> 369 in the PoB2 test: [[Cast on Minion Death]] 30, [[Sacrifice]] 60, [[Withering Presence]] 30, and 20 for each skeleton after the first two, which are free. That leaves room for 14 skeletons.",
-    "<b>Core price, 2026-12-31.</b> [[Corpsewade]] about 1 ex, <b>Rattling Sceptre</b> with 48% increased Spirit 1 ex, wand 2 ex, [[Doedre's Undoing]] about 68-77 ex (cached). Armour and jewellery are extra."
+    "<b>Damage split (PoB2, level 92).</b> Only the toad explosion matters: <b>Dark Consequences</b> 33,290 average hit at 10 Withered, 25,892 at 5, 18,494 at 0. A <b>Skeletal Warrior Minion</b> punch is 6. [[Despair]] deals no damage. These are hits, not DPS: PoB2 models neither the trigger rate nor how many toads land.",
+    "<b>Withered takes time to build.</b> With 20% quality and [[Chaos Mastery]], [[Withering Presence]] applies Withered about every 0.9 s; with [[Prolonged Duration II]] it lasts about 9.5 s. By calculation that reaches the 10 stacks PoB2 assumes after roughly 9 s next to the same enemy. At 0% quality it is only 5-6 stacks. So expect the 5-stack number on packs and the 10-stack number only on a boss you stay close to. Not tested in game. [[Withering Disintegration]] makes each stack also raise Chaos hit damage.",
+    "<b>Why feed the trigger by walking.</b> Reviving Minions share one revive timer, and excess Energy is discarded. [[Corpsewade]] eats skeletons one at a time: one death, at most one [[Despair]].",
+    "<b>Why Despair.</b> Trigger cost follows cast time: [[Despair]] 0.7 s = 70 Energy, a 2.4 s Comet = 240. Toads cannot refill the trigger: Energy cannot be gained from direct effects of Triggered Skills.",
+    "<b>Rate (our 300 s simulation, not a game test).</b> 14 skeletons, 63% increased revival speed from the tree and [[Sacrifice]] 19 (41% slower revival) give 0.7 deaths per second at one step per 1.2 s and 0.9 at 0.6 s. The skeletons run out, then you wait for the shared timer. poe.ninja shows [[Decompose]] at 1.4-2.1 per second on three [[Corpsewade]] wearers, so steps should not be the limit.",
+    "<b>Ceiling, only if all 12 toads of every cast hit:</b> about 0.16-0.20 M DPS with no Withered, 0.22-0.28 M at 5 stacks, 0.28-0.36 M at 10. Real damage will be lower.",
+    "<b>Spirit: 372.</b> [[Cast on Minion Death]] 30 + [[Sacrifice]] 60 + [[Withering Presence]] 30 + 14 skeletons (first two free, 20 for each other) 240 = 360. PoB2 prints only 120 because it does not count the skeletons.",
+    "<b>Defence (PoB2).</b> EHP 19,073, maximum hit 9,489 Physical and 18,320 Chaos, Resistances 75/75/75/75, Life 2,087, ES 7,742, Mana 1,204. Attributes Str/Dex/Int 76/58/187; needed 17 ([[Corpsewade]]), 5 (one green support), 147 ([[Cast on Minion Death]] 19).",
+    "<b>Infernalist nodes.</b> <b>Beidat's Will</b>: reserves 33% of Life, +1 maximum Spirit per 25 maximum Life. <b>Beidat's Hand</b>: reserves 33% of Life, +1 maximum ES per 8 maximum Life. <b>Altered Flesh</b>: 15% of Physical, 20% of Lightning and 20% of Cold Damage taken as Fire. With both Beidat nodes only about a third of your Life is unreserved.",
+    "<b>Core price, 2026-12-31 (1 div = about 360 ex on Trade2).</b> [[Corpsewade]] 1 regal, <b>Rattling Sceptre</b> 1 ex, wand 1 chaos (about 21 ex), amulet 10 chaos, [[Doedre's Undoing]] about 68-84 ex and the Assandra rune about 51-67 ex (cached). Armour, rings and belt: price not checked."
   ],
   "caveats": [
-    "<b>Test first:</b> does a skeleton consumed by [[Decompose]] count as Killed for [[Cast on Minion Death]]? About 10 ladder players pair the same boots, [[Sacrifice]] and trigger, which suggests yes, but it is not confirmed here.",
-    "<b>Enemy corpses steal the step.</b> If [[Decompose]] eats an enemy corpse, no minion dies and no Energy comes. Which corpse is taken first is not in the data.",
-    "<b>Standing still stops the build,</b> and when the skeletons run out there is a pause until the shared timer ends. Take revive speed ([[Restless Dead]] and the small nodes) before more damage.",
-    "<b>Do not add a second curse</b> such as Blasphemy + Temporal Chains without an extra curse limit: in PoB2 it pushed out [[Despair]] and its Chaos Resistance penalty.",
-    "<b>Energy per skeleton is calculated, not measured.</b> The stat reads \"50 base Energy when a Minion is killed, modified by the Minion's Power\"; about 76 assumes that Power follows the skeleton's 0.88 Life multiplier. Without 20% quality it is about 68, short of 70, and every cast would need two deaths.",
-    "<b>Cast on Dodge is not a substitute:</b> it gains 2 Energy per metre, about 14 per roll, so one [[Despair]] takes five rolls."
+    "<b>Unproven step 1:</b> it is not confirmed that a skeleton consumed by [[Decompose]] counts as Killed for [[Cast on Minion Death]].",
+    "<b>Unproven step 2:</b> about 76 Energy assumes the skeleton's Minion Power follows its 0.88 Life multiplier. Without 20% quality it is about 68, short of 70, and every cast would need two deaths.",
+    "<b>Enemy corpses can steal the step.</b> If [[Decompose]] eats an enemy corpse, no minion dies and no Energy comes. Which corpse is taken first is not in the data.",
+    "<b>Standing still means no damage.</b> On a boss keep circling inside [[Withering Presence]] range; corpses of boss adds can interrupt the chain.",
+    "<b>Not verified:</b> whether a triggered [[Despair]] costs Mana, where triggered zones are placed, and how the 1.5 s curse delay interacts with zones replaced by the next cast. Watch all three in the test.",
+    "<b>Ailments and Stun:</b> Bleeding and Freeze are covered only by charms. The third charm slot (campaign reward Sun Clan Relic) is empty in the exported code: put a Stun charm there. Nothing here answers Poison."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 2,
     "surv": 2,
     "clear": 3,
     "boss": 2,
-    "budget": 5,
-    "novelty": 4
+    "budget": 4,
+    "novelty": 5
   },
   "scaling": {
-    "value": null,
-    "status": "limited",
-    "basis": null,
-    "note": "Toad damage grows with Chaos Spell levels and weapon rolls; casts per second are limited by skeleton count and revive speed."
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "A better amulet and wand add about 40% toad damage and no EHP."
   },
   "provenance": {
     "source": "0-button-search-2026-12-31",
@@ -106,7 +128,280 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": null
+    "pobCodePath": "data/pob/cwdt-corpsewade-sacrifice-walking-toads.txt"
   },
-  "deepGuide": null
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Cast on Minion Death",
+        "role": "Trigger and main damage (no button)",
+        "meta": "Level 19, 20% quality · 30 Spirit · weapon set I · Int 147",
+        "coreGems": [
+          "Despair",
+          "Doedre's Undoing",
+          "Spell Cascade",
+          "Overabundance II",
+          "Concentrated Area"
+        ],
+        "altGems": [
+          "Chaos Mastery"
+        ],
+        "notes": "[[Despair]] is the only socketed spell. [[Doedre's Undoing]] turns it into Cursed Ground (limit 2) that spawns up to 4 Witchtoads per zone, one every 0.25 s. [[Spell Cascade]] places a zone on each side, so one cast fills 3 zones; drawback: 30% less damage and 20% less area (PoB2 does not apply the damage penalty to toads; whether the game does is not verified). [[Overabundance II]] gives the third zone (+1 Limit) for 40% less duration; it adds 0% per toad. Some checkers call it a dead link on [[Despair]], but [[Doedre's Undoing]] adds the Limit that it requires. [[Concentrated Area]]: 30% more area damage, drawback 50% less area. [[Chaos Mastery]] instead is -10.9% per toad with the full radius: take it if toads often miss. [[Despair]] 20 is +15.8%. Keep it at gem level 18 or higher: at 17 its effect stops at enemy level 78."
+      },
+      {
+        "name": "Decompose",
+        "role": "Eats one skeleton per 1.2 m",
+        "meta": "Granted by Corpsewade (level 18-19) · no button",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Only the unique [[Corpsewade]] triggers it by walking; rare boots that grant Decompose do not. Its poison cloud is damage over time, which [[Withering Disintegration]] sets to zero: the boots are here only to consume skeletons."
+      },
+      {
+        "name": "Skeletal Warrior",
+        "role": "Fuel for the trigger",
+        "meta": "20 Spirit each, first two free · 14 skeletons · skill granted by the sceptre",
+        "coreGems": [
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "[[Minion Mastery]]: +1 level. Keep them high level: very underlevelled Minions give less Energy. No [[Infernal Legion I]]: burning skeletons die and return in one pack."
+      },
+      {
+        "name": "Sacrifice",
+        "role": "Makes skeletons count as corpses",
+        "meta": "Level 19 · 60 Spirit · reserves in all weapon sets",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Without it [[Decompose]] cannot consume your skeletons. Drawback: minions revive 41% slower at level 19 (40% at 20)."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Withered on everything near you",
+        "meta": "Level 19, 20% quality · 30 Spirit",
+        "coreGems": [
+          "Chaos Mastery",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "20% quality matters: it shortens the interval by 0.5 s and adds 1 s of duration, which is the difference between about 6 and 10 stacks. [[Chaos Mastery]]: +1 level. [[Prolonged Duration II]]: 35% more duration."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Boots",
+        "tier": "Core, buy first",
+        "choice": "[[Corpsewade]] with level 18+ [[Decompose]]",
+        "alt": "None: rare boots do not trigger by walking",
+        "notes": "1 regal (FiliFili#7533, 2026-12-31). Needs Str 17. Rune: Greater Desert Rune."
+      },
+      {
+        "slot": "Off hand (sceptre)",
+        "tier": "Core",
+        "choice": "<b>Rattling Sceptre</b> with 48% increased Spirit",
+        "alt": "62% increased Spirit, +128 Mana, level 18 skeletons, 10 ex (Eskham09#2694)",
+        "notes": "1 ex (Defetini#2036, level 17 skeletons). Spirit decides the skeleton count. Weapon set I with the wand; no weapon swap is used."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "Core",
+        "choice": "<b>Dueling Wand</b>: +4 to Level of all Chaos Spell Skills, 46% more Spell Damage, 42% increased Critical Hit Chance for Spells",
+        "alt": "Add Gain 23% of Damage as Extra Chaos Damage: +20.7% per toad (price not checked)",
+        "notes": "1 chaos: one live listing on 2026-12-31 (NaghiJoon#5334), not a market average. Needs Int 108. Its granted Spellslinger is not used."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Buy early",
+        "choice": "<b>Stellar Amulet</b>: +2 to Level of all Spell Skills, +41 Spirit, +62 Mana, +20 Dexterity",
+        "alt": "+3 to Level of all Spell Skills with +34 Spirit, 8 div (Evgeniys11#4838): +15.8% per toad",
+        "notes": "10 chaos (Kotjira#1816), the lot also has 21% of Damage taken Recouped as Life. Anoint Spring Well: Guilt, Guilt, Despair."
+      },
+      {
+        "slot": "Support gem",
+        "tier": "Core, after the test",
+        "choice": "[[Doedre's Undoing]]",
+        "alt": "None: it is the damage",
+        "notes": "About 68-84 ex (cached). Level requirement 65, one per character."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core defence",
+        "choice": "<b>Ancestral Tiara</b>: Life, Energy Shield, Cold, Lightning and Chaos Resistance",
+        "alt": "Any ES helmet that keeps the Resistances",
+        "notes": "Needs Int 115. Rune: Greater Resolve Rune. Price not checked."
+      },
+      {
+        "slot": "Body armour",
+        "tier": "Core defence",
+        "choice": "<b>Vile Robe</b>: +100 Life, high ES, Fire, Cold and Chaos Resistance",
+        "alt": "Any ES body that keeps the Resistances",
+        "notes": "Needs Int 121. Runes: Greater Desert Rune, Greater Body Rune. Price not checked."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Defence",
+        "choice": "<b>Opulent Gloves</b>: Life, ES, Fire, Cold and Chaos Resistance",
+        "alt": "-",
+        "notes": "Needs Int 87. Rune: Fenumus' Rune of Draining (20% increased Withered Magnitude). Price not checked."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Defence and damage",
+        "choice": "Topaz Ring and Prismatic Ring: +90 Life, +100 Mana, 26% increased Chaos Damage, Resistances including Chaos",
+        "alt": "Swap damage for a missing Resistance",
+        "notes": "All four Resistances sit at exactly 75%: losing one suffix drops you below cap. Price not checked."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Defence",
+        "choice": "<b>Rawhide Belt</b> with 2 Charm Slots: Life, Mana, Fire, Lightning and Chaos Resistance",
+        "alt": "Any belt with 2 Charm Slots that keeps the Resistances",
+        "notes": "Price not checked."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Required",
+        "choice": "[[Nascent Hope]] (Freeze) and [[Sanguis Heroum]] (Bleeding)",
+        "alt": "-",
+        "notes": "9 ex and 3 ex (cached). Bleeding bypasses ES, so keep the second one. Third slot from the Sun Clan Relic: a Stun charm."
+      },
+      {
+        "slot": "Weapon rune",
+        "tier": "Upgrade",
+        "choice": "Hedgewitch Assandra's Rune of Wisdom (+1 to Level of all Spell Skills)",
+        "alt": "Leave the socket empty at first: -13.6% per toad",
+        "notes": "About 51-67 ex (cached)."
+      },
+      {
+        "slot": "Jewel",
+        "tier": "Cheap",
+        "choice": "Sapphire: 10% increased Chaos Damage, 15% increased maximum Energy Shield",
+        "alt": "-",
+        "notes": "One socket. Price not checked."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Test and map entry",
+        "goal": "Faster revival first, then ES",
+        "nodes": [
+          {
+            "name": "Raw Power",
+            "distance": 5,
+            "note": "20% increased Spell Damage, +10 Int"
+          },
+          {
+            "name": "Pure Energy",
+            "distance": 5,
+            "note": "30% increased maximum ES"
+          },
+          {
+            "name": "Dampening Shield",
+            "distance": 7,
+            "note": "28% increased maximum ES, Stun Threshold from ES"
+          },
+          {
+            "name": "Restless Dead",
+            "distance": 13,
+            "note": "Minions Revive 25% faster; take it before more damage. With the small nodes the final tree has 63%"
+          }
+        ]
+      },
+      {
+        "stage": "Toads online",
+        "goal": "Chaos damage and Withered",
+        "nodes": [
+          {
+            "name": "Spiral into Insanity",
+            "distance": 11,
+            "note": "29% increased Chaos Damage"
+          },
+          {
+            "name": "Lingering Horror",
+            "distance": 12,
+            "note": "29% increased Chaos Damage, 15% increased Skill Effect Duration"
+          },
+          {
+            "name": "Zone of Control",
+            "distance": 12,
+            "note": "Curse area and magnitude; offsets part of Concentrated Area"
+          },
+          {
+            "name": "Void",
+            "distance": 16,
+            "note": "Cursed enemies have -3% Chaos Resistance"
+          },
+          {
+            "name": "Withering Disintegration",
+            "distance": 16,
+            "note": "Withered also increases Chaos hit damage taken; you deal no damage over time"
+          }
+        ]
+      },
+      {
+        "stage": "Level 92 finish",
+        "goal": "Trigger damage and gem levels",
+        "nodes": [
+          {
+            "name": "Invocated Efficiency",
+            "distance": 19,
+            "note": "Triggered Spells deal 40% increased Spell Damage"
+          },
+          {
+            "name": "Dark Entries",
+            "distance": 20,
+            "note": "+1 to Level of all Chaos Skills"
+          },
+          {
+            "name": "Wither Away",
+            "distance": 20,
+            "note": "Enemies entering your Presence are Withered for 8 seconds; 20% increased Withered Magnitude"
+          },
+          {
+            "name": "Pure Chaos",
+            "distance": 21,
+            "note": "Gain 11% of Damage as Extra Chaos Damage"
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": 11,
+            "note": "25% increased Spell Damage since 1.0.1 (was 30% with 5% reduced Cast Speed)"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "0. The 2-minute test",
+        "items": "[[Corpsewade]], Rattling Sceptre, [[Sacrifice]], [[Cast on Minion Death]] + [[Despair]]. Sacrifice needs character level 59",
+        "result": "Answers whether an eaten skeleton counts as Killed and whether one death is enough for 70 Energy. If not, stop before buying anything else."
+      },
+      {
+        "tier": "1. Toads",
+        "items": "[[Doedre's Undoing]] (level 65), [[Spell Cascade]], [[Overabundance II]], [[Concentrated Area]], the 1 chaos wand",
+        "result": "Damage starts here. Level up [[Cast on Minion Death]] to 19 with 20% quality."
+      },
+      {
+        "tier": "2. Starter as exported",
+        "items": "Amulet, rares to 75% on all four Resistances, two charms, [[Withering Presence]], Assandra rune",
+        "result": "PoB2: 33,290 per toad at 10 Withered (25,892 at 5), EHP 19,073."
+      },
+      {
+        "tier": "3. Upgrade, up to about 20 div",
+        "items": "+3 amulet (8 div) and a wand with extra Chaos damage (price not checked)",
+        "result": "PoB2: +39.8% per toad, EHP unchanged."
+      }
+    ],
+    "dontTake": [
+      "[[Infernal Legion I]] on the skeletons: they burn, die and return in one pack; most of that Energy is wasted.",
+      "Cast on Dodge instead of [[Cast on Minion Death]]: 2 Energy per metre, about 14 per roll, so one [[Despair]] takes five rolls.",
+      "Rare boots with [[Decompose]]: they do not trigger by walking.",
+      "<b>Chaos Inoculation</b> (d=16): maximum Life becomes 1, so both Beidat nodes give nearly no Spirit and ES.",
+      "Blasphemy with Temporal Chains: in PoB2 it took the curse slot from [[Despair]] and cost about 42% of the toad hit.",
+      "A spell with a long cast time in the trigger: Comet needs 240 Energy, more than three deaths.",
+      "Unquality [[Cast on Minion Death]]: about 68 Energy per death (calculated), below the 70 needed.",
+      "The Vertex: +1.6% damage for 3,979 less EHP.",
+      "Patch 1.0.0: <b>Dark Consequences</b> and [[Decompose]] now have no Cost (before, added costs could apply to them). <b>Beidat's Will</b> and <b>Beidat's Hand</b> reserve 33% of Life (was 25%). <b>Altered Flesh</b> is now 15% of Physical taken as Fire (was 20% as Chaos). [[Withering Disintegration]] is new and replaces Dance with Death.",
+      "Patch 1.0.0c let [[Spell Cascade]] support more skills (Living Bomb and others); nothing changes here. No 1.0.0-1.0.1 note was found for [[Corpsewade]], [[Cast on Minion Death]] or [[Doedre's Undoing]]."
+    ]
+  }
 }
