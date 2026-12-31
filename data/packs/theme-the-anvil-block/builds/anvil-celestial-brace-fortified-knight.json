@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-celestial-brace-fortified-knight",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + The Celestial Brace: Fortified Shield Knight",
+  "short": "Hold Resonating Shield with The Celestial Brace for Fortified Block spikes, Guard, and unbreakable Armour.",
+  "classes": [
+    "Duelist",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Titan"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/366 sc_trade across all classes; Duelist n=30, Warrior n=22 sample too small; builds.sqlite 2026-12-30) and 0 existing Atlas cards for The Celestial Brace (1.0.0 unique). The Anvil: 1.0 ex (prices.json 2026-12-30). The Celestial Brace price missing; live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "Block",
+    "Fortified",
+    "The Anvil"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Celestial Brace",
+    "The Anvil",
+    "Resonating Shield",
+    "Righteous Bastion"
+  ],
+  "keyUniques": [
+    "The Celestial Brace",
+    "The Anvil"
+  ],
+  "entities": [
+    "Duelist",
+    "Warrior",
+    "Knight",
+    "Titan",
+    "The Celestial Brace",
+    "The Anvil",
+    "Fortified",
+    "Guard",
+    "Resonating Shield",
+    "Shield Wall",
+    "Raise Shield",
+    "Righteous Bastion",
+    "Lay Siege",
+    "Mighty Tower",
+    "Defensive Stance",
+    "Hunker Down",
+    "Vigilance",
+    "Swift Blocking",
+    "Heavy Stun",
+    "Stun Threshold",
+    "Turtle Charm"
+  ],
+  "flow": [
+    [
+      "Channel [[Resonating Shield]]",
+      "Keeps Shield raised while dealing shield-Armour shockwaves and stripping enemy Armour"
+    ],
+    [
+      "Block -> [[The Celestial Brace]] triggers [[Fortified]]",
+      "Grants +50% max Block (hits 90% hard cap), +50% Block, 2x Stun Threshold, and unbreakable Armour"
+    ],
+    [
+      "[[Righteous Bastion]] + [[Lay Siege]] / [[Mighty Tower]]",
+      "25% of blocked damage feeds [[Guard]], while elevated Block fuels Shield Skill damage"
+    ]
+  ],
+  "mechanics": [
+    "<b>PoE2 [[Fortified]] is NOT PoE1 Fortify:</b> from <code>poe2.sqlite</code> keywords, [[Fortified]] grants <b>+50% to maximum Block chance</b>, <b>+50% to Block chance</b>, doubles your [[Stun Threshold]], and makes all Hits you Block inflict [[Heavy Stun]] buildup. It is lost when you become Heavy Stunned or 4 seconds after the first Hit you take, and cannot be regained if lost Recently.",
+    "[[The Celestial Brace]] (<code>Destroyer Mitts</code>, <code>1.0.0</code>, req level 61) grants [[Fortified]] when you Block a Hit while your Shield is Raised, makes <code>Your Armour cannot be Broken</code>, adds <code>(140-200)% increased Armour</code>, <code>(10-15)% increased Block chance</code>, and flat Physical attack damage.",
+    "Honest role of [[The Anvil]] (1 ex): while [[Fortified]] is active, <code>50% + 50%</code> already exceeds PoE2's <b>90%</b> hard Block cap. [[The Anvil]] (+ tree notables [[Defensive Stance]], [[Hunker Down]], [[Vigilance]]) matters specifically during [[Fortified]] downtime after an unblocked hit or [[Heavy Stun]], holding Block at <b>68%</b> instead of 50% while adding Armour and 25% Block."
+  ],
+  "caveats": [
+    "<b>[[Heavy Stun]] risk:</b> while [[Fortified]] is active, <b>every</b> blocked hit builds [[Heavy Stun]] on you. Getting Heavy Stunned removes [[Fortified]] and drops Block immediately — invest heavily in [[Stun Threshold]] and dodge telegraphed slams.",
+    "<b>Do not take [[Turtle Charm]]:</b> it overrides max Block to 75% and lets 15% of blocked damage through, blocking both [[The Anvil]] and [[Fortified]]'s 90% ceiling.",
+    "<b>Price & comparison:</b> [[The Celestial Brace]] price is missing from <code>prices.json</code>; verify on Trade2 before committing. [[The Anvil]] adds 10% reduced Movement/Skill Speed, which slows [[Resonating Shield]] channel ticks unless offset by [[Swift Blocking]] and Attack Speed. Not compared with a rare amulet."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "Fortified uptime depends on avoiding Heavy Stun and unblocked hits."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

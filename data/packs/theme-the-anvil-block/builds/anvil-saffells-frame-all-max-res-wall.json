@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-saffells-frame-all-max-res-wall",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + Saffell's Frame: 90% All-Max-Res Wall (Incl. Chaos)",
+  "short": "Convert The Anvil max Block into 90% maximum Resistances including Chaos using Saffell's Frame.",
+  "classes": [
+    "Druid",
+    "Warrior",
+    "Witch"
+  ],
+  "ascendancies": [
+    "Shaman",
+    "Smith of Kitava",
+    "Lich"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "elemental",
+    "chaos"
+  ],
+  "round": "TH12",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/366 sc_trade across all classes; Druid n=85, Witch n=42, Warrior n=22 sample too small; builds.sqlite 2026-12-30) and 0 existing Atlas cards for Saffell's Frame. The Anvil: 1.0 ex (prices.json 2026-12-30). Saffell's Frame price not in prices.json; live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "Max Resist",
+    "The Anvil"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Anvil",
+    "Saffell's Frame",
+    "Defensive Stance",
+    "Wisdom of the Maji"
+  ],
+  "keyUniques": [
+    "The Anvil",
+    "Saffell's Frame"
+  ],
+  "entities": [
+    "Druid",
+    "Warrior",
+    "Witch",
+    "Shaman",
+    "Smith of Kitava",
+    "Lich",
+    "The Anvil",
+    "Saffell's Frame",
+    "Defensive Stance",
+    "Hunker Down",
+    "Vigilance",
+    "Wisdom of the Maji",
+    "Ancient Rune of Retaliation",
+    "Idol of Silk",
+    "Turtle Charm",
+    "Kaom's Roots",
+    "Stone of Lazhwar",
+    "Bonemeld",
+    "Carved Mischief",
+    "Fortified"
+  ],
+  "flow": [
+    [
+      "[[The Anvil]] (1 ex) + [[Saffell's Frame]]",
+      "Converts +(5-10)% max Block into +(5-10)% maximum Fire, Cold, Lightning, and Chaos Resistance"
+    ],
+    [
+      "Notable [[Defensive Stance]] + [[Hunker Down]] / [[Vigilance]]",
+      "Tree adds +6% to +8% more maximum Block, pushing all four Resistance caps toward the 90% hard cap"
+    ],
+    [
+      "[[Shaman]] [[Wisdom of the Maji]] (optional)",
+      "Unlocks bonded [[Ancient Rune of Retaliation]] (+3%) and [[Idol of Silk]] (+3%) in shield sockets"
+    ]
+  ],
+  "mechanics": [
+    "Verified in PoB2 <code>CalcDefence.lua</code>: <code>resistTypeList</code> contains Fire, Cold, Lightning, and <b>Chaos</b>. [[Saffell's Frame]] sets <code>MaxBlockChanceModsApplyMaxResist</code>, adding non-overridden <code>BlockChanceMax</code> bonuses directly to all four maximum resistances up to the 90% cap.",
+    "[[The Anvil]] (<code>+(5-10)%</code> max Block, 1 ex) plus tree notables [[Defensive Stance]] (<code>+4%</code>; Druid <code>d=19</code>, Warrior/Witch <code>d=23</code> — do not confuse with the 1.0.0 support gem of the same name) and [[Hunker Down]] (<code>+2%</code>; Druid/Warrior <code>d=20</code>) or [[Vigilance]] (<code>+2%</code>; Warrior <code>d=14</code>, Druid/Witch <code>d=18</code>) gives <code>+16%</code> to <code>+18%</code>, capping at 90% all-res.",
+    "Corrupted [[Saffell's Frame]] implicits can roll <code>+3%</code> or <code>+(4-5)%</code> maximum Block chance (and rare shield desecrated suffixes do not apply to the unique). On [[Shaman]], [[Wisdom of the Maji]] enables bonded modifiers on [[Ancient Rune of Retaliation]] (<code>+3%</code>) and [[Idol of Silk]] (<code>+3%</code>), cutting passive tree travel if shield sockets allow."
+  ],
+  "caveats": [
+    "<b>[[Turtle Charm]] trap:</b> overrides max Block to 75%, which makes PoB2 zero out <code>blockMaxBonus</code> (0% max-res gained). Do not take it with [[Saffell's Frame]].",
+    "<b>Cannot Block:</b> [[Saffell's Frame]] disables blocking completely, so [[Carved Mischief]] (Gloves), [[Fortified]] on block, and Cast on Block never trigger. It only boosts maximum resistances — you still need to cap actual Fire, Cold, Lightning, and Chaos resistances.",
+    "<b>Speed penalty:</b> [[Kaom's Roots]] (<code>UnaffectedBySlows</code>) only stops negative Action Speed slows in PoB2 <code>CalcPerform.lua</code>, NOT [[The Anvil]]'s 10% reduced Movement Speed or Skill Speed. Plan DoT, minion, or trigger skills and movement speed rolls.",
+    "<b>Amulet lock & price check:</b> [[Stone of Lazhwar]] and [[Bonemeld]] conflict with [[The Anvil]]. [[Saffell's Frame]] price is missing from <code>prices.json</code>, and shield rune socket count was not verified in game — verify availability and Trade2 price before committing. Not compared with a rare shield."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Offhand and amulet are locked to Saffell's Frame and The Anvil."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

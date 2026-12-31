@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-the-anvil-block",
+  "title": "The Anvil: Maximum Block Cap Builds",
+  "description": "7 cross-class brief concepts built around The Anvil (1 ex, +(5-10)% maximum Block chance) and raising or converting PoE2's 50% base Block cap without Turtle Charm. Grounded in PoE2 1.0.0-1.0.1 data, PoB2 CalcDefence.lua/CalcPerform.lua, prices.json (2026-12-30), and builds.sqlite (n=366 sc_trade; live poe.ninja not checked).",
+  "patch": "1.0.0-1.0.1",
+  "league": "Conquerors of Wraeclast",
+  "updatedAt": "2026-12-31"
+}

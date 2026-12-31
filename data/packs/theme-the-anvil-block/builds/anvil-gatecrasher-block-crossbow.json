@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-gatecrasher-block-crossbow",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + Gatecrasher: Passive Block 2H Crossbow (1.0.1)",
+  "short": "Reach high passive Block on a two-handed crossbow by pairing Gatecrasher with The Anvil and Legionstride.",
+  "classes": [
+    "Mercenary",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Tactician",
+    "Witchhunter",
+    "Knight"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical",
+    "elemental"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Sample too small (Mercenary n=25, Duelist n=30 sc_trade; 0/366 across all classes, builds.sqlite 2026-12-30) and 0 existing Atlas cards for Gatecrasher (enabled to drop in 1.0.1). Cached prices.json (2026-12-30): The Anvil 1.0 ex, Legionstride 1.0 ex. Gatecrasher price missing; live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Sample Too Small",
+    "Crossbow",
+    "Block",
+    "The Anvil"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Gatecrasher",
+    "The Anvil",
+    "Legionstride",
+    "Swift Blocking"
+  ],
+  "keyUniques": [
+    "Gatecrasher",
+    "The Anvil",
+    "Legionstride"
+  ],
+  "entities": [
+    "Mercenary",
+    "Duelist",
+    "Tactician",
+    "Witchhunter",
+    "Knight",
+    "Gatecrasher",
+    "The Anvil",
+    "Legionstride",
+    "Swift Blocking",
+    "Defensive Stance",
+    "Hunker Down",
+    "Vigilance",
+    "Lay Siege",
+    "Galvanic Rounds",
+    "Shockburst Shards",
+    "Armour Piercing Rounds",
+    "Shock",
+    "Cast on Block",
+    "Kaom's Roots"
+  ],
+  "flow": [
+    [
+      "[[Gatecrasher]] (1.0.1) + [[Legionstride]]",
+      "Grants +35% flat Block chance with zero shield equipped (+25% crossbow, +10% boots)"
+    ],
+    [
+      "[[The Anvil]] (1 ex) + Block notables",
+      "Scales flat Block past PoE2's 50% base cap toward 60-68% passive Block"
+    ],
+    [
+      "[[Galvanic Rounds]] / [[Shockburst Shards]]",
+      "Extra bolt plus Physical-to-Shock chance builds [[Shock]] while blocks feed [[Swift Blocking]]"
+    ]
+  ],
+  "mechanics": [
+    "Patch <code>1.0.1</code> enabled [[Gatecrasher]] (<code>Sturdy Crossbow</code>, req level 10) to drop: <code>+25% to Block chance</code>, <code>Loads an additional bolt</code>, <code>Physical Damage from Hits also Contributes to Shock Chance</code>, and <code>(7-14)% increased Reload speed</code>.",
+    "Verified in PoB2 <code>CalcDefence.lua</code>: <code>totalBlockChance = (baseBlockChance + BASE BlockChance) * (1 + inc) * more</code>. Even with <code>baseBlockChance = 0</code> (no shield), flat Block from [[Gatecrasher]] (<code>+25%</code>) and [[Legionstride]] (<code>+10%</code>, 1 ex) scales normally with [[The Anvil]]'s <code>25% increased Block chance</code> and <code>+(5-10)% max Block</code>.",
+    "Pair with [[Swift Blocking]] (Duelist <code>d=14</code>) to wipe [[The Anvil]]'s 10% Movement Speed penalty after 10 blocks, and [[Lay Siege]] (<code>1% increased Damage per 1% Chance to Block</code>, Duelist <code>d=17</code>) for offensive return on Block investment."
+  ],
+  "caveats": [
+    "<b>Skill Speed & flat weapon damage:</b> [[Gatecrasher]] is a low-tier <code>Sturdy Crossbow</code> base (<code>Adds 1 to 41-52 Phys</code>), so late-game DPS needs added flat damage from rings/gloves/quiver alternatives or [[Shock]] scaling — and [[The Anvil]]'s <code>10% reduced Skill Speed</code> slows both attack rate and reload.",
+    "<b>No Raise Shield / Parry:</b> passive Block only — no active shield raise and no [[Cast on Block]] energy unless you reserve Spirit for it.",
+    "<b>Tree distance & price:</b> notable [[Defensive Stance]] is <code>d=30</code> from Duelist, so reaching 68% is passive-heavy without anointing it. [[Gatecrasher]] is missing from <code>prices.json</code> (fresh <code>1.0.1</code> item) — check Trade2 and compare against a rare endgame crossbow before committing.",
+    "<b>[[Kaom's Roots]] does not cancel [[The Anvil]]:</b> reduced Movement/Skill Speed still apply."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": null,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Weapon and amulet are locked to Gatecrasher and The Anvil."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

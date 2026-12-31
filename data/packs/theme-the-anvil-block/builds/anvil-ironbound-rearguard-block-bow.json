@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-ironbound-rearguard-block-bow",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + Ironbound + Rearguard: High-Cap Block-Bow",
+  "short": "Use The Anvil to raise the Block cap behind Ironbound's flat Physical bow damage and Rearguard quiver.",
+  "classes": [
+    "Ranger",
+    "Duelist"
+  ],
+  "ascendancies": [
+    "Pathfinder",
+    "Deadeye",
+    "Knight"
+  ],
+  "category": "bow",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Sample too small (Ranger n=29, Duelist n=30 sc_trade; 0/366 with The Anvil or Ironbound, builds.sqlite 2026-12-30). Cached prices.json (2026-12-30): Ironbound 1.0 ex, Rearguard 1.0 ex, Legionstride 1.0 ex, The Anvil 1.0 ex. Legacy of Ironbound price missing; live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Sample Too Small",
+    "Bow",
+    "Block",
+    "The Anvil"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Ironbound",
+    "Rearguard",
+    "The Anvil",
+    "Legionstride"
+  ],
+  "keyUniques": [
+    "Ironbound",
+    "Rearguard",
+    "The Anvil",
+    "Legionstride"
+  ],
+  "entities": [
+    "Ranger",
+    "Duelist",
+    "Pathfinder",
+    "Deadeye",
+    "Knight",
+    "Ironbound",
+    "Rearguard",
+    "The Anvil",
+    "Legionstride",
+    "Legacy of Ironbound",
+    "Defensive Stance",
+    "Hunker Down",
+    "Vigilance",
+    "Swift Blocking",
+    "Lay Siege",
+    "Poison",
+    "Bleeding",
+    "Armour Break"
+  ],
+  "flow": [
+    [
+      "[[Ironbound]] + [[Rearguard]] + [[Legionstride]]",
+      "Grants +37% to +47% flat Block chance (+12% bow, +15-25% quiver, +10% boots) with no shield"
+    ],
+    [
+      "[[The Anvil]] (1 ex) + Block notables",
+      "Raises Block cap from 50% to 68%, multiplying [[Ironbound]]'s added flat Physical damage by +36%"
+    ],
+    [
+      "Returning arrows on [[Armour Break]] targets",
+      "Feeds flat bow Physical damage into [[Poison]], [[Bleeding]], or crit bow skills"
+    ]
+  ],
+  "mechanics": [
+    "Standalone upgrade of the Block-Bow half of <code>ranger-7-path-of-the-warrior-trarthan-bow-grenades-ironbo</code> (without Trarthan grenades). Every core unique costs 1 ex in <code>prices.json</code> (2026-12-30).",
+    "[[Ironbound]] adds <code>(1-2) to (4-5) Added Physical Damage per 1% Block Chance</code>. Raising Block cap from 50% to <b>68%</b> with [[The Anvil]] (<code>+(5-10)%</code>) plus notable [[Defensive Stance]] (<code>+4%</code>), [[Hunker Down]] (<code>+2%</code>), and [[Vigilance]] (<code>+2%</code>) lifts a top-rolled bow from <code>100 to 250</code> flat Phys to <b><code>136 to 340</code></b> (+36%).",
+    "Optional rune upgrade: [[Legacy of Ironbound]] (<code>Bow</code>) adds <code>1 to 3</code> extra Physical per 1% Block (verify stacking on the bow itself; price missing). [[Swift Blocking]] (Ranger/Duelist <code>d=14</code>) offsets [[The Anvil]]'s Movement Speed penalty."
+  ],
+  "caveats": [
+    "<b>Global vs local Armour trap:</b> [[The Anvil]]'s <code>(25-50)% increased Armour</code> is global and does <b>NOT</b> increase <code>total Item Armour</code> for [[Ironbound]]'s Block scaling line. Use high-Armour base body/helmet/gloves rolls instead.",
+    "<b>Tree travel & Skill Speed:</b> notable [[Defensive Stance]] is <code>d=27</code> from Ranger (<code>d=30</code> from Duelist), so anointing it saves major travel. [[The Anvil]]'s 10% reduced Skill Speed hurts bow attack speed — pair with [[Poison]]/[[Bleeding]] or strong Attack Speed rolls.",
+    "<b>No active shield Raise & comparison:</b> passive Block only. Not compared with a high-DPS rare bow in PoB2."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Bow, quiver, boots and amulet are locked to flat Block scaling."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

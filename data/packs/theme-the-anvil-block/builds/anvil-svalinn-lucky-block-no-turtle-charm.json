@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-svalinn-lucky-block-no-turtle-charm",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + Svalinn: Lucky ~90% Block Without Turtle Charm",
+  "short": "Raise max Block without Turtle Charm so Svalinn Lucky Block takes zero damage on blocked hits.",
+  "classes": [
+    "Duelist",
+    "Druid",
+    "Warrior"
+  ],
+  "ascendancies": [
+    "Knight",
+    "Shaman",
+    "Titan"
+  ],
+  "category": "trigger",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/366 sc_trade with The Anvil; Duelist n=30, Druid n=85, Warrior n=22 sample too small; builds.sqlite 2026-12-30). Cached prices.json (2026-12-30): The Anvil 1.0 ex, Svalinn 775.3 ex (2.15 div). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "Block",
+    "Lucky Block",
+    "The Anvil"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Anvil",
+    "Svalinn",
+    "Swift Blocking",
+    "Cast on Block"
+  ],
+  "keyUniques": [
+    "The Anvil",
+    "Svalinn"
+  ],
+  "entities": [
+    "Duelist",
+    "Druid",
+    "Warrior",
+    "Knight",
+    "Shaman",
+    "Titan",
+    "The Anvil",
+    "Svalinn",
+    "Turtle Charm",
+    "Defensive Stance",
+    "Hunker Down",
+    "Vigilance",
+    "Swift Blocking",
+    "Ancient Rune of Retaliation",
+    "Idol of Silk",
+    "Carved Mischief",
+    "Wisdom of the Maji",
+    "Cast on Block",
+    "Curse on Block",
+    "Iron Ward",
+    "Resonating Shield",
+    "Kaom's Roots",
+    "Righteous Bastion",
+    "Heavy Stun"
+  ],
+  "flow": [
+    [
+      "[[The Anvil]] (1 ex) + max Block notables",
+      "Raises PoE2's 50% base Block cap to 68% without taking [[Turtle Charm]]"
+    ],
+    [
+      "[[Svalinn]] (2.15 div, Lucky Block)",
+      "68% Lucky becomes 89.8% effective Block (up to 92.7% with [[Carved Mischief]])"
+    ],
+    [
+      "[[Swift Blocking]] + [[Cast on Block]] / [[Curse on Block]]",
+      "Blocks refund [[The Anvil]]'s Movement Speed penalty and feed automatic triggers"
+    ]
+  ],
+  "mechanics": [
+    "Unlike [[Turtle Charm]] (which overrides max Block to 75% and forces 15% of damage through on blocked hits), [[The Anvil]] (<code>+(5-10)%</code> max Block) plus notable [[Defensive Stance]] (<code>+4%</code>), [[Hunker Down]] (<code>+2%</code>), and [[Vigilance]] (<code>+2%</code>) reaches <b>68% max Block</b> with 0% blocked damage taken on a top-rolled [[Svalinn]].",
+    "With Lucky Block from [[Svalinn]], effective Block chance is <code>1 - (1 - p)^2</code>: <b>89.8%</b> at 68%, <b>92.7%</b> at 73% (adding [[Carved Mischief]] in gloves after blocking with a Blocking skill), and up to <b>95.6%</b> at 79% on [[Shaman]] with [[Wisdom of the Maji]] and bonded [[Ancient Rune of Retaliation]] + [[Idol of Silk]] (if shield sockets allow).",
+    "To offset [[The Anvil]]'s <code>10% reduced Movement Speed</code>, take [[Swift Blocking]] (Duelist <code>d=14</code>, Warrior <code>d=20</code>): +1% increased Movement Speed per Block in the past 10 seconds wipes the penalty at 10 blocks. Pair with speed-agnostic payoffs like [[Cast on Block]], [[Curse on Block]], [[Iron Ward]], or DoTs so <code>10% reduced Skill Speed</code> does not bottleneck DPS."
+  ],
+  "caveats": [
+    "<b>[[Svalinn]] roll matters:</b> it rolls <code>You take (0-20)% of damage from Blocked Hits</code>. A low roll leaks 20% of damage; compare against a corrupted rare shield with [[Legacy of Svalinn]] if priced cheaper (not checked).",
+    "<b>Stun, DoT, and unblockable boss slams:</b> blocked hits still inflict Stun buildup (you cannot Block while Frozen or Stunned), and unblockable slams/DoTs ignore Block entirely. Plan Chaos Resistance, Bleed/Poison answers, and [[Heavy Stun]] mitigation.",
+    "<b>[[Kaom's Roots]] does not negate [[The Anvil]]:</b> <code>UnaffectedBySlows</code> only cancels negative Action Speed debuffs, not reduced Movement/Skill Speed from your amulet.",
+    "<b>Overlap note:</b> distinct from <code>warb-turtle-charm-tuls-avalanche-block-caster</code>, which locks into [[Turtle Charm]] and disables [[The Anvil]]'s cap bonus. Not compared with a rare amulet/shield in PoB2."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "Cast on Block trigger uptime depends on incoming enemy hit rate."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

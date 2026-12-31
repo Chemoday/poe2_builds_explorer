@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-abyssal-lich-umbral-well-block",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + Abyssal Lich Umbral Well: Caster Block",
+  "short": "Stack Skeletal Warrior Umbral Souls for free Block chance on an Abyssal Lich wearing The Anvil.",
+  "classes": [
+    "Witch"
+  ],
+  "ascendancies": [
+    "Abyssal Lich"
+  ],
+  "category": "chaos",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/42 Witch sc_trade with The Anvil; 1/42 Abyssal Lich uses Umbral Well without The Anvil; builds.sqlite 2026-12-30). Cached prices.json (2026-12-30): The Anvil 1.0 ex, The Surrender 2.0 ex (alts: Alkem Eira 1.0 ex, Aegis Aurora 23.2 ex). Live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "Block",
+    "Caster",
+    "The Anvil"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Proximate: __Elfriede__ (Abyssal Lich L96, Umbral Well, no The Anvil)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/zetto46-0080/__Elfriede__",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "The Anvil",
+    "Umbral Well",
+    "The Surrender",
+    "Aegis Aurora"
+  ],
+  "keyUniques": [
+    "The Anvil",
+    "The Surrender"
+  ],
+  "entities": [
+    "Witch",
+    "Abyssal Lich",
+    "The Anvil",
+    "Umbral Well",
+    "Umbral Souls",
+    "Skeletal Warrior",
+    "The Surrender",
+    "Aegis Aurora",
+    "Alkem Eira",
+    "Defensive Stance",
+    "Vigilance",
+    "Hunker Down",
+    "Swift Blocking",
+    "Bonemeld",
+    "Stone of Lazhwar",
+    "Mind Over Matter"
+  ],
+  "flow": [
+    [
+      "[[Skeletal Warrior]] -> [[Umbral Well]]",
+      "Converts each Skeletal Warrior into an Umbral Soul granting +10% increased Block chance (1.0.0)"
+    ],
+    [
+      "[[The Anvil]] (1 ex) + [[The Surrender]] (2 ex)",
+      "Raises passive Block cap to 60% (64% anointing [[Defensive Stance]]) and heals 4% Life on Block"
+    ],
+    [
+      "Alternative shields: [[Aegis Aurora]] / [[Alkem Eira]]",
+      "Swap for ES recovery on Block (23.2 ex) or Blocked-to-Mana recoup with [[Mind Over Matter]] (1 ex)"
+    ]
+  ],
+  "mechanics": [
+    "In <code>1.0.0</code>, [[Abyssal Lich]]'s [[Umbral Well]] changed [[Skeletal Warrior]] [[Umbral Souls]] to grant <b>10% increased Block chance</b> each (previously 15% increased Attack Damage). With enough Spirit/Skeletal Warriors, a Witch reaches max Block with minimal shield-node pathing.",
+    "Pairing [[The Anvil]] (<code>+(5-10)%</code> max Block, <code>25%</code> inc Block, 1 ex) with [[The Surrender]] (4% max Life on Block, 2 ex) pushes the passive cap to <b>60%</b> immediately — or <b>64%</b> by anointing notable [[Defensive Stance]] (<code>Disgust, Fear, Isolation</code>) instead of travelling <code>d=23</code>.",
+    "Proximate ladder proof: <code>__Elfriede__</code> (<code>Abyssal Lich</code> L96, <code>sc_trade</code>, <code>EHP 27,045</code>) runs [[Umbral Well]] on <code>Eviscerate</code> without [[The Anvil]] — confirms ascendancy viability, not this Block-cap version."
+  ],
+  "caveats": [
+    "<b>Amulet conflicts:</b> [[Bonemeld]] (+1% flat Block per Undead Minion) and [[Stone of Lazhwar]] are both amulets and cannot be worn alongside [[The Anvil]].",
+    "<b>Heavy tree distance & Spirit cost:</b> notable [[Defensive Stance]] is <code>d=23</code>, [[Hunker Down]] is <code>d=24</code>, and [[Vigilance]] is <code>d=18</code> from Witch; reserving Spirit for [[Skeletal Warrior]] competes with offensive auras and [[Cast on Block]].",
+    "<b>Speed penalty & unverified numbers:</b> [[The Anvil]]'s 10% reduced Movement/Skill Speed hurts cast rate unless using DoTs or triggers. <code>__Elfriede__</code> wears <code>Split Personality</code> and <code>Agnar</code> (prices not verified); Block cap math here is not tested in PoB2 or in game."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Amulet is locked to The Anvil and Block scales with Skeletal Warrior count."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}

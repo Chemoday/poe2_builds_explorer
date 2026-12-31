@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "anvil-chernobog-extra-fire-block",
+  "legacyId": null,
+  "kind": "build",
+  "title": "The Anvil + Chernobog's Pillar: High-Cap Extra Fire Block",
+  "short": "Push Block cap higher with The Anvil to turn Chernobog's Pillar into bigger extra Fire damage.",
+  "classes": [
+    "Warrior",
+    "Duelist",
+    "Druid"
+  ],
+  "ascendancies": [
+    "Titan",
+    "Knight",
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "physical",
+    "tech"
+  ],
+  "round": "TH12",
+  "isNewPatch": false,
+  "status": "needs_test",
+  "statusNote": "Not seen in local sample (0/366 sc_trade with The Anvil; Warrior n=22 sample too small, Duelist n=30, Druid n=85; builds.sqlite 2026-12-30). Cached prices.json (2026-12-30): The Anvil 1.0 ex, Chernobog's Pillar 28.3 ex. Legacy of Chernobog's Pillar price missing; live poe.ninja not checked.",
+  "tags": [
+    "Off-Meta",
+    "Not Seen in Sample",
+    "Block",
+    "Extra Fire",
+    "The Anvil"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Anvil",
+    "Chernobog's Pillar",
+    "Lay Siege",
+    "Mighty Tower"
+  ],
+  "keyUniques": [
+    "The Anvil",
+    "Chernobog's Pillar"
+  ],
+  "entities": [
+    "Warrior",
+    "Duelist",
+    "Druid",
+    "Titan",
+    "Knight",
+    "Shaman",
+    "The Anvil",
+    "Chernobog's Pillar",
+    "Legacy of Chernobog's Pillar",
+    "Lay Siege",
+    "Mighty Tower",
+    "Defensive Stance",
+    "Hunker Down",
+    "Vigilance",
+    "Swift Blocking",
+    "Shield Wall",
+    "Resonating Shield",
+    "Magma Barrier",
+    "Ignite",
+    "Cast on Block",
+    "Turtle Charm"
+  ],
+  "flow": [
+    [
+      "[[The Anvil]] (1 ex) + max Block notables",
+      "Raises Block cap from 50% to 68% while taking 0% damage from blocked hits"
+    ],
+    [
+      "[[Chernobog's Pillar]] (28.3 ex) + [[Lay Siege]] / [[Mighty Tower]]",
+      "68% Block becomes 68% damage as extra Fire, 68% increased damage, and 102% Shield Skill damage"
+    ],
+    [
+      "[[Shield Wall]] / [[Magma Barrier]] / [[Ignite]]",
+      "Heavy hits and DoTs turn extra Fire into bursts that suffer less from -10% Skill Speed"
+    ]
+  ],
+  "mechanics": [
+    "[[Chernobog's Pillar]] (<code>Blacksteel Tower Shield</code>, 28.3 ex cached) grants <code>Gain 1% of damage as Fire damage per 1% Chance to Block</code>, plus <code>+(30-40)%</code> Fire Resistance, <code>+(23-29)%</code> Chaos Resistance, and <code>+(150-200)</code> Stun Threshold.",
+    "Raising Block from 50% to <b>68%</b> via [[The Anvil]] (1 ex), notable [[Defensive Stance]] (<code>+4%</code>), [[Hunker Down]] (<code>+2%</code>), and [[Vigilance]] (<code>+2%</code>) lifts the shield's Fire gain from 50% to 68% — and scales [[Lay Siege]] (<code>+68%</code> increased damage) and [[Mighty Tower]] (<code>+102%</code> increased Shield Skill damage) simultaneously.",
+    "Optional unpriced upgrade: [[Legacy of Chernobog's Pillar]] rune (<code>Shields</code>) adds <code>1% of damage as Fire per 2% Chance to Block</code> (test in game whether it stacks inside [[Chernobog's Pillar]] itself; if so, 68% Block reaches <b>+102%</b> extra Fire)."
+  ],
+  "caveats": [
+    "<b>Do not take [[Turtle Charm]]:</b> overrides max Block to 75% and leaks 15% of blocked damage through, invalidating [[The Anvil]].",
+    "<b>Overlap note:</b> distinct from <code>warb-chernobog-redblade-magma-barrier</code>, which locks Warbringer into [[Turtle Charm]] and swaps shields.",
+    "<b>Skill Speed penalty & rune price:</b> [[The Anvil]]'s 10% reduced Skill Speed hurts fast attack builds; favour [[Ignite]] DoT, [[Magma Barrier]] (cooldown-based imbuement), [[Shield Wall]] shatters, or [[Cast on Block]]. [[Legacy of Chernobog's Pillar]] price is missing from <code>prices.json</code> and stacking on the matching unique shield is not verified in game."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Amulet and shield are locked to The Anvil and Chernobog's Pillar."
+  },
+  "provenance": {
+    "source": "theme-the-anvil-block-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-lave",
+    "pobCodePath": null
+  },
+  "deepGuide": null
+}
