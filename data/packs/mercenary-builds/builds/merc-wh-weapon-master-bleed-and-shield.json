@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-weapon-master-bleed-and-shield",
+  "legacyId": null,
+  "kind": "build",
+  "title": "One Swing, Then the Shield (Weapon Master Bleed Witchhunter)",
+  "short": "You own two full passive trees. Swing a huge mace once in the damage tree, then switch to a shield and a tank tree while the enemy bleeds out.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). The live ladder was not checked. Trade2 on 2026-12-31: Marohi Erqi from 3 chaos (Surgefro#3987), about 57 ex by the tool's estimate; Decree of Acuity from 13 ex (imkappa#5804). Rares unpriced.",
+  "tags": [
+    "Off-Meta",
+    "Concept",
+    "Weapon Swap",
+    "Bleeding",
+    "Two-Hand Mace",
+    "Shield",
+    "Tank",
+    "No Crossbow",
+    "Low Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Marohi Erqi",
+    "Weapon Master",
+    "Sunder",
+    "Resonating Shield"
+  ],
+  "keyUniques": [
+    "Marohi Erqi",
+    "Decree of Acuity"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Weapon Master",
+    "Pitiless Killer",
+    "Judge, Jury, and Executioner",
+    "Zealous Inquisition",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Sorcery Ward",
+    "Marohi Erqi",
+    "Decree of Acuity",
+    "Pragmatism",
+    "Sunder",
+    "Hammer of the Gods",
+    "Resonating Shield",
+    "Magma Barrier",
+    "Bleed III",
+    "Bleed IV",
+    "Deep Cuts II",
+    "Brutality II",
+    "Heavy Swing",
+    "Fist of War II",
+    "Compound Fracture",
+    "Magnified Area II",
+    "Rapid Attacks II"
+  ],
+  "flow": [
+    [
+      "1. Spend 8 Ascendancy points",
+      "[[Weapon Master]] 2, [[Pitiless Killer]] and [[Judge, Jury, and Executioner]] 4, [[Zealous Inquisition]] 2"
+    ],
+    [
+      "2. Build two trees",
+      "About 29 shared points, then about 88 per weapon set. Set 1: Physical, Attack, Two Handed and Bleeding damage. Set 2: Life, Armour, Evasion, Deflection and Block"
+    ],
+    [
+      "3. Weapon set 1: the hit",
+      "[[Marohi Erqi]] with [[Sunder]] + [[Bleed III]], [[Deep Cuts II]], [[Brutality II]], [[Heavy Swing]], [[Fist of War II]]. Put attribute nodes into Strength: the mace needs 239"
+    ],
+    [
+      "4. Weapon set 2: the shield",
+      "An Armour / Evasion Targe and any cheap one-hand weapon or Sceptre. [[Resonating Shield]] + [[Compound Fracture]], [[Magnified Area II]], [[Rapid Attacks II]]. Bind each skill to its own weapon set in the skill panel"
+    ],
+    [
+      "5. Fight",
+      "Swing [[Sunder]] once, then hold [[Resonating Shield]]: you block every blockable Hit, move slowly and hammer everything around you. Swing again when the Bleeding ends, about every 6 seconds"
+    ],
+    [
+      "6. Rares and bosses",
+      "The first Hit on a healthy enemy Heavy Stuns it, so [[Compound Fracture]] on the shield Aggravates the Bleeding for double damage. Heavy Stuns also give Glory: [[Hammer of the Gods]] leaves a Bleed more than twice as strong"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why the swap works.</b> Game text: the Magnitude of Bleeding is 30% of the Hit's Physical damage per second and \"is not further affected by any modifiers to the damage you deal\". It lasts 8 seconds on monsters. After the Hit your damage tree has done its job.",
+    "<b>PoB2, level 97, ordinary rares and [[Decree of Acuity]].</b> Set 1: 107k Bleed DPS from the first swing, 128k on an enemy that is already Bleeding, 255k while Aggravated or moving. Set 2: about 78k EHP, 75% to all four Resistances. No jewels and no gem level bonuses are counted.",
+    "<b>What Witchhunter really adds.</b> With equal gear, a Master at Arms with 30 weapon set points reached 151k Bleed and 116k EHP where this layout had 180k and 156k. So the gain is about 20% damage and 35% EHP, plus early kills from [[Judge, Jury, and Executioner]] and [[Pitiless Killer]] and corpse explosions.",
+    "<b>Slow weapon, no loss.</b> [[Marohi Erqi]] trades Attack Speed for one of the biggest Physical Hits. You swing once per Bleed, so speed hardly matters, and [[Fist of War II]] is ready again for every swing.",
+    "<b>The shield finishes.</b> [[Resonating Shield]] deals little damage itself, but its Hits carry Culling Strike from [[Pitiless Killer]].",
+    "<b>Next upgrades.</b> [[Pragmatism]], levels to Melee Skills on the amulet and damage jewels in the shared part of the tree."
+  ],
+  "caveats": [
+    "<b>The swing is the dangerous moment.</b> [[Sunder]] takes about 2.2 seconds, and in set 1 you have only about 7k EHP and survive a Physical Hit of about 2,700. Swing after a dodged boss attack or from the edge of a pack. Moving 35 points of the damage tree into defence barely helped (14k instead of 7k EHP, a third less Bleed).",
+    "<b>Do not count on [[Sorcery Ward]] in long fights.</b> Its size follows the active weapon set, so the damage set shrinks it and it needs about 6 seconds to come back. With an empty barrier the [[Obsessive Rituals]] layout has 38k EHP instead of 104k. Take it only if you swing rarely.",
+    "<b>[[Bleed IV]] is a trap.</b> It makes the skill unable to inflict Bleeding by itself. Use [[Bleed III]].",
+    "<b>Test in game first.</b> Swing once, switch weapon set and check that the Bleeding keeps its damage. The text supports it, but we have not seen it ourselves.",
+    "<b>[[Sunder]] hits in front of you, not around you.</b> Damage around you comes from the shield and is small, so clearing is slower than with Leap Slam builds.",
+    "<b>Active blocking has a limit.</b> Red-flash boss attacks and damage over time ignore it, and blocking too much can Heavy Stun you.",
+    "<b>The tree is a draft.</b> It comes from a simple planner, not a finished optimisation."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 2,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2: 107-128k Bleed DPS (255k Aggravated), 78k EHP in the shield set, 7k in the hit set. Time spent swapping is not modelled."
+  },
+  "provenance": {
+    "source": "witchhunter-live-discussion-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-weapon-master-bleed-and-shield.txt"
+  },
+  "deepGuide": null,
+  "revision": 1
+}
