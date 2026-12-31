@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-killjoy-double-explosions",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Double Pop Leaper (Killjoy + Zealous Inquisition Witchhunter)",
+  "short": "Jump into a pack, slam on landing, and let every kill roll the Witchhunter corpse explosion twice so packs wipe themselves out.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Theory: nobody has confirmed in game that Killjoy makes Zealous Inquisition roll twice. The 1.0.1 patch note confirms doubling only for the Death's Dagger trigger and the Bloodstalker heal. Rare on ladder (poe.ninja, 2026-12-31): 0 of 1,292 Witchhunters wear Killjoy, 2 characters on the whole ladder do. The base without the gloves is proven: 59 Witchhunters play Thunderstep with Zealous Inquisition. Prices on 2026-12-31: Killjoy 1 ex, Thunderstep 1 ex, Decree of Acuity 26.5 ex, Esh's Prowess about 257 ex, Pragmatism about 370 ex (1 div is about 345 ex). Rares, including the two maces, are unpriced.",
+  "tags": [
+    "Off-Meta",
+    "1-Button",
+    "Leap Slam",
+    "Corpse Explosion",
+    "On Kill",
+    "Melee",
+    "Low Budget Test"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Live base: L97 Witchhunter, Thunderstep + Zealous Inquisition, no Killjoy",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DMY1-6623/%E9%9B%B7%E9%9C%86%E8%A1%9D%E6%93%8A",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live base: MattyMirrors L98, same idea with expensive gear, no Killjoy",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Ekzy1-0824/MattyMirrors",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Killjoy",
+    "Thunderstep",
+    "Leap Slam",
+    "Zealous Inquisition"
+  ],
+  "keyUniques": [
+    "Killjoy",
+    "Thunderstep",
+    "Pragmatism",
+    "Decree of Acuity"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Killjoy",
+    "Thunderstep",
+    "Thunderous Impact",
+    "Leap Slam",
+    "Zealous Inquisition",
+    "Pitiless Killer",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Sorcery Ward",
+    "Pragmatism",
+    "Decree of Acuity",
+    "Esh's Prowess",
+    "Elemental Armament II",
+    "Lightning Attunement",
+    "Magnified Area II",
+    "Execute III",
+    "Rapid Attacks II",
+    "Holy Descent",
+    "Innervate",
+    "Herald of Thunder",
+    "Herald of Ash",
+    "Berserk",
+    "Bounty Hunter",
+    "Taste for Blood"
+  ],
+  "flow": [
+    [
+      "1. Take the explosion",
+      "[[Zealous Inquisition]]: each enemy you kill has a 10% chance to explode for 100% of its maximum Life as Physical Damage, 20% for Undead and Demons. Minion kills do not count"
+    ],
+    [
+      "2. Roll it twice",
+      "[[Killjoy]] says On-Kill Effects happen twice. If that covers the explosion, the chance becomes 19%, or 36% against Undead and Demons"
+    ],
+    [
+      "3. Slam by landing",
+      "[[Thunderstep]] triggers [[Thunderous Impact]] each time a leap lands. Supports: [[Esh's Prowess]], [[Elemental Armament II]], [[Lightning Attunement]], [[Magnified Area II]], [[Execute III]]"
+    ],
+    [
+      "4. Press one button",
+      "[[Leap Slam]] with [[Rapid Attacks II]], [[Holy Descent]] and [[Innervate]]. Use two maces with +Melee levels, attack speed and elemental damage. Jump from pack to pack"
+    ],
+    [
+      "5. Stay alive",
+      "[[Obsessive Rituals]] and [[Ceremonial Ablution]] make [[Sorcery Ward]] absorb every type of Hit. [[Pragmatism]] supplies the Armour and Evasion it is based on. Run [[Herald of Thunder]] and [[Herald of Ash]], skip [[Berserk]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why only a Witchhunter.</b> The clear comes from [[Zealous Inquisition]], and its explosion scales with monster Life, not with your weapon. On another ascendancy [[Killjoy]] has no 100% Life explosion to double.",
+    "<b>Why it chains.</b> An enemy killed by the explosion should count as your kill and roll again. The doubled roll matters most in dense packs of Undead and Demons.",
+    "<b>PoB2, modified copy of the live L97 character.</b> Lineage supports except [[Esh's Prowess]] were removed, belt, one ring and three jewels replaced with plain rares: 407k DPS for [[Thunderous Impact]], 22k EHP, 75/75/75% Elemental and 37% Chaos Resistance, 1,908 Life. Explosions are not in this number. The maces and amulet are still the character's own.",
+    "<b>What the gloves cost.</b> The same setup with good rare gloves shows 524k DPS, so [[Killjoy]] gives up about 22%. It has to win that back through explosions.",
+    "<b>Spirit.</b> The copied setup is 28 Spirit short. Removing [[Berserk]] leaves 2 free and does not change the PoB2 numbers.",
+    "<b>Healing on kill.</b> [[Killjoy]] gives 25-35 Life per kill. If doubling works, that and passives such as [[Bounty Hunter]] (1% Life and Mana) and [[Taste for Blood]] (20 Life) also pay twice."
+  ],
+  "caveats": [
+    "<b>Test before buying the rest.</b> Buy only [[Killjoy]] and count explosions over a few hundred kills with and without it. About 10% means no doubling: put rare gloves back and keep the proven [[Thunderstep]] build.",
+    "<b>The first explosion may use up the corpse.</b> If so, two successful rolls still make one explosion. The chance to see at least one still rises to 19%.",
+    "<b>Life Flasks stop healing.</b> [[Killjoy]] blocks their Life recovery. On a boss without extra monsters you rely on leech, regeneration and [[Sorcery Ward]].",
+    "<b>Bosses get nothing from the explosion.</b> Only the slam works there, so this is a map clearing build first.",
+    "<b>Do not drop [[Pragmatism]] for a cheap body.</b> With rare body armour the PoB2 copies fell to about 4-6k EHP. Damage over time also ignores [[Sorcery Ward]].",
+    "<b>[[Killjoy]] takes the glove slot.</b> It cannot be combined with culling gloves such as Horror's Flight. Use [[Pitiless Killer]] for Culling Strike."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 3,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 models neither the Killjoy line nor chained explosions; 407k is the slam only."
+  },
+  "provenance": {
+    "source": "witchhunter-brainstorm-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "revision": 1
+}
