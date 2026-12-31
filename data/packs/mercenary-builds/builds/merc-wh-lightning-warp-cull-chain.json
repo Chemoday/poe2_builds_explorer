@@ -75,7 +75,8 @@
     "Cull the Hordes",
     "Culling Strike II",
     "Magnified Area II",
-    "Raise Shield"
+    "Raise Shield",
+    "Spark"
   ],
   "flow": [
     [
@@ -84,11 +85,11 @@
     ],
     [
       "2. Take culling from the class",
-      "[[Pitiless Killer]] gives Culling Strike to all your Hits. [[Judge, Jury, and Executioner]] makes your opening Hit remove 5-30% of enemy Life first"
+      "[[Pitiless Killer]] gives Culling Strike to all your Hits. [[Judge, Jury, and Executioner]] makes Opening Blows remove 5-30% of enemy Life. The enemy must be nearly healthy: at least 65% Life on Normal, 80% Magic, 90% Rare, 95% Unique"
     ],
     [
       "3. Start the chain",
-      "Dash into the pack with [[Crushing Fear]], the skill granted by [[Horror's Flight]]. Each cull adds 10% threshold for 10 s, up to 20 stacks"
+      "Open with [[Spark]], used by 55% of the live group, to Hit the whole pack. Each cull adds 10% threshold for 10 s through [[Horror's Flight]], up to 20 stacks. The gloves also grant [[Crushing Fear]], a culling dash, if your weapon allows it"
     ],
     [
       "4. Teleport and explode",
@@ -96,7 +97,7 @@
     ],
     [
       "5. Let the aura help",
-      "[[Blasphemy]] + [[Repulsion]] + [[Culling Strike II]] + [[Magnified Area II]]. Hitting a cursed enemy causes an area Hit that can cull its neighbours. [[Remnants of Kalguur]] refills the Runic Ward this costs"
+      "[[Blasphemy]] + [[Repulsion]] + [[Culling Strike II]] + [[Magnified Area II]]. When you Hit a cursed enemy, it releases an area Hit that can cull neighbours through [[Pitiless Killer]]. [[Culling Strike II]] adds 20% threshold for a short time after a cull. Just walking past enemies does nothing. [[Remnants of Kalguur]] refills Runic Ward"
     ],
     [
       "6. Defend",
@@ -112,10 +113,11 @@
   ],
   "caveats": [
     "<b>Check [[Lightning Warp]] first.</b> Its text uses your cull threshold, but nobody here has confirmed that the helmet and glove bonuses both count. The highlight on enemies shows the real value as stacks rise.",
+    "<b>[[Crushing Fear]] may not work with a Sceptre.</b> Game data lists only Quarterstaff as its weapon. Live Witchhunters show the skill with other weapons, but the gloves grant it, so that does not prove they can use it. Do not plan the build around the dash.",
     "<b>Stacks fade after 10 s without a cull.</b> The start of a map and a lone boss are the weak points. On a boss you must deal the first 76-88% of its Life yourself.",
-    "<b>[[Repulsion]] spends Runic Ward.</b> At gem level 19 each explosion costs 14 Ward with a 0.5 s cooldown and 5 stored uses. Use a low level gem if your Ward runs dry: level 1 costs 3.",
+    "<b>[[Repulsion]] spends Runic Ward.</b> Each explosion costs 14 Ward at gem level 19 and 3 at level 1, with a 0.5 s cooldown and 5 stored uses. Casting the curse yourself costs 30 or 6 more; we do not know if the [[Blasphemy]] aura pays that too. Start with a low level gem.",
     "<b>Enemies protected by Runic Ward cannot be culled.</b> Break that layer with normal Hits first.",
-    "<b>Many live versions carry a crossbow.</b> 57% of the 65 show Crossbow Shot. This card is the Sceptre / Shield setup, which 62% list as their weapons; use [[Crushing Fear]] as the opener instead.",
+    "<b>Many live versions carry a crossbow.</b> 57% of the 65 show Crossbow Shot. This card is the Sceptre / Shield setup, which 62% list as their weapons.",
     "<b>EHP on the links is not a promise.</b> 60-189k belongs to level 97-99 characters whose gear cost we did not check. Damage over time ignores [[Sorcery Ward]]."
   ],
   "profile": {
@@ -141,5 +143,5 @@
     "pobCodePath": null
   },
   "deepGuide": null,
-  "revision": 1
+  "revision": 2
 }
