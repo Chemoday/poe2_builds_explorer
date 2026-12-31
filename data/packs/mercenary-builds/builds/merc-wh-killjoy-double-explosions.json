@@ -107,6 +107,8 @@
   ],
   "mechanics": [
     "<b>Why only a Witchhunter.</b> The clear comes from [[Zealous Inquisition]], and its explosion scales with monster Life, not with your weapon. On another ascendancy [[Killjoy]] has no 100% Life explosion to double.",
+    "<b>Checked against other ascendancies.</b> PoB2, same simple planner, plain rares plus [[Decree of Acuity]], [[Thunderstep]] and [[Esh's Prowess]], mace and shield, no [[Killjoy]] (slam DPS / EHP / largest Physical Hit survived): Witchhunter 73k / 54k / 7.5k, Master at Arms 81k / 42k / 3.4k, Titan 55k / 33k / 4.0k. The Witchhunter lead comes from a full [[Sorcery Ward]]. Culling and corpse explosions are not included and come on top.",
+    "<b>Sturdier version.</b> Replace the second mace with an Armour / Evasion Targe. In that budget PoB2 setup it costs about 36% of the slam damage (114k to 73k) and raises EHP from 21k to 54k. A shield is common in this archetype: 3 of 5 sampled [[Thunderstep]] Witchhunters use a shield or buckler.",
     "<b>Why it chains.</b> An enemy killed by the explosion should count as your kill and roll again. The doubled roll matters most in dense packs of Undead and Demons.",
     "<b>PoB2, modified copy of the live L97 character.</b> Lineage supports except [[Esh's Prowess]] were removed, belt, one ring and three jewels replaced with plain rares. One landing of [[Thunderous Impact]] averages about 329k damage. PoB2 shows 407k DPS because it assumes 1.24 slams per second, but [[Leap Slam]] itself runs at 1.11 per second, so expect about 363k. Defence: 22k EHP, 75/75/75% Elemental and 37% Chaos Resistance, 1,908 Life. Explosions are not included. The maces and amulet are still the character's own.",
     "<b>What the gloves cost.</b> Good rare gloves give about 29% more slam damage than [[Killjoy]] in the same PoB2 setup. The gloves have to win that back through explosions.",
@@ -116,6 +118,7 @@
   ],
   "caveats": [
     "<b>Test before buying the rest.</b> Buy only [[Killjoy]] and count explosions over a few hundred kills with and without it. About 10% means no doubling: put rare gloves back and keep the proven [[Thunderstep]] build.",
+    "<b>Watch [[Sorcery Ward]].</b> While it is empty, the budget shield version drops from 54k to 18k EHP and from 7.5k to 2.8k largest Physical Hit. Step back until it recharges.",
     "<b>The first explosion may use up the corpse.</b> If so, two successful rolls still make one explosion. The chance to see at least one still rises to 19%.",
     "<b>Life Flasks stop healing.</b> [[Killjoy]] blocks their Life recovery. On a boss without extra monsters you rely on leech, regeneration and [[Sorcery Ward]].",
     "<b>Mana runs out on a lone target.</b> One [[Leap Slam]] costs 113 Mana here, about 125 per second against a 657 pool. Get Mana Leech on a mace and Mana on kill from [[Bounty Hunter]].",
@@ -146,5 +149,5 @@
     "pobCodePath": null
   },
   "deepGuide": null,
-  "revision": 2
+  "revision": 3
 }
