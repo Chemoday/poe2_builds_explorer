@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-unborn-lich-executioner-staff",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Executioner's Staff (The Unborn Lich Culling Witchhunter)",
+  "short": "Walk into a pack with a ring of bones, execute monsters while most of their Life is still left, and let the corpses blow up the rest.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Theory built from game texts, nobody has tested it. Not seen in sample (0/23 Witchhunter in the local builds.sqlite, sample too small, 2026-12-31); the live ladder was not checked for this staff. The related Lightning Warp version is played by 65 of 1,292 Witchhunters. Prices on 2026-12-31: Horror's Flight 26.5 ex, Myris Uxor 5 ex, Lightning Coil 1 ex. Trade2 the same day: staff with this skill from 1 ex (SuchDrazer#4935, +100 Spirit); staff with the skill and a 16% corpse explosion for 2 ex (mizukusa#2115). Rares unpriced.",
+  "tags": [
+    "Off-Meta",
+    "Concept",
+    "Culling Strike",
+    "Corpse Explosion",
+    "Teleport",
+    "Spell",
+    "Physical",
+    "No Crossbow",
+    "Low Budget"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "The Unborn Lich",
+    "Horror's Flight",
+    "Bone Cage",
+    "Zealous Inquisition"
+  ],
+  "keyUniques": [
+    "The Unborn Lich",
+    "Horror's Flight",
+    "Myris Uxor",
+    "Lightning Coil"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "The Unborn Lich",
+    "Horror's Flight",
+    "Myris Uxor",
+    "Lightning Coil",
+    "Bone Cage",
+    "Spark",
+    "Lightning Warp",
+    "Zealous Inquisition",
+    "Pitiless Killer",
+    "Judge, Jury, and Executioner",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Sorcery Ward",
+    "Bounty Hunter",
+    "Finish Them",
+    "Cull the Hordes",
+    "Feast of Flesh",
+    "Magnified Area II",
+    "Execute II",
+    "Rapid Casting II",
+    "Killjoy"
+  ],
+  "flow": [
+    [
+      "1. Buy the right staff",
+      "[[The Unborn Lich]] is random. You need the granted skill His Vile Intrusion and the line \"Enemies you kill have a chance to explode\". Its own increased Desecrated Modifier magnitudes raises that chance to about 16%"
+    ],
+    [
+      "2. Raise the execute threshold",
+      "[[Myris Uxor]] +100%, [[Bounty Hunter]] +25%, three small nodes +15%. [[Horror's Flight]] adds 10% per cull, up to +200%. [[Finish Them]] adds 40% against Immobilised enemies, [[Cull the Hordes]] 40% against Rare and Unique"
+    ],
+    [
+      "3. Spend 8 Ascendancy points",
+      "[[Pitiless Killer]] (your Hits cull) and [[Judge, Jury, and Executioner]] cost 4, [[Zealous Inquisition]] 2, [[Obsessive Rituals]] 2"
+    ],
+    [
+      "4. Open with [[Bone Cage]]",
+      "Walk into the pack and raise the ring. Enemies touching it are Hit and build up Pin quickly. Supports: [[Rapid Casting II]], [[Magnified Area II]], [[Execute II]]. [[Spark]] is the ranged choice and uses the staff's extra projectiles"
+    ],
+    [
+      "5. Teleport through the rest",
+      "Use His Vile Intrusion on a highlighted enemy. It costs no Mana, can be cast while moving, destroys the target and Hits everything within 4 metres"
+    ],
+    [
+      "6. Recover",
+      "[[Feast of Flesh]] comes free with the staff and turns corpses into Life and Mana"
+    ]
+  ],
+  "mechanics": [
+    "<b>Normal monsters barely need damage.</b> At +140% the Normal threshold is 84%. A Normal monster at area level 80 has about 32,000 Life, so you only have to remove about 5,000. One Opening Blow with [[Judge, Jury, and Executioner]] already removes 5-30%. After about 5 culls the threshold passes 100%.",
+    "<b>Two explosions per kill.</b> [[Zealous Inquisition]]: 10% for all of the monster's Life as Physical (20% Undead and Demons). The 2 ex staff: 16% for a quarter of it as Chaos. Together about 24% of kills explode, or 33% against Undead and Demons.",
+    "<b>Against [[Lightning Warp]].</b> Same 0.5 s cast and the same average damage at level 19 (about 472). The staff skill has a 4 m radius instead of 3 m, 15% crit instead of 11%, and costs 0 Mana instead of 75.",
+    "<b>Why Witchhunter.</b> Gloves are taken by [[Horror's Flight]], so culling and the opening Life removal must come from the tree. Another ascendancy also loses [[Zealous Inquisition]] and [[Sorcery Ward]].",
+    "<b>Defence without a shield.</b> [[Obsessive Rituals]] blocks only Elemental Hits here. [[Lightning Coil]] (1 ex) takes 30-50% of Physical Hits as Lightning, which should move that part into [[Sorcery Ward]], and it is an Armour / Evasion base that feeds the barrier.",
+    "<b>Pinning helps twice.</b> Pin has to build up first, but a Pinned enemy cannot move for 3 s and counts as Immobilised for [[Finish Them]]: Rare threshold with [[Cull the Hordes]] rises from 28% to 32% before any stacks."
+  ],
+  "caveats": [
+    "<b>Rare monsters and bosses are unproven.</b> Before stacks a Rare must lose about 70% of its Life the normal way, a boss about 86%. We have no PoB2 build on a proper spell tree yet; a rough swap on a spear tree showed only 2-9k DPS. Do not buy into this for bosses.",
+    "<b>The highlight test decides everything.</b> With [[Myris Uxor]] and [[Pitiless Killer]] on, check that His Vile Intrusion highlights enemies at high Life and that the limit rises with [[Horror's Flight]] stacks.",
+    "<b>Order of the opening Hit is unknown.</b> The game texts do not say if [[Judge, Jury, and Executioner]] acts before the cull check of the same Hit. Assume you need two Hits.",
+    "<b>[[Lightning Coil]] costs 30-40% Lightning Resistance.</b> Replace it on rings and boots. Chaos Hits and all damage over time still ignore [[Sorcery Ward]].",
+    "<b>Stacks last 10 s.</b> Between packs keep moving, or the threshold falls back to 84 / 48 / 24 / 12%.",
+    "<b>[[Killjoy]] is the other glove choice, not an addition.</b> It might double both explosions, but you lose the +200% threshold from [[Horror's Flight]]."
+  ],
+  "profile": {
+    "dmg": 2,
+    "surv": 2,
+    "clear": 4,
+    "boss": 1,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 does not model chained culls or corpse explosions, and no spell tree has been built yet."
+  },
+  "provenance": {
+    "source": "witchhunter-live-discussion-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "revision": 1
+}
