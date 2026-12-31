@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-lightning-warp-cull-chain",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Execution Chain (Lightning Warp Culling Witchhunter)",
+  "short": "Raise your execute threshold so high that monsters count as nearly dead, then teleport into them one after another and blow them up.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "trigger"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "The shell is played, not invented (poe.ninja, 2026-12-31): Repulsion + Horror's Flight + Myris Uxor has 85 users on the whole ladder, 65 of them Witchhunters (5% of 1,292), and 97% of those 65 use Lightning Warp. The Zealous Inquisition version has only 3 users. We could not import these characters into PoB2 (poe.ninja rate limit), so exact trees, gear and T15 speed are unchecked. Prices on 2026-12-31: Horror's Flight 26.5 ex, Myris Uxor 5 ex (1 div is about 345 ex). Rares unpriced.",
+  "tags": [
+    "Culling Strike",
+    "Teleport",
+    "Blasphemy",
+    "Curse",
+    "Tanky",
+    "No Crossbow",
+    "Low Budget"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Live: CullingBlink L97, 189k EHP on poe.ninja",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Talzoc-3160/CullingBlink",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: cullcool L98, 122k EHP on poe.ninja",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/D0nya-4635/cullcool",
+      "kind": "ninja"
+    },
+    {
+      "label": "Live: diablikse L97, Mace / Shield version with Zealous Inquisition, 21k EHP",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/minohiko-7160/diablikse",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Horror's Flight",
+    "Lightning Warp",
+    "Myris Uxor",
+    "Repulsion"
+  ],
+  "keyUniques": [
+    "Horror's Flight",
+    "Myris Uxor"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Horror's Flight",
+    "Myris Uxor",
+    "Lightning Warp",
+    "Crushing Fear",
+    "Repulsion",
+    "Blasphemy",
+    "Remnants of Kalguur",
+    "Pitiless Killer",
+    "Judge, Jury, and Executioner",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Zealous Inquisition",
+    "Sorcery Ward",
+    "Bounty Hunter",
+    "Cull the Hordes",
+    "Culling Strike II",
+    "Magnified Area II",
+    "Raise Shield"
+  ],
+  "flow": [
+    [
+      "1. Raise the threshold",
+      "[[Myris Uxor]] gives a permanent +100% Culling Strike Threshold. Add [[Bounty Hunter]] (+25%), three small nodes (+5% each) and [[Cull the Hordes]] (+40% against Rare and Unique)"
+    ],
+    [
+      "2. Take culling from the class",
+      "[[Pitiless Killer]] gives Culling Strike to all your Hits. [[Judge, Jury, and Executioner]] makes your opening Hit remove 5-30% of enemy Life first"
+    ],
+    [
+      "3. Start the chain",
+      "Dash into the pack with [[Crushing Fear]], the skill granted by [[Horror's Flight]]. Each cull adds 10% threshold for 10 s, up to 20 stacks"
+    ],
+    [
+      "4. Teleport and explode",
+      "Cast [[Lightning Warp]] on any highlighted enemy. It teleports you inside, destroys the target and damages everything around it"
+    ],
+    [
+      "5. Let the aura help",
+      "[[Blasphemy]] + [[Repulsion]] + [[Culling Strike II]] + [[Magnified Area II]]. Hitting a cursed enemy causes an area Hit that can cull its neighbours. [[Remnants of Kalguur]] refills the Runic Ward this costs"
+    ],
+    [
+      "6. Defend",
+      "Sceptre and Shield, [[Raise Shield]], and [[Obsessive Rituals]] with [[Ceremonial Ablution]] so [[Sorcery Ward]] absorbs every type of Hit"
+    ]
+  ],
+  "mechanics": [
+    "<b>Threshold without stacks.</b> Base is 35% Normal, 20% Magic, 10% Rare, 5% Unique. With +140% (helmet, [[Bounty Hunter]], three small nodes) it becomes 84 / 48 / 24 / 12%.",
+    "<b>Threshold at 20 stacks.</b> The total is +340%: Magic 88%, Rare 44%, Unique 22%. [[Cull the Hordes]] lifts Rare to 48% and Unique to 24%. Normal enemies pass 100% at about 5 stacks. This is our arithmetic from game texts, not a PoB2 result.",
+    "<b>Why Witchhunter.</b> [[Horror's Flight]] already uses the glove slot. Witchhunter gets Culling Strike and the opening Life removal from the tree instead of from other gloves, plus [[Sorcery Ward]]. The ladder agrees: 76% of the users of this item and curse combo are Witchhunters.",
+    "<b>Damage matters less.</b> The poe.ninja leaders of this group show only 8-57k DPS, because the last part of every Life bar is skipped. That number does not show clear speed.",
+    "<b>Off-meta version.</b> Swap the opening Hit or the Ward for [[Zealous Inquisition]]: culled enemies are your kills, so each has a 10% chance (20% Undead and Demons) to explode for 100% of its Life. Only 3 Witchhunters combine it with this shell."
+  ],
+  "caveats": [
+    "<b>Check [[Lightning Warp]] first.</b> Its text uses your cull threshold, but nobody here has confirmed that the helmet and glove bonuses both count. The highlight on enemies shows the real value as stacks rise.",
+    "<b>Stacks fade after 10 s without a cull.</b> The start of a map and a lone boss are the weak points. On a boss you must deal the first 76-88% of its Life yourself.",
+    "<b>[[Repulsion]] spends Runic Ward.</b> At gem level 19 each explosion costs 14 Ward with a 0.5 s cooldown and 5 stored uses. Use a low level gem if your Ward runs dry: level 1 costs 3.",
+    "<b>Enemies protected by Runic Ward cannot be culled.</b> Break that layer with normal Hits first.",
+    "<b>Many live versions carry a crossbow.</b> 57% of the 65 show Crossbow Shot. This card is the Sceptre / Shield setup, which 62% list as their weapons; use [[Crushing Fear]] as the opener instead.",
+    "<b>EHP on the links is not a promise.</b> 60-189k belongs to level 97-99 characters whose gear cost we did not check. Damage over time ignores [[Sorcery Ward]]."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 4,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 does not model chained culls and has no upper limit on the cull threshold."
+  },
+  "provenance": {
+    "source": "witchhunter-brainstorm-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": null
+  },
+  "deepGuide": null,
+  "revision": 1
+}

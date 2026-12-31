@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "mercenary-builds",
   "title": "Mercenary Atlas (Witchhunter, Tactician & Gemling)",
-  "description": "18 Mercenary cards grounded in PoE2 1.0.0–1.0.1 and the local n=13 sc_trade builds.sqlite sample (Witchhunter 12, Gemling Legionnaire 1, Tactician 0): 5 Pro Proof pillars, 13 off-meta Crossbow/Grenade/Totem/Banner/Gemling/Killjoy synergies. Live poe.ninja checked only for the Killjoy card.",
+  "description": "19 Mercenary cards grounded in PoE2 1.0.0–1.0.1 and the local n=13 sc_trade builds.sqlite sample (Witchhunter 12, Gemling Legionnaire 1, Tactician 0): 5 Pro Proof pillars, 14 off-meta Crossbow/Grenade/Totem/Banner/Gemling/Killjoy/Culling synergies. Live poe.ninja checked only for the Killjoy and Lightning Warp cards.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
   "updatedAt": "2026-12-31"
