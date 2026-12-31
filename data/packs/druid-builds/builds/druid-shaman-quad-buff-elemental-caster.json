@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-quad-buff-elemental-caster",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Quad-Buff Elemental Caster (Archmage + Trinity + Conflux + Rage)",
+  "short": "Stack four huge damage buffs, double Blasphemy, and defensive auras on one elemental spell.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Brief grounded in builds.sqlite (511 rows): Aeschyli (Shaman L97, 597 Spirit, 15.1k EHP) runs Archmage + Elemental Conflux + Siphon Elements + double Blasphemy + Mana Remnants; NafaryusDestiny (Shaman L98, 608 Spirit, 19.5k EHP) runs Conflux + Eternal Rage + Remnants of Kalguur + Blasphemy + Time of Need + Barkskin. Both wear chase items (Morior Invictus / Kalandra's Touch) — starter keeps Forgotten Warden + rares. Not tested in PoB2.",
+  "tags": [
+    "Off-Meta",
+    "600 Spirit",
+    "Archmage",
+    "Trinity",
+    "Elemental"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: Aeschyli (Shaman L97, 597 Spirit Frost Wall)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Aeschyli-6225/Aeschyli",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: NafaryusDestiny (Shaman L98, 608 Spirit Tornado)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NefariousDestiny-5719/NafaryusDestiny",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Archmage",
+    "Trinity",
+    "Elemental Conflux",
+    "Eternal Rage"
+  ],
+  "keyUniques": [
+    "Forgotten Warden",
+    "Bijouborne",
+    "Threaded Light"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Sacred Flow",
+    "Druidic Champion",
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Bijouborne",
+    "Threaded Light",
+    "Alpha's Howl",
+    "Archmage",
+    "Trinity",
+    "Elemental Conflux",
+    "Eternal Rage",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Temporal Chains",
+    "Mana Remnants",
+    "Time of Need",
+    "Convalescence",
+    "Arctic Armour",
+    "Ghost Dance",
+    "Warm Blooded",
+    "Strong Hearted",
+    "Clarity II",
+    "Atmospheric Mana"
+  ],
+  "flow": [
+    [
+      "Reserve 360 in damage buffs",
+      "[[Archmage]], [[Trinity]], [[Elemental Conflux]], and [[Eternal Rage]] run simultaneously"
+    ],
+    [
+      "Layer curses & saves",
+      "Double [[Blasphemy]], [[Mana Remnants]], [[Time of Need]], [[Convalescence]], and ailment-duration supports fill the remaining 270-300 Spirit"
+    ],
+    [
+      "Freeze with companion",
+      "[[Forgotten Warden]] ([[Spirit Vessel]], 0 Spirit) freezes packs with Lunar Assault to feed [[Mana Remnants]]"
+    ],
+    [
+      "One elemental spell",
+      "Cast Frost Wall, Ice Nova, Tornado, or Spark scaled by [[Threaded Light]] and [[Druidic Champion]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why it needs ~600 Spirit.</b> The four damage engines alone reserve 360 Spirit at L19: [[Archmage]] 100 (4% extra Lightning per 100 max Mana) + [[Trinity]] 100 + [[Elemental Conflux]] 60 (+58% more rotating element at L19) + [[Eternal Rage]] 100 (passive Rage for [[Druidic Champion]]).",
+    "<b>Remaining budget (630-660 raw; trim 1 buff at ~633, or swap chest for [[Alpha's Howl]] v2).</b> Double [[Blasphemy]] ([[Elemental Weakness]] + [[Temporal Chains]]) = 120 raw (~110 at Q20). [[Mana Remnants]] 30 + [[Time of Need]] 30 + [[Convalescence]] 30 + [[Arctic Armour]] 30 + [[Ghost Dance]] 30 + [[Warm Blooded]] 15 + [[Strong Hearted]] 15 = 180. Total 660 raw / ~650 with Q20 [[Blasphemy]]; on the [[Forgotten Warden]] starter, use a rare Spirit helmet or drop [[Arctic Armour]] / [[Ghost Dance]] (30) to fit 620-633. Alternatively, replace [[Forgotten Warden]] with a rare chest to run [[Alpha's Howl]] v2 (+60 Spirit).",
+    "<b>Damage scaling.</b> Every cast stacks [[Archmage]], [[Trinity]], [[Elemental Conflux]], [[Druidic Champion]] (Rage more Spell damage), and [[Threaded Light]] (8-12% increased Spell Damage per 10 Spirit, confirmed counting reserved Spirit).",
+    "<b>Starter core prices (2026-12-31, poe2scout exact).</b> [[Forgotten Warden]] 2 ex, [[Bijouborne]] 2 ex, [[Threaded Light]] 1 ex (mutually exclusive alt helmet [[Alpha's Howl]] 81.7 ex). Rare armour/jewellery unpriced; high-end references also use chase jewels and chest."
+  ],
+  "caveats": [
+    "<b>[[Alpha's Howl]] v2 vs [[Forgotten Warden]] conflict:</b> v2 grants Packleader, which forbids non-Pack Companions (disabling [[Spirit Vessel]]) and prevents Companions from attacking unless Commanded or after a recent Melee Attack. Do not pair the two items.",
+    "<b>Mana pressure is high:</b> [[Archmage]] sharply raises spell Mana cost — expect heavy Mana investment plus [[Mana Remnants]], [[Clarity II]], or [[Atmospheric Mana]] before dropping a defensive buff.",
+    "<b>[[Trinity]] requires balanced elemental hits:</b> Resonance decays at 10/s and drops 3 per hit, so verify Affinity uptime in PoB2 and in game for your chosen spell.",
+    "<b>Reference fragility & missing charms:</b> high-Spirit caster references sit around 15-19.5k EHP with chase gear, and [[Time of Need]] does not clear Bleeding or Stun.",
+    "<b>Closer to high-end caster meta than ideas 1-2:</b> novel mainly for pairing all four 60-100 Spirit engines on a [[Forgotten Warden]] starter rather than a pure DPS chest."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "No starter vs +20 div PoB2 run yet; mana and Trinity balance gate growth."
+  },
+  "provenance": {
+    "source": "shaman-spirit-use-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "gemini"
+  },
+  "revision": 1
+}

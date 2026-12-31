@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-weapon-master-opener-executioner",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Weapon Master: Opener & Executioner (100-Point Swap)",
+  "short": "Split 100 passive points into two weapon-set trees: one opens fights hard, the other finishes wounded enemies.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "physical"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Theory brief (not built in PoB2, not tested in game, live poe.ninja not checked). Rebalances around 1.0.0 Myris Uxor (Executioner buff). Cached: Myris Uxor 5 ex (poe2scout 2026-12-31, exact); weapons and rare armour/jewellery unpriced.",
+  "tags": [
+    "Off-Meta",
+    "Concept",
+    "Weapon Swap",
+    "Culling Strike",
+    "1.0.0 Rework"
+  ],
+  "referenceLinks": [],
+  "primaryIcons": [
+    "Weapon Master",
+    "Myris Uxor",
+    "Judge, Jury, and Executioner",
+    "No Mercy"
+  ],
+  "keyUniques": [
+    "Myris Uxor"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Weapon Master",
+    "Judge, Jury, and Executioner",
+    "Witchbane",
+    "No Mercy",
+    "Pitiless Killer",
+    "Myris Uxor",
+    "First Approach",
+    "Preemptive Strike",
+    "Bounty Hunter",
+    "Cull the Hordes",
+    "Finish Them",
+    "Heavy Contact",
+    "Marked for Death"
+  ],
+  "flow": [
+    [
+      "Set 1: Openers",
+      "Use [[Weapon Master]] points for [[First Approach]], [[Preemptive Strike]], AoE/ailment setup, and [[Witchbane]] Concentration break"
+    ],
+    [
+      "Opener hits hard",
+      "[[Judge, Jury, and Executioner]] (Decimating Strike) removes 5-30% maximum Life on Opening Blows above 65/80/90/95% HP"
+    ],
+    [
+      "Set 2: Executioner",
+      "Instant swap into single-target damage backed by [[No Mercy]] (up to 40% more vs missing Concentration) and [[Myris Uxor]]"
+    ],
+    [
+      "Early cull finish",
+      "[[Pitiless Killer]] + [[Myris Uxor]] + cull nodes push Culling Strike Threshold to 84% Normal, 48-56% Magic, 28-32% Rare, 14-16% Unique"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why only Witchhunter can do this.</b> [[Weapon Master]] converts 100 passive points into Weapon Set Skill Points (versus 6 on Master at Arms' Manifold Master), letting you run two nearly separate specialized trees with zero wasted compromise nodes.",
+    "<b>Set 1 — Opener tree.</b> Invest in Opening Blows ([[First Approach]] d=22: 60% increased damage; [[Preemptive Strike]] d=19: 45% increased Critical Damage Bonus), wide hit coverage, Armour Break/Freeze/Pin, and [[Witchbane]] (breaks enemy Concentration equal to 100% of damage dealt; max Concentration = 30% of max Life).",
+    "<b>Set 2 — Executioner tree.</b> Drop all opener nodes and invest in sustained single-target hits, [[No Mercy]] (up to 40% more Damage based on missing Concentration), and [[Myris Uxor]] (Executioner buff: +100% Culling Strike Threshold and +100% increased hit damage against Low Life for 20 seconds).",
+    "<b>Culling Strike math with [[Pitiless Killer]].</b> Base thresholds are 35% Normal / 20% Magic / 10% Rare / 5% Unique (checked before hit damage). Adding [[Myris Uxor]] (+100%), [[Bounty Hunter]] (d=19, +25%), three small +5% threshold nodes (+15%), [[Cull the Hordes]] (d=19, +40% vs Rare/Unique), and [[Finish Them]] (d=19, +40% vs Immobilised) reaches 84% Normal, 48% Magic (56% Immobilised), 28% Rare (32% Immobilised), and 14% Unique (16% Immobilised).",
+    "<b>Core price (2026-12-31, poe2scout exact).</b> [[Myris Uxor]] 5 ex. No other mandatory unique — both weapon sets can start on ordinary rares (unpriced)."
+  ],
+  "caveats": [
+    "<b>Test in game first:</b> confirm how Decimating Strike orders against Opening Blows and Culling Strike checks, and verify smooth weapon-swap feel between your chosen Set 1 and Set 2 skills.",
+    "<b>No weapon locked yet:</b> this is an ascendancy/tree framework, not a finished PoB2 export. Pairing two weapon types (e.g. Bow or Crossbow opener into heavy Crossbow/Mace/Spear finisher) adds gearing cost for two strong weapons.",
+    "<b>Ascendancy points are tight:</b> picking [[Weapon Master]] + [[Judge, Jury, and Executioner]] + [[Witchbane]] + [[No Mercy]] leaves no slot for [[Pitiless Killer]] — in that layout grab Culling Strike from [[Heavy Contact]] (d=17), [[Marked for Death]] (d=19), or gloves (Deathblow, 1 ex), or drop Decimating Strike/No Mercy to keep [[Pitiless Killer]].",
+    "<b>[[Myris Uxor]] gives no Life or resistances:</b> cover Elemental/Chaos caps and Bleed/Poison answers on rare armour, rings, and belt."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Scales with two full weapon sets, but no PoB2 comparison run yet."
+  },
+  "provenance": {
+    "source": "wh-weapon-master-concept-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "gemini"
+  },
+  "revision": 1
+}

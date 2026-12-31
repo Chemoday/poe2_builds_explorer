@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-quad-blasphemy-buff-fortress",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Quad Blasphemy & Buff Fortress (600-Spirit Shaman)",
+  "short": "Spend huge Spirit on three or four curse auras and defensive buffs that replace empty charm slots.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "tech",
+  "secondaryCategories": [
+    "chaos",
+    "elemental"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Brief grounded in builds.sqlite (511 rows): 西哥的狗七號 (Shaman L96, 611 Spirit, 22.6k EHP) runs Triple Blasphemy + Withering Presence + Eternal Rage + Convalescence + persistent buff supports without a minion army (uses Alpha's Howl v2 and expensive jewels — not a starter budget proof, and Alpha's Howl v2 conflicts with Forgotten Warden via Packleader). Cached core uniques (2026-12-31, poe2scout exact): Forgotten Warden 2 ex, Bijouborne 2 ex, Threaded Light 1 ex, Doedre's Damning 2 ex, Windscream 8 ex, Prism Guardian 109.9 ex (alt helmet Alpha's Howl 81.7 ex); rares unpriced. Not tested in PoB2.",
+  "tags": [
+    "Off-Meta",
+    "600 Spirit",
+    "Blasphemy",
+    "Curses",
+    "Low Budget"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: 西哥的狗七號 (Shaman L96, 611 Spirit reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hxebnrrey-9775/%E8%A5%BF%E5%93%A5%E7%9A%84%E7%8B%97%E4%B8%83%E8%99%9F",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Blasphemy",
+    "Windscream",
+    "Prism Guardian",
+    "Forgotten Warden"
+  ],
+  "keyUniques": [
+    "Forgotten Warden",
+    "Bijouborne",
+    "Prism Guardian",
+    "Threaded Light",
+    "Windscream",
+    "Doedre's Damning"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Sacred Flow",
+    "Druidic Champion",
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Bijouborne",
+    "Sylvan's Effigy",
+    "Alpha's Howl",
+    "Prism Guardian",
+    "Threaded Light",
+    "Windscream",
+    "Doedre's Damning",
+    "Blasphemy",
+    "Temporal Chains",
+    "Enfeeble",
+    "Elemental Weakness",
+    "Despair",
+    "Withering Presence",
+    "Mysticism II",
+    "Eternal Rage",
+    "Cool Headed",
+    "Strong Hearted",
+    "Convalescence",
+    "Clarity II",
+    "Time of Need",
+    "Vitality II",
+    "Arctic Armour",
+    "Ghost Dance",
+    "Warm Blooded",
+    "Mana Remnants",
+    "Overwhelming Presence"
+  ],
+  "flow": [
+    [
+      "Stack 600+ Spirit",
+      "[[Sacred Flow]] (+40 per empty Charm slot) + [[Bijouborne]] (4 slots) + [[Forgotten Warden]] ([[Idol of Maxarius]]) + [[Sylvan's Effigy]]"
+    ],
+    [
+      "Double-radius curse wall",
+      "[[Blasphemy]] (Q20) turns 3-4 curses into instant auras; swap off [[Forgotten Warden]] for a rare chest if adding [[Alpha's Howl]] to double Presence radius"
+    ],
+    [
+      "Replace empty charms",
+      "[[Time of Need]] clears curses and elemental ailments; [[Cool Headed]], [[Strong Hearted]], and [[Warm Blooded]] halve Ignite/Shock/Freeze duration"
+    ],
+    [
+      "Damage from one spell",
+      "Any 1-button Spell scales via [[Druidic Champion]] ([[Eternal Rage]]), [[Mysticism II]], curses, and optional [[Threaded Light]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>Spirit budget (L19, 625 raw / ~565-585 with efficiency).</b> [[Blasphemy]] Q20 (+10% Reservation Efficiency) with 3 curses = 180 raw (~164 at Q20, ~139 with [[Prism Guardian]] +20% eff at 2,000 Life); 4th curse adds 60 raw (~46 with eff). [[Withering Presence]] 30 + [[Mysticism II]] 30 (+35% more Spell damage on full ES). [[Eternal Rage]] 100 + [[Cool Headed]] 15 + [[Strong Hearted]] 15. [[Convalescence]] 30 + [[Clarity II]] 20 (+50% mana regen). [[Time of Need]] 30 + [[Vitality II]] 40 (2%/s Life regen). [[Arctic Armour]] 30 + [[Ghost Dance]] 30 + [[Warm Blooded]] 15. [[Mana Remnants]] 30 + [[Overwhelming Presence]] 30.",
+    "<b>How to reach 4 curses.</b> Base 1 + [[Windscream]] v3 (grants Whispers of Doom and no activation delay) + 2x [[Doedre's Damning]] = 4 simultaneous [[Blasphemy]] curses (e.g. [[Temporal Chains]], [[Enfeeble]], [[Elemental Weakness]], [[Despair]]).",
+    "<b>Weapon 2 trade-off.</b> Holds either [[Prism Guardian]] (+50 Spirit, +1% Buff Reservation Efficiency per 100 max Life) for the full aura fortress, or [[Threaded Light]] (8-12% increased Spell Damage per 10 Spirit, counts reserved Spirit) for damage. On the [[Forgotten Warden]] starter line, use a rare Spirit helmet or trim buffs when dropping [[Prism Guardian]]; alternatively, drop [[Forgotten Warden]] for a rare chest to wear [[Alpha's Howl]] v2 (+60 Spirit, doubled Presence).",
+    "<b>[[Forgotten Warden]] stays on starter (0 Spirit, exclusive of [[Alpha's Howl]]).</b> [[Spirit Vessel]] fights independently with Lunar Assault Freeze, feeding [[Mana Remnants]] kills without spending Spirit on a minion army. It is a non-Pack Companion, so it cannot be worn alongside [[Alpha's Howl]] v2 (Packleader).",
+    "<b>Core prices (2026-12-31, poe2scout exact).</b> [[Forgotten Warden]] 2 ex, [[Bijouborne]] 2 ex, [[Threaded Light]] 1 ex, [[Doedre's Damning]] 2 ex, [[Windscream]] 8 ex, [[Prism Guardian]] 109.9 ex (mutually exclusive alt helmet [[Alpha's Howl]] 81.7 ex)."
+  ],
+  "caveats": [
+    "<b>[[Alpha's Howl]] v2 vs [[Forgotten Warden]] conflict:</b> v2 grants Packleader, which forbids non-Pack Companions (disabling [[Spirit Vessel]]) and prevents Companions from attacking unless Commanded or after a recent Melee Attack. Pick either [[Forgotten Warden]] + rare helmet, or a rare chest + [[Alpha's Howl]].",
+    "<b>Bleeding and Stun stay uncovered:</b> [[Time of Need]] removes curses and elemental ailments, not Bleeding or Stun, and empty Charm slots remove automatic charm saves.",
+    "<b>Do not double-count off-hands:</b> [[Prism Guardian]] and [[Threaded Light]] share the same Weapon 2 slot — trim [[Vitality II]] (40) or [[Overwhelming Presence]] (30) when swapping to [[Threaded Light]].",
+    "<b>No finished PoB2 export yet:</b> verify exact Spirit efficiency, resistances (two [[Doedre's Damning]] rings pressure caps), and main-spell choice in PoB2 before crafting."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 3,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "No PoB2 gear comparison run yet; multiple unique slots tighten resists."
+  },
+  "provenance": {
+    "source": "shaman-spirit-use-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "gemini"
+  },
+  "revision": 1
+}

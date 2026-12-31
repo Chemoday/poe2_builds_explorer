@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-explosive-transmutation-remnants",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Explosive Transmutation Remnant Cascade (630-Spirit Shaman)",
+  "short": "Generate every kind of Remnant while moving and detonate them with stacked Spirit damage buffs.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "elemental",
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Theory brief with partial live precedent in builds.sqlite (511 rows): 西哥的狗七號 (Shaman L96, 611 Spirit) links Explosive Transmutation + Spell Cascade + Cooldown Recovery II + Remnants of Kalguur + Abundant Remnants II as a secondary layer, and NafaryusDestiny (Shaman L98, 608 Spirit) runs Conflux + Eternal Rage + Remnants of Kalguur + Blasphemy. Full 630-Spirit setup not tested in PoB2 or in game. Cached core uniques (2026-12-31, poe2scout exact): Forgotten Warden 2 ex, Bijouborne 2 ex, Threaded Light 1 ex (mutually exclusive alt helmet Alpha's Howl 81.7 ex); rares unpriced.",
+  "tags": [
+    "Off-Meta",
+    "600 Spirit",
+    "Remnants",
+    "Trigger",
+    "Low Budget"
+  ],
+  "referenceLinks": [
+    {
+      "label": "poe.ninja: 西哥的狗七號 (links Explosive Transmutation + Remnants of Kalguur)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hxebnrrey-9775/%E8%A5%BF%E5%93%A5%E7%9A%84%E7%8B%97%E4%B8%83%E8%99%9F",
+      "kind": "ninja"
+    }
+  ],
+  "primaryIcons": [
+    "Explosive Transmutation",
+    "Remnants of Kalguur",
+    "Threaded Light",
+    "Elemental Conflux"
+  ],
+  "keyUniques": [
+    "Forgotten Warden",
+    "Bijouborne",
+    "Threaded Light"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Sacred Flow",
+    "Druidic Champion",
+    "Forgotten Warden",
+    "Spirit Vessel",
+    "Bijouborne",
+    "Threaded Light",
+    "Alpha's Howl",
+    "Explosive Transmutation",
+    "Remnants of Kalguur",
+    "Siphon Elements",
+    "Mana Remnants",
+    "Abundant Remnants II",
+    "Spell Cascade",
+    "Elemental Conflux",
+    "Trinity",
+    "Archmage",
+    "Eternal Rage",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Time of Need",
+    "Convalescence",
+    "Mysticism II",
+    "Remnant Attraction"
+  ],
+  "flow": [
+    [
+      "Spawn Remnants constantly",
+      "[[Remnants of Kalguur]], [[Siphon Elements]], and [[Mana Remnants]] drop Ward, Infusion, and Mana Remnants"
+    ],
+    [
+      "Walk to detonate",
+      "[[Explosive Transmutation]] triggers 5-charge [[Spell Cascade]] explosions whenever you pick up a Remnant"
+    ],
+    [
+      "Stack 4 big buffs",
+      "[[Elemental Conflux]], [[Trinity]], [[Archmage]], and [[Eternal Rage]] ([[Druidic Champion]]) scale the Spell pops"
+    ],
+    [
+      "[[Threaded Light]] multiplier",
+      "Reserved Spirit still counts for [[Threaded Light]] (confirmed in game), scaling both the explosions and your main spell"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why Explosive Transmutation scales here.</b> Its triggered skill (Transmutation Explosion, Data/Skills/other.lua) is tagged Spell, Area, Cascadable, Hit, and all five damage types — 14% base crit, 0.5 s cooldown, 5 stored uses, 129-194 base damage at L19. Both [[Threaded Light]] and [[Druidic Champion]] scale it, and [[Spell Cascade]] links directly.",
+    "<b>Exact Spirit budget (630 raw at L19).</b> Remnant package: [[Explosive Transmutation]] 30 + [[Remnants of Kalguur]] 30 + [[Siphon Elements]] 30 + [[Mana Remnants]] 30 = 120. Damage buffs: [[Elemental Conflux]] 60 (+58% more rotating element at L19) + [[Trinity]] 100 + [[Archmage]] 100 (4% extra Lightning per 100 max Mana) + [[Eternal Rage]] 100 = 360. Support/defence: [[Blasphemy]] + [[Elemental Weakness]] 60 + [[Time of Need]] 30 + [[Convalescence]] 30 + [[Mysticism II]] 30 = 150.",
+    "<b>Off-hand & Spirit note (choose one chest/helmet line).</b> Starter keeps [[Forgotten Warden]] (0 Spirit [[Spirit Vessel]] for Lunar Assault Freeze) + [[Bijouborne]] (4 empty Charm slots for [[Sacred Flow]]) + [[Threaded Light]] and a rare helmet (trim 1 buff if below 630 Spirit). Alternatively, swap off [[Forgotten Warden]] to a rare chest to wear [[Alpha's Howl]] v2 (+60 Spirit, doubled Presence).",
+    "<b>Core prices (2026-12-31, poe2scout exact).</b> [[Forgotten Warden]] 2 ex, [[Bijouborne]] 2 ex, [[Threaded Light]] 1 ex (mutually exclusive alt helmet [[Alpha's Howl]] 81.7 ex)."
+  ],
+  "caveats": [
+    "<b>[[Alpha's Howl]] v2 vs [[Forgotten Warden]] conflict:</b> v2 grants Packleader, which forbids non-Pack Companions (disabling [[Spirit Vessel]]) and keeps Companions passive unless Commanded or after a recent Melee Attack. Never equip both together.",
+    "<b>Runic Ward cost at L19 is 28 Ward per explosion</b> (30 at L20, 7 at L1). Test in game whether [[Remnants of Kalguur]] + [[Abundant Remnants II]] sustain it — and whether [[Spirit Vessel]] Freezes count as 'enemies you Immobilise'.",
+    "<b>Low base damage (129-194 at L19):</b> explosions rely on 14% crit, [[Spell Cascade]] overlap, and stacked buffs, so expect your main spell to carry single-target bosses.",
+    "<b>[[Siphon Elements]] has only 5% base chance per ailment:</b> pair with high hit/ailment frequency and [[Remnant Attraction]] pickup range.",
+    "<b>[[Archmage]] + [[Trinity]] tension:</b> Archmage spikes mana costs sharply and Trinity needs balanced elements (decay 10/s, loss 3/hit). Bleeding and Stun are uncovered with empty Charm slots."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 3,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 4
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 does not simulate Remnant spawn rate or pickup cadence."
+  },
+  "provenance": {
+    "source": "shaman-spirit-use-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2026-12-31",
+    "updatedBy": "gemini"
+  },
+  "revision": 1
+}
