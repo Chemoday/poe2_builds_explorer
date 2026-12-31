@@ -103,7 +103,8 @@
     "<b>Pinning helps twice.</b> Pin has to build up first, but a Pinned enemy cannot move for 3 s and counts as Immobilised for [[Finish Them]]: Rare threshold with [[Cull the Hordes]] rises from 28% to 32% before any stacks."
   ],
   "caveats": [
-    "<b>Rare monsters and bosses are unproven.</b> Before stacks a Rare must lose about 70% of its Life the normal way, a boss about 86%. We have no PoB2 build on a proper spell tree yet; a rough swap on a spear tree showed only 2-9k DPS. Do not buy into this for bosses.",
+    "<b>Not ready for T15 on cheap gear.</b> Before stacks a Rare must lose about 70% of its Life the normal way, a boss about 86%. Our draft in PoB2 (115-point tree through the culling nodes, no jewels, cheap rares) shows only 3-5k DPS with [[Bone Cage]] and 8-11k with His Vile Intrusion. That is far too slow for tough Rares.",
+    "<b>It is fragile.</b> The same draft has 12,500 EHP, 1,893 Life and survives a Physical Hit of about 3,400. It still missed 18% Cold Resistance, some attributes and 35 Spirit. The played [[Lightning Warp]] version uses a shield for a reason: start there if you want a safe character.",
     "<b>The highlight test decides everything.</b> With [[Myris Uxor]] and [[Pitiless Killer]] on, check that His Vile Intrusion highlights enemies at high Life and that the limit rises with [[Horror's Flight]] stacks.",
     "<b>Order of the opening Hit is unknown.</b> The game texts do not say if [[Judge, Jury, and Executioner]] acts before the cull check of the same Hit. Assume you need two Hits.",
     "<b>[[Lightning Coil]] costs 30-40% Lightning Resistance.</b> Replace it on rings and boots. Chaos Hits and all damage over time still ignore [[Sorcery Ward]].",
@@ -111,9 +112,9 @@
     "<b>[[Killjoy]] is the other glove choice, not an addition.</b> It might double both explosions, but you lose the +200% threshold from [[Horror's Flight]]."
   ],
   "profile": {
-    "dmg": 2,
-    "surv": 2,
-    "clear": 4,
+    "dmg": 1,
+    "surv": 1,
+    "clear": 3,
     "boss": 1,
     "budget": 4,
     "novelty": 4
@@ -122,7 +123,7 @@
     "value": null,
     "status": "not_calculable",
     "basis": null,
-    "note": "PoB2 does not model chained culls or corpse explosions, and no spell tree has been built yet."
+    "note": "PoB2 draft: 3-11k DPS, 12.5k EHP. Chained culls and corpse explosions are not modelled."
   },
   "provenance": {
     "source": "witchhunter-live-discussion-2026-12-31",
@@ -133,5 +134,5 @@
     "pobCodePath": null
   },
   "deepGuide": null,
-  "revision": 1
+  "revision": 2
 }
