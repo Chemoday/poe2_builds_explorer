@@ -145,7 +145,7 @@
   ],
   "caveats": [
     "<b>Test the four hits first.</b> With [[Thunderstep]] and [[Surefooted Sigil]] on, leap twice in place and count the shockwaves of the second landing. Four means it works. One means Agility does not count: sprint by hand and change the amulet.",
-    "<b>Then test Killjoy.</b> Count explosions over a few hundred kills with and without it. About 10% means no doubling: wear +2 Melee gloves, which give +37% damage for 4 chaos.",
+    "<b>Then test Killjoy.</b> Count explosions over a few hundred kills with and without it. About 10% means no doubling: wear +2 Melee gloves, which give +35% damage for 8 chaos.",
     "<b>Aftershocks need the enemy to stay.</b> They come after the first hit in the same place. Moving bosses will avoid some of them, so do not expect the full 600k.",
     "<b>Rage needs a start.</b> [[Rage III]] gives 5 per hit, so 54 Rage takes about 9 seconds of fighting. Between far packs it starts to fall after 4 seconds.",
     "<b>Watch [[Sorcery Ward]].</b> While it is empty, the starter falls to about 17k EHP and a 3.0k largest Physical Hit. Step back until it recharges.",
@@ -254,8 +254,8 @@
         "slot": "Gloves",
         "tier": "Core",
         "choice": "Killjoy",
-        "alt": "+2 Melee gloves with 138 Life, 4 chaos (RinKio259#6446): +37% damage per hit, no doubled explosions",
-        "notes": "1 ex with 90 Life (Oroboruz7#9619, 2026-12-31). This slot is the experiment of the build: test it, then decide. The +2 Melee pair needs 48 Intelligence, the starter has 33: move 3 attribute nodes."
+        "alt": "+2 Melee gloves with 115 Life, 8 chaos (xixiguai#2497): +35% damage per hit, no doubled explosions",
+        "notes": "1 ex with 90 Life (Oroboruz7#9619, 2026-12-31). This slot is the experiment of the build: test it, then decide. Take the +2 Melee pair on an Armour / Evasion base: pairs on an Intelligence base need 48 or more, and the starter has 33."
       },
       {
         "slot": "Weapon",
@@ -487,34 +487,44 @@
     ],
     "progression": [
       {
-        "tier": "First test",
-        "items": "[[Thunderstep]], [[Surefooted Sigil]], [[Leap Slam]] on any gear",
-        "result": "Count the hits per landing: four or one. About 75 ex for both items"
+        "tier": "1. Campaign to level 30",
+        "items": "Any mace Slam you like, then [[Leap Slam]] at gem level 7 (character level 22). Wear [[Surefooted Sigil]] from level 8 if you find one",
+        "result": "Not the build yet. Take [[Zealous Inquisition]] with the first ascendancy points"
       },
       {
-        "tier": "The bet",
-        "items": "[[Killjoy]] for 1 ex",
-        "result": "Count explosions over 200-300 kills. About 19% means doubling works, about 10% means it does not"
+        "tier": "2. Level 30: the switch",
+        "items": "[[Thunderstep]] with a level 19 skill, 4 chaos, and [[Surefooted Sigil]], 1 ex. Move [[Lightning Attunement]] and [[Elemental Armament II]] into [[Thunderous Impact]]",
+        "result": "[[Leap Slam]] is now your only attack button. Count the hits per landing here: 4 means the core works, 1 means you must sprint before a leap"
       },
       {
-        "tier": "Starter",
-        "items": "+3 mace with Rage, Targe, [[Decree of Acuity]], rares for 75% Elemental Resistances, two jewels, then the anoint",
-        "result": "PoB2 at level 97: 125k per hit on a boss, 197k in a pack, 37-43k EHP, 2,492 Life. About 1.7 div plus the anoint"
+        "tier": "3. Map entry, about level 65-75",
+        "items": "[[Decree of Acuity]], Targe, 75% Elemental Resistances, [[Rage III]] and [[Holy Descent]] on [[Leap Slam]]. Ascendancy: [[Pitiless Killer]], then [[Obsessive Rituals]] and [[Ceremonial Ablution]]",
+        "result": "Add [[Berserk]] only when your Life stays stable while you leap. No PoB2 numbers for this stage"
       },
       {
-        "tier": "If Killjoy fails",
-        "items": "+2 Melee gloves, 4 chaos",
-        "result": "172k per hit on a boss. Needs 48 Intelligence: move 3 attribute nodes"
+        "tier": "4. Starter (the PoB2 code, level 97), about 1.7 div plus the anoint",
+        "items": "[[Killjoy]], +3 Melee mace with +10 Rage, Death Mail with Life, two jewels, the Surrounded cluster, full Resistances",
+        "result": "125k per hit on a boss, 197k in a pack. EHP 37k and 43k. Test [[Killjoy]] now: 200-300 kills of normal monsters, about 19% explosions means keep it"
       },
       {
-        "tier": "Pure damage",
-        "items": "A second +3 mace with Rage and +2 Melee gloves",
-        "result": "296k per hit on a boss for about 80 ex, but EHP falls to 16k and you must replace 18% Fire and 22% Cold Resistance"
+        "tier": "5. If Killjoy fails, or for bosses",
+        "items": "+2 Melee gloves on an Armour / Evasion base, 8 chaos (xixiguai#2497)",
+        "result": "168k per hit on a boss, 264k in a pack (+35%), same EHP. You lose the doubled explosions"
       },
       {
-        "tier": "Later",
-        "items": "[[Medved's Felling]], +4 maces, level 20 boots",
-        "result": "Faster Rage, then +17% per skill level"
+        "tier": "6a. Tanky route, about 9 div",
+        "items": "Keep the shield. +4 Melee mace with +8 Rage (UniquePenguin#2559) and the +2 gloves",
+        "result": "193k per hit on a boss, 304k in a pack. EHP 39k and 44k"
+      },
+      {
+        "tier": "6b. Damage route, about 5 div",
+        "items": "Second +3 mace instead of the shield, +2 gloves with Fire and Cold Resistance (Zluka#5842, 5 div), a Life ring with three Resistances (mxdoom#1265, 1 chaos), body runes Desert and Robust",
+        "result": "303k per hit on a boss, 468k in a pack. EHP only 21-23k, 9k with an empty [[Sorcery Ward]], Chaos Resistance 24%"
+      },
+      {
+        "tier": "7. Up to about 20 div",
+        "items": "[[Medved's Felling]] on [[Leap Slam]], about 4 div. Route 6b also takes the +4 mace from 6a",
+        "result": "Rage fills faster. Route 6b with the +4 mace: 346k per hit on a boss, 535k in a pack"
       }
     ],
     "dontTake": [
@@ -528,5 +538,5 @@
       "Patch 1.0.0: [[Leap Slam]] got 0.65 seconds of added attack time, and [[Sorcery Ward]] is capped at 5,000. Older leap guides overstate both."
     ]
   },
-  "revision": 5
+  "revision": 6
 }
