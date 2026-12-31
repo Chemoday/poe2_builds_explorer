@@ -65,7 +65,8 @@
     "Sanguis Heroum",
     "Skeletal Warrior",
     "Withering Disintegration",
-    "Necromantle"
+    "Necromantle",
+    "Heartbound Loop"
   ],
   "flow": [
     [
@@ -90,13 +91,14 @@
     ]
   ],
   "mechanics": [
+    "<b>Confirmed in game (2026-12-31): the loop works.</b> You walk, [[Corpsewade]] blows up a skeleton, [[Despair]] is cast from [[Cast on Minion Death]] and Witchtoads come out of it. So a minion consumed through [[Sacrifice]] counts as Killed, and [[Doedre's Undoing]] works on a triggered curse. The weak point seen in play is slow skeleton revival.",
     "<b>Damage split (PoB2, level 92).</b> Only the toad explosion matters: <b>Dark Consequences</b> 33,290 average hit at 10 Withered, 25,892 at 5, 18,494 at 0. A <b>Skeletal Warrior Minion</b> punch is 6. [[Despair]] deals no damage. These are hits, not DPS: PoB2 models neither the trigger rate nor how many toads land.",
     "<b>Withered takes time to build.</b> With 20% quality and [[Chaos Mastery]], [[Withering Presence]] applies Withered about every 0.9 s; with [[Prolonged Duration II]] it lasts about 9.5 s. By calculation that reaches the 10 stacks PoB2 assumes after roughly 9 s next to the same enemy. At 0% quality it is only 5-6 stacks. So expect the 5-stack number on packs and the 10-stack number only on a boss you stay close to. Not tested in game. [[Withering Disintegration]] makes each stack also raise Chaos hit damage.",
     "<b>Why feed the trigger by walking.</b> Reviving Minions share one revive timer, and excess Energy is discarded. [[Corpsewade]] eats skeletons one at a time: one death, at most one [[Despair]].",
     "<b>Why Despair.</b> Trigger cost follows cast time: [[Despair]] 0.7 s = 70 Energy, a 2.4 s Comet = 240. Toads cannot refill the trigger: Energy cannot be gained from direct effects of Triggered Skills.",
     "<b>Rate (our 300 s simulation, not a game test).</b> 14 skeletons, 63% increased revival speed from the tree and [[Sacrifice]] 19 (41% slower revival) give 0.7 deaths per second at one step per 1.2 s and 0.9 at 0.6 s. The skeletons run out, then you wait for the shared timer. poe.ninja shows [[Decompose]] at 1.4-2.1 per second on three [[Corpsewade]] wearers, so steps should not be the limit.",
     "<b>Ceiling, only if all 12 toads of every cast hit:</b> about 0.16-0.20 M DPS with no Withered, 0.22-0.28 M at 5 stacks, 0.28-0.36 M at 10. Real damage will be lower.",
-    "<b>Faster revival (calculated).</b> [[Necromantle]] (about 1 ex, Minions Revive 50% faster) cuts the timer from 7.8 to 6.0 s: 0.83-1.02 casts per second with 14 skeletons instead of 0.69-0.91. The price is defence: EHP falls from 19,073 to 12,840 in PoB2. More skeletons help as much: without revival bonuses, going from 6 to 14 raises the rate from about 0.35 to 0.6.",
+    "<b>Faster revival, in order of value (calculated timers and rates).</b> 1) More skeletons: from 6 to 14 gives about 1.5-1.8 times the casts. 2) [[Restless Dead]] and its small nodes: with the 63% of this tree the timer drops from 12.7 to 7.8 s. 3) [[Necromantle]] (about 1 ex, Minions Revive 50% faster): 6.0 s, or 0.83-1.02 casts per second instead of 0.69-0.91; EHP falls from 19,073 to 12,840 in PoB2. 4) [[Sacrifice]] with 20% quality: 36% slower revival instead of 41%, 5.5 s together with the above. 5) <b>Gravedigger</b> (15% faster) for one damage notable: 2-5% less toad damage.",
     "<b>Spirit: 372.</b> [[Cast on Minion Death]] 30 + [[Sacrifice]] 60 + [[Withering Presence]] 30 + 14 skeletons (first two free, 20 for each other) 240 = 360. PoB2 prints only 120 because it does not count the skeletons.",
     "<b>Defence (PoB2).</b> EHP 19,073, maximum hit 9,489 Physical and 18,320 Chaos, Resistances 75/75/75/75, Life 2,087, ES 7,742, Mana 1,204. Attributes Str/Dex/Int 76/58/187; needed 17 ([[Corpsewade]]), 5 (one green support), 147 ([[Cast on Minion Death]] 19).",
     "<b>Infernalist nodes.</b> <b>Beidat's Will</b>: reserves 33% of Life, +1 maximum Spirit per 25 maximum Life. <b>Beidat's Hand</b>: reserves 33% of Life, +1 maximum ES per 8 maximum Life. <b>Altered Flesh</b>: 15% of Physical, 20% of Lightning and 20% of Cold Damage taken as Fire. With both Beidat nodes only about a third of your Life is unreserved.",
@@ -174,7 +176,7 @@
         "meta": "Level 19 · 60 Spirit · reserves in all weapon sets",
         "coreGems": [],
         "altGems": [],
-        "notes": "Without it [[Decompose]] cannot consume your skeletons. Drawback: minions revive 41% slower at level 19 (40% at 20)."
+        "notes": "Without it [[Decompose]] cannot consume your skeletons. Drawback: minions revive 41% slower at level 19; 20% quality lowers that to 36%, so quality comes before the last gem level."
       },
       {
         "name": "Withering Presence",
@@ -394,6 +396,7 @@
       }
     ],
     "dontTake": [
+      "[[Heartbound Loop]] for its 10-15% faster revival: it deals 300 Physical Damage to you on every minion death, and here a skeleton dies almost every second.",
       "[[Infernal Legion I]] on the skeletons: they burn, die and return in one pack; most of that Energy is wasted.",
       "Cast on Dodge instead of [[Cast on Minion Death]]: 2 Energy per metre, about 14 per roll, so one [[Despair]] takes five rolls.",
       "Rare boots with [[Decompose]]: they do not trigger by walking.",
