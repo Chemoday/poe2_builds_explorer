@@ -100,7 +100,8 @@
     "Thunderstep",
     "Wind Dancer",
     "Gloomform",
-    "Resonating Shield"
+    "Resonating Shield",
+    "Rune of Renown"
   ],
   "flow": [
     [
@@ -158,7 +159,7 @@
   ],
   "caveats": [
     "<b>No Runic Ward, no explosions.</b> The gem text says the wave does not trigger without enough Runic Ward. About 925 with the mace rune pays for about 29 waves, and natural regeneration pays for about 1.5 more per second. If packs stop exploding, the Ward is empty: add more of it or keep the gem at a lower level, where a wave is cheaper.",
-    "<b>Ancestral Cry may start slowly.</b> The author warns that without enough Fire damage you Ignite too rarely. He has far more of it than this starter, which has [[Herald of Ash]], [[Armour Explosion]] and one ring. If Glory builds slowly, a ring with more added Fire damage is the first upgrade.",
+    "<b>Ancestral Cry may start slowly.</b> The author warns that without enough Fire damage you Ignite too rarely. He has far more of it than this starter, which has [[Herald of Ash]], [[Armour Explosion]] and one ring. If Glory builds slowly, a ring with more added Fire damage is the first upgrade. The second is [[Rune of Renown]] in the gloves: 50% increased Glory generation, so about 34 kills instead of 50 by our arithmetic. The author also recommends a Glory rune there. It needs [[Treefingers]] that are not corrupted and have a socket.",
     "<b>A leap spends Runic Ward in one burst.</b> Every stunned enemy asks for its own wave, so about 29 survivors under one landing would empty the whole pool. Keep rolling after the leap to collect Remnants.",
     "<b>Leaping is slow with this mace.</b> About 0.53 landings per second and 71 Mana each. It opens the fight, it is not a button to spam.",
     "<b>An empty Runic Ward also means no safety net.</b> The same pool absorbs the blow that would kill you.",
@@ -552,5 +553,5 @@
       "[[Resonating Shield]] as the trigger: it hits with the shield, not with the mace, so the [[Marohi Erqi]] stun should not apply."
     ]
   },
-  "revision": 4
+  "revision": 5
 }
