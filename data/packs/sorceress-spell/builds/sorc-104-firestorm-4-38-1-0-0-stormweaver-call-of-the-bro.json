@@ -3,8 +3,8 @@
   "id": "sorc-104-firestorm-4-38-1-0-0-stormweaver-call-of-the-bro",
   "legacyId": 104,
   "kind": "build",
-  "title": "Firestorm (4/38, 1.0.0 buff!): Stormweaver and Call of the Brotherhood",
-  "short": "Feed Firestorm all three Infusion types and it becomes wider and adds lightning and ice bolts.",
+  "title": "Firestorm Stormweaver: Call of the Brotherhood CI Build",
+  "short": "Collect three Elemental Infusions, drop a huge Firestorm, and freeze enemies so Cast on Elemental Ailment calls Comets.",
   "classes": [
     "Sorceress"
   ],
@@ -19,211 +19,498 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "builds.sqlite (n=4: 3 Stormweaver, 1 Varashta). Patch 1.0.0 buffed Firestorm (111–167 → 133–200 at L20) and Ice Bolts.",
+  "statusNote": "Live ladder 2027-01-01 (Softcore Trade): 3,718 of 5,417 Stormweavers use Firestorm, 2,212 (41% of Stormweavers) with Call of the Brotherhood. The PoB2 starter follows their common choices; its damage is per hit only, with no proven DPS.",
   "tags": [
-    "Meta #4",
+    "Meta",
     "1.0.0 Buff",
     "3-Infusion",
-    "Lv97"
+    "Chaos Inoculation"
   ],
   "primaryIcons": [
     "Firestorm",
     "Call of the Brotherhood",
-    "Lundara's Gale"
+    "Comet"
   ],
   "keyUniques": [
     "Call of the Brotherhood",
+    "Nascent Hope",
     "The Whispering Ice",
-    "Zarokh's Refrain",
-    "Zarokh's Revolt",
-    "Uhtred's Constellation",
     "Byrnabas",
-    "Beira's Anguish"
+    "Lavianga's Spirits"
   ],
   "entities": [
-    "Stormweaver",
-    "Disciple of Varashta",
-    "Firestorm",
-    "The Whispering Ice",
-    "Icestorm",
-    "Heart of Ice",
-    "Elemental Storm",
-    "Tempest Caller",
-    "Multiplying Squalls",
-    "Refracted Infusion",
-    "Storm's Recollection",
-    "Zarokh's Refrain",
-    "Zarokh's Revolt",
-    "Lundara's Gale",
-    "Morrigan's Insight",
-    "Uhtred's Constellation",
-    "Call of the Brotherhood",
-    "Elemental Equilibrium",
-    "Byrnabas",
+    "Atziri's Communion",
     "Beira's Anguish",
-    "Splintering Ice",
-    "Frost Wall",
-    "Mind Over Matter",
+    "Boundless Energy II",
+    "Byrnabas",
+    "Call of the Brotherhood",
+    "Cast on Elemental Ailment",
     "Chaos Inoculation",
+    "Cold Attunement",
+    "Cold Inhibitor",
+    "Comet",
+    "Concentrated Area",
+    "Considered Casting",
+    "Convalescence",
+    "Cooldown Recovery II",
+    "Disciple of Varashta",
     "Dominion",
-    "Thin Ice",
-    "Kalandra's Touch",
-    "Nascent Hope",
-    "The Fall of the Axe",
+    "Elemental Equilibrium",
+    "Elemental Focus",
+    "Elemental Weakness",
+    "Execute III",
+    "Fire Attunement",
+    "Fire Inhibitor",
+    "Fire Mastery",
+    "Firestorm",
+    "Freeze",
+    "Frost Bomb",
+    "Greater Iron Rune",
+    "Heart of Ice",
+    "Heart of the Well",
+    "Heavy Snows",
+    "Hedgewitch Assandra's Rune of Wisdom",
+    "Ice Bite II",
+    "Icestorm",
     "Lavianga's Spirits",
+    "Lightning Inhibitor",
+    "Mageblood",
+    "Mind Over Matter",
+    "Nascent Hope",
+    "Orb of Storms",
+    "Overabundance II",
     "Pale Sovereign's Demand",
-    "Pure Energy",
-    "Raw Power",
-    "Dampening Shield",
-    "Instruments of Power",
-    "Barya of Navira",
-    "Navira's Well",
-    "The Fourth Teaching"
+    "Perfect Iron Rune",
+    "Prolonged Duration II",
+    "Refracted Infusion",
+    "Rising Tempest",
+    "Ritualistic Curse",
+    "Saqawal's Rune of the Sky",
+    "Shaper of Storms",
+    "Short Fuse II",
+    "Sigil of Power",
+    "Snap",
+    "Spark",
+    "Spell Cascade",
+    "Storm's Recollection",
+    "Stormweaver",
+    "Strike Twice",
+    "The Fall of the Axe",
+    "The Whispering Ice",
+    "Thin Ice",
+    "Uhtred's Rite",
+    "Zarokh's Refrain"
   ],
   "flow": [
     [
+      "Frost Bomb",
+      "Exposure, then a Fire Infusion with [[Elemental Equilibrium]]"
+    ],
+    [
+      "Orb of Storms",
+      "Leaves a Cold Infusion; [[Refracted Infusion]] adds another type"
+    ],
+    [
       "Firestorm",
-      "1.0.0 damage buff (133–200 Lv20) + consumes ALL 3 Infusion types!"
+      "Consumes all three: wider, faster, harder, with extra bolts"
     ],
     [
-      "Icestorm",
-      "On the Lv97 Stormweaver it comes with [[Lundara's Gale]] + [[Zarokh's Revolt]]"
-    ],
-    [
-      "Call of the Brotherhood",
-      "MrTitan_Sorc variant: 100% Lightning→Cold + [[Elemental Equilibrium]]"
-    ],
-    [
-      "Elemental Storm",
-      "[[Morrigan's Insight]] + <code>Shock</code> finishes single targets"
+      "Comet",
+      "Freeze with [[Spark]] and [[Cast on Elemental Ailment]] triggers it"
     ]
   ],
   "mechanics": [
-    "Patch <b>1.0.0</b> raised the base of [[Firestorm]] (<code>111–167 → 133–200</code> at Lv20) and Ice Bolts (<code>27–40 → 32–48</code> at Lv11). It consumes all 3 Infusion elements: Fire (radius), Lightning (bolts), Cold (ice bolts).",
-    "<b>只會玩法師</b> ([[Stormweaver]] Lv97): 24,699 EHP, <b>10,676 ES</b>, [[The Whispering Ice]] + <code>Mageblood</code>, [[Firestorm]] with [[Zarokh's Refrain]], [[Icestorm]] with [[Lundara's Gale]] + [[Zarokh's Revolt]], [[Frost Wall]] with [[Uhtred's Constellation]], <code>Trinity</code> with <code>Atziri's Communion</code> + <code>Atmospheric Mana</code>.",
-    "<b>MrTitan_Sorc</b> ([[Disciple of Varashta]] Lv92): 18,747 EHP, 6,702 ES, CI, [[Call of the Brotherhood]] + [[Elemental Equilibrium]] + [[Byrnabas]] (<code>Storm Caster</code>). <b>BeatRox</b> ([[Stormweaver]] Lv94): CI + [[Mind Over Matter]] + [[Splintering Ice]] on [[Frost Wall]]."
+    "[[Firestorm]] consumes all three Infusions. Fire: +1.5 m storm radius, 100% increased bolt frequency and 100% more damage. Lightning: lightning bolts. Cold: ice bolts. One storm at a time, 6 s base duration, one hit per enemy every 0.15 s.",
+    "Patch <b>1.0.0</b> buffed [[Firestorm]]: Fire <code>31–47 → 37–56</code> at gem level 11 and <code>111–167 → 133–200</code> at level 20; Ice Bolts <code>27–40 → 32–48</code> at level 11.",
+    "[[Call of the Brotherhood]] converts 100% of Lightning Damage to Cold, so [[Spark]] and [[Orb of Storms]] can Freeze and feed [[Cast on Elemental Ailment]]. Removing it cut the PoB2 lightning-bolt hit by about 12%.",
+    "[[Elemental Equilibrium]]: Lightning Remnants appear instead of Fire, Cold instead of Lightning, Fire instead of Cold. [[Refracted Infusion]]: collecting an Infusion gives another, different one. [[Storm's Recollection]]: Remnants are collected from 50% further and reappear once after 3 s.",
+    "[[Strike Twice]]: two Shocks on a target, 25% less Shock magnitude. [[Shaper of Storms]]: all damage from Hits contributes to Chill magnitude and Shock chance. Patch <b>1.0.1</b> merged Shaper of Winter into it and connected it to [[Heavy Snows]] and [[Strike Twice]].",
+    "PoB2 average hit of the starter (level 92, frozen and exposed target, one hit, not DPS): [[Comet]] Fire-Infused 100,884, [[Comet]] 53,309, [[Snap]] 61,762, [[Firestorm]] lightning bolt 24,575, ice bolt 18,972, fire bolt 18,871 plus 3,200/s Ignite, [[Orb of Storms]] 10,779, [[Spark]] 8,526. Comet is the big hit; Firestorm is the many-hit area damage. PoB2 knows neither the trigger rate nor how many bolts overlap.",
+    "A Disciple of Varashta version with [[Byrnabas]] exists (MrTitan_Sorc, level 92: 18,747 EHP, 6,702 ES). It is one sampled character and this card's PoB2 code does not model it."
   ],
   "caveats": [
-    "Without [[Refracted Infusion]] / [[Siphon Elements]] / [[Frost Bomb]] the storm does not collect all 3 Infusion types and loses most of its power.",
-    "[[Stormweaver]] has a lower median EHP than [[Disciple of Varashta]] (18.4k vs 25.4k in the snapshot)."
+    "No [[Frost Bomb]] exposure or Freeze: the PoB2 Firestorm hit drops by about 35%.",
+    "[[Spark]] consumes Cold Infusions and a triggered [[Comet]] consumes Fire Infusions: cast [[Firestorm]] first after collecting.",
+    "Mana is the fuel: [[Firestorm]] costs 147 at level 20 against about 800 maximum Mana in the starter.",
+    "The maximum Physical hit is only about 6,700; [[Chaos Inoculation]] does nothing against it.",
+    "Rare prices were not checked; Trade2 was not queried."
   ],
   "profile": {
     "dmg": 4,
     "surv": 3,
     "clear": 4,
     "boss": 3,
-    "budget": 4,
+    "budget": 3,
     "novelty": 1
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "migration",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-104-firestorm-4-38-1-0-0-stormweaver-call-of-the-bro.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/sorc-104-firestorm-4-38-1-0-0-stormweaver-call-of-the-bro.txt",
+    "buildFile": "sorc-104-firestorm-4-38-1-0-0-stormweaver-call-of-the-bro.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Firestorm",
+        "role": "Main area damage",
+        "meta": "Cast by hand",
+        "coreGems": [
+          "Concentrated Area",
+          "Considered Casting",
+          "Rising Tempest",
+          "Prolonged Duration II",
+          "Fire Mastery"
+        ],
+        "altGems": [
+          "Zarokh's Refrain"
+        ],
+        "notes": "[[Concentrated Area]]: 30% more area damage, 50% less area (removing it lost about 23% of the hit; swap it out if coverage matters more). [[Considered Casting]]: 35% more, 15% less Cast Speed. [[Rising Tempest]]: 12% more per Elemental type used in the last 8 s. [[Prolonged Duration II]]: 35% more duration. [[Fire Mastery]]: +1 level. [[Zarokh's Refrain]] echoes but adds a cooldown."
+      },
+      {
+        "name": "Comet",
+        "role": "Biggest hit, triggered",
+        "meta": "Inside [[Cast on Elemental Ailment]] (Spirit 100), weapon set 1",
+        "coreGems": [
+          "Boundless Energy II",
+          "Spell Cascade",
+          "Rising Tempest"
+        ],
+        "altGems": [
+          "Energy Retention",
+          "Efficiency II"
+        ],
+        "notes": "[[Boundless Energy II]]: 45% increased Energy. [[Spell Cascade]]: extra Comets to both sides of the target. Fire-Infused radius 3.4 m instead of 2.8 m. Gains 10 Energy per Power of enemies you Freeze."
+      },
+      {
+        "name": "Spark",
+        "role": "Freeze applier",
+        "meta": "Spam between Firestorms",
+        "coreGems": [
+          "Ice Bite II",
+          "Freeze",
+          "Considered Casting",
+          "Rising Tempest"
+        ],
+        "altGems": [],
+        "notes": "Converted to Cold by [[Call of the Brotherhood]]. [[Freeze]]: 50% more Freeze buildup. [[Ice Bite II]]: Freezing grants 30% of damage as extra Cold for a while. Consumes a Cold Infusion to fire a circle of sparks."
+      },
+      {
+        "name": "Orb of Storms",
+        "role": "Infusion and ailments",
+        "meta": "Place before the fight",
+        "coreGems": [
+          "Unleash",
+          "Overabundance II",
+          "Considered Casting",
+          "Rising Tempest"
+        ],
+        "altGems": [],
+        "notes": "Leaves a Lightning Remnant when it expires, Cold with [[Elemental Equilibrium]]. [[Overabundance II]] raises the Limit but shortens duration."
+      },
+      {
+        "name": "Snap",
+        "role": "Consumes Freeze, Ignite or Shock",
+        "meta": "On frozen packs",
+        "coreGems": [
+          "Considered Casting",
+          "Rising Tempest",
+          "Ice Bite II",
+          "Execute III"
+        ],
+        "altGems": [],
+        "notes": "Leaves a Remnant. It has no cooldown since 1.0.0 and 0.75 s cast time (was 0.5 s). [[Execute III]] only works on Low Life targets."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure and Infusion",
+        "meta": "On cooldown",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Short Fuse II",
+          "Spell Cascade",
+          "Abundant Remnants II",
+          "Mobility"
+        ],
+        "altGems": [
+          "Potent Exposure"
+        ],
+        "notes": "[[Short Fuse II]]: 80% less detonation time, 30% less damage; fine for a utility skill. Keep it at gem level 18+ for level 82 maps."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse",
+        "meta": "Before packs and bosses",
+        "coreGems": [
+          "Heightened Curse",
+          "Ritualistic Curse",
+          "Cursed Ground",
+          "Expand",
+          "Spell Cascade"
+        ],
+        "altGems": [
+          "Efficiency II"
+        ],
+        "notes": "Level 17 stops working at enemy level 78: use 18+. [[Ritualistic Curse]] makes the curse take 30% longer to apply."
+      },
+      {
+        "name": "Mana Tempest",
+        "role": "Empower your spells",
+        "meta": "Step in when dumping Mana",
+        "coreGems": [
+          "Arcane Surge",
+          "Mobility",
+          "Cooldown Recovery II",
+          "Lightning Mastery"
+        ],
+        "altGems": [],
+        "notes": "Drains Mana while you stand in it; leave before you run dry."
+      },
+      {
+        "name": "Sigil of Power",
+        "role": "Damage buff from the staff",
+        "meta": "Level 19 on the Chiming Staff",
+        "coreGems": [
+          "Uhtred's Rite",
+          "Magnified Area II",
+          "Second Wind III",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Stand in it and spend Mana to raise its stages."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana sustain",
+        "meta": "Spirit 30, always on",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II"
+        ],
+        "altGems": [
+          "Remnant Potency"
+        ],
+        "notes": "Kills on ailing enemies can drop Mana Remnants."
+      },
+      {
+        "name": "Siphon Elements",
+        "role": "More Infusions",
+        "meta": "Spirit 30, always on",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II"
+        ],
+        "altGems": [],
+        "notes": "Chance to create an Infusion Remnant on Freeze, Shock or Ignite. Spirit: 160 of 204 used; the 44 left fit [[Convalescence]] (30, Energy Shield recharge button)."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Ring 1",
+        "tier": "Core, buy first",
+        "choice": "[[Call of the Brotherhood]] (1 ex)",
+        "alt": "—",
+        "notes": "100% Lightning to Cold conversion. Price: poe2scout cache, 2027-01-01."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "Core",
+        "choice": "Rare Chiming Staff: +2 levels of all Spell Skills, extra Cold damage, 72% more Spell Damage, Cast Speed, Freeze buildup",
+        "alt": "+3 Fire Spell levels (+12% Firestorm hit) or +3 Cold (+12% Comet hit)",
+        "notes": "Grants [[Sigil of Power]] (level 19 here). Runes: [[Saqawal's Rune of the Sky]] (25 ex) + [[Greater Iron Rune]] (3 ex). Price of the staff not checked."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Core",
+        "choice": "Rare Enlightened Robe: Energy Shield, +52 Spirit, Cold Resistance, Stun Threshold, reduced Ignite duration",
+        "alt": "—",
+        "notes": "Needs 121 Int. Two [[Greater Iron Rune]]. Not priced."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Rare Solar Amulet: Spirit implicit, +40 Spirit, +1 Spell levels; anoint [[Dominion]]",
+        "alt": "[[Thin Ice]] anoint: +8% Firestorm hit on a frozen target",
+        "notes": "Dominion: Contempt + Suffering + Isolation (57% of Firestorm users). Thin Ice: Suffering + Ire + Greed. Emotion prices not checked."
+      },
+      {
+        "slot": "Helmet / Gloves / Boots",
+        "tier": "Energy Shield and Resistances",
+        "choice": "Ancestral Tiara, Vaal Gloves (Runeforged), Sekhema Sandals: Energy Shield, Fire, Cold and Lightning Resistance, 25% Movement Speed",
+        "alt": "—",
+        "notes": "Int needed: 115, 94, 108. Starter reaches 75/75/75. Chaos Resistance is irrelevant with CI."
+      },
+      {
+        "slot": "Ring 2 / Belt",
+        "tier": "Fill",
+        "choice": "Rare Prismatic Ring and Utility Belt with 2 Charm Slots: Resistances, Mana, damage",
+        "alt": "[[Byrnabas]] (5 ex, cached)",
+        "notes": "Not priced."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Safety",
+        "choice": "[[Nascent Hope]] (9 ex)",
+        "alt": "[[Beira's Anguish]] (1 ex) against Ignite; [[The Fall of the Axe]] (394 ex)",
+        "notes": "Nascent Hope answers Freeze and starts ES recharge; 61% of Firestorm users wear it."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Later",
+        "choice": "None in the starter",
+        "alt": "[[The Whispering Ice]] (10 ex): [[Heart of Ice]] and [[Icestorm]]",
+        "notes": "Needs 114 Int. Its item stats count only while set 2 is active. Skill level rolls 1–20: buy a high one."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Sockets empty in the starter",
+        "alt": "[[Heart of the Well]] (50 ex), [[Pale Sovereign's Demand]] (10.5 div)",
+        "notes": "Both have random mods; the cached price is that of a poor copy."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early travel",
+        "goal": "Energy Shield and Spell Damage",
         "nodes": [
           {
             "name": "Pure Energy",
             "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "note": "30% increased maximum Energy Shield, +10 Intelligence"
           },
           {
             "name": "Raw Power",
             "distance": "d=5",
-            "note": "20% increased Spell Damage / +10 to Intelligence"
+            "note": "20% increased Spell Damage, +10 Intelligence"
           },
           {
             "name": "Dampening Shield",
             "distance": "d=7",
-            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+            "note": "More ES, part of it added to Stun and Ailment Threshold"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "8 points in the order of need",
+        "nodes": [
+          {
+            "name": "Storm's Recollection",
+            "distance": "Ascendancy",
+            "note": "Remnants from further away, reappear once; 94% of Firestorm users"
+          },
+          {
+            "name": "Refracted Infusion",
+            "distance": "Ascendancy",
+            "note": "Each Infusion collected gives a second type; 91%"
+          },
+          {
+            "name": "Strike Twice",
+            "distance": "Ascendancy",
+            "note": "Two Shocks, 25% less Shock magnitude; 80%"
+          },
+          {
+            "name": "Shaper of Storms",
+            "distance": "Ascendancy",
+            "note": "All Hit damage helps Chill and Shock; 77%"
+          }
+        ]
+      },
+      {
+        "stage": "Switch to CI",
+        "goal": "Take these once Energy Shield gear is ready",
+        "nodes": [
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Life becomes 1; immune to Chaos damage and Bleeding; 62% of Firestorm users"
           },
           {
             "name": "Elemental Equilibrium",
             "distance": "d=16",
-            "note": "Create Lightning Infusion Remnants instead of Fire; Create Cold Infusion Remnants instead of Lightning; Create Fire Infusion Remnants instea…"
-          },
+            "note": "Shifts Remnant types; 61%. The exported code paths to it through one attribute node"
+          }
+        ]
+      },
+      {
+        "stage": "Anoint",
+        "goal": "Do not path to these",
+        "nodes": [
           {
-            "name": "Chaos Inoculation",
-            "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+            "name": "Dominion",
+            "distance": "Anoint",
+            "note": "66% less effect of Archon Buffs, no recovery period after losing one"
           },
           {
             "name": "Thin Ice",
-            "distance": "d=17 · Anoint",
-            "note": "Anoint: Suffering → Ire → Greed — 50% increased Damage with Hits against Frozen Enemies / 20% increased Freeze Buildup"
-          }
-        ]
-      },
-      {
-        "stage": "Observed reference snapshot (MrTitan_Sorc, Disciple of Varashta L92)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b18): 101,832 Combined DPS, 18,747 EHP (1 Life / 6,702 ES, 166 Spirit).",
-        "nodes": [
-          {
-            "name": "Instruments of Power",
-            "distance": "Ascendancy",
-            "note": "Allocated on MrTitan_Sorc (Firestorm)."
-          },
-          {
-            "name": "Barya of Navira",
-            "distance": "Ascendancy",
-            "note": "Allocated on MrTitan_Sorc (Firestorm)."
-          },
-          {
-            "name": "Navira's Well",
-            "distance": "Ascendancy",
-            "note": "Allocated on MrTitan_Sorc (Firestorm)."
-          },
-          {
-            "name": "The Fourth Teaching",
-            "distance": "Ascendancy",
-            "note": "Allocated on MrTitan_Sorc (Firestorm)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Pure Energy",
-            "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "distance": "d=17",
+            "note": "Anoint alternative: 50% increased damage against Frozen, 20% increased Freeze buildup"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any caster staff. Level with [[Spark]], [[Frost Bomb]] and [[Orb of Storms]]; add [[Elemental Weakness]] (level 23), [[Firestorm]] and [[Comet]] (level 42).",
+        "result": "Stay on Life; no CI yet. Keep Resistances up."
+      },
+      {
+        "tier": "Map entry",
+        "items": "[[Call of the Brotherhood]] 1 ex, [[Nascent Hope]] 9 ex, [[Saqawal's Rune of the Sky]] 25 ex, [[Uhtred's Rite]] 79 ex, cheap runes, rares not priced. [[Cast on Elemental Ailment]] from level 59. Known items: about 0.4 div (cache, 2027-01-01).",
+        "result": "Watch Int 155, Fire/Cold/Lightning 75%, Spirit 160. Switch to CI only with about 6,000+ ES: the starter has 6,641 ES and 15,712 EHP."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better staff levels first, then Spirit and ES rares (prices not checked). [[Lavianga's Spirits]] 566 ex for Mana, [[The Whispering Ice]] 10 ex on set 2.",
+        "result": "Mana stops being the limit. The Whispering Ice needs 114 Int."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Pale Sovereign's Demand]] 3621 ex (10.5 div, random affinities), [[Heart of the Well]] 50 ex, [[The Fall of the Axe]] 394 ex, [[Perfect Iron Rune]] 626 ex.",
+        "result": "Damage and comfort; not measured in PoB2. [[Mageblood]] (645 div) is a chase item, not a plan."
+      }
+    ],
+    "dontTake": [
+      "[[Fire Inhibitor]], [[Cold Inhibitor]], [[Lightning Inhibitor]] on [[Firestorm]]: they stop it consuming Infusions.",
+      "[[Fire Attunement]] or [[Cold Attunement]] on [[Firestorm]]: they cut the other bolt types by 50%.",
+      "[[Elemental Focus]] on [[Spark]]: no ailments, so no Energy for Comets.",
+      "[[Saqawal's Rune of the Sky]] together with [[Hedgewitch Assandra's Rune of Wisdom]]: they share a limit of one.",
+      "[[Mind Over Matter]]: 50% less Mana recovery in a Mana-hungry build; only 4% take it.",
+      "[[Cooldown Recovery II]] on [[Icestorm]] (seen on the reference player): the game data says it cannot support it.",
+      "Copying the reference player's cost: [[Mageblood]] and [[Atziri's Communion]] are hundreds of div. Odd reference mods (such as Resistance reduction in your Storms on a ring) have an unverified source."
+    ]
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: MrTitan_Sorc (Disciple of Varashta L92)",
-      "url": "https://poe.ninja/poe2/pob/34b18",
-      "kind": "pob"
-    },
-    {
-      "label": "poe.ninja: 只會玩法師 (Stormweaver L97)",
+      "label": "poe.ninja: 只會玩法師",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/gldmyin-6061/%E5%8F%AA%E6%9C%83%E7%8E%A9%E6%B3%95%E5%B8%AB",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: MrTitan_Sorc (Disciple of Varashta L92)",
+      "label": "poe.ninja: BeatRox (Stormweaver, CI)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BeatRock82-0006/BeatRox",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: MrTitan_Sorc (Varashta, Call of the Brotherhood)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/MrTitan-7839/MrTitan_Sorc",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: BeatRox (Stormweaver L94)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/BeatRock82-0006/BeatRox",
-      "kind": "ninja"
+      "label": "Proximate PoB2: MrTitan_Sorc (Disciple of Varashta L92)",
+      "url": "https://poe.ninja/poe2/pob/34b18",
+      "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth sits in rare staff levels, Spirit and random jewels; no +20 div run was made."
+  }
 }

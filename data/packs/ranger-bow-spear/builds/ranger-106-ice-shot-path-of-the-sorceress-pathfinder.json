@@ -3,8 +3,8 @@
   "id": "ranger-106-ice-shot-path-of-the-sorceress-pathfinder",
   "legacyId": 106,
   "kind": "build",
-  "title": "Ice Shot via Path of the Sorceress (Pathfinder, 12%)",
-  "short": "Ice Shot without a Deadeye: a Pathfinder enters the Sorceress tree, gains extra points and shoots on the move.",
+  "title": "Ice Shot Pathfinder: The Flame of Hope Blazing Vortex Build",
+  "short": "Drop a Blazing Vortex, swap to your own bow and fire Ice Shot into it: the vortex throws copies of your arrows while your Pathfinder keeps moving.",
   "classes": [
     "Ranger"
   ],
@@ -19,17 +19,17 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Ice Shot 477/3,916 Pathfinder (12.2%); 87% take Path of the Sorceress (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "Live ladder (poe.ninja, softcore trade, read 2027-01-01): Ice Shot 510 of 3,478 Pathfinder (15%), Ice Shot with The Flame of Hope 473 (14%). PoB2 starter at level 92, average hit per hit, not DPS: Ice Shot arrow 13,739, Snipe Icy Blast 149,834; EHP 33,388. Vortex copies and shard overlap are not modelled. Rare prices and Trade2 not checked; not tested in game.",
   "tags": [
-    "Pathfinder Meta #3",
     "Cold",
     "Bow",
-    "Attribute Nodes"
+    "Weapon Swap",
+    "Path of the Sorceress"
   ],
   "primaryIcons": [
     "Ice Shot",
     "The Flame of Hope",
-    "Path of the Sorceress"
+    "Blazing Vortex"
   ],
   "keyUniques": [
     "The Flame of Hope"
@@ -54,141 +54,414 @@
     "Ice Bite II",
     "Fork",
     "Rapid Attacks II",
-    "Endless Munitions",
-    "Gathering Winds",
-    "Projectile Proximity Specialisation",
     "Avatar of Fire",
     "Blur",
     "Honed Instincts",
     "Material Solidification",
     "Inner Faith",
-    "Zarokh's Gift"
+    "Morior Invictus",
+    "Heart of the Well",
+    "Pale Sovereign's Demand",
+    "Durability II",
+    "Multishot II",
+    "Herald of Ice"
   ],
   "flow": [
     [
-      "Path Seeker → Path of the Sorceress",
-      "Opens the Sorceress start and gives 4 passive points"
+      "Blazing Vortex (weapon set I)",
+      "Cast it from [[The Flame of Hope]]"
     ],
     [
-      "Traveller's Wisdom",
-      "Attribute nodes give Damage, defences or Cost Efficiency instead"
+      "Swap to your own bow (set II)",
+      "The Flame of Hope turns everything you shoot into Fire only"
     ],
     [
-      "The Flame of Hope",
-      "[[Blazing Vortex]] copies arrows (92%)"
+      "Ice Shot into the Vortex",
+      "It sucks in arrows and spits out a ring of copies"
     ],
     [
-      "Ice Shot + Herald of Ice",
-      "Freeze and Shatter clear while moving"
+      "Freeze, then Snipe",
+      "A Perfect Timing Snipe consumes Freeze for the Icy Blast"
     ]
   ],
   "mechanics": [
-    "Ascendancy: [[Relentless Pursuit]] 99%, [[Path Seeker]] 96%, [[Running Assault]] 95%, [[Path of the Sorceress]] 87%, [[Traveller's Wisdom]] 72%.",
-    "[[Ice Shot]] links: [[Elemental Armament II]] 97%, [[Ice Bite II]] 86%, [[Execute III]] 56%, [[Fork]] 49%, [[Rapid Attacks II]] 41%.",
-    "Compared with Deadeye you lose [[Endless Munitions]], [[Gathering Winds]] and [[Projectile Proximity Specialisation]]; in return you get slow immunity, a smaller movement penalty and access to ES nodes.",
-    "<b>JieozuCW</b> (L99): 87.3k EHP, 3,978 ES, 220 Spirit, 67% Chaos Res, with Morior Invictus, Mageblood and [[Arcane Archery]]."
+    "<b>Two bows.</b> Set I holds [[The Flame of Hope]] and only [[Blazing Vortex]] is bound to it. Set II holds a rare bow and quiver for everything else. [[The Flame of Hope]] grants [[Avatar of Fire]] (75% of Damage converted to Fire, no non-Fire damage): in PoB2, shooting [[Ice Shot]] from it costs 65% of the arrow hit.",
+    "<b>Vortex.</b> Arrows fired into it are sucked in and come out as a ring of copies that travel up to 6 metres. It copies 3 projectiles before it runs out, [[Durability II]] lets it be hit 3 more times. Cooldown 8 s, 4.42 s in the PoB2 setup.",
+    "<b>Damage split</b> (PoB2 average hit, target Frozen): Ice Shot arrow 13,739, each shard 13,520 (7 shards), Snipe Icy Blast 149,834, Snipe explosion 96,751, Snipe arrow 4,400, Vortex impact 1,973. Ice Shot clears; Snipe is the boss hit. This is not DPS: attack rate, copies, overlap and Barrage repeats are not added up. The saved code shows 11,467 for the arrow and 11,322 for a shard: while [[Projected Mirage]] holds [[Ice Shot]] with [[Elemental Armament II]] too, PoB2 does not count that support for your own Ice Shot. The Ice Shot figures here were measured with the mirage's Ice Shot removed.",
+    "<b>Ascendancy</b> (ladder): [[Relentless Pursuit]] 99% (speed unaffected by Slows), [[Path Seeker]] 97% into [[Path of the Sorceress]] 85% (Sorceress start and 4 passive points), [[Running Assault]] 91% (40% less Movement Speed Penalty from using Skills while moving, 30% before 1.0.0; no Heavy Stun while Sprinting), [[Traveller's Wisdom]] 72% (attribute nodes can give 5% Damage, defences or Cost Efficiency).",
+    "<b>Patch 1.0.0 to 1.0.1.</b> [[Ice Shot]] shards are fixed at 7 (8-11 before). [[Snipe]] costs 50% less Mana, its Icy Blast is 484-2337% at levels 3-20 (764-3067% before), and Rare and Unique enemies can have Freeze consumed more than once. [[Rapid Attacks II]] gives 20% Attack Speed (25% before). [[Ice Bite II]] now works with triggered skills and lasts 50% longer against Uniques. Returning Projectiles cannot be copied by the Vortex (1.0.0c); chaining ones can again (1.0.1 Hotfix 3, invisible until a client restart).",
+    "<b>Starter numbers</b> (PoB2, level 92): 2,370 Life, 2,543 ES, EHP 33,388, Resistances 75/75/76 and 72% Chaos, maximum hit 5,335 Physical and 13,005 Chaos, Spirit 163 of 188."
   ],
   "caveats": [
-    "Only one character was opened for this card, and it is an expensive one: treat its numbers as an upper example.",
-    "[[Arcane Archery]] is used by just 14% of the group; Bow + Quiver remains the default (68%).",
-    "[[The Flame of Hope]] grants [[Avatar of Fire]]: do not shoot Cold skills with it."
+    "Never shoot from [[The Flame of Hope]]: no Cold damage there, so no Freeze, no [[Herald of Ice]] Shatter and no Icy Blast.",
+    "PoB2 does not model the copied arrows. How a copy is calculated after the weapon swap is not verified; the swap pattern is what sampled players set up.",
+    "Physical maximum hit is low (5,335): do not stand in big physical slams.",
+    "The starter leaves out [[Heart of the Well]] (89% of Ice Shot Pathfinders) and [[Pale Sovereign's Demand]] (70%): their rolls are random, so the cached price is not a good copy."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 3,
+    "dmg": 3,
+    "surv": 4,
     "clear": 4,
-    "boss": 4,
-    "budget": 4,
+    "boss": 3,
+    "budget": 3,
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja live ladder (softcore trade, 2027-01-01), game data and PoB2",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-106-ice-shot-path-of-the-sorceress-pathfinder.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/ranger-106-ice-shot-path-of-the-sorceress-pathfinder.txt",
+    "buildFile": "ranger-106-ice-shot-path-of-the-sorceress-pathfinder.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Ice Shot",
+        "role": "Main clear skill, set II",
+        "meta": "80% Physical to Cold on the arrow, 7 shards",
+        "coreGems": [
+          "Elemental Armament II",
+          "Ice Bite II",
+          "Fork",
+          "Rapid Attacks II",
+          "Execute III"
+        ],
+        "altGems": [
+          "Heavy Projectiles II",
+          "Embitter",
+          "Elemental Focus"
+        ],
+        "notes": "[[Elemental Armament II]]: 25% more Elemental Attack damage; without it the arrow hit is 16.7% lower in PoB2. [[Ice Bite II]]: Freezing grants 30% of damage as extra Cold. [[Fork]]: arrows and shards fork, dealing 30% less after it. [[Rapid Attacks II]]: 20% Attack Speed, the cheap stand-in for [[Rigwald's Ferocity]] (124.7 div). [[Execute III]]: more damage only against Low Life targets or while you are on Low Life. [[Heavy Projectiles II]] in its place raised the arrow hit 15.5% in PoB2, with slower projectiles. Do not take [[Elemental Focus]] here: no Freeze."
+      },
+      {
+        "name": "Blazing Vortex",
+        "role": "Copies your arrows, set I only",
+        "meta": "Granted by The Flame of Hope: level 20 on the reference",
+        "coreGems": [
+          "Multishot II",
+          "Cooldown Recovery II",
+          "Durability II",
+          "Concentrated Area",
+          "Projectile Acceleration"
+        ],
+        "altGems": [
+          "Overabundance II"
+        ],
+        "notes": "Grants Skill: Level 20 Blazing Vortex on the reference item (the base item text says level 12, check your copy). [[Multishot II]]: 2 more projectiles, 25% less damage. [[Cooldown Recovery II]]: 40% faster cooldown. [[Durability II]]: 3 more hits on the Vortex. [[Concentrated Area]]: 30% more area damage, 50% less area. [[Projectile Acceleration]]: 40% Projectile Speed."
+      },
+      {
+        "name": "Snipe",
+        "role": "Boss hit, set II",
+        "meta": "Channel and release in the Perfect Timing window",
+        "coreGems": [
+          "Elemental Armament II",
+          "Window of Opportunity II",
+          "Magnified Area II",
+          "Pierce III",
+          "Execute III"
+        ],
+        "altGems": [
+          "Elemental Focus",
+          "Heavy Projectiles II"
+        ],
+        "notes": "[[Window of Opportunity II]]: 45% more on a perfect release, but the window is 35% shorter. [[Magnified Area II]]: 45% larger explosions. [[Pierce III]]: projectiles lose 20% per enemy pierced. The Snipe arrow never freezes, so freeze with Ice Shot first. [[Elemental Focus]] is a common swap for Pierce III: more Elemental damage and no Ignite; not compared on this starter."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Rares and bosses",
+        "meta": "Extra Freeze Buildup, then a Cold buff",
+        "coreGems": [
+          "Eternal Mark",
+          "Prolonged Duration II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Charged Mark",
+          "Cold Mastery"
+        ],
+        "notes": "Used by 78%. When the marked target freezes you gain 30% of damage as extra Cold for 10 s. [[Eternal Mark]]: not consumed on the first activation. [[Prolonged Duration II]]: longer. [[Efficiency II]]: cheaper."
+      },
+      {
+        "name": "Barrage",
+        "role": "Burst before a volley",
+        "meta": "Next bow attack repeats 2 extra times",
+        "coreGems": [
+          "Rapid Casting II",
+          "Cooldown Recovery II",
+          "Perpetual Charge"
+        ],
+        "altGems": [],
+        "notes": "Repeats deal 50% less damage; each Frenzy Charge consumed adds a repeat. [[Rapid Casting II]]: 20% Cast Speed. [[Cooldown Recovery II]]: 40% faster cooldown. [[Perpetual Charge]]: 25% chance to keep charges. Used by 59%."
+      },
+      {
+        "name": "Projected Mirage",
+        "role": "Extra Ice Shot after a dodge roll",
+        "meta": "Spirit skill, triggers on dodge roll",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Elemental Armament II",
+          "Deliberation",
+          "Execute III"
+        ],
+        "altGems": [],
+        "notes": "Socket [[Ice Shot]] inside it. The mirage has a 10 s cooldown. [[Deliberation]]: 20% more damage, slower movement. Works with whichever projectile attack you socket."
+      },
+      {
+        "name": "Herald of Ice",
+        "role": "Shatter clear",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Elemental Armament II",
+          "Magnified Area II",
+          "Elemental Focus",
+          "Longshot II",
+          "Execute III"
+        ],
+        "altGems": [],
+        "notes": "Needs a non-Herald attack to Shatter an enemy. [[Elemental Focus]]: more Elemental damage on the explosion, which cannot freeze anyway. [[Longshot II]]: more damage to far enemies. The reference's [[Armour Explosion]] with [[Uruk's Smelting]] is a dead pair: Armour Explosion cannot break armour."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Defence",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Maim",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "More Evasion per stage; a hit releases Gale Force. Gale Force is no longer a melee attack (1.0.0)."
+      },
+      {
+        "name": "Ghost Dance",
+        "role": "Energy Shield recovery",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Used by 87%. The reference also has [[Direstrike II]], which only works on Low Life, and two expensive lineage supports; the starter drops all three."
+      },
+      {
+        "name": "Herald of Thunder",
+        "role": "Optional clear",
+        "meta": "30 Spirit, 30% use it",
+        "coreGems": [
+          "Concentrated Area",
+          "Execute III"
+        ],
+        "altGems": [],
+        "notes": "Needs Shocked kills, which come from Lightning damage on your gear. The reference adds [[Armour Demolisher II]] with [[Armour Explosion]], which cannot break armour: both are left out."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set I",
+        "tier": "Core, buy first",
+        "choice": "[[The Flame of Hope]] (20 ex)",
+        "alt": "none: the build needs its [[Blazing Vortex]]",
+        "notes": "Needs 89 Dex, level 50. Grants [[Avatar of Fire]]. Runes on the reference: [[Soul Core of Quipolatl]] (115 ex) and [[Ancient Rune of Splinters]] (7 ex)."
+      },
+      {
+        "slot": "Weapon set II",
+        "tier": "Main damage",
+        "choice": "Rare Warmonger Bow: high Physical Damage, +Projectile Skill levels, Attack Speed",
+        "alt": "Elemental-damage bow: 24.4% lower Ice Shot hit in PoB2",
+        "notes": "Needs 163 Dex. Runes: [[Countess Seske's Rune of Archery]] (one extra arrow, price not cached) and an Iron Rune (3 ex). Rare price not checked."
+      },
+      {
+        "slot": "Set II off-hand",
+        "tier": "Main damage",
+        "choice": "Rare Primed Quiver: Cold and Physical to Attacks, Bow Skill damage, +1 Projectile Skill levels",
+        "alt": "[[Arcane Archery]] with a wand (15%); the reference's [[Runeseeker's Call]] costs 398.5 div",
+        "notes": "Bow plus quiver is the common setup (63% of weapon setups)."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "5 div step",
+        "choice": "[[Morior Invictus]] (5.1 div) with four resistance and Life runes",
+        "alt": "Rare evasion / Energy Shield chest: same damage, EHP falls from 32,464 to 17,904 (PoB2 comparison)",
+        "notes": "Needs 41 of each attribute. Per filled socket: Spirit, Life and Mana."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Rare",
+        "choice": "Kamasan Tiara: Energy Shield, Life, Resistances",
+        "alt": "The reference anoints it through [[Raven-Touched Shard]] (213.5 div)",
+        "notes": "Needs 107 Int. [[Legacy of Greymake]]: +50 to all Attributes."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Rare",
+        "choice": "Sirenscale Gloves: Cold and Lightning to Attacks, Energy Shield, Resistances",
+        "alt": "none",
+        "notes": "The reference turned its sockets into a jewel socket; not needed at the start."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Quickslip Shoes: Movement Speed, Life, Resistances",
+        "alt": "Reduced Freeze Duration suffix if bosses freeze you",
+        "notes": "[[Farrul's Rune of the Chase]] (53 ex): 5% Movement Speed."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare",
+        "choice": "Pearlescent Amulet: Spirit, +1 Projectile Skill levels, Life; anoint [[Material Solidification]] (Envy, Envy, Isolation)",
+        "alt": "Anoint [[Inner Faith]] (Envy, Greed, Isolation): more EHP, 6.7% lower hit",
+        "notes": "Material Solidification: +7.2% Ice Shot hit over Inner Faith in PoB2. Only 3% of the ladder anoint it; 21% anoint Zarokh's Gift for a jewel socket."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Two Gold Rings: Life, added Cold/Fire/Physical, Resistances, Chaos Resistance",
+        "alt": "Rarity rolls, as the reference does",
+        "notes": "Finish your Resistances here."
+      },
+      {
+        "slot": "Belt and charms",
+        "tier": "Rare",
+        "choice": "Utility Belt with Life and Resistances; [[Sanguis Heroum]] (3 ex) against Bleeding and a Thawing Charm against Freeze",
+        "alt": "[[Mageblood]] (645 div) is chase",
+        "notes": "The PoB2 code uses a 2-slot belt with exactly these two charms."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Rare Emeralds: Projectile, Bow or Elemental Damage, Attack Speed",
+        "alt": "[[Heart of the Well]] (50 ex), [[Pale Sovereign's Demand]] (10.5 div)",
+        "notes": "Both uniques roll random mods; the cached price is a poor copy. PoB2 does not show the value of the affinities."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early Ranger side",
+        "goal": "Speed and projectile basics.",
         "nodes": [
-          {
-            "name": "Blur",
-            "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
-          },
           {
             "name": "Honed Instincts",
             "distance": "d=5",
-            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+            "note": "10% Projectile Speed, 6% Attack Speed"
           },
           {
-            "name": "Arcane Archery",
-            "distance": "d=11",
-            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "4% Movement Speed, 20% Evasion"
           },
           {
-            "name": "Material Solidification",
-            "distance": "d=16 · Anoint",
-            "note": "Anoint: Envy → Envy → Isolation — Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour"
-          },
-          {
-            "name": "Inner Faith",
-            "distance": "d=22 · Anoint",
-            "note": "Anoint: Envy → Greed → Isolation — 20% increased Evasion Rating / 20% increased maximum Energy Shield / 25% reduced effect of Curses on you"
-          },
-          {
-            "name": "Zarokh's Gift",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+            "name": "Clean Shot",
+            "distance": "d=7",
+            "note": "Pierce chance and 15% Projectile Damage"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (JieozuCW, Pathfinder L99, chase ref: Mageblood, Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b91): 87,286 EHP (1,453 Life / 3,978 ES, 220 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Cold and ailments",
+        "goal": "Freeze reliably.",
+        "nodes": [
+          {
+            "name": "Essence of the Mountain",
+            "distance": "d=11",
+            "note": "5% damage as extra Cold, 20% Freeze Buildup"
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% Damage per Elemental Ailment type on the enemy"
+          },
+          {
+            "name": "Material Solidification",
+            "distance": "d=16, anoint on the amulet",
+            "note": "8% damage as extra Physical"
+          }
+        ]
+      },
+      {
+        "stage": "Sorceress side",
+        "goal": "Take after Path of the Sorceress. Skip Arcane Archery (d=11) unless you use a wand.",
         "nodes": [
           {
             "name": "Path of the Sorceress",
             "distance": "Ascendancy",
-            "note": "Allocated on JieozuCW (Ice Shot)."
-          },
-          {
-            "name": "Path Seeker",
-            "distance": "Ascendancy",
-            "note": "Allocated on JieozuCW (Ice Shot)."
-          },
-          {
-            "name": "Relentless Pursuit",
-            "distance": "Ascendancy",
-            "note": "Allocated on JieozuCW (Ice Shot)."
+            "note": "Sorceress start and 4 points"
           },
           {
             "name": "Traveller's Wisdom",
             "distance": "Ascendancy",
-            "note": "Allocated on JieozuCW (Ice Shot)."
+            "note": "Turn spare attribute nodes into damage or defences"
+          },
+          {
+            "name": "Inner Faith",
+            "distance": "d=22",
+            "note": "Evasion, Energy Shield, less Curse effect; anoint alternative"
+          }
+        ]
+      },
+      {
+        "stage": "Only with unique jewels",
+        "goal": "The reference reaches these without connecting them, through Controlled Metamorphosis (247 ex, random ring). The starter leaves them out: in PoB2 it lowered the Ice Shot hit 3.3% with no EHP gain.",
+        "nodes": [
+          {
+            "name": "Thin Ice",
+            "distance": "d=23",
+            "note": "Damage against Frozen enemies"
+          },
+          {
+            "name": "Spectral Ward",
+            "distance": "d=20",
+            "note": "Energy Shield from body armour Evasion"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any bow and quiver. Ice Shot from gem level requirement 15, Herald of Ice from 11, Snipe from 7.",
+        "result": "Level with Ice Shot; the Vortex comes with the unique at level 50."
+      },
+      {
+        "tier": "Map entry",
+        "items": "The Flame of Hope (20 ex) in set I; cheap rare bow and quiver in set II; rares for Resistances.",
+        "result": "Reach 75/75/75 Resistances and 163 Dex for a Warmonger Bow. Bind Vortex to set I, all other attacks to set II."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Morior Invictus (5.1 div), Quipolatl core (115 ex), Farrul's rune (53 ex), small runes, Sanguis Heroum (3 ex). Listed items about 1,955 ex = 5.7 div (1 div = 345 ex, cache 2027-01-01); rares and Seske's rune not priced.",
+        "result": "PoB2 level 92 starter: EHP 33,388, Spirit 163/188, 107 Int for the Tiara."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Better rare bow (price not checked), then Pale Sovereign's Demand (10.5 div) and Heart of the Well (50 ex), random rolls.",
+        "result": "Top bow prefixes, Heart of the Well and a +2 Ice Shot Prism of Belief together: +36% Ice Shot hit in PoB2, EHP unchanged."
+      }
+    ],
+    "dontTake": [
+      "Do not use [[Ice Shot]] or [[Snipe]] while [[The Flame of Hope]] is the active weapon.",
+      "Do not allocate [[Avatar of Fire]] (d=28): the same Fire-only rule on both sets.",
+      "Do not put [[Elemental Focus]] on [[Ice Shot]]: no Elemental Ailments means no Freeze.",
+      "Do not add [[Elemental Conflux]] without [[Atziri's Communion]] (257.2 div): its 60 Spirit does not fit next to the other spirit skills.",
+      "Do not copy the reference's Low Life supports ([[Direstrike I]], [[Direstrike II]]) unless you are on Low Life.",
+      "Do not rely on returning projectiles in the Vortex: they cannot be copied since 1.0.0c."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: JieozuCW",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jiezou-1622/JieozuCW",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: JieozuCW (Pathfinder L99, chase ref: Mageblood, Rite of Passage, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b91",
       "kind": "pob"
-    },
-    {
-      "label": "poe.ninja: JieozuCW (Pathfinder L99)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jiezou-1622/JieozuCW",
-      "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "status": "limited",
+    "value": null,
+    "basis": null,
+    "note": "Next steps are a better rare bow and random unique jewels; their prices were not checked."
+  }
 }

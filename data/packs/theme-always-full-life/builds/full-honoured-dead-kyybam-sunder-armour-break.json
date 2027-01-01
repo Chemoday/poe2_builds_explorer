@@ -3,8 +3,8 @@
   "id": "full-honoured-dead-kyybam-sunder-armour-break",
   "legacyId": null,
   "kind": "build",
-  "title": "Titan The Honoured Dead + Sunder Armour-Break (Kyybam L93)",
-  "short": "Break Armour with Sunder crits so enemies count as Full Life, unlocking bonus Armour, Block, and hit buffs.",
+  "title": "Sunder Titan: The Honoured Dead Armour Break Build",
+  "short": "Plant Earthshatter pillars, shatter them with Seismic Cry, then Sunder: every crit breaks Armour for more damage.",
   "classes": [
     "Warrior"
   ],
@@ -17,89 +17,109 @@
   ],
   "round": "TH7",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "Live poe.ninja (2026-12-29, item filter only, chars not opened): The Honoured Dead on Titan is 811/10,018 (8.1% — League Meta, NOT rare!). Local ref: Kyybam (Titan L93, Sunder, 34.9k EHP, 0 T0 chase). Cached: The Honoured Dead 4.0 ex, Chernobog's Pillar 19.0 ex, Sadist's Mercy 1.0 ex.",
+  "status": "needs_test",
+  "statusNote": "poe.ninja, Softcore Trade, read 2027-01-01: 643 of 9,642 Titans (6.7%) use The Honoured Dead with Sunder. This is a common build, not a hidden one. In that group Chernobog's Pillar is on 96%, Hinekora's Sight on 98%, Redblade Banner on 84%, a rare dagger on 75%. Numbers here come from a PoB2 starter based on one character (Kyybam, L93) and are not verified in game. Unique prices are cached poe2scout prices of 2027-01-01 (1 div = 345 ex); Trade2 and rare item prices were not checked.",
   "tags": [
-    "Pro Proof",
     "sc_trade",
-    "n=1",
-    "Full Life",
     "Armour Break",
+    "Full Life",
+    "Warcry",
     "League Meta"
   ],
   "referenceLinks": [
     {
+      "label": "poe.ninja: Kyybam (reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/franky2-0227/Kyybam",
+      "kind": "ninja"
+    },
+    {
       "label": "Proximate PoB2: Kyybam (Titan L93)",
       "url": "https://poe.ninja/poe2/pob/34b1f",
       "kind": "pob"
-    },
-    {
-      "label": "Kyybam (Titan L93, 34.9k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/franky2-0227/Kyybam",
-      "kind": "ninja"
     }
   ],
   "primaryIcons": [
+    "Sunder",
     "The Honoured Dead",
-    "Chernobog's Pillar",
-    "Sadist's Mercy",
-    "Sunder"
+    "Redblade Banner",
+    "Chernobog's Pillar"
   ],
   "keyUniques": [
     "The Honoured Dead",
+    "Redblade Banner",
     "Chernobog's Pillar",
+    "Hinekora's Sight",
     "Sadist's Mercy"
   ],
   "entities": [
     "Warrior",
     "Titan",
-    "The Honoured Dead",
-    "Chernobog's Pillar",
-    "Sadist's Mercy",
     "Sunder",
+    "Earthshatter",
+    "Seismic Cry",
+    "Herald of Ash",
+    "Time of Need",
     "Scavenged Plating",
     "Magma Barrier",
-    "Find Weakness",
+    "Harbinger of Madness",
+    "Shroud",
+    "The Honoured Dead",
+    "Redblade Banner",
+    "Chernobog's Pillar",
+    "Hinekora's Sight",
+    "Sadist's Mercy",
     "Breath of the Mountains",
-    "Relentless",
-    "Defender's Resolve",
-    "Devastation",
-    "Sturdy Metal",
-    "Blade Catcher",
     "Honed Blade",
-    "Hulking Form",
+    "The Molten One's Gift",
     "Earthbreaker",
     "Crushing Impacts",
-    "Colossal Capacity"
+    "Hulking Form",
+    "Colossal Capacity",
+    "Resolute Technique",
+    "Blood Magic",
+    "Find Weakness",
+    "Armour Explosion",
+    "Fire Attunement",
+    "Heavy Swing",
+    "Efficiency II"
   ],
   "flow": [
     [
-      "Break Armour with [[Sunder]] / Crits",
-      "[[The Honoured Dead]] adds 10% ms, +115–155 Life, +11–17% Chaos Res, 500–750 Armour Break on crit"
+      "Set II: cast [[Earthshatter]]",
+      "It sends out a fissure and leaves Earthen Pillars for 8 seconds."
     ],
     [
-      "Stack [[Scavenged Plating]] + [[Magma Barrier]]",
-      "Full Armour Break feeds Armour & Thorns stacks + Block charges"
+      "Set I: use [[Seismic Cry]] near the pillars",
+      "The pillars shatter, slams get empowered, and with 20+ Power counted [[Redblade Banner]] grants Redblade Ferocity."
     ],
     [
-      "Cash in Full-Life supports",
-      "Add [[Find Weakness]] / [[Heightened Accuracy II]] on a follow-up Hit"
+      "Set II: [[Sunder]] the survivors and bosses",
+      "Crits from [[The Honoured Dead]] break Armour; broken targets take more damage."
     ]
   ],
   "mechanics": [
-    "Even without [[Oro's Sacrifice]], [[The Honoured Dead]] (4 ex) is a rock-solid defensive/utility helm (<code>10% ms</code>, <code>115–155 Life</code>, <code>11–17% Chaos Res</code>) that upgrades every crit-capable Armour-breaker into a permanent Full-Life enabler.",
-    "<code>Kyybam</code> pushes L93 at <code>34,891 EHP</code> with zero T0 chase uniques, pairing [[Chernobog's Pillar]] (Block -> Extra Fire) with [[Sadist's Mercy]] and [[Scavenged Plating]]."
+    "Damage comes from two mace slams. PoB2 average of one hit on the starter: [[Earthshatter]] pillar explosion 17,466, its slam 4,466; [[Sunder]] wave 16,140, shockwave 5,404. [[Harbinger of Madness]] (level 18, from [[Sadist's Mercy]]) 1,242 and [[Seismic Cry]] 363 are side damage. Pillar count and overlapping hits are not modelled, so none of this is DPS.",
+    "[[The Honoured Dead]]: Critical Hits Break (500-750) Armour, +(115-155) Life, +(11-17)% Chaos Resistance, 10% Movement Speed. [[Hinekora's Sight]] gives Inevitable Attack Critical Hits, and PoB2 shows 100% crit chance for both slams. Removing it costs 16.3% of the [[Sunder]] wave.",
+    "Fully broken Armour is the big multiplier: PoB2 gives the [[Sunder]] wave +83.9% against a fully broken target (about 29,700). How fast a boss gets there is not modelled. [[The Molten One's Gift]] makes broken Armour raise Fire damage taken too, and [[Sunder]] adds Sundered Armour (25% additional increased Physical damage taken).",
+    "The 'counts as Full Life' line of the helmet is not what this build runs on. [[Find Weakness]] added 0.0% in PoB2 because crit chance is already 100%, and it is not among the common gems of the ladder group.",
+    "[[Chernobog's Pillar]]: Gain 1% of damage as Fire damage per 1% Chance to Block. [[Magma Barrier]] adds 25% increased Block chance and fires Magma Spray on your next raised-shield Block after 4 seconds of imbuing.",
+    "Defence on the starter: 2,574 Life, 30.5k EHP, 75/75/75 elemental and 75% Chaos Resistance, maximum hit 3,637 Physical and 10,296 Chaos. [[Scavenged Plating]] adds 4% more Armour per stack (up to 10) when you fully break Armour.",
+    "Stun: [[Defender's Resolve]] and Stun Threshold on gear and shield. Freeze and other Elemental Ailments: [[Time of Need]] removes them periodically, or use a Thawing Charm. Bleeding: nothing in the starter.",
+    "Requirements on the starter: Strength 147 (from [[Sunder]] gem L19), Dexterity 36 (from [[The Honoured Dead]]), Intelligence 30 (from supports); you have 193/42/38. Spirit: [[Herald of Ash]], [[Time of Need]], [[Scavenged Plating]] and [[Magma Barrier]] cost 30 each before supports; total 145 of 152."
   ],
   "caveats": [
-    "<code>n=1</code> sample without PoB2 DPS check; [[Sadist's Mercy]] increases nearby enemy Power via Gruelling Madness — keep Armour and Block layers active.",
-    "Verify exact weapon swap vs main-hand usage on <code>Kyybam</code> before copying his [[Sunder]] setup.",
-    "Keep [[Exploit Weakness]] off the skill that breaks Armour: it stops that skill from Breaking Armour, and [[The Honoured Dead]] needs the break.",
-    "Do not allocate [[Resolute Technique]]: without Critical Hits the helmet breaks no Armour."
+    "PoB2 ticks the reference player's conditions: 30 Rage, warcry used recently, endurance charges, enemy ignited, chilled and bleeding. Your sheet will show less without them.",
+    "The physical maximum hit (3,637) is the weak side. Dodge big slams.",
+    "No answer to Bleeding in the starter code: swap the Ruby Charm for a Staunching Charm if bleeding kills you.",
+    "Mana: [[Sunder]] costs 106 mana at gem level 20 before supports, and the starter has 498. Keep [[Efficiency II]] and mana leech until it feels smooth.",
+    "[[Earthshatter]] and [[Sunder]] need a one or two hand mace. The dagger set cannot use them.",
+    "Do not take [[Resolute Technique]] (d=13): no crits means the helmet breaks nothing.",
+    "Resistances were calculated with weapon set II. [[Chernobog's Pillar]] is only there, so check your sheet in set I as well (not verified)."
   ],
   "profile": {
     "dmg": 3,
     "surv": 4,
-    "clear": 3,
+    "clear": 4,
     "boss": 3,
     "budget": 4,
     "novelty": 1
@@ -108,89 +128,352 @@
     "source": "theme-always-full-life-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": "my_tools/build_atlas/data/pob/full-honoured-dead-kyybam-sunder-armour-break.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/full-honoured-dead-kyybam-sunder-armour-break.txt",
+    "buildFile": "full-honoured-dead-kyybam-sunder-armour-break.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Earthshatter",
+        "role": "Pillar burst",
+        "meta": "Set II, mace",
+        "coreGems": [
+          "Aftershock II",
+          "Rapid Attacks II",
+          "Heavy Swing",
+          "Fire Attunement",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Armour Explosion"
+        ],
+        "notes": "[[Aftershock II]]: 35% Surpassing chance of an aftershock. [[Rapid Attacks II]]: 20% Attack Speed (25% before 1.0.0). [[Heavy Swing]]: 35% more melee physical, 10% less attack speed. [[Fire Attunement]]: 25% extra Fire, 50% less Cold and Lightning. [[Magnified Area II]]: 45% area. The reference runs [[Armour Explosion]] here; it converts all physical to fire and cannot break armour. Fire Attunement gave 17,466 per pillar instead of 16,367 and keeps the break. 1.0.0: up to 6-9 pillars at gem level 7-20 (was 6), 8 seconds (was 6), attack speed 100% of base (was 80%)."
+      },
+      {
+        "name": "Sunder",
+        "role": "Main slam for packs and bosses",
+        "meta": "Set II, mace",
+        "coreGems": [
+          "Rage III",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Heavy Swing",
+          "Fire Attunement"
+        ],
+        "notes": "[[Rage III]]: 5 Rage on melee hit, 10% increased attack speed while you are not at maximum Rage. [[Rapid Attacks II]]: 20% speed. [[Magnified Area II]]: 45% area. [[Efficiency II]]: 40% less cost. Once mana holds up, [[Heavy Swing]] instead of Efficiency II gives +30.6% wave damage (you lose the cost cut and 10% attack speed). [[Fire Attunement]] would give +8.7%. Never add [[Exploit Weakness]]: the skill then cannot break armour. 1.0.0: attack speed 100% of base plus 0.7 seconds added attack time (was 40%), and it keeps your momentum."
+      },
+      {
+        "name": "Seismic Cry",
+        "role": "Empower slams, shatter pillars",
+        "meta": "Set I, dagger + Redblade Banner",
+        "coreGems": [
+          "Echoing Cry",
+          "Magnified Area II",
+          "Raging Cry",
+          "Tireless"
+        ],
+        "altGems": [],
+        "notes": "Gem L19. 8 second cooldown. Empowers one Slam per 10 enemy Power, up to 50 Power. [[Echoing Cry]]: echoes twice after 1.3 seconds, 50% less area, and you must have travelled some distance first. [[Magnified Area II]] offsets that area loss. [[Raging Cry]]: 4 Rage per 5 Power. [[Tireless]]: 25% chance not to count an empowered attack (1.0.0: works on any skill that empowers a set number of uses)."
+      },
+      {
+        "name": "Shroud",
+        "role": "Dash",
+        "meta": "Set I, dagger",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "81% of the ladder group use it. It is not in the PoB2 code and its weapon rules were not verified. It dashes, gives Stealth and blinds around the Shade it leaves."
+      },
+      {
+        "name": "Herald of Ash",
+        "role": "Pack explosions",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Elemental Armament II",
+          "Fire Attunement",
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "Overkill with your slams ignites the pack. [[Elemental Armament II]]: 25% more elemental attack damage. [[Fire Mastery]]: +1 level. 1.0.0: the overkill ignite now counts 30-49% of overkill damage as Fire damage at gem levels 4-20."
+      },
+      {
+        "name": "Scavenged Plating",
+        "role": "Armour stacks",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Cannibalism I"
+        ],
+        "altGems": [],
+        "notes": "Full armour breaks grant stacks, 8 second base duration. [[Prolonged Duration II]]: 35% longer. [[Cannibalism I]]: 2% Life on kill."
+      },
+      {
+        "name": "Magma Barrier",
+        "role": "Block and Magma Spray",
+        "meta": "30 Spirit, set II, shield",
+        "coreGems": [
+          "Clarity I"
+        ],
+        "altGems": [],
+        "notes": "25% increased Block chance. Raise the shield and block once imbued. [[Clarity I]]: 30% mana regeneration."
+      },
+      {
+        "name": "Time of Need",
+        "role": "Removes Curses and Elemental Ailments",
+        "meta": "30 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Works periodically, so it does not replace a charm. It does not remove Bleeding."
+      },
+      {
+        "name": "Harbinger of Madness",
+        "role": "Free side damage",
+        "meta": "Set II, from Sadist's Mercy",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Level 18 as granted. Apparitions deal 5% more damage per enemy Power."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "[[The Honoured Dead]] (3 ex)",
+        "alt": "Rare life helmet (loses the armour break)",
+        "notes": "Needs 36 Str and 36 Dex, level 45. Greater Iron Rune."
+      },
+      {
+        "slot": "Weapon set II: main hand",
+        "tier": "Core",
+        "choice": "[[Sadist's Mercy]] (1 ex)",
+        "alt": "Rare mace (price not checked)",
+        "notes": "Needs 134 Str. Grants Skill: Level 18 Harbinger of Madness. Hits inflict (2-5) Gruelling Madness, and enemies in your Presence gain that much Power. It is a cheap choice from the reference, not the whole ladder: Harbinger is used by 38% of the group."
+      },
+      {
+        "slot": "Weapon set II: shield",
+        "tier": "Core",
+        "choice": "[[Chernobog's Pillar]] (28.3 ex)",
+        "alt": "Rare shield",
+        "notes": "Needs 86 Str. Ox Idol rune (13 ex, 15% increased Block chance). Fire and Chaos Resistance on it count only in set II."
+      },
+      {
+        "slot": "Weapon set I: dagger",
+        "tier": "Cry set",
+        "choice": "Any cheap dagger (Simple Dagger in the code)",
+        "alt": "Rare dagger",
+        "notes": "Rare dagger on 75% of the group. The reference instead holds Pillar of the Caged God here; the ladder group mostly does not, and neither does this starter."
+      },
+      {
+        "slot": "Weapon set I: shield",
+        "tier": "Buy early",
+        "choice": "[[Redblade Banner]] (5 ex)",
+        "alt": "Skip it at first",
+        "notes": "Enemies in your Presence have double Power. A warcry that counts 20+ Power grants Redblade Ferocity: shield skills always crit for 8 seconds, not refreshable while active (1.0.0), and 20-30% increased Block (was 10-15%)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "[[Hinekora's Sight]] (4 ex), anointed [[Honed Blade]]",
+        "alt": "Rare amulet: -16.3% Sunder wave in PoB2",
+        "notes": "Honed Blade: 50% increased hit damage against Rare and Unique enemies, 15% Accuracy. Guilt, then Disgust, then Ire (liquid emotion price not checked). Anointed by 70% of the group. 1.0.0 reworked the amulet: Accuracy and Evasion +500-1000 (was 300-600), Inevitable Attack Critical Hits instead of the Future-Past skill. Old copies keep the old version."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Warlord Cuirass: Life, Armour, Spirit, armour-applies-to-elemental, Chaos and Fire Res",
+        "alt": "-",
+        "notes": "Needs 121 Str. Spirit on this slot pays for the four Spirit skills."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Rare",
+        "choice": "Vaal Mitts: Life, Armour, flat physical, Lightning and Chaos Res, attack speed",
+        "alt": "-",
+        "notes": "Needs 94 Str."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Tasalian Greaves: 25% movement, Life, Armour, Fire, Lightning and Chaos Res",
+        "alt": "-",
+        "notes": "Needs 108 Str."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Life, flat physical, Res; one mana leech and one life leech",
+        "alt": "-",
+        "notes": "Mana leech keeps the slams going."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Rare",
+        "choice": "Double Belt, 2 Charm Slots: Life, Armour, Fire, Cold and Chaos Res",
+        "alt": "Crafted 26% explicit resistance magnitude (reference)",
+        "notes": "The reference's crafted mod comes from a Perfect Essence pool for belts; not needed."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "[[Breath of the Mountains]] (1 ex) + Ruby Charm",
+        "alt": "Staunching Charm or Thawing Charm",
+        "notes": "Pick for what kills you."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Rare",
+        "choice": "Ruby: Armour, mace damage, crit damage, stun. Emerald: damage against Rare and Unique, attack speed",
+        "alt": "-",
+        "notes": "Two sockets. Prices not checked."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Core (levelling to maps)",
+        "goal": "Armour, regeneration and block first.",
         "nodes": [
           {
             "name": "Relentless",
             "distance": "d=5",
-            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
-          },
-          {
-            "name": "Defender's Resolve",
-            "distance": "d=7",
-            "note": "12% increased Block chance / Your Heavy Stun buildup empties 50% faster"
-          },
-          {
-            "name": "Devastation",
-            "distance": "d=7",
-            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+            "note": "15% increased Armour, 0.5% Life regeneration per second, +10 Str."
           },
           {
             "name": "Sturdy Metal",
             "distance": "d=7",
-            "note": "80% increased Armour from Equipped Body Armour"
+            "note": "80% increased Armour from Body Armour."
+          },
+          {
+            "name": "Defender's Resolve",
+            "distance": "d=7",
+            "note": "12% increased Block chance; Heavy Stun buildup empties 50% faster."
+          },
+          {
+            "name": "Devastation",
+            "distance": "d=7",
+            "note": "15% Attack Area Damage, 12% Area for Attacks."
           },
           {
             "name": "Blade Catcher",
             "distance": "d=10",
-            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
-          },
-          {
-            "name": "Honed Blade",
-            "distance": "d=30 · Anoint",
-            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
+            "note": "Defend with 200% of Armour against Critical Hits."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (Kyybam, Titan L93)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b1f): 34,891 EHP (2,566 Life / 0 ES, 148 Spirit).",
+        "stage": "Weapon set points",
+        "goal": "Set I for the cry, set II for fissures and armour break.",
+        "nodes": [
+          {
+            "name": "Admonisher",
+            "distance": "d=12 (set I)",
+            "note": "25% Warcry Speed and Cooldown Recovery."
+          },
+          {
+            "name": "Bolstering Yell",
+            "distance": "d=12 (set I)",
+            "note": "Empowered Attacks deal 30% increased damage."
+          },
+          {
+            "name": "The Molten One's Gift",
+            "distance": "d=11 (set II)",
+            "note": "15% more effect of Fully Broken Armour; it also raises Fire damage taken."
+          },
+          {
+            "name": "Punctured Lung",
+            "distance": "d=17 (set II)",
+            "note": "Fully broken enemies cannot regenerate and are Maimed."
+          },
+          {
+            "name": "Cataclysm",
+            "distance": "d=22 (set II)",
+            "note": "Molten Fissures aftershock every 4 seconds (as on the reference)."
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "Four picks, each on 87-99% of the ladder group.",
         "nodes": [
           {
             "name": "Hulking Form",
             "distance": "Ascendancy",
-            "note": "Allocated on Kyybam (Sunder)."
+            "note": "50% increased effect of Small Passive Skills (not Camp nodes since 1.0.0 Hotfix 4). 99% of the group."
           },
           {
             "name": "Earthbreaker",
             "distance": "Ascendancy",
-            "note": "Allocated on Kyybam (Sunder)."
+            "note": "35% Surpassing chance for your Slams to aftershock (was 25%). 99%."
           },
           {
             "name": "Crushing Impacts",
             "distance": "Ascendancy",
-            "note": "Allocated on Kyybam (Sunder)."
+            "note": "25% more damage against Heavy Stunned enemies; your Hits are Crushing Blows. 87%."
           },
           {
             "name": "Colossal Capacity",
             "distance": "Ascendancy",
-            "note": "Allocated on Kyybam (Sunder)."
+            "note": "A chest with 20 extra inventory slots. 99%."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Do not path into",
+        "goal": "Nearby keystones.",
         "nodes": [
           {
-            "name": "Relentless",
-            "distance": "d=5",
-            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
+            "name": "Resolute Technique",
+            "distance": "d=13",
+            "note": "Never deal Critical Hits."
+          },
+          {
+            "name": "Blood Magic",
+            "distance": "d=14",
+            "note": "Skills cost Life instead of Mana."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any mace and shield. [[Earthshatter]] (gem level 23+), [[Sunder]] (32+), [[Seismic Cry]] (42+). Spirit skills as they open.",
+        "result": "Learn the pillar, cry, slam order. Watch Strength for gem requirements."
+      },
+      {
+        "tier": "Map entry (cheap)",
+        "items": "[[The Honoured Dead]] (3 ex), [[Sadist's Mercy]] (1 ex, 134 Str), [[Hinekora's Sight]] (4 ex), rares with Life and Resistances.",
+        "result": "Critical slams now break Armour. Cap Fire, Cold and Lightning at 75% before anything else."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Chernobog's Pillar]] (28.3 ex), [[Redblade Banner]] (5 ex) with a dagger, Greater Iron Runes (3 ex each), Ox Idol (13 ex), anoint [[Honed Blade]]. 42.3 ex for the uniques (cached 2027-01-01); rares not priced. Buy the helmet and weapons first.",
+        "result": "This is the PoB2 starter: 30.5k EHP, 75% all Resistances, 193/147 Str, 42/36 Dex, Spirit 145 of 152."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "A high physical mace with +2 melee skill levels, better Life and Chaos Res rares. Prices not checked.",
+        "result": "The test mace gave +18.7% Sunder wave damage in PoB2. Check the Strength requirement of the new mace."
+      }
+    ],
+    "dontTake": [
+      "[[Resolute Technique]]: removes the crits that break Armour.",
+      "[[Armour Explosion]] on [[Earthshatter]]: that skill can no longer break armour.",
+      "[[Exploit Weakness]] on [[Sunder]] or [[Earthshatter]]: it stops them from breaking armour.",
+      "[[Find Weakness]] for the helmet's Full Life line: +0.0% here, crit is already 100%.",
+      "Spending Spirit on a fifth aura: 7 Spirit is free on the starter.",
+      "Relying on a single Resistance piece: all three elements sit exactly at 75%."
+    ]
+  },
+  "detailLevel": "full",
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "A better mace is the main step; other upgrades were not measured."
   }
 }

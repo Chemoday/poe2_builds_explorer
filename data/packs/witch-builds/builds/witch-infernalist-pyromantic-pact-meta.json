@@ -3,8 +3,8 @@
   "id": "witch-infernalist-pyromantic-pact-meta",
   "legacyId": null,
   "kind": "build",
-  "title": "Pyromantic Pact + Eldritch Battery Mana Demon",
-  "short": "The standard Infernalist shell: Energy Shield becomes Mana, Mana Over Life protects you, Pyromantic Pact turns the pool into damage.",
+  "title": "Geyser Infernalist: Keelhaul Flasks and Pyromantic Pact",
+  "short": "Press a flask and Keelhaul triggers Geyser; a Pyromantic Pact Mana pool powers the freezing eruptions and an Elemental Discharge.",
   "classes": [
     "Witch"
   ],
@@ -13,99 +13,119 @@
   ],
   "category": "popular",
   "secondaryCategories": [
-    "elemental"
+    "elemental",
+    "trigger"
   ],
   "round": "R1",
   "isNewPatch": false,
-  "status": "partial",
-  "statusNote": "League Meta inside the local sample: 16/16 Infernalist sc_trade (fetched 2026-12-25 to 2026-12-27). The live ladder has 15,477 Infernalists (2026-12-29), but this exact shell was not counted there.",
+  "status": "needs_test",
+  "statusNote": "League Meta. poe.ninja ladder read 2027-01-01: 921 of 16,412 Infernalists (5.6%) use [[Geyser]], 897 of them with [[Blueflame Bracers]]; all wear [[Keelhaul]]. Prices: poe2scout cache 2027-01-01, rare items not priced, Trade2 not checked. Damage is PoB2 average hits: trigger rate and Geyser overlap are not modelled, nothing is verified in game.",
   "tags": [
     "League Meta",
+    "Geyser",
+    "Flask Trigger",
     "Mana",
-    "Caster",
-    "Demon Form"
+    "Cold",
+    "Caster"
   ],
   "primaryIcons": [
+    "Geyser",
+    "Keelhaul",
     "Pyromantic Pact",
-    "Eldritch Battery",
-    "Mind Over Matter",
-    "Beidat's Gaze"
+    "Blueflame Bracers"
   ],
   "keyUniques": [
-    "Reverie",
+    "Keelhaul",
     "Blueflame Bracers"
   ],
   "entities": [
     "Witch",
     "Infernalist",
+    "Geyser",
+    "Keelhaul",
+    "Blueflame Bracers",
+    "Frostflame",
+    "Elemental Discharge",
     "Pyromantic Pact",
+    "Archmage",
+    "Decompose",
+    "Sacrifice",
+    "Cast on Minion Death",
+    "Grim Pillars",
     "Eldritch Battery",
     "Mind Over Matter",
+    "Altered Flesh",
     "Beidat's Gaze",
+    "Demonic Possession",
     "Demon Form",
-    "Geyser",
-    "Comet",
-    "Arc",
-    "Bitter Dead",
-    "Elemental Discharge",
-    "Demon Magus",
-    "Frost Bomb",
-    "Elemental Weakness",
-    "Reverie",
-    "Blueflame Bracers",
-    "Open Mind",
-    "Practiced Signs",
-    "Critical Overload",
-    "Potent Incantation",
-    "Wellspring",
-    "Vassal of K'Tash",
-    "Altered Flesh"
+    "Dream Fragments",
+    "Uhtred's Chalice",
+    "Pale Sovereign's Demand",
+    "Elemental Penetration",
+    "Elemental Weakness"
   ],
   "flow": [
     [
-      "[[Eldritch Battery]]",
-      "All Energy Shield becomes Mana, Mana Costs doubled"
+      "Press a flask",
+      "[[Keelhaul]] triggers [[Geyser]] on a nearby enemy"
     ],
     [
-      "[[Beidat's Gaze]]",
-      "+1 Mana per 6 Life"
+      "Cold that Ignites",
+      "[[Blueflame Bracers]]: Cold damage can Ignite, Fire becomes Cold"
     ],
     [
-      "[[Mind Over Matter]]",
-      "Damage hits Mana before Life"
+      "Consume the Ignite",
+      "[[Frostflame]] latches on; the wand triggers [[Elemental Discharge]]"
     ],
     [
-      "[[Pyromantic Pact]] + [[Demon Form]]",
-      "Extra Fire damage and more Spell damage"
+      "Refill",
+      "[[Decompose]] eats your own minion and [[Gorge]] gives Flask charges"
     ]
   ],
   "mechanics": [
-    "All 16 Infernalists in the sample take [[Pyromantic Pact]] and [[Eldritch Battery]] (<code>d=14</code> from the Witch start); most add [[Mind Over Matter]] (<code>d=13</code>). Their Mana sits between 3,258 and 5,842.",
-    "[[Pyromantic Pact]] also gives 5% of damage as extra Fire. [[Beidat's Gaze]] feeds the same pool: +1 Mana per 6 maximum Life for a 33% Life reservation.",
-    "Main skills differ a lot: [[Geyser]], [[Comet]], [[Arc]], [[Bitter Dead]]. The shell is the build, the spell is a choice. [[Elemental Discharge]] and a [[Demon Magus]] with [[Frost Bomb]] or [[Elemental Weakness]] are common helpers."
+    "<b>What deals damage</b> (PoB2 starter, target not Frozen, average of one hit): [[Elemental Discharge]] 224,346, at most once per about 1s cooldown; [[Geyser]] 6,520 per pulse plus 2,040/s Ignite; [[Grim Pillars]] explosion 15,522; [[Frost Bomb]] 19,983; Chaos Bolt 750 (unused).",
+    "[[Geyser]] pulses every 0.15s for 6s, limit 15. PoB2 gives about 45,500 DPS for <b>one</b> Geyser; how many overlap on a boss is not modelled. It is your steady damage. The Discharge is the big hit, but its real trigger rate is unknown.",
+    "[[Keelhaul]]: Trigger Geyser when you use a Flask; Mana and Life Flasks gain 1-2 charges per second; 50% reduced Flask recovery rate. 1.0.0 raised the charge gain from 0.25 per second. A Transcendent Mana Flask costs 10 of 75 charges, so the belt alone pays for one use every 5-10s and each corpse eaten through [[Gorge]] pays for one more.",
+    "[[Pyromantic Pact]]: Non-Channelling Spells Gain 4% of Damage as extra Fire per 100 current Mana, doubled on High Mana, and cost extra Mana. The node also gives 5% of Damage as extra Fire. [[Archmage]]: 4% of Damage as extra Lightning per 100 maximum Mana. Your Mana pool (3,454 in the starter) is your damage.",
+    "[[Eldritch Battery]] turns all Energy Shield into Mana and doubles Mana Costs. [[Beidat's Gaze]] adds 1 Mana per 6 Life and reserves 33% of Life (25% before 1.0.0).",
+    "[[Blueflame Bracers]]: 100% of Fire Damage Converted to Cold, Cold Damage contributes to Flammability and Ignite. [[Frostflame]] (reworked in 1.0.0) puts Volatile Ice on enemies you Ignite and stops new Ignites until that one ends."
   ],
   "caveats": [
-    "EHP in the sample is only about 10.7k-19.4k. This is a damage shell first.",
-    "[[Mind Over Matter]] halves Mana Recovery Rate and [[Eldritch Battery]] doubles Mana Costs, so test sustain on a long boss.",
-    "[[Demon Form]] drains Life faster every second and ends if you use a skill that is not a Spell."
+    "The Discharge loop is read from game texts and copied from ladder links. PoB2 cannot show that [[Frostflame]] consumes the Ignite: test it in your hideout before paying for the wand.",
+    "The wand mod that triggers [[Elemental Discharge]] and the boot mod that grants [[Decompose]] are level 65 special modifiers. Their price was not checked; without them you play Geyser only and have fewer Flask charges.",
+    "Never put [[Elemental Focus]] or the [[Elemental Discharge]] support on [[Geyser]]: it stops Igniting and the chain ends.",
+    "The starter has 12.2k PoB2 EHP and only 5.8k Physical maximum hit. Without [[Mind Over Matter]] it falls to 4.1k EHP.",
+    "[[Demon Form]] is off in these numbers. 10 Demonflame added about 31% to a Geyser pulse, but Life drains faster every second.",
+    "[[Mind Over Matter]] halves Mana Recovery Rate and [[Pyromantic Pact]] is strongest on High Mana: test a long boss. Whether a Mana Flask can be used on full Mana is not verified."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 2,
+    "surv": 3,
     "clear": 4,
     "boss": 3,
-    "budget": 4,
+    "budget": 3,
     "novelty": 1
   },
   "provenance": {
     "source": "class-fill-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/witch-infernalist-pyromantic-pact-meta.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/witch-infernalist-pyromantic-pact-meta.txt",
+    "buildFile": "witch-infernalist-pyromantic-pact-meta.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Aemeathcc",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Vira-7106/Aemeathcc",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: foosina",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/POElunns-6117/foosina",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: GoblinDeez_ (Infernalist L97)",
       "url": "https://poe.ninja/poe2/pob/34b1c",
@@ -128,84 +148,356 @@
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Open Mind",
-            "distance": "d=7",
-            "note": "25% increased Mana Regeneration Rate"
-          },
-          {
-            "name": "Practiced Signs",
-            "distance": "d=7",
-            "note": "8% increased Cast Speed"
-          },
-          {
-            "name": "Critical Overload",
-            "distance": "d=10",
-            "note": "20% increased Critical Spell Damage Bonus / 20% increased Spell Damage if you've dealt a Critical Hit Recently"
-          },
-          {
-            "name": "Potent Incantation",
-            "distance": "d=11",
-            "note": "30% increased Spell Damage / 5% reduced Cast Speed"
-          },
-          {
-            "name": "Eldritch Battery",
-            "distance": "d=14",
-            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
-          },
-          {
-            "name": "Wellspring",
-            "distance": "d=28 · Anoint",
-            "note": "Anoint: Disgust → Greed → Guilt — 40% increased Mana Recovery from Flasks / 30% of Mana Recovery from Flasks also applies to Life"
-          }
-        ]
+        "name": "Geyser",
+        "role": "Main skill, granted by Keelhaul",
+        "meta": "Triggered by using a Flask. Level 19 in the PoB2 code. Works in both weapon sets.",
+        "coreGems": [
+          "Elemental Penetration",
+          "Cold Mastery",
+          "Zenith II",
+          "Deliberation",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Controlled Destruction"
+        ],
+        "notes": "[[Elemental Penetration]]: 30% penetration; does nothing while [[Elemental Weakness]] is on the target, worth about a third more without the curse. [[Cold Mastery]]: +1 level (removing it costs 12%). [[Deliberation]]: 20% more damage (17% loss without); its slower movement while using the skill should not matter for a triggered skill, not verified. [[Zenith II]]: 30% more above 90% Mana, not counted by PoB2. [[Magnified Area II]]: area only. [[Controlled Destruction]] instead of Deliberation is 9% worse."
       },
       {
-        "stage": "Observed reference snapshot (GoblinDeez_, Infernalist L97)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b1c): 247,411 Combined DPS, 15,401 EHP (1,890 Life / 0 ES, 100 Spirit).",
+        "name": "Elemental Discharge",
+        "role": "Big hit, granted by the wand",
+        "meta": "Trigger Elemental Discharge when you Consume Ignite. Level 19, cooldown about 1s. Weapon set 1.",
+        "coreGems": [
+          "Zenith II",
+          "Controlled Destruction",
+          "Elemental Focus",
+          "Fire Mastery",
+          "Concentrated Area"
+        ],
+        "altGems": [],
+        "notes": "PoB2 losses without each: [[Concentrated Area]] 23% (but it halves the area), [[Elemental Focus]] 20% (no ailments, fine here), [[Controlled Destruction]] 12% (no crits). [[Zenith II]] and [[Fire Mastery]] show no change in PoB2. Since 1.0.0 it no longer scales with Intelligence and has no cost."
+      },
+      {
+        "name": "Frostflame",
+        "role": "Ignite to Discharge link, granted by Blueflame Bracers",
+        "meta": "Spirit-style buff, always on.",
+        "coreGems": [
+          "Zenith II",
+          "Embitter",
+          "Elemental Discharge",
+          "Elemental Focus"
+        ],
+        "altGems": [],
+        "notes": "[[Embitter]]: gained damage becomes extra Cold. The [[Elemental Discharge]] support makes the skill consume ailments on hit; it also stops it from Freezing, Shocking or Igniting, so [[Elemental Focus]] loses nothing more. Links copied from the reference; PoB2 gives this skill no damage."
+      },
+      {
+        "name": "Decompose",
+        "role": "Flask charges, granted by boots",
+        "meta": "Consume a corpse or, with Sacrifice, your own minion.",
+        "coreGems": [
+          "Bounty",
+          "Gorge",
+          "Encroaching Ground",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "[[Gorge]]: 10 Life and Mana Flask charges per corpse. [[Bounty]]: charges on kills. The other two only make the gas cloud larger. No cost since 1.0.0."
+      },
+      {
+        "name": "Cast on Minion Death",
+        "role": "Automatic Grim Pillars",
+        "meta": "30 Spirit. Socket Grim Pillars.",
+        "coreGems": [
+          "Embitter",
+          "Lifetap",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Arbiter's Ignition"
+        ],
+        "notes": "Supports sit on [[Grim Pillars]]: [[Lifetap]] turns its Mana cost into Life cost. Minion deaths give Energy. 1.0.0 nerfed Grim Pillars: explosion 128-191 (was 159-239), eruption 74-111 (was 99-149) at level 20. The ladder reference also links [[Arbiter's Ignition]] (about 0.9 div), left out of the starter."
+      },
+      {
+        "name": "Sacrifice",
+        "role": "Minions as corpses",
+        "meta": "60 Spirit. Your Undead Reviving Minions count as corpses but revive more slowly.",
+        "coreGems": [
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "Pair it with a spectre: 89% of ladder Geyser players use a Bloodthief Wasp. [[Essence Harvest]] on Summon Spectre returns Mana when it dies."
+      },
+      {
+        "name": "Archmage",
+        "role": "Damage from maximum Mana",
+        "meta": "100 Spirit, needs character level 59.",
+        "coreGems": [
+          "Lightning Mastery"
+        ],
+        "altGems": [],
+        "notes": "Also raises the Mana cost of your non-channelled spells."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Optional boss curse",
+        "meta": "Cast by hand; only 13% of ladder Geyser players list it as a main skill.",
+        "coreGems": [
+          "Heightened Curse",
+          "Ritualistic Curse",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Worth 8% Geyser damage while Penetration is linked. Use gem level 18+ in maps. 1.0.0: lasts 8.4-9s (was 6.4-7.4). [[Ritualistic Curse]] makes it activate later."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Optional Exposure",
+        "meta": "6s cooldown; apply before a boss burst.",
+        "coreGems": [
+          "Magnified Area II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Elemental Exposure up to 50%. Use gem level 18+."
+      },
+      {
+        "name": "Eternal March",
+        "role": "Instant minion revive",
+        "meta": "Spends Runic Ward.",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "The reference uses Atziri's Impatience, which takes 25% of maximum Life and Mana on use and would drop you below High Mana. The starter uses [[Cooldown Recovery II]] instead."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana sustain",
+        "meta": "30 Spirit.",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Remnant Potency"
+        ],
+        "altGems": [],
+        "notes": "Remnants spawn from crits and kills on ailing enemies."
+      },
+      {
+        "name": "Grim Feast",
+        "role": "Mass revive",
+        "meta": "30 Spirit.",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Cooldown Recovery II",
+          "Remnant Resonance"
+        ],
+        "altGems": [],
+        "notes": "Reworked into a minion revival skill; it no longer gives Energy Shield."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Belt",
+        "tier": "Core, 1 ex",
+        "choice": "[[Keelhaul]]",
+        "alt": "None",
+        "notes": "Grants [[Geyser]] and 2 Charm Slots. Buy first."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core, 1 ex",
+        "choice": "[[Blueflame Bracers]]",
+        "alt": "None",
+        "notes": "Needs Str 24, Int 24. The code copies the reference pair: corrupted, two sockets with [[Greater Desert Rune]] (1 ex) and [[Soul Core of Tacati]] (104 ex); a normal pair has one socket."
+      },
+      {
+        "slot": "Wand",
+        "tier": "Core for the Discharge",
+        "choice": "Withered Wand: Trigger Elemental Discharge, Mana, Spell Damage, +1 spell levels; [[Hedgewitch Assandra's Rune of Wisdom]] (48 ex)",
+        "alt": "+3 spell levels, higher more Spell Damage",
+        "notes": "Rare, price not checked."
+      },
+      {
+        "slot": "Sceptre",
+        "tier": "Core",
+        "choice": "Rare Stoic Sceptre with Spirit and Mana; grants Discipline",
+        "alt": "25% reduced Attribute Requirements",
+        "notes": "[[Discipline]] level 18. Spirit total needed: 285."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Rare Sandsworn Sandals: Grants Decompose, movement speed, Life, Lightning and Chaos Res; [[Greater Storm Rune]]",
+        "alt": "Without Decompose: any movement boots",
+        "notes": "Rare, price not checked."
+      },
+      {
+        "slot": "Body",
+        "tier": "Defence",
+        "choice": "Rare Flowing Raiment: Life, Spirit, Cold and Chaos Res, Int",
+        "alt": "Bleeding duration reduction",
+        "notes": "[[Warding Rune of Nourishment]] and [[Warding Rune of Heart]] (19 ex each) for Runic Ward."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Defence",
+        "choice": "Rare Runeforged Ancestral Tiara: Life, Mana, three Resistances; [[Soul Core of Zalatl]] (35 ex)",
+        "alt": "Energy Shield rolls also become Mana",
+        "notes": "Needs Int."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Damage",
+        "choice": "Rare Stellar Amulet: +1 spell levels, Mana, Life, Resistances; anoint [[Spring Well]]",
+        "alt": "+2 spell levels",
+        "notes": "Rare, price not checked."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Utility",
+        "choice": "[[Dream Fragments]] (41 ex) and a rare Prismatic Ring with Mana, Life, Cold and Chaos Res",
+        "alt": "Any Resistance ring",
+        "notes": "[[Dream Fragments]]: you cannot be Chilled or Frozen."
+      },
+      {
+        "slot": "Flasks and charms",
+        "tier": "Trigger",
+        "choice": "Life and Mana Flask; Golden, Staunching Charm, Stone Charm",
+        "alt": "[[Uhtred's Chalice]] (122 ex)",
+        "notes": "Staunching Charm triggers on Bleeding, Stone Charm on Stun. Chalice: Mana recovery can overflow, but you lose 5% Life per second without Runic Ward."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Later",
+        "choice": "Sapphires and an Emerald: Triggered Spell damage, Cold and Elemental damage",
+        "alt": "[[Pale Sovereign's Demand]] (cache 10 div for a random copy)",
+        "notes": "69% of ladder Geyser players run Pale Sovereign's Demand, 59% with Greater Glacial Affinity. The starter does not: a good copy's price is not verified."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "1. Ascendancy",
+        "goal": "Four nodes used in the PoB2 code.",
         "nodes": [
           {
-            "name": "Vassal of K'Tash",
+            "name": "Demonic Possession",
             "distance": "Ascendancy",
-            "note": "Allocated on GoblinDeez_ (Arc)."
-          },
-          {
-            "name": "Altered Flesh",
-            "distance": "Ascendancy",
-            "note": "Allocated on GoblinDeez_ (Arc)."
+            "note": "Grants Skill: Demon Form. 98% of ladder Geyser players."
           },
           {
             "name": "Pyromantic Pact",
             "distance": "Ascendancy",
-            "note": "Allocated on GoblinDeez_ (Arc)."
+            "note": "Gain 5% of Damage as Extra Fire; grants the Pyromantic Pact skill. 100%."
+          },
+          {
+            "name": "Altered Flesh",
+            "distance": "Ascendancy",
+            "note": "15% of Physical, 20% of Lightning and Cold damage taken as Fire. 80%."
           },
           {
             "name": "Beidat's Gaze",
             "distance": "Ascendancy",
-            "note": "Allocated on GoblinDeez_ (Arc)."
+            "note": "Reserves 33% of Life; +1 Mana per 6 Life. 51%; 34% take Mastered Darkness."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "2. Mana engine",
+        "goal": "Keystones first. Distances are from the Witch start.",
         "nodes": [
           {
-            "name": "Open Mind",
-            "distance": "d=7",
-            "note": "25% increased Mana Regeneration Rate"
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage, +10 Int."
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate."
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=14",
+            "note": "Energy Shield becomes Mana; Mana Costs are doubled."
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": "d=11",
+            "note": "1.0.1: 25% increased Spell Damage (was 30%), no more cast speed penalty, 25% Mana Cost Efficiency on Low Mana."
+          }
+        ]
+      },
+      {
+        "stage": "3. Damage",
+        "goal": "The level 92 code also takes Raw Mana, Dynamism, Potent Port, Invocated Efficiency and Endless Blizzard.",
+        "nodes": [
+          {
+            "name": "All Natural",
+            "distance": "d=14",
+            "note": "+5% all Elemental Resistances, 30% increased Elemental Damage."
+          },
+          {
+            "name": "Arcane Intensity",
+            "distance": "d=16",
+            "note": "3% increased Spell Damage per 100 maximum Mana."
+          },
+          {
+            "name": "Thin Ice",
+            "distance": "d=17",
+            "note": "50% increased Damage with Hits against Frozen Enemies."
+          },
+          {
+            "name": "Heavy Frost",
+            "distance": "d=19",
+            "note": "Hits ignore non-negative Elemental Resistances of Frozen Enemies."
+          },
+          {
+            "name": "Spring Well",
+            "distance": "Anoint: Guilt, Guilt, Despair",
+            "note": "Reference anoint. Ladder favours Dominion (49%; Contempt, Suffering, Isolation), which needs Archon buffs, and Magnum Opus (32%; Ferocity, Despair, Isolation), which boosts charms."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Buy [[Keelhaul]] (1 ex) and [[Blueflame Bracers]] (1 ex, Str 24, Int 24) once you can wear them. Take [[Demonic Possession]] and [[Pyromantic Pact]].",
+        "result": "Flask presses already cast Geyser. The levelling spell and rotation are not verified."
+      },
+      {
+        "tier": "Map entry",
+        "items": "[[Eldritch Battery]], then [[Mind Over Matter]]. Cap Fire, Cold and Lightning Resistance. Add [[Sacrifice]], [[Archmage]] (level 59, Int 103) and [[Cast on Minion Death]]; 285 Spirit in total. [[Dream Fragments]] (41 ex).",
+        "result": "Geyser carries damage. Watch Int (150 needed in the code) and Str for the sceptre."
+      },
+      {
+        "tier": "About 5 div (starter code)",
+        "items": "Wand with the Discharge trigger, Decompose boots, runes. Uniques and runes listed in gear total about 271 ex (0.8 div at 345 ex per div, 2027-01-01); rare items are not priced.",
+        "result": "PoB2 level 92: 12.2k EHP, 2,027 Life, 3,454 Mana, Res 75/75/75, Chaos 67, Spirit 285/333."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Wand with +3 spell levels, amulet with +2, [[Uhtred's Chalice]] (122 ex), then [[Pale Sovereign's Demand]] (cache 10 div, random copy) and [[Arbiter's Ignition]] (316 ex).",
+        "result": "First three: PoB2 +46% per Geyser pulse, +52% Discharge, EHP 11.8k. The rest is not calculated; rare prices not checked."
+      }
+    ],
+    "dontTake": [
+      "[[Elemental Focus]] or [[Elemental Discharge]] support on [[Geyser]]: no Ignite, no chain.",
+      "[[Chaos Inoculation]] (d=16): Maximum Life is 1, which breaks [[Beidat's Gaze]] Mana and [[Lifetap]].",
+      "Atziri's Impatience on [[Eternal March]]: losing 25% Mana drops High Mana.",
+      "Using any non-Spell skill while in [[Demon Form]] ends the form.",
+      "[[Demon Magus]] and Infernal Hound links saved on the reference character have no ascendancy node behind them here; they are disabled in the code.",
+      "Old numbers for [[Keelhaul]] (0.25 charges per second) or [[Potent Incantation]] (30% Spell Damage)."
+    ]
+  },
+  "scaling": {
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Better wand, amulet and Uhtred's Chalice add about 46% Geyser damage at level 92."
   }
 }

@@ -1,0 +1,789 @@
+{
+  "ascendancy": "Sorceress1",
+  "author": "PoE2 Build Atlas",
+  "description": "Collect three Elemental Infusions, drop a huge Firestorm, and freeze enemies so Cast on Elemental Ailment calls Comets. The in-game planner does not support meta gems, so add these yourself: Cast on Elemental Ailment with Comet.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Call of the Brotherhood\nTopaz Ring}}\n\n<rgb(136, 136, 255)>{+25% to Lightning Resistance}\n<rgb(136, 136, 255)>{100% of Lightning Damage Converted to Cold Damage}\n<rgb(136, 136, 255)>{+15 to Intelligence}\n<rgb(136, 136, 255)>{30% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{25% increased Freeze Buildup}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{26% increased Cold Damage}\n<rgb(136, 136, 255)>{26% increased Fire Damage}\n<rgb(136, 136, 255)>{16% increased Cast Speed}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+10% to all Elemental Resistances}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nUtility Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{20% of Flask Recovery applied Instantly}\n<rgb(136, 136, 255)>{+84 to maximum Mana}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Seething Ultimate Life Flask of the Abundant}}\n\n<rgb(136, 136, 255)>{50% reduced Amount Recovered}\n<rgb(136, 136, 255)>{Instant Recovery}\n<rgb(136, 136, 255)>{57% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Seething Ultimate Mana Flask of the Brewer}}\n\n<rgb(136, 136, 255)>{50% reduced Amount Recovered}\n<rgb(136, 136, 255)>{Instant Recovery}\n<rgb(136, 136, 255)>{28% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Lustrous Staunching Charm of the Abundant}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}\n<rgb(136, 136, 255)>{Also grants 332 Guard}\n<rgb(136, 136, 255)>{55% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Sunburst Antidote Charm of the Endless}}\n\n<rgb(136, 136, 255)>{Used when you become Poisoned}\n<rgb(136, 136, 255)>{Also grants 494 Guard}\n<rgb(136, 136, 255)>{43% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Nascent Hope\nThawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{21% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Energy Shield Recharge starts on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nAncestral Tiara}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{+44 to maximum Energy Shield}\n<rgb(136, 136, 255)>{30% increased Energy Shield; +24 to maximum Mana}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+29 to Intelligence}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nEnlightened Robe}}\n\n<rgb(184, 218, 241)>{36% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{30% increased effect of Arcane Surge on you}\n<rgb(136, 136, 255)>{86% increased Energy Shield}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+77 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+185 to Stun Threshold}\n<rgb(136, 136, 255)>{48% reduced Ignite Duration on you}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nRuneforged Vaal Gloves}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{+38 to maximum Energy Shield}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{30% increased Energy Shield; +29 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{18% increased Energy Shield Recharge Rate}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nChiming Staff}}\n\n<rgb(184, 218, 241)>{Gain 7% of Damage as Extra Damage of all Elements}\n<rgb(184, 218, 241)>{50% increased Spell Damage}\n<rgb(184, 218, 241)>{Bonded: 12% chance when collecting an Elemental Infusion to gain an}\n<rgb(184, 218, 241)>{Bonded: additional Elemental Infusion of the same type}\n<rgb(184, 218, 241)>{Bonded: 15% increased Immobilisation Buildup}\n<rgb(136, 136, 255)>{Grants Skill: Sigil of Power}\n<rgb(136, 136, 255)>{+2 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{Gain 46% of Damage as Extra Cold Damage}\n<rgb(136, 136, 255)>{72% more Spell Damage}\n<rgb(136, 136, 255)>{36% increased Cast Speed}\n<rgb(136, 136, 255)>{56% increased Freeze Buildup}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nSekhema Sandals}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{+38 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{48% reduced Freeze Duration on you}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Dominion}\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{+40 to Spirit}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Firestorm Stormweaver: Call of the Brotherhood CI Build",
+  "passives": [
+    {
+      "id": "mana_flasks35",
+      "weapon_set": 0
+    },
+    {
+      "id": "minion_offence21_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning40",
+      "weapon_set": 1
+    },
+    {
+      "id": "energy_shield9",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch595",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence60",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 47471,
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning28",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield39",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence69",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental50",
+      "weapon_set": 1
+    },
+    {
+      "id": "energy_shield24",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence85",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks33",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence53_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells12",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning46",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed10",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Small10",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold9",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancySorceress1Small9",
+      "weapon_set": 0
+    },
+    {
+      "id": "spell_criticals1",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells7",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold34",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental15",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "chill_and_freeze6",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 57480,
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks32_",
+      "weapon_set": 0
+    },
+    {
+      "id": "infusion11",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence51",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield29",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence52",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 23584,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Small5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence45",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold37",
+      "weapon_set": 1
+    },
+    {
+      "id": "passive_keystone_elemental_equilibrium",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells10",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Notable9",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence101_",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells1",
+      "weapon_set": 1
+    },
+    {
+      "id": "lightning53",
+      "weapon_set": 1
+    },
+    {
+      "id": "duration10",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental22",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence16",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells12",
+      "weapon_set": 1
+    },
+    {
+      "id": "energy_shield10_",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed36_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental44",
+      "weapon_set": 1
+    },
+    {
+      "id": "spells15",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning52",
+      "weapon_set": 1
+    },
+    {
+      "id": "passive_keystone_chaos_inoculation",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes86",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning44",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield12",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence84",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield13",
+      "weapon_set": 0
+    },
+    {
+      "id": "duration6",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 53541,
+      "weapon_set": 0
+    },
+    {
+      "id": "cold36",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence15",
+      "weapon_set": 0
+    },
+    {
+      "id": "chill_and_freeze4",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_spells28",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells18",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed15_",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield46_",
+      "weapon_set": 0
+    },
+    {
+      "id": "infusion12",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence47",
+      "weapon_set": 0
+    },
+    {
+      "id": "spell_criticals2__",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes57",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1976",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence46",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning56",
+      "weapon_set": 1
+    },
+    {
+      "id": "spells3",
+      "weapon_set": 1
+    },
+    {
+      "id": "elemental53",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental46",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes21",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning54",
+      "weapon_set": 1
+    },
+    {
+      "id": "cold38",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence6",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells13_",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold8_",
+      "weapon_set": 1
+    },
+    {
+      "id": "lightning51",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence102",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence58",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield7",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Notable5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence43",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2010_",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield37",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire34",
+      "weapon_set": 1
+    },
+    {
+      "id": "cold12",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence79",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental52",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence86",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning45",
+      "weapon_set": 0
+    },
+    {
+      "id": "infusion13",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Start_",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence57",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold_penetration26",
+      "weapon_set": 1
+    },
+    {
+      "id": "energy_shield36",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield33_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence59",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 24890,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes78",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence56",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells33",
+      "weapon_set": 1
+    },
+    {
+      "id": "infusion4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes1",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental40",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield34_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence54",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning48",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence44",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning57",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancySorceress1Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "sorcerer_start2",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield23",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield35",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancySorceress1Notable10",
+      "weapon_set": 0
+    },
+    {
+      "id": "duration12",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2006",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold13",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental14",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch_sorceress_notable1",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemFirestorm",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemFireMastery",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gem/SupportGemConsideredCasting",
+        "Metadata/Items/Gems/SupportGemRisingTempest",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSpark",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIceBiteTwo",
+        "Metadata/Items/Gems/SupportGemRisingTempest",
+        "Metadata/Items/Gems/SupportGemGlaciation",
+        "Metadata/Items/Gem/SupportGemConsideredCasting"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemOrbOfStorms",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemConsideredCasting",
+        "Metadata/Items/Gems/SupportGemRisingTempest",
+        "Metadata/Items/Gems/SupportGemUnleash",
+        "Metadata/Items/Gems/SupportGemOverabundanceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemManaTempest",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemArcaneSurge",
+        "Metadata/Items/Gems/SupportGemMobility",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemLightningMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemSiphonElements",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemDissipateTwo",
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemColdSnap",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemConsideredCasting",
+        "Metadata/Items/Gems/SupportGemRisingTempest",
+        "Metadata/Items/Gems/SupportGemIceBiteTwo",
+        "Metadata/Items/Gems/SupportGemExecuteThree"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both | Socket into Cast on Elemental Ailment",
+      "id": "Metadata/Items/Gems/SkillGemComet",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemSpellCascade",
+        "Metadata/Items/Gems/SupportGemRisingTempest",
+        "Metadata/Items/Gem/SupportGemImpetusTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemHeightenedCurse",
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gem/SupportGemCursedGround",
+        "Metadata/Items/Gems/SupportGemExpand",
+        "Metadata/Items/Gem/SupportGemSpellCascade"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemFrostBomb",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gem/SupportGemExpediteTwo",
+        "Metadata/Items/Gem/SupportGemSpellCascade",
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+        "Metadata/Items/Gems/SupportGemMobility"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemManaRemnants",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+        "Metadata/Items/Gem/SupportGemDissipateTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 1 | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemSigilOfPower",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemUhtredsRite",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemSecondWindThree",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    }
+  ]
+}

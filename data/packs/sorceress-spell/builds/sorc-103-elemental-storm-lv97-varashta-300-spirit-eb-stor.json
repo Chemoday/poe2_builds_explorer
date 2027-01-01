@@ -3,203 +3,579 @@
   "id": "sorc-103-elemental-storm-lv97-varashta-300-spirit-eb-stor",
   "legacyId": 103,
   "kind": "build",
-  "title": "Elemental Storm: Lv97 Varashta (300 Spirit!) and EB Stormweaver (4.9k Mana)",
-  "short": "Keep an Elemental Storm on the boss, built either on Spirit and Energy Shield or on a huge Mana pool.",
+  "title": "Elemental Storm Stormweaver: Tempest Caller CI Build",
+  "short": "Cast Firestorm and Frost Bomb on a cursed pack, and your critical spell hits set off Elemental Storm without pressing it.",
   "classes": [
     "Sorceress"
   ],
   "ascendancies": [
-    "Disciple of Varashta",
     "Stormweaver"
   ],
   "category": "popular",
   "secondaryCategories": [
-    "elemental",
-    "staff"
+    "elemental"
   ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "builds.sqlite (n=3): 肥腸的前奏 (Varashta L97: 36,502 EHP, 9,618 ES, 300 Spirit), Yennefer_cow (Stormweaver L97: 4,880 Mana EB), EdDy_Ussypeople_club (L94).",
+  "statusNote": "poe.ninja ladder, Softcore Trade, read 2027-01-01: 915 of 5,417 Stormweavers (17%) use Elemental Storm. Only 45 (0.83% of Stormweavers) use it with The Whispering Ice, so the staff is no longer the base of this card. The starter follows Tru_Burns (L96) on a budget. Numbers are PoB2; nothing was tested in game and Trade2 rare prices were not checked.",
   "tags": [
-    "Meta #3",
-    "Lv97 300 Spirit",
-    "EB 4.9k Mana",
-    "Endgame"
+    "Meta",
+    "Stormweaver",
+    "Chaos Inoculation",
+    "Triggered",
+    "Patch 1.0.1"
   ],
   "primaryIcons": [
     "Elemental Storm",
-    "The Whispering Ice",
-    "Morior Invictus"
+    "Ashcaller",
+    "Byrnabas"
   ],
   "keyUniques": [
-    "The Whispering Ice",
-    "Morior Invictus",
-    "Zarokh's Refrain",
-    "Arbiter's Ignition"
+    "Ashcaller",
+    "Sire of Shards",
+    "Byrnabas",
+    "Nascent Hope"
   ],
   "entities": [
-    "Disciple of Varashta",
-    "Stormweaver",
-    "Elemental Storm",
-    "Tempest Caller",
-    "Multiplying Squalls",
-    "Refracted Infusion",
-    "Storm's Recollection",
-    "The Whispering Ice",
-    "Morior Invictus",
-    "Kalandra's Touch",
-    "Heart of Ice",
-    "Icestorm",
-    "Zarokh's Refrain",
+    "Abundant Remnants II",
+    "All Natural",
     "Arbiter's Ignition",
-    "Vorana's Siege",
-    "Spell Echo",
-    "Dialla's Desire",
-    "Spirits of Solerai",
-    "Lundara's Gale",
-    "Firestorm",
-    "Eldritch Battery",
-    "Indomitable Will",
+    "Ashcaller",
+    "Atmohua's Soul Core of Retreat",
+    "Atmospheric Mana",
+    "Atziri's Impatience",
+    "Ball Lightning",
+    "Barrier Invocation",
+    "Boundless Energy II",
+    "Burning Effigy",
+    "Burnout",
+    "Byrnabas",
     "Chaos Inoculation",
-    "Mystic Avalanche",
-    "Pale Sovereign's Demand",
-    "Heart of the Well",
-    "Prism of Belief",
-    "Rite of Passage",
-    "The Fall of the Axe",
-    "Lavianga's Spirits",
-    "Pure Energy",
-    "Raw Power",
+    "Cold Inhibitor",
+    "Comet",
+    "Considered Casting",
+    "Controlled Destruction",
+    "Convalescence",
+    "Cooldown Recovery II",
+    "Craiceann's Rune of Recovery",
     "Dampening Shield",
-    "Practiced Signs",
-    "Honed Blade"
+    "Doedre's Undoing",
+    "Efficiency II",
+    "Eldritch Battery",
+    "Electrocute",
+    "Electromagnetism",
+    "Elemental Conflux",
+    "Elemental Focus",
+    "Elemental Storm",
+    "Elemental Weakness",
+    "Energy Capacitor",
+    "Execute II",
+    "Expanse",
+    "Farrul's Rune of the Chase",
+    "Fiery Death",
+    "Fire Exposure",
+    "Fire Inhibitor",
+    "Fire Mastery",
+    "Firestorm",
+    "Frost Bomb",
+    "Growing Storm",
+    "Harmonic Remnants II",
+    "Heart of the Well",
+    "Heightened Curse",
+    "Ice Bite II",
+    "Ignite III",
+    "Impending Doom",
+    "Indomitable Will",
+    "Innervate",
+    "Kalandra's Touch",
+    "Kolr's Hunt",
+    "Legacy of Ezomyte Peak",
+    "Lightning Inhibitor",
+    "Lightning Warp",
+    "Living Bomb",
+    "Magnified Area II",
+    "Mana Remnants",
+    "Mind Over Matter",
+    "Morior Invictus",
+    "Multiplying Squalls",
+    "Multishot II",
+    "Nascent Hope",
+    "Overabundance II",
+    "Overamplification",
+    "Pale Sovereign's Demand",
+    "Potent Exposure",
+    "Prism of Belief",
+    "Prolonged Duration II",
+    "Pure Energy",
+    "Rapid Recharge",
+    "Refracted Infusion",
+    "Remnant Potency",
+    "Reprieve",
+    "Rising Tempest",
+    "Rite of Passage",
+    "Ritualistic Curse",
+    "Saqawal's Rune of Erosion",
+    "Second Wind III",
+    "Shifting Rapid Casting",
+    "Shock",
+    "Sigil of Power",
+    "Sire of Shards",
+    "Slow Potency",
+    "Soul Drain",
+    "Spell Cascade",
+    "Spell Echo",
+    "Spirit of Ngamahu",
+    "Spirits of Solerai",
+    "Storm Caster",
+    "Storm's Recollection",
+    "Stormweaver",
+    "Tempest Caller",
+    "Temporal Chains",
+    "The Fall of the Axe",
+    "The Whispering Ice",
+    "Unleash",
+    "Unwavering Stance",
+    "Vilenta's Propulsion",
+    "Wildfire",
+    "Zarokh's Refrain",
+    "Zenith II"
   ],
   "flow": [
     [
-      "The Whispering Ice",
-      "Cold Spell base + 50–60% Exposure (on both Varashta and EB Stormweaver!)"
+      "Elemental Weakness",
+      "Curse first: PoB2 storm hits lose 30% without it."
+    ],
+    [
+      "Frost Bomb",
+      "Elemental Exposure on the pack and a Cold Infusion when it detonates."
+    ],
+    [
+      "Firestorm",
+      "Many hits, so many chances to crit. Zarokh's Refrain echoes it three times."
     ],
     [
       "Elemental Storm",
-      "1.0.0: +20% more dmg from [[Tempest Caller]]!"
-    ],
-    [
-      "Zarokh's Refrain",
-      "Triple echo on [[Icestorm]] + [[Arbiter's Ignition]] → Elemental Archon"
-    ],
-    [
-      "Spell Echo",
-      "Duplicates [[Frost Bomb]] / [[Ice Nova]] / [[Frost Wall]]"
+      "Triggered by a spell critical hit; its element follows the biggest elemental damage of that hit."
     ]
   ],
   "mechanics": [
-    "<b>肥腸的前奏</b> ([[Disciple of Varashta]] Lv97): <b>36,502 EHP, 9,618 ES, 300 Spirit</b>, [[The Whispering Ice]] + [[Morior Invictus]] + [[Kalandra's Touch]] + <code>Darkness Enthroned</code> + [[Mystic Avalanche]] + [[Zarokh's Refrain]] + [[Arbiter's Ignition]] + [[Vorana's Siege]] + [[Spell Echo]].",
-    "<b>Yennefer_cow</b> ([[Stormweaver]] Lv97): 0 ES / <b>4,880 Mana</b> via [[Eldritch Battery]] + [[Indomitable Will]], [[The Whispering Ice]], <code>Archmage</code> with [[Dialla's Desire]] (+1 lvl, +5% Q), <code>Lightning Warp</code> + <code>Ember Fusillade</code>.",
-    "<b>EdDy_Ussypeople_club</b> ([[Stormweaver]] Lv94): 22,047 EHP, 9,085 ES, CI, [[Tempest Caller]] + [[Multiplying Squalls]] (+2 Limit) + [[Spirits of Solerai]] + [[Firestorm]] with [[Lundara's Gale]]!"
+    "<b>Engine.</b> [[Tempest Caller]]: \"Trigger Elemental Storm on Critical Hit with Spells\". Cooldown 3 s, 2.15 s with [[Cooldown Recovery II]] (40%). Each storm lasts 5 s and hits every 0.25 s, so about two can overlap if you keep critting. PoB2 numbers below are for one storm and it knows no trigger rate.",
+    "<b>Damage split (PoB2, starter).</b> [[Elemental Storm]] per storm: Fire about 47k per second (11.7k per hit), Cold 25k, Lightning 25k. Fire is the one to aim for. Average hit of the other skills: Fire-infused [[Comet]] 66k, [[Comet]] 27k, [[Living Bomb]] 24k, Fire-infused [[Ball Lightning]] 18k, [[Firestorm]] 8.9k per bolt, [[Frost Bomb]] 8.2k. These are single hits, not DPS: cooldowns, triggers and overlaps are not modelled.",
+    "<b>Conditions behind those numbers.</b> Boss-level enemy, chilled, frozen, ignited and exposed by all three elements, and [[Elemental Conflux]] currently boosting the measured element. Conflux picks its element at random every 8 s; without it the storm does 18.6% less.",
+    "<b>Gem level.</b> The storm is gem level 19 plus the +spell level mods on focus and amulet (Fire also gets +1 from [[Burnout]]). It cannot crit on its own, so [[Controlled Destruction]] costs nothing here.",
+    "<b>Ascendancy.</b> [[Tempest Caller]] (storm; 1.0.0 gave it 20% more damage at all levels), [[Multiplying Squalls]] (+2 to Limit for Elemental Skills), [[Refracted Infusion]] (a collected Elemental Infusion gives another, different one), [[Storm's Recollection]] (Remnants collected from 50% further and reappear once, 3 s later). Ladder shares among Elemental Storm users: 87%, 67%, 69%, 64%.",
+    "<b>Defence.</b> [[Chaos Inoculation]] and [[Mind Over Matter]] (19% of the group each): 6,024 Energy Shield, 1,372 Mana, PoB2 EHP 17,979, physical maximum hit about 7.4k. Immune to Chaos damage and Bleeding. Fire, Cold and Lightning Resistance capped (PoB2 78/76/76). [[Byrnabas]]: Cannot be Chilled. [[Nascent Hope]] answers Freeze. The helmet rune [[Legacy of Ezomyte Peak]] gives [[Unwavering Stance]] (cannot be Light Stunned). Heavy Stun has no special answer.",
+    "<b>Spirit and attributes.</b> 210 of 215 Spirit: [[Elemental Conflux]] 60, [[Spirits of Solerai]], [[Convalescence]], [[Barrier Invocation]] and [[Mana Remnants]] 30 each, plus support costs. Dexterity 77 (75 needed for [[Barrier Invocation]]), Intelligence 201 (200 needed by the Intelligence supports), Strength 47 (45).",
+    "<b>Patch 1.0.0 to 1.0.1.</b> [[Controlled Destruction]] 25% → 30% more; [[Cooldown Recovery II]] 30% → 40%; [[Firestorm]] level 20 111–167 → 133–200 Fire damage; [[Comet]] lost its +1 s total cast time and now has 2.4 s base cast time (was 1 s); Infusions from [[Living Bomb]], [[Frost Bomb]] and Orb of Storms are collected automatically (1.0.0), but vanish if you move very far (1.0.0c); [[Living Bomb]] can take [[Spell Cascade]] (1.0.0c)."
   ],
   "caveats": [
-    "The [[Morior Invictus]] + [[Kalandra's Touch]] + <code>Darkness Enthroned</code> version has an ultra-endgame budget. [[Elemental Storm]] needs a lot of Spirit once meta buffs are added (~264–300 Spirit on top players).",
-    "<code>PLAN_START.md</code> notes that a budget [[Stormweaver]] setup for [[Elemental Storm]] is bottlenecked by ~290 Spirit."
+    "No spell crit, no storm. Spell critical chance in the starter is only 10% to 19%, so keep casting skills that hit often.",
+    "Fire storm damage depends on the crit coming from a Fire hit; a Frost Bomb crit makes a Cold storm with about half the damage.",
+    "Do not take [[Eldritch Battery]] in this version: it turns all Energy Shield into Mana and doubles Mana costs.",
+    "Weapon set 2 ([[Sire of Shards]]) measured 55% less storm damage than set 1 on the starter: cast damage skills from the wand and focus.",
+    "Rare gear prices are not checked; only the unique and lineage prices are from the cache of 2027-01-01.",
+    "Disciple of Varashta also plays Elemental Storm setups in older snapshots, but this guide and its numbers are Stormweaver only."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 4,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 3,
     "novelty": 1
   },
   "provenance": {
-    "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
+    "source": "poe.ninja ladder read 2027-01-01; PoB2 starter",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-103-elemental-storm-lv97-varashta-300-spirit-eb-stor.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/sorc-103-elemental-storm-lv97-varashta-300-spirit-eb-stor.txt",
+    "buildFile": "sorc-103-elemental-storm-lv97-varashta-300-spirit-eb-stor.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Elemental Storm",
+        "role": "Main damage, triggered",
+        "meta": "Granted by Tempest Caller; no button",
+        "coreGems": [
+          "Controlled Destruction",
+          "Elemental Focus",
+          "Cooldown Recovery II",
+          "Rising Tempest",
+          "Electromagnetism"
+        ],
+        "altGems": [
+          "Slow Potency"
+        ],
+        "notes": "[[Controlled Destruction]]: 30% more hit damage; its no-crit drawback does nothing on a skill that cannot crit. [[Elemental Focus]]: 25% more elemental damage, the storm then inflicts no ailments (replaces the reference's [[Slow Potency]]). [[Cooldown Recovery II]]: 40% faster cooldown. [[Rising Tempest]]: 12% more per elemental type used in the past 8 s (not counted by PoB2 here). [[Electromagnetism]]: can trigger a Shocking Rift among shocked enemies; the supported skill never shocks and PoB2 gives it no value."
+      },
+      {
+        "name": "Firestorm",
+        "role": "Main button: crit source",
+        "meta": "Set 1 weapons; 5 s cooldown with Refrain",
+        "coreGems": [
+          "Zarokh's Refrain",
+          "Considered Casting",
+          "Rising Tempest",
+          "Growing Storm",
+          "Execute II"
+        ],
+        "altGems": [],
+        "notes": "[[Zarokh's Refrain]]: echoes 3 times with 40% more area on echoes, but adds a cooldown. [[Considered Casting]]: 35% more damage, 15% less cast speed. [[Growing Storm]]: up to 100% more area over time. [[Execute II]]: 50% more against Low Life. A Fire Infusion makes the storm larger, faster and stronger."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure and Cold Infusion",
+        "meta": "On cooldown; gem level 19",
+        "coreGems": [
+          "Potent Exposure",
+          "Spell Echo",
+          "Ice Bite II",
+          "Cooldown Recovery II",
+          "Second Wind III"
+        ],
+        "altGems": [],
+        "notes": "Exposure starts at 30%, +2% per pulse up to 50%; [[Potent Exposure]] makes it 30% stronger. [[Second Wind III]] adds stored uses but 40% less recovery rate. Gem level 18+ so it works on level 82 maps."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse",
+        "meta": "Cast on the pack or boss first",
+        "coreGems": [
+          "Doedre's Undoing",
+          "Expanse",
+          "Heightened Curse",
+          "Impending Doom",
+          "Ritualistic Curse"
+        ],
+        "altGems": [
+          "Temporal Chains"
+        ],
+        "notes": "Replaces the reference's Temporal Chains: the fire storm gains 42% in PoB2. [[Doedre's Undoing]]: cursed ground that spawns Witchtoads (limit 2). [[Expanse]]: double area, 8 s cooldown. [[Ritualistic Curse]]: larger, but 30% slower to apply. [[Heightened Curse]]: 25% stronger. Keep the curse at gem level 18+."
+      },
+      {
+        "name": "Living Bomb",
+        "role": "Filler and pack explosions",
+        "meta": "Any time",
+        "coreGems": [
+          "Spell Cascade",
+          "Considered Casting",
+          "Rising Tempest",
+          "Efficiency II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Explodes after enough damage or a kill and leaves a Fire Infusion. 1.0.1 changed only its quality (30% more Ignite Magnitude instead of 20% more Flammability)."
+      },
+      {
+        "name": "Ball Lightning",
+        "role": "Extra hits and crits",
+        "meta": "Fill between cooldowns",
+        "coreGems": [
+          "Vilenta's Propulsion",
+          "Unleash",
+          "Shifting Rapid Casting",
+          "Fire Exposure",
+          "Multishot II"
+        ],
+        "altGems": [],
+        "notes": "The orb itself does not hit; its bolts do. With a Fire Infusion it explodes and leaves ignited ground."
+      },
+      {
+        "name": "Comet",
+        "role": "Auto hit when you are hit",
+        "meta": "Socketed in Barrier Invocation",
+        "coreGems": [
+          "Rising Tempest",
+          "Zenith II",
+          "Energy Capacitor",
+          "Boundless Energy II"
+        ],
+        "altGems": [],
+        "notes": "[[Barrier Invocation]] gains Energy when enemy hits damage your Energy Shield, then triggers Comet. Its damage depends on incoming hits, so do not count it as steady."
+      },
+      {
+        "name": "Spirit of Ngamahu",
+        "role": "Ignite and Elemental Archon",
+        "meta": "Granted by Ashcaller, set 1",
+        "coreGems": [
+          "Arbiter's Ignition",
+          "Wildfire",
+          "Fiery Death",
+          "Ignite III",
+          "Shifting Rapid Casting"
+        ],
+        "altGems": [],
+        "notes": "[[Arbiter's Ignition]]: gain Elemental Archon when you ignite. [[Burning Effigy]] (also from Ashcaller) takes [[Overabundance II]]: +1 Limit, 40% less duration."
+      },
+      {
+        "name": "Convalescence",
+        "role": "Energy Shield button",
+        "meta": "Press when Energy Shield is low",
+        "coreGems": [
+          "Second Wind III",
+          "Cooldown Recovery II",
+          "Prolonged Duration II",
+          "Reprieve"
+        ],
+        "altGems": [
+          "Atziri's Impatience"
+        ],
+        "notes": "Starts Energy Shield recharge and stops hits from interrupting it. The reference uses [[Atziri's Impatience]], which takes 25% of Life, Mana and Energy Shield on use; the starter uses [[Cooldown Recovery II]] instead."
+      },
+      {
+        "name": "Spirits of Solerai",
+        "role": "Persistent minion-like spirits",
+        "meta": "Reserve 30 Spirit",
+        "coreGems": [
+          "Fire Exposure",
+          "Potent Exposure",
+          "Fiery Death",
+          "Magnified Area II",
+          "Ignite III"
+        ],
+        "altGems": [],
+        "notes": "Your Fire spells also manifest spirits that cast on enemies."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana and reservations",
+        "meta": "Always on",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Remnant Potency",
+          "Atmospheric Mana"
+        ],
+        "altGems": [],
+        "notes": "With it run [[Elemental Conflux]] ([[Fire Mastery]]), [[Storm Caster]] from [[Byrnabas]] ([[Shock]], [[Electrocute]], [[Innervate]]) and [[Sigil of Power]] from [[Sire of Shards]] on set 2."
+      },
+      {
+        "name": "Lightning Warp",
+        "role": "Movement and cull",
+        "meta": "Travel",
+        "coreGems": [
+          "Overamplification",
+          "Shifting Rapid Casting",
+          "Soul Drain",
+          "Innervate",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "Teleports into an enemy under the cull threshold and explodes it, otherwise marks it to explode."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set 1: wand",
+        "tier": "Buy first",
+        "choice": "[[Ashcaller]] (about 10 ex)",
+        "alt": "[[The Whispering Ice]] staff (about 10 ex)",
+        "notes": "Gain 50% of Damage as Extra Fire Damage, 118% increased Fire Damage, +1 maximum Fire Infusion, grants two skills. The staff in place of wand and focus measured 9% less storm damage and about 2,600 less EHP. Wand / Focus is 22% of the group; staff builds are 43% by weapon set-up."
+      },
+      {
+        "slot": "Weapon set 1: focus",
+        "tier": "Core",
+        "choice": "Rare Tasalian Focus: +1 to all Spell Skills, Energy Shield, Mana, cast speed, spell crit",
+        "alt": "More Intelligence or Spirit-free defence",
+        "notes": "Needs 115 Intelligence. Starter socket: [[Atmohua's Soul Core of Retreat]] (price not verified). The reference has a crafted 'gain as extra Cold' and cast speed hybrid suffix; the starter keeps a mid roll of it."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Core",
+        "choice": "[[Sire of Shards]] (about 1 ex)",
+        "alt": "Any staff you prefer for Sigil",
+        "notes": "Grants [[Sigil of Power]]. Its 'fire projectiles in a circle' changes projectile spells on this set."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Rare Energy Shield tiara with Cold Resistance and Energy Shield recharge",
+        "alt": "Keep the Legacy rune for Unwavering Stance",
+        "notes": "[[Legacy of Ezomyte Peak]] and [[Saqawal's Rune of Erosion]] (25% increased Exposure Effect); rune prices not verified. The reference has a crafted spell area suffix (alloy craft)."
+      },
+      {
+        "slot": "Body armour",
+        "tier": "Core",
+        "choice": "Rare Energy Shield body with +Spirit (about +59 in the starter), Fire and Cold Resistance",
+        "alt": "[[Morior Invictus]] (about 5.1 div) is a common chase piece, not needed",
+        "notes": "The Spirit roll is required for the 210 Spirit setup. Needs 121 Intelligence. Starter sockets: a Greater Glacial Rune and [[Craiceann's Rune of Recovery]] (price not verified)."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Rare Energy Shield gloves with all three Resistances",
+        "alt": "Reference adds [[Kolr's Hunt]] (161 ex) for Marksman mods",
+        "notes": "The rune and the projectile speed mod are left out of the starter."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Rare Energy Shield boots with movement speed and Resistances",
+        "alt": "-",
+        "notes": "[[Farrul's Rune of the Chase]] (about 53 ex): +5% movement speed."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Solar Amulet: +1 spell skills, Spirit (about +44), Intelligence, cast speed, Mana",
+        "alt": "Higher spell level roll",
+        "notes": "Anoint [[Burnout]] (Isolation, Greed, Paranoia): +1 Fire Skill level and faster Ignite damage. Needed Intelligence comes partly from here."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Core",
+        "choice": "Two Unset Ring: Mana, Fire/Cold damage, cast speed, Intelligence, Resistances",
+        "alt": "-",
+        "notes": "Each gives +1 skill slot. Reference rings carry odd mods: 'Invocated skills have increased Maximum Energy' (desecrated) and 'Enemies in your Storms have -20% to all Elemental Resistances' (fractured, Conquerors Maraketh mod). Both are upgrades, not in the starter numbers."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Buy first",
+        "choice": "[[Byrnabas]] (about 5 ex)",
+        "alt": "-",
+        "notes": "Grants [[Storm Caster]], Cannot be Chilled, +1 Limit for Storm skills, Cold Resistance."
+      },
+      {
+        "slot": "Charms and flasks",
+        "tier": "Cheap",
+        "choice": "[[Nascent Hope]] (about 9 ex) and an ordinary Silver Charm",
+        "alt": "[[The Fall of the Axe]] (about 1.1 div), [[Rite of Passage]] (about 211 div, never for the starter)",
+        "notes": "Nascent Hope starts Energy Shield recharge when you become Frozen."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Later",
+        "choice": "Three rare Sapphire jewels: Energy Shield, Elemental Damage, cast speed",
+        "alt": "[[Heart of the Well]] (67% of group), [[Prism of Belief]] (51%), [[Pale Sovereign's Demand]] (about 10.5 div for a random copy)",
+        "notes": "Unique jewel rolls are random; cached prices are for poor copies."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "1. Energy Shield near the start",
+        "goal": "First notables from the Sorceress start.",
         "nodes": [
           {
             "name": "Pure Energy",
             "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
-          },
-          {
-            "name": "Raw Power",
-            "distance": "d=5",
-            "note": "20% increased Spell Damage / +10 to Intelligence"
+            "note": "30% increased maximum Energy Shield, +10 Intelligence"
           },
           {
             "name": "Dampening Shield",
             "distance": "d=7",
-            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+            "note": "28% increased maximum Energy Shield and ES added to Stun and Ailment Thresholds"
           },
           {
-            "name": "Practiced Signs",
+            "name": "Rapid Recharge",
             "distance": "d=7",
-            "note": "8% increased Cast Speed"
+            "note": "12% recharge rate, 12% faster start"
+          }
+        ]
+      },
+      {
+        "stage": "2. Damage and the switch to CI",
+        "goal": "Take [[Chaos Inoculation]] only once your Energy Shield is high enough to replace Life; follow the PoB2 tree for the path.",
+        "nodes": [
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "All damage taken from Mana before Life, 50% less Mana recovery"
           },
           {
             "name": "Chaos Inoculation",
             "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+            "note": "Maximum Life is 1; immune to Chaos and Bleeding"
           },
           {
-            "name": "Honed Blade",
-            "distance": "d=22 · Anoint",
-            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
+            "name": "All Natural",
+            "distance": "d=14",
+            "note": "+5% all Elemental Resistances, 30% increased Elemental Damage"
+          },
+          {
+            "name": "Burnout",
+            "distance": "Anoint",
+            "note": "Isolation, Greed, Paranoia"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (EdDy_Ussypeople_club, Stormweaver L94)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b17): 337,437 Combined DPS, 22,047 EHP (1 Life / 9,085 ES, 100 Spirit).",
+        "stage": "3. Level 92 starter (PoB2)",
+        "goal": "The PoB2 code drops Insightfulness and one small ailment node from the reference tree to fit level 92; add them back at 95+.",
         "nodes": [
           {
             "name": "Tempest Caller",
             "distance": "Ascendancy",
-            "note": "Allocated on EdDy_Ussypeople_club (Elemental Storm)."
+            "note": "Grants Elemental Storm"
           },
           {
             "name": "Multiplying Squalls",
             "distance": "Ascendancy",
-            "note": "Allocated on EdDy_Ussypeople_club (Elemental Storm)."
+            "note": "+2 Limit for Elemental Skills"
           },
           {
             "name": "Refracted Infusion",
             "distance": "Ascendancy",
-            "note": "Allocated on EdDy_Ussypeople_club (Elemental Storm)."
+            "note": "Extra different Infusion"
           },
           {
             "name": "Storm's Recollection",
             "distance": "Ascendancy",
-            "note": "Allocated on EdDy_Ussypeople_club (Elemental Storm)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Pure Energy",
-            "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "note": "Remnants reappear once"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with Firestorm, Frost Bomb and Living Bomb. Take Tempest Caller on your Ascendancy. Keep Life; no Chaos Inoculation yet.",
+        "result": "Elemental Storm starts triggering from spell crits."
+      },
+      {
+        "tier": "Map entry (under 2 div in uniques and gems)",
+        "items": "Buy in this order: Ashcaller 10 ex, Byrnabas 5 ex, Sire of Shards 1 ex, Nascent Hope 9 ex, Zarokh's Refrain 41 ex, Doedre's Undoing 55 ex, Farrul's Rune of the Chase 53 ex, Vilenta's Propulsion 7 ex, then rares with Resistances. Total of these about 181 ex (cache 2027-01-01).",
+        "result": "Watch 75% Fire, Cold and Lightning Resistance, Dexterity 75 and Intelligence for supports."
+      },
+      {
+        "tier": "About 5 div (the PoB2 starter)",
+        "items": "Add Arbiter's Ignition (316 ex, 0.9 div), Spirit on body and amulet, +spell level on focus and amulet, then switch to Chaos Inoculation. Rare prices not checked, so the total is not verified.",
+        "result": "PoB2: EHP 17,979, Energy Shield 6,024, Spirit 210/215, fire storm about 47k per second per storm."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "One of Pale Sovereign's Demand (about 10.5 div, random copy) or Morior Invictus (about 5.1 div), then Heart of the Well, a good Prism of Belief and better rare rolls.",
+        "result": "Not modelled in PoB2; compare each purchase yourself, and recheck Spirit and Resistances."
+      }
+    ],
+    "dontTake": [
+      "[[Eldritch Battery]] (d=14) in this Energy Shield version: ES becomes Mana, Mana costs double. The mana variant (Yennefer_cow, [[Indomitable Will]]) is a different build, not calculated here.",
+      "[[Cold Inhibitor]], [[Fire Inhibitor]] or [[Lightning Inhibitor]] on your casts: they stop Infusion consumption.",
+      "[[Atziri's Impatience]] on [[Convalescence]]: you lose 25% Energy Shield when you need it.",
+      "[[Controlled Destruction]] on your crit skills (Firestorm, Comet): they can no longer crit, so no storms.",
+      "Elemental Focus on anything that must ignite or shock, such as Spirit of Ngamahu with Arbiter's Ignition.",
+      "Buying [[Kalandra's Touch]] or [[Rite of Passage]] early: both far above the budget."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Tru_Burns (L96, starter model)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Trulain-6509/Tru_Burns",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Yennefer_cow (L97, Eldritch Battery mana)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DaGlockSaint-9136/Yennefer_cow",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: EdDy_Ussypeople_club (L94)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tmmntbyz-2788/EdDy_Ussypeople_club",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: EdDy_Ussypeople_club (Stormweaver L94)",
       "url": "https://poe.ninja/poe2/pob/34b17",
@@ -209,16 +585,12 @@
       "label": "poe.ninja: 肥腸的前奏 (Disciple of Varashta L97)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/vsmallfish-7344/%E8%82%A5%E8%85%B8%E7%9A%84%E5%89%8D%E5%A5%8F",
       "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: Yennefer_cow (Stormweaver L97)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DaGlockSaint-9136/Yennefer_cow",
-      "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: EdDy_Ussypeople_club (Stormweaver L94)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tmmntbyz-2788/EdDy_Ussypeople_club",
-      "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth sits in rare gear and random-roll jewels that were not priced."
+  }
 }

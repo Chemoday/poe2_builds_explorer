@@ -3,8 +3,8 @@
   "id": "duelist-knight-rain-of-steel-meta",
   "legacyId": null,
   "kind": "build",
-  "title": "Rain of Steel Knight",
-  "short": "Heavy Stun enemies, fill Glory, drop fifteen swords from the sky and turn Honourbound while they land.",
+  "title": "Rain of Steel Knight: Greatsword and Squire Build",
+  "short": "Heavy Stun enemies to fill Glory, then call Rain of Steel from your greatsword while your Squire fights beside you.",
   "classes": [
     "Duelist"
   ],
@@ -17,47 +17,57 @@
   ],
   "round": "R1",
   "isNewPatch": false,
-  "status": "partial",
-  "statusNote": "League Meta on the live ladder: 1,776/20,294 Knights have Rain of Steel (8.8%, poe.ninja, 2026-12-29). Two characters opened, it is the main skill of both.",
+  "status": "needs_test",
+  "statusNote": "League Meta: 1,921/24,345 Knights use Rain of Steel (7.9%, poe.ninja, 2027-01-01). The ladder version runs a Squire (Esteemed Mentor 98%) and The Hallowed Monarch (84%), and mostly Dual Sword (45%) or Sword + Sceptre (27%). This starter uses a two-handed sword (about 14% of them) because PoB2 gives it a far bigger Rain of Steel hit. PoB2 starter, level 92: 10,662 average per sword hit, 15,264 per Honourbound wave, EHP 17,236. Squire damage is not calculated. Prices: cache, 2027-01-01; rare prices not checked.",
   "tags": [
     "League Meta",
     "Glory",
     "Heavy Stun",
-    "Sword"
+    "Sword",
+    "Squire",
+    "Two Handed Sword"
   ],
   "primaryIcons": [
     "Rain of Steel",
+    "Summon Squire",
     "Honourbound",
-    "Lead the Crusade",
-    "Throne of Blades"
+    "The Hallowed Monarch"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "The Hallowed Monarch"
+  ],
   "entities": [
     "Duelist",
     "Knight",
     "Rain of Steel",
+    "Summon Squire",
+    "Esteemed Mentor",
     "Honourbound",
-    "Lead the Crusade",
-    "Throne of Blades",
     "Honourbound Blade",
-    "Everlasting Glory",
-    "Knight of Tarcus",
-    "Oathsworn",
+    "Lead the Crusade",
+    "Crusade of Justice",
+    "Bannerlord",
+    "The Hallowed Monarch",
+    "Holyflame Link",
+    "War Banner",
+    "Defiance Banner",
+    "Vaal Standard",
+    "Engage",
     "Rending Dash",
-    "Sandblast",
-    "Perforate",
-    "Hard to Kill",
-    "Backup Plan",
-    "Adrenaline Rush",
-    "Bloodletting",
-    "Crushing Verdict",
-    "Gelid Fangs",
-    "Bannerlord"
+    "Galvanising Blades II",
+    "Greatsword",
+    "Emergency Aid",
+    "Gigantic Following",
+    "Crushing Verdict"
   ],
   "flow": [
     [
-      "[[Lead the Crusade]]",
-      "3 Glory every 2 s for every Glory skill"
+      "[[Summon Squire]] + [[Holyflame Link]]",
+      "link the Squire before the fight"
+    ],
+    [
+      "[[Engage]] / [[Rending Dash]]",
+      "hit packs, build Heavy Stun"
     ],
     [
       "Heavy Stun",
@@ -65,27 +75,32 @@
     ],
     [
       "[[Rain of Steel]] (40 Glory)",
-      "15 swords, each leaves a Buried Blade"
+      "15 swords in a 9 m by 3 m strip"
     ],
     [
       "[[Honourbound]]",
-      "4 Valour per 10 Glory spent"
+      "16 Valour back per cast, waves at full Valour"
     ]
   ],
   "mechanics": [
-    "Each cast spends 40 Glory and returns 16 Valour, so [[Rain of Steel]] also starts [[Honourbound Blade]] waves on your Strikes.",
-    "The tree is made for it: [[Throne of Blades]] (<code>d=16</code>, 35% damage near 5 Buried Blades), [[Everlasting Glory]] (<code>d=16</code>, 15% free cast), [[Knight of Tarcus]] (<code>d=17</code>, 15% Glory generation).",
-    "Opened: VbuhWithASword (Lv100, 28.8k EHP) and BloodBannerBug (Lv99, 35.9k EHP). Both take [[Honourbound]] and [[Oathsworn]] and fill Glory with [[Rending Dash]], [[Sandblast]] or [[Perforate]]."
+    "What deals the damage: the swords of [[Rain of Steel]] (10,662 average per hit in PoB2) and, once you are Honourbound, [[Honourbound Blade]] waves on your Strikes (15,264 average). How many swords hit one target is not modelled, so neither number is DPS.",
+    "[[Rain of Steel]] spends 40 Glory and fires 15 swords. Each leaves a Buried Blade; the skill adds +5 to their limit (default 12 since 1.0.1, was 10).",
+    "Glory comes from Heavy Stuns (200% of monster Power) and from [[Lead the Crusade]] (3 every 2 seconds).",
+    "[[Honourbound]] returns 4 Valour per 10 Glory spent, so one cast gives 16. Honourbound Blade starts only at maximum Valour; then each Strike spends 5 Valour on a wave. Rares and Uniques nearby also give 4 Valour every 2 seconds.",
+    "[[Summon Squire]] comes from [[Esteemed Mentor]]. It uses the weapons, armour and melee skills you give it, takes 80% less damage and deals 20% more damage for each different skill it used in the past 8 seconds. PoB2 does not calculate its damage.",
+    "[[The Hallowed Monarch]] grants level 13 [[Holyflame Link]]: the linked Squire gains 30 to 42 Fire damage plus 2% of your maximum Life as Fire damage and takes 47% less damage. When you kill a Rare monster, a linked minion gains its modifiers for 60 seconds."
   ],
   "caveats": [
-    "Glory only comes from Heavy Stuns and the passive trickle. On a single target without stuns one cast needs almost 27 seconds.",
-    "Both opened characters wear chase belts, so do not copy their numbers.",
-    "poe.ninja shows no useful DPS for this skill."
+    "On a single target that you do not Heavy Stun, one cast takes almost 27 seconds of passive Glory.",
+    "Bleeding has no answer in the starter code: its one charm slot holds a Thawing Charm. Use a two-slot belt and add a Staunching Charm.",
+    "Maximum physical hit is only 3,589 and Life 2,741: dodge big slams.",
+    "Squire damage, Buried Blade eruptions, Galvanising Blades II and Glory uptime are not in the PoB2 numbers; none of the build was tested in game.",
+    "Do not copy EHP or damage from ladder characters with Headhunter or Mageblood."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
-    "clear": 4,
+    "clear": 3,
     "boss": 3,
     "budget": 4,
     "novelty": 1
@@ -94,95 +109,318 @@
     "source": "class-fill-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-knight-rain-of-steel-meta.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/duelist-knight-rain-of-steel-meta.txt",
+    "buildFile": "duelist-knight-rain-of-steel-meta.build"
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: BloodBannerBug (Knight L99, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
-      "url": "https://poe.ninja/poe2/pob/34b85",
-      "kind": "pob"
+      "label": "poe.ninja: BloodBannerBug",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Shotzzee-6954/BloodBannerBug",
+      "kind": "ninja"
     },
     {
-      "label": "VbuhWithASword (Lv100 Knight)",
+      "label": "poe.ninja: VbuhWithASword",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/danny5907-1872/VbuhWithASword",
       "kind": "ninja"
     },
     {
-      "label": "BloodBannerBug (Lv99 Knight)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Shotzzee-6954/BloodBannerBug",
-      "kind": "ninja"
+      "label": "Proximate PoB2: BloodBannerBug (Knight L99, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b85",
+      "kind": "pob"
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Rain of Steel",
+        "role": "Main damage",
+        "meta": "Level 19, weapon set 1, needs a sword",
+        "coreGems": [
+          "Galvanising Blades II",
+          "Pure Brutality",
+          "Prolonged Duration II",
+          "Rapid Attacks II",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Concentrated Area",
+          "Brutality II"
+        ],
+        "notes": "[[Pure Brutality]]: 30% more physical damage. [[Galvanising Blades II]]: you and allies (the Squire too) deal 4% more melee damage with melee weapons per Buried Blade from a supported skill within 2 m, up to 5. [[Prolonged Duration II]]: 35% more duration. [[Rapid Attacks II]]: 20% attack speed (25% before 1.0.0). [[Magnified Area II]]: 45% more area. The reference links [[Culmination II]] and [[Heavy Swing]] add nothing in PoB2; these links raise the hit from 8,044 to 10,662 (not verified in game). [[Concentrated Area]] and [[Brutality II]] give the same number with their own drawbacks (half area, half elemental damage)."
+      },
+      {
+        "name": "Summon Squire",
+        "role": "Second damage source and front line",
+        "meta": "Granted by Esteemed Mentor, 98% of Rain of Steel Knights",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Equip it in the Skills Panel: non-Talisman melee weapons, melee attacks, warcries and marks only. Give it two or three different skills to use its 20% more damage per skill. It gains 25 of each attribute a socketed gem needs, doubled for single-attribute gems. It revives after 15 seconds. 1.0.1 made it use skills more sensibly."
+      },
+      {
+        "name": "Holyflame Link",
+        "role": "Squire buff and shield",
+        "meta": "Level 13 from The Hallowed Monarch",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Cast it on the Squire and keep the link up: the Squire gets the flat Fire damage and the part based on your Life."
+      },
+      {
+        "name": "Engage",
+        "role": "Strike between casts, Heavy Stun builder",
+        "meta": "Level 19, weapon set 1",
+        "coreGems": [
+          "Pure Brutality",
+          "Heavy Swing",
+          "Close Combat II"
+        ],
+        "altGems": [
+          "Rapid Attacks II"
+        ],
+        "notes": "100% more Stun buildup, which is how you earn Glory. 8,088 average hit. [[Heavy Swing]]: 35% more melee physical damage, 10% less attack speed. [[Close Combat II]]: 30% more within 1 m, nothing from 3.5 m. Its explosion needs a Parried target, which a greatsword cannot apply."
+      },
+      {
+        "name": "Honourbound Blade",
+        "role": "Waves on your Strikes",
+        "meta": "Granted by Honourbound",
+        "coreGems": [
+          "Heavy Swing",
+          "Pure Brutality",
+          "Concentrated Area",
+          "Close Combat II"
+        ],
+        "altGems": [
+          "Blood Reave"
+        ],
+        "notes": "15,264 average per wave in PoB2. [[Concentrated Area]] halves the area for 30% more damage: swap it out if the waves miss packs. [[Blood Reave]] stops the waves from inflicting Bleeding and only pays off when they kill a Bleeding enemy, which this starter rarely causes."
+      },
+      {
+        "name": "War Banner",
+        "role": "Attack buff",
+        "meta": "100 Glory from your attack hits",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Magnified Area II",
+          "Glorious Carnage"
+        ],
+        "altGems": [],
+        "notes": "25% more attack damage and 25% attack speed for you and allies while you stand in it. 50% less Glory from Unique monsters."
+      },
+      {
+        "name": "Defiance Banner",
+        "role": "Defence and movement buff",
+        "meta": "100 Glory from your attack hits",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Magnified Area II",
+          "Glorious Carnage"
+        ],
+        "altGems": [
+          "Refraction II"
+        ],
+        "notes": "Armour, Evasion and movement speed. [[Refraction II]] works only while the banner is placed."
+      },
+      {
+        "name": "Vaal Standard",
+        "role": "Extra banner from Bannerlord",
+        "meta": "Granted by the Bannerlord choice in the PoB2 code",
+        "coreGems": [
+          "Encroaching Ground",
+          "Pure Brutality",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Physical Mastery"
+        ],
+        "altGems": [],
+        "notes": "Places Blood Ground. [[Encroaching Ground]] now grows 10% per second up to 50% (was 20%, up to 100%). Ladder players more often take Ezomyte (28%) or Kalguur (21%); Vaal is kept as the reference choice and is not compared."
+      },
+      {
+        "name": "Rending Dash",
+        "role": "Movement and cull",
+        "meta": "4.1 s cooldown",
+        "coreGems": [
+          "Rip",
+          "Charge Profusion II",
+          "Cooldown Recovery II",
+          "Efficiency II",
+          "Life Leech III"
+        ],
+        "altGems": [],
+        "notes": "Your mobility button. [[Cooldown Recovery II]] gives 40% cooldown recovery since 1.0.0 (was 30%)."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Buy first",
+        "choice": "Rare [[Greatsword]]: 144% and 60% increased Physical Damage, added Physical, +3 Melee Skills, attack speed, Mana leech, two Greater Iron Runes (3 ex each)",
+        "alt": "Dual Sword with Greentusk (ladder style)",
+        "notes": "Needs Str 114. The biggest lever. With a rare Messer and [[Greentusk]] (0.07 div), Parried on, PoB2 gives 3,514 per sword instead of 10,662. Rare price not checked."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "[[The Hallowed Monarch]] (255 ex, 0.74 div)",
+        "alt": "Rare armour helmet",
+        "notes": "Grants [[Holyflame Link]], +10 to 15 all attributes and all Elemental Resistances. Needs Int 42. Without it the Squire loses the link."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Map entry",
+        "choice": "Rare Heroic Armour: Life, armour and evasion, three Resistances",
+        "alt": "The Fallen Formation (28.9 div, luxury)",
+        "notes": "[[The Fallen Formation]] (80% of the ladder group) grants Enduring Legacy, which keeps socketed banners always active for 60 Spirit each. It is over budget, and the game data lists it as no longer obtainable, so place banners by hand. The code uses an Iron Rune."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Map entry",
+        "choice": "Rare Massive Mitts: Life, armour, +1 Melee Skills, Life leech, Dexterity",
+        "alt": "",
+        "notes": "Needs Str 101. Wolf Idol in the socket."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Map entry",
+        "choice": "Rare Blacksteel Sabatons: Life, 25% movement speed, Resistances, Chaos Resistance",
+        "alt": "",
+        "notes": ""
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Map entry",
+        "choice": "Rare Lapis Amulet: Life, +40 Spirit, +1 Melee Skills, Resistances, anointed Gigantic Following",
+        "alt": "Anoint Crushing Verdict, or Astramentis (0.87 div)",
+        "notes": "[[Gigantic Following]] (Envy, Guilt, Isolation) is the ladder favourite (60%) for the Squire. [[Crushing Verdict]] (Envy, Suffering, Ire) adds 26% to the Rain of Steel hit in PoB2 and helps Heavy Stun: take it if the Squire matters less to you."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Map entry",
+        "choice": "Rare rings: Life, Resistances, Chaos Resistance, Dexterity",
+        "alt": "",
+        "notes": "Dexterity is tight: 88 of 80, set by [[Earthrend]]."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Map entry",
+        "choice": "Rare Heavy Belt: Life, armour, Resistances",
+        "alt": "Two-slot belt for a second charm",
+        "notes": "The code has one charm slot with a Thawing Charm. Add a Staunching Charm for Bleeding; For Utopia (0.49 div) is the Stun charm players use."
+      },
+      {
+        "slot": "Squire",
+        "tier": "About 1 div",
+        "choice": "Crown of Eyes (59 ex), Irongrasp (1 ex), Pillar of the Caged God (3 ex)",
+        "alt": "Wake of Destruction (1 ex), Trampletoe (15 ex), Brutus' Lead Sprinkler (117 ex)",
+        "notes": "Shares of these on ladder Squires: 78%, 78%, 56%. Check the Squire's attributes in the Skills Panel. Their effect is not calculated."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Ascendancy",
+        "goal": "Four notables in this order.",
         "nodes": [
           {
-            "name": "Hard to Kill",
-            "distance": "d=7",
-            "note": "Regenerate 0.75% of maximum Life per second / 40% increased Flask Life Recovery rate"
+            "name": "Esteemed Mentor",
+            "distance": "Ascendancy 1",
+            "note": "Grants [[Summon Squire]]. 98% of the ladder group."
           },
           {
-            "name": "Backup Plan",
-            "distance": "d=9",
-            "note": "20% increased Armour and Evasion Rating / 40% increased Armour if you haven't been Hit Recently / 40% increased Evasion Rating if you have b…"
+            "name": "Lead the Crusade",
+            "distance": "Ascendancy 2",
+            "note": "Glory skills generate 3 Glory every 2 seconds. The [[Crusade of Justice]] choice adds 15% more damage against a single Rare or Unique and 15% less damage taken while Surrounded."
           },
           {
-            "name": "Adrenaline Rush",
-            "distance": "d=11",
-            "note": "4% increased Movement Speed if you've Killed Recently / 8% increased Attack Speed if you've killed Recently"
+            "name": "Honourbound",
+            "distance": "Ascendancy 3",
+            "note": "4 Valour every 2 seconds near a Rare or Unique, 4 Valour per 10 Glory spent."
           },
           {
-            "name": "Bloodletting",
-            "distance": "d=11",
-            "note": "20% increased Attack Damage against Bleeding Enemies / Bleeding you inflict deals damage 10% faster"
-          },
-          {
-            "name": "Crushing Verdict",
-            "distance": "d=19 · Anoint",
-            "note": "Anoint: Envy → Suffering → Ire — 50% increased Attack Damage / 30% increased Stun Buildup / 5% reduced Attack Speed"
-          },
-          {
-            "name": "Gelid Fangs",
-            "distance": "d=25 · Anoint",
-            "note": "Anoint: Disgust → Envy → Suffering — Fragment Skills have 35% increased Freeze Buildup / Damage Penetrates 10% of Enemy Elemental Resistances while Shapeshifted"
+            "name": "Bannerlord",
+            "distance": "Ascendancy 4",
+            "note": "One extra standard. The code takes [[Vaal Standard]]."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (BloodBannerBug, Knight L99, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b85): 35,894 EHP (3,951 Life / 0 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Level 92 starter (PoB2 code)",
+        "goal": "Reference tree without its jewel branch, Tempered Defences and General's Bindings. Jewel sockets are left empty.",
         "nodes": [
           {
-            "name": "Oathsworn",
-            "distance": "Ascendancy",
-            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+            "name": "Hard to Kill",
+            "distance": "d=7",
+            "note": "0.75% Life regeneration, 40% Life Flask recovery rate."
           },
           {
-            "name": "Bannerlord",
-            "distance": "Ascendancy",
-            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+            "name": "Backup Plan",
+            "distance": "d=9",
+            "note": "Armour and Evasion."
           },
           {
-            "name": "Honourbound",
-            "distance": "Ascendancy",
-            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+            "name": "Emergency Aid",
+            "distance": "2 points",
+            "note": "Companions use your Life Flasks at Low Life (69% of the ladder group)."
+          }
+        ]
+      },
+      {
+        "stage": "Later levels",
+        "goal": "Extra points, from the starter tree.",
+        "nodes": [
+          {
+            "name": "Throne of Blades",
+            "distance": "d=16, 6 more points",
+            "note": "35% increased Damage with at least 5 Buried Blades in your Presence."
           },
           {
-            "name": "Lead the Crusade",
-            "distance": "Ascendancy",
-            "note": "Allocated on BloodBannerBug (Rain of Steel)."
+            "name": "Everlasting Glory",
+            "distance": "d=16, 6 more points",
+            "note": "15% chance not to consume Glory."
+          },
+          {
+            "name": "Knight of Tarcus",
+            "distance": "d=17, 7 more points",
+            "note": "15% increased Glory generation, 20% of Armour also applies to Elemental Damage."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any strong sword, upgraded often. Rain of Steel requires level 53.",
+        "result": "Take Esteemed Mentor first and let the Squire fight. Cap Fire, Cold and Lightning Resistance as you go."
+      },
+      {
+        "tier": "Map entry",
+        "items": "The Hallowed Monarch (0.74 div), a rare Greatsword and rare armour with Resistances (not priced).",
+        "result": "Reach Str 114, Dex 80, Int 42 and 75% Fire, Cold and Lightning. This is the PoB2 code."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Squire gear: Crown of Eyes, Irongrasp, Pillar of the Caged God (63 ex together). Astramentis (0.87 div) if attributes or Spirit allow losing the amulet mods. Better weapon, belt with two charm slots.",
+        "result": "Check Spirit (63 of 140 used in the code; Astramentis removes the +40) and that Bleeding and Stun are covered."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Greatsword with +5 Melee Skills and higher rolls, one Perfect Iron Rune (1.8 div); weapon price not checked.",
+        "result": "PoB2: +33% Rain of Steel hit over the starter. Beyond budget: The Fallen Formation (28.9 div) for always-on banners."
+      }
+    ],
+    "dontTake": [
+      "[[Iron Reflexes]] in this gear: PoB2 EHP falls from 17,236 to 11,947, although 62% of ladder players take it.",
+      "[[Culmination II]] or [[Heavy Swing]] on [[Rain of Steel]]: PoB2 gives neither any damage there.",
+      "[[Heft]] on Rain of Steel: 8% less than [[Pure Brutality]] in PoB2.",
+      "[[Greentusk]] as a greatsword replacement expecting the same Rain of Steel hit: it is a level 10 sword.",
+      "[[Sword Slash]] with a two-handed sword: it needs a one-handed sword.",
+      "Lightning weapon-set nodes of the reference ([[Shock and Awe]] is disabled): respec them.",
+      "Pale Sovereign's Demand (10.5 div), Headhunter, Mageblood, Kalandra's Touch or Rite of Passage in a starter: random (Pale Sovereign's Demand) or far above budget (the rest)."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "A stronger greatsword adds about a third to the hit; Squire gear cannot be calculated."
   }
 }

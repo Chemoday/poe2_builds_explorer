@@ -1,0 +1,857 @@
+{
+  "ascendancy": "Warrior1",
+  "author": "PoE2 Build Atlas",
+  "description": "Plant Earthshatter pillars, shatter them with Seismic Cry, then Sunder: every crit breaks Armour for more damage.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{Leech 5.5% of Physical Attack Damage as Mana}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{Leech 6.5% of Physical Attack Damage as Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nDouble Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{25% increased Charm Charges gained}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{+246 to Armour}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Prudent Transcendent Life Flask}}\n\n<rgb(136, 136, 255)>{54% more Recovery if used while on Low Life}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Superior Transcendent Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Ruby Charm}}\n\n<rgb(136, 136, 255)>{Used when you take Fire damage from a Hit}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Breath of the Mountains\nSapphire Charm}}\n\n<rgb(136, 136, 255)>{Used when you take Cold damage from a Hit}\n<rgb(136, 136, 255)>{14% reduced Charges per use}\n<rgb(136, 136, 255)>{Grants a Power Charge on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Redblade Banner\nHeraldric Tower Shield}}\n\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{25% increased Block chance}\n<rgb(136, 136, 255)>{100% increased Armour}\n<rgb(136, 136, 255)>{+25 to Strength}\n<rgb(136, 136, 255)>{+125 to Stun Threshold}\n<rgb(136, 136, 255)>{Enemies in your Presence have double Power}\n<rgb(136, 136, 255)>{Gain Redblade Ferocity for 8 seconds when your Warcry counts at least 20 Power}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Sadist's Mercy\nFlanged Mace}}\n\n<rgb(184, 218, 241)>{18% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 20% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Harbinger of Madness}\n<rgb(136, 136, 255)>{320% increased Physical Damage}\n<rgb(136, 136, 255)>{+6.48% to Critical Hit Chance}\n<rgb(136, 136, 255)>{18% increased Attack Speed}\n<rgb(136, 136, 255)>{Hits with this Weapon inflict 3 Gruelling Madness}\n<rgb(136, 136, 255)>{Enemies in your Presence have additional Power equal to their Gruelling Madness}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Chernobog's Pillar\nBlacksteel Tower Shield}}\n\n<rgb(184, 218, 241)>{10% increased Block chance}\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{133% increased Armour}\n<rgb(136, 136, 255)>{Gain 1% of damage as Fire damage per 1% Chance to Block}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{+23% to Chaos Resistance}\n<rgb(136, 136, 255)>{+156 to Stun Threshold}",
+      "inventory_id": "Offhand2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Honoured Dead\nClosed Helm}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{10% increased Movement Speed}\n<rgb(136, 136, 255)>{108% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+137 to maximum Life}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}\n<rgb(136, 136, 255)>{Targets you Fully Armour Break count as on Full Life}\n<rgb(136, 136, 255)>{Critical Hits Break 747 Armour}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nWarlord Cuirass}}\n\n<rgb(184, 218, 241)>{36% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+20% of Armour also applies to Elemental Damage}\n<rgb(136, 136, 255)>{+190 to maximum Life}\n<rgb(136, 136, 255)>{86% increased Armour}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+34% of Armour also applies to Elemental Damage}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nVaal Mitts}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{+113 to Armour}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{9% increased Attack Speed}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nSimple Dagger}}\n",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nTasalian Greaves}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{74% increased Armour}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Hinekora's Sight\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Honed Blade}\n<rgb(136, 136, 255)>{+5 to all Attributes}\n<rgb(136, 136, 255)>{+944 to Accuracy Rating}\n<rgb(136, 136, 255)>{+669 to Evasion Rating}\n<rgb(136, 136, 255)>{Cannot be Blinded}\n<rgb(136, 136, 255)>{Inevitable Attack Critical Hits}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Sunder Titan: The Honoured Dead Armour Break Build",
+  "passives": [
+    {
+      "id": "armour22",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWarrior1Small5",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries29",
+      "weapon_set": 1
+    },
+    {
+      "id": "armour25",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength102",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure13",
+      "weapon_set": 2
+    },
+    {
+      "id": "physical28",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1956",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWarrior1Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "block15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes50",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks21",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWarrior1Notable5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes32",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee53",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee48_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes48",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries13",
+      "weapon_set": 1
+    },
+    {
+      "id": "armour14",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries24",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength69",
+      "weapon_set": 1
+    },
+    {
+      "id": "melee45_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks27",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure16",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes81",
+      "weapon_set": 0
+    },
+    {
+      "id": "aftershock2",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area5",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break1",
+      "weapon_set": 2
+    },
+    {
+      "id": "fissure20_",
+      "weapon_set": 2
+    },
+    {
+      "id": "aftershock12",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength54",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries23",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries15",
+      "weapon_set": 1
+    },
+    {
+      "id": "warcries3",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks28",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength67",
+      "weapon_set": 0
+    },
+    {
+      "id": "mace11",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break3_",
+      "weapon_set": 2
+    },
+    {
+      "id": "warcries32",
+      "weapon_set": 1
+    },
+    {
+      "id": "maximum_resistances21",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries22",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_attacks38",
+      "weapon_set": 2
+    },
+    {
+      "id": "mace6_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break39",
+      "weapon_set": 2
+    },
+    {
+      "id": "melee51_",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure15",
+      "weapon_set": 2
+    },
+    {
+      "id": "block3",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure11",
+      "weapon_set": 2
+    },
+    {
+      "id": "warcries35",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_attacks40_",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength25",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break12",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break4",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee47",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure14",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength27",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength59_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWarrior1Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break13",
+      "weapon_set": 2
+    },
+    {
+      "id": "fissure17_",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes51",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break35",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour23",
+      "weapon_set": 0
+    },
+    {
+      "id": "mace13",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes15",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength64",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWarrior1Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries37",
+      "weapon_set": 1
+    },
+    {
+      "id": "warcries1",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyWarrior1Start",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength53",
+      "weapon_set": 1
+    },
+    {
+      "id": "marauder594",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries21",
+      "weapon_set": 1
+    },
+    {
+      "id": "physical29",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength70",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyWarrior1Small3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "slams5",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure8",
+      "weapon_set": 2
+    },
+    {
+      "id": "area_attacks39",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks20",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure12",
+      "weapon_set": 2
+    },
+    {
+      "id": "aftershock6_",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries34",
+      "weapon_set": 1
+    },
+    {
+      "id": "strength106",
+      "weapon_set": 0
+    },
+    {
+      "id": "duration_spells3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "maximum_resistances7_",
+      "weapon_set": 0
+    },
+    {
+      "id": "aftershock1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength68",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries18",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength42",
+      "weapon_set": 0
+    },
+    {
+      "id": "physical37",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes16",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength26",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
+      "weapon_set": 0
+    },
+    {
+      "id": "armour34",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWarrior1Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "physical26",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break10",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area2",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries33",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyWarrior1Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break8",
+      "weapon_set": 0
+    },
+    {
+      "id": "mace8",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries19_",
+      "weapon_set": 1
+    },
+    {
+      "id": "melee52",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength105",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure6",
+      "weapon_set": 2
+    },
+    {
+      "id": "armour6",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks8",
+      "weapon_set": 0
+    },
+    {
+      "id": "slams4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes71",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks13",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries20",
+      "weapon_set": 1
+    },
+    {
+      "id": "mace12",
+      "weapon_set": 0
+    },
+    {
+      "id": "mace15",
+      "weapon_set": 0
+    },
+    {
+      "id": "slams1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength65_",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries28",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 24890,
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks7",
+      "weapon_set": 0
+    },
+    {
+      "id": "aftershock8",
+      "weapon_set": 0
+    },
+    {
+      "id": "maximum_resistances6",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour27",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks37",
+      "weapon_set": 2
+    },
+    {
+      "id": "armour_break34",
+      "weapon_set": 2
+    },
+    {
+      "id": "armour19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes6",
+      "weapon_set": 1
+    },
+    {
+      "id": "duration_spells2",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks22",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break9",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength61_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour35",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break16_",
+      "weapon_set": 2
+    },
+    {
+      "id": "aftershock10",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour32",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee49",
+      "weapon_set": 0
+    },
+    {
+      "id": "fissure7",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength71",
+      "weapon_set": 1
+    },
+    {
+      "id": "block7_",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries17",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_attacks29",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1991",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 47471,
+      "weapon_set": 0
+    },
+    {
+      "id": "marauder_brute_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break6",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set II",
+      "id": "Metadata/Items/Gems/SkillGemEarthshatter",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemAftershockTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemHeavySwing",
+        "Metadata/Items/Gems/SupportGemFireInfusion",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Weapon Set II",
+      "id": "Metadata/Items/Gems/SkillGemSunder",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemInspirationTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 15% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemFireInfusion",
+        "Metadata/Items/Gems/SupportGemFireMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 13, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed"
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemSeismicCry",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemEchoingCry",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemRagingCry",
+        "Metadata/Items/Gem/SupportGemTireless"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemScavengedPlating",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemCannibalism"
+      ]
+    },
+    {
+      "additional_text": "Level 14, 10% Quality | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemMagmaBarrier",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemClarity"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Weapon Set II",
+      "id": "Metadata/Items/Gems/SkillGemHarbingerOfMadness"
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemShieldBlock"
+    }
+  ]
+}
