@@ -1,0 +1,803 @@
+{
+  "ascendancy": "Ranger3",
+  "author": "PoE2 Build Atlas",
+  "description": "Channel Blade Vortex to turn Impales into orbiting blades that Poison, then stab with Viper's Bite to stack that Poison. The in-game planner does not support meta gems, so add these yourself: Blasphemy with Repulsion.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nRuneforged Daggerfoot Shoes}}\n\n<rgb(184, 218, 241)>{5% increased Movement Speed}\n<rgb(184, 218, 241)>{Bonded: 10% increased Cooldown Recovery Rate}\n<rgb(136, 136, 255)>{27% increased Runic Ward}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Defiance of Destiny\nJade Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Instilled Venom}\n<rgb(136, 136, 255)>{+13 to Dexterity}\n<rgb(136, 136, 255)>{8% increased maximum Life}\n<rgb(136, 136, 255)>{+15 to Strength}\n<rgb(136, 136, 255)>{31% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Recover 21% of Missing Life before being Hit by an Enemy}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{13% increased Chaos Damage}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{+26 to Dexterity}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{+22 to Accuracy Rating}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+50 to maximum Life}\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nUtility Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{20% of Flask Recovery applied Instantly}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Full-bodied Ultimate Life Flask of the Sylvan}}\n\n<rgb(136, 136, 255)>{Gains 0.25 Charges per Second}\n<rgb(136, 136, 255)>{55% increased Amount Recovered}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Gargantuan Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Soaked Thawing Charm of the Verdant}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{Gains 0.20 Charges per Second}\n<rgb(136, 136, 255)>{Recover 41 Mana when Used}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Staunching Charm}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon2\nCinquedea}}\n\n<rgb(136, 136, 255)>{Extracts an additional Impale on Hit}\n<rgb(136, 136, 255)>{Adds 12 to 22 Physical Damage}\n<rgb(136, 136, 255)>{Gain 18% of Damage as Extra Physical Damage}\n<rgb(136, 136, 255)>{122% increased Physical Damage}\n<rgb(136, 136, 255)>{18% increased Attack Speed}\n<rgb(136, 136, 255)>{22% increased Critical Hit Chance}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nRuneforged Grinning Mask}}\n\n<rgb(184, 218, 241)>{20% increased Runic Ward}\n<rgb(184, 218, 241)>{Bonded: Gain 2% of maximum Life as Extra maximum Runic Ward}\n<rgb(136, 136, 255)>{27% increased Runic Ward}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+26 to Dexterity}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nRuneforged Sleek Jacket}}\n\n<rgb(184, 218, 241)>{20% increased Runic Ward}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(184, 218, 241)>{Bonded: Gain 2% of maximum Life as Extra maximum Runic Ward}\n<rgb(136, 136, 255)>{27% increased Runic Ward}\n<rgb(136, 136, 255)>{+61 to Spirit}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}\n<rgb(136, 136, 255)>{+23% to Fire Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nCinquedea}}\n\n<rgb(184, 218, 241)>{Bonded: Gain 13% of Physical Damage as extra Chaos Damage}\n<rgb(184, 218, 241)>{Poisons you inflict deal Damage 10% slower}\n<rgb(184, 218, 241)>{Targets can be affected by +1 of your Poisons at the same time}\n<rgb(136, 136, 255)>{Extracts an additional Impale on Hit}\n<rgb(136, 136, 255)>{Adds 20 to 35 Physical Damage}\n<rgb(136, 136, 255)>{40% increased Physical Damage; +85 to Accuracy Rating}\n<rgb(136, 136, 255)>{144% increased Physical Damage}\n<rgb(136, 136, 255)>{25% increased Magnitude of Ailments you inflict}\n<rgb(136, 136, 255)>{Leeches 7.5% of Physical Damage as Life}\n<rgb(136, 136, 255)>{15% increased Attack Speed}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Snakebite\nSpined Bracers}}\n\n<rgb(136, 136, 255)>{50% increased Evasion Rating}\n<rgb(136, 136, 255)>{+12% to Chaos Resistance}\n<rgb(136, 136, 255)>{8 Life Regeneration per second}\n<rgb(136, 136, 255)>{25% chance to Poison on Hit}\n<rgb(136, 136, 255)>{Targets can be affected by +1 of your Poisons at the same time}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Soaked Golden Charm of the Plentiful}}\n\n<rgb(136, 136, 255)>{Used when you kill a Rare or Unique enemy}\n<rgb(136, 136, 255)>{Recover 43 Mana when Used}\n<rgb(136, 136, 255)>{42% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    }
+  ],
+  "name": "Blade Vortex Pathfinder: Viper's Bite Dagger Poison Build",
+  "passives": [
+    {
+      "id": "dagger17",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos38",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_impale15",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos27",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments42",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks56",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed4_",
+      "weapon_set": 0
+    },
+    {
+      "id": "physical47",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison31",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes74",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack8",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos29",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks55",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger7",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed5",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1958",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity17",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity59",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison20",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks54",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments10",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity20",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity47",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments44",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack18",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed1",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments41_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed3",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed19",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison28",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments45",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles15",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed34",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_poison3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence25",
+      "weapon_set": 0
+    },
+    {
+      "id": "physical46",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes29",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger5",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger15",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison29",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison36",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "physical40",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity40",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos35",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee31",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison13",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1999",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity19",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes12",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed21_",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity41",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison18",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison30",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_impale11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes27",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks57_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack17",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_impale13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity57",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small4",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity46",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos22",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments8",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed18",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger596",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence67",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "id": "poison17",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger14",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes26",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_leech6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity48",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_leech19",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments39_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity39",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos26",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1960",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity36",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger13",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos30",
+      "weapon_set": 0
+    },
+    {
+      "id": "dagger6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity15",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_poison5",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2002_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity38",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence7",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison7",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos19",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks48",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "poison12",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity16",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_impale12",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison33",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity58",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison14",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks53",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison21",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_impale6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "physical49",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes41",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison9",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos25",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks44",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes34",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison16",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1997",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments43",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks47",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison10",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy30",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence68",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemBladeVortex",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+        "Metadata/Items/Gems/SupportGemDurabilityTwo",
+        "Metadata/Items/Gems/SupportGemExcision",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gem/SupportGemTacatisIre"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemVipersBite",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+        "Metadata/Items/Gem/SupportGemImpale",
+        "Metadata/Items/Gem/SupportGemAncestralCallTwo",
+        "Metadata/Items/Gem/SupportGemArakaalisLust"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemChaosMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemVerisiumManifestation",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemChainTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gem/SupportGemImpale",
+        "Metadata/Items/Gems/SupportGemScattershotTwo",
+        "Metadata/Items/Gem/SupportGemPietysMercy"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemRemnantsOfKalguur",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+        "Metadata/Items/Gem/SupportGemDissipateTwo",
+        "Metadata/Items/Gem/SupportGemInterlude",
+        "Metadata/Items/Gems/SupportGemCannibalism"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemSpellEcho",
+        "Metadata/Items/Gems/SupportGemExpand",
+        "Metadata/Items/Gems/SupportGemHeightenedCurse"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemBeguilingShades",
+        "Metadata/Items/Gems/SupportGemSecondWind",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gem/SupportGemImpale"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMobility",
+        "Metadata/Items/Gems/SupportGemEchoingCry",
+        "Metadata/Items/Gem/SupportGemRagingCry",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both | Socket into Blasphemy",
+      "id": "Metadata/Items/Gems/SkillGemRepulsion",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gem/SupportGemImpale",
+        "Metadata/Items/Gem/SupportGemCullingStrikeTwo"
+      ]
+    }
+  ]
+}

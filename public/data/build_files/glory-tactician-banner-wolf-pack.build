@@ -1,0 +1,818 @@
+{
+  "ascendancy": "Mercenary1",
+  "author": "PoE2 Build Atlas",
+  "description": "Summon a Werewolf Pack with Alpha's Howl, drink a Life Flask to plant three banners, and swing a mace so the wolves attack. The in-game planner does not support meta gems, so add these yourself: Blasphemy with Elemental Weakness, Temporal Chains.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nOrnate Greaves}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{15% increased Movement Speed}\n<rgb(136, 136, 255)>{+70 to maximum Life}\n<rgb(136, 136, 255)>{24% increased Armour; +32 to Stun Threshold}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Fixation of Yix\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates The Howling Primate}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+100 to maximum Life}\n<rgb(136, 136, 255)>{Allies in your Presence have 40% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{Allies in your Presence have 40% increased Critical Damage Bonus}\n<rgb(136, 136, 255)>{Allies in your Presence have 15% increased Attack Speed}\n<rgb(136, 136, 255)>{Allies in your Presence have 15% increased Cast Speed}\n<rgb(136, 136, 255)>{50% reduced Presence Area of Effect}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nTopaz Ring}}\n\n<rgb(136, 136, 255)>{+25% to Lightning Resistance}\n<rgb(136, 136, 255)>{+22 to Accuracy Rating}\n<rgb(136, 136, 255)>{+70 to maximum Life}\n<rgb(136, 136, 255)>{Adds 2 to 3 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{+70 to maximum Life}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Meginord's Girdle\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{32% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+50 to Strength}\n<rgb(136, 136, 255)>{+43% to Cold Resistance}\n<rgb(136, 136, 255)>{50% increased Flask Charges used}\n<rgb(136, 136, 255)>{100% increased Flask Charges gained}\n<rgb(136, 136, 255)>{Gain 21 Rage when any Life Flask effect ends if you have at least 200 Strength}\n<rgb(136, 136, 255)>{Skills which require Glory generate 10 Glory every}\n<rgb(136, 136, 255)>{second if you have used a Life Flask Recently}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Concentrated Transcendent Life Flask of the Apprentice}}\n\n<rgb(136, 136, 255)>{67% increased Amount Recovered}\n<rgb(136, 136, 255)>{15% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Gargantuan Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Vibrant Dousing Charm of the Perpetual}}\n\n<rgb(136, 136, 255)>{Used when you become Ignited}\n<rgb(136, 136, 255)>{Also grants 230 Guard}\n<rgb(136, 136, 255)>{60% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Stone Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Stunned}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Sceptre\nOmen Sceptre}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Malice}\n<rgb(136, 136, 255)>{Allies in your Presence deal 60% increased Damage}\n<rgb(136, 136, 255)>{Allies in your Presence deal 9 to 17 added Attack Physical Damage}\n<rgb(136, 136, 255)>{Allies in your Presence deal 12 to 20 added Attack Cold Damage}\n<rgb(136, 136, 255)>{Allies in your Presence have 6% increased Attack Speed}\n<rgb(136, 136, 255)>{Allies in your Presence have 27% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{40% increased Presence Area of Effect}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Alpha's Howl\nPlumed Cap}}\n\n<rgb(184, 218, 241)>{Bonded: 20% increased Area of Effect of Curses}\n<rgb(184, 218, 241)>{Enemies you Curse take 6% increased Damage}\n<rgb(136, 136, 255)>{Grants Skill: Level 15 Werewolf Pack}\n<rgb(136, 136, 255)>{89% increased Evasion Rating}\n<rgb(136, 136, 255)>{+60 to Spirit}\n<rgb(136, 136, 255)>{+61% to Cold Resistance}\n<rgb(136, 136, 255)>{Presence Radius is doubled}\n<rgb(136, 136, 255)>{Packleader}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Brass Dome\nChampion Cuirass}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Strength}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{Grants 12% of this item's Armour to Allies in your Presence}\n<rgb(136, 136, 255)>{550% increased Armour}\n<rgb(136, 136, 255)>{-8% to all Maximum Elemental Resistances}\n<rgb(136, 136, 255)>{+250 to Stun Threshold}\n<rgb(136, 136, 255)>{Take no Extra Damage from Critical Hits}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Hammer of Faith\nGiant Maul}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{325% increased Physical Damage}\n<rgb(136, 136, 255)>{10% reduced Attack Speed}\n<rgb(136, 136, 255)>{+10% to all Elemental Resistances}\n<rgb(136, 136, 255)>{50% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nTitan Mitts}}\n\n<rgb(184, 218, 241)>{Bonded: Banner Skills have 20% increased Aura Magnitudes}\n<rgb(184, 218, 241)>{50% increased Glory generation}\n<rgb(136, 136, 255)>{Adds 8 to 14 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+88 to Armour}\n<rgb(136, 136, 255)>{49% increased Armour}\n<rgb(136, 136, 255)>{+29 to Dexterity}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Forsaken Bangle\nAmethyst Charm}}\n\n<rgb(136, 136, 255)>{Used when you take Chaos damage from a Hit}\n<rgb(136, 136, 255)>{20% increased Duration}\n<rgb(136, 136, 255)>{50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    }
+  ],
+  "name": "Werewolf Pack Tactician: Alpha's Howl Three Banner Build",
+  "passives": [
+    {
+      "id": "AscendancyMercenary1Small2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes18",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour25",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength75",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners6",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_whispers_of_doom",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes59_",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras13",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_giants_blood",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength69",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength76",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners4_",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras17",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras25",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence34",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners20",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Notable1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength21",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength57",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 1322,
+      "weapon_set": 0
+    },
+    {
+      "id": "banners16",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras14",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes44",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence45",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras21",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength86",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes71",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries36",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners9",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength50",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour33",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras23",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes53",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses17",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength13",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes33",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour23",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners12",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners17",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength64",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 53541,
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries39",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Start",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence48",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes49",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes52",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength31",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion50",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes85",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength33_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength70",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence47",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength10",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes57",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "marauder_brute_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners10",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength80",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras20",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "warcries38",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength23",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength22",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Notable3",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour48",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Small7_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour34",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion53",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence75_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion46",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses16",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength85",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners18",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion52",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion55",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes64",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes31",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence46",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence57",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength65_",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1984",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength40_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence56",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength34",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes78",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength58",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour46",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence49",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion48",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence76",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour47",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength78_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength71",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2008",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength9",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners8",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras24",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes72",
+      "weapon_set": 0
+    },
+    {
+      "id": "banners21",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 15 | Both",
+      "id": "Metadata/Items/Gems/SkillGemWerewolfPack",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRomirasRequital",
+        "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+        "Metadata/Items/Gems/SupportGemElementalArmy"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemVitalityTwo",
+        "Metadata/Items/Gem/SupportGemCoolHeaded"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both | Socket into Blasphemy",
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gems/SupportGemEncumbrance"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both | Socket into Blasphemy",
+      "id": "Metadata/Items/Gems/SkillGemTemporalChains",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gems/SupportGemEncumbrance"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemDefianceBanner",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemDaressosPassion",
+        "Metadata/Items/Gem/SupportGemRefractionThree"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemRefractionTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemImpurity"
+    },
+    {
+      "additional_text": "Level 12 | Both",
+      "id": "Metadata/Items/Gem/SkillGemAlchemistsBoon"
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gem/SupportGemArbitersReach"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemDreadBanner",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemInfernalCry",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRagingCry",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemInspirationTwo",
+        "Metadata/Items/Gems/SupportGemMobility"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemPlayerDefault2HMace"
+    },
+    {
+      "additional_text": "Level 18 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemMalice"
+    }
+  ]
+}

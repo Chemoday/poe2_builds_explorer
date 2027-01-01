@@ -3,8 +3,8 @@
   "id": "ranger-102-lightning-arrow-lightning-rod-deadeye",
   "legacyId": 102,
   "kind": "build",
-  "title": "Lightning Arrow + Lightning Rod (Deadeye, 12%)",
-  "short": "Plant Lightning Rods in the ground, then chain Lightning Arrow beams between them for repeated bursts.",
+  "title": "Lightning Arrow Deadeye: Lightning Rod + Blazing Vortex Bow",
+  "short": "Plant Lightning Rods, then fire Lightning Arrow through a Blazing Vortex so arrow copies and chaining beams set the rods off.",
   "classes": [
     "Ranger"
   ],
@@ -19,16 +19,17 @@
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
-  "statusNote": "Live ladder: Lightning Arrow 1,609/13,008 Deadeye (12.4%); 98% of them also run Lightning Rod (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "poe.ninja, softcore trade, read 2027-01-01: Lightning Arrow + Lightning Rod is played by 1,617 of 11,987 Deadeye (13%). Of these, 70% wear The Flame of Hope and 68% use its Blazing Vortex, so this guide now treats that bow as part of the build; the older version of this card called it an optional upgrade. Starter numbers come from PoB2, not from the game. Trade2 and rare prices were not checked.",
   "tags": [
-    "Meta #2",
+    "Meta",
     "Lightning",
-    "Bow"
+    "Bow",
+    "Weapon swap"
   ],
   "primaryIcons": [
     "Lightning Arrow",
     "Lightning Rod",
-    "Herald of Thunder"
+    "Blazing Vortex"
   ],
   "keyUniques": [
     "The Flame of Hope"
@@ -54,145 +55,481 @@
     "Endless Munitions",
     "Gathering Winds",
     "Arcane Archery",
-    "Runeseeker's Call",
     "Avatar of Fire",
     "Blur",
     "Step Like Mist",
     "Escape Velocity",
     "Defiance",
-    "Zarokh's Gift"
+    "Zarokh's Gift",
+    "Electrocuting Arrow",
+    "Point Blank",
+    "Headhunter",
+    "Lightning Attunement",
+    "Concentrated Area",
+    "Close Combat II",
+    "Cooldown Recovery II",
+    "Durability II",
+    "Overabundance II",
+    "Eternal Mark",
+    "Charged Mark",
+    "Elemental Focus",
+    "Longshot II",
+    "Esh's Prowess",
+    "The Thaumic Draw",
+    "Pragmatism",
+    "Honed Blade",
+    "Nascent Hope",
+    "Heart of the Well",
+    "Prism of Belief",
+    "Pale Sovereign's Demand",
+    "Esh's Radiance",
+    "Voltaic Mark",
+    "Prolonged Electrocution",
+    "Prolonged Duration I",
+    "Prolonged Duration II",
+    "Mark of Siphoning II",
+    "Knockback",
+    "Barrage",
+    "Rapid Casting II",
+    "Perpetual Charge",
+    "Runeseeker's Call"
   ],
   "flow": [
     [
-      "Lightning Rod",
-      "Arrows stay in the ground and wait for Chaining Lightning"
+      "Blazing Vortex",
+      "Weapon set 2 ([[The Flame of Hope]]): drop a Vortex where you will shoot"
     ],
     [
-      "Lightning Arrow",
-      "Beams Chain to the Rods; this skill also shortens their burst delay"
+      "Lightning Rod",
+      "Plant several arrows around the target; they stay in the ground"
     ],
     [
       "Voltaic Mark",
-      "Easier Electrocute, then an Extra Lightning buff"
+      "Mark a tough target, then electrocute it with [[Electrocuting Arrow]] for the buff"
     ],
     [
-      "Mirage Deadeye",
-      "Mirages fire more [[Lightning Arrow]]"
+      "Lightning Arrow",
+      "Shoot through the Vortex: copied arrows and chaining beams set off the Rods"
     ]
   ],
   "mechanics": [
-    "[[Lightning Arrow]] links on the ladder: [[Elemental Armament II]] 99%, [[Rapid Attacks II]] 87%, [[Innervate]] 81%, [[Heavy Projectiles II]] 56%, [[Dominus' Grasp]] 49% (more Chains).",
-    "Spirit: [[Herald of Thunder]] 99%, [[Mirage Deadeye]] 92%, [[Wind Dancer]] 89%, [[Projected Mirage]] 80%. Ascendancy matches the Ice Shot meta: [[Projectile Proximity Specialisation]], [[Endless Munitions]], [[Gathering Winds]], [[Mirage Deadeye]].",
-    "62% also use [[Blazing Vortex]] from [[The Flame of Hope]]; <b>iWillAmazeU</b> plays without it, so it is an upgrade, not a requirement.",
-    "<b>SugarLyfe</b> (L98): 26.3k EHP, 4,157 ES. <b>iWillAmazeU</b> (L98): 21.6k EHP, 2,213 ES. Both take [[Arcane Archery]] and hold [[Runeseeker's Call]] instead of a Quiver, but only 3% of the group does this.",
-    "1.0.0 raised [[Lightning Arrow]] attack speed to 100% of base (was 90%)."
+    "<b>What deals the damage:</b> [[Lightning Arrow]] hits and beams plus the bursts of [[Lightning Rod]]. Per hit in PoB2 on the starter gear: beam 27,977, arrow 27,234, Rod burst 19,861, [[Electrocuting Arrow]] 19,179. These are single hits, not DPS.",
+    "A Rod waits up to 20 seconds, up to 10 can be active, and each disappears after being chained to 8 times. [[Lightning Arrow]] shortens the delay before a chained Rod bursts. PoB2 does not count how many beams or bursts happen.",
+    "[[Blazing Vortex]] (from [[The Flame of Hope]]) sucks in arrows and spits out a ring of copies. At gem level 12: 8 s cooldown, 15 s duration, 5 projectiles in a ring, copies deal 20% less damage. Returning Projectiles cannot be copied.",
+    "Patch 1.0.1 reverted an accidental change that stopped chaining projectiles from being copied by [[Blazing Vortex]]. How many copies you get and what they add to damage is not modelled and not verified in game.",
+    "[[Deadeye]]: [[Endless Munitions]] (skills fire an additional Projectile), [[Projectile Proximity Specialisation]] with [[Point Blank]] (20% more Hit damage within 3.5 m, falling to 0% at 7 m), [[Gathering Winds]] (Tailwind on skill use) and [[Mirage Deadeye]]. On the ladder group: 99%, 85% Point Blank, 97%, 95% and 94%.",
+    "[[Lightning Arrow]] converts 80% of Physical to Lightning on the arrow; its beams convert 20% and chain 2 times before supports. 1.0.0 raised its attack speed to 100% of base (was 90%)."
   ],
   "caveats": [
-    "The default is Bow + rare Quiver (95%). Do not copy the [[Runeseeker's Call]] setup of the reference characters on a budget.",
-    "Chaos Res is unfinished on both reference characters (42% and 57%), and Chaos deals double damage to ES.",
-    "[[The Flame of Hope]] in weapon set 2 brings [[Avatar of Fire]]: fire Lightning skills from the main bow."
+    "The PoB2 numbers are hits only: rod bursts, beam count, Vortex copies and the Mirages are not turned into DPS. Damage is not verified in game.",
+    "[[Avatar of Fire]] on [[The Flame of Hope]] deals no non-Fire damage: keep that bow in weapon set 2 and shoot your Lightning skills from the rare bow in set 1.",
+    "Starter answers Bleeding only with shorter duration (46-50% reduced) and has about 3,900 physical maximum hit. Do not facetank big physical hits.",
+    "[[Gathering Winds]] Tailwind is lost in full when you are hit.",
+    "Do not copy the ladder references' [[Runeseeker's Call]] (about 400 div) or [[Headhunter]] (about 260 div): their EHP and DPS prove nothing about the starter.",
+    "Weapon-swap behaviour with the Vortex comes from the sample character's skill setup and is not verified in game."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja ladder (softcore trade, read 2027-01-01), reference character iWillAmazeU, PoB2 starter",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-102-lightning-arrow-lightning-rod-deadeye.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/ranger-102-lightning-arrow-lightning-rod-deadeye.txt",
+    "buildFile": "ranger-102-lightning-arrow-lightning-rod-deadeye.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Lightning Arrow",
+        "role": "Main skill: arrow plus chaining beams",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Innervate",
+          "Elemental Armament II",
+          "Dominus' Grasp",
+          "Heavy Projectiles II"
+        ],
+        "altGems": [
+          "Lightning Attunement"
+        ],
+        "notes": "[[Rapid Attacks II]]: 20% increased Attack Speed (was 25% before 1.0.0). [[Innervate]]: gain 25% of damage as Lightning for 5 s when you Shock or Electrocute (since 1.0.0 no longer needs a kill). [[Elemental Armament II]]: 25% more Elemental Attack damage. [[Dominus' Grasp]]: chains 100% more times, which is how beams reach more Rods. [[Heavy Projectiles II]]: 15% more projectile damage but 30% less Projectile Speed; removing it costs 13% per beam hit. Swapping Dominus' Grasp for [[Lightning Attunement]] gives +15.6% per hit but loses the extra chains."
+      },
+      {
+        "name": "Lightning Rod",
+        "role": "Targets for the beams; burst damage",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Concentrated Area",
+          "Elemental Armament II",
+          "Deliberation",
+          "Lightning Attunement",
+          "Heavy Projectiles II"
+        ],
+        "altGems": [
+          "Close Combat II",
+          "Elemental Focus"
+        ],
+        "notes": "[[Concentrated Area]]: 30% more area damage, 50% less area (the 2 m burst gets smaller); without it the burst loses 23%. [[Deliberation]]: 20% more damage, 30% more movement penalty while using; without it -16%. [[Heavy Projectiles II]]: 15% more, slower arrows. [[Lightning Attunement]]: 25% of damage as extra Lightning, 50% less Cold and Fire (the Rod has none to lose). The reference uses [[Close Combat II]], which only works near you; PoB2 showed the same burst for all three options."
+      },
+      {
+        "name": "Blazing Vortex",
+        "role": "Copies your arrows",
+        "meta": "Weapon set 2, granted by The Flame of Hope",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Durability II"
+        ],
+        "altGems": [
+          "Overabundance II",
+          "Heavy Projectiles II",
+          "Concentrated Area"
+        ],
+        "notes": "Bind it to weapon set 2, as the ladder character SugarLyfe does. [[Cooldown Recovery II]]: 40% faster cooldown. [[Durability II]]: the Vortex lasts for 3 additional hits. [[Overabundance II]]: +1 Vortex limit but 40% less duration. SugarLyfe runs all five. These supports are not in the PoB2 numbers. The skill level comes from your copy of the bow: the starter code uses 12, SugarLyfe's shows 19."
+      },
+      {
+        "name": "Mirage Deadeye",
+        "role": "Ascendancy meta skill with Lightning Arrow socketed",
+        "meta": "Both sets; triggers when you fire a Projectile Attack",
+        "coreGems": [
+          "Elemental Armament II",
+          "Deliberation",
+          "Rapid Attacks II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "The Mirage lasts 4.05 s and its skills cannot consume Charges. PoB2 shows a 7.16 s cooldown on the starter. On the reference gear its Lightning Arrow hit for about half as much per hit as the main one."
+      },
+      {
+        "name": "Projected Mirage",
+        "role": "Second Mirage on dodge roll",
+        "meta": "Weapon set 1; Spirit",
+        "coreGems": [
+          "Elemental Armament II",
+          "Deliberation",
+          "Rapid Attacks II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Dodge roll triggers a Mirage that fires Lightning Arrow. Its data show a 10 s cooldown. Since 1.0.0 it has 20% (was 40%) increased Reservation Efficiency."
+      },
+      {
+        "name": "Electrocuting Arrow",
+        "role": "Electrocutes the marked boss",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Rapid Attacks II"
+        ],
+        "altGems": [
+          "Prolonged Electrocution"
+        ],
+        "notes": "Attaches a Rod to the enemy so Lightning damage builds Electrocution; 1.0.0 added 20% of damage as extra Lightning against enemies with Rods."
+      },
+      {
+        "name": "Voltaic Mark",
+        "role": "Boss damage buff",
+        "meta": "Both sets",
+        "coreGems": [
+          "Eternal Mark",
+          "Prolonged Duration I",
+          "Charged Mark"
+        ],
+        "altGems": [
+          "Prolonged Duration II",
+          "Mark of Siphoning II"
+        ],
+        "notes": "When the marked target is Electrocuted you gain 30% of damage as extra Lightning for 10 s. [[Eternal Mark]] keeps the mark after its first activation. [[Charged Mark]] makes Shocked Ground. The buff is not in the PoB2 numbers. The reference links [[Innervate]] here, which cannot support it by the game data, so it was removed."
+      },
+      {
+        "name": "Herald of Thunder",
+        "role": "Pack clear",
+        "meta": "Weapon set 1; 30 Spirit",
+        "coreGems": [
+          "Elemental Focus",
+          "Longshot II",
+          "Lightning Attunement",
+          "Elemental Armament II"
+        ],
+        "altGems": [
+          "Esh's Prowess"
+        ],
+        "notes": "Kill a Shocked enemy with a non-Herald Attack Hit and your next Attack Hits release bolts around. [[Elemental Focus]] stops the bolts from inflicting ailments, which they cannot do anyway (they never Shock). [[Longshot II]]: more damage to enemies far from you. [[Esh's Prowess]] (+1 level, about 1.5 div) is an upgrade."
+      },
+      {
+        "name": "Ghost Dance",
+        "role": "Energy Shield recovery when hit",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Ghost Shrouds are consumed when you are hit and recover Energy Shield based on Evasion."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Evasion buff and knockback",
+        "meta": "Weapon set 1; 30 Spirit",
+        "coreGems": [],
+        "altGems": [
+          "Knockback"
+        ],
+        "notes": "10% more Evasion per stage, up to 3; a hit on you triggers Gale Force."
+      },
+      {
+        "name": "Barrage",
+        "role": "Optional: repeat your next bow attack",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Rapid Casting II",
+          "Perpetual Charge"
+        ],
+        "altGems": [],
+        "notes": "2 s cooldown, +2 repeats, repeats deal 50% less damage. Extra repeats need Frenzy Charges, and this setup has no dedicated way to make them."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon (set 1)",
+        "tier": "Buy first",
+        "choice": "Rare Obliterator Bow: flat Physical and Lightning, about 144% increased Physical, +2 Level of Projectile Skills, Attack Speed, extra arrow chance; two Greater Iron Runes",
+        "alt": "A bow with about 169% Physical, +96% extra arrow chance and Perfect Iron Runes",
+        "notes": "Needs 163 Dex. Rare price not checked. Most of your damage is here."
+      },
+      {
+        "slot": "Weapon (set 2)",
+        "tier": "Core",
+        "choice": "[[The Flame of Hope]] (about 20 ex, cache 2027-01-01)",
+        "alt": "",
+        "notes": "Grants [[Blazing Vortex]]. Needs level 50 and 89 Dex. Has [[Avatar of Fire]], so do not shoot your Lightning skills from it."
+      },
+      {
+        "slot": "Quiver",
+        "tier": "Core",
+        "choice": "Rare Primed Quiver: flat Lightning and Physical, Damage with Bow Skills, +1 Projectile Skills, Attack Speed, Dexterity",
+        "alt": "[[The Thaumic Draw]] (sample SugarLyfe keeps it on set 2)",
+        "notes": "82% of the ladder group use a rare quiver. The 7% on Bow / Wand builds use [[Arcane Archery]]; skip that."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Rare Energy Shield helmet (Kamasan Tiara): Life, Energy Shield, Lightning, Fire and Chaos Resistance",
+        "alt": "",
+        "notes": "Needs 107 Int."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Core",
+        "choice": "Rare Sleek Jacket: Life, Evasion and Energy Shield, Fire and Cold Resistance, reduced Bleeding duration",
+        "alt": "[[Pragmatism]] (about 76 ex)",
+        "notes": "Pragmatism lowered starter EHP from 15,896 to 12,631 in PoB2 and stops your Charms being used."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Rare Elegant Wraps: Life, flat Lightning and Physical, resistances, Dexterity",
+        "alt": "Gloves with +2 to Level of all Projectile Skills (reference, Marksman mod)",
+        "notes": "Not priced."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Rare Daggerfoot Shoes: Movement Speed, Life, three resistances; Farrul's Rune of the Chase (about 53 ex)",
+        "alt": "",
+        "notes": ""
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Rare Stellar Amulet: Spirit (about +48), Energy Shield, Projectile Skill level, resistances; anoint [[Honed Blade]] (Guilt, Disgust, Ire)",
+        "alt": "Anoint [[Zarokh's Gift]] (Melancholy, Ferocity, Contempt) with a jewel",
+        "notes": "Spirit is tight: 145 of 148 used. Honed Blade: 35% of the group; Zarokh's Gift 15% and was 3.5% behind per hit in PoB2."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Core",
+        "choice": "Two rare Gold Ring: Life, flat Lightning, Lightning Damage, resistances, Chaos Resistance",
+        "alt": "Higher flat Lightning rolls",
+        "notes": "The reference stacks Rarity here; the starter spends those slots on Life and resistances."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "Rare Heavy Belt with 2 Charm slots, Life and three resistances",
+        "alt": "",
+        "notes": "[[Headhunter]] is chase only."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Core",
+        "choice": "Silver Charm (Slow), Stone Charm (Stun), [[Nascent Hope]] (Freeze, about 9 ex)",
+        "alt": "Ngamahu's Chosen",
+        "notes": "Three charms with this belt."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Later",
+        "choice": "Rare Emerald / Sapphire: projectile or elemental damage, Attack Speed",
+        "alt": "[[Heart of the Well]], [[Prism of Belief]], [[Pale Sovereign's Demand]]",
+        "notes": "Random-mod uniques: the cached price is for a bad copy."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early passives",
+        "goal": "Speed and damage close to the Ranger start.",
         "nodes": [
           {
-            "name": "Blur",
+            "name": "Honed Instincts",
             "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+            "note": "10% increased Projectile Speed, 6% increased Attack Speed, +10 Dex"
+          },
+          {
+            "name": "Vile Wounds",
+            "distance": "d=7",
+            "note": "33% increased Damage with Hits against enemies affected by Ailments"
           },
           {
             "name": "Step Like Mist",
             "distance": "d=9",
-            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
-          },
-          {
-            "name": "Arcane Archery",
-            "distance": "d=11",
-            "note": "You can equip a Wand while wielding a Bow; 50% less bonuses gained from Equipped Wand"
-          },
-          {
-            "name": "Escape Velocity",
-            "distance": "d=11",
-            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
-          },
-          {
-            "name": "Defiance",
-            "distance": "d=16 · Anoint",
-            "note": "Anoint: Envy → Guilt → Ire — 20% increased Armour and Evasion Rating / 80% increased Armour and Evasion Rating when on Low Life"
-          },
-          {
-            "name": "Zarokh's Gift",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+            "note": "4% increased Movement Speed, 15% Mana Regeneration"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (SugarLyfe, Deadeye L98, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b8e): 26,299 EHP (1,567 Life / 4,157 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Core (maps)",
+        "goal": "Elemental damage, Shock and defence. Starter is level 92; distances are steps from the Ranger start, not a total path cost.",
         "nodes": [
           {
-            "name": "Gathering Winds",
-            "distance": "Ascendancy",
-            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage for each Elemental Ailment type on the enemy"
           },
           {
-            "name": "Mirage Deadeye",
+            "name": "Mindful Awareness",
+            "distance": "d=11",
+            "note": "24% increased Evasion and Energy Shield"
+          },
+          {
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "3% Movement Speed, 30% increased Evasion"
+          },
+          {
+            "name": "Catalysis",
+            "distance": "d=13 (set 1)",
+            "note": "20% increased Elemental Damage with Attacks"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "anoint",
+            "note": "Guilt, Disgust, Ire: 50% increased Damage with Hits against Rare and Unique enemies"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "The four nodes the ladder group takes.",
+        "nodes": [
+          {
+            "name": "Projectile Proximity Specialisation",
             "distance": "Ascendancy",
-            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+            "note": "Choose Point Blank (85% of the group)"
           },
           {
             "name": "Endless Munitions",
             "distance": "Ascendancy",
-            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+            "note": "Skills fire an additional Projectile"
           },
           {
-            "name": "Projectile Proximity Specialisation",
+            "name": "Gathering Winds",
             "distance": "Ascendancy",
-            "note": "Allocated on SugarLyfe (Lightning Arrow)."
+            "note": "Gain Tailwind on Skill use"
+          },
+          {
+            "name": "Mirage Deadeye",
+            "distance": "Ascendancy",
+            "note": "Grants the Mirage Deadeye skill"
+          }
+        ]
+      },
+      {
+        "stage": "Trimmed from the reference",
+        "goal": "Dropped to reach level 92.",
+        "nodes": [
+          {
+            "name": "Arcane Archery",
+            "distance": "d=11",
+            "note": "Only for Bow + Wand; the starter uses a quiver"
+          },
+          {
+            "name": "General Electric",
+            "distance": "d=12",
+            "note": "40% increased chance to Shock: take it back with more levels"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with [[Lightning Arrow]] and add [[Lightning Rod]]. Any good bow and quiver. Take the speed nodes first.",
+        "result": "Learn the pattern: rods first, then shoot."
+      },
+      {
+        "tier": "Map entry",
+        "items": "At level 50 or later buy [[The Flame of Hope]] (about 20 ex) for set 2, then a rare Obliterator Bow (price not checked). [[Dominus' Grasp]] about 30 ex, [[Nascent Hope]] about 9 ex. Keep 163 Dex, 107 Int, Fire/Cold/Lightning at 75%.",
+        "result": "Priced parts including Farrul's Rune and minor runes: about 128 ex (cache 2027-01-01), plus unpriced rares. PoB2 starter: 15,748 EHP, Chaos Resistance 72%."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Two Perfect Iron Runes (about 1.8 div each) in a better bow, then [[Esh's Prowess]] (about 1.5 div). Total about 5 div plus rare upgrades (not priced).",
+        "result": "With a better bow, rings and Esh's Prowess PoB2 showed +38% on a Rod burst; runes alone were not measured."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Esh's Radiance]] for [[Lightning Arrow]] (about 13.8 div, SugarLyfe's link) or [[Pale Sovereign's Demand]] (about 10.5 div, random affinities). Watch Spirit and attributes.",
+        "result": "Pale Sovereign's Demand in its socket (one more passive point, level 93) gave +56 EHP and +0% per Lightning Arrow beam hit in PoB2, which may not model its affinities. Esh's Radiance was not measured."
+      }
+    ],
+    "dontTake": [
+      "[[Avatar of Fire]] on your main set or from the tree (d=28): you deal no Lightning damage.",
+      "[[Innervate]] on [[Voltaic Mark]]: it cannot support it.",
+      "[[Runeseeker's Call]] as a budget offhand: about 400 div, and 1.0.0 cut its socketed Rune effect from 200% to 100%.",
+      "[[Pragmatism]] if you want working Charms.",
+      "Returning Projectiles for [[Blazing Vortex]]: they cannot be copied.",
+      "A level 92 tree copied node for node from a level 98 ladder character: it needs more points than you have."
+    ]
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: SugarLyfe (Deadeye L98, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
-      "url": "https://poe.ninja/poe2/pob/34b8e",
-      "kind": "pob"
+      "label": "poe.ninja: iWillAmazeU",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Herorewind-0887/iWillAmazeU",
+      "kind": "ninja"
     },
     {
-      "label": "poe.ninja: SugarLyfe (Deadeye L98)",
+      "label": "poe.ninja: SugarLyfe (chase gear; Vortex setup)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/SugarLeap-2652/SugarLyfe",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: iWillAmazeU (Deadeye L98)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Herorewind-0887/iWillAmazeU",
-      "kind": "ninja"
+      "label": "Proximate PoB2: SugarLyfe (Deadeye L98, chase ref: Headhunter, Kalandra's Touch, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8e",
+      "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Per hit only: a stronger bow, better rings and Esh's Prowess add about 38% to a Rod burst."
+  }
 }

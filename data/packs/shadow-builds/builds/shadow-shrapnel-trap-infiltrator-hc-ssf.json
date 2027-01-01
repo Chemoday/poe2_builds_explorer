@@ -3,8 +3,8 @@
   "id": "shadow-shrapnel-trap-infiltrator-hc-ssf",
   "legacyId": null,
   "kind": "build",
-  "title": "Shrapnel Trap + Embrace the Night CI Infiltrator (hc_ssf)",
-  "short": "Give up all Spirit for a second barrier over a large Energy Shield, and let rearming traps do the killing.",
+  "title": "Shrapnel Trap Infiltrator: Spectral Impale Dart Traps Build",
+  "short": "Throw Shrapnel Trap and Cluster Trap to Impale enemies, then let Dart Traps rip those Impales out as Chaos explosions.",
   "classes": [
     "Shadow"
   ],
@@ -14,207 +14,526 @@
   "category": "popular",
   "secondaryCategories": [
     "physical",
-    "trigger",
-    "tech"
+    "trigger"
   ],
   "round": "R1",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "Pro Proof (hc_ssf): wudijo_shadowww (L99, 32,225 EHP, 10,095 ES). Sample too small (n=5 Shadow: 4 sc_trade, 1 hc_ssf; 0 Assassin); live poe.ninja ladder not checked.",
+  "status": "needs_test",
+  "statusNote": "Live ladder 2027-01-01 (Softcore Trade): 1,863 of 14,896 Infiltrators (13%) use Shrapnel Trap. The card's old Embrace the Night + Chaos Inoculation idea was dropped: Embrace the Night is not among the passives listed for this group (all shown are 4% or more), Chaos Inoculation is 6%. The starter was calculated in PoB2; Impale extraction damage is not calculated, and nothing was tested in game.",
   "tags": [
-    "Pro Proof",
-    "hc_ssf",
-    "CI",
     "Traps",
-    "Nightguard",
+    "Impale",
+    "Chaos",
+    "Dart Traps",
     "1.0.0 New"
   ],
   "referenceLinks": [
     {
+      "label": "poe.ninja: KubXS (starter reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Militoff-8479/KubXS",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: AskIzaroIfTrapsAreGay",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/LATERi-2248/AskIzaroIfTrapsAreGay",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: wudijo_shadowww (HC SSF, Embrace the Night variant)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/wudijo-5623/wudijo_shadowww",
+      "kind": "ninja"
+    },
+    {
       "label": "Proximate PoB2: wudijo_shadowww (Infiltrator L99, hc_ssf)",
       "url": "https://poe.ninja/poe2/pob/34b95",
       "kind": "pob"
-    },
-    {
-      "label": "wudijo_shadowww (hc_ssf Infiltrator L99)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclasthcssf/character/wudijo-5623/wudijo_shadowww",
-      "kind": "ninja"
     }
   ],
   "primaryIcons": [
     "Shrapnel Trap",
-    "Embrace the Night",
-    "Chaos Inoculation",
-    "Ryslatha's Coil"
-  ],
-  "keyUniques": [
-    "Ryslatha's Coil",
-    "Nascent Hope"
-  ],
-  "entities": [
-    "Shadow",
-    "Infiltrator",
-    "Shrapnel Trap",
     "Dart Traps",
     "Cluster Trap",
-    "Fire Trap",
-    "Null Trap",
-    "Weaver's Trap",
-    "Contingency Plan",
-    "Shroud",
-    "Eclipse",
-    "Despair",
-    "Cadigan's Masterwork",
+    "Null Trap"
+  ],
+  "keyUniques": [
+    "Vestige of Darkness",
+    "Cospri's Will"
+  ],
+  "entities": [
+    "Abundant Remnants II",
+    "Arakaali's Gift",
+    "Beguiling Shades",
+    "Blinding Potency",
+    "Brutality II",
+    "Calculated Traps",
+    "Chain III",
+    "Chaos Attunement",
     "Chaos Inoculation",
+    "Chaos Mastery",
+    "Clarity I",
+    "Clever Construction",
+    "Cluster Trap",
+    "Conceal",
+    "Concentrated Area",
+    "Contingency Plan",
+    "Cooldown Recovery II",
+    "Corrosion",
+    "Cospri's Will",
+    "Crest of Ardura",
+    "Culling Strike II",
+    "Dart Traps",
+    "Deatheater",
+    "Despair",
+    "Detonate",
+    "Disorientation",
+    "Doedre's Undoing",
+    "Efficiency II",
     "Embrace the Night",
-    "Nightguard",
+    "Engineering Enigma",
+    "Esh's Radiance",
+    "Excision",
+    "Expert Planning",
+    "Explosives Expert",
+    "Flow State",
+    "From Nothing",
+    "Gambleshot",
+    "Ghost Dance",
+    "Greater Iron Rune",
+    "Harmonic Remnants II",
+    "Heft",
+    "Heightened Curse",
+    "Hex Bloom",
+    "Impale",
+    "Infiltrator",
+    "Knockback",
+    "Magnified Area II",
+    "Mindful Awareness",
+    "Multitrap",
+    "Null Trap",
+    "Pin",
+    "Prolonged Duration II",
+    "Rapid Attacks II",
+    "Rearm II",
+    "Remnant Potency",
+    "Resilient Shades II",
+    "Ricochet II",
+    "Rune of Foundations",
+    "Rune of the Blossom",
+    "Ryslatha's Coil",
+    "Scrap Collector",
+    "Second Wind III",
+    "Seske's Spoon",
+    "Shadow",
+    "Shimmering",
+    "Shrapnel Trap",
+    "Shroud",
+    "Shuriken",
+    "Specialty Sapper",
+    "Stolen Sight",
+    "Stun II",
+    "Tacati's Soul Core of Affliction",
     "Target: Maligaro's Workshop",
     "Target: The Lord's Labyrinth",
-    "The Grand Heist",
-    "Expert Planning",
-    "Ryslatha's Coil",
-    "Nascent Hope",
-    "Spray and Pray",
-    "Rearm II",
-    "Brutality II",
-    "Magnified Area II",
-    "Heft",
-    "Multitrap",
-    "Corrosion",
-    "Excision",
-    "Chain III",
-    "Conceal",
-    "Deatheater",
-    "Resilient Shades II",
-    "Blinding Potency",
-    "Glorious Carnage",
-    "Cursed Ground",
-    "Prospero's Pact",
-    "Catalytic Trigger",
-    "Engineering Enigma",
-    "Specialty Sapper",
-    "Clever Construction",
-    "Lasting Anguish",
-    "Shuriken",
-    "Spectral Impale",
-    "Neurotoxin",
-    "Mindful Awareness",
-    "Pure Energy",
-    "Shimmering"
+    "Vestige of Darkness",
+    "Wind Dancer",
+    "Withering Disintegration",
+    "Withering Presence"
   ],
   "flow": [
     [
-      "[[Chaos Inoculation]] + [[Embrace the Night]]",
-      "d=16 & d=14: 0 Spirit, 10.1k ES + ~1,090 [[Nightguard]] buffer"
-    ],
-    [
       "[[Shrapnel Trap]] + [[Cluster Trap]]",
-      "[[Rearm II]] + [[Multitrap]] + [[Ryslatha's Coil]] (~30.6 ex) Phys top-end"
+      "Lay Traps first: their blasts Impale and do not extract"
     ],
     [
       "[[Target: Maligaro's Workshop]]",
-      "[[Spectral Impale]] + [[Neurotoxin]] Chaos burst & 5s Immobilise"
+      "Impales become Spectral: pulled out, they explode for Chaos damage"
     ],
     [
       "[[Target: The Lord's Labyrinth]]",
-      "Every Hazard triggers [[Dart Traps]] ([[Corrosion]] + [[Excision]] + [[Chain III]])"
+      "Each Hazard that detonates fires [[Dart Traps]], which pull the Impales out"
+    ],
+    [
+      "[[Despair]] + [[Null Trap]]",
+      "Lower Chaos Resistance, then drop the big Chaos hit on rares and bosses"
     ]
   ],
   "mechanics": [
-    "Verified <code>hc_ssf</code> reference (<b>wudijo_shadowww</b>, L99, <b>32,225 EHP</b>, <b>10,095 ES</b>, 0 Spirit): sacrifices all Spirit to [[Embrace the Night]] (<code>d=14</code>) alongside [[Chaos Inoculation]] (<code>d=16</code>, immune to Chaos and Bleeding) for a ~1,090 [[Nightguard]] hit-buffer plus [[Nascent Hope]] (~40 ex) to kick-start ES Recharge on Freeze.",
-    "Main 6-link: [[Shrapnel Trap]] + [[Rearm II]] (<code>1.0.0</code>: 35% Surpassing Rearm) + [[Brutality II]] + [[Magnified Area II]] + [[Heft]] + [[Multitrap]], backed by [[Ryslatha's Coil]] (~30.6 ex) and anoint [[Spray and Pray]] (<code>Fear / Greed / Suffering</code>).",
-    "Multi-trap engine uses [[Cluster Trap]], [[Fire Trap]], [[Null Trap]] (with [[Blinding Potency]]), [[Weaver's Trap]], [[Contingency Plan]], and [[Shroud]] ([[Conceal]] + [[Deatheater]] + [[Resilient Shades II]]) to feed [[Eclipse]] ([[Glorious Carnage]]).",
-    "[[Target: The Lord's Labyrinth]] automatically fires [[Dart Traps]] whenever any Hazard detonates, applying [[Corrosion]] (30% Armour Break post-1.0.0), [[Excision]] (extra Impale extraction), and [[Chain III]], while [[Target: Maligaro's Workshop]] converts Impales to [[Spectral Impale]] and applies [[Neurotoxin]]."
+    "<b>What deals the damage.</b> [[Shrapnel Trap]] and [[Cluster Trap]] load [[Impale]]. [[Dart Traps]] extracts it. With [[Target: Maligaro's Workshop]] a Spectral Impale adds unscalable Chaos damage when extracted and explodes for 60% of the stored damage to all targets within 1.5 metres. [[Null Trap]] is a separate large Chaos hit.",
+    "<b>Average hit of the starter in PoB2</b> (level 92, not DPS): [[Null Trap]] <b>72,398</b>, [[Cluster Trap]] blast 11,158, [[Shrapnel Trap]] 6,155, [[Dart Traps]] 4,235 per dart, [[Shroud]] 95. PoB2 does not calculate the Spectral Impale explosion, how many Traps overlap, or how often Traps trigger, so this card gives no DPS.",
+    "<b>Impale rules.</b> A Hit that can Impale cannot extract. One Attack Hit extracts one Impale, strongest first; [[Excision]] adds one more. The default limit is 20 stacks (60 before 1.0.0), and [[Shuriken]] adds 2. Per Impale, Shrapnel Trap stores 0.30 × 2.5 of its pre-mitigation Physical Hit, Cluster Trap's parent blast 0.30 × 3, before other modifiers. This is why Physical damage on the Trap matters even though the payoff is Chaos.",
+    "<b>Neurotoxin.</b> Chaos damage from the extraction builds it up; at 100% the target is Immobilised for 5 seconds and takes 20% increased Chaos damage.",
+    "<b>Buttons.</b> 1) [[Despair]] on the pack or boss. 2) [[Shrapnel Trap]], then [[Cluster Trap]]: Dart Traps fire by themselves when they go off. 3) [[Null Trap]] on rares and bosses. 4) On a boss, [[Contingency Plan]] before the throws: +2 Traps thrown and +4 Trap Limit for 6 seconds. 5) [[Shroud]] to escape or to enter Stealth, then [[Detonate]]: detonations from Stealth count as Ambushing.",
+    "<b>Ascendancy (8 points).</b> [[Target: The Lord's Labyrinth]]: 'Trigger Dart Traps when one of your Hazards detonate'. [[Target: Maligaro's Workshop]]: Impales are Spectral, extraction Chaos damage inflicts Neurotoxin. [[Expert Planning]]: non-instant Skills with Cooldowns have +1 Cooldown use and 30% increased Cooldown Recovery Rate. [[Stolen Sight]]: enemies Blinded by you have 30% reduced Critical Hit Chance.",
+    "<b>Patch changes in use.</b> 1.0.1: throwing several Traps at once uses one cooldown; [[Contingency Plan]] gives +2 Traps (was +1); [[Detonate]] hits a large radius at the targeted spot (was all Traps) and is now a spell; [[Cluster Trap]] bombs can be detonated at once; [[Explosives Expert]] is new (40% increased Critical Damage Bonus with Traps, 15% reduced Trap Detonation Time). 1.0.0: [[Rearm II]] 35% Surpassing Chance (was 30%); [[Brutality II]] now gains 30% of damage as extra Physical and deals 50% less Elemental (was 30% more Physical, no Elemental); Chain supports no longer penalise the first hit.",
+    "<b>Defences.</b> 1,327 Life, 2,979 Energy Shield, EHP 21,292, Resistances 75/75/75 and 64% Chaos. Maximum hit: Physical 4,395, Chaos 7,824. Reservation on the Trap set: 54 of 104 Spirit ([[Ghost Dance]] and [[Scrap Collector]]). Attributes 62/92/162 against 59 Str ([[Vestige of Darkness]]), 91 Dex (Voltaic Trap) and 136 Int ([[Despair]] level 18)."
   ],
   "caveats": [
-    "<b>hc_ssf reference</b> — SSF-friendly with only 2 cheap uniques (~70.6 ex combined in Conquerors cache at 1 div = 357.2 ex), so Softcore Trade upgrades (e.g. high-tier rare Trap weapon with +1 Limit / +1 Cooldown) will push damage far past the SSF PoB.",
-    "[[Embrace the Night]] locks Spirit to <code>0</code> — you cannot run [[Scrap Collector]], [[Ghost Dance]], or [[Blasphemy]].",
-    "[[Shroud]] carried a <code>1.0.0</code> hotfix note saying it temporarily could not kill with Hits or inflict damaging ailments; verify live behavior in-game."
+    "<b>No DPS figure:</b> the main payoff (Impale extraction) is outside PoB2, so compare gear by the Trap's average hit and judge clear and bossing in game.",
+    "<b>Bleeding is not answered</b> by the reference charms: swap Amethyst Charm for a Staunching Charm (Chaos Resistance is already 64%). Freeze has no answer either unless you carry a Thawing Charm; Stun has none.",
+    "<b>Physical maximum hit is low (4,395)</b> and the attribute margin is 1 Dexterity and 3 Strength: check requirements before swapping any rare.",
+    "<b>Do not take [[Embrace the Night]]</b> with this setup: no Spirit means no [[Ghost Dance]] and no [[Scrap Collector]].",
+    "<b>Despair must be level 18 or higher:</b> at 17 it stops working on enemies above level 78. Without it the Null Trap hit drops by 24%."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
+    "dmg": 3,
+    "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "shadow-discovery-2026-12-27",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "shadow-discovery-agent",
-    "pobCodePath": "my_tools/build_atlas/data/pob/shadow-shrapnel-trap-infiltrator-hc-ssf.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/shadow-shrapnel-trap-infiltrator-hc-ssf.txt",
+    "buildFile": "shadow-shrapnel-trap-infiltrator-hc-ssf.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Shadow start 44683)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Mindful Awareness",
-            "distance": "d=7",
-            "note": "24% increased Evasion Rating / 24% increased maximum Energy Shield"
-          },
-          {
-            "name": "Pure Energy",
-            "distance": "d=9",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
-          },
-          {
-            "name": "Shimmering",
-            "distance": "d=9",
-            "note": "10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed whi…"
-          },
-          {
-            "name": "Embrace the Night",
-            "distance": "d=14",
-            "note": "You have no Spirit; Base Maximum Nightguard is 100; +10 to Maximum Nightguard per Level; If you would lose Energy Shield or Life from taking…"
-          },
-          {
-            "name": "Chaos Inoculation",
-            "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
-          },
-          {
-            "name": "Spray and Pray",
-            "distance": "d=23 · Anoint",
-            "note": "Anoint: Fear → Greed → Suffering — 50% increased Attack Damage while moving / 20% reduced Accuracy Rating while moving / 5% reduced Movement Speed Penalty from using Skills wh…"
-          }
-        ]
+        "name": "Shrapnel Trap",
+        "role": "Main Impale loader",
+        "meta": "Trap set · 3s cooldown, 4 uses before bonuses · granted by the Trap",
+        "coreGems": [
+          "Heft",
+          "Brutality II",
+          "Magnified Area II",
+          "Cooldown Recovery II",
+          "Rearm II"
+        ],
+        "altGems": [
+          "Concentrated Area",
+          "Multitrap"
+        ],
+        "notes": "[[Heft]]: 30% more maximum Physical (removing it costs 14% of the hit). [[Brutality II]]: more Physical, 50% less Elemental. [[Magnified Area II]]: 45% more area on a 1.8 m blast. [[Cooldown Recovery II]]: 40% faster. [[Rearm II]]: 35% Surpassing Chance to fire again. Boss swap: [[Concentrated Area]] for Rearm II gives +33% hit but halves area. [[Multitrap]] (1.0.1: +2 Traps, 20% less damage, was +1 and 30%) costs one Cooldown use; PoB2 did not change the hit with it."
       },
       {
-        "stage": "Observed reference snapshot (wudijo_shadowww, Infiltrator L99, hc_ssf)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b95): 32,225 EHP (1 Life / 10,095 ES, 0 Spirit).",
+        "name": "Cluster Trap",
+        "role": "Second Impale loader",
+        "meta": "Trap set · 8s cooldown · level 53+",
+        "coreGems": [
+          "Rearm II",
+          "Brutality II",
+          "Concentrated Area",
+          "Heft"
+        ],
+        "altGems": [
+          "Magnified Area II",
+          "Cooldown Recovery II"
+        ],
+        "notes": "Blast Impales 3 times with 200% more magnitude and throws 15 bombs that also Impale. [[Rearm II]] repeats it, [[Brutality II]] and [[Heft]] raise the stored Physical damage, [[Concentrated Area]] trades half the area for 30% more area damage."
+      },
+      {
+        "name": "Dart Traps",
+        "role": "Extractor, fires by itself",
+        "meta": "Granted by the ascendancy · 0.3s cooldown, 6 uses · level 19 in the starter",
+        "coreGems": [
+          "Chain III",
+          "Excision",
+          "Brutality II",
+          "Heft",
+          "Chaos Attunement"
+        ],
+        "altGems": [
+          "Gambleshot",
+          "Ricochet II",
+          "Corrosion",
+          "Culling Strike II"
+        ],
+        "notes": "Four darts per trigger. [[Chain III]]: more targets. [[Excision]]: one extra Impale per Hit. [[Brutality II]] and [[Heft]]: the darts' own Physical damage. [[Chaos Attunement]]: 20% extra Chaos, higher cost. [[Corrosion]]: Poison breaks Armour."
+      },
+      {
+        "name": "Null Trap",
+        "role": "Big hit for rares and bosses",
+        "meta": "Trap set · 5s cooldown · level 42+",
+        "coreGems": [
+          "Chaos Attunement",
+          "Rearm II",
+          "Chaos Mastery",
+          "Brutality II",
+          "Concentrated Area"
+        ],
+        "altGems": [
+          "Magnified Area II",
+          "Calculated Traps",
+          "Esh's Radiance"
+        ],
+        "notes": "Converts all Physical to Chaos. [[Chaos Attunement]]: 20% extra Chaos. [[Rearm II]]: may repeat. [[Chaos Mastery]]: +1 level. [[Brutality II]]: extra Physical before conversion. [[Concentrated Area]]: +30% hit over [[Magnified Area II]], half the area. [[Calculated Traps]] stops proximity triggering, so you would need [[Detonate]]."
+      },
+      {
+        "name": "Despair",
+        "role": "Curse",
+        "meta": "Lowers Chaos Resistance · level 18 minimum",
+        "coreGems": [
+          "Hex Bloom",
+          "Magnified Area II",
+          "Heightened Curse"
+        ],
+        "altGems": [
+          "Doedre's Undoing",
+          "Prolonged Duration II"
+        ],
+        "notes": "[[Hex Bloom]] spreads it from dying enemies, [[Heightened Curse]] adds 25% magnitude. Lasts indefinitely with [[Cospri's Will]]."
+      },
+      {
+        "name": "Contingency Plan",
+        "role": "Boss burst window",
+        "meta": "50s cooldown · 6s buff",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Second Wind III",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [
+          "Efficiency II"
+        ],
+        "notes": "[[Prolonged Duration II]]: 35% more duration. [[Second Wind III]] changes how uses recover and has 40% less Cooldown Recovery Rate; [[Cooldown Recovery II]] offsets it."
+      },
+      {
+        "name": "Shroud",
+        "role": "Escape, Blind and Stealth",
+        "meta": "Dagger set (weapon set 2) only · 9s cooldown",
+        "coreGems": [
+          "Conceal",
+          "Cooldown Recovery II",
+          "Rapid Attacks II",
+          "Deatheater",
+          "Blinding Potency"
+        ],
+        "altGems": [
+          "Beguiling Shades",
+          "Resilient Shades II"
+        ],
+        "notes": "[[Conceal]]: Darkness. [[Deatheater]]: recovery from corpses. [[Blinding Potency]]: 40% increased Blind effect. [[Rapid Attacks II]]: faster. It cannot be used with a Trap weapon, so set it to set 2. The 1.0.0 block on kills was removed in 1.0.0c, and Shroud no longer resets its own cooldown on kill."
+      },
+      {
+        "name": "Ghost Dance",
+        "role": "Defence aura",
+        "meta": "Spirit",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [
+          "Clarity I"
+        ],
+        "notes": "Shrouds recover Energy Shield from Evasion when you are hit; [[Cooldown Recovery II]] gives them back faster."
+      },
+      {
+        "name": "Scrap Collector",
+        "role": "Extra Trap charges",
+        "meta": "Spirit",
+        "coreGems": [
+          "Harmonic Remnants II",
+          "Abundant Remnants II"
+        ],
+        "altGems": [
+          "Remnant Potency"
+        ],
+        "notes": "Traps leave scrap; 4 parts give Ordnance, an extra Trap cooldown use. The supports pick it up from further away and create more."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Optional evasion and knockback",
+        "meta": "Weapon set 2 only · Spirit",
+        "coreGems": [
+          "Knockback",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Works only while the Dagger set is active."
+      },
+      {
+        "name": "Detonate",
+        "role": "Manual trigger",
+        "meta": "Level 32+",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Detonates Traps in a large radius at the target, in the order placed."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set 1",
+        "tier": "Buy first",
+        "choice": "Rare Voltaic Trap: high % and added Physical damage, +3 to Level of all Trap Skills, Trap cooldown recovery, Physical Damage Leech",
+        "alt": "A Trap with higher Physical rolls",
+        "notes": "The one upgrade that matters: a Trap with the reference's top Physical rolls adds about +33% to Shrapnel and Null Trap hits. Needs 91 Dex / 91 Int. Starter runes: 2 [[Greater Iron Rune]] (3 ex each)."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Cheap",
+        "choice": "[[Seske's Spoon]] + [[Crest of Ardura]] (1 ex each)",
+        "alt": "Any rare Crone Knife and shield",
+        "notes": "Exists so [[Shroud]] and [[Wind Dancer]] can be used. Crest needs 23 Str / 23 Int."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Cheap unique",
+        "choice": "[[Cospri's Will]] (1 ex)",
+        "alt": "Rare Evasion / Energy Shield armour",
+        "notes": "+23-29% Chaos Resistance, curses last indefinitely. PoB keeps the reference runes [[Rune of Foundations]] (76 ex) and [[Rune of the Blossom]] (13 ex): skip them at first. Needs 67 Dex / 67 Int. Leave its Withering Presence off unless you want it."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Cheap unique",
+        "choice": "[[Vestige of Darkness]] (2 ex)",
+        "alt": "Rare Energy Shield helmet",
+        "notes": "Blinds enemies in your Presence. Needs 59 Str / 59 Int. PoB socket: [[Tacati's Soul Core of Affliction]] (24 ex), cursed enemies -5% Chaos Resistance."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare",
+        "choice": "Stellar Amulet: +Trap skill levels, Energy Shield, Chaos Resistance, allocated [[Disorientation]]",
+        "alt": "Any of the same",
+        "notes": "[[Disorientation]] anoint: Disgust, Paranoia, Disgust (price not checked). 25% increased Damage with Hits against Blinded enemies."
+      },
+      {
+        "slot": "Rings, Belt, Gloves, Boots",
+        "tier": "Rare",
+        "choice": "Life, Energy Shield, Resistances; added Physical damage on rings and gloves; Utility Belt with 2 Charm Slots; movement speed boots",
+        "alt": "[[Ryslatha's Coil]] (22 ex) is not what this group wears",
+        "notes": "These carry the 75% Resistances and the 62/92/162 attributes. Rare prices not checked."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Rare",
+        "choice": "Three Sapphire jewels: Trap damage, maximum Energy Shield, Critical Damage Bonus, Hazard rearm",
+        "alt": "[[From Nothing]] later",
+        "notes": "The reference uses From Nothing to allocate far nodes; its cached 10 ex is the price of a random copy."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "[[Arakaali's Gift]] (1 ex), Dousing Charm, Staunching Charm",
+        "alt": "Thawing Charm for Freeze",
+        "notes": "The reference wears Amethyst Charm instead of Staunching."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy order",
+        "goal": "The payoff comes from the first two.",
         "nodes": [
-          {
-            "name": "Target: Maligaro's Workshop",
-            "distance": "Ascendancy",
-            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
-          },
           {
             "name": "Target: The Lord's Labyrinth",
             "distance": "Ascendancy",
-            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+            "note": "Dart Traps on every Hazard detonation (90% of the ladder group)."
           },
           {
-            "name": "The Grand Heist",
+            "name": "Target: Maligaro's Workshop",
             "distance": "Ascendancy",
-            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+            "note": "Spectral Impales and Neurotoxin (82%)."
           },
           {
             "name": "Expert Planning",
             "distance": "Ascendancy",
-            "note": "Allocated on wudijo_shadowww (Shrapnel Trap)."
+            "note": "+1 Cooldown use (88%)."
+          },
+          {
+            "name": "Stolen Sight",
+            "distance": "Ascendancy",
+            "note": "Last points (54%). The reference took Target: Cadigan's Forge (38%) and no Expert Planning."
+          }
+        ]
+      },
+      {
+        "stage": "Early tree",
+        "goal": "Defence on the way up. d = steps from the Shadow start.",
+        "nodes": [
+          {
+            "name": "Mindful Awareness",
+            "distance": "d=7",
+            "note": "24% increased Evasion and maximum Energy Shield."
+          },
+          {
+            "name": "Flow State",
+            "distance": "d=7",
+            "note": "5% Skill Speed, 15% Mana Regeneration."
+          },
+          {
+            "name": "Shimmering",
+            "distance": "d=9",
+            "note": "Faster Energy Shield Recharge (weapon set 2 points)."
+          },
+          {
+            "name": "Disorientation",
+            "distance": "d=13 · anoint",
+            "note": "Take it on the amulet, not with points."
+          }
+        ]
+      },
+      {
+        "stage": "Trap and Impale nodes",
+        "goal": "Level 92 has 115 points in the starter.",
+        "nodes": [
+          {
+            "name": "Engineering Enigma",
+            "distance": "d=15",
+            "note": "Trap Skills +1 Cooldown use."
+          },
+          {
+            "name": "Shuriken",
+            "distance": "d=15",
+            "note": "+2 maximum Impales, 25% Surpassing chance to extract one more."
+          },
+          {
+            "name": "Specialty Sapper",
+            "distance": "d=15",
+            "note": "Hazards have 10% Surpassing Chance to Rearm."
+          },
+          {
+            "name": "Explosives Expert",
+            "distance": "d=18",
+            "note": "Trap Critical Damage Bonus and faster detonation."
+          },
+          {
+            "name": "Clever Construction",
+            "distance": "d=21",
+            "note": "+1 level of Trap Skills, +1 Trap Limit."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
-  }
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Shrapnel Trap]] from a Trap weapon; [[Despair]] from level 32, [[Null Trap]] and [[Contingency Plan]] from 42, [[Cluster Trap]] from 53. Upgrade the Trap's Physical damage as you go.",
+        "result": "Learn the order: throw the Impaling Traps first. Keep Dex and Int level; Traps need both."
+      },
+      {
+        "tier": "Map entry (about 130 ex of uniques and runes, plus rares)",
+        "items": "[[Cospri's Will]] 1 ex, [[Vestige of Darkness]] 2 ex, [[Seske's Spoon]] 1 ex, [[Crest of Ardura]] 1 ex, [[Arakaali's Gift]] 1 ex; runes in the PoB code 123 ex, of which 89 ex on the body can wait. Rare prices not checked (cache of 2027-01-01, 1 div = 345 ex).",
+        "result": "Buy order: Trap, then Resistances to 75%, then the helmet and body. Watch 91 Dex on the Trap, 136 Int for Despair 18, 59 Str for the helmet."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "A Trap with higher Physical rolls (price not checked); [[Doedre's Undoing]] 55 ex for Despair if you want its Cursed Ground.",
+        "result": "About +33% on Shrapnel and Null Trap hits in PoB2. Keep the attributes when the Trap changes."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Rares with more Energy Shield and Life; [[From Nothing]] with a useful Keystone (price of a good copy not checked). [[Esh's Radiance]] 4773 ex (13.8 div) is not worth it: +1% over Magnified Area II on Null Trap, far below the starter's Concentrated Area.",
+        "result": "More Energy Shield and passive reach; not calculated."
+      }
+    ],
+    "dontTake": [
+      "[[Embrace the Night]] (d=14): 'You have no Spirit'.",
+      "[[Chaos Inoculation]] (d=16): Maximum Life is 1; the starter is a Life and Energy Shield hybrid (6% of the ladder group take it).",
+      "[[Withering Disintegration]] (d=18): 'You deal no Damage over Time'.",
+      "An Impaling Hit as your extractor: it cannot extract.",
+      "[[Esh's Radiance]] for [[Null Trap]]: 13.8 div for almost nothing.",
+      "[[Pin]] together with [[Stun II]] on one skill (seen on the reference): Pin makes the skill unable to Stun.",
+      "A second level 1 [[Shrapnel Trap]] group and a second [[Withering Presence]] (both on the reference) add nothing here."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "A better Trap adds about a third to Trap hits; Impale extraction damage cannot be calculated."
+  },
+  "detailLevel": "full"
 }

@@ -3,8 +3,8 @@
   "id": "glory-titan-ancestral-cry-hammer-loop",
   "legacyId": null,
   "kind": "build",
-  "title": "Ancestral Cry Feeds the Hammer",
-  "short": "Become Kaom for 8 seconds: every melee swing is Boosted, and every Boosted skill pays Glory into the next hammer.",
+  "title": "Hammer of the Gods Titan: Ancestral Cry and For Honour Build",
+  "short": "Swing under Ancestral Cry to charge Glory through For Honour, then drop Hammer of the Gods once the Cry has ended.",
   "classes": [
     "Warrior"
   ],
@@ -18,76 +18,128 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "192 of 10,018 Titans (1.9%) link both Ancestral Cry and Hammer of the Gods (poe.ninja, 2026-12-29). 1 opened (17.3k EHP, wears Mageblood). The For Honour part was not seen there.",
+  "statusNote": "169 of 9,650 Titans (1.8%) link both Ancestral Cry and Hammer of the Gods (poe.ninja, 2027-01-01). The starter is rebuilt from RealSoreThumbs's tree (L91, read 2026-12-29), which takes For Honour. PoB2 only, not tested in game; Trade2 and rare prices not checked.",
   "tags": [
     "Glory",
     "Warcry",
     "Slam",
-    "Endurance Charges"
+    "Giant's Blood"
   ],
   "primaryIcons": [
-    "Ancestral Cry",
     "Hammer of the Gods",
+    "Ancestral Cry",
     "For Honour",
-    "Fist of War III"
+    "Meginord's Girdle"
   ],
-  "keyUniques": [],
+  "keyUniques": [
+    "Meginord's Girdle"
+  ],
   "entities": [
     "Warrior",
     "Titan",
-    "Ancestral Cry",
-    "Hammer of the Gods",
+    "Giant's Blood",
     "For Honour",
-    "Fist of War III",
+    "For Justice",
+    "For Utopia",
+    "Meginord's Girdle",
+    "Chernobog's Pillar",
+    "Twisted Empyrean",
+    "The Hammer of Faith",
+    "Greater Iron Rune",
+    "Sunder",
+    "Forge Hammer",
+    "Mace Strike",
+    "Stampede",
+    "Avatar of Fire",
+    "Blood Magic",
+    "Brutal",
+    "Guided Hand",
+    "Urgent Call",
+    "Kaom's Roar",
+    "Admonisher",
     "Ancestral Empowerment",
-    "Heavy Swing",
+    "Earthbreaker",
+    "Hulking Form",
+    "Colossal Capacity",
+    "Hammer of the Gods",
     "Heft",
+    "Heavy Swing",
     "Aftershock II",
     "Stoicism II",
+    "Fire Attunement",
+    "Concentrated Area",
+    "Fist of War III",
+    "Ancestral Cry",
+    "Prolonged Duration II",
+    "Elemental Armament II",
+    "Glorious Carnage",
+    "Zerphi's Infamy",
+    "Rapid Attacks II",
+    "Magnified Area II",
+    "Enduring Impact II",
+    "Prolonged Duration I",
+    "Infernal Cry",
+    "Lifetap",
+    "Tireless",
+    "Cooldown Recovery II",
+    "Fist of War II",
+    "Momentum",
+    "Mana Leech",
     "Herald of Ash",
-    "Brutal",
-    "Devastation",
-    "Smash",
-    "Sturdy Metal",
-    "Giant's Blood",
-    "For Justice",
-    "Hulking Form",
-    "Earthbreaker",
-    "Colossal Capacity"
+    "Elemental Penetration",
+    "Clarity I",
+    "Overwhelming Presence",
+    "Time of Need",
+    "Vitality I",
+    "Pure Brutality",
+    "Brutality II",
+    "Scavenged Plating",
+    "Armour Explosion",
+    "Unwavering Stance"
   ],
   "flow": [
     [
-      "Ignite enemies",
-      "Glory for [[Ancestral Cry]]"
+      "[[Sunder]] / [[Forge Hammer]] + [[Infernal Cry]]",
+      "Clear packs; Heavy Stuns, kills and Ignites build Glory"
     ],
     [
-      "[[Ancestral Cry]]",
-      "Your Strikes and Slams are Ancestrally Boosted"
-    ],
-    [
-      "[[For Honour]]",
-      "1 Glory per Boosted skill used"
+      "Use a Life Flask",
+      "[[Meginord's Girdle]]: 10 Glory per second"
     ],
     [
       "[[Hammer of the Gods]] (20 Glory)",
-      "A Slam, so it is Boosted too: 30% more damage"
+      "Boss nuke, lands after 2.5 seconds"
+    ],
+    [
+      "[[Ancestral Cry]] (100 Glory)",
+      "Boosted swings; [[For Honour]] gives 1 Glory per Boosted skill"
+    ],
+    [
+      "Cry ends",
+      "Drop the next [[Hammer of the Gods]] at full Physical scaling"
     ]
   ],
   "mechanics": [
-    "[[For Honour]] (<code>d=19</code> from the Warrior start) says: Skills gain 1 Glory when you use a Boosted Skill. During [[Ancestral Cry]] that is every melee attack. A Titan also gets it from [[Ancestral Empowerment]] on every second Slam.",
-    "Each removable Endurance Charge makes [[Ancestral Cry]] last 50% longer, so three charges mean about 20 seconds instead of 8.",
-    "OKOSWAR plays [[Hammer of the Gods]] as the main skill with [[Heavy Swing]], [[Fist of War III]], [[Heft]], [[Aftershock II]] and [[Stoicism II]], and adds an expensive Lineage support to [[Ancestral Cry]] that you can skip at first."
+    "<b>Damage.</b> [[Hammer of the Gods]] is the nuke: PoB2 gives 138,774 average per hit on the starter, plus 4,656 Ignite damage per second. Other single hits: [[Sunder]] 40,808, [[Forge Hammer]] 36,235 (fissure hit 9,968), [[Stampede]] slam 18,009, [[Mace Strike]] 14,181. These are hits, not DPS: Glory, the 2.5 second delay and fissure overlap are not modelled.",
+    "<b>Glory.</b> The Hammer needs 20 Glory and gets Monster Power as Glory when you Heavy Stun. [[For Honour]] adds 1 Glory to Glory skills per Boosted skill used, so 20 Boosted uses fill it. [[Meginord's Girdle]] gives 10 per second during Life Flasks, which is much faster; For Honour covers the time without a flask. [[Ancestral Cry]] needs 100, from Ignites, the flask or kills ([[Glorious Carnage]]). A skill gains no Glory while its own instance is active.",
+    "<b>The Cry.</b> [[Ancestral Cry]] lasts 8 seconds, 50% longer per Endurance Charge consumed (three charges: 20 seconds). Your Strikes and Slams are Ancestrally Boosted: Strikes are echoed by 2 spirits that deal 50% less, other skills get 30% more damage and 25% more area.",
+    "<b>The catch.</b> Boosted attacks convert 100% of Physical damage to Fire, and converted damage no longer scales with Physical modifiers. PoB2 does not apply this, so it was modelled with a conversion mod: Hammer 138,774 → about 56,000, [[Sunder]] −53%, [[Mace Strike]] −44% (before the Cry's own Boost, which does not make up the loss). So with this Physical setup, fill the Hammer during the Cry and cast it after. Volcanic Steps and Volcanic Eruption damage is not calculated at all. Whether a Hammer cast just before the buff ends is converted is not verified.",
+    "<b>Boosts outside the Cry.</b> [[Ancestral Empowerment]] Boosts every second Slam you use, and [[Fist of War III]] on [[Forge Hammer]] once every 10 seconds (was 14 before 1.0.0), so For Honour keeps working between Cries. For Honour sits in weapon set 1 on this tree.",
+    "<b>Defence.</b> Starter: 2,954 Life, 18,962 EHP, Resistances 75/75/75 and 74% Chaos, maximum hit 3,589 Physical and 11,362 Chaos. Spirit 120 of 192. Strength 489 comes from the Greathammer with [[Giant's Blood]], Intelligence 42 from [[Time of Need]]. Freeze: Thawing Charm and [[Time of Need]]. Bleeding: only shorter duration on the chest. Stun: nothing beyond Stun Threshold; [[Unwavering Stance]] (d=11) stops Light Stuns if you need it.",
+    "<b>How common is this?</b> In the 169-player group, [[Giant's Blood]] is taken by 54% and a two-hander with shield by 35%. [[For Honour]] is not among the anoints listed down to 1%; how many take it as a tree node is unknown. The share using [[Meginord's Girdle]] was not checked. On the reference, several items carry Resistance mods marked crafted, desecrated or fractured; the starter uses ordinary mods instead."
   ],
   "caveats": [
-    "[[Ancestral Cry]] itself needs 100 Glory from Ignites, so your weapon or a [[Herald of Ash]] has to Ignite reliably.",
-    "The hammer lands 2.5 seconds after the cast and nothing shortens that.",
-    "OKOSWAR does not take [[For Honour]]; the loop is assembled from game data and is not tested as a whole."
+    "[[Pure Brutality]] removes all non-Physical damage: under [[Ancestral Cry]] the skill hits for zero in PoB2. Do not use it.",
+    "A cheap [[Meginord's Girdle]] can be an old copy: buy one that says \"Gain 10 Glory per second during Life Flasks\".",
+    "Physical maximum hit is only 3,589, and there is no Bleeding immunity or Stun immunity.",
+    "Boss damage depends on Glory and a 2.5 second delay; a moving boss can leave the impact area.",
+    "None of the loop has been played; Glory uptime and the Cry's own eruptions are not verified."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 3,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
     "novelty": 2
   },
@@ -95,90 +147,332 @@
     "source": "theme-glory-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/glory-titan-ancestral-cry-hammer-loop.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/glory-titan-ancestral-cry-hammer-loop.txt",
+    "buildFile": "glory-titan-ancestral-cry-hammer-loop.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: RealSoreThumbs (tree reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dycrete-3375/RealSoreThumbs",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Flickelsion (Hammer without Ancestral Cry)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Terrinigma2-6342/Flickelsion",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: OKOSWAR (chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/OKOOlsen-7032/OKOSWAR",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: OKOSWAR (Titan L98, chase ref: Mageblood, Rite of Passage, tree only)",
       "url": "https://poe.ninja/poe2/pob/34ba6",
       "kind": "pob"
-    },
-    {
-      "label": "OKOSWAR (Lv98 Titan)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/OKOOlsen-7032/OKOSWAR",
-      "kind": "ninja"
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Warrior start 47175)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Brutal",
-            "distance": "d=5",
-            "note": "16% increased Melee Damage / 10% increased Stun Buildup / +10 to Strength"
-          },
-          {
-            "name": "Devastation",
-            "distance": "d=7",
-            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
-          },
-          {
-            "name": "Smash",
-            "distance": "d=7",
-            "note": "20% increased Melee Damage / 40% increased Damage against Heavy Stunned enemies"
-          },
-          {
-            "name": "Sturdy Metal",
-            "distance": "d=7",
-            "note": "80% increased Armour from Equipped Body Armour"
-          },
-          {
-            "name": "Giant's Blood",
-            "distance": "d=16",
-            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
-          },
-          {
-            "name": "For Justice",
-            "distance": "d=19 · Anoint",
-            "note": "Anoint: Suffering → Suffering → Paranoia — Boosted Skills have a 50% chance to Intimidate on hit / 30% increased effect of Intimidate inflicted by Boosted Skills"
-          }
-        ]
+        "name": "Hammer of the Gods",
+        "role": "Boss nuke",
+        "meta": "Weapon set 1 · 20 Glory",
+        "coreGems": [
+          "Heft",
+          "Heavy Swing",
+          "Aftershock II",
+          "Stoicism II",
+          "Fire Attunement"
+        ],
+        "altGems": [
+          "Concentrated Area",
+          "Fist of War III"
+        ],
+        "notes": "[[Heft]]: 30% more maximum Physical hit (removing it: −14%). [[Heavy Swing]]: 35% more Melee Physical, 10% less Attack Speed (removing it: −23%). [[Aftershock II]]: 35% Surpassing chance to Aftershock, on top of Earthbreaker's 35%; not in the average hit. [[Stoicism II]]: 5% more per second up to 20% (was 2%), reset by Dodge Roll or a travel skill; not counted in PoB2. [[Fire Attunement]]: 25% extra Fire, 50% less Cold and Lightning (you have none); its Ignite feeds the Cry. Against a still boss, [[Concentrated Area]] instead of it gives +21% (about 168,000) but halves the area. Since 1.0.0 the Hammerfall duration cannot be scaled."
       },
       {
-        "stage": "Observed reference snapshot (OKOSWAR, Titan L98, chase ref: Mageblood, Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34ba6): 17,256 EHP (2,426 Life / 0 ES, 165 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "name": "Ancestral Cry",
+        "role": "Buff and Glory window",
+        "meta": "100 Glory · consumes Endurance Charges",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Elemental Armament II",
+          "Glorious Carnage"
+        ],
+        "altGems": [
+          "Zerphi's Infamy"
+        ],
+        "notes": "[[Prolonged Duration II]] lengthens the window. [[Elemental Armament II]] raises Elemental attack damage of the skill's Fire. [[Glorious Carnage]] gives Glory on kills while the buff is not active. [[Zerphi's Infamy]] (496 ex) is used by richer players; it adds its own Glory rules from Life spent and is not tested here."
+      },
+      {
+        "name": "Sunder",
+        "role": "Clear",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Heft",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Enduring Impact II"
+        ],
+        "altGems": [],
+        "notes": "[[Rapid Attacks II]] speeds it up, [[Magnified Area II]] widens it, [[Enduring Impact II]] can give an Endurance Charge on Heavy Stun, which lengthens the next Cry. Sunder was made much faster in 1.0.0 (attack speed 40% → 100% of base, plus 0.7 s added time)."
+      },
+      {
+        "name": "Forge Hammer",
+        "role": "Clear and fissures",
+        "meta": "8 s cooldown",
+        "coreGems": [
+          "Fist of War III",
+          "Fire Attunement",
+          "Elemental Armament II",
+          "Magnified Area II",
+          "Prolonged Duration I"
+        ],
+        "altGems": [],
+        "notes": "Throw it, then shout next to it: the hammer shatters into Molten Fissures. Its own Fire conversion plus [[Fire Attunement]] Ignites for Ancestral Cry Glory; [[Fist of War III]] makes one throw in 10 seconds Boosted; [[Elemental Armament II]] raises the Fire part. A 1.0.0b fix stopped its fissure Aftershocks from using the impact's damage."
+      },
+      {
+        "name": "Infernal Cry",
+        "role": "Empower and Combust",
+        "meta": "8 s cooldown, or 1 Endurance Charge",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Lifetap"
+        ],
+        "altGems": [
+          "Tireless",
+          "Cooldown Recovery II"
+        ],
+        "notes": "Empowers one attack per 10 enemy Power (up to 50) and makes enemies Combust on death; since 1.0.0 Combust uses your weapon (61-181% attack damage). [[Lifetap]] pays the cost with Life. Shouting while it is on cooldown eats an Endurance Charge that [[Ancestral Cry]] wants."
+      },
+      {
+        "name": "Stampede",
+        "role": "Movement and a second slam",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Fist of War II",
+          "Momentum",
+          "Aftershock II",
+          "Magnified Area II",
+          "Mana Leech"
+        ],
+        "altGems": [],
+        "notes": "[[Momentum]]: 40% more after moving 2 metres. [[Fist of War II]]: one Boosted use per 4 seconds, which also feeds For Honour. [[Mana Leech]] helps the Mana bar. The windup was cut by about 70% in 1.0.0."
+      },
+      {
+        "name": "Herald of Ash",
+        "role": "Ignite on overkill",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II",
+          "Elemental Penetration",
+          "Clarity I"
+        ],
+        "altGems": [],
+        "notes": "Overkills explode and Ignite, which is Glory for the Cry. [[Magnified Area II]] widens it, [[Elemental Penetration]] cuts enemy resistance, [[Clarity I]] helps Mana. Since 1.0.0 the Ignite is calculated from 30-49% of overkill damage."
+      },
+      {
+        "name": "Overwhelming Presence",
+        "role": "Aura",
+        "meta": "30 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Enemies in your Presence have less Ailment and Stun Threshold (18-24% and 19-25% at gem levels 8-20)."
+      },
+      {
+        "name": "Time of Need",
+        "role": "Ailment and curse removal",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Vitality I"
+        ],
+        "altGems": [],
+        "notes": "Periodically heals and removes Curses and Elemental Ailments. [[Vitality I]] adds 1% Life regeneration per second."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Belt",
+        "tier": "Buy first",
+        "choice": "[[Meginord's Girdle]]",
+        "alt": "Rare belt with Life, Strength and Resistances",
+        "notes": "1 ex in the cache (2027-01-01), possibly an old copy without the Glory line. Also +40-50 Strength and Cold Resistance. A rare belt gives about 1,400 more EHP but no flask Glory."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "Core",
+        "choice": "Rare Ironwood Greathammer: % Physical, added Physical, +3 Melee levels, Strength, Attack Speed; 2 [[Greater Iron Rune]]",
+        "alt": "Higher-tier hammer (+4 Melee levels)",
+        "notes": "The higher-tier version adds 24% to the Hammer. With [[Giant's Blood]] it needs 489 Strength. Rare prices not checked."
+      },
+      {
+        "slot": "Offhand",
+        "tier": "Core",
+        "choice": "Rare Ancestor Tower Shield: Life, Armour, Fire, Lightning and Chaos Resistance",
+        "alt": "[[Chernobog's Pillar]] (28 ex)",
+        "notes": "Chernobog gives +12% Hammer damage but drops EHP from 18,962 to 16,080 and has no Lightning Resistance: replace that elsewhere first."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Core",
+        "choice": "Rare Abyssal Cuirass: Life, % Armour, +52 Spirit, Lightning and Chaos Resistance, reduced Bleeding duration",
+        "alt": "Any high-Armour chest",
+        "notes": "The Spirit pays for the buffs. The Bleeding suffix only shortens it."
+      },
+      {
+        "slot": "Helmet / Gloves / Boots",
+        "tier": "Fill",
+        "choice": "Rare Strength bases with Life, Resistances and Strength; 25% movement speed on boots",
+        "alt": "Higher tiers",
+        "notes": "Starter bases: Paragon Greathelm, Vaal Mitts, Vaal Greaves. Runes: Body (4 ex), Storm (2 ex), Glacial (1 ex)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Fill",
+        "choice": "Rare Lapis Amulet: Life, Spirit, +1 Melee levels, Strength, Lightning Resistance",
+        "alt": "Add the [[For Justice]] anoint later",
+        "notes": "Covers Intelligence for supports."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Fill",
+        "choice": "Two rare Amethyst Rings: Life, added Physical, Strength, Resistances; Mana Leech on one, Intelligence on the other",
+        "alt": "Better rolls",
+        "notes": "Chaos Resistance ends at 74%."
+      },
+      {
+        "slot": "Charm",
+        "tier": "Fill",
+        "choice": "Thawing Charm",
+        "alt": "[[For Utopia]] (170 ex)",
+        "notes": "The charm answers Freeze. For Utopia triggers on Stun."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Area and Aftershocks for every Slam.",
         "nodes": [
           {
             "name": "Ancestral Empowerment",
             "distance": "Ascendancy",
-            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
-          },
-          {
-            "name": "Hulking Form",
-            "distance": "Ascendancy",
-            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+            "note": "Every second Slam you use is Ancestrally Boosted."
           },
           {
             "name": "Earthbreaker",
             "distance": "Ascendancy",
-            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+            "note": "35% Surpassing chance for Slams to Aftershock (25% before 1.0.0)."
+          },
+          {
+            "name": "Hulking Form",
+            "distance": "Ascendancy",
+            "note": "50% increased effect of Small Passive Skills."
           },
           {
             "name": "Colossal Capacity",
             "distance": "Ascendancy",
-            "note": "Allocated on OKOSWAR (Hammer of the Gods)."
+            "note": "+20 inventory slots."
+          }
+        ]
+      },
+      {
+        "stage": "Core (distances from the Warrior start)",
+        "goal": "Damage, then the two nodes that define the build.",
+        "nodes": [
+          {
+            "name": "Brutal",
+            "distance": "d=5",
+            "note": "16% Melee Damage, Stun Buildup, +10 Strength."
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=16",
+            "note": "Two-hander in one hand plus shield; triple weapon attribute requirements. Take it only once your Strength allows."
+          },
+          {
+            "name": "For Honour",
+            "distance": "d=19",
+            "note": "Skills gain 1 Glory per Boosted skill used. Set 1 point on this tree."
+          },
+          {
+            "name": "Guided Hand",
+            "distance": "d=18",
+            "note": "Boosted attack after Heavy Stunning a Rare or Unique; Boosted attacks deal 30% increased damage."
+          }
+        ]
+      },
+      {
+        "stage": "Warcry set (weapon set 2, optional)",
+        "goal": "Needs a second two-hander; the PoB2 numbers above do not use it.",
+        "nodes": [
+          {
+            "name": "Urgent Call",
+            "distance": "d=19",
+            "note": "Recover 2% Life and Mana per Warcry, faster Warcries."
+          },
+          {
+            "name": "Kaom's Roar",
+            "distance": "d=22",
+            "note": "Warcries cause your Molten Fissures to Aftershock."
+          },
+          {
+            "name": "Admonisher",
+            "distance": "d=12",
+            "note": "25% Warcry speed and cooldown recovery."
+          }
+        ]
+      },
+      {
+        "stage": "Anoint (later)",
+        "goal": "The tree already has For Honour, so the amulet can take something else.",
+        "nodes": [
+          {
+            "name": "For Justice",
+            "distance": "Anoint",
+            "note": "Suffering, Suffering, Paranoia: Boosted skills have 50% chance to Intimidate, with 30% more effect. About 2 div of liquids by cache prices."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Mace Strike]] and [[Infernal Cry]] (level 7), [[Herald of Ash]] (11), [[Sunder]] and [[Forge Hammer]] (32), [[Stampede]] (42).",
+        "result": "Level with a normal two-handed mace. No Giant's Blood yet."
+      },
+      {
+        "tier": "Level 53 and map entry",
+        "items": "[[Hammer of the Gods]] and [[Ancestral Cry]]; [[Meginord's Girdle]] (1 ex); life and resistance rares; Greater runes (1-4 ex each).",
+        "result": "Cap Fire, Cold and Lightning at 75%. Take [[For Honour]]. Watch Intelligence 42 for supports."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Perfect Jeweller's Orbs for the main links (105 ex each, Hammer first), [[Chernobog's Pillar]] (28 ex), rares good enough for the full starter.",
+        "result": "[[Giant's Blood]] with shield once Strength reaches 489. Starter PoB2 state: 2,954 Life, 18,962 EHP, Chaos Resistance 74%."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "A higher-tier two-hander first, then the [[For Justice]] anoint (about 2 div) and [[For Utopia]] (0.5 div).",
+        "result": "The weapon alone: Hammer +24% in PoB2. Keep Strength and the three Resistances after every swap."
+      }
+    ],
+    "dontTake": [
+      "[[Pure Brutality]]: zero damage under [[Ancestral Cry]]. [[Brutality II]] halves Elemental damage, which the Cry's hits are made of.",
+      "[[Avatar of Fire]] (d=16): converts 75% and removes all non-Fire damage, so the Physical Hammer loses the rest outside the Cry.",
+      "[[Blood Magic]] (d=14): removes Mana. Many players in this group use it, but the starter does not need it and has not been calculated with it.",
+      "[[Twisted Empyrean]] (1,228 ex): converts Mace Fire damage to Cold, so your Ignites for Cry Glory stop.",
+      "[[The Hammer of Faith]] (105 ex): 9% less Hammer damage than the starter rare in PoB2.",
+      "[[Scavenged Plating]] and [[Armour Explosion]]: both need Fully Broken Armour; the reference player runs them and I found no Armour Break source there.",
+      "Ancestral spirits cannot use Glory skills (1.0.0): the Cry never doubles the Hammer."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Weapon is the main lever: a higher-tier two-hander adds about 24% to the Hammer in PoB2."
   }
 }

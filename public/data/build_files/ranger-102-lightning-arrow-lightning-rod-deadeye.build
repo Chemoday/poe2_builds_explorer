@@ -1,0 +1,897 @@
+{
+  "ascendancy": "Ranger1",
+  "author": "PoE2 Build Atlas",
+  "description": "Plant Lightning Rods, then fire Lightning Arrow through a Blazing Vortex so arrow copies and chaining beams set the rods off.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nDaggerfoot Shoes}}\n\n<rgb(184, 218, 241)>{5% increased Movement Speed}\n<rgb(184, 218, 241)>{Bonded: 10% increased Cooldown Recovery Rate}\n<rgb(136, 136, 255)>{74% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+28% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Honed Blade}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+56 to maximum Energy Shield}\n<rgb(136, 136, 255)>{24% increased maximum Energy Shield}\n<rgb(136, 136, 255)>{+48 to Spirit}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+1 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nGold Ring}}\n\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+80 to maximum Life}\n<rgb(136, 136, 255)>{26% increased Lightning Damage}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nGold Ring}}\n\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{26% increased Lightning Damage}\n<rgb(136, 136, 255)>{+80 to maximum Life}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}\n<rgb(136, 136, 255)>{+22 to Intelligence}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nHeavy Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{25% increased Stun Threshold}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Bubbling Ultimate Life Flask of the Constant}}\n\n<rgb(136, 136, 255)>{30% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{29% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Potent Ultimate Mana Flask of the Practitioner}}\n\n<rgb(136, 136, 255)>{73% increased Amount Recovered}\n<rgb(136, 136, 255)>{20% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Aqueous Silver Charm of the Wide}}\n\n<rgb(136, 136, 255)>{Used when you are affected by a Slow}\n<rgb(136, 136, 255)>{Recover 127 Mana when Used}\n<rgb(136, 136, 255)>{27% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Herbal Stone Charm of the Constant}}\n\n<rgb(136, 136, 255)>{Used when you become Stunned}\n<rgb(136, 136, 255)>{Recover 12 Life when Used}\n<rgb(136, 136, 255)>{29% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon2\nPrimed Quiver}}\n\n<rgb(136, 136, 255)>{8% increased Attack Speed}\n<rgb(136, 136, 255)>{Adds 1 to 40 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{30% increased Damage with Bow Skills}\n<rgb(136, 136, 255)>{+1 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{12% increased Attack Speed}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nKamasan Tiara}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Strength}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{+44 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Flame of Hope\nTribal Bow}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 12 Blazing Vortex}\n<rgb(136, 136, 255)>{Targets can be affected by +1 of your Poisons at the same time}\n<rgb(136, 136, 255)>{Adds 174 to 483 Fire Damage}\n<rgb(136, 136, 255)>{16% increased Attack Speed}\n<rgb(136, 136, 255)>{Ignites inflicted with this Weapon Spread to other}\n<rgb(136, 136, 255)>{Enemies that stay within 2 metres for 0.5 seconds}\n<rgb(136, 136, 255)>{Modifiers which make Ignite deal damage faster also affect how quickly it Spreads}\n<rgb(136, 136, 255)>{Ignites you inflict deal Damage 75% faster}\n<rgb(136, 136, 255)>{Avatar of Fire}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nSleek Jacket}}\n\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{74% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{48% reduced Duration of Bleeding on You}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nObliterator Bow}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Bow Rain Skills fire 50% increased number of Projectiles}\n<rgb(136, 136, 255)>{Adds 20 to 35 Physical Damage}\n<rgb(136, 136, 255)>{Adds 4 to 132 Lightning Damage}\n<rgb(136, 136, 255)>{144% increased Physical Damage}\n<rgb(136, 136, 255)>{+2 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{12% increased Attack Speed}\n<rgb(136, 136, 255)>{Bow Attacks have +38% Surpassing chance to fire an additional Projectile}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nElegant Wraps}}\n\n<rgb(136, 136, 255)>{Adds 2 to 36 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{24% increased Evasion and Energy Shield; +22 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+23% to Fire Resistance}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Nascent Hope\nThawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{22% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Energy Shield Recharge starts on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    }
+  ],
+  "name": "Lightning Arrow Deadeye: Lightning Rod + Blazing Vortex Bow",
+  "passives": [
+    {
+      "id": "elemental_attacks12",
+      "weapon_set": 1
+    },
+    {
+      "id": "projectiles9_",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles14",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity34",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles22",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed37",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes74",
+      "weapon_set": 2
+    },
+    {
+      "id": "elemental18",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack35",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity6",
+      "weapon_set": 0
+    },
+    {
+      "id": "heralds16_",
+      "weapon_set": 1
+    },
+    {
+      "id": "azmerianimals43",
+      "weapon_set": 2
+    },
+    {
+      "id": "projectiles13",
+      "weapon_set": 0
+    },
+    {
+      "id": "heralds10",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity81",
+      "weapon_set": 2
+    },
+    {
+      "id": "projectiles8",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2003",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small1__",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity10",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged30_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed47",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals44",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion_and_energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks17",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity12_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed46",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles15",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental56",
+      "weapon_set": 1
+    },
+    {
+      "id": "movement_speed5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes10",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion31",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity58",
+      "weapon_set": 2
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield25",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental25",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock6",
+      "weapon_set": 2
+    },
+    {
+      "id": "marks28",
+      "weapon_set": 2
+    },
+    {
+      "id": "attack5",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack16",
+      "weapon_set": 1
+    },
+    {
+      "id": "mana_regeneration8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity40",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield27",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow8",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion28",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity43",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity5",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks5_",
+      "weapon_set": 2
+    },
+    {
+      "id": "bow18",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack48",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion18",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity51",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack51",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack46",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion_and_energy_shield24",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks27",
+      "weapon_set": 2
+    },
+    {
+      "id": "bow5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack41__",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack_speed60_",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion_and_energy_shield23",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes9",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion32",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield15",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock3",
+      "weapon_set": 2
+    },
+    {
+      "id": "marks29",
+      "weapon_set": 2
+    },
+    {
+      "id": "mana_regeneration11",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack13_",
+      "weapon_set": 1
+    },
+    {
+      "id": "elemental28",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack24",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield10",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity57",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion33",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals47",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity36",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 57480,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity82_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes29",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks12",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed9",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments8",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack45",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack25",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks15",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 53541,
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger596",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence10",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity19",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks16",
+      "weapon_set": 2
+    },
+    {
+      "id": "shadow_monk_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity52",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack27",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack14",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack36",
+      "weapon_set": 1
+    },
+    {
+      "id": "bow11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity54",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack43",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity44",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock15",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion30",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1963",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock4",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion_and_energy_shield14",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack2",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield17",
+      "weapon_set": 0
+    },
+    {
+      "id": "heralds12_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity38",
+      "weapon_set": 0
+    },
+    {
+      "id": "marks13",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion_and_energy_shield9_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity55",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks6",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion21",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental54",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence7",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2005",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity39",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks8",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack_speed58",
+      "weapon_set": 1
+    },
+    {
+      "id": "marks32",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes28",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments10",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable2_Choice",
+      "variant_effect_id": 41875,
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments9_",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed4",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals48",
+      "weapon_set": 2
+    },
+    {
+      "id": "mana_regeneration17",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable3",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed57",
+      "weapon_set": 1
+    },
+    {
+      "id": "elemental55",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes36",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack22",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion22",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack42",
+      "weapon_set": 1
+    },
+    {
+      "id": "elemental32",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity50",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gem/SupportGemInnervate",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gem/SupportGemPietysMercy",
+        "Metadata/Items/Gems/SupportGemDecelerationTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemDeliberation",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemElectrocutingArrow",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemBarrage",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+        "Metadata/Items/Gems/SupportGemPerpetualCharge"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemVoltaicMark",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemEternalMark",
+        "Metadata/Items/Gems/SupportGemPersistence",
+        "Metadata/Items/Gems/SupportGemChargedMark"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemWindDancer"
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemLightningRod",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gem/SupportGemDeliberation",
+        "Metadata/Items/Gems/SupportGemLightningInfusion",
+        "Metadata/Items/Gems/SupportGemDecelerationTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemMirageArcher",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemDeliberation",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemElementalFocus",
+        "Metadata/Items/Gems/SupportGemLongshotTwo",
+        "Metadata/Items/Gems/SupportGemLightningInfusion",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I / III",
+      "id": "Metadata/Items/Gem/SkillGemAscendancyMirageDeadeye",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gem/SupportGemDeliberation",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 12 | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemBlazingVortex"
+    }
+  ]
+}

@@ -4,26 +4,6 @@
   "description": "Freeze enemies with Frost Wall and Ice Nova, burst them with Snap, and let Cast on Elemental Ailment drop Comet. The in-game planner does not support meta gems, so add these yourself: Cast on Elemental Ailment with Living Bomb, Comet.",
   "inventory_slots": [
     {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon2\nLeyline Focus}}\n\n<rgb(184, 218, 241)>{12% increased Cooldown Recovery Rate}\n<rgb(184, 218, 241)>{Bonded: 20% increased effect of Archon Buffs on you}\n<rgb(136, 136, 255)>{+54 to maximum Energy Shield}\n<rgb(136, 136, 255)>{14% more Spell Damage}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{28% increased Cast Speed; Gain 9% of Elemental Damage as Extra Cold Damage}\n<rgb(136, 136, 255)>{14% increased Mana Regeneration Rate}",
-      "inventory_id": "Offhand1",
-      "slot_x": 0
-    },
-    {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nAncestral Tiara}}\n\n<rgb(184, 218, 241)>{25% increased Exposure Effect}\n<rgb(184, 218, 241)>{Bonded: 15% increased Magnitude of Non-Damaging Ailments you inflict}\n<rgb(136, 136, 255)>{49% increased Energy Shield}\n<rgb(136, 136, 255)>{30% increased Energy Shield; +24 to maximum Mana}\n<rgb(136, 136, 255)>{+44 to maximum Energy Shield}\n<rgb(136, 136, 255)>{8% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
-      "inventory_id": "Helm1",
-      "slot_x": 0
-    },
-    {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nVile Robe}}\n\n<rgb(184, 218, 241)>{36% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+77 to maximum Energy Shield}\n<rgb(136, 136, 255)>{86% increased Energy Shield}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
-      "inventory_id": "BodyArmour1",
-      "slot_x": 0
-    },
-    {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nSirenscale Gloves}}\n\n<rgb(136, 136, 255)>{49% increased Energy Shield}\n<rgb(136, 136, 255)>{+28 to maximum Energy Shield}\n<rgb(136, 136, 255)>{Adds 5 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{10% increased Cast Speed}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{8% increased Rarity of Items found}",
-      "inventory_id": "Gloves1",
-      "slot_x": 0
-    },
-    {
       "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nSekhema Sandals}}\n\n<rgb(184, 218, 241)>{5% increased Movement Speed}\n<rgb(184, 218, 241)>{Bonded: 10% increased Cooldown Recovery Rate}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+72 to maximum Mana}\n<rgb(136, 136, 255)>{8% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
       "inventory_id": "Boots1",
       "slot_x": 0
@@ -64,18 +44,38 @@
       "slot_x": 2
     },
     {
-      "additional_text": "<rgb(175, 96, 37)>{<b>{The Whispering Ice\nPermafrost Staff}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Heart of Ice}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Icestorm}\n<rgb(136, 136, 255)>{+7 to Level of all Cold Spell Skills}\n<rgb(136, 136, 255)>{12% reduced Cast Speed}\n<rgb(136, 136, 255)>{8% increased Intelligence}\n<rgb(136, 136, 255)>{2% increased Spell Damage per 10 Intelligence}\n<rgb(136, 136, 255)>{Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by 60%}",
-      "inventory_id": "Weapon2",
-      "slot_x": 0
-    },
-    {
       "additional_text": "<rgb(200, 200, 200)>{<b>{Silver Charm}}\n\n<rgb(136, 136, 255)>{Used when you are affected by a Slow}",
       "inventory_id": "Flask1",
       "slot_x": 3
     },
     {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon2\nLeyline Focus}}\n\n<rgb(184, 218, 241)>{12% increased Cooldown Recovery Rate}\n<rgb(184, 218, 241)>{Bonded: 20% increased effect of Archon Buffs on you}\n<rgb(136, 136, 255)>{+54 to maximum Energy Shield}\n<rgb(136, 136, 255)>{14% more Spell Damage}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{28% increased Cast Speed; Gain 9% of Elemental Damage as Extra Cold Damage}\n<rgb(136, 136, 255)>{14% increased Mana Regeneration Rate}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nAncestral Tiara}}\n\n<rgb(184, 218, 241)>{25% increased Exposure Effect}\n<rgb(184, 218, 241)>{Bonded: 15% increased Magnitude of Non-Damaging Ailments you inflict}\n<rgb(136, 136, 255)>{49% increased Energy Shield}\n<rgb(136, 136, 255)>{30% increased Energy Shield; +24 to maximum Mana}\n<rgb(136, 136, 255)>{+44 to maximum Energy Shield}\n<rgb(136, 136, 255)>{8% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Whispering Ice\nPermafrost Staff}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Heart of Ice}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Icestorm}\n<rgb(136, 136, 255)>{+7 to Level of all Cold Spell Skills}\n<rgb(136, 136, 255)>{12% reduced Cast Speed}\n<rgb(136, 136, 255)>{8% increased Intelligence}\n<rgb(136, 136, 255)>{2% increased Spell Damage per 10 Intelligence}\n<rgb(136, 136, 255)>{Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by 60%}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nVile Robe}}\n\n<rgb(184, 218, 241)>{36% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+77 to maximum Energy Shield}\n<rgb(136, 136, 255)>{86% increased Energy Shield}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
       "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nChiming Staff}}\n\n<rgb(184, 218, 241)>{Gain 7% of Damage as Extra Damage of all Elements}\n<rgb(184, 218, 241)>{+1 to Level of all Spell Skills}\n<rgb(184, 218, 241)>{Bonded: 12% chance when collecting an Elemental Infusion to gain an}\n<rgb(184, 218, 241)>{Bonded: additional Elemental Infusion of the same type}\n<rgb(184, 218, 241)>{Bonded: Archon recovery period expires 30% faster}\n<rgb(136, 136, 255)>{Grants Skill: Sigil of Power}\n<rgb(136, 136, 255)>{Gain 40% of Damage as Extra Cold Damage}\n<rgb(136, 136, 255)>{62% more Spell Damage}\n<rgb(136, 136, 255)>{+2 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{43% increased Cast Speed; Gain 14% of Elemental Damage as Extra Cold Damage}\n<rgb(136, 136, 255)>{36% increased Freeze Buildup}\n<rgb(136, 136, 255)>{67% increased Mana Regeneration Rate}",
       "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nSirenscale Gloves}}\n\n<rgb(136, 136, 255)>{49% increased Energy Shield}\n<rgb(136, 136, 255)>{+28 to maximum Energy Shield}\n<rgb(136, 136, 255)>{Adds 5 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{10% increased Cast Speed}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{8% increased Rarity of Items found}",
+      "inventory_id": "Gloves1",
       "slot_x": 0
     },
     {

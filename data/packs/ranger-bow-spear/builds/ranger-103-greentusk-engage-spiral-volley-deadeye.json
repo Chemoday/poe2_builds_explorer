@@ -3,8 +3,8 @@
   "id": "ranger-103-greentusk-engage-spiral-volley-deadeye",
   "legacyId": 103,
   "kind": "build",
-  "title": "Greentusk Engage → Spiral Volley (Deadeye, 13%)",
-  "short": "Two Greentusk swords build Frenzy Charges up close, then you swap to a bow and spend them all on Spiral Volley.",
+  "title": "Spiral Volley Deadeye: Greentusk Engage Frenzy Swap Build",
+  "short": "Stab with two Greentusk swords using Engage to gather Frenzy Charges, then swap to a bow and spend them all with Spiral Volley.",
   "classes": [
     "Ranger"
   ],
@@ -19,9 +19,9 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Engage 1,670/13,008 Deadeye (12.8%); of those 99% wear Greentusk, 75% run Spiral Volley and 23% Eviscerate (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "Live ladder (poe.ninja, softcore trade, read 2027-01-01): 1,408 of 11,987 Deadeyes (12%) use Greentusk with Spiral Volley. Damage and defences come from PoB2 on an affordable level 92 version built from one level 98 reference character. Not tested in game; attack rate, charge uptime and Parried uptime are not modelled.",
   "tags": [
-    "Meta #3",
+    "Popular",
     "Frenzy",
     "Weapon Swap",
     "1.0.0 New Unique"
@@ -41,169 +41,422 @@
     "Deadeye",
     "Greentusk",
     "Engage",
+    "Parry",
     "Spiral Volley",
     "Doomfletch",
     "The Lethal Draw",
     "Opportunity",
+    "Leopold's Applause",
+    "Heart of the Well",
+    "Prism of Belief",
     "Rage III",
     "Wind Dancer",
     "Ghost Dance",
     "Herald of Ice",
+    "Charge Regulation",
+    "Alchemist's Boon",
+    "Blood Rage",
+    "Elemental Weakness",
     "Heightened Charges",
-    "Thrilling Chase",
     "Charge Profusion II",
     "Rapid Attacks II",
     "Ancestral Call II",
-    "Charge Regulation",
+    "Retreat III",
+    "Rageforged II",
+    "Elemental Armament II",
+    "Ricochet II",
+    "Uhtred's Rite",
+    "Thrilling Chase",
+    "Avidity",
+    "Gathering Winds",
+    "Point Blank",
+    "Fervour",
     "Eviscerate",
     "Agnar",
-    "Blur",
-    "Savagery",
-    "Escape Velocity",
+    "Mageblood",
+    "Rigwald's Ferocity",
+    "Giant's Blood",
+    "Eternal Rage",
     "Harness the Elements",
     "Honed Blade",
-    "Giant's Blood",
-    "Gathering Winds",
-    "Avidity",
-    "Called Shots"
+    "Cooldown Recovery II",
+    "Efficiency II",
+    "Expanse",
+    "Heightened Curse",
+    "Elemental Focus"
   ],
   "flow": [
     [
-      "Greentusk ×2",
-      "Off-hand: [[Engage]] applies Parried. Main hand: every hit counts as consuming it"
+      "Engage (swords)",
+      "Off-hand [[Greentusk]] applies Parried, main-hand [[Greentusk]] counts the hit as consuming it: explosion and a Frenzy Charge"
     ],
     [
-      "Engage",
-      "Explosion + a Frenzy Charge from the Parried target"
+      "Blood Rage",
+      "If charges are short: turns your Rage into more of them, then stab once more"
     ],
     [
-      "Avidity",
-      "50% chance of an additional Frenzy Charge"
+      "Elemental Weakness",
+      "Curse the boss or the dense pack"
     ],
     [
       "Swap → Spiral Volley",
-      "[[Doomfletch]] + [[The Lethal Draw]] spend the charges"
+      "[[Doomfletch]] and [[The Lethal Draw]] fire, all Frenzy Charges are spent"
     ]
   ],
   "mechanics": [
-    "[[Greentusk]] removes the need to actually parry: in the off-hand [[Engage]] applies Parried on Hit, in the main hand hits count as consuming the debuff without removing it.",
-    "[[Spiral Volley]] in 1.0.0: <b>60% more Damage per Frenzy Charge</b> (was 30%) and 2 extra Chains per charge. [[Heightened Charges]] and [[Thrilling Chase]] (97%) can double what each charge gives.",
-    "Bow side: [[Doomfletch]] (68%) gains 100% of Physical as Extra damage of each Element, and [[The Lethal Draw]] (68%) adds flat Physical from the Life Flask. [[Opportunity]] (61%) has a much larger recovery amount, which should raise that flat Physical.",
-    "[[Engage]] links: [[Charge Profusion II]] 94%, [[Rapid Attacks II]] 92%, [[Rage III]] 85%, [[Ancestral Call II]] 77%. Spirit: [[Charge Regulation]] 72%.",
-    "<b>Tukune_CoW</b> (L98, Spiral Volley): 45.2k EHP, 2,212 ES. Melee variant: <b>Conq_ItThatZoomZooms</b> (L98) spends the charges on [[Eviscerate]] with two [[Agnar]], 89.2k EHP."
+    "<b>Damage is [[Spiral Volley]].</b> PoB2 average hit on the starter: about 1.31M per target (2.65M if the target is still Parried). [[Engage]] hits for about 480 and its explosion for about 1,630, so it only builds charges.",
+    "[[Spiral Volley]] (patch 1.0.0): <b>100% more damage if a Frenzy Charge was consumed</b>, plus <b>60% more per charge</b> (was 30%), 2 Chains per charge (was 1), +0.4 s <i>added</i> attack time (was total). With no charges PoB2 damage falls by 94%.",
+    "[[Greentusk]]: [[Engage]] applies Parried from the off-hand; in the main hand hits do not remove it and count as consuming it, so you never have to press [[Parry]].",
+    "[[Doomfletch]] gains 100% of Physical as extra damage of each element. [[The Lethal Draw]] spends Life Flask charges on each bow attack for added Physical damage based on the flask's recovery. With no flask PoB2 damage falls by 72%.",
+    "[[Opportunity]] is there for its (100-150)% increased Amount Recovered. A magic life flask instead gives about 25% less damage in PoB2.",
+    "Charges: base maximum 3, plus 1 from [[Fervour]]. [[Avidity]] gives a 50% chance of an extra charge, [[Charge Profusion II]] 30% on [[Engage]]. [[Thrilling Chase]] gives 50% and [[Heightened Charges]] 25% chance to double the benefit of consuming them.",
+    "<b>Parried</b> makes a target take 50% more Attack Damage and unable to Evade. It lasts 2 s by default, plus 1 s from the Sanctuary Sword base and 1-2 s from [[Greentusk]], so swap and fire quickly. Whether it is still up in practice is not verified, so the 1.31M figure leaves it out.",
+    "<b>Starter budget checks:</b> Spirit 145 of 152 (Wind Dancer, Charge Regulation, Ghost Dance, Herald of Ice, Alchemist's Boon). Dex 147 is set by Wind Dancer 19, Int 137 by Elemental Weakness 18, Str 80 by Engage 19. Fire/Cold/Lightning 75%, Chaos 54%. Life 2,354, Energy Shield 1,188. Maximum hit: 3,674 physical, 6,409 chaos. Freeze and Stun are covered by two charms.",
+    "<b>Other 1.0.0 changes used here:</b> [[Cooldown Recovery II]] 40% (was 30%); [[Charge Regulation]] now gives increased, not more, Critical Hit Chance and also skill speed; [[Uhtred's Rite]] damage bonus now follows a Life Flask use in the past 8 s.",
+    "The level 98 reference is much stronger than the starter (about 4.9M average volley hit in PoB2): [[Mageblood]], [[Rigwald's Ferocity]], a Prism with +2 [[Spiral Volley]] levels, corrupted uniques (gloves with +1 Frenzy Charge), fractured and desecrated rare mods, and a catalysed ring."
   ],
   "caveats": [
-    "You must stand in melee range to build charges, so this is not a purely ranged build.",
-    "[[Spiral Volley]] can hit each target only once per use: single-target damage depends on charge generation between volleys.",
-    "[[The Lethal Draw]] consumes 10% of maximum Life Flask charges per bow attack. The exact interaction with [[Opportunity]] is read from item text and needs an in-game check.",
-    "Tukune_CoW has only 17% Chaos Res."
+    "[[Opportunity]] <b>cannot be drunk by hand</b>: it is used only on Perfect Timing, and PoB2 skill data gives none of these skills Perfect Timing. With it you have no life flask button.",
+    "Flask charges are your damage: long boss fights without kills drain them. [[Alchemist's Boon]] and [[Uhtred's Rite]] on [[Blood Rage]] refill them.",
+    "[[Spiral Volley]] hits each target only once per use, so boss damage depends on how fast you rebuild charges.",
+    "You build charges in melee range. [[Engage]] does not work with a bow and [[Spiral Volley]] does not work with swords.",
+    "Starter defences are modest: about 19,000 EHP, 54% Chaos Resistance, maximum physical hit about 3,700. No answer to Poison; Bleeding only has shorter duration.",
+    "Without Parried or high Accuracy a share of your attacks is evaded: the Parried doubling in PoB2 includes the lost misses."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 3,
+    "surv": 2,
     "clear": 4,
     "boss": 3,
     "budget": 4,
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja live ladder (2027-01-01), reference character import, PoB2",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-103-greentusk-engage-spiral-volley-deadeye.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/ranger-103-greentusk-engage-spiral-volley-deadeye.txt",
+    "buildFile": "ranger-103-greentusk-engage-spiral-volley-deadeye.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Blur",
-            "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
-          },
-          {
-            "name": "Savagery",
-            "distance": "d=8",
-            "note": "20% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
-          },
-          {
-            "name": "Escape Velocity",
-            "distance": "d=11",
-            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
-          },
-          {
-            "name": "Harness the Elements",
-            "distance": "d=11",
-            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
-          },
-          {
-            "name": "Honed Blade",
-            "distance": "d=15 · Anoint",
-            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
-          },
-          {
-            "name": "Giant's Blood",
-            "distance": "d=25",
-            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
-          }
-        ]
+        "name": "Spiral Volley",
+        "role": "Main damage, bow set",
+        "meta": "Weapon set 2 · gem level 19",
+        "coreGems": [
+          "Retreat III",
+          "Heightened Charges",
+          "Rageforged II",
+          "Elemental Armament II",
+          "Ricochet II"
+        ],
+        "altGems": [
+          "Elemental Focus",
+          "Rigwald's Ferocity"
+        ],
+        "notes": "[[Retreat III]]: 35% more projectile damage if you hit with melee Recently, which Engage does; it stops the skill dealing melee damage, which a bow does not need. [[Heightened Charges]]: 25% chance to double charge benefits (was 20%). [[Rageforged II]]: spends 10 Rage for 35% more, no bonus without Rage. [[Elemental Armament II]]: 25% more elemental attack damage. [[Ricochet II]]: extra chain off terrain, clear only. [[Elemental Focus]] tested 9.5% lower and stops ailments. The reference uses [[Rigwald's Ferocity]] (about 125 div)."
       },
       {
-        "stage": "Observed reference snapshot (Conq_ItThatZoomZooms, Deadeye L98, chase ref: Mageblood, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b8f): 89,213 EHP (2,563 Life / 1,751 ES, 100 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "name": "Engage",
+        "role": "Builds Frenzy Charges",
+        "meta": "Weapon set 1 · gem level 19",
+        "coreGems": [
+          "Charge Profusion II",
+          "Rapid Attacks II",
+          "Rage III",
+          "Ancestral Call II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Magnified Area II",
+          "Cooldown Recovery II"
+        ],
+        "notes": "[[Charge Profusion II]]: chance of an extra charge. [[Rapid Attacks II]]: 20% attack speed (was 25%). [[Rage III]]: 5 Rage on melee hit and faster attacks below maximum Rage; feeds [[Rageforged II]] and [[Blood Rage]]. [[Ancestral Call II]]: a boost once every 3 seconds. [[Efficiency II]]: 40% less cost. Dual wielding, both swords hit separately with 35% less damage."
+      },
+      {
+        "name": "Blood Rage",
+        "role": "Extra charges and flask refill",
+        "meta": "Cooldown 8 s · gem level 19",
+        "coreGems": [
+          "Uhtred's Rite",
+          "Cooldown Recovery II",
+          "Charge Profusion II",
+          "Reprieve"
+        ],
+        "altGems": [],
+        "notes": "Consumes all Rage: 5% surpassing chance of a Frenzy Charge per Rage. [[Uhtred's Rite]] grants Overflowing Chalice (flasks gain 2 charges per second) for 1 s per 1 s of cooldown. It empties the Rage that [[Rageforged II]] wants, so stab again before the volley. Only 21% of the ladder group run it."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse",
+        "meta": "Gem level 18 or higher",
+        "coreGems": [
+          "Expanse",
+          "Heightened Curse",
+          "Prolonged Duration II",
+          "Cursed Ground"
+        ],
+        "altGems": [],
+        "notes": "Use level 18+: level 17 stops working above enemy level 78. [[Expanse]] doubles the area but adds an 8 s cooldown. Applies after 1.5 s. Patch 1.0.0 raised duration to 8.4-9 s. 35% of the ladder group use it."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Evasion buff",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Surprise Attack"
+        ],
+        "altGems": [],
+        "notes": "10% more Evasion per stage, up to 3. Patch 1.0.0: its Gale Force no longer deals melee damage. The reference also links Mana Leech and Knockback, which add little here."
+      },
+      {
+        "name": "Charge Regulation",
+        "role": "Charge buff",
+        "meta": "Spirit 30",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Skill speed while you have a Frenzy Charge (19% at level 19), but it eats one charge of each type every 10 s. 80% of the ladder group run it."
+      },
+      {
+        "name": "Alchemist's Boon",
+        "role": "Flask charges",
+        "meta": "Spirit 30",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "39 flask charges per minute at level 19, for [[The Lethal Draw]]. 31% of the ladder group run it; the reference does not."
+      },
+      {
+        "name": "Ghost Dance",
+        "role": "Energy Shield recovery",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "When hit, a Ghost Shroud is spent to recover Energy Shield based on Evasion."
+      },
+      {
+        "name": "Herald of Ice",
+        "role": "Clear",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Elemental Armament II",
+          "Magnified Area II",
+          "Elemental Focus",
+          "Cold Mastery",
+          "Longshot II"
+        ],
+        "altGems": [],
+        "notes": "Shattered enemies explode. 44% of the ladder group run it."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Sword set (both hands)",
+        "tier": "Core",
+        "choice": "[[Greentusk]] ×2",
+        "alt": "One copy in each hand is required for the loop",
+        "notes": "26 ex each in the cache of 2027-01-01. Needs Str 11, Dex 15. Iron runes in the starter. Never hits with the bow set."
+      },
+      {
+        "slot": "Bow",
+        "tier": "Core",
+        "choice": "[[Doomfletch]] (Composite Bow), Soul Core of Topotante + Greater Storm Rune",
+        "alt": "Rare bow: not tested",
+        "notes": "76 ex; runes 25 ex and 2 ex. Needs Dex 41. The reference's Runeforged copy has three sockets and a corruption."
+      },
+      {
+        "slot": "Quiver",
+        "tier": "Core",
+        "choice": "[[The Lethal Draw]]",
+        "alt": "",
+        "notes": "10 ex."
+      },
+      {
+        "slot": "Life Flask",
+        "tier": "Core",
+        "choice": "[[Opportunity]]",
+        "alt": "Magic Ultimate Life Flask with increased Amount Recovered: about 25% less damage, but you can drink it",
+        "notes": "5 ex. Level 60."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Buy early",
+        "choice": "[[Leopold's Applause]]",
+        "alt": "Rare gloves",
+        "notes": "30 ex. Needs Int 67. Penetrates 10% elemental resistance, down to -50%. Not among the ladder's top listed items."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Rare",
+        "choice": "Energy Shield helmet (Ancestral Tiara): Life, ES, Accuracy, Int, Chaos and Lightning Resistance",
+        "alt": "",
+        "notes": "Needs Int 115 on the base. Rare prices not checked."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Evasion (Slipstrike Vest): Life, Evasion, Fire and Chaos Resistance, reduced Bleeding duration; Desert + Glacial rune",
+        "alt": "Perfect Iron Runes later (about 1.8 div each)",
+        "notes": "Needs Dex 121. Rare price not checked."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Quickslip Shoes: Movement Speed, Life, Cold and Chaos Resistance, Int",
+        "alt": "Farrul's Rune of the Chase (53 ex)",
+        "notes": "Rare price not checked."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare",
+        "choice": "Solar Amulet: +1 Projectile Skills, Life, 40 Spirit, attributes, Fire Resistance; anoint Jack of all Trades",
+        "alt": "Anoint Zarokh's Gift (34% of the ladder group) or [[Honed Blade]] (10%)",
+        "notes": "The 40 Spirit is needed for the buff set. Jack of all Trades: Greed, Fear, Envy. Honed Blade tested 8% below it in average hit."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Life, flat Physical / Fire / Lightning to attacks, Accuracy, elemental resistances, one Int roll",
+        "alt": "Chaos Resistance where Int is not needed",
+        "notes": "Rare prices not checked."
+      },
+      {
+        "slot": "Belt + charms",
+        "tier": "Rare",
+        "choice": "Utility Belt with 2 charm slots: Life, Strength, resistances; Stun and Freeze charms",
+        "alt": "Staunching Charm instead of the Stun one against Bleeding",
+        "notes": "[[Mageblood]] (about 645 div) is what the reference wears. Never needed."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Later",
+        "choice": "Three rare Sapphires: Elemental Damage, Energy Shield, recovery on kill",
+        "alt": "[[Heart of the Well]] (76% of the ladder group) and [[Prism of Belief]] with Spiral Volley levels",
+        "notes": "Cached 50 ex and 1 ex are for bad random copies; real prices not checked."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Same four nodes as most of the ladder group",
         "nodes": [
-          {
-            "name": "Gathering Winds",
-            "distance": "Ascendancy",
-            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
-          },
           {
             "name": "Thrilling Chase",
             "distance": "Ascendancy",
-            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+            "note": "Benefits from consuming Frenzy Charges have 50% chance to be doubled (99%)"
           },
           {
             "name": "Avidity",
             "distance": "Ascendancy",
-            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+            "note": "50% chance when you gain a Frenzy Charge to gain another (99%)"
           },
           {
-            "name": "Called Shots",
+            "name": "Gathering Winds",
             "distance": "Ascendancy",
-            "note": "Allocated on Conq_ItThatZoomZooms (Eviscerate)."
+            "note": "Gain Tailwind on Skill use (96%)"
+          },
+          {
+            "name": "Point Blank",
+            "distance": "Ascendancy",
+            "note": "20% more projectile hit damage within 3.5 m, fading to 0% at 7 m (83%); Far Shot is 9%"
+          }
+        ]
+      },
+      {
+        "stage": "Level 92 starter",
+        "goal": "The reference tree cut to level 92; keep Fervour, drop the Imbibed Power and Acceleration branches",
+        "nodes": [
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased damage per elemental ailment type on the enemy"
+          },
+          {
+            "name": "Frenetic",
+            "distance": "d=12",
+            "note": "35% increased damage if you consumed a Frenzy Charge in the past 8 s"
+          },
+          {
+            "name": "Fervour",
+            "distance": "d=19",
+            "note": "+1 maximum Frenzy Charge: take it, it is more volley damage"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=15 · or anoint",
+            "note": "50% increased hit damage against Rare and Unique enemies (weapon set 2 on the reference)"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with any bow. From level 10 two [[Greentusk]] (26 ex each) let you learn [[Engage]]. [[Spiral Volley]] needs level 53.",
+        "result": "Watch Dex for the bow."
+      },
+      {
+        "tier": "Map entry",
+        "items": "[[Doomfletch]] 76 ex, [[The Lethal Draw]] 10 ex, [[Opportunity]] 5 ex (level 60), plus the two swords: 143 ex. Then cap Fire, Cold and Lightning on rares.",
+        "result": "The swap loop works. Dex 147 for Wind Dancer, Str 80 for Engage."
+      },
+      {
+        "tier": "About 1 div + rares (tested starter)",
+        "items": "Add [[Leopold's Applause]] 30 ex, [[Uhtred's Rite]] 79 ex and runes 41 ex: about 293 ex (0.85 div at 345 ex) for uniques, that support and runes. Rares not checked.",
+        "result": "Level 92 in PoB2: 1.31M average volley hit, 19,000 EHP, resistances 75/75/75, chaos 54. Int 137+ for the level 18 curse."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better rare rings, amulet and helmet; [[Heart of the Well]] and a Spiral Volley [[Prism of Belief]] (prices not checked).",
+        "result": "Not calculated. Add Accuracy and Chaos Resistance first."
+      },
+      {
+        "tier": "About 10-20 div",
+        "items": "Opiloti's Soul Core of Assault in a sword (2154 ex, 6.2 div), two Perfect Iron Runes in the body (1252 ex), Farrul's Rune of the Chase (53 ex). [[Rigwald's Ferocity]] (125 div) and [[Mageblood]] (645 div) are far beyond this.",
+        "result": "PoB2 with these runes and the reference jewels: about +18% volley damage, 19,800 EHP. Keep resistances capped after swapping runes."
+      }
+    ],
+    "dontTake": [
+      "[[Giant's Blood]]: triples Martial Weapon attribute requirements and you need no two-handed sword.",
+      "Dropping [[Fervour]] to save points: you lose a Frenzy Charge from every volley.",
+      "[[Elemental Focus]] on [[Spiral Volley]] if you want freezes: no ailments, and it tested lower than [[Retreat III]].",
+      "[[Elemental Weakness]] below level 18 in endgame maps.",
+      "Copying the reference numbers: its [[Mageblood]], [[Rigwald's Ferocity]], corrupted gloves (+1 Frenzy Charge) and fractured rares are not in the starter.",
+      "[[Eternal Rage]] in this starter: 100 Spirit on top of the buffs you already run (half of the ladder group does take it)."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Tukune_CoW (reference, Spiral Volley)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tukune-3550/Tukune_CoW",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Conq_ItThatZoomZooms (Eviscerate variant)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Ynead-1429/Conq_ItThatZoomZooms",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Conq_ItThatZoomZooms (Deadeye L98, chase ref: Mageblood, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b8f",
       "kind": "pob"
     },
     {
-      "label": "poe.ninja: Tukune_CoW (Deadeye L98)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tukune-3550/Tukune_CoW",
-      "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: Conq_ItThatZoomZooms (Deadeye L98)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Ynead-1429/Conq_ItThatZoomZooms",
-      "kind": "ninja"
-    },
-    {
       "label": "poe.ninja: slashanzoo_ (Deadeye L98)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/sometimes-6203/slashanzoo_",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Big steps are Mageblood-level items; about 10 div of runes and jewels added 18% damage in PoB2."
+  },
+  "detailLevel": "full"
 }

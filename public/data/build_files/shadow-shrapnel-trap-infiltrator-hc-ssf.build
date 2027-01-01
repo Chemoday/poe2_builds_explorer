@@ -1,0 +1,845 @@
+{
+  "ascendancy": "Shadow2",
+  "author": "PoE2 Build Atlas",
+  "description": "Throw Shrapnel Trap and Cluster Trap to Impale enemies, then let Dart Traps rip those Impales out as Chaos explosions.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nDaggerfoot Shoes}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{34% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{15% increased Movement Speed}\n<rgb(136, 136, 255)>{+26 to Evasion Rating; +12 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+23% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Disorientation}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{30% increased Evasion Rating}\n<rgb(136, 136, 255)>{36% increased maximum Energy Shield}\n<rgb(136, 136, 255)>{+29 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+1 to Level of all Trap Skills}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nUnset Ring}}\n\n<rgb(136, 136, 255)>{Grants 1 additional Skill Slot}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+84 to maximum Mana}\n<rgb(136, 136, 255)>{Adds 8 to 14 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+7% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+23% to Fire Resistance}\n<rgb(136, 136, 255)>{Leech 6.5% of Physical Attack Damage as Life}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nGold Ring}}\n\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{26% increased Chaos Damage}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+20 to maximum Mana}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nUtility Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{20% of Flask Recovery applied Instantly}\n<rgb(136, 136, 255)>{18% increased Charm Effect Duration}\n<rgb(136, 136, 255)>{Flasks gain 0.5 charges per Second}\n<rgb(136, 136, 255)>{+246 to Armour}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+28% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Bubbling Ultimate Life Flask of the Bountiful}}\n\n<rgb(136, 136, 255)>{29% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{51% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Hearty Transcendent Mana Flask of the Copious}}\n\n<rgb(136, 136, 255)>{51% increased Recovery rate}\n<rgb(136, 136, 255)>{38% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Arakaali's Gift\nAntidote Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Poisoned}\n<rgb(136, 136, 255)>{Recover Life equal to 43% of Mana Flask's Recovery Amount when used}\n<rgb(136, 136, 255)>{Recover Mana equal to 16% of Life Flask's Recovery Amount when used}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Evergreen Dousing Charm of the Brewer}}\n\n<rgb(136, 136, 255)>{Used when you become Ignited}\n<rgb(136, 136, 255)>{Recover 296 Life when Used}\n<rgb(136, 136, 255)>{27% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Crest of Ardura\nJingling Crest Shield}}\n\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{80% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{+14 to Intelligence}\n<rgb(136, 136, 255)>{48% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{47% increased Cooldown Recovery Rate}",
+      "inventory_id": "Offhand2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Vestige of Darkness\nTenebrous Crown}}\n\n<rgb(184, 218, 241)>{Enemies you Curse have -5% to Chaos Resistance}\n<rgb(136, 136, 255)>{195% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{+24 to Strength and Intelligence}\n<rgb(136, 136, 255)>{Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup}\n<rgb(136, 136, 255)>{Enemies in your Presence are Blinded}\n<rgb(136, 136, 255)>{The Bodach haunts your Presence}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Seske's Spoon\nCrone Knife}}\n\n<rgb(184, 218, 241)>{Bonded: Adds 6 to 10 Physical Damage to Attacks}\n<rgb(184, 218, 241)>{Bonded: Adds 5 to 8 Cold damage to Attacks}\n<rgb(184, 218, 241)>{+12 to Intelligence}\n<rgb(136, 136, 255)>{Adds 9 to 14 Physical Damage}\n<rgb(136, 136, 255)>{+8% to Critical Hit Chance}\n<rgb(136, 136, 255)>{100% increased Critical Hit chance with Ambushing Skills}\n<rgb(136, 136, 255)>{Hits Daze enemies that are on full life}\n<rgb(136, 136, 255)>{Recover 24 Mana when you Kill an Enemy with a Critical Hit}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Cospri's Will\nAssassin Garb}}\n\n<rgb(184, 218, 241)>{+30 to Armour}\n<rgb(184, 218, 241)>{+30 to Evasion Rating}\n<rgb(184, 218, 241)>{+10 to maximum Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+50 to Spirit}\n<rgb(184, 218, 241)>{Bonded: 5% increased Spirit Reservation Efficiency}\n<rgb(184, 218, 241)>{-1 to Spirit per 2 Levels}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Withering Presence}\n<rgb(136, 136, 255)>{188% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{+28% to Chaos Resistance}\n<rgb(136, 136, 255)>{Withered you inflict has infinite Duration}\n<rgb(136, 136, 255)>{Curses you inflict have infinite Duration\nCurses you inflict can affect Hexproof Enemies}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nVoltaic Trap}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Grants Skill: Conduit}\n<rgb(136, 136, 255)>{144% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 26 to 45 Physical Damage}\n<rgb(136, 136, 255)>{Adds 64 to 98 Cold Damage}\n<rgb(136, 136, 255)>{+3 to Level of all Trap Skills}\n<rgb(136, 136, 255)>{19% increased Cooldown Recovery Rate for throwing Traps}\n<rgb(136, 136, 255)>{Leeches 7.5% of Physical Damage as Life}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nOpulent Gloves}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+38 to maximum Energy Shield}\n<rgb(136, 136, 255)>{Adds 8 to 13 Cold damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+22 to Intelligence}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Investigator's Amethyst Charm of the Plentiful}}\n\n<rgb(136, 136, 255)>{Used when you take Chaos damage from a Hit}\n<rgb(136, 136, 255)>{17% increased Duration}\n<rgb(136, 136, 255)>{41% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    }
+  ],
+  "name": "Shrapnel Trap Infiltrator: Spectral Impale Dart Traps Build",
+  "passives": [
+    {
+      "id": "chaos38",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "weapon_set": 0
+    },
+    {
+      "id": "trap3_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack42",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence60",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos27",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_stealth15",
+      "weapon_set": 2
+    },
+    {
+      "id": "attack_speed37",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed27",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals13",
+      "weapon_set": 2
+    },
+    {
+      "id": "passive_keystone_whispers_of_doom",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity6",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals10",
+      "weapon_set": 2
+    },
+    {
+      "id": "chaos29",
+      "weapon_set": 0
+    },
+    {
+      "id": "blind2",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals45",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence10",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_stealth16",
+      "weapon_set": 2
+    },
+    {
+      "id": "criticals29",
+      "weapon_set": 2
+    },
+    {
+      "id": "chaos9",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack_speed47",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack18",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence79",
+      "weapon_set": 2
+    },
+    {
+      "id": "AscendancyShadow2Notable1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals12",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals11",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals3",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold29",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyShadow2Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence25",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses8",
+      "weapon_set": 2
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence7",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence101_",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_traps10",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence78",
+      "weapon_set": 2
+    },
+    {
+      "id": "cold39__",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes28",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_stealth13",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion_and_energy_shield31",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration8",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery13",
+      "weapon_set": 0
+    },
+    {
+      "id": "blind16",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses6",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes86",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield9_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence77",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity9",
+      "weapon_set": 0
+    },
+    {
+      "id": "blind1",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield33",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed25",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses9",
+      "weapon_set": 2
+    },
+    {
+      "id": "attack41__",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes12",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1996",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield5",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy30",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes11",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield46_",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield15",
+      "weapon_set": 2
+    },
+    {
+      "id": "mana_regeneration11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes27",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos11",
+      "weapon_set": 1
+    },
+    {
+      "id": "criticals19",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion_and_energy_shield10",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks47",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_traps9",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks58",
+      "weapon_set": 1
+    },
+    {
+      "id": "mana_regeneration17",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity46",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos22",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "blind18",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "trap10",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_traps1",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_traps11_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyShadow2Small2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_leech2",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence69",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1961",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence67",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_stealth3",
+      "weapon_set": 2
+    },
+    {
+      "id": "trap13",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence102",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes26",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos31",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack_speed36",
+      "weapon_set": 0
+    },
+    {
+      "id": "blind14",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity48",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks44",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyShadow2Small5_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence58",
+      "weapon_set": 0
+    },
+    {
+      "id": "trap2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "trap11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity44",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery6",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_withering_disintegration",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield32",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses7",
+      "weapon_set": 2
+    },
+    {
+      "id": "attack43",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion_and_energy_shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery12",
+      "weapon_set": 2
+    },
+    {
+      "id": "shadow_traps7",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos26",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity47",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos7",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyShadow2Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence59",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_stealth2",
+      "weapon_set": 2
+    },
+    {
+      "id": "attack45",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion_and_energy_shield14",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals50",
+      "weapon_set": 2
+    },
+    {
+      "id": "six704",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_stealth14",
+      "weapon_set": 2
+    },
+    {
+      "id": "trap18",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2003",
+      "weapon_set": 0
+    },
+    {
+      "id": "blind12",
+      "weapon_set": 1
+    },
+    {
+      "id": "AscendancyShadow2Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence66",
+      "weapon_set": 2
+    },
+    {
+      "id": "energy_shield_recovery8",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals14",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes41",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyShadow2Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos25",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyShadow2Notable2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes34",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield8",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyShadow2Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks48",
+      "weapon_set": 1
+    },
+    {
+      "id": "energy_shield_recovery5",
+      "weapon_set": 2
+    },
+    {
+      "id": "chaos10",
+      "weapon_set": 1
+    },
+    {
+      "id": "blind9",
+      "weapon_set": 0
+    },
+    {
+      "id": "trap1",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos30",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity7",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_traps5",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemShrapnelTrap",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gem/SupportGemRearmTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemClusterTrap",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRearmTwo",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gem/SupportGemHeft"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemContingencyPlan",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemSecondWindThree",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 17 | Weapon Set II",
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemBlindTwo",
+        "Metadata/Items/Gem/SupportGemConceal",
+        "Metadata/Items/Gem/SupportGemDeatheater",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemHexBloom",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemHeightenedCurse"
+      ]
+    },
+    {
+      "additional_text": "Level 10 | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemBludgeon",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemNullTrap",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemChaosInfusion",
+        "Metadata/Items/Gem/SupportGemRearmTwo",
+        "Metadata/Items/Gems/SupportGemChaosMastery",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect"
+      ]
+    },
+    {
+      "additional_text": "Level 10 | Both",
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gem/SkillGemScrapCollector",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemDissipateTwo",
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemDetonate"
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gems/SkillGemAscendancyDartTraps",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemChaosInfusion",
+        "Metadata/Items/Gems/SupportGemChainThree",
+        "Metadata/Items/Gems/SupportGemExcision"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemShieldBlock"
+    }
+  ]
+}

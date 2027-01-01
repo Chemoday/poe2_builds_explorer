@@ -3,8 +3,8 @@
   "id": "ranger-101-ice-shot-snipe-flame-of-hope-deadeye",
   "legacyId": 101,
   "kind": "build",
-  "title": "Ice Shot + Snipe + The Flame of Hope (Deadeye, 58%)",
-  "short": "A rare bow deals the damage while a second bow places a Vortex that copies every arrow you shoot into it.",
+  "title": "Ice Shot Deadeye: The Flame of Hope Snipe Bow Build",
+  "short": "Drop a Blazing Vortex, shoot Ice Shot into it to clear and freeze, then finish frozen enemies with a perfectly timed Snipe.",
   "classes": [
     "Ranger"
   ],
@@ -19,7 +19,7 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Ice Shot + Snipe + Blazing Vortex 7,498/13,008 Deadeye (57.6%); Ice Shot alone 9,081 (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "Live ladder (poe.ninja, softcore trade, 2027-01-01): Ice Shot 8,236 of 11,987 Deadeye (69%); Ice Shot with The Flame of Hope 7,701 (64%). The starter was calculated in PoB2 at level 92: about 436k average Snipe Icy Blast hit on a frozen target, 28k to 29k average Ice Shot hit, about 18.5k EHP. These are single hits, not DPS. Trade2 was not checked, rare prices are unknown, and nothing was tested in game.",
   "tags": [
     "Meta #1",
     "Cold",
@@ -71,38 +71,62 @@
     "Escape Velocity",
     "Essence of the Mountain",
     "Illuminated Crown",
-    "Called Shots"
+    "Called Shots",
+    "Barrage",
+    "Charged Mark",
+    "Cold Mastery",
+    "Combat Frenzy",
+    "Deliberation",
+    "Efficiency II",
+    "Elemental Confluence",
+    "Eternal Mark",
+    "Freezing Mark",
+    "Knockback",
+    "Longshot II",
+    "Magnified Area II",
+    "Maim",
+    "Overabundance II",
+    "Physical Mastery",
+    "Prolonged Duration II",
+    "Rapid Casting II",
+    "Second Wind III"
   ],
   "flow": [
     [
       "The Flame of Hope",
-      "Grants [[Blazing Vortex]]; both reference characters keep it in weapon set 2"
-    ],
-    [
-      "Ice Shot",
-      "Main clear; arrows fired into the Vortex are spat out as copies"
+      "Weapon set 1: cast [[Blazing Vortex]] where the fight will be"
     ],
     [
       "Freezing Mark",
-      "Easier Freeze, then an Extra Cold buff when the target is Frozen"
+      "Mark the rare or boss; freezing it gives the extra Cold buff"
+    ],
+    [
+      "Ice Shot",
+      "Weapon set 2: shoot into the Vortex to multiply arrows, clear and freeze"
     ],
     [
       "Barrage → Snipe",
-      "Repeats the next bow attack; [[Snipe]] on Perfect Timing consumes Freeze"
+      "On a Frozen target, use Barrage, then release [[Snipe]] on Perfect Timing"
     ]
   ],
   "mechanics": [
-    "Core links on the ladder: [[Ice Shot]] with [[Elemental Armament II]] 100%, [[Ice Bite II]] 94%, [[Rapid Attacks II]] 84%, [[Fork]] 80%. [[Snipe]] with [[Concentrated Area]] 96%, [[Elemental Focus]] 94%, [[Window of Opportunity II]] 91%.",
-    "[[Blazing Vortex]] is a copier, not the damage source: [[Durability II]] 98% (more copied projectiles before it ends), [[Cooldown Recovery II]] 96%, [[Multishot II]] 72%, [[Concentrated Area]] 70%.",
-    "Ascendancy: [[Projectile Proximity Specialisation]] 100%, [[Endless Munitions]] 99%, [[Gathering Winds]] 96%, [[Mirage Deadeye]] 93%. Spirit: [[Herald of Ice]] 100%, [[Mirage Deadeye]] 95%, [[Projected Mirage]] 72%, [[Ghost Dance]] 72%.",
-    "<b>BowsForever</b> (L98): 60.7k EHP, 4,535 ES, 75% Chaos Res, Warmonger Bow + [[Cadiro's Gambit]]. <b>Slakertan</b> (L99): 18.2k EHP, 3,251 ES, 38% Chaos Res, Pragmatism + Headhunter.",
-    "[[Tornado Shot]] is an add-on here rather than a separate build: 15% of this group also runs it."
+    "<b>Damage split</b> (PoB2 starter, one hit on a Frozen target): [[Snipe]] Icy Blast 436k, Snipe explosion 235k, Snipe arrow 25k, [[Ice Shot]] arrow 29k and each of its shards 27k, [[Herald of Ice]] explosion 14k, [[Blazing Vortex]] impact 3k. Snipe is the boss damage; Ice Shot plus Herald is the map clear. Channel time, attack rate and how many projectiles overlap are not turned into DPS. For the Ice Shot arrow alone PoB2 reports about 152k DPS at its attack rate.",
+    "[[Snipe]] Icy Blast needs a direct hit that <b>consumes Freeze</b>. Snipe's own arrow cannot Freeze, so [[Ice Shot]] (25% more Freeze Buildup) sets it up. Rare enemies allow one extra consumption, Unique enemies two.",
+    "[[Blazing Vortex]] is a copier, not the damage source. Arrows fired into it come out as a ring of copies; copies can be copied by other Vortices; Returning Projectiles cannot be copied (1.0.0b/1.0.0c). A 1.0.1 change that stopped chaining projectiles from being copied was reverted. Base cooldown is 8s.",
+    "<b>Two weapon sets</b>: [[The Flame of Hope]] sits in set 1 and holds only the Vortex. The rare bow and quiver sit in set 2. With set 1 active PoB2 gives Snipe 78% less damage, so bind [[Ice Shot]] and [[Snipe]] to set 2 and [[Blazing Vortex]] to set 1.",
+    "Ascendancy: [[Endless Munitions]] (Skills fire an additional Projectile; it cannot add Ice Shot shards, which are fixed at 7), [[Gathering Winds]] (Gain Tailwind on Skill use; each stack gives 1% movement speed, 2% Skill Speed, 10% Evasion and 1% less damage from Deflected Hits, up to 10, all lost when Hit), [[Mirage Deadeye]], and [[Projectile Proximity Specialisation]] with Point Blank (20% more Hit damage within 3.5 metres, falling to 0% at 7 metres; 89% of the ladder group).",
+    "<b>1.0.0 changes used here</b>: Ice Shot shards are fixed at 7 (was 8 to 11 at gem levels 9 to 20); Snipe explosions deal 484 to 2337% at gem levels 3 to 20 (was 764 to 3067%) and its base Mana cost was halved; [[Window of Opportunity II]] 45% more (was 35%); [[Cooldown Recovery II]] 40% (was 30%); [[Rapid Attacks II]] 20% (was 25%); [[Heavy Projectiles II]] is the renamed Projectile Deceleration II and now gives 15% more damage; [[Projected Mirage]] is the renamed Mirage Archer with 20% reservation efficiency (was 40%); [[Ice Bite II]] also works on triggered skills and lasts 50% longer from Uniques.",
+    "<b>Defences</b> (starter): 1,927 Life, 18.5k EHP, maximum Physical hit 2,265, maximum Chaos hit 3,370, Resistances 75/75/75 and 36% Chaos. Bleeding is answered by a Staunching Charm and Freeze by a Thawing Charm; no separate Stun answer is included. [[Elevore]] makes Charms use no charges and uses a random Charm when you Deflect.",
+    "<b>Budgets</b>: Spirit: [[Herald of Ice]] 30, [[Wind Dancer]] 30, [[Projected Mirage]] 60 and [[Combat Frenzy]] 30 base; with The Soul Meridian's reservation efficiency 136 of 140 is reserved. Dex 163 comes from the Warmonger Bow, Int 80 from Grim Gloves, Str 40 from Strength supports.",
+    "Not counted in the numbers: the [[Freezing Mark]] buff (30% of damage as extra Cold), [[Barrage]] repeats, Frenzy Charges and both Mirages. PoB2 shows 0 for the Mirage copies here; on the reference gear one Mirage Ice Shot arrow was about 40% of your own."
   ],
   "caveats": [
-    "[[The Flame of Hope]] grants [[Avatar of Fire]]: do not deal your Cold damage with it. Use a rare bow for [[Ice Shot]] and [[Snipe]].",
-    "[[Elemental Focus]] prevents Freeze, so keep it on [[Snipe]] and heralds, not on the skill that must Freeze.",
-    "[[Snipe]] was rebalanced in 1.0.0: its explosion deals 484–2337% at gem levels 3–20 (was 764–3067%). Do not trust older guides.",
-    "Both reference characters wear chase uniques (Mageblood / Headhunter, Kalandra's Touch); their EHP is not a starter target."
+    "[[The Flame of Hope]] has [[Avatar of Fire]] (75% of damage converted to Fire, no non-Fire damage): never attack with it for Cold damage.",
+    "No Freeze means no Icy Blast: on a boss that is slow to freeze, build Freeze with [[Ice Shot]] first.",
+    "Do not put [[Elemental Focus]] or [[Elemental Confluence]] on [[Ice Shot]]: supported skills cannot inflict Ailments, so nothing freezes.",
+    "Maximum Physical hit is low (about 2.3k in the starter); keep distance from heavy slams.",
+    "Point Blank wants enemies close, [[Longshot II]] wants them far: keep Longshot on [[Herald of Ice]] only, as the reference does.",
+    "Ladder characters with Mageblood, Headhunter or Kalandra's Touch are not a starter target."
   ],
   "profile": {
     "dmg": 4,
@@ -113,98 +137,354 @@
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja live ladder (softcore trade, 2027-01-01) + character imports + PoB2 starter calculation",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-101-ice-shot-snipe-flame-of-hope-deadeye.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/ranger-101-ice-shot-snipe-flame-of-hope-deadeye.txt",
+    "buildFile": "ranger-101-ice-shot-snipe-flame-of-hope-deadeye.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Snipe",
+        "role": "Boss and rare finisher",
+        "meta": "Weapon set 2",
+        "coreGems": [
+          "Window of Opportunity II",
+          "Elemental Confluence",
+          "Concentrated Area",
+          "Elemental Focus",
+          "Heavy Projectiles II"
+        ],
+        "altGems": [],
+        "notes": "Window: 45% more on Perfect Timing, but the window is 35% shorter (missing it loses the bonus; removing the gem costs 31% of the Icy Blast). Confluence: 20% more Elemental Attack damage plus more per element, no Ailments from Snipe. Concentrated Area: 30% more area damage, 50% less area (worth 23%). Elemental Focus: 25% more Elemental damage, no Ailments (worth 20%). Heavy Projectiles II: 15% more, 30% slower arrow. Losing Ailments is harmless here because Ice Shot does the freezing."
+      },
+      {
+        "name": "Ice Shot",
+        "role": "Clear and Freeze setup",
+        "meta": "Weapon set 2",
+        "coreGems": [
+          "Elemental Armament II",
+          "Ice Bite II",
+          "Rapid Attacks II",
+          "Fork",
+          "Heavy Projectiles II"
+        ],
+        "altGems": [
+          "Cooldown Recovery II"
+        ],
+        "notes": "Armament: 25% more Elemental Attack damage. Ice Bite II: freezing grants 30% of damage as extra Cold. Rapid Attacks II: 20% Attack Speed. Fork: arrows split, 30% less damage after Forking. Heavy Projectiles II: 15% more, 30% slower. 80% of Physical damage converts to Cold on the arrow, 20% on the 7 shards. The reference uses Rigwald's Ferocity (about 125 div) where this uses Rapid Attacks II."
+      },
+      {
+        "name": "Blazing Vortex",
+        "role": "Arrow copier (granted by The Flame of Hope)",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Durability II",
+          "Cooldown Recovery II",
+          "Overabundance II",
+          "Concentrated Area",
+          "Physical Mastery"
+        ],
+        "altGems": [
+          "Multishot II"
+        ],
+        "notes": "The reference copy grants Level 19; the database base text of the unique says Level 12, so check the level before buying. Durability II: the Vortex can be hit 3 more times. Cooldown Recovery II: 40% faster cooldown. Overabundance II: +1 Vortex limit, 40% less duration. Concentrated Area: smaller area, more area damage (little value for a copier). Physical Mastery: +1 level."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Freeze helper and Cold buff",
+        "meta": "Either set",
+        "coreGems": [
+          "Eternal Mark",
+          "Prolonged Duration II",
+          "Charged Mark",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "Buff for 10s: 30% of damage gained as Cold. Eternal Mark: not consumed the first time it activates. Prolonged Duration II: 35% longer. Charged Mark: Shocked Ground on activation. Efficiency II: 40% less cost. The reference also has Innervate here, which cannot support it: leave it out."
+      },
+      {
+        "name": "Barrage",
+        "role": "Repeats the next Snipe or Ice Shot",
+        "meta": "Weapon set 2",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Rapid Casting II",
+          "Second Wind III"
+        ],
+        "altGems": [],
+        "notes": "The next repeatable bow attack repeats 2 more times, plus 1 per Frenzy Charge consumed; repeats deal 50% less damage. Cooldown Recovery II shortens the 2s cooldown, Rapid Casting II speeds the cast, Second Wind III adds uses and recovers Life on use at the price of 40% less cooldown recovery."
+      },
+      {
+        "name": "Herald of Ice",
+        "role": "Shatter explosions (30 Spirit)",
+        "meta": "Persistent",
+        "coreGems": [
+          "Elemental Armament II",
+          "Elemental Focus",
+          "Magnified Area II",
+          "Longshot II",
+          "Cold Mastery"
+        ],
+        "altGems": [],
+        "notes": "Shattering with a non-Herald attack causes a Cold explosion (1.6 metres). Armament and Focus add damage (the explosion never freezes anyway), Magnified Area II adds 45% area, Longshot II adds damage beyond 7 metres, Cold Mastery adds a level."
+      },
+      {
+        "name": "Mirage Deadeye",
+        "role": "Ascendancy: Mirage copies your projectile attack",
+        "meta": "Triggered by firing",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Elemental Armament II",
+          "Deliberation",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Socket Ice Shot. Deliberation: 20% more damage, 30% more movement penalty while using. Cooldown Recovery II: the Mirage returns sooner (PoB2 shows about 7.2s). Its damage is not calculated."
+      },
+      {
+        "name": "Projected Mirage",
+        "role": "Second Mirage on dodge roll (60 Spirit base)",
+        "meta": "Triggered by dodge roll",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Elemental Armament II",
+          "Deliberation",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Socket Ice Shot with the same supports. Roll after placing the Vortex. Damage is not calculated."
+      },
+      {
+        "name": "Combat Frenzy",
+        "role": "Frenzy Charges from Freeze (30 Spirit)",
+        "meta": "Persistent",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Feeds extra Barrage repeats. Used by 34% of the Ice Shot group; the reference runs Mana Remnants instead. Take Mana Remnants if Mana runs out."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Evasion layer (30 Spirit)",
+        "meta": "Persistent",
+        "coreGems": [
+          "Magnified Area II",
+          "Knockback",
+          "Maim"
+        ],
+        "altGems": [],
+        "notes": "Up to 3 stages of 10% more Evasion; being hit spends them on a knockback blast. Supports widen it, knock further and Maim. Since 1.0.0 Gale Force no longer deals melee damage."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Bow (set 2)",
+        "tier": "Buy first",
+        "choice": "Rare Warmonger Bow: high % Physical and flat Physical, +2 Projectile Skill levels, Attack Speed, extra-arrow chance; 2x Greater Iron Rune",
+        "alt": "Rare bow with flat Fire, Cold and Lightning damage (about 5% less Snipe hit)",
+        "notes": "Needs Dex 163. This is most of your damage. Rare price not checked. Reference bows carry a crafted +2 Attack Skills essence mod and a desecrated Attack Speed mod."
+      },
+      {
+        "slot": "Bow (set 1)",
+        "tier": "Core",
+        "choice": "The Flame of Hope",
+        "alt": "-",
+        "notes": "20 ex (cache, 2027-01-01). Needs level 50 and Dex 89. Only casts Blazing Vortex. Reference sockets hold Countess Seske's Rune of Archery, Ancient Rune of Splinters and Jiquani's Soul Core of Squalls; these are not needed for the set 2 damage and their total price is not checked."
+      },
+      {
+        "slot": "Quiver (set 2)",
+        "tier": "Core",
+        "choice": "Asphyxia's Wrath",
+        "alt": "Cadiro's Gambit (44 ex): about 28% less Snipe hit in PoB2",
+        "notes": "6 ex. Extra Cold damage, Attack Speed, Cold Resistance; Chill increases damage taken."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter",
+        "choice": "Hyrri's Ire, 2x Greater Iron Rune",
+        "alt": "Perfect Iron Runes (626 ex each)",
+        "notes": "10 ex. Extra Cold damage, Dexterity, Evasion doubled if not Hit Recently. The reference copy is corrupted and immune to Bleeding; the starter does not assume that."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter",
+        "choice": "Elevore, Greater Body Rune",
+        "alt": "Rare Evasion helmet",
+        "notes": "2 ex. Life per Charm; Charms use no charges; a random Charm on Deflect."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter",
+        "choice": "Rare Grim Gloves: Life, flat Cold and Physical to attacks, Fire and Lightning Resistance",
+        "alt": "Kolr's Hunt rune (161 ex) with Marksman mods such as +2 Projectile Skill levels",
+        "notes": "Needs Int 80. The reference mods +2 Projectile Skills (desecrated) and Mark duration (fractured) need Kolr's Hunt."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Starter",
+        "choice": "Rare Runeforged Drakeskin Boots: Movement Speed, Life, Evasion, three Resistances; Farrul's Rune of the Chase (53 ex)",
+        "alt": "Any high Movement Speed boots",
+        "notes": "Dex 108. The reference Cannot be Frozen (fractured) and 30% Movement Speed (crafted) mods are not assumed."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Starter",
+        "choice": "Rare Amber Amulet: +40 Spirit, Life, +1 Projectile Skill levels, Resistances; anoint The Soul Meridian (Envy → Disgust → Fear)",
+        "alt": "+3 Projectile Skill levels; Honed Blade anoint (Guilt → Disgust → Ire, +7.5% Snipe hit)",
+        "notes": "The Soul Meridian gives 10% reservation efficiency, which makes the Spirit fit. With Honed Blade you need more Spirit or must drop Wind Dancer. The reference amulet also has a desecrated Spirit mod and a fractured 20% Maximum Quality mod."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Starter",
+        "choice": "Two rare Breach Rings: flat Cold and Physical to attacks, Life, Resistances, Chaos Resistance",
+        "alt": "Higher rolls",
+        "notes": "One suffix pair fixes all Resistances to 75%. Rare prices not checked. One reference ring has a desecrated Cold and Chaos Resistance mod."
+      },
+      {
+        "slot": "Belt and Charms",
+        "tier": "Starter",
+        "choice": "Rare Utility Belt with 2 Charm Slots: Life and Resistances; Thawing Charm and Staunching Charm",
+        "alt": "The Fall of the Axe (394 ex): Onslaught when Slowed",
+        "notes": "Do not plan around Mageblood."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Starter",
+        "choice": "Rare Emeralds: Bow damage, Projectile damage, Attack Speed, Life on Kill",
+        "alt": "Heart of the Well (50 ex is a random copy; the reference copy adds about 14% Snipe hit)",
+        "notes": "Heart of the Well and Pale Sovereign's Demand roll random mods, so read the copy before buying."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early",
+        "goal": "Projectile speed and damage first",
         "nodes": [
           {
             "name": "Honed Instincts",
             "distance": "d=5",
-            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+            "note": "10% Projectile Speed, 6% Attack Speed, +10 Dexterity"
           },
           {
             "name": "Clean Shot",
             "distance": "d=7",
-            "note": "+15% Surpassing chance to Pierce a target / 15% increased Projectile Damage"
+            "note": "+15% Surpassing chance to Pierce, 15% Projectile Damage"
           },
           {
             "name": "Step Like Mist",
             "distance": "d=9",
-            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
-          },
-          {
-            "name": "Escape Velocity",
-            "distance": "d=11",
-            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
-          },
-          {
-            "name": "Essence of the Mountain",
-            "distance": "d=11",
-            "note": "Gain 5% of Damage as Extra Cold Damage / 20% increased Freeze Buildup"
-          },
-          {
-            "name": "Illuminated Crown",
-            "distance": "d=27 · Anoint",
-            "note": "Anoint: Suffering → Paranoia → Suffering — 70% increased Energy Shield from Equipped Helmet / 20% increased Light Radius"
+            "note": "4% Movement Speed, 15% Mana Regeneration Rate"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (BowsForever, Deadeye L98, chase ref: Kalandra's Touch, Mageblood, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b8d): 60,707 EHP (1,493 Life / 4,535 ES, 150 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Maps",
+        "goal": "Cold, Freeze and Evasion",
         "nodes": [
           {
-            "name": "Mirage Deadeye",
-            "distance": "Ascendancy",
-            "note": "Allocated on BowsForever (Ice Shot)."
+            "name": "Essence of the Mountain",
+            "distance": "d=11",
+            "note": "5% of damage as extra Cold, 20% Freeze Buildup"
           },
           {
-            "name": "Endless Munitions",
-            "distance": "Ascendancy",
-            "note": "Allocated on BowsForever (Ice Shot)."
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% damage for each type of Elemental Ailment on the enemy"
           },
           {
-            "name": "Projectile Proximity Specialisation",
-            "distance": "Ascendancy",
-            "note": "Allocated on BowsForever (Ice Shot)."
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "3% Movement Speed, 30% Evasion Rating"
           },
           {
-            "name": "Called Shots",
-            "distance": "Ascendancy",
-            "note": "Allocated on BowsForever (Ice Shot)."
+            "name": "Falcon Technique",
+            "distance": "d=16",
+            "note": "Attack Speed from Dexterity, up to 12%"
+          }
+        ]
+      },
+      {
+        "stage": "Anoint and traps",
+        "goal": "Anoint instead of pathing; avoid Avatar of Fire on the tree",
+        "nodes": [
+          {
+            "name": "The Soul Meridian",
+            "distance": "Anoint",
+            "note": "Envy → Disgust → Fear: 8% Deflection from Evasion, 10% Mana Cost Efficiency, 10% reservation efficiency"
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "d=15 or Anoint",
+            "note": "50% damage against Rare and Unique enemies; 36% of the ladder group anoints it"
+          },
+          {
+            "name": "Avatar of Fire",
+            "distance": "d=28 · do not take",
+            "note": "Deal no non-Fire damage: it would switch off the build"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Snipe]] (level 7+), [[Herald of Ice]] (11+), [[Ice Shot]] and [[Barrage]] (15+), [[Freezing Mark]] (23+), [[Projected Mirage]] and [[Combat Frenzy]] (27+). Any upgraded rare bow.",
+        "result": "Ice Shot clears, Snipe hits frozen rares. No copier yet."
+      },
+      {
+        "tier": "Map entry (about 0.3 div plus rares)",
+        "items": "[[The Flame of Hope]] 20 ex (level 50, Dex 89), [[Asphyxia's Wrath]] 6 ex, [[Elevore]] 2 ex, [[Hyrri's Ire]] 10 ex, Farrul's Rune of the Chase 53 ex, a few Greater runes (1 div = 345 ex, cache 2027-01-01). Rare bow, rings, amulet with Spirit.",
+        "result": "The starter: Fire, Cold, Lightning 75%, Dex 163 for the bow, Int 80 for gloves, Spirit 136/140."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better rare bow first, then Kolr's Hunt 161 ex for Marksman gloves, [[The Fall of the Axe]] 394 ex, a well rolled [[Heart of the Well]] (cache 50 ex is a random copy).",
+        "result": "More Snipe hit and speed. Keep Resistances capped after swapping gloves."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Top-roll bow, +3 Projectile Skills amulet, Perfect Body Rune 665 ex and Perfect Iron Rune 626 ex, optionally Pale Sovereign's Demand (cache 10.5 div for a random copy).",
+        "result": "The tested bow, gloves, amulet and jewel upgrade about doubles the Icy Blast hit with little extra EHP. Rare prices not checked."
+      }
+    ],
+    "dontTake": [
+      "[[Avatar of Fire]] on the tree: no non-Fire damage.",
+      "[[Elemental Focus]] on [[Ice Shot]]: no Freeze, so no Icy Blast.",
+      "Attacking with [[The Flame of Hope]] active: PoB2 shows 78% less Snipe damage.",
+      "[[Innervate]] on [[Freezing Mark]]: the game data says it cannot support it.",
+      "Returning Projectiles for the Vortex: since 1.0.0c they are not copied.",
+      "Pre-1.0.0 guides: [[Snipe]] and [[Ice Shot]] numbers changed."
+    ]
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: BowsForever (Deadeye L98, chase ref: Kalandra's Touch, Mageblood, tree only)",
-      "url": "https://poe.ninja/poe2/pob/34b8d",
-      "kind": "pob"
+      "label": "poe.ninja: Rikita_COW",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%ED%97%A4%EB%A5%B4%ED%95%80-9746/Rikita_COW",
+      "kind": "ninja"
     },
     {
-      "label": "poe.ninja: BowsForever (Deadeye L98)",
+      "label": "poe.ninja: Slakertan",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/godlygoose101-4007/Slakertan",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: BowsForever",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/siz3-6003/BowsForever",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: Slakertan (Deadeye L99)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/godlygoose101-4007/Slakertan",
-      "kind": "ninja"
+      "label": "Proximate PoB2: BowsForever (Deadeye L98, chase ref: Kalandra's Touch, Mageblood, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b8d",
+      "kind": "pob"
     }
-  ]
+  ],
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Better bow, gloves, amulet and jewel: about double Snipe hit, little extra EHP"
+  }
 }

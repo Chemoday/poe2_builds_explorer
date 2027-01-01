@@ -3,199 +3,517 @@
   "id": "glory-tactician-banner-wolf-pack",
   "legacyId": null,
   "kind": "build",
-  "title": "Three Banners for a Wolf Pack",
-  "short": "Alpha's Howl gives you a Werewolf Pack, and a Tactician plants banners that make the wolves hit harder.",
+  "title": "Werewolf Pack Tactician: Alpha's Howl Three Banner Build",
+  "short": "Summon a Werewolf Pack with Alpha's Howl, drink a Life Flask to plant three banners, and swing a mace so the wolves attack.",
   "classes": [
     "Mercenary"
   ],
   "ascendancies": [
     "Tactician"
   ],
-  "category": "staff",
+  "category": "physical",
   "secondaryCategories": [
     "tech"
   ],
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Werewolf Pack is League Meta for Tactician (881 of 2,830). With Meginord's Girdle: 29, about 1% (poe.ninja, 2026-12-29). 1 opened (32.6k EHP, no Mageblood or Headhunter). Cached price: Alpha's Howl 45 ex, belt 1 ex.",
+  "statusNote": "Live ladder 2027-01-01: Werewolf Pack with Alpha's Howl is League Meta, 915 of 2,599 Tacticians (35%); 47% of them use Two Handed Mace / Sceptre, 78% War Banner, 70% Whoever Pays Best. Meginord's Girdle is not among the most-used items (29 characters, about 1%, on 2026-12-29). Wolf damage is not modelled by PoB2 for this skill; the card uses a Companion proxy. Not tested in game.",
   "tags": [
-    "Glory",
     "Banner",
+    "Glory",
     "Companion",
+    "Werewolf Pack",
     "Pro Proof"
   ],
   "primaryIcons": [
     "Alpha's Howl",
     "Werewolf Pack",
-    "Whoever Pays Best",
-    "Meginord's Girdle"
+    "The Hammer of Faith",
+    "Whoever Pays Best"
   ],
   "keyUniques": [
     "Alpha's Howl",
-    "Meginord's Girdle"
+    "The Hammer of Faith",
+    "Meginord's Girdle",
+    "The Brass Dome",
+    "Fixation of Yix"
   ],
   "entities": [
     "Mercenary",
     "Tactician",
     "Alpha's Howl",
     "Werewolf Pack",
-    "Whoever Pays Best",
+    "The Hammer of Faith",
+    "The Brass Dome",
+    "Fixation of Yix",
     "Meginord's Girdle",
+    "Forsaken Bangle",
+    "For Utopia",
+    "Lavianga's Spirits",
+    "Pale Sovereign's Demand",
     "War Banner",
     "Defiance Banner",
     "Dread Banner",
-    "Watch How I Do It",
-    "Daresso's Passion",
-    "Romira's Requital",
-    "Meat Shield II",
-    "Elemental Army",
-    "Subjugation",
-    "Refraction II",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Temporal Chains",
+    "Malice",
+    "Time of Need",
+    "Overwhelming Presence",
+    "Impurity",
+    "Arctic Armour",
+    "Alchemist's Boon",
+    "Infernal Cry",
+    "Whoever Pays Best",
     "A Solid Plan",
-    "Battle-hardened",
-    "Relentless",
-    "Bannerman",
+    "Watch How I Do It",
+    "Polish That Gear",
+    "Inspiring Leader",
     "Giant's Blood",
     "The Howling Primate",
     "Whispers of Doom",
-    "Polish That Gear"
+    "Battle-hardened",
+    "Relentless",
+    "Bannerman",
+    "Reinforced Rallying",
+    "Rallying Icon",
+    "Symbol of Defiance",
+    "Romira's Requital",
+    "Meat Shield II",
+    "Elemental Army",
+    "Prolonged Duration II",
+    "Magnified Area II",
+    "Refraction II",
+    "Daresso's Passion",
+    "Subjugation",
+    "Ritualistic Curse",
+    "Slow Potency",
+    "Strong Hearted",
+    "Warm Blooded",
+    "Her Declaration",
+    "Cooldown Recovery II",
+    "Arbiter's Reach",
+    "Vitality II",
+    "Cool Headed",
+    "Raging Cry",
+    "Efficiency II",
+    "Mobility",
+    "Primate Idol",
+    "Idol of Egrin",
+    "Rune of Renown",
+    "Emergent Protection",
+    "Greater Iron Rune",
+    "Greater Desert Rune",
+    "Greater Robust Rune",
+    "Perfect Iron Rune"
   ],
   "flow": [
     [
       "[[Alpha's Howl]]",
-      "Grants [[Werewolf Pack]], +60 Spirit, double Presence"
+      "Grants [[Werewolf Pack]], +60 Spirit, double Presence radius"
     ],
     [
-      "[[Whoever Pays Best]]",
-      "Banners gain 5 Glory per second"
-    ],
-    [
-      "[[Meginord's Girdle]]",
-      "+10 more during Life Flasks"
+      "Life Flask",
+      "[[Meginord's Girdle]] and [[Whoever Pays Best]] fill banner Glory"
     ],
     [
       "[[War Banner]], [[Defiance Banner]], [[Dread Banner]]",
-      "All three planted together"
+      "Plant all three and stand in them with the pack"
+    ],
+    [
+      "Mace hit",
+      "Commands the wolves; [[Infernal Cry]] before a swing for Combust"
     ]
   ],
   "mechanics": [
-    "Banner Skills buff nearby Allies, and wolves are Allies. [[Watch How I Do It]] adds attack damage equal to 25% of your main hand weapon to Allies in your Presence, which the helmet doubles.",
-    "Banners need 100 Glory each. At 15 Glory per second in a flask, or with [[Daresso's Passion]] halving one of them, all three stay up through a map.",
-    "Pivozavr__ runs this with 281 Spirit: [[Romira's Requital]], [[Meat Shield II]] and [[Elemental Army]] on the pack, [[Subjugation]] on [[Defiance Banner]], [[Refraction II]] on [[War Banner]]."
+    "Damage comes from two places: your own two-handed mace hits and the wolves. PoB2 gives 6,821 average hit for Mace Strike with [[The Hammer of Faith]] (banners up). It shows no damage for [[Werewolf Pack]], so wolves were measured with a proxy: a Companion of the same monster (Pack Werewolf, gem level 15) does about 2,600 DPS per wolf. The pack holds 4 at this level; overlap on one target is not modelled.",
+    "What feeds the wolves, from the proxy (removing each one): [[Watch How I Do It]] about x3.9 (added damage equal to 25% of your main hand weapon to Allies in your Presence), the mods of [[The Hammer of Faith]] x2.5, [[War Banner]] x2.5, ally mods on the sceptre +79%. Your weapon is the wolf weapon.",
+    "Glory: each banner needs 100. [[Whoever Pays Best]] gives 5 per second, [[Meginord's Girdle]] 10 per second with a Life Flask, so about 7 seconds per banner with flask uptime and about 20 without. With [[Prolonged Duration II]] a banner lasts longer than the refill.",
+    "Banners are also your defence. [[Inspiring Leader]] gives +25% to all Elemental Resistances and [[Dread Banner]] raises their maximum, which offsets [[The Brass Dome]]."
   ],
   "caveats": [
-    "You carry several Spirit skills at once. Without [[A Solid Plan]] the reservations do not fit.",
-    "The wolves explode when they die, so high-damage bosses thin the pack.",
-    "The wolf part alone is popular on Tactician. What is new here is feeding the banners with a flask."
+    "Without banners the starter drops to Fire 42, Cold 67, Lightning 36 and EHP falls from about 19,100 to 9,300. Plant before you pull a pack or a boss.",
+    "[[Alpha's Howl]] has Packleader: wolves do not attack unless you Command them or have used a Melee Attack recently. Keep swinging.",
+    "Glory from hits is halved on Unique monsters. Enter a boss fight with banners ready to place.",
+    "[[Meat Shield II]] costs about 45% of wolf damage in the proxy. It is there so the wolves survive.",
+    "Wolves explode when they die and a Companion takes 15 seconds to revive (1.0.0).",
+    "The popular idea is not this one girdle: most players run Werewolf Pack as part of a larger Tactician setup, many with crossbows.",
+    "Wolf damage, Glory cadence and uptime are not verified in game."
   ],
   "profile": {
     "dmg": 3,
-    "surv": 4,
+    "surv": 3,
     "clear": 3,
-    "boss": 3,
+    "boss": 2,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "theme-glory-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/glory-tactician-banner-wolf-pack.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/glory-tactician-banner-wolf-pack.txt",
+    "buildFile": "glory-tactician-banner-wolf-pack.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Pivozavr__",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dilice-1248/Pivozavr__",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: finallyimhered",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lonelyathetop-1656/finallyimhered",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Pivozavr__ (Tactician L99)",
       "url": "https://poe.ninja/poe2/pob/34b2f",
       "kind": "pob"
-    },
-    {
-      "label": "Pivozavr__ (Lv99 Tactician)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dilice-1248/Pivozavr__",
-      "kind": "ninja"
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Battle-hardened",
-            "distance": "d=5",
-            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
-          },
-          {
-            "name": "Relentless",
-            "distance": "d=9",
-            "note": "15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength"
-          },
-          {
-            "name": "Bannerman",
-            "distance": "d=14",
-            "note": "Banner Buffs linger on you for 2 seconds after you leave the Area"
-          },
-          {
-            "name": "Giant's Blood",
-            "distance": "d=18",
-            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
-          },
-          {
-            "name": "The Howling Primate",
-            "distance": "d=24 · Anoint",
-            "note": "Anoint: Guilt → Despair → Greed — 15% increased Presence Area of Effect / Aura Skills have 10% increased Magnitudes / +10 to Intelligence"
-          },
-          {
-            "name": "Whispers of Doom",
-            "distance": "d=34",
-            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
-          }
-        ]
+        "name": "Werewolf Pack",
+        "role": "Wolves (main idea)",
+        "meta": "Spirit, level 15 from [[Alpha's Howl]], both weapon sets",
+        "coreGems": [
+          "Romira's Requital",
+          "Meat Shield II",
+          "Elemental Army"
+        ],
+        "altGems": [],
+        "notes": "[[Romira's Requital]]: wolves take 10% of the hit damage aimed at you, but have 30% less maximum Life. [[Meat Shield II]]: wolves take 40% less damage and deal 40% less damage. [[Elemental Army]]: +30% to all Elemental Resistances, which matters because the base monster has -30% Fire. Removing Meat Shield II raised proxy damage from about 2,600 to 4,800 per wolf; do it only if they stop dying."
       },
       {
-        "stage": "Observed reference snapshot (Pivozavr__, Tactician L99)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b2f): 32,578 EHP (2,122 Life / 16 ES, 281 Spirit).",
+        "name": "Mace Strike",
+        "role": "Your own attack and the wolves' command",
+        "meta": "Default attack, no gem setup in the starter",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "6,821 average hit in PoB2 with banners up, about 9,500 DPS as PoB2 reports it for the starter. Each melee attack lets the wolves act and, through Packleader, gives Companions 6% more damage per attack in the past 8 seconds, up to 30% (not in the PoB2 numbers)."
+      },
+      {
+        "name": "War Banner",
+        "role": "Damage banner",
+        "meta": "Needs 100 Glory",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Magnified Area II",
+          "Refraction II"
+        ],
+        "altGems": [],
+        "notes": "25% more attack damage, 25% increased attack speed, 50% increased accuracy for you and allies. [[Prolonged Duration II]]: 35% more duration. [[Magnified Area II]]: 45% more area. [[Refraction II]]: 30% of Armour applies to elemental hits and grants Deflection to those in the banner."
+      },
+      {
+        "name": "Defiance Banner",
+        "role": "Armour, Evasion and exposure banner",
+        "meta": "Needs 50 Glory with Daresso's Passion",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Magnified Area II",
+          "Daresso's Passion",
+          "Subjugation"
+        ],
+        "altGems": [],
+        "notes": "30% more Armour and Evasion, 30% increased movement speed. [[Daresso's Passion]] halves its Glory cost. [[Subjugation]]: enemies in the banner get 2% Elemental Exposure per 1000 of your Armour, up to 50%, only while the banner is placed."
+      },
+      {
+        "name": "Dread Banner",
+        "role": "Resistance and flask banner",
+        "meta": "Needs 100 Glory",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "60% more Elemental Ailment Threshold, flask charges, and higher maximum Elemental Resistances. In the starter, turning it off lowers all three from 75% to 67%."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura",
+        "meta": "Spirit, [[Elemental Weakness]] and [[Temporal Chains]] at level 18",
+        "coreGems": [
+          "Magnified Area II",
+          "Ritualistic Curse",
+          "Slow Potency"
+        ],
+        "altGems": [],
+        "notes": "Both curses become auras; [[Whispers of Doom]] allows the second curse. Use level 18 or higher: level 17 stops working above enemy level 78. [[Magnified Area II]] and [[Ritualistic Curse]] (50% more area, curses take 30% longer to activate) widen it, [[Slow Potency]] adds 15% slow."
+      },
+      {
+        "name": "Malice",
+        "role": "Critical Weakness aura",
+        "meta": "From the sceptre, level 18, weapon set 1",
+        "coreGems": [
+          "Strong Hearted",
+          "Warm Blooded",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "[[Strong Hearted]]: 50% less Shock duration on you. [[Warm Blooded]]: 50% less Freeze duration on you. [[Prolonged Duration II]] extends the debuff. The reference also runs [[Her Declaration]] (about 189 div): leave it out."
+      },
+      {
+        "name": "Time of Need",
+        "role": "Heal and cleanse",
+        "meta": "Spirit",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Arbiter's Reach"
+        ],
+        "altGems": [],
+        "notes": "Periodically heals you and removes curses and elemental ailments. [[Cooldown Recovery II]]: 40% faster. [[Arbiter's Reach]]: allies get Guard equal to 10% of your maximum Life for 6 seconds, every 6 seconds."
+      },
+      {
+        "name": "Overwhelming Presence",
+        "role": "Stun and ailment aura",
+        "meta": "Spirit, level 18",
+        "coreGems": [
+          "Vitality II",
+          "Cool Headed"
+        ],
+        "altGems": [],
+        "notes": "Enemies in your Presence have about 24% less Stun and 23% less Ailment Threshold. [[Vitality II]]: regenerate 2% Life per second. [[Cool Headed]]: 50% less Ignite duration on you."
+      },
+      {
+        "name": "Impurity",
+        "role": "Chaos Resistance",
+        "meta": "Spirit, level 18",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Replaces the reference's [[Arctic Armour]] (44% of Werewolf Pack Tacticians run Impurity). Chaos Resistance is 75% with it and 46% without."
+      },
+      {
+        "name": "Alchemist's Boon",
+        "role": "Flask charges",
+        "meta": "Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Passive flask charges, and your flask recovery also applies to allies in your Presence. It keeps the Life Flask, and so the Glory, flowing."
+      },
+      {
+        "name": "Infernal Cry",
+        "role": "Warcry and corpse explosions",
+        "meta": "8 second cooldown, about 5.7 with Cooldown Recovery II",
+        "coreGems": [
+          "Raging Cry",
+          "Cooldown Recovery II",
+          "Efficiency II",
+          "Mobility"
+        ],
+        "altGems": [],
+        "notes": "Empowers the next melee attacks and makes destabilised enemies Combust on death for weapon damage (about 4,000 average hit in an earlier PoB2 iteration of this starter). [[Raging Cry]]: Rage from nearby enemy Power. [[Efficiency II]]: 40% less cost. [[Mobility]]: less movement penalty."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Helmet",
+        "tier": "core",
+        "choice": "[[Alpha's Howl]] (about 58 ex) with [[Idol of Egrin]] (37 ex)",
+        "alt": "none",
+        "notes": "Grants Werewolf Pack, +60 Spirit (was +100 before 1.0.0), Cold Resistance, doubled Presence radius, Packleader. Needs 86 Dexterity."
+      },
+      {
+        "slot": "Main hand",
+        "tier": "core",
+        "choice": "[[The Hammer of Faith]] (about 105 ex), 2x [[Greater Iron Rune]]",
+        "alt": "a high physical two-handed mace",
+        "notes": "Used in weapon set 1 in one hand through [[Giant's Blood]], which triples its attribute needs: 324 Strength. 45% of Werewolf Pack Tacticians use it. +10% all Elemental Resistances."
+      },
+      {
+        "slot": "Off hand",
+        "tier": "core",
+        "choice": "Rare Omen Sceptre with ally damage, ally attack and Presence mods",
+        "alt": "sceptre with [[Primate Idol]] (3.8 div, allies deal 40% increased damage)",
+        "notes": "Weapon set 1. Gives [[Malice]] and Spirit. Rare price not checked. The reference sceptre has a crafted 'Allies deal 75-89% increased damage' mod and a desecrated attack speed mod."
+      },
+      {
+        "slot": "Body",
+        "tier": "core",
+        "choice": "[[The Brass Dome]] (about 2 ex), [[Greater Robust Rune]] + [[Greater Desert Rune]]",
+        "alt": "a high Armour rare",
+        "notes": "Lowers maximum Elemental Resistances by 5 to 10%; Dread Banner offsets it. Feeds Subjugation and Refraction. Takes no extra damage from critical hits."
+      },
+      {
+        "slot": "Belt",
+        "tier": "core",
+        "choice": "[[Meginord's Girdle]] (about 1 ex)",
+        "alt": "rare belt",
+        "notes": "10 Glory per second with a Life Flask (the PoB2 tooltip says 'used a Life Flask Recently', the 1.0.0 patch text says 'during Life Flasks'). 2 charm slots, Strength, Cold Resistance, Rage on flask end with 200+ Strength."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "core",
+        "choice": "[[Fixation of Yix]] (about 1 ex), anointed [[The Howling Primate]]",
+        "alt": "rare with life and resistances",
+        "notes": "+100 Life and ally crit and attack speed, but 50% reduced Presence area (Alpha's Howl and sceptre area compensate). Anoint: Guilt, Despair, Greed; emotion price not checked."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "starter",
+        "choice": "Rare Titan Mitts: Armour, resistances, Dexterity, [[Rune of Renown]] (about 107 ex)",
+        "alt": "[[Emergent Protection]] (16.6 div) in the socket for 2% Life regeneration from banners",
+        "notes": "The reference gloves are corrupted with a fractured Armour mod. Rare price not checked."
+      },
+      {
+        "slot": "Boots",
+        "tier": "starter",
+        "choice": "Rare Ornate Greaves: movement speed, Life, resistances, Strength, [[Greater Desert Rune]]",
+        "alt": "-",
+        "notes": "The reference boots carry a fractured Armour mod and a desecrated Lightning Resistance. Rare price not checked."
+      },
+      {
+        "slot": "Rings",
+        "tier": "starter",
+        "choice": "Topaz Ring and Amethyst Ring with Life, resistances, Strength, Dexterity",
+        "alt": "Grip of Kulemak later: random mods, the cached 1 ex is for a bad copy",
+        "notes": "The starter's 75% Resistances and 324 Strength depend on these rings. Rare price not checked."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "starter",
+        "choice": "Two Ruby jewels, one with Banner area and Glory generation",
+        "alt": "[[Pale Sovereign's Demand]] (about 10.5 div cached, random affinities)",
+        "notes": "Pale Sovereign's Demand is left out of the starter."
+      },
+      {
+        "slot": "Charms and flasks",
+        "tier": "starter",
+        "choice": "Magic Dousing charm, Stone Charm, [[Forsaken Bangle]] (about 14 ex), Life Flask, mana flask",
+        "alt": "[[For Utopia]] (about 170 ex) and [[Lavianga's Spirits]] (1.6 div)",
+        "notes": "The Life Flask is a Glory source, so keep it charged."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "All four nodes of the reference.",
         "nodes": [
           {
             "name": "Whoever Pays Best",
             "distance": "Ascendancy",
-            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+            "note": "Banners gain 5 Glory per second; Skills can store up to double their maximum Glory."
           },
           {
             "name": "A Solid Plan",
             "distance": "Ascendancy",
-            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+            "note": "Persistent Buffs have 50% less Reservation. Every Werewolf Pack Tactician takes it."
           },
           {
             "name": "Watch How I Do It",
             "distance": "Ascendancy",
-            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+            "note": "Allies in your Presence gain added Attack Damage equal to 25% of your main hand weapon's damage."
           },
           {
             "name": "Polish That Gear",
             "distance": "Ascendancy",
-            "note": "Allocated on Pivozavr__ (Werewolf Pack)."
+            "note": "Deflection equal to 20% of Armour; 100% of Evasion Rating as extra Ailment Threshold."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Banner core (campaign to maps)",
+        "goal": "Armour and the banner cluster first.",
         "nodes": [
           {
             "name": "Battle-hardened",
             "distance": "d=5",
-            "note": "20% increased Armour and Evasion Rating / Hits against you have 20% reduced Critical Damage Bonus / +5 to Strength and Dexterity"
+            "note": "20% increased Armour and Evasion; 20% reduced Critical Damage Bonus on hits against you."
+          },
+          {
+            "name": "Relentless",
+            "distance": "d=9",
+            "note": "15% increased Armour, 0.5% Life regeneration per second."
+          },
+          {
+            "name": "Bannerman",
+            "distance": "d=14",
+            "note": "Banner buffs linger 2 seconds after you leave the area. Can also be anointed (Suffering, Greed, Ire)."
+          },
+          {
+            "name": "Reinforced Rallying",
+            "distance": "d=15",
+            "note": "15% increased Banner magnitudes; placing a banner removes all damaging ailments on you (the Bleeding and Poison answer)."
+          },
+          {
+            "name": "Rallying Icon",
+            "distance": "d=15",
+            "note": "An expiring banner returns 15% of its Glory."
+          }
+        ]
+      },
+      {
+        "stage": "Level 60+ (wolves and mace)",
+        "goal": "Resistances from banners, then Giant's Blood once Strength allows.",
+        "nodes": [
+          {
+            "name": "Inspiring Leader",
+            "distance": "d=18",
+            "note": "Banners also grant +25% to all Elemental Resistances."
+          },
+          {
+            "name": "Symbol of Defiance",
+            "distance": "d=18",
+            "note": "Recover 8% of maximum Life and Mana when you place a banner."
+          },
+          {
+            "name": "Giant's Blood",
+            "distance": "d=18",
+            "note": "Two-handed mace in one hand; triples martial weapon attribute needs and halves Life from Strength. 56% take it."
+          },
+          {
+            "name": "The Howling Primate",
+            "distance": "d=24 (anoint)",
+            "note": "15% increased Presence area, Aura Skills 10% increased magnitudes. Anoint instead of pathing. 54% anoint it."
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=34",
+            "note": "One more curse, needed for two Blasphemy curses; also doubles curse activation delay."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any good two-handed mace, War Banner early, Defiance Banner when the gem is available, Meginord's Girdle at level 40 (about 1 ex). No wolves yet: Alpha's Howl needs level 61.",
+        "result": "You play a mace Tactician and learn the banner rhythm."
+      },
+      {
+        "tier": "Map entry (about 1.3 div plus rares)",
+        "items": "Alpha's Howl ~58 ex, The Hammer of Faith ~105, The Brass Dome ~2, Fixation of Yix ~1, Meginord's Girdle ~1, Forsaken Bangle ~14, Rune of Renown ~107, Idol of Egrin ~37, Greater Robust ~7, 2x Greater Desert ~2, 2x Greater Iron ~6 = about 340 ex. Supports: Arbiter's Reach ~93, Romira's Requital ~5, Daresso's Passion ~10. Total about 448 ex (cache 2027-01-01, 345 ex = 1 div). Rare sceptre, gloves, boots, rings, jewels and anoint emotions are extra and not priced.",
+        "result": "PoB2 level 92: EHP 19,145, Life 1,887, 75% to all four Resistances with banners, Spirit 193 of 281, Str 347 / 324. Buy in this order: Alpha's Howl, mace and sceptre, then rares for Strength and resistances before Giant's Blood."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Primate Idol for the sceptre (~3.8 div), For Utopia (~0.5 div), better ally mods on the sceptre.",
+        "result": "More wolf damage and a stun answer. Watch that Resistances stay capped after every swap."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "2x Perfect Iron Rune (~3.6 div), Lavianga's Spirits (~1.6 div), Pale Sovereign's Demand (~10.5 div, check the rolled affinities). Emergent Protection (~16.6 div) is a separate luxury on top.",
+        "result": "Comfort and recovery. The rune swap alone adds about 1% to wolf proxy damage, so spend on the sceptre and defences first."
+      }
+    ],
+    "dontTake": [
+      "[[Her Declaration]]: about 189 div for a support on [[Malice]].",
+      "Taking [[Giant's Blood]] before you have 324 Strength for [[The Hammer of Faith]].",
+      "Any non-Pack Companion: Packleader forbids it.",
+      "Elemental Weakness or Temporal Chains at level 17 or lower in maps.",
+      "Assuming [[Alpha's Howl]] still gives +100 Spirit: since 1.0.0 it gives +60.",
+      "Dropping [[Dread Banner]] or [[Inspiring Leader]] without replacing the Resistances they give.",
+      "Quoting Glory uptime as guaranteed: PoB2 does not simulate it."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 does not model Werewolf Pack damage, so a 20 div upgrade cannot be compared."
   }
 }

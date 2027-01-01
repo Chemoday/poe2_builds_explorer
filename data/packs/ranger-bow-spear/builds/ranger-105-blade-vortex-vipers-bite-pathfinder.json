@@ -3,8 +3,8 @@
   "id": "ranger-105-blade-vortex-vipers-bite-pathfinder",
   "legacyId": 105,
   "kind": "build",
-  "title": "Blade Vortex + Viper's Bite Dagger Poison (Pathfinder, 13%)",
-  "short": "An aura Impales everyone near you, and Blade Vortex pulls the Impales out as spinning blades that Poison.",
+  "title": "Blade Vortex Pathfinder: Viper's Bite Dagger Poison Build",
+  "short": "Channel Blade Vortex to turn Impales into orbiting blades that Poison, then stab with Viper's Bite to stack that Poison.",
   "classes": [
     "Ranger"
   ],
@@ -19,12 +19,13 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Blade Vortex 492/3,916 Pathfinder (12.6%); 94% use two daggers (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "Live ladder (poe.ninja, Softcore Trade, 2027-01-01): Viper's Bite + Blade Vortex 363 of 3,478 Pathfinders (10%). Of those 363: Rare Dagger 99%, Defiance of Destiny 88%, Pale Sovereign's Demand 67% (Moderate Virulence Affinity 62%), Ryslatha's Coil 52%. The starter here is our own cheaper version: it takes its Poison chance from [[Snakebite]] gloves instead of Pale Sovereign's Demand; that choice was not counted on the ladder. Numbers are PoB2 hit damage only: PoB2 does not apply the poisoned-blade bonuses and gives no Poison DPS. Not tested in game.",
   "tags": [
-    "Pathfinder Meta #2",
     "Poison",
     "Dual Dagger",
-    "1.0.0 New Skill"
+    "Channelling",
+    "1.0.0 New Skill",
+    "Pathfinder Meta"
   ],
   "primaryIcons": [
     "Blade Vortex",
@@ -33,6 +34,8 @@
   ],
   "keyUniques": [
     "Defiance of Destiny",
+    "Snakebite",
+    "Pale Sovereign's Demand",
     "Ryslatha's Coil"
   ],
   "entities": [
@@ -40,63 +43,77 @@
     "Blade Vortex",
     "Viper's Bite",
     "Defiance of Destiny",
+    "Snakebite",
+    "Pale Sovereign's Demand",
+    "Ryslatha's Coil",
     "Shroud",
     "Whispers of the Damned",
     "Herald of Plague",
-    "Ryslatha's Coil",
-    "Instilled Venom",
-    "Enduring Elixirs",
-    "Impale",
-    "Necrotic Poison",
-    "Durability II",
-    "Deadly Poison II",
-    "Excision",
-    "Tacati's Ire",
-    "Brutality II",
     "Blasphemy",
+    "Repulsion",
+    "Despair",
     "Verisium Manifestations",
     "Remnants of Kalguur",
-    "Repulsion",
+    "Toxic Pustules",
+    "Decompose",
+    "Impale",
+    "Deadly Poison II",
+    "Durability II",
+    "Excision",
+    "Brutality II",
+    "Tacati's Ire",
+    "Rapid Attacks II",
+    "Arakaali's Lust",
     "Overwhelming Toxicity",
     "Relentless Pursuit",
     "Running Assault",
+    "Enduring Elixirs",
+    "Instilled Venom",
     "Honed Instincts",
     "Vile Wounds",
     "Crippling Toxins",
     "Intense Dose",
     "Lasting Toxins",
-    "Path Seeker",
-    "Path of the Warrior"
+    "Idol of Thruldana",
+    "Heart of the Well"
   ],
   "flow": [
     [
-      "Blasphemy + Repulsion",
-      "Aura applies the curse and the supported [[Impale]]"
+      "Warcry",
+      "[[Whispers of the Damned]] links the pack and empowers your next attacks"
+    ],
+    [
+      "Impale",
+      "Enter with [[Shroud]] and stab with [[Viper's Bite]]; [[Repulsion]] and [[Verisium Manifestations]] add more Impales"
     ],
     [
       "Blade Vortex",
-      "Extracts Impales to create orbiting blades that Poison"
+      "Channel: each extraction removes Impales and makes a blade that orbits you"
+    ],
+    [
+      "Poisoned blades",
+      "Blades made from a Poisoned target Poison on Hit with 500% more magnitude; walk them through the pack"
     ],
     [
       "Viper's Bite",
-      "Turns regular Poison into [[Necrotic Poison]] and refreshes it; lures a serpent"
-    ],
-    [
-      "Shroud",
-      "Dash, Stealth and Blind"
+      "Stab again: regular Poison becomes Necrotic and refreshes, a big enough one lures the serpent"
     ]
   ],
   "mechanics": [
-    "[[Blade Vortex]] links are almost fixed: [[Durability II]] 98%, [[Deadly Poison II]] 98%, [[Excision]] 96% (removes an additional Impale), [[Tacati's Ire]] 95%, [[Brutality II]] 84%.",
-    "Patch 1.0.1 buffed [[Blade Vortex]]: movement penalty while channelling is 35% (was 70%), and blades last an additional hit.",
-    "Spirit: [[Blasphemy]] 97%, [[Verisium Manifestations]] 93%, [[Remnants of Kalguur]] 93%. Kills and Immobilised enemies refill Runic Ward, which both [[Repulsion]] and [[Verisium Manifestations]] spend.",
-    "Ascendancy: [[Overwhelming Toxicity]] 100%, [[Relentless Pursuit]] 98%, [[Running Assault]] 92%, [[Enduring Elixirs]] 85%. Anoint: [[Instilled Venom]] 77%.",
-    "Defence is Life with [[Defiance of Destiny]] (90%), not Evasion or ES. <b>scudfinder</b> (L97): 2,424 Life, 70% Chaos Res, only 9.8k EHP."
+    "<b>What deals the damage:</b> Poison from Blade Vortex blades, then the Necrotic Poison that [[Viper's Bite]] makes of it. The game data gives blades made from Poisoned targets <b>500% more Poison magnitude</b>, and blades <b>100% more damage for each additional Impale</b> extracted to create them. PoB2 applies neither.",
+    "<b>Average hit in PoB2, starter:</b> Viper's Bite Strike 1,478, Serpent 927, Shroud 890, one Blade Vortex blade 88, Despair 0. These are hits before Poison; the small blade hit is not the measure of the build.",
+    "<b>Where the first Poison comes from:</b> a blade only Poisons if its target was already Poisoned. The starter uses [[Snakebite]] (20-30% chance to Poison on Hit, +1 Poison). The reference uses Moderate Virulence Affinity on [[Pale Sovereign's Demand]]: its first step is 20% chance to Poison on Hit.",
+    "<b>Impale:</b> a hit that can Impale never extracts, and Blade Vortex cannot Impale, so other skills apply it. Extracting from a Poisoned target also erupts for 20% of the stored damage within 1.5 metres and adds Festering Wounds (2% more Poison effect each, up to 20).",
+    "<b>Poison rules:</b> base magnitude is 20% of the hit's Physical and Chaos damage per second for 4 seconds; Necrotic Poison does not count towards the Poison limit. [[Overwhelming Toxicity]] doubles your Poison limit and gives 50% less Poison Duration.",
+    "<b>Patch 1.0.1:</b> Blade Vortex movement penalty while channelling is 35% (was 70%); blades last one more hit and wear out 85% slower against Normal and Magic enemies (was 65%). [[Herald of Plague]] spreads to 3-5 enemies at gem levels 8-20 (was 1). 1.0.0b: Festering Wounds last 8 seconds (was 4). 1.0.0c: [[Whispers of the Damned]] can empower triggered attacks; Shroud can kill and apply ailments again, and its kills do not reset its own cooldown.",
+    "<b>Defence:</b> Life with [[Defiance of Destiny]] (recover 20-30% of missing Life before being Hit). Starter in PoB2: 2,061 Life, 7,972 EHP, Fire/Cold/Lightning 75%, Chaos 52%, maximum hit about 3,600 Physical and 7,400 Chaos."
   ],
   "caveats": [
-    "Low EHP is typical: most top characters on the ladder page show about 9–11k EHP. This is a melee-range glass build.",
-    "[[Tacati's Ire]] scales with Rage, so without a Rage source the link loses value.",
-    "This is not a bow build: it needs dagger skills from the Shadow gem pool."
+    "Thin defences: about 8k EHP on the starter and 8-10k on the three sampled ladder characters, at 1.5 metres blade orbit.",
+    "Without a source of Poison chance the blades stay plain hits: do not swap [[Snakebite]] out before [[Pale Sovereign's Demand]] with Virulence is equipped.",
+    "Bleeding and Poison bypass Energy Shield and hit Life; carry a Staunching Charm. [[Running Assault]] stops Heavy Stun only while sprinting.",
+    "Bosses without corpses and without a second source of Impales starve the blades; keep re-applying Impale.",
+    "[[Tacati's Ire]] needs Rage: it comes from [[Rage III]] on Shroud, [[Raging Cry]] and the Rage jewel."
   ],
   "profile": {
     "dmg": 4,
@@ -107,25 +124,225 @@
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja live ladder (Softcore Trade, 2027-01-01), three sampled characters, game data and a PoB2 starter",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-105-blade-vortex-vipers-bite-pathfinder.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/ranger-105-blade-vortex-vipers-bite-pathfinder.txt",
+    "buildFile": "ranger-105-blade-vortex-vipers-bite-pathfinder.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Blade Vortex",
+        "role": "Main damage",
+        "meta": "Channel · starter gem 19 · weapon set 1",
+        "coreGems": [
+          "Deadly Poison II",
+          "Durability II",
+          "Excision",
+          "Brutality II",
+          "Tacati's Ire"
+        ],
+        "altGems": [],
+        "notes": "[[Deadly Poison II]]: 100% more Poison magnitude, 30% less hit damage. [[Durability II]]: blades hit 3 more times. [[Excision]]: extracts 1 more Impale, which feeds the per-Impale blade bonus. [[Brutality II]]: 30% of damage as extra Physical, 50% less Elemental. [[Tacati's Ire]]: its Poison deals damage 2% faster per Rage. Dual wielding gives 30% more attack speed to extraction. Maximum 50 blades; they vanish if you create none for 30 seconds."
+      },
+      {
+        "name": "Viper's Bite",
+        "role": "Poison converter and serpent",
+        "meta": "Strike · starter gem 19, 297% attack damage · weapon set 1",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Deadly Poison II",
+          "Impale",
+          "Ancestral Call II",
+          "Arakaali's Lust"
+        ],
+        "altGems": [],
+        "notes": "Turns regular Poison on a Poisoned target into Necrotic and refreshes it. While dual wielding both weapons hit separately with 35% less damage. The serpent is lured when the Necrotic Poison is predicted to deal at least 10% of the Ailment Threshold and inflicts Poison with 50% more magnitude. [[Rapid Attacks II]]: 20% more attack speed. [[Impale]]: hits Impale but can never extract. [[Ancestral Call II]]: boosted once every 3 seconds. [[Arakaali's Lust]]: 8% more hit damage per Poison, up to 40%. [[Deadly Poison II]] lowers the hit by 30%."
+      },
+      {
+        "name": "Shroud",
+        "role": "Dash, Blind, Impale",
+        "meta": "Cooldown 9 s base · starter gem 19 · weapon set 1",
+        "coreGems": [
+          "Beguiling Shades",
+          "Second Wind I",
+          "Cooldown Recovery II",
+          "Rage III",
+          "Impale"
+        ],
+        "altGems": [],
+        "notes": "Dash into Stealth, leave a Shade, Blind nearby and Unique enemies. [[Second Wind I]] gives extra cooldown uses at 50% less recovery rate; [[Cooldown Recovery II]] adds 40% recovery back. [[Rage III]] gives 5 Rage on melee hit. [[Beguiling Shades]] spends a Shade to avoid detection."
+      },
+      {
+        "name": "Whispers of the Damned",
+        "role": "Warcry",
+        "meta": "Cooldown 6 s · starter gem 19, 48% of damage as extra Chaos",
+        "coreGems": [
+          "Mobility",
+          "Echoing Cry",
+          "Raging Cry",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Links up to 50 Power of enemies so Chaos damage on one drains the others and empowers attacks. [[Raging Cry]]: 4 Rage per 5 Power. [[Echoing Cry]]: two echoes, each weaker, and you must have travelled before using it again. [[Mobility]] and [[Magnified Area II]] make it easier to use while moving."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura",
+        "meta": "60 Spirit · gem 17",
+        "coreGems": [
+          "Repulsion",
+          "Cooldown Recovery II",
+          "Impale",
+          "Culling Strike II"
+        ],
+        "altGems": [],
+        "notes": "[[Repulsion]] as an aura: hitting a cursed enemy triggers an explosion that spends Runic Ward, and [[Impale]] on it feeds Blade Vortex. [[Cooldown Recovery II]] brings the curse back sooner, [[Culling Strike II]] culls rares and uniques."
+      },
+      {
+        "name": "Herald of Plague",
+        "role": "Clear: spreads Poison",
+        "meta": "30 Spirit · gem 17 (18 with its support) · weapon set 1",
+        "coreGems": [
+          "Chaos Mastery"
+        ],
+        "altGems": [],
+        "notes": "Killing a Poisoned enemy spreads its Poison to nearby ones. [[Chaos Mastery]]: +1 level."
+      },
+      {
+        "name": "Verisium Manifestations",
+        "role": "Extra Impales",
+        "meta": "30 Spirit · spends Runic Ward",
+        "coreGems": [
+          "Chain II",
+          "Rapid Attacks II",
+          "Impale",
+          "Multishot II",
+          "Dominus' Grasp"
+        ],
+        "altGems": [],
+        "notes": "Attacks summon short-lived minions for 8 seconds, limit 10; their [[Impale]] is the reason they are here. [[Chain II]] halves hit damage after chaining, [[Multishot II]] costs 25% damage."
+      },
+      {
+        "name": "Remnants of Kalguur",
+        "role": "Runic Ward fuel",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Remnant Potency",
+          "Cannibalism I"
+        ],
+        "altGems": [],
+        "notes": "Kills and Immobilises spawn Ward Remnants, which Repulsion and Manifestations spend. [[Cannibalism I]] recovers 2% Life on kill."
+      },
+      {
+        "name": "Despair",
+        "role": "Boss curse (optional)",
+        "meta": "Cast · gem 18, −47% Chaos Resistance",
+        "coreGems": [
+          "Spell Echo",
+          "Expand",
+          "Heightened Curse"
+        ],
+        "altGems": [
+          "Atziri's Allure",
+          "Doedre's Undoing"
+        ],
+        "notes": "Only 36% of the combo casts it. Use level 18 or higher: at 17 it stops at enemy level 78. It needs 137 Intelligence in this starter. [[Spell Echo]] costs 30% less cast speed. The reference adds [[Atziri's Allure]] (the curse is also reflected onto you) and [[Doedre's Undoing]]; both are left out of the starter."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon 1",
+        "tier": "Buy first",
+        "choice": "Rare Cinquedea: high Physical damage, attack speed, ailment magnitude, Life leech; [[Idol of Thruldana]]",
+        "alt": "Reference dagger with a higher Physical roll",
+        "notes": "Daggers need 69 Dexterity and 49 Intelligence. The Idol (15 ex, limit 1) adds +1 Poison and makes Poison deal damage 10% slower. Every Cinquedea extracts an additional Impale. Rare prices not checked."
+      },
+      {
+        "slot": "Weapon 2",
+        "tier": "Buy first",
+        "choice": "Rare Cinquedea: Physical damage, extra Physical, attack speed",
+        "alt": "Dagger with 'Trigger Toxic Pustule when you Poison an enemy' (a fractured mod)",
+        "notes": "Both daggers of the reference in PoB2 give 88% more Viper's Bite hit with the same EHP. The reference second dagger grants [[Toxic Pustules]] (80% of the combo use the skill); the starter does not have it. [[Astrid's Creativity]] (374 ex) is a luxury."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core of the starter",
+        "choice": "[[Snakebite]] (about 2 ex)",
+        "alt": "Rare gloves with [[Rune of Accumulation]] once Pale Sovereign is in",
+        "notes": "20-30% chance to Poison on Hit, +1 Poison, Chaos Resistance, Life regeneration. It has no elemental resistances."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "[[Defiance of Destiny]] (41 ex), anointed [[Instilled Venom]]",
+        "alt": "Rare amulet if you accept losing the recovery",
+        "notes": "88% of the combo wear it, 77% anoint Instilled Venom: 15% increased Poison Duration and 10% chance to Wither per Necrotic Poison."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Resistances",
+        "choice": "Rare Runeforged Grinning Mask: Life, Cold and Lightning Resistance, Dexterity, Runic Ward",
+        "alt": "Any rare with the same lines",
+        "notes": "Needs 63 Dexterity and 63 Intelligence. One [[Warding Rune of Reinforcement]] (7 ex)."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Spirit",
+        "choice": "Rare Runeforged Sleek Jacket: Life, +61 Spirit, resistances, Intelligence",
+        "alt": "Another Spirit chest",
+        "notes": "Spirit is 160 reserved of 161, with the campaign Spirit rewards done; you need this Spirit roll. Runes: [[Greater Desert Rune]], [[Greater Glacial Rune]], [[Warding Rune of Reinforcement]]. Needs 67 Dexterity and Intelligence."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Movement",
+        "choice": "Rare Runeforged Daggerfoot Shoes: 25% movement, Life, resistances, [[Farrul's Rune of the Chase]]",
+        "alt": "Boots with fractured 'Grants Skill: Decompose'",
+        "notes": "The reference boots grant level 18 [[Decompose]] (62% use the skill): a Necrotic Poison cloud from a corpse, so not on a corpse-less boss. The rune costs 53 ex and is limit 1."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Resistances first",
+        "choice": "Rare Utility Belt with 2 Charm Slots, Life, three elemental resistances",
+        "alt": "[[Ryslatha's Coil]] (22 ex)",
+        "notes": "In PoB2 Ryslatha gives 17% more Viper's Bite hit but EHP falls from 7,988 to 6,035, and you lose the three resistances. 52% of the combo wear it: swap once other gear covers them."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Resistances",
+        "choice": "Two rare Amethyst Rings: Life, Physical damage, resistances, Chaos Resistance, Dexterity",
+        "alt": "Rarity rings after resistances are safe",
+        "notes": "Dexterity needed is 126, Intelligence 137."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Rare Diamonds and Emeralds with ailment or Poison mods and Gain 1 Rage on Melee Hit",
+        "alt": "[[Pale Sovereign's Demand]] with Moderate Virulence; [[Heart of the Well]]",
+        "notes": "A random copy of Pale Sovereign is 3,621 ex (10.5 div); the price of a Virulence copy is not checked and is likely higher. Virulence gains steps with each equipped item that has an ailment mod. Heart of the Well (50 ex random) has four random mods; read them before buying."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "Thawing Charm and Staunching Charm",
+        "alt": "[[The Fall of the Axe]] (394 ex): Onslaught when Slowed",
+        "notes": "Freeze and Bleeding answers. Your speed already ignores Slows through [[Relentless Pursuit]]."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early notables",
+        "goal": "Damage you feel at once; distances are steps from the Ranger start.",
         "nodes": [
           {
             "name": "Honed Instincts",
             "distance": "d=5",
-            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
+            "note": "6% Attack Speed, 10% Projectile Speed, +10 Dexterity"
           },
           {
             "name": "Vile Wounds",
@@ -135,65 +352,136 @@
           {
             "name": "Crippling Toxins",
             "distance": "d=11",
-            "note": "25% increased Magnitude of Poison you inflict / 25% chance for Attacks to Maim on Hit against Poisoned Enemies"
+            "note": "25% increased Poison Magnitude; chance to Maim Poisoned enemies"
           },
           {
             "name": "Intense Dose",
             "distance": "d=11",
-            "note": "20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies"
-          },
-          {
-            "name": "Lasting Toxins",
-            "distance": "d=12",
-            "note": "40% increased Poison Duration / 10% increased Skill Effect Duration"
-          },
-          {
-            "name": "Instilled Venom",
-            "distance": "d=22 · Anoint",
-            "note": "Anoint: Fear → Despair → Suffering — 10% chance to Wither on Hit for 4 seconds per Necrotic Poison on targets / 15% increased Poison Duration"
+            "note": "20% increased chance to inflict Ailments, 15% longer damaging ailments"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (scudfinder, Pathfinder L97, chase ref: Mageblood, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b90): 9,768 EHP (2,424 Life / 91 ES, 161 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Map tree",
+        "goal": "Duration and Poison limit to offset Overwhelming Toxicity.",
         "nodes": [
           {
-            "name": "Path Seeker",
+            "name": "Lasting Toxins",
+            "distance": "d=12",
+            "note": "40% increased Poison Duration"
+          },
+          {
+            "name": "Low Tolerance",
+            "distance": "d=13",
+            "note": "60% increased Poison Magnitude on targets that are not Poisoned"
+          },
+          {
+            "name": "Stacking Toxins",
+            "distance": "d=13",
+            "note": "+1 Poison, 20% less Poison magnitude"
+          },
+          {
+            "name": "Necrosectomy",
+            "distance": "d=19",
+            "note": "15% increased Impale Magnitude per Necrotic Poison, up to 45%"
+          },
+          {
+            "name": "Building Toxins",
+            "distance": "d=20",
+            "note": "+1 Poison, 20% reduced Poison Duration"
+          },
+          {
+            "name": "Instilled Venom",
+            "distance": "d=22 · anoint",
+            "note": "Anoint it: Fear, Despair, Suffering"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy (starter)",
+        "goal": "The common choice; the reference character took a different fourth notable.",
+        "nodes": [
+          {
+            "name": "Overwhelming Toxicity",
             "distance": "Ascendancy",
-            "note": "Allocated on scudfinder (Viper's Bite)."
+            "note": "Double the number of your Poisons a target can have; 50% less Poison Duration (100% of the combo)"
           },
           {
             "name": "Relentless Pursuit",
             "distance": "Ascendancy",
-            "note": "Allocated on scudfinder (Viper's Bite)."
+            "note": "Your speed is unaffected by Slows (99%)"
           },
           {
-            "name": "Overwhelming Toxicity",
+            "name": "Running Assault",
             "distance": "Ascendancy",
-            "note": "Allocated on scudfinder (Viper's Bite)."
+            "note": "No Heavy Stun while Sprinting; 40% less movement penalty from skills (94%)"
           },
           {
-            "name": "Path of the Warrior",
+            "name": "Enduring Elixirs",
             "distance": "Ascendancy",
-            "note": "Allocated on scudfinder (Viper's Bite)."
+            "note": "Life Flask effects are not removed when Life is full and do not queue (85%). The reference scudfinder took Path Seeker (9%) instead."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with the skills you have; [[Viper's Bite]] opens at level 32, [[Blade Vortex]] at level 42. Take two daggers and [[Impale]] early. Finish the campaign quest rewards: they are part of your 161 Spirit.",
+        "result": "Daggers need 69 Dexterity and 49 Intelligence at the Cinquedea base."
+      },
+      {
+        "tier": "Map entry (about 0.5 div of named parts, plus rares)",
+        "items": "[[Defiance of Destiny]] 41 ex, [[Snakebite]] 2 ex, [[Idol of Thruldana]] 15 ex, [[Dominus' Grasp]] 30 ex, [[Farrul's Rune of the Chase]] 53 ex, two [[Warding Rune of Reinforcement]] 14 ex, two cheap resistance runes 2 ex: 157 ex, plus [[Tacati's Ire]] (3 ex): about 160 ex in total. Rare daggers and armour: prices not checked. Cache prices of 2027-01-01.",
+        "result": "PoB2 level 92 with gem level 19: 75/75/75 resistances, Chaos 52%, 7,972 EHP, attributes met, Spirit 160 of 161. Watch 126 Dexterity and 137 Intelligence."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better daggers (the biggest step), then [[Ryslatha's Coil]] (22 ex) once other gear holds the resistances, [[Atziri's Allure]] (74 ex) and [[Doedre's Undoing]] (55 ex) if you want Despair witchtoads. [[Heart of the Well]] (50 ex for a random copy).",
+        "result": "Reference daggers: 88% more Viper's Bite hit in PoB2, same EHP. Dagger prices not checked. Recheck resistances after every swap."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Pale Sovereign's Demand]] with Moderate Virulence (random copy 10.5 div) and rare gloves in place of Snakebite, [[Astrid's Creativity]] (374 ex), [[The Fall of the Axe]] (394 ex).",
+        "result": "Daggers, rare gloves, Pale Sovereign and Heart of the Well together: 122% more Viper's Bite hit, 8,182 EHP. Poison is not counted. [[Mageblood]] (about 645 div) on two sampled characters is not part of this build."
+      }
+    ],
+    "dontTake": [
+      "[[Impale]] on [[Blade Vortex]]: a hit that can Impale cannot extract.",
+      "Elemental damage supports on the physical and Poison skills: [[Brutality II]] deals 50% less Elemental Damage.",
+      "[[Chaos Inoculation]] sits 2 steps from the tree: maximum Life becomes 1 and the build is Life based.",
+      "Embrace the Night, 1 step away: you get no Spirit, so every aura and herald goes.",
+      "Eternal Youth, 1 step away: 50% less Life recovery from flasks.",
+      "[[Despair]] below gem level 18 in endgame: it no longer applies above enemy level 78.",
+      "A bow: this is a dagger build and [[Blade Vortex]] requires a Dagger."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: scudfinder",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/irvs-7729/scudfinder",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: SPIN_on_Dic_to_WIN",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/kippman16-6378/SPIN_on_Dic_to_WIN",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: BaitBuildProbably",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DTGHero-6265/BaitBuildProbably",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: scudfinder (Pathfinder L97, chase ref: Mageblood, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b90",
       "kind": "pob"
-    },
-    {
-      "label": "poe.ninja: scudfinder (Pathfinder L97)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/irvs-7729/scudfinder",
-      "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Better daggers and both Diamonds give about 2.2x hit damage; Poison not counted, dagger prices not checked."
+  }
 }
