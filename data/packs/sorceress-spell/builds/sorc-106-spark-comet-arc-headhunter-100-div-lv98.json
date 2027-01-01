@@ -3,15 +3,13 @@
   "id": "sorc-106-spark-comet-arc-headhunter-100-div-lv98",
   "legacyId": 106,
   "kind": "build",
-  "title": "Spark + Comet & Arc (Headhunter 100+ div tier, Lv98!)",
-  "short": "Clear at top speed with Spark, let flying storms follow you, and drop Comet on bosses. Built around Headhunter.",
+  "title": "Spark Disciple of Varashta: Cast on Elemental Ailment Comet",
+  "short": "Spray Spark to freeze and shock enemies while Cast on Elemental Ailment drops Comet and Living Bomb on them for you.",
   "classes": [
     "Sorceress"
   ],
   "ascendancies": [
-    "Disciple of Varashta",
-    "Chronomancer",
-    "Stormweaver"
+    "Disciple of Varashta"
   ],
   "category": "popular",
   "secondaryCategories": [
@@ -20,102 +18,132 @@
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
-  "statusNote": "OVER BUDGET: the reference characters wear Headhunter (about 315 div in the cached feed, 2026-12-28), far above the Atlas budget of about 20 div. It is a general clear-speed belt, not the mechanic of the build; a version without it has not been checked. builds.sqlite: Spark (n=3 Varashta, 3/3 Headhunter!, medEHP=26,180), Arc (n=1 L96 Headhunter), Comet (n=3). RESULT.md: Spark+Comet 83/100 (100+ div).",
+  "statusNote": "Live check 2027-01-01 (poe.ninja, Conquerors of Wraeclast, Softcore Trade): 408 of 2,153 Disciple of Varashta play Spark (19%), 194 of them with Headhunter (9% of the ascendancy). This guide is the Disciple of Varashta version without Headhunter, Uhtred's Augury or Vorana's Siege. The card's older Chronomancer and Stormweaver lines were dropped: the check does not cover them. The starter is a PoB2 calculation, not a played character; rare item prices were not checked.",
   "tags": [
-    "Over budget",
-    "Meta #6",
-    "100+ div HH",
-    "Lv98 Clear",
-    "Arc/Spark"
+    "Meta",
+    "Cast on Elemental Ailment",
+    "Chaos Inoculation",
+    "Headhunter optional"
   ],
   "primaryIcons": [
     "Spark",
     "Comet",
-    "Headhunter"
+    "Cast on Elemental Ailment"
   ],
   "keyUniques": [
-    "Vilenta's Propulsion",
-    "Morgana's Tempest",
-    "Zarokh's Refrain",
-    "Zarokh's Revolt"
+    "Lavianga's Spirits",
+    "Nascent Hope",
+    "Vilenta's Propulsion"
   ],
   "entities": [
-    "Disciple of Varashta",
-    "Chronomancer",
-    "Stormweaver",
     "Spark",
-    "Arc",
+    "Cast on Elemental Ailment",
+    "Living Bomb",
+    "Sigil of Power",
+    "Mana Tempest",
     "Comet",
-    "Headhunter",
-    "Vilenta's Propulsion",
-    "Embitter",
+    "Frost Bomb",
+    "Mana Remnants",
+    "Siphon Elements",
+    "Spellslinger",
+    "Heart of Ice",
+    "Chaos Inoculation",
+    "Sacred Rituals",
+    "Rising Tempest",
+    "Zenith II",
+    "Nascent Hope",
     "Pierce III",
-    "Lundara's Gale",
-    "Morgana's Tempest",
-    "Morrigan's Insight",
+    "Vilenta's Propulsion",
+    "Considered Casting",
+    "Freeze",
+    "Concentrated Area",
+    "Spell Cascade",
     "Vorana's Siege",
     "Uhtred's Augury",
-    "Zarokh's Refrain",
-    "Zarokh's Revolt",
-    "Splintering Ice",
-    "Doedre's Undoing",
-    "Mana Tempest",
-    "Navira's Well",
-    "Barya of Navira",
+    "Efficiency II",
+    "Heightened Curse",
+    "Cursed Ground",
+    "Prolonged Duration II",
+    "Expanse",
+    "Spell Echo",
+    "Arcane Surge",
+    "Lightning Mastery",
+    "Morgana's Tempest",
+    "Lundara's Gale",
+    "Master's Will",
+    "Atmospheric Mana",
     "Deathrattle",
-    "Blood of the Warrior",
-    "Forsaken Bangle",
-    "Blueflame Bracers",
-    "Byrnabas",
-    "Nascent Hope",
-    "Lavianga's Spirits",
-    "Pale Sovereign's Demand",
-    "Heart of the Well",
-    "Against the Darkness",
-    "Chaos Inoculation",
+    "Instruments of Power",
     "Dominion",
+    "Headhunter",
+    "Lavianga's Spirits",
+    "Heart of the Well",
+    "Prism of Belief",
+    "Pale Sovereign's Demand",
     "Elemental Equilibrium",
-    "Heavy Ammunition",
+    "Elemental Focus",
+    "Fire Inhibitor",
+    "Cold Inhibitor",
+    "Lightning Inhibitor",
+    "Mórrigan's Insight",
+    "Cold Attunement",
+    "Archon of the Storm",
+    "Overabundance I",
+    "Elemental Weakness",
+    "Frost Wall",
+    "Rapid Casting II",
+    "Cooldown Recovery II",
+    "Magnified Area II",
+    "Navira, the Last Mirage",
+    "Remnant Potency",
+    "Harmonic Remnants II",
+    "Abundant Remnants II",
+    "The Fourth Teaching",
+    "Barya of Navira",
     "Pure Energy",
-    "Raw Power",
-    "Practiced Signs",
-    "Rapid Recharge",
-    "Mana Blessing",
-    "Quicksand Hourglass",
-    "Now and Again",
-    "Footprints in the Sand",
-    "Phased Form"
+    "Dampening Shield",
+    "Melding",
+    "Echoing Frost",
+    "Endless Blizzard",
+    "Master of Hexes",
+    "Disciple of Varashta"
   ],
   "flow": [
     [
+      "Frost Bomb",
+      "Exposure; its detonation leaves a Cold Infusion for [[Spark]]"
+    ],
+    [
       "Spark",
-      "[[Vilenta's Propulsion]] + [[Pierce III]] + [[Embitter]] + [[Freeze]]"
-    ],
-    [
-      "Mana Tempest",
-      "[[Lundara's Gale]] + [[Morgana's Tempest]] (flying storms + twisters!)"
-    ],
-    [
-      "Headhunter",
-      "Speed and damage scaling in dense maps (3/3 top Spark players!)"
+      "Main button: shocks and freezes, which charges [[Cast on Elemental Ailment]]"
     ],
     [
       "Comet",
-      "[[Morrigan's Insight]] / [[Uhtred's Augury]] (or [[Zarokh's Refrain]] on Chronomancer)"
+      "Triggered, never pressed; eats the Fire Infusion left by [[Living Bomb]]"
+    ],
+    [
+      "Elemental Weakness",
+      "On rares and bosses, then [[Sigil of Power]] and [[Mana Tempest]]"
     ]
   ],
   "mechanics": [
-    "<b>Spellcasterisdead</b> ([[Disciple of Varashta]] <b>Lv98</b>): 26,180 EHP, 8,937 ES, CI, [[Headhunter]] + [[Barya of Navira]]/[[Navira's Well]], [[Spark]] (<code>Pierce III + Vilenta's Propulsion + Zenith II + Freeze</code>) + [[Mana Tempest]] (<code>Morgana's Tempest + Lundara's Gale</code>).",
-    "<b>Syxsta_Spork</b> (Lv96): 24,523 EHP, [[Deathrattle]] (20% chance to start ES Recharge on Kill!) + [[Headhunter]] + [[Uhtred's Augury]] (+2 lvl with exactly 2 other supports!) on [[Comet]]. <b>odehmoney</b> (Lv96): 27,114 EHP, [[Headhunter]] + [[Blood of the Warrior]] + [[Elemental Equilibrium]].",
-    "<b>Triggerdeezcometnutz</b> ([[Arc]] Lv96): 24,649 EHP, 8,528 ES, [[Headhunter]] + [[Lundara's Gale]] + [[Vorana's Siege]]. <b>IdoItAllTheTime</b> ([[Chronomancer]] [[Comet]] Lv92): [[Zarokh's Refrain]] + [[Zarokh's Revolt]] + [[Splintering Ice]] + [[Doedre's Undoing]]."
+    "<b>Damage split</b> (PoB2, level 92 starter, average of one hit, not DPS): [[Comet]] 65,946, or 125,443 Fire-Infused; [[Living Bomb]] about 29,100; [[Spark]] 7,395 per spark, or 28,894 Cold-Infused. [[Frost Bomb]] itself hits for 14,583. Elemental Exposure from Frost Bomb is counted in these numbers. Comet is the boss damage; Spark clears packs and charges the trigger.",
+    "<b>Trigger</b>: [[Cast on Elemental Ailment]] gains 10 Energy per enemy Power on a Freeze, 1 on a Shock, and Energy from Ignite scaled by how big the Ignite is (that scaling was fixed in 1.0.0). It needs 10 maximum Energy per 0.1 s of base cast time of the socketed spells; [[Comet]] alone (2.4 s) adds 240. PoB2 does not know the trigger rate.",
+    "<b>Infusions</b>: [[Frost Bomb]] leaves a Cold Infusion ([[Spark]] turns it into a circle of sparks), [[Living Bomb]] leaves a Fire Infusion ([[Comet]] turns it into a larger fire and ice blast). Since 1.0.0c a Remnant collected from any distance disappears if you move very far away.",
+    "<b>Budget of the character</b>: Spirit reservations are [[Cast on Elemental Ailment]] 100, [[Mana Remnants]] 30 and [[Siphon Elements]] 30 before supports (190 of 192 in PoB2). Int 147 comes from [[Frost Bomb]] level 19; Str 30 and Dex 10 from supports. Everything is used in weapon set 1 except [[Sigil of Power]] and the curse.",
+    "<b>Odd mods on the reference items</b>: granted [[Spellslinger]] (amulet) and [[Heart of Ice]] (body), Marksman modifiers on gloves (special rune), crafted cast speed and extra Cold hybrids on staff and focus, fractured and desecrated mods. None is required by the starter.",
+    "<b>Defence</b>: [[Chaos Inoculation]], 9,344 Energy Shield, PoB2 EHP 27,372, maximum physical hit 9,875. [[Sacred Rituals]] adds 60% of current Energy Shield to Armour."
   ],
   "caveats": [
-    "<b>100+ div entry threshold</b> ([[Headhunter]] + a <code>+All Spell</code> staff; the <code>+Cold</code> staff from [[Ice Nova]] does NOT work!).",
-    "In <code>RESULT.md</code>, <code>ArcNova</code> (85.5/100) is called \"very piano\" by its own author, and <code>Spark + Comet</code> (83/100) only comes alive with [[Headhunter]] and Lineage gems."
+    "Spark projectiles fired together hit the same target at most once per second (1.0.0, was 0.66 s), so more sparks do not mean more boss damage.",
+    "All numbers are average hits: trigger rate, [[Spark]] overlap and [[Rising Tempest]] stacks are not modelled, and [[Zenith II]] is not counted by PoB2 here.",
+    "Maximum Life is 1: take [[Chaos Inoculation]] only once your Energy Shield is high.",
+    "Spirit is 190 of 192 in PoB2: losing Spirit on the body or amulet turns off a reservation.",
+    "Bleeding: immune through [[Chaos Inoculation]]. Freeze: boots suffix plus [[Nascent Hope]]. Stun: body Stun Threshold suffix plus a charm. Physical hits above about 9.9k still kill."
   ],
   "profile": {
     "dmg": 3,
-    "surv": 3,
+    "surv": 4,
     "clear": 4,
     "boss": 3,
     "budget": 3,
@@ -125,106 +153,373 @@
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-106-spark-comet-arc-headhunter-100-div-lv98.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/sorc-106-spark-comet-arc-headhunter-100-div-lv98.txt",
+    "buildFile": "sorc-106-spark-comet-arc-headhunter-100-div-lv98.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Spark",
+        "role": "Main button: clear and ailments",
+        "meta": "Weapon set 1. Hold it while moving between packs.",
+        "coreGems": [
+          "Pierce III",
+          "Vilenta's Propulsion",
+          "Zenith II",
+          "Considered Casting",
+          "Freeze"
+        ],
+        "altGems": [
+          "Rising Tempest"
+        ],
+        "notes": "[[Pierce III]] pierces any number of targets (drawback: 20% less damage per enemy pierced). [[Vilenta's Propulsion]] (7 ex): 75% of cast speed changes also apply to projectile speed. [[Zenith II]]: 30% more damage above 90% Mana, so keep Mana high. [[Considered Casting]]: 35% more damage, 15% less cast speed. [[Freeze]]: 50% more Freeze buildup. [[Rising Tempest]] instead of Considered Casting measured -26% in PoB2, but PoB2 gave it no stacks."
+      },
+      {
+        "name": "Cast on Elemental Ailment",
+        "role": "Trigger: holds Comet and Living Bomb",
+        "meta": "Spirit skill, gem available from level 59. Never pressed.",
+        "coreGems": [
+          "Concentrated Area",
+          "Spell Cascade",
+          "Rising Tempest"
+        ],
+        "altGems": [
+          "Elemental Focus",
+          "Vorana's Siege",
+          "Uhtred's Augury"
+        ],
+        "notes": "[[Concentrated Area]]: more area damage, smaller area (+4.8% Comet over Elemental Focus in PoB2). [[Spell Cascade]]: one extra hit to each side of the target along a random axis, allowed on [[Living Bomb]] since 1.0.0c. Drawback: 30% less damage and 20% less area, so on a single boss you pay for coverage. [[Rising Tempest]]: 12% more Elemental damage per element type used in the past 8 s. Upgrades: [[Vorana's Siege]] (16.5 div: 35% more area, 25% more hit damage against Isolated targets, was 20% before 1.0.0). [[Uhtred's Augury]] (27.3 div) gives +2 levels only with exactly two other supports; Cascade + Vorana + Uhtred measured +6.4% Comet."
+      },
+      {
+        "name": "Comet",
+        "role": "Boss damage (socketed in the trigger)",
+        "meta": "Average hit 65,946; 125,443 with a Fire Infusion.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Since 1.0.0 the base cast time is 2.4 s (was 1 s plus 1 s total cast time), so it costs the trigger a lot of Energy. It is triggered, so you never stand and cast it."
+      },
+      {
+        "name": "Living Bomb",
+        "role": "Second triggered spell and Fire Infusion source",
+        "meta": "Average hit about 29,100.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Plants a seed that explodes after the enemy takes damage equal to 200% of its Ailment Threshold, or dies. One active seed."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure and Cold Infusion",
+        "meta": "Gem level 19: level 17 stops working above enemy level 78.",
+        "coreGems": [
+          "Spell Cascade",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Overabundance I"
+        ],
+        "notes": "Average hit 14,583; its Exposure is counted in all damage numbers of this guide. 6 s cooldown, 4 s until detonation, 30% Elemental Exposure rising by 2% per pulse to 50%. [[Spell Cascade]] covers more ground; [[Efficiency II]] 40% less cost. Most players put it in Spellslinger, which comes from a special amulet; without it, cast it yourself."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse on rares and bosses",
+        "meta": "Bind to weapon set 2 for the curse passives. Gem level 19.",
+        "coreGems": [
+          "Heightened Curse",
+          "Cursed Ground",
+          "Efficiency II",
+          "Prolonged Duration II",
+          "Expanse"
+        ],
+        "altGems": [],
+        "notes": "[[Heightened Curse]]: 25% stronger. [[Cursed Ground]]: leaves a cursing area. [[Prolonged Duration II]]: 35% longer. [[Expanse]]: 100% more area but an 8 s cooldown. Base duration is 8.4 to 9 s at gem levels 7 to 20 since 1.0.0."
+      },
+      {
+        "name": "Frost Wall",
+        "role": "Blocker and Freeze",
+        "meta": "3 s cooldown, one use since 1.0.0 (was 3 uses and 5 s).",
+        "coreGems": [
+          "Spell Cascade",
+          "Rising Tempest",
+          "Considered Casting",
+          "Freeze",
+          "Spell Echo"
+        ],
+        "altGems": [],
+        "notes": "Average hit 14,096. Cascade and [[Spell Echo]] (30% less cast speed, one Echo) place more crystals; Considered Casting 35% more damage; Freeze 50% more buildup. Consumes a Lightning Infusion if you have one."
+      },
+      {
+        "name": "Sigil of Power",
+        "role": "Boss buff",
+        "meta": "Weapon set 2, granted by the Chiming Staff (level 18).",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Rapid Casting II",
+          "Cooldown Recovery II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Stand in it and spend Mana to raise its stages (maximum 4). 10 s cooldown. The supports make it longer, faster to cast, more often and larger."
+      },
+      {
+        "name": "Mana Tempest",
+        "role": "Boss steroid",
+        "meta": "Weapon set 1. Drop it under yourself and stay inside.",
+        "coreGems": [
+          "Arcane Surge",
+          "Lightning Mastery",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Morgana's Tempest",
+          "Lundara's Gale"
+        ],
+        "notes": "Empowers Mana spells but drains Mana; it ends if you leave it or run dry. [[Arcane Surge]]: Mana regeneration and cast speed after heavy spending. [[Lightning Mastery]]: +1 level. [[Efficiency II]]: 40% less cost. [[Morgana's Tempest]] (25 ex, lost its 35% less damage in 1.0.0) and [[Lundara's Gale]] (price not in the cache) add twisters on the reference player; neither is in the starter."
+      },
+      {
+        "name": "Navira, the Last Mirage",
+        "role": "Command minion from Barya of Navira",
+        "meta": "Use its Command skill when it is up.",
+        "coreGems": [
+          "Master's Will"
+        ],
+        "altGems": [],
+        "notes": "An invulnerable Water Djinn that only acts when commanded, giving restorative blessings. [[Master's Will]]: 80% faster Command cooldown recovery."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Spirit: Mana sustain",
+        "meta": "Reservation 30 base.",
+        "coreGems": [
+          "Remnant Potency",
+          "Harmonic Remnants II",
+          "Abundant Remnants II"
+        ],
+        "altGems": [],
+        "notes": "Remnants 25% stronger, collected from 60% further, 35% chance of an extra one."
+      },
+      {
+        "name": "Siphon Elements",
+        "role": "Spirit: sustain",
+        "meta": "Reservation 30 base.",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Atmospheric Mana",
+          "Harmonic Remnants II"
+        ],
+        "altGems": [],
+        "notes": "[[Atmospheric Mana]] lets casts and triggers continue for a short time after you hit Low Mana."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set 1: staff",
+        "tier": "Buy first",
+        "choice": "Gelid Staff: +2 to all Spell Skills, 72% more Spell Damage, 46% extra Cold, cast speed, Freeze buildup",
+        "alt": "+3 Lightning Spell Skills: Spark +14%, Comet -23.5%",
+        "notes": "A +3 Cold staff gives Comet +13.7% and Spark -22.4%. The base grants Freezing Shards, which you do not need (the reference player links two supports to it; the starter leaves them out)."
+      },
+      {
+        "slot": "Weapon set 1: focus",
+        "tier": "Core",
+        "choice": "Tasalian Focus: +1 Spell Skills, Energy Shield, Spell Damage, resistance",
+        "alt": "[[Deathrattle]] (1 ex): 20% chance to start ES Recharge on kill",
+        "notes": "[[Instruments of Power]] allows it with a staff at 50% reduced bonuses. Needs Int 115."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Core",
+        "choice": "Chiming Staff: +3 Lightning Spell Skills, Mana",
+        "alt": "Any cheap Chiming Staff",
+        "notes": "Only there for [[Sigil of Power]] and the curse passives."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Buy first",
+        "choice": "Enlightened Robe: Energy Shield, +52 Spirit, Fire/Lightning/Cold as needed, Stun Threshold",
+        "alt": "Heart of Ice mod (14% of Spark players)",
+        "notes": "Needs Int 121. Spirit is mandatory."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Buy first",
+        "choice": "Crimson Amulet: +40 Spirit, +1 Spell Skills, Energy Shield; anoint [[Dominion]]",
+        "alt": "Amulet granting [[Spellslinger]] (64% of Spark players; price not checked)",
+        "notes": "Dominion recipe: Distilled Contempt, Suffering, Isolation (price not checked)."
+      },
+      {
+        "slot": "Helmet, Gloves, Boots",
+        "tier": "Core",
+        "choice": "Energy Shield rares with resistances; 25% Movement Speed and reduced Freeze Duration on boots",
+        "alt": "Gloves with Marksman projectile mods (special rune, not priced)",
+        "notes": "Int 107 / 101 / 101. Iron runes add 18% Energy Shield each."
+      },
+      {
+        "slot": "Rings and Belt",
+        "tier": "Core",
+        "choice": "Mana, cast speed, resistances; Heavy Belt with 2 charm slots",
+        "alt": "[[Headhunter]] (260.8 div) is a luxury, never required",
+        "notes": "CI makes Chaos Resistance useless; spend suffixes elsewhere."
+      },
+      {
+        "slot": "Flasks and Charms",
+        "tier": "Cheap",
+        "choice": "[[Nascent Hope]] (9 ex), a Stun charm, ordinary Mana Flask",
+        "alt": "[[Lavianga's Spirits]] (1.6 div), used by 75%",
+        "notes": "Lavianga gives constant Mana recovery at 70-80% reduced amount. Add it once Mana runs dry."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Later",
+        "choice": "Rare Sapphires: Spell Damage, maximum Energy Shield, cast speed (+6% Comet, +2.3k EHP)",
+        "alt": "[[Heart of the Well]] (79%; from 50 ex for a random copy), [[Prism of Belief]] +Spark levels, [[Pale Sovereign's Demand]] (from 10.5 div, random copy)",
+        "notes": "Random unique jewels: the cached price is a bad roll."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Ascendancy",
+        "goal": "Order that most Spark players share",
+        "nodes": [
+          {
+            "name": "Instruments of Power",
+            "distance": "Ascendancy",
+            "note": "You can equip a Focus while wielding a Staff; 50% reduced bonuses gained from equipped Focus (1.0.0 also halves its augments)."
+          },
+          {
+            "name": "The Fourth Teaching",
+            "distance": "Ascendancy",
+            "note": "40% more Energy Shield Recharge Rate on Low Energy Shield; -1 second to base Recharge delay."
+          },
+          {
+            "name": "Sacred Rituals",
+            "distance": "Ascendancy",
+            "note": "60% of current Energy Shield is added to Armour."
+          },
+          {
+            "name": "Barya of Navira",
+            "distance": "Ascendancy",
+            "note": "With Navira's Well on the reference path. 46% take Barya of Navira, 44% Baryanic Leylines (40% more Time-Lost jewel radius)."
+          }
+        ]
+      },
+      {
+        "stage": "Early tree",
+        "goal": "Energy Shield and Mana first",
         "nodes": [
           {
             "name": "Pure Energy",
             "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "note": "30% increased maximum Energy Shield, +10 Intelligence."
           },
           {
-            "name": "Raw Power",
-            "distance": "d=5",
-            "note": "20% increased Spell Damage / +10 to Intelligence"
-          },
-          {
-            "name": "Practiced Signs",
+            "name": "Dampening Shield",
             "distance": "d=7",
-            "note": "8% increased Cast Speed"
+            "note": "28% Energy Shield and Stun Threshold from Energy Shield."
           },
           {
-            "name": "Rapid Recharge",
-            "distance": "d=7",
-            "note": "12% increased Energy Shield Recharge Rate / 12% faster start of Energy Shield Recharge"
-          },
-          {
-            "name": "Mana Blessing",
-            "distance": "d=8",
-            "note": "+20 to maximum Mana / 20% increased Mana Regeneration Rate"
-          },
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased maximum Energy Shield, 10% reduced maximum Mana."
+          }
+        ]
+      },
+      {
+        "stage": "Maps",
+        "goal": "CI and the ailment package",
+        "nodes": [
           {
             "name": "Chaos Inoculation",
             "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+            "note": "Maximum Life 1; immune to Chaos Damage and Bleeding."
+          },
+          {
+            "name": "Echoing Frost",
+            "distance": "d=11, weapon set 1",
+            "note": "30% increased Elemental Damage if you've Chilled an enemy recently."
+          },
+          {
+            "name": "Endless Blizzard",
+            "distance": "d=17",
+            "note": "+1 to Level of all Cold Skills."
+          },
+          {
+            "name": "Archon of the Storm",
+            "distance": "d=19",
+            "note": "Elemental Archon after spending 100% of maximum Mana. Required for the Dominion anoint to do anything."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (IdoItAllTheTime, Chronomancer L92)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b1b): 159,313 Combined DPS, 19,259 EHP (1 Life / 5,659 ES, 147 Spirit).",
+        "stage": "Anoint and weapon set 2",
+        "goal": "Finish",
         "nodes": [
           {
-            "name": "Quicksand Hourglass",
-            "distance": "Ascendancy",
-            "note": "Allocated on IdoItAllTheTime (Comet)."
+            "name": "Dominion",
+            "distance": "Anoint",
+            "note": "66% less effect of Archon buffs, but no recovery period after losing one. PoB2 shows no change for it."
           },
           {
-            "name": "Now and Again",
-            "distance": "Ascendancy",
-            "note": "Allocated on IdoItAllTheTime (Comet)."
-          },
-          {
-            "name": "Footprints in the Sand",
-            "distance": "Ascendancy",
-            "note": "Allocated on IdoItAllTheTime (Comet)."
-          },
-          {
-            "name": "Phased Form",
-            "distance": "Ascendancy",
-            "note": "Allocated on IdoItAllTheTime (Comet)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Pure Energy",
-            "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "name": "Master of Hexes",
+            "distance": "d=16, weapon set 2",
+            "note": "18% increased Curse Magnitudes, 25% reduced Curse Duration."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with [[Spark]], [[Frost Bomb]] and [[Living Bomb]]; add [[Comet]] from level 42 and [[Cast on Elemental Ailment]] from level 59. Keep Life, not CI.",
+        "result": "Manual casting until the trigger and Spirit are available. This stage is not calculated."
+      },
+      {
+        "tier": "Map entry (unique and support cost about 16 ex, runes about 29 ex)",
+        "items": "Rare staff, +Spirit body and amulet, Energy Shield rares, [[Nascent Hope]] 9 ex, [[Vilenta's Propulsion]] 7.4 ex. Watch Int 147 (Frost Bomb 19) and 75% Fire, Cold, Lightning. Rare prices not checked.",
+        "result": "PoB2 level 92: ES 9,344, EHP 27,372, resistances 75/75/75, Spirit 190/192. Before level 92, expect less."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Lavianga's Spirits]] 1.6 div, [[Morgana's Tempest]] 25 ex, better staff and focus (price not checked), a [[Heart of the Well]] with a useful roll.",
+        "result": "Mana sustain first; not calculated."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Vorana's Siege]] 16.5 div, or a [[Pale Sovereign's Demand]] from 10.5 div; not both.",
+        "result": "Vorana adds area and damage against Isolated bosses; PoB2 did not tick Isolated, so no number. [[Uhtred's Augury]] and [[Headhunter]] are above this budget."
+      }
+    ],
+    "dontTake": [
+      "[[Elemental Equilibrium]]: it swaps which Infusion each element creates, breaking the Frost Bomb to Spark and Living Bomb to Comet loop.",
+      "[[Elemental Focus]] on [[Spark]]: no ailments, so the trigger starves.",
+      "[[Fire Inhibitor]], [[Cold Inhibitor]] or [[Lightning Inhibitor]]: they stop Infusions from being consumed.",
+      "[[Mórrigan's Insight]] on Spark or Comet: it consumes Freeze and cannot freeze.",
+      "[[Cold Attunement]] on [[Spark]]: 50% less Lightning damage.",
+      "A [[Dominion]] anoint without [[Archon of the Storm]] or another Archon source.",
+      "[[Uhtred's Augury]] with one or three other supports: it needs exactly two."
+    ]
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: IdoItAllTheTime (Chronomancer L92)",
-      "url": "https://poe.ninja/poe2/pob/34b1b",
-      "kind": "pob"
-    },
-    {
-      "label": "poe.ninja: Spellcasterisdead (Disciple of Varashta L98)",
+      "label": "poe.ninja: Spellcasterisdead",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/tannoobkod-2311/Spellcasterisdead",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: Syxsta_Spork (Disciple of Varashta L96)",
+      "label": "poe.ninja: odehmoney",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ODEH2-1808/odehmoney",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Syxsta_Spork",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Syxsta-5715/Syxsta_Spork",
       "kind": "ninja"
+    },
+    {
+      "label": "Proximate PoB2: IdoItAllTheTime (Chronomancer L92)",
+      "url": "https://poe.ninja/poe2/pob/34b1b",
+      "kind": "pob"
     },
     {
       "label": "poe.ninja: Triggerdeezcometnutz (Disciple of Varashta L96)",
@@ -236,5 +531,12 @@
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Gomilka-5682/IdoItAllTheTime",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth sits in rare gear levels and expensive Lineage supports."
+  },
+  "detailLevel": "full"
 }

@@ -1,0 +1,799 @@
+{
+  "ascendancy": "Duelist2",
+  "author": "PoE2 Build Atlas",
+  "description": "Raise a Shield Wall, shatter it with a warcry and let your Squire fight. Strength gives you both Life and Energy Shield. The in-game planner does not support meta gems, so add these yourself: Blasphemy with Elemental Weakness.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nOrnate Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{12% reduced Charm Charges used}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{+246 to Armour}\n<rgb(136, 136, 255)>{+29 to Strength}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Necromancer's Ultimate Life Flask of the Chemist}}\n\n<rgb(136, 136, 255)>{Grants 76% of Life Recovery to Minions}\n<rgb(136, 136, 255)>{32% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Bubbling Transcendent Mana Flask of the Mixologist}}\n\n<rgb(136, 136, 255)>{28% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{21% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Sanguis Heroum\nStaunching Charm}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}\n<rgb(136, 136, 255)>{Gains 0.17 Charges per Second}\n<rgb(136, 136, 255)>{Creates Consecrated Ground on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Aegis Aurora\nDeified Crest Shield}}\n\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{250% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{+5% to Maximum Cold Resistance}\n<rgb(136, 136, 255)>{+23% to all Elemental Resistances}\n<rgb(136, 136, 255)>{Recover Energy Shield equal to 2% of Armour over 4 seconds when you Block}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Hallowed Monarch\nLavish Crown}}\n\n<rgb(184, 218, 241)>{Bonded: 20% increased Area of Effect of Curses}\n<rgb(184, 218, 241)>{Enemies you Curse take 6% increased Damage}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Holyflame Link}\n<rgb(136, 136, 255)>{209% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{+13 to all Attributes}\n<rgb(136, 136, 255)>{+15% to all Elemental Resistances}\n<rgb(136, 136, 255)>{54% increased Light Radius}\n<rgb(136, 136, 255)>{On Killing a Rare monster, a random Linked Minion gains its Modifiers for 71.4 seconds}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Geofri's Sanctuary\nRevered Vestments}}\n\n<rgb(184, 218, 241)>{+13% to Chaos Resistance}\n<rgb(136, 136, 255)>{Immune to Curses}\n<rgb(136, 136, 255)>{175% increased Armour}\n<rgb(136, 136, 255)>{+15% to all Elemental Resistances}\n<rgb(136, 136, 255)>{Your maximum Energy Shield is equal to 250% of your Strength}\n<rgb(136, 136, 255)>{Maximum Energy Shield cannot be Converted}\n<rgb(136, 136, 255)>{Regenerate 2 Life per second for every 10 Intelligence}\n<rgb(136, 136, 255)>{Zealot's Oath}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nOrnate Mitts}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Dexterity}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{74% increased Armour}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+29 to Dexterity}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nChronal Sceptre}}\n\n<rgb(184, 218, 241)>{Allies in your Presence have 20% increased Attack Speed}\n<rgb(184, 218, 241)>{Bonded: 20% increased Skill Speed while Shapeshifted}\n<rgb(136, 136, 255)>{Grants Skill: Transience}\n<rgb(136, 136, 255)>{Allies in your Presence deal 9 to 17 added Attack Physical Damage}\n<rgb(136, 136, 255)>{+1 to Level of all Minion Skills}\n<rgb(136, 136, 255)>{Allies in your Presence deal 8 to 13 added Attack Cold Damage}\n<rgb(136, 136, 255)>{Allies in your Presence have 12% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{Allies in your Presence have 9% increased Attack Speed}\n<rgb(136, 136, 255)>{+26 to Intelligence}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nOrnate Greaves}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{74% increased Armour}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Gigantic Following}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{35% increased Armour}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{+13% to all Elemental Resistances}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Shield Wall Knight: Geofri's Sanctuary Strength Squire Build",
+  "passives": [
+    {
+      "id": "armour22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes8_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength37",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour46",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength75",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions41",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes101",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_regeneration25",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield25",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes103",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes59_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions7",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength76",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity81",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions3_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions56",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength84",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes82",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Small1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions53",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity12_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 1322,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Notable6",
+      "variant_effect_id": 21650,
+      "weapon_set": 0
+    },
+    {
+      "id": "strength104",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Notable9",
+      "variant_effect_id": 48839,
+      "weapon_set": 0
+    },
+    {
+      "id": "auras21",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions64",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength83",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_two_companions",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity79",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions8",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes2",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion2",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1964",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes6",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras23",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions18",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_regeneration17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity77",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions19_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength82",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Small2",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold24_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity51",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_regeneration24",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "id": "block22",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes107",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions11",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions65",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes85",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions61",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity76",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes9",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity64",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength106",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength85",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "auras20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity82_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes36",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour48",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions60",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes6",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions63",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Notable10_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength81",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity85_",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength102",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes20-",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity52",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength73",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions21",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions67",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour47",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes14",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold14",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour32",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity55",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes7",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "companions66",
+      "weapon_set": 0
+    },
+    {
+      "id": "block18",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions9",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength34",
+      "weapon_set": 0
+    },
+    {
+      "id": "block21",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity13",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions62__",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes10",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions52",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity80",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity75",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions10",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist2Start",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes30_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes19",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength71",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions69",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield21",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes100_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength36",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes37",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions51",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour49",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemShieldWall",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemHeavySwing"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemDaressosPassion",
+        "Metadata/Items/Gems/SupportGemMobility",
+        "Metadata/Items/Gems/SupportGemGloriousCarnage"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Both | Socket into Blasphemy",
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemHexBloom",
+        "Metadata/Items/Gems/SupportGemLightningMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemIntimidate"
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemElementalArmy",
+        "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+        "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+        "Metadata/Items/Gem/SupportGemRomirasRequital"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemResonatingShield",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemUruksSmelting",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gem/SupportGemSteadfastTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed"
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gems/SkillGemCulturalBannerKarui",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemFireInfusion",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemFireExposure",
+        "Metadata/Items/Gem/SupportGemStripAway",
+        "Metadata/Items/Gems/SupportGemUnstableGround"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gems/SkillGemAscendancySquireCompanion",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 1 | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemTransience"
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemShieldBlock"
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gem/SkillGemHolyflameLink",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+        "Metadata/Items/Gems/SupportGemFireMastery"
+      ]
+    }
+  ]
+}

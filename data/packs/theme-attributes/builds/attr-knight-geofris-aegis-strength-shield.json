@@ -3,8 +3,8 @@
   "id": "attr-knight-geofris-aegis-strength-shield",
   "legacyId": null,
   "kind": "build",
-  "title": "Strength Becomes Energy Shield",
-  "short": "One stat gives a Knight both Life and Energy Shield, and every Block restores part of that shield.",
+  "title": "Shield Wall Knight: Geofri's Sanctuary Strength Squire Build",
+  "short": "Raise a Shield Wall, shatter it with a warcry and let your Squire fight. Strength gives you both Life and Energy Shield.",
   "classes": [
     "Duelist"
   ],
@@ -18,77 +18,109 @@
   "round": "TH1",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "League Meta: 2,661 of 20,294 Knights (13.1%) wear Geofri's Sanctuary, 1,919 of them with Aegis Aurora (poe.ninja, 2026-12-29). 2 opened. Cached prices: Geofri's Sanctuary 1 ex, Aegis Aurora 30 ex.",
+  "statusNote": "League Meta. poe.ninja, 2027-01-01: of 24,345 Knights, 1,582 (6.5%) wear [[Geofri's Sanctuary]] with [[Aegis Aurora]]; 1,267 (5.2%) combine the chest with [[Shield Wall]]. The starter is calculated in PoB2, not played. Squire damage is not calculated at all. Rare prices and Trade2 not checked.",
   "tags": [
     "League Meta",
     "Strength",
     "Block",
-    "Energy Shield"
+    "Energy Shield",
+    "Squire",
+    "Shield Wall"
   ],
   "primaryIcons": [
     "Geofri's Sanctuary",
     "Aegis Aurora",
     "Shield Wall",
-    "Polymathy"
+    "Summon Squire"
   ],
   "keyUniques": [
     "Geofri's Sanctuary",
-    "Aegis Aurora"
+    "Aegis Aurora",
+    "The Hallowed Monarch"
   ],
   "entities": [
     "Duelist",
     "Knight",
     "Geofri's Sanctuary",
     "Aegis Aurora",
+    "The Hallowed Monarch",
     "Shield Wall",
-    "Polymathy",
+    "Intimidate",
+    "Resonating Shield",
+    "Summon Squire",
+    "Sunder",
+    "War Banner",
+    "Karui Standard",
+    "Holyflame Link",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Time of Need",
+    "Transience",
     "Zealot's Oath",
     "Astramentis",
+    "Against the Darkness",
+    "Crown of Eyes",
+    "Irongrasp",
+    "Trampletoe",
+    "Brutus' Lead Sprinkler",
+    "The Master's Reach",
+    "Sanguis Heroum",
+    "Rite of Passage",
     "Trusted Kinship",
-    "Blade Catcher",
-    "Beef",
-    "Nourishing Ally",
-    "Emergency Aid",
+    "Sturdy Ally",
+    "Polymathy",
     "Gigantic Following",
     "Bannerlord",
     "Esteemed Mentor",
     "Lead the Crusade",
-    "Righteous Bastion"
+    "Righteous Bastion",
+    "Uruk's Smelting",
+    "Daresso's Passion",
+    "Romira's Requital",
+    "Soul Core of Tacati"
   ],
   "flow": [
     [
       "Strength",
-      "+2 Life per point, always"
-    ],
-    [
-      "[[Geofri's Sanctuary]]",
-      "Maximum Energy Shield = 200-300% of Strength"
+      "+2 Life per point, and Energy Shield through the chest"
     ],
     [
       "[[Aegis Aurora]]",
-      "Every Block recovers 2% of Armour as Energy Shield"
+      "Block recovers Energy Shield; shield Armour feeds [[Shield Wall]]"
     ],
     [
-      "[[Shield Wall]]",
-      "Damage comes from the shield, not from the stat"
+      "[[Shield Wall]] + [[Intimidate]]",
+      "Raise the wall, then shatter it with the warcry"
+    ],
+    [
+      "[[Summon Squire]]",
+      "Gains your Strength through [[Sturdy Ally]] and fights beside you"
     ]
   ],
   "mechanics": [
-    "300 Strength is 600 Life and 600-900 Energy Shield at the same time. No other body armour pays twice for one attribute.",
-    "[[Geofri's Sanctuary]] also gives 150-200% increased Armour, +1% to all maximum Elemental Resistances and [[Zealot's Oath]]: Life Regeneration goes to Energy Shield instead.",
-    "Sir_Tomnus (37.9k EHP) and Fubgun__CL (64.7k EHP) add [[Astramentis]], [[Polymathy]] and [[Trusted Kinship]] for two extra companions."
+    "[[Geofri's Sanctuary]] sets maximum Energy Shield to 200-300% of your Strength. Strength also gives +2 Life per point. The starter has 552 Strength, 3,172 Life and 1,380 Energy Shield (roll 250%).",
+    "The chest grants [[Zealot's Oath]]: only <b>excess</b> Life Regeneration goes to Energy Shield, and Energy Shield does not Recharge. Your main refill is [[Aegis Aurora]]: every Block recovers 2% of Armour as Energy Shield over 4 seconds.",
+    "[[Shield Wall]] adds 5-7 Physical damage per 15 Armour on the shield, deals 100% more damage when your own skills destroy it and 80% less if something else destroys it within 0.5 seconds. Only your Slams, Warcries and Shield Charge shatter it instantly.",
+    "PoB2 damage of the starter: [[Shield Wall]] 7,966 average per hit, [[Resonating Shield]] 987 per hit, the Plague Harvester beast 3,853 per second. These are not one DPS total: wall segments, overlap, warcry cooldown and the Squire are not modelled, and it is not verified that the wall figure includes the 100% more.",
+    "Where Strength may turn into damage is the Squire. It gains 25 of an Attribute per socketed gem that needs it (doubled for single-Attribute gems), and [[Sturdy Ally]] gives Companions your Strength. Most players equip [[Irongrasp]] (Iron Will: 1% increased Spell damage per 2 Strength) with [[Crown of Eyes]] (Spell damage also applies to Attacks). This comes from the item texts; PoB2 cannot check it.",
+    "<b>Rotation:</b> [[War Banner]] when Glory is full, [[Shield Wall]], then [[Intimidate]] to shatter it; channel [[Resonating Shield]] while the warcry is on cooldown. The Squire and the beast attack on their own.",
+    "<b>Spirit and attributes:</b> 196 of 200 reserved. Requirements: 147 Strength ([[Shield Wall]] 19), 147 Dexterity (companion gem), 137 Intelligence ([[Elemental Weakness]] 18); the starter has 552, 152 and 143.",
+    "<b>Defence:</b> 75/80/75 Elemental and 59% Chaos Resistance, about 28.5k EHP in PoB2 without counting block recovery. Bleeding: [[Sanguis Heroum]]. Freeze: Thawing Charm and [[Time of Need]]. Stun: [[Resonating Shield]] with [[Steadfast II]].",
+    "Prices are poe2scout cache of 2027-01-01 (1 div = 345 ex). The starter's priced uniques, runes and idols come to about 455 ex (1.3 div) and the four Squire uniques to 192 ex (0.6 div); rares and lineage supports are extra. Buy first: chest and shield, then the Squire kit, then the helmet."
   ],
   "caveats": [
-    "Chaos damage hits Energy Shield twice as hard, so Chaos Resistance is still needed.",
-    "[[Geofri's Sanctuary]] sets your maximum Energy Shield. PoB2 reads it as an override, so Energy Shield on other slots adds nothing.",
-    "[[Astramentis]] is almost 1 div. Start without it.",
-    "[[Trusted Kinship]] gives 20% less Reservation Efficiency to every skill that is not a Companion. Plan extra Spirit for them."
+    "Squire damage is unknown: no figure in this card includes it.",
+    "Do not wear [[Irongrasp]] yourself: you would lose the inherent Life from Strength. It belongs on the Squire.",
+    "Physical maximum hit of the starter is only about 5,700.",
+    "Energy Shield mods on other gear do nothing: the chest sets the maximum.",
+    "Chaos damage hits Energy Shield twice as hard; keep Chaos Resistance near the starter's 59%.",
+    "Buy an [[Aegis Aurora]] with at least 23% all Elemental Resistances, or Lightning Resistance falls below 75%."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 4,
-    "clear": 4,
-    "boss": 4,
+    "clear": 3,
+    "boss": 3,
     "budget": 4,
     "novelty": 1
   },
@@ -96,20 +128,21 @@
     "source": "theme-attributes-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/attr-knight-geofris-aegis-strength-shield.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/attr-knight-geofris-aegis-strength-shield.txt",
+    "buildFile": "attr-knight-geofris-aegis-strength-shield.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Sir_Tomnus",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tomnus-1549/Sir_Tomnus",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Fubgun__CL (Knight L99, chase ref: Mageblood, Rite of Passage, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b9a",
       "kind": "pob"
-    },
-    {
-      "label": "Sir_Tomnus (Lv100 Knight)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tomnus-1549/Sir_Tomnus",
-      "kind": "ninja"
     },
     {
       "label": "Fubgun__CL (Lv99 Knight)",
@@ -118,73 +151,334 @@
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Blade Catcher",
-            "distance": "d=14",
-            "note": "Defend with 200% of Armour against Critical Hits / +15 to Strength"
-          },
-          {
-            "name": "Beef",
-            "distance": "d=15",
-            "note": "+25 to Strength"
-          },
-          {
-            "name": "Nourishing Ally",
-            "distance": "d=15",
-            "note": "20% increased Life Recovery Rate while your Companion is in your Presence / Companions have 20% increased maximum Life"
-          },
-          {
-            "name": "Emergency Aid",
-            "distance": "d=17",
-            "note": "Your Companions use your Life Flasks when reaching Low Life"
-          },
-          {
-            "name": "Trusted Kinship",
-            "distance": "d=20",
-            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-…"
-          },
-          {
-            "name": "Gigantic Following",
-            "distance": "d=35 · Anoint",
-            "note": "Anoint: Envy → Guilt → Isolation — Your Minions are Gigantic / 25% reduced Reservation Efficiency of Minion Skills"
-          }
-        ]
+        "name": "Shield Wall",
+        "role": "Main damage",
+        "meta": "Level 19 in the starter. Base attack time 1s since 1.0.0 (was 1.25s). Limit 2 walls, 6 seconds.",
+        "coreGems": [
+          "Brutality II",
+          "Heft",
+          "Heavy Swing",
+          "Close Combat II",
+          "Rapid Attacks II"
+        ],
+        "altGems": [
+          "Concentrated Area"
+        ],
+        "notes": "[[Brutality II]]: 30% extra Physical, 50% less Elemental (1.0.0; was 30% more Physical and no Elemental or Chaos). [[Heft]]: 30% more maximum Physical hit. [[Heavy Swing]]: 35% more melee Physical, 10% less Attack Speed. [[Close Combat II]]: 30% more within 1 m, nothing at 3.5 m. [[Rapid Attacks II]]: 20% Attack Speed (was 25%). Removing Brutality II costs 23%, Close Combat II 17%, Heft 16% of the hit. Boss swap: [[Concentrated Area]] instead of Rapid Attacks II is +32% hit, but 50% less Area of Effect."
       },
       {
-        "stage": "Observed reference snapshot (Fubgun__CL, Knight L99, chase ref: Mageblood, Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b9a): 64,741 EHP (3,427 Life / 2,428 ES, 212 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "name": "Intimidate",
+        "role": "Wall shatter",
+        "meta": "Warcry, 8s cooldown; spending an Endurance Charge bypasses it.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Press it after the wall is up. It also empowers your melee attacks. [[Fortress II]] is not used: it costs Hit damage and area."
+      },
+      {
+        "name": "Resonating Shield",
+        "role": "Filler and block channel",
+        "meta": "Level 19. Channel between warcries.",
+        "coreGems": [
+          "Uruk's Smelting",
+          "Rapid Attacks II",
+          "Rage III",
+          "Steadfast II"
+        ],
+        "altGems": [],
+        "notes": "While channelling you Block all Blockable hits, which drives [[Aegis Aurora]]. [[Steadfast II]]: 100% more Ailment Threshold and 50% more Stun Threshold while channelling. [[Uruk's Smelting]]: fully broken targets permanently take 5% increased Physical damage (full stacking text not checked). [[Rage III]]: Rage on melee hit."
+      },
+      {
+        "name": "War Banner",
+        "role": "Buff, 30 Spirit",
+        "meta": "Place it when Glory is full.",
+        "coreGems": [
+          "Daresso's Passion",
+          "Prolonged Duration II",
+          "Magnified Area II",
+          "Mobility",
+          "Glorious Carnage"
+        ],
+        "altGems": [],
+        "notes": "[[Daresso's Passion]]: 50% less Glory needed. Duration +35%, area +45%, less movement penalty, 1 Glory per kill. The PoB2 figures assume the banner is planted."
+      },
+      {
+        "name": "Karui Standard",
+        "role": "Banner extra",
+        "meta": "From [[Bannerlord]] (Bannerlord of the Karui).",
+        "coreGems": [
+          "Fire Attunement",
+          "Elemental Armament II",
+          "Fire Exposure",
+          "Potent Exposure",
+          "Unstable Ground"
+        ],
+        "altGems": [],
+        "notes": "Your banners push up protrusions that a warcry shatters. [[Potent Exposure]] gives 30% effect since 1.0.0 (was 20%). Its damage is not calculated."
+      },
+      {
+        "name": "Summon Squire",
+        "role": "Companion fighter",
+        "meta": "Level 19; socket [[Sunder]] level 18 into the Squire. Granted by [[Esteemed Mentor]].",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Rage III",
+          "Feeding Frenzy II"
+        ],
+        "altGems": [],
+        "notes": "The Squire takes only melee attacks, warcries and marks and non-Talisman melee weapons. It takes 80% less damage and deals 20% more for each different skill it used in the past 8 seconds. [[Feeding Frenzy II]]: 35% more damage, 30% more damage taken (was 30% and 15%)."
+      },
+      {
+        "name": "Companion: Plague Harvester",
+        "role": "Second companion",
+        "meta": "Level 19. Needs [[Trusted Kinship]] beside the Squire.",
+        "coreGems": [
+          "Elemental Army",
+          "Meat Shield II",
+          "Culling Strike II",
+          "Romira's Requital"
+        ],
+        "altGems": [],
+        "notes": "[[Meat Shield II]]: 40% less damage taken and 40% less damage dealt. [[Romira's Requital]]: the beast takes 10% of your Hit damage and has 30% less Life. [[Elemental Army]]: +30% Elemental Resistances."
+      },
+      {
+        "name": "Holyflame Link",
+        "role": "Buff on the Squire",
+        "meta": "Level 18 from [[The Hallowed Monarch]].",
+        "coreGems": [
+          "Rapid Casting II",
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "The linked target gains part of your maximum Life as added Fire damage (2% at gem level 20; level 18 value not checked) and takes much less damage."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse aura",
+        "meta": "Level 18 in [[Blasphemy]] (level 14), 60 Spirit.",
+        "coreGems": [
+          "Hex Bloom",
+          "Lightning Mastery"
+        ],
+        "altGems": [],
+        "notes": "Level 18 is enough for level 82 maps with [[Lightning Mastery]]; level 17 stops at enemy level 78. It helps the fire parts, not the Physical wall. Duration 8.4-9s since 1.0.0 (was 6.4-7.4)."
+      },
+      {
+        "name": "Time of Need",
+        "role": "Sustain, Spirit",
+        "meta": "Level 19.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Periodically heals you and removes curses and Elemental Ailments, which is part of the Freeze answer."
+      },
+      {
+        "name": "Transience",
+        "role": "Speed aura",
+        "meta": "Granted by the Chronal Sceptre (level 19).",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Skill Speed and Cooldown Recovery Rate for you and allies in your Presence."
+      },
+      {
+        "name": "Raise Shield",
+        "role": "Block",
+        "meta": "Granted by the shield.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Release right after a Block near an enemy to Shield Bash."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Body Armour",
+        "tier": "Core",
+        "choice": "[[Geofri's Sanctuary]] with [[Soul Core of Tacati]]",
+        "alt": "none",
+        "notes": "Chest 1 ex, core 104 ex. Immune to Curses, +10-20% all Elemental Resistances, 2 Life Regeneration per 10 Intelligence. Swapping it for a good rare chest drops PoB2 EHP from about 28.1k to 20.7k."
+      },
+      {
+        "slot": "Shield",
+        "tier": "Core",
+        "choice": "[[Aegis Aurora]], 23%+ all Elemental Resistances, [[Ox Idol]]",
+        "alt": "rare shield (much weaker)",
+        "notes": "23 ex cached for an average copy; a good roll not checked. A rare shield costs 45% of the wall hit and about 6k EHP."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "[[The Hallowed Monarch]] granting level 18 Holyflame Link",
+        "alt": "none",
+        "notes": "255 ex cached. Worn by 99% of the ladder group. [[Idol of Egrin]] (37 ex): cursed enemies take 6% more damage."
+      },
+      {
+        "slot": "Sceptre",
+        "tier": "Rare",
+        "choice": "Chronal Sceptre: +1 Minion Skill levels, allied added Physical and Cold damage, allied crit and attack speed, +Intelligence",
+        "alt": "-",
+        "notes": "The base needs 102 Intelligence and gives Spirit and [[Transience]]. Two [[Snake Idol]] (7 ex each). The reference copy has fractured and desecrated mods; not needed. Rare price not checked."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Rare",
+        "choice": "Life, Armour, added Physical; Strength, Dexterity, Fire Resistance; Greater Adept Rune",
+        "alt": "-",
+        "notes": "The Dexterity here and on one ring is what meets the 147 requirement."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "25% Movement Speed, Life, Armour; Strength, Cold and Chaos Resistance; Greater Storm Rune",
+        "alt": "Farrul's Rune of the Chase (53 ex) if Lightning stays capped",
+        "notes": "Rare price not checked."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Prismatic Ring: Life, added Physical, Strength, Cold Resistance, Dexterity. Amethyst Ring: Life, Strength, Intelligence, Fire Resistance",
+        "alt": "-",
+        "notes": "Rare price not checked."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Rare",
+        "choice": "Ornate Belt, 2 Charm Slots: Life, Armour, Strength, Lightning and Chaos Resistance",
+        "alt": "-",
+        "notes": "Rare price not checked."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare, then luxury",
+        "choice": "Rare Stellar Amulet: Life, Armour, Strength, Intelligence, all Resistances; anoint [[Gigantic Following]] (Envy, Guilt, Isolation)",
+        "alt": "[[Astramentis]] (300 ex)",
+        "notes": "[[Astramentis]] is on 94% of the group but in PoB2 it adds no measured damage to the starter and EHP falls from 28.1k to 26.9k, because the Life and resistance mods are lost. Take it only when other slots can carry those."
+      },
+      {
+        "slot": "Charms and flasks",
+        "tier": "Defence",
+        "choice": "[[Sanguis Heroum]] (Bleeding, 3 ex) and Thawing Charm (Freeze)",
+        "alt": "Life flask with 'Grants 75-80% of Life Recovery to Minions'",
+        "notes": "The flask mod, seen on the reference, heals your companions."
+      },
+      {
+        "slot": "Squire equipment",
+        "tier": "Damage engine",
+        "choice": "[[Crown of Eyes]], [[Irongrasp]], [[Trampletoe]], [[Brutus' Lead Sprinkler]]",
+        "alt": "[[The Master's Reach]] gloves (65% of the group, 19,649 ex = 57 div, chase)",
+        "notes": "Use shares: 97%, 97%, 88%, 70%. [[Trampletoe]] deals 30% of overkill damage within 2 m. The mace adds Fire damage per 25 Strength and can trigger Molten Shower. Cached: Crown 59 ex, Irongrasp 1 ex, Trampletoe 15 ex, mace 117 ex. Squire gear is not in the PoB2 code."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "All four Knight points",
         "nodes": [
-          {
-            "name": "Bannerlord",
-            "distance": "Ascendancy",
-            "note": "Allocated on Fubgun__CL (Shield Wall)."
-          },
           {
             "name": "Esteemed Mentor",
             "distance": "Ascendancy",
-            "note": "Allocated on Fubgun__CL (Shield Wall)."
+            "note": "Grants Skill: Summon Squire."
+          },
+          {
+            "name": "Bannerlord",
+            "distance": "Ascendancy",
+            "note": "Choose Bannerlord of the Karui (66% of the group): Grants Skill: Karui Standard."
           },
           {
             "name": "Lead the Crusade",
             "distance": "Ascendancy",
-            "note": "Allocated on Fubgun__CL (Shield Wall)."
+            "note": "Crusade of Justice: 3 Glory every 2 seconds, 15% more damage with a single Rare or Unique in Presence, 15% less damage taken while Surrounded."
           },
           {
             "name": "Righteous Bastion",
             "distance": "Ascendancy",
-            "note": "Allocated on Fubgun__CL (Shield Wall)."
+            "note": "Gain Guard for 4 seconds equal to 25% of damage Blocked."
+          }
+        ]
+      },
+      {
+        "stage": "Companions (level 92 starter)",
+        "goal": "Second companion and Strength for the Squire",
+        "nodes": [
+          {
+            "name": "Sturdy Ally",
+            "distance": "d=19",
+            "note": "Companions gain your Strength; +15 Strength."
+          },
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=20",
+            "note": "Two companions of different types; 30% more Companion reservation efficiency, 20% less for everything else."
+          },
+          {
+            "name": "Gigantic Following",
+            "distance": "d=35 · Anoint",
+            "note": "Envy, Guilt, Isolation. Do not path to it. Your Minions are Gigantic; 25% reduced Reservation Efficiency of Minion Skills (the node text says reduced)."
+          }
+        ]
+      },
+      {
+        "stage": "Strength and defence",
+        "goal": "More Life and Energy Shield",
+        "nodes": [
+          {
+            "name": "Polymathy",
+            "distance": "d=18",
+            "note": "7% increased Attributes."
+          },
+          {
+            "name": "Blade Catcher",
+            "distance": "d=14",
+            "note": "Defend with 200% of Armour against Critical Hits, +15 Strength."
+          },
+          {
+            "name": "Beef",
+            "distance": "d=15",
+            "note": "+25 Strength."
+          },
+          {
+            "name": "Emergency Aid",
+            "distance": "d=17",
+            "note": "Optional (28% of the group): companions use your Life Flasks at Low Life."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
-  }
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with [[Intimidate]] (gem level 7), [[War Banner]] (11), [[Resonating Shield]] (15), then [[Shield Wall]] (23) and [[Time of Need]] / [[Blasphemy]] (27). Any shield with high Armour; Strength and Resistances on rares.",
+        "result": "Leveling route not verified in game."
+      },
+      {
+        "tier": "Map entry",
+        "items": "[[Geofri's Sanctuary]] (1 ex) and [[Aegis Aurora]] (23 ex, level 61), rare sceptre, [[Sanguis Heroum]] (3 ex). Reach 75% Elemental Resistances and 147 Strength, Dexterity and Intelligence for level 19 gems.",
+        "result": "Wall plus warcry loop works. Keep Elemental Weakness at level 18+ for level 82."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[The Hallowed Monarch]] (255 ex), [[Soul Core of Tacati]] (104 ex), Squire kit [[Crown of Eyes]], [[Irongrasp]], [[Trampletoe]], [[Brutus' Lead Sprinkler]], [[Uruk's Smelting]] (12 ex), [[Daresso's Passion]] (10 ex), [[Romira's Requital]] (5 ex). Rare prices not checked.",
+        "result": "This is the calculated starter: about 28.5k EHP, 75/80/75/59 Resistances, 196 of 200 Spirit."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Astramentis]] (300 ex) once rares cover Life and Resistances; [[Against the Darkness]] (805 ex for a random copy); better rares.",
+        "result": "Gain not measured. [[The Master's Reach]] (57 div), [[Rite of Passage]] (211 div) and Mageblood are far above this budget."
+      }
+    ],
+    "dontTake": [
+      "[[Minion Instability]] on [[Shield Wall]] (seen on the reference player): it does not support it.",
+      "A second banner choice: only one [[Bannerlord]] option is taken, so the reference player's Kalguuran Standard group is dead.",
+      "[[Irongrasp]] on your own character.",
+      "Energy Shield rolls on your other armour: the chest overrides the maximum.",
+      "[[Xoph's Pyre]] (26 div) and [[Dialla's Desire]] (167 div) in a starter.",
+      "Starting with [[Astramentis]] by itself: it gives up Life and Resistances."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Squire damage is not modelled, so growth cannot be compared honestly."
+  },
+  "detailLevel": "full"
 }
