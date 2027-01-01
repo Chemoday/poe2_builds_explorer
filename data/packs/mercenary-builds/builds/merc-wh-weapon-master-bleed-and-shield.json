@@ -77,7 +77,8 @@
     "Obsessive Rituals",
     "Sorcery Ward",
     "Meginord's Pride",
-    "Eternal Rage"
+    "Eternal Rage",
+    "Concussive Runes"
   ],
   "flow": [
     [
@@ -121,7 +122,8 @@
     "<b>The Accuracy penalty is covered.</b> The hammer always hits. For [[Sunder]] PoB2 shows 100% chance to hit at 2 metres and 94% at 9 metres against a level 82 enemy, thanks to the damage tree and the reversed Blind of [[Decree of Acuity]].",
     "<b>Faster mace.</b> [[Hoghunt]] on the Runemastered Felled Greatclub base drops the hammer in 2 seconds instead of 3 and needs far less Strength. With two Greater Iron Runes it leaves about 22% less Bleed than [[Marohi Erqi]]. Four Perfect Iron Runes close the gap, but the four-socket copies we saw on characters were corrupted.",
     "<b>Glass version for 1 ex.</b> [[Apron of Emiran]] Aggravates every Bleed at once, so the hammer deals about 880k per second from the start. The shield set falls to about 44k EHP, and you must find Fire, Lightning and Chaos Resistance elsewhere.",
-    "<b>Next upgrades.</b> Runes with increased Physical Damage in the mace, +3 to Level of all Melee Skills on the amulet (+8% Bleed) and damage jewels in the shared part of the tree. [[Lightning Coil]] raises the largest Physical Hit you survive, but only after you fix the Resistances it takes away."
+    "<b>Next upgrades.</b> Runes with increased Physical Damage in the mace, +3 to Level of all Melee Skills on the amulet (+8% Bleed) and damage jewels in the shared part of the tree. [[Lightning Coil]] raises the largest Physical Hit you survive, but only after you fix the Resistances it takes away.",
+    "<b>Optional: shockwaves from Sunder.</b> [[Marohi Erqi]] Heavy Stuns healthy enemies, so [[Concussive Runes]] in place of [[Fist of War II]] in [[Sunder]] should add a 2 metre wave under each stunned target. It needs Runic Ward: a Runeforged Death Mail for 1 chaos (Moondys#6006) gives 490, about 15 waves. PoB2 shows the same 156k Bleed DPS and a cheaper [[Sunder]] (117 Mana). The price is 74k EHP with the shield instead of 89k and 22% Chaos Resistance instead of 46%. [[Sunder]] already deals about 61k per Hit, so the waves help mostly against Magic and Rare enemies and those beside you. Not tested in game and not in the PoB2 code."
   ],
   "caveats": [
     "<b>The swing is the dangerous moment.</b> The hammer takes about 3.1 seconds with [[Marohi Erqi]] and [[Sunder]] about 2.4. In set 1 you have only about 7.4k EHP and survive a Physical Hit of about 3,000. You can walk while dropping the hammer, so start it away from danger.",
@@ -469,5 +471,5 @@
       "Patch 1.0.0: the hammer's fall time can no longer be shortened, so old 'faster hammer' setups do not work."
     ]
   },
-  "revision": 6
+  "revision": 7
 }

@@ -19,7 +19,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "The engine is not ours: Lyrthos plays it on a level 97 Titan and published the guide (see links). This card is a cheap Witchhunter version that nobody has tested. Live ladder (poe.ninja, 2027-01-01): 225 characters combine Marohi Erqi, Concussive Runes and Trail of Caltrops, 43% of them Titans, and none of them is a Witchhunter (0 of 1,270). So the trick is known, only the ascendancy is unusual. Starter items were on Trade2 on 2027-01-01: about 1 div together. Gems are not priced. PoB2 cannot calculate the shockwave, so its damage here is our estimate.",
+  "statusNote": "The engine is not ours: Lyrthos plays it on a level 97 Titan and published the guide (see links). This card is a cheap Witchhunter version that nobody has tested. Live ladder (poe.ninja, 2027-01-01): 225 characters combine Marohi Erqi, Concussive Runes and Trail of Caltrops, 43% of them Titans, and none of them is a Witchhunter (0 of 1,270). 13 characters add Leap Slam to this setup; we opened three and all of them use it only to travel, so Concussive Runes inside Leap Slam is our own untested idea. So the main trick is known, only the ascendancy is unusual. Starter items were on Trade2 on 2027-01-01: about 1 div together. Gems are not priced. PoB2 cannot calculate the shockwave, so its damage here is our estimate.",
   "tags": [
     "Off-Meta",
     "Autobomber",
@@ -90,7 +90,14 @@
     "Catapult",
     "Blasphemy",
     "Temporal Chains",
-    "Tolerant Equipment"
+    "Tolerant Equipment",
+    "Leap Slam",
+    "Rapid Attacks II",
+    "Close Combat II",
+    "Efficiency II",
+    "Judge, Jury, and Executioner",
+    "Kaom's Roots",
+    "Thunderstep"
   ],
   "flow": [
     [
@@ -111,31 +118,39 @@
     ],
     [
       "5. Pay with Runic Ward",
-      "Each wave costs about 31 Runic Ward at gem level 17. Runeforged helmet and body armour plus [[Warding Rune of Armature]] in the mace give 795. [[Remnants of Kalguur]] + [[Abundant Remnants II]], [[Harmonic Remnants II]], [[Remnant Potency]] refill it while you roll"
+      "Each wave costs about 31 Runic Ward at gem level 17. Runeforged helmet and body armour give 795, [[Warding Rune of Armature]] in the mace adds about 130 more. [[Remnants of Kalguur]] + [[Abundant Remnants II]], [[Harmonic Remnants II]], [[Remnant Potency]] refill it while you roll"
     ],
     [
       "6. Spirit",
       "The campaign gives 100: [[Trail of Caltrops]] 30, [[Remnants of Kalguur]] 30, [[Herald of Ash]] + [[Magnified Area II]] 30"
     ],
     [
-      "7. Packs",
+      "7. Big packs: leap in",
+      "[[Leap Slam]] + [[Concussive Runes]], [[Rapid Attacks II]], [[Magnified Area II]], [[Close Combat II]], [[Efficiency II]]. The landing is an Opening Blow for everyone within about 4 metres, and as a Travel Skill it also drops 3 Caltrops. Then roll on"
+    ],
+    [
+      "8. Packs",
       "Roll through the pack and keep rolling. Press [[Ancestral Cry]] + [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]] whenever its Glory is full"
     ],
     [
-      "8. Rares and bosses",
+      "9. Rares and bosses",
       "Lay Caltrops where the boss appears, because only the first Hits are Opening Blows. Then throw [[Forge Hammer]], place [[Earthshatter]] pillars and break them with [[Infernal Cry]]"
     ]
   ],
   "mechanics": [
     "<b>Why it needs only one Hit.</b> A Caltrop is a weak Hit. Its job is to cause a Heavy Stun, and the stun pays for the real damage. Look at what a Hit triggers, not at how much it deals.",
     "<b>Shockwave damage, our estimate.</b> We took the average [[Marohi Erqi]] Hit from PoB2 (level 81 map enemy) and scaled it to the wave: about 26,000 at gem level 15, 31,000 at 17 and 38,000 at 20. The Caltrop itself deals about 8,000 at 17. A Normal monster has about 25,000 Life at area level 79 and 35,000 at 84, before map modifiers.",
-    "<b>PoB2, level 97, starter from items on sale.</b> 2,389 Life, 795 Runic Ward, all Elemental Resistances and Chaos Resistance 75%, 30k EHP against a pinnacle boss and 78k against a map enemy, largest Physical Hit 6,300. The full [[Sorcery Ward]] of about 2,500 is included: without it the EHP is 17k.",
+    "<b>Why add Leap Slam.</b> One Caltrop reaches 0.5 metres, one landing about 4.4. PoB2 shows an average Hit of about 34,000 on a map enemy at gem level 17, enough to kill many Normal monsters by itself. Magic and Rare enemies that survive are Heavy Stunned, and each of them should release a wave. It needs 126 Strength, which the starter has, and no extra item.",
+    "<b>PoB2, level 97, starter from items on sale.</b> 2,389 Life, 795 Runic Ward (PoB2 does not count the rune in the mace, about 130 more), all Elemental Resistances and Chaos Resistance 75%, 30k EHP against a pinnacle boss and 78k against a map enemy, largest Physical Hit 6,300. The full [[Sorcery Ward]] of about 2,500 is included: without it the EHP is 17k.",
     "<b>What Witchhunter adds.</b> [[Sorcery Ward]] stands in front of Life and [[Runic Ward]] stands behind it, so they do not compete. [[Zealous Inquisition]] makes 10% of corpses explode for their full Life, [[Pitiless Killer]] adds Culling Strike.",
     "<b>Honest comparison on equal gear.</b> Wave at gem level 20 on a map enemy / EHP against a pinnacle boss / largest Physical Hit: Witchhunter 38k / 30k / 6.3k, Titan 42k / 29k / 4.8k, Master at Arms 37k / 36k / 4.6k. Witchhunter survives the biggest single Hit. He is not the strongest in damage.",
-    "<b>Bleeding immunity for free.</b> [[Tolerant Equipment]] makes you Immune to Bleeding while your helmet has more Armour than Evasion. The starter helmet does."
+    "<b>Bleeding immunity for free.</b> [[Tolerant Equipment]] makes you Immune to Bleeding while your helmet has more Armour than Evasion. The starter helmet does.",
+    "<b>Boss version of the ascendancy.</b> [[Judge, Jury, and Executioner]] gives Decimating Strike: an Opening Blow also removes 5% to 30% of the enemy's Life. Swap [[Zealous Inquisition]] for it on bosses. You get it once per fight, because a Unique enemy must be above 95% Life."
   ],
   "caveats": [
-    "<b>No Runic Ward, no explosions.</b> The gem text says the wave does not trigger without enough Runic Ward. 795 pays for about 25 waves, and natural regeneration pays for 1.3 more per second. If packs stop exploding, the Ward is empty: add more of it or keep the gem at a lower level, where a wave is cheaper.",
+    "<b>No Runic Ward, no explosions.</b> The gem text says the wave does not trigger without enough Runic Ward. About 925 with the mace rune pays for about 29 waves, and natural regeneration pays for about 1.5 more per second. If packs stop exploding, the Ward is empty: add more of it or keep the gem at a lower level, where a wave is cheaper.",
+    "<b>A leap spends Runic Ward in one burst.</b> Every stunned enemy asks for its own wave, so about 29 survivors under one landing would empty the whole pool. Keep rolling after the leap to collect Remnants.",
+    "<b>Leaping is slow with this mace.</b> About 0.53 landings per second and 71 Mana each. It opens the fight, it is not a button to spam.",
     "<b>An empty Runic Ward also means no safety net.</b> The same pool absorbs the blow that would kill you.",
     "<b>Attack speed does nothing here.</b> Your roll sets the pace. Take Attack, Area and Two Handed damage, area of effect and defences.",
     "<b>The chain is the author's claim.</b> The wave cannot cause Stun buildup, but Opening Blows stun without buildup. Lyrthos says the waves chain and 225 characters run the setup. We did not see a text that confirms it, and we do not know what happens when the wave kills its target at once.",
@@ -183,6 +198,24 @@
           "Innervate"
         ],
         "notes": "Level 17 needs 126 Dexterity, level 20 needs 157. At most 20 Caltrops lie on the ground and each lasts 8 seconds."
+      },
+      {
+        "name": "Leap Slam",
+        "role": "Opens big packs",
+        "meta": "Gem level 17, 126 Strength",
+        "coreGems": [
+          "Concussive Runes",
+          "Rapid Attacks II",
+          "Magnified Area II",
+          "Close Combat II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Holy Descent",
+          "Armour Explosion",
+          "Heft"
+        ],
+        "notes": "[[Heft]] instead of [[Concussive Runes]] raises the landing Hit to about 39,000, but then nothing chains. Live players keep only [[Rapid Attacks II]] in it."
       },
       {
         "name": "Remnants of Kalguur",
@@ -277,7 +310,7 @@
         "tier": "Core",
         "choice": "Marohi Erqi, uncorrupted, two sockets",
         "alt": "Somnarium#1233, 3 chaos, corrupted",
-        "notes": "3 chaos with 666% increased Physical Damage (TH76658785#8393). Raise Quality to 20% and socket [[Warding Rune of Armature]] (about 4 ex): it alone gives about 130 Runic Ward."
+        "notes": "3 chaos with 666% increased Physical Damage (TH76658785#8393). Raise Quality to 20% and socket [[Warding Rune of Armature]] (about 4 ex): by its text it gives about 130 Runic Ward; PoB2 does not count it."
       },
       {
         "slot": "Gloves",
@@ -488,7 +521,7 @@
       {
         "tier": "4. Level 80, T15 maps, about 1 div",
         "items": "Runeforged Death Mail, 1 chaos, and Runeforged Gladiatorial Helm, 2 chaos. [[Trail of Caltrops]] at level 17 with 126 Dexterity",
-        "result": "The PoB2 code of this card: 795 Runic Ward, 75% to all Resistances, 30k EHP"
+        "result": "The PoB2 code of this card: 795 Runic Ward plus the mace rune, 75% to all Resistances, 30k EHP"
       },
       {
         "tier": "5. Up to 5 div",
@@ -504,8 +537,9 @@
     "dontTake": [
       "Attack Speed anywhere: no part of the engine uses it.",
       "[[Killjoy]]: it sits in the glove slot, and without [[Treefingers]] you lose the shield and need far more Strength.",
-      "A rare mace: without [[Marohi Erqi]] Opening Blows do not stun and nothing explodes."
+      "A rare mace: without [[Marohi Erqi]] Opening Blows do not stun and nothing explodes.",
+      "[[Kaom's Roots]] or [[Thunderstep]] as the trigger for this engine: PoB2 marks their slams as attacks that do not use your weapon, so [[Marohi Erqi]] should not stun with them. Nobody on the ladder pairs [[Kaom's Roots]] with [[Concussive Runes]]."
     ]
   },
-  "revision": 1
+  "revision": 2
 }
