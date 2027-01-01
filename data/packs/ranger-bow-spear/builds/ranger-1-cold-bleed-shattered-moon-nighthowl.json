@@ -20,7 +20,7 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Evidence: A for the item combo, C for the button plan. Ladder: Shattered Moon + Nighthowl 1/12,720 Deadeye (poe.ninja, softcore trade, 2026-12-28); Pathfinder 0. That one player (L87) links Ice Shot, but PoB2 picks Arohongui's Bloodmoon as the main damage skill; Escape Shot, Rain of Arrows and Haemocrystals from this card are not in that build. PoB2 (rough, Pinnacle boss): about 28k DPS with Arohongui's Bloodmoon, about 6k EHP, 76% Elemental Resistances, 0% Chaos Resistance. Bleed and crystal damage are not in this number. Shattered Moon is now in the pinned PoB2 data; Windripper is still missing. Liquid Emotions prices are from poe2 wiki anoint.",
+  "statusNote": "Evidence: A for the item combo, C for the button plan. Ladder: Shattered Moon + Nighthowl 1/12,720 Deadeye (poe.ninja, softcore trade, 2026-12-28); Pathfinder 0. That one player (L87) links Ice Shot, but PoB2 picks Arohongui's Bloodmoon as the main damage skill; Escape Shot, Rain of Arrows and Haemocrystals from this card are not in that build. PoB2 after support recalculation (L87, Pinnacle boss, 2027-01-01): 29.2k DPS Arohongui's Bloodmoon with 13% crit (was 28.0k / 0% crit), 34.0k Hit DPS Ice Shot at 1.59 atk/s (was 29.6k / 1.39 atk/s), 6.1k EHP, 76% Elemental Resistances, 0% Chaos Resistance, Str 46/30, Dex 172/163, Int 91/80. Bleed and crystal damage are not in PoB2 DPS. Shattered Moon is in the pinned PoB2 data; Windripper is still missing. Liquid Emotions prices are from poe2 wiki anoint.",
   "tags": [
     "★ Detailed guide",
     "1.0.0 New",
@@ -73,6 +73,14 @@
     "Deep Freeze",
     "Cold Exposure",
     "Short Fuse I",
+    "Short Fuse II",
+    "Multishot II",
+    "Unleash",
+    "Heavy Projectiles II",
+    "Arohongui's Bloodmoon",
+    "Bloodmoon Crystals",
+    "Supercritical",
+    "Second Wind III",
     "Concentrated Area",
     "Rapid Attacks II",
     "Eternal Mark",
@@ -142,7 +150,7 @@
   ],
   "caveats": [
     "[[Arcane Archery]] takes the Quiver slot and cuts Wand bonuses by `50% less`: check in game whether the penalty breaks the binary/trigger lines of [[Shattered Moon]].",
-    "[[Haemocrystals]]: the gem description does not mention consuming Bleed, but the internal stat_id is `consume_bleed_to_create_X_haemocrystals`. A 1-minute in-game check! If it does eat Bleed, keep it on a separate finisher.",
+    "[[Haemocrystals]]: official 1.0.0 patch notes confirm it no longer consumes Bleeding and instead triggers crystals on hitting a Bleeding enemy (now a Fragment skill, 1.5m base radius). It still disables Bleed infliction on the supported skill, so keep Bleed applied by [[Ice Shot]] / [[Escape Shot]].",
     "Do NOT take [[Crimson Assault]] (cuts Bleed `8s → 1s`, reducing Blood Moon damage 8 times!), [[Bloodletting]] / [[Barbed Head]] / [[Bleeding Out]] (`faster`), [[Elemental Focus]] (disables Freeze), [[Plaguefinger]] or [[See Red]] (incompatible with [[Ice Shot]]).",
     "The only live reference has about 6k EHP and 0% Chaos Resistance. Before red maps the build needs much more Life / Evasion / ES; treat the PoB2 link as proof that the combo can be equipped, not as a finished character.",
     "[[Venopuncture]] also Chills you when you are hit while Bleeding. Bring a way to handle Chill."
@@ -159,8 +167,8 @@
     "source": "brainstorming/2026-12-27_ranger_bow/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
+    "updatedAt": "2027-01-01",
+    "updatedBy": "atlas-lave",
     "pobCodePath": "my_tools/build_atlas/data/pob/ranger-1-cold-bleed-shattered-moon-nighthowl.txt",
     "buildFile": "ranger-1-cold-bleed-shattered-moon-nighthowl.build"
   },
@@ -172,19 +180,51 @@
         "meta": "L20: 344% dmg · 80% Phys → Cold · 25% more Freeze · 50% more Chill · 7 shards",
         "coreGems": [
           "Open Wound II",
+          "Elemental Armament II",
           "Cold Attunement",
-          "Ice Bite II",
-          "Freeze",
-          "Deep Freeze"
+          "Rapid Attacks II",
+          "Freeze"
         ],
         "altGems": [
+          "Deep Cuts II",
+          "Heavy Projectiles II",
+          "Ice Bite II",
+          "Deep Freeze",
           "Cold Exposure",
-          "Elemental Armament II",
           "Fork",
-          "Frost Nexus",
-          "Deep Cuts II"
+          "Frost Nexus"
         ],
-        "notes": "Fast, comfortable, hits reliably. [[Open Wound II]] extends Bleed and raises Phys damage taken from both crystal types. [[Deep Cuts II]] is an option to test in game (more Bleed at the cost of a hit damage penalty). Do NOT put [[Elemental Focus]] or [[Haemocrystals]] on the main [[Ice Shot]]!"
+        "notes": "Updated PoB2 setup (replaces Chain III and Spectral Twinshot from the raw import, which hurt single-hit Bleed/Freeze by -30% or boss DPS): 34.0k Hit DPS (+14.9% vs 29.6k baseline), 1.59 atk/s, 81 Mana. [[Open Wound II]] extends Bleed (+15% duration) and raises Phys damage taken (+15%), boosting both crystal types (~1.32× unmodeled). Swap in [[Deep Cuts II]] for max crystals (20.7k Hit DPS, but +100% more Bleed × 0.70 hit = +40% Bleed; needs [[Escape Shot]] for reliable Freeze), or [[Heavy Projectiles II]] (34.1k, 67 Mana, +15% single-hit Bleed/Freeze). [[Ice Bite II]] (+30% Extra Cold buff on Freeze) is not modeled in PoB2. Do NOT put [[Elemental Focus]] or [[Haemocrystals]] on main [[Ice Shot]]!"
+      },
+      {
+        "name": "Arohongui's Bloodmoon",
+        "role": "Wand-granted Cold spell (in PoB2 / .build)",
+        "meta": "13% base crit · Physical + Cold + Area + Unleashable",
+        "coreGems": [
+          "Concentrated Area",
+          "Unleash",
+          "Cold Attunement",
+          "Physical Mastery"
+        ],
+        "altGems": [
+          "Supercritical",
+          "Cold Mastery"
+        ],
+        "notes": "Updated PoB2 setup (replaces Controlled Destruction, which zeroed the 13% base crit and disabled [[Shattered Moon]]'s 25–50% Bleed-on-Spell-Crit, and Considered Casting): 29.2k DPS (+4.1% vs 28.0k baseline), 13% crit × 2.0, 2.90 speed, 36 Mana. [[Cold Mastery]] shares a family with [[Physical Mastery]] (same 28.0k solo swap). Avoid [[Elemental Focus]] (disables Freeze); Pinpoint Critical was removed in 1.0.0."
+      },
+      {
+        "name": "Bloodmoon Crystals",
+        "role": "Triggered Bleed-scaling shards (Shattered Moon)",
+        "meta": "L18: 8.8% remaining Bleed · 4 base proj (+1 Endless Munitions) · 1.5s detonate · max 20",
+        "coreGems": [
+          "Short Fuse I",
+          "Multishot II"
+        ],
+        "altGems": [
+          "Long Fuse II",
+          "Concentrated Area"
+        ],
+        "notes": "Lua math: replaces [[Short Fuse II]] (-30% less damage) with [[Short Fuse I]] (-40% detonation time, 0% penalty) for +42.9% crystal damage per proc (3.68× → 5.25× with [[Multishot II]]). Boss swap: [[Long Fuse II]] (+35% detonation dmg, 2.55s; +92.9% vs [[Short Fuse II]]) or [[Concentrated Area]] (+30% area dmg, -50% AoE). Do NOT socket [[Physical Mastery]] here: L18→L19 only raises 8.8% → 8.9% (+1.1%)."
       },
       {
         "name": "Escape Shot",
@@ -224,19 +264,32 @@
       },
       {
         "name": "Called Shots",
-        "role": "Optional buff + Deadeye auto-mark",
+        "role": "Optional Deadeye auto-mark meta gem",
         "meta": "Auto-Mark within 10m · +10 Critical Weakness with Bullseye",
         "coreGems": [
-          "Freezing Mark",
-          "Eternal Mark",
-          "Mark of Siphoning II",
-          "Charged Mark"
+          "Freezing Mark"
         ],
         "altGems": [
           "Sniper's Mark",
           "Ice-Tipped Arrows"
         ],
-        "notes": "[[Freezing Mark]] gives +20% Freeze buildup and an Extra Cold buff; [[Sniper's Mark]] (1.0.0: 3 Frenzy on Uniques!) feeds the empowered [[Rain of Arrows]]. [[Mark of Siphoning II]] covers Life+Mana Leech. [[Ice-Tipped Arrows]] can take a separate slot for extra Ice Fragments."
+        "notes": "Per game support rules (`poe2 wiki supports`), Mark supports ([[Eternal Mark]], [[Mark of Siphoning II]], [[Charged Mark]], [[Prolonged Duration II]]) cannot support [[Called Shots]] directly — socket them on [[Freezing Mark]] instead. [[Sniper's Mark]] (1.0.0: 3 Frenzy on Uniques!) feeds empowered [[Rain of Arrows]]. [[Ice-Tipped Arrows]] can take a separate slot for extra Ice Fragments."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Freeze helper and Extra Cold buff",
+        "meta": "In PoB2 / .build: Cold Mastery, Charged Mark, Second Wind III",
+        "coreGems": [
+          "Eternal Mark",
+          "Mark of Siphoning II",
+          "Charged Mark"
+        ],
+        "altGems": [
+          "Prolonged Duration II",
+          "Cold Mastery",
+          "Second Wind III"
+        ],
+        "notes": "Gives +20% Freeze buildup and an Extra Cold buff on Freeze. [[Mark of Siphoning II]] covers Life+Mana Leech (PoB2 Ice Shot mana sustain is -52.9/s without Leech/Flask). [[Charged Mark]] drops Shocked Ground on activation."
       },
       {
         "name": "Mirage Deadeye",

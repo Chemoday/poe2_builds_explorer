@@ -4,23 +4,8 @@
   "description": "Freeze with Ice Shot and Escape Shot, turn every Freeze into a big Bleed, and let that Bleed grow damaging crystals.",
   "inventory_slots": [
     {
-      "additional_text": "<rgb(175, 96, 37)>{<b>{Nighthowl\nLunar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Short Temper}\n<rgb(136, 136, 255)>{+29 to maximum Energy Shield}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Shred}\n<rgb(136, 136, 255)>{Adds 10 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{+61 to maximum Life}\n<rgb(136, 136, 255)>{+42% to Cold Resistance}\n<rgb(136, 136, 255)>{Hits that Freeze targets always inflict Bleeding}\n<rgb(136, 136, 255)>{Every Rage also Grants 2% increased Freeze Buildup}\n<rgb(136, 136, 255)>{11% increased Movement Speed while Sprinting}\n<rgb(136, 136, 255)>{Feral}",
-      "inventory_id": "Amulet1",
-      "slot_x": 0
-    },
-    {
       "additional_text": "<rgb(175, 96, 37)>{<b>{Ingenuity\nUtility Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{20% of Flask Recovery applied Instantly}\n<rgb(136, 136, 255)>{20% increased Charm Charges gained}\n<rgb(136, 136, 255)>{2% reduced Charm Charges used}\n<rgb(136, 136, 255)>{29% increased bonuses gained from left Equipped Ring}\n<rgb(136, 136, 255)>{27% increased bonuses gained from right Equipped Ring}",
       "inventory_id": "Belt1",
-      "slot_x": 0
-    },
-    {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Empyrean Hide\nBelted Coat}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{Charms applied to you have 20% increased Effect}\n<rgb(136, 136, 255)>{101% increased Evasion Rating}\n<rgb(136, 136, 255)>{+102 to maximum Life}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+30 to Dexterity}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{+24% to Lightning Resistance}",
-      "inventory_id": "BodyArmour1",
-      "slot_x": 0
-    },
-    {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Ghoul Stride\nDrakeskin Boots}}\n\n<rgb(136, 136, 255)>{35% increased Movement Speed}\n<rgb(136, 136, 255)>{+85 to maximum Life}\n<rgb(136, 136, 255)>{+59 to maximum Mana}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{+45% to Lightning Resistance}\n<rgb(136, 136, 255)>{17 Life Regeneration per second}",
-      "inventory_id": "Boots1",
       "slot_x": 0
     },
     {
@@ -44,13 +29,28 @@
       "slot_x": 3
     },
     {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Phoenix Cowl\nFreebooter Cap}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(162, 145, 96)>{+35% to Lightning Resistance}\n<rgb(136, 136, 255)>{69% increased Evasion Rating}\n<rgb(136, 136, 255)>{30% increased Evasion Rating}\n<rgb(136, 136, 255)>{+167 to maximum Life}\n<rgb(136, 136, 255)>{+28 to maximum Life}\n<rgb(136, 136, 255)>{+41% to Fire Resistance}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 16% of Evasion Rating}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Empyrean Hide\nBelted Coat}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{Charms applied to you have 20% increased Effect}\n<rgb(136, 136, 255)>{101% increased Evasion Rating}\n<rgb(136, 136, 255)>{+102 to maximum Life}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+30 to Dexterity}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{+24% to Lightning Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
       "additional_text": "<rgb(255, 255, 119)>{<b>{Fate Touch\nElegant Wraps}}\n\n<rgb(184, 218, 241)>{Bonded: 15% increased Duration of Damaging Ailments on Enemies}\n<rgb(184, 218, 241)>{20% increased Magnitude of Damaging Ailments you inflict}\n<rgb(136, 136, 255)>{+9 to Evasion Rating}\n<rgb(136, 136, 255)>{+5 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{+89 to maximum Mana}\n<rgb(136, 136, 255)>{+31 to Dexterity}\n<rgb(136, 136, 255)>{+43% to Cold Resistance}\n<rgb(136, 136, 255)>{+37% to Lightning Resistance}",
       "inventory_id": "Gloves1",
       "slot_x": 0
     },
     {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Phoenix Cowl\nFreebooter Cap}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(162, 145, 96)>{+35% to Lightning Resistance}\n<rgb(136, 136, 255)>{69% increased Evasion Rating}\n<rgb(136, 136, 255)>{30% increased Evasion Rating}\n<rgb(136, 136, 255)>{+167 to maximum Life}\n<rgb(136, 136, 255)>{+28 to maximum Life}\n<rgb(136, 136, 255)>{+41% to Fire Resistance}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 16% of Evasion Rating}",
-      "inventory_id": "Helm1",
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Ghoul Stride\nDrakeskin Boots}}\n\n<rgb(136, 136, 255)>{35% increased Movement Speed}\n<rgb(136, 136, 255)>{+85 to maximum Life}\n<rgb(136, 136, 255)>{+59 to maximum Mana}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{+45% to Lightning Resistance}\n<rgb(136, 136, 255)>{17 Life Regeneration per second}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Nighthowl\nLunar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Short Temper}\n<rgb(136, 136, 255)>{+29 to maximum Energy Shield}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Shred}\n<rgb(136, 136, 255)>{Adds 10 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{+61 to maximum Life}\n<rgb(136, 136, 255)>{+42% to Cold Resistance}\n<rgb(136, 136, 255)>{Hits that Freeze targets always inflict Bleeding}\n<rgb(136, 136, 255)>{Every Rage also Grants 2% increased Freeze Buildup}\n<rgb(136, 136, 255)>{11% increased Movement Speed while Sprinting}\n<rgb(136, 136, 255)>{Feral}",
+      "inventory_id": "Amulet1",
       "slot_x": 0
     },
     {
@@ -64,341 +64,24 @@
       "slot_x": 0
     },
     {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Eye\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+10% to all Elemental Resistances}\n<rgb(136, 136, 255)>{Adds 18 to 29 Cold damage to Attacks}\n<rgb(136, 136, 255)>{40% increased Cold Damage}\n<rgb(136, 136, 255)>{+107 to Evasion Rating}\n<rgb(136, 136, 255)>{+31 to Strength}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{40% increased Mana Regeneration Rate}",
-      "inventory_id": "Ring2",
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Bramble Thunder\nGemini Bow}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Bow Attacks have +50% Surpassing chance to fire an additional Projectile}\n<rgb(162, 145, 96)>{Leeches 7.43% of Physical Damage as Life}\n<rgb(136, 136, 255)>{72% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 77 to 122 Cold Damage}\n<rgb(136, 136, 255)>{+151 to Accuracy Rating}\n<rgb(136, 136, 255)>{95% increased Elemental Damage with Attacks}\n<rgb(136, 136, 255)>{+3 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{+31 to Dexterity}",
+      "inventory_id": "Weapon1",
       "slot_x": 0
     },
     {
-      "additional_text": "<rgb(255, 255, 119)>{<b>{Bramble Thunder\nGemini Bow}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Bow Attacks have +50% Surpassing chance to fire an additional Projectile}\n<rgb(162, 145, 96)>{Leeches 7.43% of Physical Damage as Life}\n<rgb(136, 136, 255)>{72% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 77 to 122 Cold Damage}\n<rgb(136, 136, 255)>{+151 to Accuracy Rating}\n<rgb(136, 136, 255)>{95% increased Elemental Damage with Attacks}\n<rgb(136, 136, 255)>{+3 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{+31 to Dexterity}",
-      "inventory_id": "Weapon1",
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Eye\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+10% to all Elemental Resistances}\n<rgb(136, 136, 255)>{Adds 18 to 29 Cold damage to Attacks}\n<rgb(136, 136, 255)>{40% increased Cold Damage}\n<rgb(136, 136, 255)>{+107 to Evasion Rating}\n<rgb(136, 136, 255)>{+31 to Strength}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{40% increased Mana Regeneration Rate}",
+      "inventory_id": "Ring2",
       "slot_x": 0
     }
   ],
   "name": "Cold-Bleed Archer: Shattered Moon + Nighthowl (Deadeye)",
   "passives": [
     {
-      "id": "AscendancyRanger1Notable1",
+      "id": "elemental_attacks9",
       "weapon_set": 0
     },
     {
-      "id": "AscendancyRanger1Notable2_Choice",
-      "variant_effect_id": 59542,
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Notable3",
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Notable5_",
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Small1__",
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Small2",
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Small3",
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Small5",
-      "weapon_set": 0
-    },
-    {
-      "id": "AscendancyRanger1Start",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveAct4Totem",
-      "variant_effect_id": 28333,
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveCroneDropUsed",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveJusticeScaleActive",
-      "variant_effect_id": 57480,
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveMedallion",
-      "variant_effect_id": 59392,
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveTattoo2",
-      "variant_effect_id": 37405,
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveTattoo3",
-      "variant_effect_id": 47471,
-      "weapon_set": 0
-    },
-    {
-      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy20",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy21",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy22",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy31",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy37",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy38",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy39",
-      "weapon_set": 0
-    },
-    {
-      "id": "accuracy40",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments22",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments23",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments25",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments35",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments36",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments38",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments39_",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments41_",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments42",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments43",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments44",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments45",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments46",
-      "weapon_set": 0
-    },
-    {
-      "id": "ailments47",
-      "weapon_set": 0
-    },
-    {
-      "id": "attack35",
-      "weapon_set": 0
-    },
-    {
-      "id": "attack36",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Intelligence",
-      "id": "attributes10",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Intelligence",
-      "id": "attributes19",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Dexterity",
-      "id": "attributes20-",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Dexterity",
-      "id": "attributes29",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Intelligence",
-      "id": "attributes34",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Intelligence",
-      "id": "attributes36",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Dexterity",
-      "id": "attributes37",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Intelligence",
-      "id": "attributes43",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed12",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed31",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed33",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed39",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed40",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed43",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed7",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed8_",
-      "weapon_set": 0
-    },
-    {
-      "id": "bleed9",
-      "weapon_set": 0
-    },
-    {
-      "id": "bow13",
-      "weapon_set": 0
-    },
-    {
-      "id": "bow5",
-      "weapon_set": 0
-    },
-    {
-      "id": "bow8",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold44",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold45",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold48",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold_penetration1",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold_penetration24",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold_penetration6",
-      "weapon_set": 0
-    },
-    {
-      "id": "cold_penetration7",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Intelligence",
-      "id": "dexterity12_",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Dexterity",
-      "id": "dexterity19",
-      "weapon_set": 0
-    },
-    {
-      "additional_text": "Allocate Dexterity",
-      "id": "dexterity20",
+      "id": "projectiles14",
       "weapon_set": 0
     },
     {
@@ -407,43 +90,56 @@
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Intelligence",
-      "id": "dexterity50",
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Intelligence",
-      "id": "dexterity51",
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 47471,
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Dexterity",
-      "id": "dexterity52",
+      "id": "ailments42",
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Intelligence",
-      "id": "dexterity54",
+      "id": "projectiles22",
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Intelligence",
-      "id": "dexterity55",
+      "id": "accuracy38",
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Dexterity",
-      "id": "dexterity64",
+      "id": "elemental26",
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Dexterity",
-      "id": "dexterity75",
+      "id": "AscendancyRanger1Small2",
       "weapon_set": 0
     },
     {
-      "additional_text": "Allocate Dexterity",
-      "id": "dexterity76",
+      "id": "elemental55",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack35",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments36",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed9",
       "weapon_set": 0
     },
     {
@@ -452,44 +148,67 @@
       "weapon_set": 0
     },
     {
+      "id": "accuracy31",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small1__",
+      "weapon_set": 0
+    },
+    {
       "additional_text": "Allocate Dexterity",
-      "id": "dexterity82_",
+      "id": "dexterity20",
       "weapon_set": 0
     },
     {
-      "id": "elemental16",
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 57480,
       "weapon_set": 0
     },
     {
-      "id": "elemental18",
+      "id": "passive_keystone_arcane_archery",
       "weapon_set": 0
     },
     {
-      "id": "elemental25",
+      "id": "ailments44",
       "weapon_set": 0
     },
     {
-      "id": "elemental26",
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes19",
       "weapon_set": 0
     },
     {
-      "id": "elemental27",
+      "id": "ailments41_",
       "weapon_set": 0
     },
     {
-      "id": "elemental28",
+      "id": "AscendancyRanger1Start",
       "weapon_set": 0
     },
     {
-      "id": "elemental32",
+      "id": "accuracy22",
       "weapon_set": 0
     },
     {
-      "id": "elemental54",
+      "id": "elemental_attacks2",
       "weapon_set": 0
     },
     {
-      "id": "elemental55",
+      "id": "ailments45",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles15",
       "weapon_set": 0
     },
     {
@@ -501,43 +220,7 @@
       "weapon_set": 0
     },
     {
-      "id": "elemental_attacks11",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks2",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks3",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks4",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks5",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks6",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks7",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks8",
-      "weapon_set": 0
-    },
-    {
-      "id": "elemental_attacks9",
-      "weapon_set": 0
-    },
-    {
-      "id": "evasion17_",
+      "id": "ailments38",
       "weapon_set": 0
     },
     {
@@ -545,75 +228,41 @@
       "weapon_set": 0
     },
     {
-      "id": "exploiting_elemental_ailments10",
+      "id": "bleed43",
       "weapon_set": 0
     },
     {
-      "id": "exploiting_elemental_ailments8",
+      "id": "elemental_attacks4",
       "weapon_set": 0
     },
     {
-      "id": "exploiting_elemental_ailments9_",
+      "id": "elemental_attacks7",
       "weapon_set": 0
     },
     {
-      "id": "flasks20_",
+      "id": "elemental_attacks6",
       "weapon_set": 0
     },
     {
-      "id": "flasks21",
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
       "weapon_set": 0
     },
     {
-      "id": "jewel_slot1960",
+      "id": "accuracy39",
       "weapon_set": 0
     },
     {
-      "id": "jewel_slot1963",
+      "id": "elemental25",
       "weapon_set": 0
     },
     {
-      "id": "mana_flasks1",
+      "id": "cold_penetration7",
       "weapon_set": 0
     },
     {
-      "id": "mana_flasks11",
-      "weapon_set": 0
-    },
-    {
-      "id": "mana_flasks6",
-      "weapon_set": 0
-    },
-    {
-      "id": "movement_speed4",
-      "weapon_set": 0
-    },
-    {
-      "id": "movement_speed5",
-      "weapon_set": 0
-    },
-    {
-      "id": "movement_speed9",
-      "weapon_set": 0
-    },
-    {
-      "id": "passive_keystone_arcane_archery",
-      "weapon_set": 0
-    },
-    {
-      "id": "projectiles14",
-      "weapon_set": 0
-    },
-    {
-      "id": "projectiles15",
-      "weapon_set": 0
-    },
-    {
-      "id": "projectiles22",
-      "weapon_set": 0
-    },
-    {
-      "id": "projectiles45",
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes43",
       "weapon_set": 0
     },
     {
@@ -621,15 +270,149 @@
       "weapon_set": 0
     },
     {
+      "id": "accuracy37",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments23",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments25",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow8",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity54",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity51",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments47",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed39",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity19",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow5",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed8_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity76",
+      "weapon_set": 0
+    },
+    {
+      "id": "flasks21",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold48",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks3",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy21",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments35",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental28",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy20",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental16",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity82_",
+      "weapon_set": 0
+    },
+    {
       "id": "projectiles47",
       "weapon_set": 0
     },
     {
-      "id": "projectiles48",
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
       "weapon_set": 0
     },
     {
-      "id": "projectiles8",
+      "id": "movement_speed9",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments8",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed4",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed33",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed31",
       "weapon_set": 0
     },
     {
@@ -637,7 +420,224 @@
       "weapon_set": 0
     },
     {
-      "id": "ranger_huntress_notable2",
+      "id": "bleed40",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold44",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes29",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold_penetration6",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1960",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes10",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Small5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes37",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental27",
+      "weapon_set": 0
+    },
+    {
+      "id": "flasks20_",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed7",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed5",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles45",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes36",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy40",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity55",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments46",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles8",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack36",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity64",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1963",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity12_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks8",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes20-",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments10",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks11",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable2_Choice",
+      "variant_effect_id": 59542,
+      "weapon_set": 0
+    },
+    {
+      "id": "cold45",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments9_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity75",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold_penetration24",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger1Notable3",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity52",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes34",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "bleed12",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments43",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments39_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold_penetration1",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity50",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental18",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles48",
       "weapon_set": 0
     }
   ],
@@ -647,8 +647,8 @@
       "id": "Metadata/Items/Gems/SkillGemArohonguiBloodMoon",
       "support_skills": [
         "Metadata/Items/Gems/SupportGemConcentratedEffect",
-        "Metadata/Items/Gem/SupportGemConsideredCasting",
-        "Metadata/Items/Gems/SupportGemControlledDestruction",
+        "Metadata/Items/Gems/SupportGemUnleash",
+        "Metadata/Items/Gems/SupportGemColdInfusion",
         "Metadata/Items/Gems/SupportGemPhysicalMastery"
       ]
     },
@@ -666,7 +666,7 @@
       "additional_text": "Level 18 | Weapon Set I",
       "id": "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal",
       "support_skills": [
-        "Metadata/Items/Gem/SupportGemExpediteTwo",
+        "Metadata/Items/Gem/SupportGemExpedite",
         "Metadata/Items/Gems/SupportGemScattershotTwo"
       ]
     },
@@ -687,9 +687,9 @@
       "id": "Metadata/Items/Gem/SkillGemIceShot",
       "support_skills": [
         "Metadata/Items/Gems/SupportGemGlaciation",
-        "Metadata/Items/Gems/SupportGemChainThree",
+        "Metadata/Items/Gems/SupportGemOpenWoundTwo",
         "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
-        "Metadata/Items/Gems/SupportGemSpectralTwinshot",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
         "Metadata/Items/Gems/SupportGemColdInfusion"
       ]
     },
