@@ -1,0 +1,705 @@
+{
+  "ascendancy": "Mercenary2",
+  "author": "PoE2 Build Atlas",
+  "description": "Hold your shield, stand for a moment to charge your boots, then walk through the pack while the ground slams around you five times a second.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Dragon Beads\nCrimson Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Crushing Verdict}\n<rgb(136, 136, 255)>{2.3 Life Regeneration per second}\n<rgb(136, 136, 255)>{+342 to Accuracy Rating}\n<rgb(136, 136, 255)>{43% increased Armour}\n<rgb(136, 136, 255)>{+98 to maximum Life}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}\n<rgb(136, 136, 255)>{+25% to Lightning Resistance}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Golem Lock\nDouble Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{27% increased Charm Charges gained}\n<rgb(136, 136, 255)>{+97 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+31% to Cold Resistance}\n<rgb(136, 136, 255)>{+40% to Lightning Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Jack\nDeath Mail}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+93 to Armour}\n<rgb(136, 136, 255)>{+93 to Evasion Rating}\n<rgb(136, 136, 255)>{+223 to maximum Life}\n<rgb(136, 136, 255)>{+35% to Fire Resistance}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+24% to Chaos Resistance}\n<rgb(136, 136, 255)>{41% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+49 to maximum Life}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Kaom's Roots\nMonument Greaves}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Mountain's Wake}\n<rgb(136, 136, 255)>{+264 to maximum Life}\n<rgb(136, 136, 255)>{Cannot be Knocked Back}\n<rgb(136, 136, 255)>{Cannot be Light Stunned}\n<rgb(136, 136, 255)>{Your speed is unaffected by Slows}\n<rgb(136, 136, 255)>{Gain 1 Crushing Pressure every 0.25 seconds while stationary, up to a maximum of 15}\n<rgb(136, 136, 255)>{Consume 1 Crushing Pressure to Trigger Mountain's Wake every 0.20 seconds while moving}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Ultimate Life Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Ultimate Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Staunching Charm}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Phoenix Fingers\nElegant Wraps}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{Adds 2 to 4 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+138 to maximum Life}\n<rgb(136, 136, 255)>{18% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}\n<rgb(136, 136, 255)>{Gain 45 Life per enemy killed}\n<rgb(136, 136, 255)>{Adds 1 to 25 Lightning Damage to Attacks}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Decree of Acuity\nAncient Visor}}\n\n<rgb(136, 136, 255)>{207% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+32 to Dexterity}\n<rgb(136, 136, 255)>{Gain 22% of Evasion Rating as extra Armour}\n<rgb(136, 136, 255)>{You are Blind}\n<rgb(136, 136, 255)>{The Effect of Blind on you is reversed}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Damnation Guard\nGrand Targe}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Strength}\n<rgb(136, 136, 255)>{+151 to maximum Life}\n<rgb(136, 136, 255)>{89% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+35% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+34% of Armour also applies to Elemental Damage}\n<rgb(136, 136, 255)>{+76 to Armour}\n<rgb(136, 136, 255)>{+74 to Evasion Rating}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Vortex Grasp\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+24% to Cold Resistance}\n<rgb(136, 136, 255)>{26% increased Cold Damage}\n<rgb(136, 136, 255)>{+91 to maximum Life}\n<rgb(136, 136, 255)>{+118 to maximum Mana}\n<rgb(136, 136, 255)>{+27 to Strength}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Doom Circle\nGold Ring}}\n\n<rgb(136, 136, 255)>{15% increased Rarity of Items found}\n<rgb(136, 136, 255)>{24% increased Fire Damage}\n<rgb(136, 136, 255)>{+92 to maximum Life}\n<rgb(136, 136, 255)>{+118 to maximum Mana}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}\n<rgb(136, 136, 255)>{37% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{+19% to Chaos Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{T Mace\nStrife Pick}}\n\n<rgb(136, 136, 255)>{+3 to Level of all Melee Skills}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Walking Earthquake (Kaom's Roots Shield Witchhunter)",
+  "passives": [
+    {
+      "id": "AscendancyMercenary2Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable7",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy41",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy42",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy43_",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy44",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy45_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks10",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks14",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks16_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks18",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks20",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks21",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks22",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks28",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks31",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion10",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion11",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion12",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion13",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion14__",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion16",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion17",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion18",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion19",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion2",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion20_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion25",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion26",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion27",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion28",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion3",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion35_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion36_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion39",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion4",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion40",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion42_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion43",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion46",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion47",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion49_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion5",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion51",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion53",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion56_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion6",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion7",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion8",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion9",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break28",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break29",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_break37",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack23_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack31",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack32_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack34",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes44",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes45",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes46",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes59_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes64",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes72",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes82",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes85",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded18",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded23",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals66",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity73",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist10",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist101",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist104",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist106_",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist110",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist13",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist14",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist31",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire55",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire56",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire57",
+      "weapon_set": 0
+    },
+    {
+      "id": "glory1",
+      "weapon_set": 0
+    },
+    {
+      "id": "glory4",
+      "weapon_set": 0
+    },
+    {
+      "id": "glory5",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_leech5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_leech6",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_leech7",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield21",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield23",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength31",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength33_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength34",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength39_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength40_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength50",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength73",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength75",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength76",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength78_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength80",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength86",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire13",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire18_",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire19",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire20",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire6",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemMountainsWake",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPhysicalMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemResonatingShield",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gem/SkillGemAscendancySorceryWard",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemColdMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemEternalRage"
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemParry"
+    }
+  ]
+}

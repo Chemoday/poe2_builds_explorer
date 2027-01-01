@@ -1,0 +1,760 @@
+{
+  "ascendancy": "Witch1",
+  "author": "PoE2 Build Atlas",
+  "description": "Despair spawns exploding Witchtoads while Reverie's always-on Life Flask keeps Demon Form alive. The in-game planner does not support meta gems, so add these yourself: Blasphemy with Temporal Chains, Ritualistic Curse, Magnified Area II, Slow Potency, Heightened Curse.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nGold Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Spring Well}\n<rgb(136, 136, 255)>{16% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+78 to maximum Life}\n<rgb(136, 136, 255)>{+40 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+3 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+100 to maximum Life}\n<rgb(136, 136, 255)>{+84 to maximum Mana}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{+28% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Reverie\nShaman Mantle}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Rite of Restoration}\n<rgb(136, 136, 255)>{125% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{-10% to Fire Resistance}\n<rgb(136, 136, 255)>{+20% to Chaos Resistance}\n<rgb(136, 136, 255)>{Cannot use Life Flasks}\n<rgb(136, 136, 255)>{Non-Unique Life Flasks apply their Effects constantly}\n<rgb(136, 136, 255)>{Recovery from Life Flasks cannot be Instant}\n<rgb(136, 136, 255)>{Recovery from your Life Flasks cannot be applied to anything other than you}\n<rgb(136, 136, 255)>{65% less Life Flask Recovery}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Windscream\nFeathered Sandals}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{18% increased Movement Speed}\n<rgb(136, 136, 255)>{75% increased Energy Shield}\n<rgb(136, 136, 255)>{+15 to Intelligence}\n<rgb(136, 136, 255)>{Curse Skills have 15% increased Cast Speed}\n<rgb(136, 136, 255)>{Curses have no Activation Delay}\n<rgb(136, 136, 255)>{Whispers of Doom}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Sapping Ultimate Life Flask of the Wide}}\n\n<rgb(136, 136, 255)>{96% increased Life Recovered}\n<rgb(136, 136, 255)>{Removes 15% of Life Recovered from Mana when used}\n<rgb(136, 136, 255)>{25% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Transcendent Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Experimenter's Stone Charm of the Abundant}}\n\n<rgb(136, 136, 255)>{Used when you become Stunned}\n<rgb(136, 136, 255)>{39% increased Duration}\n<rgb(136, 136, 255)>{55% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Nascent Hope\nThawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{24% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Energy Shield Recharge starts on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Sanguis Heroum\nStaunching Charm}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}\n<rgb(136, 136, 255)>{Gains 0.18 Charges per Second}\n<rgb(136, 136, 255)>{Creates Consecrated Ground on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nOpulent Gloves}}\n\n<rgb(184, 218, 241)>{Bonded: +7% to Chaos Resistance}\n<rgb(184, 218, 241)>{20% increased Withered Magnitude}\n<rgb(136, 136, 255)>{+80 to maximum Life}\n<rgb(136, 136, 255)>{+28 to maximum Energy Shield}\n<rgb(136, 136, 255)>{62% increased Energy Shield}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nAncestral Tiara}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Intelligence}\n<rgb(136, 136, 255)>{+100 to maximum Life}\n<rgb(136, 136, 255)>{+67 to maximum Energy Shield}\n<rgb(136, 136, 255)>{70% increased Energy Shield}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nTopaz Ring}}\n\n<rgb(136, 136, 255)>{+25% to Lightning Resistance}\n<rgb(136, 136, 255)>{26% increased Chaos Damage}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+100 to maximum Mana}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{26% increased Chaos Damage}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+100 to maximum Mana}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nChiming Staff}}\n\n<rgb(184, 218, 241)>{+1 to Level of all Spell Skills}\n<rgb(184, 218, 241)>{+1 to Level of all Curse Skills}\n<rgb(184, 218, 241)>{Bonded: Archon recovery period expires 30% faster}\n<rgb(136, 136, 255)>{Grants Skill: Sigil of Power}\n<rgb(136, 136, 255)>{Gain 57% of Damage as Extra Lightning Damage}\n<rgb(136, 136, 255)>{67% more Spell Damage}\n<rgb(136, 136, 255)>{+5 to Level of all Chaos Spell Skills}\n<rgb(136, 136, 255)>{35% increased Critical Spell Damage Bonus}\n<rgb(136, 136, 255)>{16% increased Curse Magnitudes}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1Swap\nSanctified Staff}}\n\n<rgb(184, 218, 241)>{Gain 32% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 60% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Consecrate}\n<rgb(136, 136, 255)>{+168 to maximum Mana}\n<rgb(136, 136, 255)>{+2 to Level of all Chaos Spell Skills}\n<rgb(136, 136, 255)>{Gain 40% of Damage as Extra Cold Damage}\n<rgb(136, 136, 255)>{+10 to Intelligence}\n<rgb(136, 136, 255)>{15% reduced Attribute Requirements}\n<rgb(136, 136, 255)>{5% increased Light Radius; 10% increased Mana Regeneration Rate}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    }
+  ],
+  "name": "Reverie Demon Form Toads: Despair with Doedre's Undoing (Infernalist)",
+  "passives": [
+    {
+      "id": "AscendancyWitch1Notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Notable3",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Small2",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Small4",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Small5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyWitch1Start__",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 53541,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 24890,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 47471,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes21",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes57",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes78",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes86",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos1",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos10",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos11",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos12",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos13",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos14",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos15",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos16",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos17",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos18_",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos19",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos2",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos22",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos25",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos26",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos27",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos29",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos3",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos30",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos31",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos34__",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos36",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos37",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos38",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos7",
+      "weapon_set": 0
+    },
+    {
+      "id": "chaos9",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses10",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses19",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses20",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses21",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses6",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses7",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses8",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses9",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental14",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental15",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield10_",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield11",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield12",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield13",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield23",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield24",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield29",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield34_",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield35",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield36",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield37",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield38",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield41",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield46_",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield7",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence102",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence16",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence17",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence26",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence43",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence44",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence45",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence46",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence47",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence53_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence56",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence57",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence59",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence60",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence69",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence84",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence85",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1999",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning34",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning6",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks32_",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks33",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_flasks35",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration45",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration46",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration47_",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration48",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration49",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration50_",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_withering_disintegration",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectile_spells1",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectile_spells2",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectile_spells3",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectile_spells8",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectile_spells9",
+      "weapon_set": 0
+    },
+    {
+      "id": "sorcerer_start3",
+      "weapon_set": 0
+    },
+    {
+      "id": "spell_criticals1",
+      "weapon_set": 0
+    },
+    {
+      "id": "spell_criticals2__",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells1",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells12",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells15",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells18",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells3",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells33",
+      "weapon_set": 0
+    },
+    {
+      "id": "triggers1",
+      "weapon_set": 0
+    },
+    {
+      "id": "triggers17",
+      "weapon_set": 0
+    },
+    {
+      "id": "triggers2",
+      "weapon_set": 0
+    },
+    {
+      "id": "triggers4",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch595",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch_sorceress_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "additional_text": "Level 20, 20% Quality | Both",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemImpendingDoomTwo",
+        "Metadata/Items/Gem/SupportGemSpellCascade",
+        "Metadata/Items/Gem/SupportGemDoedresUndoing",
+        "Metadata/Items/Gems/SupportGemExecuteThree",
+        "Metadata/Items/Gems/SupportGemOverabundance"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gem/SkillGemAscendancyDemonForm",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemSecondWindThree"
+      ]
+    },
+    {
+      "additional_text": "Level 1 | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemSigilOfPower",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSigilOfLife",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 1 | Weapon Set II",
+      "id": "Metadata/items/Gems/SkillGemStaffConsecrate"
+    },
+    {
+      "additional_text": "Level 16, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemConvalescence",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemArcaneTempoTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemChaosMastery",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemClarity"
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemTemporalChains",
+      "additional_text": "Level 19 | Both | Socket into Blasphemy",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemEncumbrance",
+        "Metadata/Items/Gems/SupportGemHeightenedCurse"
+      ]
+    }
+  ]
+}

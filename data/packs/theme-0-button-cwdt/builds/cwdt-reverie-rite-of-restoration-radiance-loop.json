@@ -174,7 +174,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": "data/pob/cwdt-reverie-rite-of-restoration-radiance-loop.txt"
+    "pobCodePath": "data/pob/cwdt-reverie-rite-of-restoration-radiance-loop.txt",
+    "buildFile": "cwdt-reverie-rite-of-restoration-radiance-loop.build"
   },
   "deepGuide": {
     "skills": [

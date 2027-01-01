@@ -99,7 +99,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-30",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": "data/pob/sorc-10-sire-of-shards-sigil-of-power-trickster-s-shard.txt"
+    "pobCodePath": "data/pob/sorc-10-sire-of-shards-sigil-of-power-trickster-s-shard.txt",
+    "buildFile": "sorc-10-sire-of-shards-sigil-of-power-trickster-s-shard.build"
   },
   "deepGuide": {
     "skills": [

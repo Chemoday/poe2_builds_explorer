@@ -141,7 +141,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-30",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": "my_tools/build_atlas/data/pob/cwdt-radiant-grief-fireflower-bijouborne-charm-loop.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/cwdt-radiant-grief-fireflower-bijouborne-charm-loop.txt",
+    "buildFile": "cwdt-radiant-grief-fireflower-bijouborne-charm-loop.build"
   },
   "deepGuide": {
     "skills": [

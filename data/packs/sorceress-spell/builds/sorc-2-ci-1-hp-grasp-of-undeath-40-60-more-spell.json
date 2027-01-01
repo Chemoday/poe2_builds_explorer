@@ -117,7 +117,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-28",
     "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-2-ci-1-hp-grasp-of-undeath-40-60-more-spell.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-2-ci-1-hp-grasp-of-undeath-40-60-more-spell.txt",
+    "buildFile": "sorc-2-ci-1-hp-grasp-of-undeath-40-60-more-spell.build"
   },
   "deepGuide": {
     "skills": [

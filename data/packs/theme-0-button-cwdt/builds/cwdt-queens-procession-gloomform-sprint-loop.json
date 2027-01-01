@@ -184,7 +184,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": "data/pob/cwdt-queens-procession-gloomform-sprint-loop.txt"
+    "pobCodePath": "data/pob/cwdt-queens-procession-gloomform-sprint-loop.txt",
+    "buildFile": "cwdt-queens-procession-gloomform-sprint-loop.build"
   },
   "deepGuide": {
     "skills": [

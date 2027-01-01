@@ -1,0 +1,802 @@
+{
+  "ascendancy": "Mercenary2",
+  "author": "PoE2 Build Atlas",
+  "description": "Roll through a pack and it blows up behind you. Every few packs you turn into Kaom: for up to half a minute each step you take stuns and detonates whoever is near.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Surefooted Sigil\nJade Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Catapult}\n<rgb(136, 136, 255)>{+14 to Dexterity}\n<rgb(136, 136, 255)>{+67 to maximum Life}\n<rgb(136, 136, 255)>{+12 to Dexterity}\n<rgb(136, 136, 255)>{+0.9 metres to Dodge Roll distance}\n<rgb(136, 136, 255)>{44% increased Evasion Rating if you've Dodge Rolled Recently}\n<rgb(136, 136, 255)>{Skills which leap into the air grant Agility when you land}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Empyrean Clasp\nWide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{+23% to Chaos Resistance}\n<rgb(136, 136, 255)>{+317 to Armour}\n<rgb(136, 136, 255)>{+101 to maximum Life}\n<rgb(136, 136, 255)>{+36% to Lightning Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Phoenix Veil\nRuneforged Death Mail}}\n\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+146 to maximum Life}\n<rgb(136, 136, 255)>{101% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+40% to Cold Resistance}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}\n<rgb(136, 136, 255)>{+51 to Armour}\n<rgb(136, 136, 255)>{+41 to Evasion Rating}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Decree of Flight\nAncient Leggings}}\n\n<rgb(184, 218, 241)>{+22% to Cold Resistance}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{30% increased Movement Speed}\n<rgb(136, 136, 255)>{199% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{26% faster Dodge Roll}\n<rgb(136, 136, 255)>{Gain Guard equal to 18% of missing Energy Shield for 4 seconds when you Dodge Roll}\n<rgb(136, 136, 255)>{Maximum amount of Guard is based on maximum Energy Shield instead}\n<rgb(136, 136, 255)>{Divine Flight}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Ultimate Life Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Ultimate Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Staunching Charm}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Treefingers\nRiveted Mitts}}\n\n<rgb(136, 136, 255)>{40% increased Armour}\n<rgb(136, 136, 255)>{Adds 7 to 16 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{5% reduced Attack Speed}\n<rgb(136, 136, 255)>{+17 to Strength}\n<rgb(136, 136, 255)>{30% increased Stun Buildup}\n<rgb(136, 136, 255)>{Ignore Strength Requirements of main hand Weapon}\n<rgb(136, 136, 255)>{Giant's Blood}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Rapture Shelter\nRuneforged Gladiatorial Helm}}\n\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+90 to Armour}\n<rgb(136, 136, 255)>{+90 to Evasion Rating}\n<rgb(136, 136, 255)>{80% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+120 to maximum Life}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}\n<rgb(136, 136, 255)>{+32% to Lightning Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Damnation Guard\nGrand Targe}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Strength}\n<rgb(136, 136, 255)>{+151 to maximum Life}\n<rgb(136, 136, 255)>{89% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+35% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+34% of Armour also applies to Elemental Damage}\n<rgb(136, 136, 255)>{+76 to Armour}\n<rgb(136, 136, 255)>{+74 to Evasion Rating}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Blight Nail\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+11% to Chaos Resistance}\n<rgb(136, 136, 255)>{Adds 13 to 28 Fire Damage to Attacks}\n<rgb(136, 136, 255)>{Adds 2 to 34 Lightning Damage to Attacks}\n<rgb(136, 136, 255)>{+139 to maximum Life}\n<rgb(136, 136, 255)>{+20 to Dexterity}\n<rgb(136, 136, 255)>{+14% to Chaos Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Hold\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+11% to Chaos Resistance}\n<rgb(136, 136, 255)>{Adds 1 to 31 Lightning Damage to Attacks}\n<rgb(136, 136, 255)>{+8 to Evasion Rating}\n<rgb(136, 136, 255)>{+74 to maximum Life}\n<rgb(136, 136, 255)>{+24 to Intelligence}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Marohi Erqi\nTotemic Greatclub}}\n\n<rgb(184, 218, 241)>{Bonded: 5% increased Attack Speed while missing Runic Ward}\n<rgb(184, 218, 241)>{Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage}\n<rgb(136, 136, 255)>{Crushes Enemies on Hit}\n<rgb(136, 136, 255)>{+150 Strength Requirement}\n<rgb(136, 136, 255)>{666% increased Physical Damage}\n<rgb(136, 136, 255)>{-235 to Accuracy Rating}\n<rgb(136, 136, 255)>{35% reduced Attack Speed}\n<rgb(136, 136, 255)>{Causes 49% increased Stun Buildup}\n<rgb(136, 136, 255)>{Heavy Stuns targets with Opening Blows}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Roll Once, Blow Up the Pack (Marohi Erqi Witchhunter)",
+  "passives": [
+    {
+      "id": "AscendancyMercenary2Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable7",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks11",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks13",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks14",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks15",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks17",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks18",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks19",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks20",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks21",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks22",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks25_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks27",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks28",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks29",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks30",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks31",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks32",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks7",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks8",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion10",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion11",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion12",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion13",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion14__",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion16",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion17",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion18",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion19",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion2",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion20_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion21",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion22",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion23",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion25",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion26",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion27",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion28",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion3",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion4",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion40",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion5",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion6",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion7",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion8",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes30_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes45",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes46",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes48",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes51",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes81",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded13",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded14",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded15",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded24",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity73",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist10",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1982",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1991",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_leech16",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_leech25",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_leech28_",
+      "weapon_set": 0
+    },
+    {
+      "id": "marauder_brute_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee19",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee45_",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee47",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee48_",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee49",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee51_",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee52",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee53",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee54",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee55",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee56",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area1",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area2",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area3",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area4",
+      "weapon_set": 0
+    },
+    {
+      "id": "slam_area5",
+      "weapon_set": 0
+    },
+    {
+      "id": "slams1",
+      "weapon_set": 0
+    },
+    {
+      "id": "slams4",
+      "weapon_set": 0
+    },
+    {
+      "id": "slow_attacks10",
+      "weapon_set": 0
+    },
+    {
+      "id": "slow_attacks2_",
+      "weapon_set": 0
+    },
+    {
+      "id": "slow_attacks3",
+      "weapon_set": 0
+    },
+    {
+      "id": "slow_attacks5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength21",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength31",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength33_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength34",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength35",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength36",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength37",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength59_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength61_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength80",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength83",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength84",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength85",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength86",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed1",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed14",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed17",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed18",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed2",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed20",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed3",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed4",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed6",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed7",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed8",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemPlayerDefault2HMace"
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gem/SkillGemAscendancySorceryWard",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemColdMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemTrailOfCaltrops",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemConcussiveRunes",
+        "Metadata/Items/Gem/SupportGemArmourExplosion",
+        "Metadata/Items/Gems/SupportGemOverpoweringFury",
+        "Metadata/Items/Gem/SupportGemEnduringImpactTwo",
+        "Metadata/Items/Gems/SupportGemDemolisherTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemRemnantsOfKalguur",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+        "Metadata/Items/Gem/SupportGemDissipateTwo",
+        "Metadata/Items/Gem/SupportGemInterlude"
+      ]
+    },
+    {
+      "additional_text": "Level 15, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemAncestralCry",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemConcussiveRunes",
+        "Metadata/Items/Gem/SupportGemArmourExplosion",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemGloriousCarnage",
+        "Metadata/Items/Gems/SupportGemDemolisherTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemEarthshatter",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemAftershockTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemForgeHammer",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemFistOfWarThree",
+        "Metadata/Items/Gems/SupportGemElementalPenetration",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect"
+      ]
+    },
+    {
+      "additional_text": "Level 17, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemConcussiveRunes",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gems/SupportGemInspirationTwo"
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemInfernalCry",
+      "additional_text": "Level 17, 20% Quality",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRagingCry",
+        "Metadata/Items/Gem/SupportGemTireless",
+        "Metadata/Items/Gems/SupportGemSecondWindTwo",
+        "Metadata/Items/Gems/SupportGemEchoingCry",
+        "Metadata/Items/Gems/SupportGemInspirationTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemParry"
+    }
+  ]
+}

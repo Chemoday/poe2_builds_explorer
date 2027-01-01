@@ -189,7 +189,8 @@
     "verifiedInGame": false,
     "updatedAt": "2027-01-01",
     "updatedBy": "atlas-sari",
-    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-marohi-caltrops-autobomber.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-marohi-caltrops-autobomber.txt",
+    "buildFile": "merc-wh-marohi-caltrops-autobomber.build"
   },
   "deepGuide": {
     "skills": [

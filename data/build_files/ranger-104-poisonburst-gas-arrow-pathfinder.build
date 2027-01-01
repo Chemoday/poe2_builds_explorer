@@ -1,0 +1,799 @@
+{
+  "ascendancy": "Ranger3",
+  "author": "PoE2 Build Atlas",
+  "description": "Stack Poison to a doubled limit with a gas cloud on top, and let every kill spread it to the rest of the pack.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Victory Braid\nJade Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Lasting Trauma}\n<rgb(136, 136, 255)>{+14 to Dexterity}\n<rgb(136, 136, 255)>{28% increased Spell Damage}\n<rgb(136, 136, 255)>{+86 to maximum Life}\n<rgb(136, 136, 255)>{+103 to maximum Mana}\n<rgb(136, 136, 255)>{17% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{+29% to Fire Resistance}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Pain Snare\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{36% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+245 to Armour}\n<rgb(136, 136, 255)>{+139 to maximum Life}\n<rgb(136, 136, 255)>{+84 to maximum Mana}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}\n<rgb(136, 136, 255)>{+39% to Cold Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning and Chaos Resistances}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Doom Suit\nSlipstrike Vest}}\n\n<rgb(184, 218, 241)>{36% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(162, 145, 96)>{90% increased Evasion Rating}\n<rgb(162, 145, 96)>{+30 to Dexterity}\n<rgb(136, 136, 255)>{+297 to Evasion Rating}\n<rgb(136, 136, 255)>{+69 to Evasion Rating}\n<rgb(136, 136, 255)>{34% increased Evasion Rating}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 20% of Evasion Rating}\n<rgb(184, 218, 241)>{+35% to Fire Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Hate Hoof\nCinched Boots}}\n\n<rgb(184, 218, 241)>{+26% to Chaos Resistance}\n<rgb(136, 136, 255)>{30% increased Movement Speed}\n<rgb(136, 136, 255)>{56% increased Evasion Rating}\n<rgb(136, 136, 255)>{+84 to maximum Mana}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 20% of Evasion Rating}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Full-bodied Ultimate Life Flask of the Distiller}}\n\n<rgb(136, 136, 255)>{55% increased Amount Recovered}\n<rgb(136, 136, 255)>{25% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Dense Ultimate Mana Flask of the Practitioner}}\n\n<rgb(136, 136, 255)>{44% increased Recovery rate}\n<rgb(136, 136, 255)>{18% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Soaked Thawing Charm of the Practitioner}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{Recover 49 Mana when Used}\n<rgb(136, 136, 255)>{19% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Drizzling Staunching Charm of the Endless}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}\n<rgb(136, 136, 255)>{Recover 16 Mana when Used}\n<rgb(136, 136, 255)>{44% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Clinician's Stone Charm of the Distiller}}\n\n<rgb(136, 136, 255)>{Used when you become Stunned}\n<rgb(136, 136, 255)>{32% increased Duration}\n<rgb(136, 136, 255)>{26% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Pandemonium Caress\nUtility Wraps}}\n\n<rgb(184, 218, 241)>{Bonded: 15% increased Duration of Damaging Ailments on Enemies}\n<rgb(184, 218, 241)>{20% increased Magnitude of Damaging Ailments you inflict}\n<rgb(136, 136, 255)>{Adds 11 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{Adds 1 to 28 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+127 to maximum Life}\n<rgb(136, 136, 255)>{14% increased Attack Speed}\n<rgb(136, 136, 255)>{+42% to Lightning Resistance}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 17% of Evasion Rating}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Salvation\nTwilight Tiara}}\n\n<rgb(184, 218, 241)>{20% increased Life Regeneration rate}\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+43 to maximum Energy Shield}\n<rgb(136, 136, 255)>{33% increased Energy Shield}\n<rgb(136, 136, 255)>{66% increased Energy Shield}\n<rgb(136, 136, 255)>{+31 to maximum Mana}\n<rgb(136, 136, 255)>{+24% to Fire Resistance}\n<rgb(136, 136, 255)>{+31% to Cold Resistance}\n<rgb(136, 136, 255)>{+13% to Fire and Chaos Resistances}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Oblivion Needle\nToxic Quiver}}\n\n<rgb(136, 136, 255)>{18% increased Magnitude of Poison you inflict}\n<rgb(136, 136, 255)>{Adds 9 to 16 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{Adds 15 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{Adds 1 to 29 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+1 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{12% increased Attack Speed}\n<rgb(136, 136, 255)>{+31 to Dexterity}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Blight Spiral\nTopaz Ring}}\n\n<rgb(184, 218, 241)>{15% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+22% to Lightning Resistance}\n<rgb(136, 136, 255)>{Adds 13 to 20 Fire damage to Attacks}\n<rgb(136, 136, 255)>{+84 to maximum Life}\n<rgb(136, 136, 255)>{+126 to maximum Mana}\n<rgb(136, 136, 255)>{+28 to Dexterity}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}\n<rgb(136, 136, 255)>{+39% to Cold Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Knot\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+9% to all Elemental Resistances}\n<rgb(136, 136, 255)>{36% increased Chaos Damage}\n<rgb(136, 136, 255)>{+128 to maximum Life}\n<rgb(136, 136, 255)>{+162 to maximum Mana}\n<rgb(136, 136, 255)>{+13% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}\n<rgb(184, 218, 241)>{+32% to Lightning Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Voltaxic Rift\nFanatic Bow}}\n\n<rgb(184, 218, 241)>{Adds 3 to 90 Lightning Damage}\n<rgb(184, 218, 241)>{Bonded: 90% increased Magnitude of Shock you inflict}\n<rgb(136, 136, 255)>{Adds 1 to 443 Lightning Damage}\n<rgb(136, 136, 255)>{100% of Lightning Damage Converted to Chaos Damage}\n<rgb(136, 136, 255)>{14% increased Attack Speed}\n<rgb(136, 136, 255)>{Chaos Damage from Hits also Contributes to Shock Chance}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Poisonburst Arrow + Gas Arrow (Pathfinder, 36%)",
+  "passives": [
+    {
+      "id": "AscendancyRanger3Notable1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small4",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Small5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyRanger3Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "accuracy30",
+      "weapon_set": 1
+    },
+    {
+      "id": "ailments22",
+      "weapon_set": 1
+    },
+    {
+      "id": "ailments23",
+      "weapon_set": 1
+    },
+    {
+      "id": "ailments25",
+      "weapon_set": 1
+    },
+    {
+      "id": "ailments35",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments36",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments38",
+      "weapon_set": 1
+    },
+    {
+      "id": "ailments39_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments41_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments42",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments43",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments44",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments45",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack17",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack18",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack2",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack5",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes22_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes25",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes26",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes29",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes34",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes35",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes36",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes41",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes56",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes74",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes75",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes76",
+      "weapon_set": 2
+    },
+    {
+      "id": "azmerianimals56",
+      "weapon_set": 2
+    },
+    {
+      "id": "azmerianimals59",
+      "weapon_set": 2
+    },
+    {
+      "id": "azmerianimals60_",
+      "weapon_set": 2
+    },
+    {
+      "id": "bow13",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow5",
+      "weapon_set": 0
+    },
+    {
+      "id": "bow8",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed35",
+      "weapon_set": 2
+    },
+    {
+      "id": "cast_speed8",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses1",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses2",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses22",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses23",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses24",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses25",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses4",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses5",
+      "weapon_set": 2
+    },
+    {
+      "id": "dexterity102",
+      "weapon_set": 0
+    },
+    {
+      "id": "dexterity106",
+      "weapon_set": 0
+    },
+    {
+      "id": "dexterity110",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity12_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity16",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity17",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity34",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity36",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity40",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity41",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity43",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity44",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity48",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity50",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity52",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity55",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity57",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity58",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity59",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity9",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion16",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion18",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion26",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion31",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion32",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion33",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield11",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield23",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield24",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield25",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield28",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield30",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield31",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield32",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield34",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield36",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield5",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield7",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence36_",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence62",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence63__",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence64",
+      "weapon_set": 2
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence66",
+      "weapon_set": 2
+    },
+    {
+      "id": "jewel_slot1957",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1958",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1960",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2005",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_leech2",
+      "weapon_set": 1
+    },
+    {
+      "id": "melee31",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison11",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison13",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison14",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison16",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison17",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison18",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison19",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison2",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison20",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison21",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison28",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison29",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison3",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison30",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison32",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison33",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison36",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison37",
+      "weapon_set": 0
+    },
+    {
+      "id": "poison38",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison39_",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison4",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison40",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison41",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison6",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison7",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison8",
+      "weapon_set": 1
+    },
+    {
+      "id": "poison9",
+      "weapon_set": 1
+    },
+    {
+      "id": "projectiles10",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles12",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles13",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles15",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged30_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger596",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells16",
+      "weapon_set": 2
+    },
+    {
+      "id": "spells17",
+      "weapon_set": 2
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+        "Metadata/Items/Gems/SupportGemBrutalityTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+        "Metadata/Items/Gems/SupportGemChaosInfusion"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemGasArrow",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+        "Metadata/Items/Gem/SupportGemDomainTwo",
+        "Metadata/Items/Gems/SupportGemBurstingPlague"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemToxicGrowth",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+        "Metadata/Items/Gem/SupportGemLongFuseTwo",
+        "Metadata/Items/Gem/SupportGemArakaalisLust"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemVineArrow",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+        "Metadata/Items/Gem/SupportGemAcrimony",
+        "Metadata/Items/Gems/SupportGemChaosMastery",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemHeightenedCurse",
+        "Metadata/Items/Gem/SupportGemFocusedCurse",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemChaosMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemWindDancer"
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    }
+  ]
+}

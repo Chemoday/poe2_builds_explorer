@@ -142,7 +142,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-bench",
-    "pobCodePath": "data/pob/cwdt-cast-on-minion-death-heartbound-watcher.txt"
+    "pobCodePath": "data/pob/cwdt-cast-on-minion-death-heartbound-watcher.txt",
+    "buildFile": "cwdt-cast-on-minion-death-heartbound-watcher.build"
   },
   "deepGuide": {
     "skills": [

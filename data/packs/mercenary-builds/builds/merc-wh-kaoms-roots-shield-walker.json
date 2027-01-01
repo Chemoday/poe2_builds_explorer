@@ -146,7 +146,8 @@
     "verifiedInGame": false,
     "updatedAt": "2027-01-01",
     "updatedBy": "atlas-sari",
-    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-kaoms-roots-shield-walker.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-kaoms-roots-shield-walker.txt",
+    "buildFile": "merc-wh-kaoms-roots-shield-walker.build"
   },
   "deepGuide": {
     "skills": [

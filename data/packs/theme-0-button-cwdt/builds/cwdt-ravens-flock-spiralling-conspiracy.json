@@ -122,7 +122,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": "data/pob/cwdt-ravens-flock-spiralling-conspiracy.txt"
+    "pobCodePath": "data/pob/cwdt-ravens-flock-spiralling-conspiracy.txt",
+    "buildFile": "cwdt-ravens-flock-spiralling-conspiracy.build"
   },
   "deepGuide": {
     "skills": [

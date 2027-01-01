@@ -134,7 +134,8 @@
     "verifiedInGame": true,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-zalo",
-    "pobCodePath": "data/pob/cwdt-corpsewade-sacrifice-walking-toads.txt"
+    "pobCodePath": "data/pob/cwdt-corpsewade-sacrifice-walking-toads.txt",
+    "buildFile": "cwdt-corpsewade-sacrifice-walking-toads.build"
   },
   "deepGuide": {
     "skills": [

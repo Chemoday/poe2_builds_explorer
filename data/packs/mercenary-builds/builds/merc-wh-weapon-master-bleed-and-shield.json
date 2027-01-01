@@ -156,7 +156,8 @@
     "verifiedInGame": false,
     "updatedAt": "2027-01-01",
     "updatedBy": "atlas-sari",
-    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-weapon-master-bleed-and-shield.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-weapon-master-bleed-and-shield.txt",
+    "buildFile": "merc-wh-weapon-master-bleed-and-shield.build"
   },
   "deepGuide": {
     "skills": [

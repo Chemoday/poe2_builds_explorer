@@ -106,7 +106,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-29-shattered-moon-frigid-wand-cold-bleed-crit-sorce.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-29-shattered-moon-frigid-wand-cold-bleed-crit-sorce.txt",
+    "buildFile": "sorc-29-shattered-moon-frigid-wand-cold-bleed-crit-sorce.build"
   },
   "deepGuide": {
     "skills": [

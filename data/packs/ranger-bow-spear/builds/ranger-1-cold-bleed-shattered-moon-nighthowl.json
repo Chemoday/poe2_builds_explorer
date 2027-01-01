@@ -161,7 +161,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-29",
     "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-1-cold-bleed-shattered-moon-nighthowl.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-1-cold-bleed-shattered-moon-nighthowl.txt",
+    "buildFile": "ranger-1-cold-bleed-shattered-moon-nighthowl.build"
   },
   "deepGuide": {
     "skills": [

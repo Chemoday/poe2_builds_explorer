@@ -100,7 +100,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-28",
     "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-20-frost-wall-splintering-ice-verglas-eventide-peta.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-20-frost-wall-splintering-ice-verglas-eventide-peta.txt",
+    "buildFile": "sorc-20-frost-wall-splintering-ice-verglas-eventide-peta.build"
   },
   "deepGuide": {
     "skills": [
