@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Roll Once, Blow Up the Pack (Marohi Erqi Witchhunter)",
-  "short": "You only dodge roll. Caltrops fall behind you, stun whoever steps on them, and every stun sets off a shockwave that stuns the next enemy.",
+  "short": "Walk into a pack or roll through it. The first enemy that hits you sets off a blast that stuns everyone around, and every stunned enemy explodes into the next one.",
   "classes": [
     "Mercenary"
   ],
@@ -19,7 +19,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "The engine is not ours: Lyrthos plays it on a level 97 Titan and published the guide (see links). This card is a cheap Witchhunter version that nobody has tested. Live ladder (poe.ninja, 2027-01-01): 225 characters combine Marohi Erqi, Concussive Runes and Trail of Caltrops, 43% of them Titans, and none of them is a Witchhunter (0 of 1,270). 13 characters add Leap Slam to this setup; we opened three and all of them use it only to travel, so Concussive Runes inside Leap Slam is our own untested idea. So the main trick is known, only the ascendancy is unusual. Starter items were on Trade2 on 2027-01-01: about 1 div together. Gems are not priced. PoB2 cannot calculate the shockwave, so its damage here is our estimate.",
+  "statusNote": "The engine is not ours: Lyrthos plays it on a level 97 Titan and published the guide (see links). This card is a cheap Witchhunter version that nobody has tested. Live ladder (poe.ninja, 2027-01-01): 225 characters combine Marohi Erqi, Concussive Runes and Trail of Caltrops, 43% of them Titans, and none of them is a Witchhunter (0 of 1,270). 38 characters pair Marohi Erqi and Concussive Runes with Wind Dancer; three that we opened keep the runes inside Wind Dancer, and one of them is a Witchhunter. 13 characters add Leap Slam to this setup; we opened three and all of them use it only to travel, so Concussive Runes inside Leap Slam is our own untested idea. So the main trick is known, only the ascendancy is unusual. Starter items were on Trade2 on 2027-01-01: about 1 div together. Gems are not priced. PoB2 cannot calculate the shockwave, so its damage here is our estimate.",
   "tags": [
     "Off-Meta",
     "Autobomber",
@@ -46,9 +46,9 @@
   ],
   "primaryIcons": [
     "Marohi Erqi",
+    "Wind Dancer",
     "Trail of Caltrops",
-    "Concussive Runes",
-    "Treefingers"
+    "Concussive Runes"
   ],
   "keyUniques": [
     "Marohi Erqi",
@@ -97,7 +97,10 @@
     "Efficiency II",
     "Judge, Jury, and Executioner",
     "Kaom's Roots",
-    "Thunderstep"
+    "Thunderstep",
+    "Wind Dancer",
+    "Gloomform",
+    "Resonating Shield"
   ],
   "flow": [
     [
@@ -105,40 +108,46 @@
       "[[Treefingers]] let you hold [[Marohi Erqi]] in one hand and ignore its huge Strength requirement. The other hand carries an Armour / Evasion Targe"
     ],
     [
-      "2. Roll",
+      "2. Trigger one: get hit",
+      "[[Wind Dancer]] gains a stage every 1.2 seconds, up to 3. The next enemy that hits you releases Gale Force, an Attack with your mace in about 3.5 metres at one stage and about 5 at three. Between packs you always refill to three. Supports: [[Concussive Runes]], [[Magnified Area II]], [[Armour Explosion]], [[Overpowering Fury]], [[Enduring Impact II]]"
+    ],
+    [
+      "3. Trigger two: roll",
       "[[Trail of Caltrops]] drops 3 Caltrops per dodge roll. [[Decree of Flight]] makes the roll faster, [[Surefooted Sigil]] makes it longer"
     ],
     [
-      "3. The first stun",
-      "[[Marohi Erqi]] Heavy Stuns with Opening Blows. A Normal enemy above 65% Life is stunned by one Caltrop, a Magic one above 80%, a Rare one above 90%"
+      "4. The first stun",
+      "[[Marohi Erqi]] Heavy Stuns with Opening Blows. A Normal enemy above 65% Life is stunned by any single Hit, a Magic one above 80%, a Rare one above 90%"
     ],
     [
-      "4. The shockwave",
+      "5. The shockwave",
       "[[Concussive Runes]] in [[Trail of Caltrops]] erupt under every stunned target. The wave is an Attack Hit too, so it stuns the next healthy enemy. Other supports: [[Armour Explosion]], [[Armour Demolisher II]], [[Overpowering Fury]], [[Enduring Impact II]]"
     ],
     [
-      "5. Pay with Runic Ward",
+      "6. Pay with Runic Ward",
       "Each wave costs about 31 Runic Ward at gem level 17. Runeforged helmet and body armour give 795, [[Warding Rune of Armature]] in the mace adds about 130 more. [[Remnants of Kalguur]] + [[Abundant Remnants II]], [[Harmonic Remnants II]], [[Remnant Potency]] refill it while you roll"
     ],
     [
-      "6. Spirit",
-      "The campaign gives 100: [[Trail of Caltrops]] 30, [[Remnants of Kalguur]] 30, [[Herald of Ash]] + [[Magnified Area II]] 30"
-    ],
-    [
-      "7. Big packs: leap in",
-      "[[Leap Slam]] + [[Concussive Runes]], [[Rapid Attacks II]], [[Magnified Area II]], [[Close Combat II]], [[Efficiency II]]. The landing is an Opening Blow for everyone within about 4 metres, and as a Travel Skill it also drops 3 Caltrops. Then roll on"
+      "7. Spirit",
+      "The campaign gives 100: [[Trail of Caltrops]] 30, [[Remnants of Kalguur]] 30, [[Wind Dancer]] 30"
     ],
     [
       "8. Packs",
-      "Roll through the pack and keep rolling. Press [[Ancestral Cry]] + [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]] whenever its Glory is full"
+      "Walk into the middle and let them hit you once. Roll to the next pack, or roll through enemies that keep their distance. Press [[Ancestral Cry]] + [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]] when its Glory is full"
     ],
     [
-      "9. Rares and bosses",
+      "9. Big packs: leap in",
+      "[[Leap Slam]] + [[Concussive Runes]], [[Rapid Attacks II]], [[Magnified Area II]], [[Close Combat II]], [[Efficiency II]]. The landing is an Opening Blow for everyone within about 4 metres, and as a Travel Skill it also drops 3 Caltrops. Then roll on"
+    ],
+    [
+      "10. Rares and bosses",
       "Lay Caltrops where the boss appears, because only the first Hits are Opening Blows. Then throw [[Forge Hammer]], place [[Earthshatter]] pillars and break them with [[Infernal Cry]]"
     ]
   ],
   "mechanics": [
     "<b>Why it needs only one Hit.</b> A Caltrop is a weak Hit. Its job is to cause a Heavy Stun, and the stun pays for the real damage. Look at what a Hit triggers, not at how much it deals.",
+    "<b>Why being hit is fine here.</b> You do not need to taunt anyone: monsters attack you anyway. PoB2 shows only 26% chance to Evade, because [[Obsessive Rituals]] halves your Evasion, so most attacks land and set off Gale Force. [[Sorcery Ward]] takes that Hit instead of your Life and recharges between packs.",
+    "<b>Gale Force numbers, our estimate.</b> It uses your weapon, so the [[Marohi Erqi]] stun should apply. At gem level 17 it deals about 7,000 with one stage and 12,000 with three on a map enemy. That does not kill, it only has to stun. The waves of about 31,000 under every stunned enemy do the killing. PoB2 does not simulate the trigger.",
     "<b>Shockwave damage, our estimate.</b> We took the average [[Marohi Erqi]] Hit from PoB2 (level 81 map enemy) and scaled it to the wave: about 26,000 at gem level 15, 31,000 at 17 and 38,000 at 20. The Caltrop itself deals about 8,000 at 17. A Normal monster has about 25,000 Life at area level 79 and 35,000 at 84, before map modifiers.",
     "<b>Why add Leap Slam.</b> One Caltrop reaches 0.5 metres, one landing about 4.4. PoB2 shows an average Hit of about 34,000 on a map enemy at gem level 17, enough to kill many Normal monsters by itself. Magic and Rare enemies that survive are Heavy Stunned, and each of them should release a wave. It needs 126 Strength, which the starter has, and no extra item.",
     "<b>PoB2, level 97, starter from items on sale.</b> 2,389 Life, 795 Runic Ward (PoB2 does not count the rune in the mace, about 130 more), all Elemental Resistances and Chaos Resistance 75%, 30k EHP against a pinnacle boss and 78k against a map enemy, largest Physical Hit 6,300. The full [[Sorcery Ward]] of about 2,500 is included: without it the EHP is 17k.",
@@ -149,13 +158,14 @@
   ],
   "caveats": [
     "<b>No Runic Ward, no explosions.</b> The gem text says the wave does not trigger without enough Runic Ward. About 925 with the mace rune pays for about 29 waves, and natural regeneration pays for about 1.5 more per second. If packs stop exploding, the Ward is empty: add more of it or keep the gem at a lower level, where a wave is cheaper.",
+    "<b>Archers waste Wind Dancer.</b> A Hit from far away spends all stages where nobody stands close. Against ranged packs roll through them or leap in first.",
     "<b>A leap spends Runic Ward in one burst.</b> Every stunned enemy asks for its own wave, so about 29 survivors under one landing would empty the whole pool. Keep rolling after the leap to collect Remnants.",
     "<b>Leaping is slow with this mace.</b> About 0.53 landings per second and 71 Mana each. It opens the fight, it is not a button to spam.",
     "<b>An empty Runic Ward also means no safety net.</b> The same pool absorbs the blow that would kill you.",
     "<b>Attack speed does nothing here.</b> Your roll sets the pace. Take Attack, Area and Two Handed damage, area of effect and defences.",
     "<b>The chain is the author's claim.</b> The wave cannot cause Stun buildup, but Opening Blows stun without buildup. Lyrthos says the waves chain and 225 characters run the setup. We did not see a text that confirms it, and we do not know what happens when the wave kills its target at once.",
     "<b>Bosses are the weak side.</b> A Unique enemy takes an Opening Blow only above 95% Life. After that you fight with [[Forge Hammer]] and [[Earthshatter]], which are slow: PoB2 shows about 130k for one [[Forge Hammer]] impact on a stunned boss with [[Infernal Cry]].",
-    "<b>Ancestral Cry needs Ignites.</b> Its Glory comes from Igniting enemies. The starter has only [[Herald of Ash]] and a little Fire damage on a ring, so it will be ready less often than in the original build.",
+    "<b>Ancestral Cry will be rare.</b> Its Glory comes from Igniting enemies. Here only the Fire damage of [[Armour Explosion]] and one ring can Ignite. If you like the button, take [[Herald of Ash]] instead of [[Wind Dancer]].",
     "<b>Two corrupted starter items need new runes.</b> The body armour and the boots count on runes that we add. We did not verify that corrupted items accept them: check it before you buy, or use uncorrupted copies and move the Resistances.",
     "<b>The tree is a draft</b> from a simple planner, not a finished optimisation."
   ],
@@ -183,6 +193,23 @@
   },
   "deepGuide": {
     "skills": [
+      {
+        "name": "Wind Dancer",
+        "role": "Stuns the pack when you are hit",
+        "meta": "30 Spirit, gem level 17",
+        "coreGems": [
+          "Concussive Runes",
+          "Magnified Area II",
+          "Armour Explosion",
+          "Overpowering Fury",
+          "Enduring Impact II"
+        ],
+        "altGems": [
+          "Cooldown Recovery II",
+          "Heft"
+        ],
+        "notes": "Level 17 needs 126 Dexterity. A higher level gains stages faster: 1.18 seconds at 17, 1.12 at 20. Can be replaced by [[Herald of Ash]] + [[Magnified Area II]] if you want [[Ancestral Cry]] more often."
+      },
       {
         "name": "Trail of Caltrops",
         "role": "The engine",
@@ -228,18 +255,6 @@
         ],
         "altGems": [],
         "notes": "A Heavy Stun counts as Immobilise, so stuns and kills both create Remnants. They can Overflow the Ward above its maximum."
-      },
-      {
-        "name": "Herald of Ash",
-        "role": "Ignites for Ancestral Cry",
-        "meta": "30 Spirit",
-        "coreGems": [
-          "Magnified Area II"
-        ],
-        "altGems": [
-          "Herald of Thunder"
-        ],
-        "notes": "The original uses [[Herald of Thunder]]. It needs Shocked enemies and more Lightning damage than the starter has."
       },
       {
         "name": "Ancestral Cry",
@@ -505,7 +520,7 @@
     "progression": [
       {
         "tier": "1. Campaign to level 60",
-        "items": "Any two-handed mace Slam you like. Take [[Trail of Caltrops]] from about level 27 and wear [[Treefingers]] (level 11) when you want a shield. First ascendancy points: [[Zealous Inquisition]]",
+        "items": "Any two-handed mace Slam you like. Take [[Wind Dancer]] early and [[Trail of Caltrops]] from about level 27 and wear [[Treefingers]] (level 11) when you want a shield. First ascendancy points: [[Zealous Inquisition]]",
         "result": "Not the build yet. Caltrops only help"
       },
       {
@@ -515,8 +530,8 @@
       },
       {
         "tier": "3. Early maps, about 0.5 div",
-        "items": "[[Decree of Flight]] and [[Surefooted Sigil]], 1 chaos each. [[Remnants of Kalguur]] and [[Herald of Ash]]. Cap the Elemental Resistances with belt, rings and shield, 1-20 ex each",
-        "result": "Rolling is your whole clear. Aim for 400 Runic Ward, the minimum the author names"
+        "items": "[[Decree of Flight]] and [[Surefooted Sigil]], 1 chaos each. [[Remnants of Kalguur]] and [[Wind Dancer]]. Cap the Elemental Resistances with belt, rings and shield, 1-20 ex each",
+        "result": "Walking and rolling is your whole clear. Aim for 400 Runic Ward, the minimum the author names"
       },
       {
         "tier": "4. Level 80, T15 maps, about 1 div",
@@ -538,8 +553,10 @@
       "Attack Speed anywhere: no part of the engine uses it.",
       "[[Killjoy]]: it sits in the glove slot, and without [[Treefingers]] you lose the shield and need far more Strength.",
       "A rare mace: without [[Marohi Erqi]] Opening Blows do not stun and nothing explodes.",
-      "[[Kaom's Roots]] or [[Thunderstep]] as the trigger for this engine: PoB2 marks their slams as attacks that do not use your weapon, so [[Marohi Erqi]] should not stun with them. Nobody on the ladder pairs [[Kaom's Roots]] with [[Concussive Runes]]."
+      "[[Kaom's Roots]] or [[Thunderstep]] as the trigger for this engine: PoB2 marks their slams as attacks that do not use your weapon, so [[Marohi Erqi]] should not stun with them. Nobody on the ladder pairs [[Kaom's Roots]] with [[Concussive Runes]].",
+      "[[Gloomform]] in this version: its shade explosion is strong, but the body slot costs 490 Runic Ward and EHP falls from 30k to 18k. The sprint version is Ritualist meta, and on a Witchhunter a Hit while Sprinting knocks you down.",
+      "[[Resonating Shield]] as the trigger: it hits with the shield, not with the mace, so the [[Marohi Erqi]] stun should not apply."
     ]
   },
-  "revision": 2
+  "revision": 3
 }
