@@ -4,7 +4,7 @@
   "legacyId": null,
   "kind": "build",
   "title": "Roll Once, Blow Up the Pack (Marohi Erqi Witchhunter)",
-  "short": "Walk into a pack or roll through it. The first enemy that hits you sets off a blast that stuns everyone around, and every stunned enemy explodes into the next one.",
+  "short": "Roll through a pack and it blows up behind you. Every few packs you turn into Kaom: for up to half a minute each step you take stuns and detonates whoever is near.",
   "classes": [
     "Mercenary"
   ],
@@ -46,7 +46,7 @@
   ],
   "primaryIcons": [
     "Marohi Erqi",
-    "Wind Dancer",
+    "Ancestral Cry",
     "Trail of Caltrops",
     "Concussive Runes"
   ],
@@ -108,20 +108,20 @@
       "[[Treefingers]] let you hold [[Marohi Erqi]] in one hand and ignore its huge Strength requirement. The other hand carries an Armour / Evasion Targe"
     ],
     [
-      "2. Trigger one: get hit",
-      "[[Wind Dancer]] gains a stage every 1.2 seconds, up to 3. The next enemy that hits you releases Gale Force, an Attack with your mace in about 3.5 metres at one stage and about 5 at three. Between packs you always refill to three. Supports: [[Concussive Runes]], [[Magnified Area II]], [[Armour Explosion]], [[Overpowering Fury]], [[Enduring Impact II]]"
-    ],
-    [
-      "3. Trigger two: roll",
+      "2. Roll",
       "[[Trail of Caltrops]] drops 3 Caltrops per dodge roll. [[Decree of Flight]] makes the roll faster, [[Surefooted Sigil]] makes it longer"
     ],
     [
-      "4. The first stun",
+      "3. The first stun",
       "[[Marohi Erqi]] Heavy Stuns with Opening Blows. A Normal enemy above 65% Life is stunned by any single Hit, a Magic one above 80%, a Rare one above 90%"
     ],
     [
-      "5. The shockwave",
+      "4. The shockwave",
       "[[Concussive Runes]] in [[Trail of Caltrops]] erupt under every stunned target. The wave is an Attack Hit too, so it stuns the next healthy enemy. Other supports: [[Armour Explosion]], [[Armour Demolisher II]], [[Overpowering Fury]], [[Enduring Impact II]]"
+    ],
+    [
+      "5. Every step explodes",
+      "[[Ancestral Cry]] needs 100 Glory: 1 for each Ignite and 1 for each kill with [[Glorious Carnage]], so about 50 Normal monsters. While it lasts, every 1.2 metres you travel trigger Volcanic Steps, a Slam with your mace. Supports: [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]]"
     ],
     [
       "6. Pay with Runic Ward",
@@ -129,11 +129,11 @@
     ],
     [
       "7. Spirit",
-      "The campaign gives 100: [[Trail of Caltrops]] 30, [[Remnants of Kalguur]] 30, [[Wind Dancer]] 30"
+      "The campaign gives 100: [[Trail of Caltrops]] 30, [[Remnants of Kalguur]] 30, [[Herald of Ash]] + [[Magnified Area II]] 30"
     ],
     [
       "8. Packs",
-      "Walk into the middle and let them hit you once. Roll to the next pack, or roll through enemies that keep their distance. Press [[Ancestral Cry]] + [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]] when its Glory is full"
+      "Never stop moving. Roll from pack to pack, press [[Ancestral Cry]] as soon as its Glory is full, then just run past enemies until it ends"
     ],
     [
       "9. Big packs: leap in",
@@ -146,8 +146,8 @@
   ],
   "mechanics": [
     "<b>Why it needs only one Hit.</b> A Caltrop is a weak Hit. Its job is to cause a Heavy Stun, and the stun pays for the real damage. Look at what a Hit triggers, not at how much it deals.",
-    "<b>Why being hit is fine here.</b> You do not need to taunt anyone: monsters attack you anyway. PoB2 shows only 26% chance to Evade, because [[Obsessive Rituals]] halves your Evasion, so most attacks land and set off Gale Force. [[Sorcery Ward]] takes that Hit instead of your Life and recharges between packs.",
-    "<b>Gale Force numbers, our estimate.</b> It uses your weapon, so the [[Marohi Erqi]] stun should apply. At gem level 17 it deals about 7,000 with one stage and 12,000 with three on a map enemy. That does not kill, it only has to stun. The waves of about 31,000 under every stunned enemy do the killing. PoB2 does not simulate the trigger.",
+    "<b>How long Ancestral Cry lasts, our arithmetic.</b> 8 seconds, 35% more with [[Prolonged Duration II]], and 50% more for each Endurance Charge it takes: about 11 seconds with none and 27 with three. [[Enduring Impact II]] gives those charges when you Heavy Stun. Glory does not build while it is active, so you roll for the next 50 kills in between.",
+    "<b>Volcanic Steps, our estimate.</b> About 14,000 per step at gem level 17 and 17,500 at 20 on a map enemy, all as Fire. That Ignites, and like any Hit with [[Marohi Erqi]] it stuns healthy enemies and starts the waves. The author says most of his damage comes from here.",
     "<b>Shockwave damage, our estimate.</b> We took the average [[Marohi Erqi]] Hit from PoB2 (level 81 map enemy) and scaled it to the wave: about 26,000 at gem level 15, 31,000 at 17 and 38,000 at 20. The Caltrop itself deals about 8,000 at 17. A Normal monster has about 25,000 Life at area level 79 and 35,000 at 84, before map modifiers.",
     "<b>Why add Leap Slam.</b> One Caltrop reaches 0.5 metres, one landing about 4.4. PoB2 shows an average Hit of about 34,000 on a map enemy at gem level 17, enough to kill many Normal monsters by itself. Magic and Rare enemies that survive are Heavy Stunned, and each of them should release a wave. It needs 126 Strength, which the starter has, and no extra item.",
     "<b>PoB2, level 97, starter from items on sale.</b> 2,389 Life, 795 Runic Ward (PoB2 does not count the rune in the mace, about 130 more), all Elemental Resistances and Chaos Resistance 75%, 30k EHP against a pinnacle boss and 78k against a map enemy, largest Physical Hit 6,300. The full [[Sorcery Ward]] of about 2,500 is included: without it the EHP is 17k.",
@@ -158,14 +158,13 @@
   ],
   "caveats": [
     "<b>No Runic Ward, no explosions.</b> The gem text says the wave does not trigger without enough Runic Ward. About 925 with the mace rune pays for about 29 waves, and natural regeneration pays for about 1.5 more per second. If packs stop exploding, the Ward is empty: add more of it or keep the gem at a lower level, where a wave is cheaper.",
-    "<b>Archers waste Wind Dancer.</b> A Hit from far away spends all stages where nobody stands close. Against ranged packs roll through them or leap in first.",
+    "<b>Ancestral Cry may start slowly.</b> The author warns that without enough Fire damage you Ignite too rarely. He has far more of it than this starter, which has [[Herald of Ash]], [[Armour Explosion]] and one ring. If Glory builds slowly, a ring with more added Fire damage is the first upgrade.",
     "<b>A leap spends Runic Ward in one burst.</b> Every stunned enemy asks for its own wave, so about 29 survivors under one landing would empty the whole pool. Keep rolling after the leap to collect Remnants.",
     "<b>Leaping is slow with this mace.</b> About 0.53 landings per second and 71 Mana each. It opens the fight, it is not a button to spam.",
     "<b>An empty Runic Ward also means no safety net.</b> The same pool absorbs the blow that would kill you.",
     "<b>Attack speed does nothing here.</b> Your roll sets the pace. Take Attack, Area and Two Handed damage, area of effect and defences.",
     "<b>The chain is the author's claim.</b> The wave cannot cause Stun buildup, but Opening Blows stun without buildup. Lyrthos says the waves chain and 225 characters run the setup. We did not see a text that confirms it, and we do not know what happens when the wave kills its target at once.",
     "<b>Bosses are the weak side.</b> A Unique enemy takes an Opening Blow only above 95% Life. After that you fight with [[Forge Hammer]] and [[Earthshatter]], which are slow: PoB2 shows about 130k for one [[Forge Hammer]] impact on a stunned boss with [[Infernal Cry]].",
-    "<b>Ancestral Cry will be rare.</b> Its Glory comes from Igniting enemies. Here only the Fire damage of [[Armour Explosion]] and one ring can Ignite. If you like the button, take [[Herald of Ash]] instead of [[Wind Dancer]].",
     "<b>Two corrupted starter items need new runes.</b> The body armour and the boots count on runes that we add. We did not verify that corrupted items accept them: check it before you buy, or use uncorrupted copies and move the Resistances.",
     "<b>The tree is a draft</b> from a simple planner, not a finished optimisation."
   ],
@@ -194,23 +193,6 @@
   "deepGuide": {
     "skills": [
       {
-        "name": "Wind Dancer",
-        "role": "Stuns the pack when you are hit",
-        "meta": "30 Spirit, gem level 17",
-        "coreGems": [
-          "Concussive Runes",
-          "Magnified Area II",
-          "Armour Explosion",
-          "Overpowering Fury",
-          "Enduring Impact II"
-        ],
-        "altGems": [
-          "Cooldown Recovery II",
-          "Heft"
-        ],
-        "notes": "Level 17 needs 126 Dexterity. A higher level gains stages faster: 1.18 seconds at 17, 1.12 at 20. Can be replaced by [[Herald of Ash]] + [[Magnified Area II]] if you want [[Ancestral Cry]] more often."
-      },
-      {
         "name": "Trail of Caltrops",
         "role": "The engine",
         "meta": "30 Spirit, gem level 17",
@@ -225,6 +207,22 @@
           "Innervate"
         ],
         "notes": "Level 17 needs 126 Dexterity, level 20 needs 157. At most 20 Caltrops lie on the ground and each lasts 8 seconds."
+      },
+      {
+        "name": "Ancestral Cry",
+        "role": "Every step explodes",
+        "meta": "100 Glory from Ignites and kills",
+        "coreGems": [
+          "Concussive Runes",
+          "Armour Explosion",
+          "Prolonged Duration II",
+          "Glorious Carnage",
+          "Armour Demolisher II"
+        ],
+        "altGems": [
+          "Elemental Armament II"
+        ],
+        "notes": "Use it with three Endurance Charges: it lasts about 27 seconds instead of 11. Levels of this gem are the best damage upgrade."
       },
       {
         "name": "Leap Slam",
@@ -257,20 +255,16 @@
         "notes": "A Heavy Stun counts as Immobilise, so stuns and kills both create Remnants. They can Overflow the Ward above its maximum."
       },
       {
-        "name": "Ancestral Cry",
-        "role": "The one extra button",
-        "meta": "Needs Glory from Igniting",
+        "name": "Herald of Ash",
+        "role": "Ignites for Ancestral Cry",
+        "meta": "30 Spirit",
         "coreGems": [
-          "Concussive Runes",
-          "Armour Explosion",
-          "Prolonged Duration II",
-          "Glorious Carnage",
-          "Armour Demolisher II"
+          "Magnified Area II"
         ],
         "altGems": [
-          "Elemental Armament II"
+          "Wind Dancer"
         ],
-        "notes": "While it is active, your movement triggers Volcanic Steps, a Slam under your feet. The author gets most of his damage here."
+        "notes": "Optional swap for the same Spirit: [[Wind Dancer]] + [[Concussive Runes]] + [[Magnified Area II]] also stuns everyone around when an enemy hits you. Live players use it, but it waits for enemies and you get [[Ancestral Cry]] less often."
       },
       {
         "name": "Earthshatter",
@@ -520,7 +514,7 @@
     "progression": [
       {
         "tier": "1. Campaign to level 60",
-        "items": "Any two-handed mace Slam you like. Take [[Wind Dancer]] early and [[Trail of Caltrops]] from about level 27 and wear [[Treefingers]] (level 11) when you want a shield. First ascendancy points: [[Zealous Inquisition]]",
+        "items": "Any two-handed mace Slam you like. Take [[Trail of Caltrops]] from about level 27 and [[Ancestral Cry]] from level 53 and wear [[Treefingers]] (level 11) when you want a shield. First ascendancy points: [[Zealous Inquisition]]",
         "result": "Not the build yet. Caltrops only help"
       },
       {
@@ -530,8 +524,8 @@
       },
       {
         "tier": "3. Early maps, about 0.5 div",
-        "items": "[[Decree of Flight]] and [[Surefooted Sigil]], 1 chaos each. [[Remnants of Kalguur]] and [[Wind Dancer]]. Cap the Elemental Resistances with belt, rings and shield, 1-20 ex each",
-        "result": "Walking and rolling is your whole clear. Aim for 400 Runic Ward, the minimum the author names"
+        "items": "[[Decree of Flight]] and [[Surefooted Sigil]], 1 chaos each. [[Remnants of Kalguur]] and [[Herald of Ash]]. Cap the Elemental Resistances with belt, rings and shield, 1-20 ex each",
+        "result": "Rolling is your whole clear, [[Ancestral Cry]] speeds it up. Aim for 400 Runic Ward, the minimum the author names"
       },
       {
         "tier": "4. Level 80, T15 maps, about 1 div",
@@ -558,5 +552,5 @@
       "[[Resonating Shield]] as the trigger: it hits with the shield, not with the mace, so the [[Marohi Erqi]] stun should not apply."
     ]
   },
-  "revision": 3
+  "revision": 4
 }
