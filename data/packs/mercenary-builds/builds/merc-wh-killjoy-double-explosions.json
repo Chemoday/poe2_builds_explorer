@@ -102,7 +102,9 @@
     "Battle Trance",
     "Magnified Area II",
     "Eternal Rage",
-    "Medved's Felling"
+    "Medved's Felling",
+    "Marohi Erqi",
+    "Forge Hammer"
   ],
   "flow": [
     [
@@ -535,8 +537,9 @@
       "Damage on the mace: 1.0.0 patch notes say [[Thunderous Impact]] is not based on your weapon.",
       "[[Rageforged II]]: it spends the Rage that your damage counts on.",
       "Old [[Thunderstep]] or [[Surefooted Sigil]] copies without the new line: read the item before you buy.",
-      "Patch 1.0.0: [[Leap Slam]] got 0.65 seconds of added attack time, and [[Sorcery Ward]] is capped at 5,000. Older leap guides overstate both."
+      "Patch 1.0.0: [[Leap Slam]] got 0.65 seconds of added attack time, and [[Sorcery Ward]] is capped at 5,000. Older leap guides overstate both.",
+      "[[Marohi Erqi]]: the slam from the boots does not use your weapon, so the mace only costs you +3 Melee levels and Rage. PoB2 on the starter: one slam falls from 125k to 71k and landings from 1.2 to 0.8 per second, about 2.7 times less damage. In the second weapon set for [[Forge Hammer]] it needs 239 Strength (this build has about 165) and hits for 30k, less than one normal slam."
     ]
   },
-  "revision": 6
+  "revision": 7
 }
