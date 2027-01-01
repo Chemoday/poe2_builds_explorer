@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "id": "merc-wh-marohi-caltrops-autobomber",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Roll Once, Blow Up the Pack (Marohi Erqi Witchhunter)",
+  "short": "You only dodge roll. Caltrops fall behind you, stun whoever steps on them, and every stun sets off a shockwave that stuns the next enemy.",
+  "classes": [
+    "Mercenary"
+  ],
+  "ascendancies": [
+    "Witchhunter"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "trigger",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "The engine is not ours: Lyrthos plays it on a level 97 Titan and published the guide (see links). This card is a cheap Witchhunter version that nobody has tested. Live ladder (poe.ninja, 2027-01-01): 225 characters combine Marohi Erqi, Concussive Runes and Trail of Caltrops, 43% of them Titans, and none of them is a Witchhunter (0 of 1,270). So the trick is known, only the ascendancy is unusual. Starter items were on Trade2 on 2027-01-01: about 1 div together. Gems are not priced. PoB2 cannot calculate the shockwave, so its damage here is our estimate.",
+  "tags": [
+    "Off-Meta",
+    "Autobomber",
+    "Few Buttons",
+    "Heavy Stun",
+    "Runic Ward",
+    "Hazard",
+    "No Crossbow",
+    "Low Budget",
+    "Two-Hand Mace",
+    "Shield"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Original guide by Lyrthos (Titan, expensive version)",
+      "url": "https://mobalytics.gg/poe-2/profile/iron-dragon-51lmv4/builds/270ed239-0858-4a49-8bf4-ac3d8cdf6495",
+      "kind": "guide"
+    },
+    {
+      "label": "Video by Lyrthos",
+      "url": "https://www.youtube.com/watch?v=HM-aGDeDuuE",
+      "kind": "guide"
+    }
+  ],
+  "primaryIcons": [
+    "Marohi Erqi",
+    "Trail of Caltrops",
+    "Concussive Runes",
+    "Treefingers"
+  ],
+  "keyUniques": [
+    "Marohi Erqi",
+    "Treefingers",
+    "Decree of Flight",
+    "Surefooted Sigil"
+  ],
+  "entities": [
+    "Mercenary",
+    "Witchhunter",
+    "Obsessive Rituals",
+    "Ceremonial Ablution",
+    "Zealous Inquisition",
+    "Pitiless Killer",
+    "Sorcery Ward",
+    "Marohi Erqi",
+    "Treefingers",
+    "Decree of Flight",
+    "Surefooted Sigil",
+    "Trail of Caltrops",
+    "Concussive Runes",
+    "Armour Explosion",
+    "Overpowering Fury",
+    "Enduring Impact II",
+    "Armour Demolisher II",
+    "Remnants of Kalguur",
+    "Abundant Remnants II",
+    "Harmonic Remnants II",
+    "Remnant Potency",
+    "Herald of Ash",
+    "Magnified Area II",
+    "Ancestral Cry",
+    "Prolonged Duration II",
+    "Glorious Carnage",
+    "Earthshatter",
+    "Forge Hammer",
+    "Infernal Cry",
+    "Warding Rune of Armature",
+    "Catapult",
+    "Blasphemy",
+    "Temporal Chains",
+    "Tolerant Equipment"
+  ],
+  "flow": [
+    [
+      "1. One hammer, one shield",
+      "[[Treefingers]] let you hold [[Marohi Erqi]] in one hand and ignore its huge Strength requirement. The other hand carries an Armour / Evasion Targe"
+    ],
+    [
+      "2. Roll",
+      "[[Trail of Caltrops]] drops 3 Caltrops per dodge roll. [[Decree of Flight]] makes the roll faster, [[Surefooted Sigil]] makes it longer"
+    ],
+    [
+      "3. The first stun",
+      "[[Marohi Erqi]] Heavy Stuns with Opening Blows. A Normal enemy above 65% Life is stunned by one Caltrop, a Magic one above 80%, a Rare one above 90%"
+    ],
+    [
+      "4. The shockwave",
+      "[[Concussive Runes]] in [[Trail of Caltrops]] erupt under every stunned target. The wave is an Attack Hit too, so it stuns the next healthy enemy. Other supports: [[Armour Explosion]], [[Armour Demolisher II]], [[Overpowering Fury]], [[Enduring Impact II]]"
+    ],
+    [
+      "5. Pay with Runic Ward",
+      "Each wave costs about 31 Runic Ward at gem level 17. Runeforged helmet and body armour plus [[Warding Rune of Armature]] in the mace give 795. [[Remnants of Kalguur]] + [[Abundant Remnants II]], [[Harmonic Remnants II]], [[Remnant Potency]] refill it while you roll"
+    ],
+    [
+      "6. Spirit",
+      "The campaign gives 100: [[Trail of Caltrops]] 30, [[Remnants of Kalguur]] 30, [[Herald of Ash]] + [[Magnified Area II]] 30"
+    ],
+    [
+      "7. Packs",
+      "Roll through the pack and keep rolling. Press [[Ancestral Cry]] + [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]] whenever its Glory is full"
+    ],
+    [
+      "8. Rares and bosses",
+      "Lay Caltrops where the boss appears, because only the first Hits are Opening Blows. Then throw [[Forge Hammer]], place [[Earthshatter]] pillars and break them with [[Infernal Cry]]"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why it needs only one Hit.</b> A Caltrop is a weak Hit. Its job is to cause a Heavy Stun, and the stun pays for the real damage. Look at what a Hit triggers, not at how much it deals.",
+    "<b>Shockwave damage, our estimate.</b> We took the average [[Marohi Erqi]] Hit from PoB2 (level 81 map enemy) and scaled it to the wave: about 26,000 at gem level 15, 31,000 at 17 and 38,000 at 20. The Caltrop itself deals about 8,000 at 17. A Normal monster has about 25,000 Life at area level 79 and 35,000 at 84, before map modifiers.",
+    "<b>PoB2, level 97, starter from items on sale.</b> 2,389 Life, 795 Runic Ward, all Elemental Resistances and Chaos Resistance 75%, 30k EHP against a pinnacle boss and 78k against a map enemy, largest Physical Hit 6,300. The full [[Sorcery Ward]] of about 2,500 is included: without it the EHP is 17k.",
+    "<b>What Witchhunter adds.</b> [[Sorcery Ward]] stands in front of Life and [[Runic Ward]] stands behind it, so they do not compete. [[Zealous Inquisition]] makes 10% of corpses explode for their full Life, [[Pitiless Killer]] adds Culling Strike.",
+    "<b>Honest comparison on equal gear.</b> Wave at gem level 20 on a map enemy / EHP against a pinnacle boss / largest Physical Hit: Witchhunter 38k / 30k / 6.3k, Titan 42k / 29k / 4.8k, Master at Arms 37k / 36k / 4.6k. Witchhunter survives the biggest single Hit. He is not the strongest in damage.",
+    "<b>Bleeding immunity for free.</b> [[Tolerant Equipment]] makes you Immune to Bleeding while your helmet has more Armour than Evasion. The starter helmet does."
+  ],
+  "caveats": [
+    "<b>No Runic Ward, no explosions.</b> The gem text says the wave does not trigger without enough Runic Ward. 795 pays for about 25 waves, and natural regeneration pays for 1.3 more per second. If packs stop exploding, the Ward is empty: add more of it or keep the gem at a lower level, where a wave is cheaper.",
+    "<b>An empty Runic Ward also means no safety net.</b> The same pool absorbs the blow that would kill you.",
+    "<b>Attack speed does nothing here.</b> Your roll sets the pace. Take Attack, Area and Two Handed damage, area of effect and defences.",
+    "<b>The chain is the author's claim.</b> The wave cannot cause Stun buildup, but Opening Blows stun without buildup. Lyrthos says the waves chain and 225 characters run the setup. We did not see a text that confirms it, and we do not know what happens when the wave kills its target at once.",
+    "<b>Bosses are the weak side.</b> A Unique enemy takes an Opening Blow only above 95% Life. After that you fight with [[Forge Hammer]] and [[Earthshatter]], which are slow: PoB2 shows about 130k for one [[Forge Hammer]] impact on a stunned boss with [[Infernal Cry]].",
+    "<b>Ancestral Cry needs Ignites.</b> Its Glory comes from Igniting enemies. The starter has only [[Herald of Ash]] and a little Fire damage on a ring, so it will be ready less often than in the original build.",
+    "<b>Two corrupted starter items need new runes.</b> The body armour and the boots count on runes that we add. We did not verify that corrupted items accept them: check it before you buy, or use uncorrupted copies and move the Resistances.",
+    "<b>The tree is a draft</b> from a simple planner, not a finished optimisation."
+  ],
+  "profile": {
+    "dmg": 3,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 5,
+    "novelty": 3
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "The wave grows fast with the gem level: 370% at 15, 531% at 20, 770% at 25 and 1,117% at 30. Every level also raises the Runic Ward cost, so damage and Ward must grow together."
+  },
+  "provenance": {
+    "source": "witchhunter-live-discussion-2026-12-31",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2027-01-01",
+    "updatedBy": "atlas-sari",
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-marohi-caltrops-autobomber.txt"
+  },
+  "deepGuide": {
+    "skills": [
+      {
+        "name": "Trail of Caltrops",
+        "role": "The engine",
+        "meta": "30 Spirit, gem level 17",
+        "coreGems": [
+          "Concussive Runes",
+          "Armour Explosion",
+          "Armour Demolisher II",
+          "Overpowering Fury",
+          "Enduring Impact II"
+        ],
+        "altGems": [
+          "Innervate"
+        ],
+        "notes": "Level 17 needs 126 Dexterity, level 20 needs 157. At most 20 Caltrops lie on the ground and each lasts 8 seconds."
+      },
+      {
+        "name": "Remnants of Kalguur",
+        "role": "Refills the Runic Ward",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Remnant Potency"
+        ],
+        "altGems": [],
+        "notes": "A Heavy Stun counts as Immobilise, so stuns and kills both create Remnants. They can Overflow the Ward above its maximum."
+      },
+      {
+        "name": "Herald of Ash",
+        "role": "Ignites for Ancestral Cry",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Herald of Thunder"
+        ],
+        "notes": "The original uses [[Herald of Thunder]]. It needs Shocked enemies and more Lightning damage than the starter has."
+      },
+      {
+        "name": "Ancestral Cry",
+        "role": "The one extra button",
+        "meta": "Needs Glory from Igniting",
+        "coreGems": [
+          "Concussive Runes",
+          "Armour Explosion",
+          "Prolonged Duration II",
+          "Glorious Carnage",
+          "Armour Demolisher II"
+        ],
+        "altGems": [
+          "Elemental Armament II"
+        ],
+        "notes": "While it is active, your movement triggers Volcanic Steps, a Slam under your feet. The author gets most of his damage here."
+      },
+      {
+        "name": "Earthshatter",
+        "role": "Boss damage",
+        "meta": "Up to 9 pillars, a Warcry breaks them",
+        "coreGems": [
+          "Close Combat II",
+          "Rapid Attacks II",
+          "Aftershock II",
+          "Elemental Armament II",
+          "Concentrated Area"
+        ],
+        "altGems": [
+          "Efficiency II"
+        ],
+        "notes": "Costs about 57 Mana. Use [[Efficiency II]] if you run dry."
+      },
+      {
+        "name": "Forge Hammer",
+        "role": "Boss opener",
+        "meta": "8 second Cooldown",
+        "coreGems": [
+          "Close Combat II",
+          "Elemental Armament II",
+          "Fist of War III",
+          "Elemental Penetration",
+          "Concentrated Area"
+        ],
+        "altGems": [
+          "Efficiency II"
+        ],
+        "notes": "Costs about 165 Mana with these supports: one throw per rotation."
+      },
+      {
+        "name": "Infernal Cry",
+        "role": "Breaks the pillars",
+        "meta": "Bosses only",
+        "coreGems": [
+          "Raging Cry",
+          "Tireless",
+          "Second Wind II",
+          "Echoing Cry",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "Switched off in the PoB2 code: it Empowers your own swings, not Caltrops, and would inflate the numbers."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Core",
+        "choice": "Marohi Erqi, uncorrupted, two sockets",
+        "alt": "Somnarium#1233, 3 chaos, corrupted",
+        "notes": "3 chaos with 666% increased Physical Damage (TH76658785#8393). Raise Quality to 20% and socket [[Warding Rune of Armature]] (about 4 ex): it alone gives about 130 Runic Ward."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Treefingers",
+        "alt": "Norcis#7610, 3 chaos; uncorrupted Maxobelix#2665, 38 ex",
+        "notes": "2 chaos (Monkeey1224#8354, corrupted)."
+      },
+      {
+        "slot": "Shield",
+        "tier": "Core",
+        "choice": "Grand Targe with Life, Fire and Cold Resistance",
+        "alt": "Shrine Sceptre for 30-50 more Spirit, 10 ex (ArtificerSills#6698)",
+        "notes": "1 ex with 151 Life (evilchicken041#9396). Add a socket with a Greater Robust Rune. The Sceptre buys one more aura but costs a lot of EHP."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Core",
+        "choice": "Runeforged Death Mail with three Resistances",
+        "alt": "223 Life, uncorrupted, 1 chaos (Ribcage4524#4251), but no Lightning Resistance",
+        "notes": "1 chaos (Moondys#6006, corrupted). Needs level 75. The plan puts a Greater Desert Rune and a Greater Storm Rune into it."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Runeforged Gladiatorial Helm",
+        "alt": "KiitLock#4202, 15 chaos",
+        "notes": "2 chaos with 120 Life and 40 / 28 / 32 Resistances (Toaster_Strudel#3404, uncorrupted). Needs level 80. Greater Storm Rune."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Decree of Flight",
+        "alt": "Uncorrupted: kazu0202_unchain#6554, 1 chaos",
+        "notes": "1 chaos with +22% Cold Resistance (LeNara#1013, corrupted, one socket). Greater Glacial Rune."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Surefooted Sigil that already Allocates Catapult",
+        "alt": "Rinidaba#3961, 10 ex",
+        "notes": "1 chaos (tae75111#6848, corrupted). [[Catapult]] gives 12% area."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Starter",
+        "choice": "Two Amethyst Rings: one with Dexterity, one with Intelligence",
+        "alt": "Fire or Lightning damage rings once Attributes are solved",
+        "notes": "1 chaos with 139 Life, 20 Dexterity, 25% Chaos (Chupa1997#7193) and 2 ex with 74 Life, 24 Intelligence, 29% Chaos (QuincyTheDwarf#1965)."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Starter",
+        "choice": "Life, Lightning and Chaos Resistance",
+        "alt": "1 div with 115 Life and three Resistances (apple148787#3182)",
+        "notes": "1 ex with 101 Life, 36% Lightning, 23% Chaos (wissmongler#3398)."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Starter",
+        "choice": "Attack Damage and Area Damage",
+        "alt": "Increased Damage against Heavy Stunned enemies",
+        "notes": "The PoB2 code uses two plain ones, 3 chaos each (sufilhaam#0604, PANDA___#5948). Ignore Attack Speed."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "8 points",
+        "nodes": [
+          {
+            "name": "Obsessive Rituals",
+            "distance": 0,
+            "note": "[[Sorcery Ward]]. Costs half of your Armour and Evasion"
+          },
+          {
+            "name": "Ceremonial Ablution",
+            "distance": 0,
+            "note": "The barrier also takes Physical and Chaos Hits"
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": 0,
+            "note": "Corpses explode for 100% of their Life"
+          },
+          {
+            "name": "Pitiless Killer",
+            "distance": 0,
+            "note": "Culling Strike"
+          }
+        ]
+      },
+      {
+        "stage": "First points",
+        "goal": "Defence and area",
+        "nodes": [
+          {
+            "name": "Battle-hardened",
+            "distance": 5,
+            "note": "Armour, Evasion and Attributes"
+          },
+          {
+            "name": "Feel no Pain",
+            "distance": 7,
+            "note": "Armour, Evasion and Stun Threshold"
+          },
+          {
+            "name": "Devastation",
+            "distance": 9,
+            "note": "15% Attack Area Damage, 12% area"
+          },
+          {
+            "name": "Backup Plan",
+            "distance": 9,
+            "note": "Armour and Evasion in every situation"
+          }
+        ]
+      },
+      {
+        "stage": "Core damage",
+        "goal": "Bigger waves",
+        "nodes": [
+          {
+            "name": "Colossal Weapon",
+            "distance": 11,
+            "note": "12% area, Strength"
+          },
+          {
+            "name": "Overwhelm",
+            "distance": 12,
+            "note": "25% Two Handed damage"
+          },
+          {
+            "name": "Brutal",
+            "distance": 13,
+            "note": "16% Melee Damage, Strength"
+          },
+          {
+            "name": "Singular Purpose",
+            "distance": 16,
+            "note": "40% Two Handed damage. Its Attack Speed penalty costs you nothing"
+          },
+          {
+            "name": "Crushing Verdict",
+            "distance": 19,
+            "note": "50% Attack Damage, same free penalty"
+          },
+          {
+            "name": "Impact Force",
+            "distance": 20,
+            "note": "25% Attack Area Damage"
+          },
+          {
+            "name": "Impact Area",
+            "distance": 21,
+            "note": "Up to 24% area after a stun"
+          }
+        ]
+      },
+      {
+        "stage": "Late defence",
+        "goal": "Survive T15",
+        "nodes": [
+          {
+            "name": "Strong Chin",
+            "distance": 15,
+            "note": "Stun Threshold, Armour and Evasion"
+          },
+          {
+            "name": "Insulated Treads",
+            "distance": 15,
+            "note": "Ailment Threshold, Armour and Evasion"
+          },
+          {
+            "name": "Tolerant Equipment",
+            "distance": 17,
+            "note": "Immune to Bleeding with an Armour helmet"
+          },
+          {
+            "name": "Goring",
+            "distance": 18,
+            "note": "Life"
+          },
+          {
+            "name": "Behemoth",
+            "distance": 20,
+            "note": "Life and area"
+          }
+        ]
+      }
+    ],
+    "progression": [
+      {
+        "tier": "1. Campaign to level 60",
+        "items": "Any two-handed mace Slam you like. Take [[Trail of Caltrops]] from about level 27 and wear [[Treefingers]] (level 11) when you want a shield. First ascendancy points: [[Zealous Inquisition]]",
+        "result": "Not the build yet. Caltrops only help"
+      },
+      {
+        "tier": "2. Level 60: the switch",
+        "items": "[[Marohi Erqi]], 3 chaos, and [[Concussive Runes]] in [[Trail of Caltrops]]. Any Runeforged armour you can wear, [[Warding Rune of Armature]], about 4 ex",
+        "result": "Packs start to explode while you roll. Test the chain here: one roll should stun more enemies than stepped on Caltrops"
+      },
+      {
+        "tier": "3. Early maps, about 0.5 div",
+        "items": "[[Decree of Flight]] and [[Surefooted Sigil]], 1 chaos each. [[Remnants of Kalguur]] and [[Herald of Ash]]. Cap the Elemental Resistances with belt, rings and shield, 1-20 ex each",
+        "result": "Rolling is your whole clear. Aim for 400 Runic Ward, the minimum the author names"
+      },
+      {
+        "tier": "4. Level 80, T15 maps, about 1 div",
+        "items": "Runeforged Death Mail, 1 chaos, and Runeforged Gladiatorial Helm, 2 chaos. [[Trail of Caltrops]] at level 17 with 126 Dexterity",
+        "result": "The PoB2 code of this card: 795 Runic Ward, 75% to all Resistances, 30k EHP"
+      },
+      {
+        "tier": "5. Up to 5 div",
+        "items": "157 Dexterity for [[Trail of Caltrops]] level 20, more Runic Ward on armour, jewels with Attack and Area Damage",
+        "result": "About 25% bigger waves, but each costs 37 Runic Ward. Aim for 1,000 or more"
+      },
+      {
+        "tier": "6. Up to 20 div",
+        "items": "Levels of [[Trail of Caltrops]] above 20, better Life on every slot, a strong Shrine Sceptre for [[Blasphemy]] + [[Temporal Chains]]. Prices of these were not checked",
+        "result": "770% waves at gem level 25. Past 20 div copy the original guide: The Fallen Formation alone costs about 28 div"
+      }
+    ],
+    "dontTake": [
+      "Attack Speed anywhere: no part of the engine uses it.",
+      "[[Killjoy]]: it sits in the glove slot, and without [[Treefingers]] you lose the shield and need far more Strength.",
+      "A rare mace: without [[Marohi Erqi]] Opening Blows do not stun and nothing explodes."
+    ]
+  },
+  "revision": 1
+}
