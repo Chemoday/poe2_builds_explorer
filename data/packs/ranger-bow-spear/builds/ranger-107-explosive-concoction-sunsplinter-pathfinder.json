@@ -3,8 +3,8 @@
   "id": "ranger-107-explosive-concoction-sunsplinter-pathfinder",
   "legacyId": 107,
   "kind": "build",
-  "title": "Explosive Concoction + Sunsplinter (Pathfinder, 9%)",
-  "short": "Throw exploding flasks instead of using a weapon: damage comes from Fire skill levels, ammunition from your Mana Flask.",
+  "title": "Explosive Concoction Pathfinder: Sunsplinter Flask Bomber",
+  "short": "Throw Explosive Concoction from your Mana Flask: it explodes in Fire damage and smaller flasks fly at Ignited enemies. No weapon needed.",
   "classes": [
     "Ranger"
   ],
@@ -19,11 +19,12 @@
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Live ladder: Explosive Concoction 360/3,916 Pathfinder (9.2%); 88% wear Fireflower and 80% Sunsplinter (poe.ninja, softcore trade, 2026-12-27). Usage shares come from the live ladder; links and gear come from the listed characters. Not tested in game; damage and survivability scores left empty because no comparable PoB2 run was made.",
+  "statusNote": "Live ladder, poe.ninja softcore trade, read 2027-01-01: [[Explosive Concoction]] is used by 250 of 3,491 Pathfinders (7.2%), and 175 (5%) also wear [[Sunsplinter]]. Among those 175: [[Fireflower]] 95%, [[Ngamahu's Chosen]] 86%, [[Chaos Inoculation]] only 8%, so this guide is the Life version. The starter was calculated offline in PoB2 (level 92). Rare item prices not checked; not tested in game.",
   "tags": [
-    "Pathfinder Meta #4",
+    "Pathfinder",
     "Fire",
     "No Weapon",
+    "Life build",
     "1.0.0 Buff"
   ],
   "primaryIcons": [
@@ -37,62 +38,81 @@
     "Ngamahu's Chosen"
   ],
   "entities": [
-    "Pathfinder",
-    "Explosive Concoction",
-    "Sunsplinter",
-    "Fireflower",
     "Alchemist's Boon",
-    "War Banner",
     "Berserk",
-    "Parry",
-    "Sustainable Practices",
-    "Honed Blade",
+    "Blade Conduit",
+    "Brew Concoction",
+    "Burnout",
+    "Chaos Inoculation",
+    "Deliberation",
     "Elemental Armament II",
-    "Multishot II",
+    "Elemental Weakness",
+    "Explosive Concoction",
     "Fire Attunement",
     "Fire Mastery",
-    "Vorana's Siege",
-    "Ngamahu's Chosen",
-    "Celestial Concoction",
-    "Honed Instincts",
-    "Agile Succession",
+    "Fireflower",
+    "Frost Bomb",
+    "Grace of the Ancestors",
     "Harness the Elements",
-    "General Electric",
-    "Glancing Deflection",
+    "Heart of the Well",
+    "Heightened Curse",
+    "Honed Blade",
+    "Honed Instincts",
+    "Keelhaul",
+    "Multishot II",
+    "Ngamahu's Chosen",
+    "Parry",
+    "Pathfinder",
+    "Potent Exposure",
     "Relentless Pursuit",
-    "Brew Concoction",
-    "Running Assault"
+    "Ritualistic Curse",
+    "Running Assault",
+    "Sunsplinter",
+    "Sustainable Practices",
+    "Vorana's Siege",
+    "War Banner"
   ],
   "flow": [
     [
-      "Brew Concoction",
-      "Unlocks [[Explosive Concoction]], damage does not use a weapon"
+      "Frost Bomb + Elemental Weakness",
+      "Lower enemy Resistances"
     ],
     [
-      "Fireflower + Sunsplinter + Fire Mastery",
-      "Stack levels of Fire skills"
+      "War Banner",
+      "Plant it once you have the Glory"
+    ],
+    [
+      "Explosive Concoction",
+      "Main button: spends 5 Mana Flask charges per throw"
     ],
     [
       "Ignite",
-      "Extra mini flasks fly at nearby Ignited enemies"
+      "Smaller flasks fly at nearby Ignited enemies"
     ],
     [
-      "Alchemist's Boon",
-      "Passive flask charges to keep throwing"
+      "Parry",
+      "Use against a boss when it attacks you"
     ]
   ],
   "mechanics": [
-    "[[Explosive Concoction]] was buffed in 1.0.0: 461–691 Fire at gem level 20 (was 384–576), 408% added damage effectiveness (was 185%), 2m radius.",
-    "Links: [[Elemental Armament II]] 98%, [[Multishot II]] 87%, [[Fire Attunement]] 69%, [[Fire Mastery]] 68%, [[Vorana's Siege]] 36%.",
-    "Fire levels: [[Fireflower]] +1–4, [[Sunsplinter]] +1, [[Fire Mastery]] +1. [[Sunsplinter]] also raises all maximum Elemental Resistances.",
-    "[[Ngamahu's Chosen]] (82%) grants maximum Rage when a Fire hit is taken. [[Fireflower]] deals 100 Fire damage to you on Ignite, which probably is the trigger; [[Berserk]] (53%) then holds the Rage.",
-    "<b>reZe___</b> (L98): 98.6k EHP, 1,842 Life, 0 ES, 75% Chaos Res. <b>slavikback</b> (L98): 44.5k EHP, 1,783 Life, 64% Chaos Res."
+    "[[Brew Concoction]] grants [[Explosive Concoction]]: a Fire Attack whose damage does not come from a weapon. Your active set is a [[Sunsplinter]] buckler with an empty main hand.",
+    "PoB2 starter, average damage of one hit: main flask <b>50,393</b>, each smaller flask <b>40,348</b>, Ignite <b>17,227 per second</b>. This is not DPS: throw rate and how many flasks overlap one target are not modelled. It counts a planted [[War Banner]], [[Elemental Weakness]], Elemental Exposure and an Ignited enemy.",
+    "The main flask is the damage you can rely on against a boss. Smaller flasks (up to 4 Ignited enemies) are mostly clear; whether they add hits on a lone boss is not verified.",
+    "1.0.0 buff: 461-691 Fire at gem level 20 (was 384-576), Added Attack Damage effectiveness up to 408% (was 185%), smaller flasks up to 327% (was 145%), radius 2m (was 1.8m), smaller flasks 1.4m (was 1.2m).",
+    "Charges: one throw costs 5 Mana Flask charges. [[Alchemist's Boon]] at level 17 gives 37 charges per minute, which is about one throw every 8 seconds. The rest has to come from kills, jewel mods and other charge sources, so long boss fights are the weak point.",
+    "Rage is not in the PoB2 numbers. Each Rage gives 1% more Attack damage, base maximum 30. [[Ngamahu's Chosen]] gives maximum Rage when you take Fire damage from a Hit; [[Fireflower]] deals 100 Fire damage to you when you Ignite, which players appear to use as the trigger (not verified). [[Berserk]] strengthens Rage.",
+    "[[Sunsplinter]] since 1.0.0: +2/+1/+1 to Fire, Cold and Lightning skills at random (was +3/+2/+1). The PoB2 file still uses an older roll with only +1 to Fire, so buy a copy with +2 Fire.",
+    "Patch 1.0.0 also raised [[Sustainable Practices]] (60% of Evasion Rating also grants Elemental Damage reduction, was 50%) and [[Alchemist's Boon]] (0.40-0.67 charges per second at levels 4-20, was 0.22-0.23).",
+    "Spirit: 90 of 164 used in PoB2 ([[Alchemist's Boon]], [[War Banner]] and [[Berserk]], 30 each). The +52 Spirit on body armour is what pays for [[Berserk]]. Attributes: 103 Strength ([[Berserk]] level 14), 126 Dexterity ([[Alchemist's Boon]] level 17), 137 Intelligence ([[Elemental Weakness]] level 18).",
+    "Also changed in 1.0.0: [[Parry]] now scales with gem level (65-171%, was a flat 65%), and [[Vorana's Siege]] gives 25% more against Isolated targets (was 20%). Many ladder players also add [[Blade Conduit]] (39%); it is not part of this starter.",
+    "Defence in PoB2: 2,670 Life, 422 Energy Shield, 23,321 EHP, Resistances 76 Fire / 77 Cold / 78 Lightning / 61 Chaos, maximum hit 3,092 Physical and 7,387 Chaos. Bleeding: wear a Staunching Charm or take reduced Bleeding duration on body armour. Freeze: Thawing Charm. Stun: [[Running Assault]] prevents Heavy Stun only while Sprinting."
   ],
   "caveats": [
-    "Every throw spends Mana Flask charges: without [[Alchemist's Boon]] or another charge source you run dry on bosses.",
-    "The [[Fireflower]] → [[Ngamahu's Chosen]] trigger is inferred from item text and usage; confirm in game that this damage counts as a Hit.",
-    "Both reference characters wear Mageblood; their EHP does not represent the entry version.",
-    "This is the common version. For the Mana Flask tank idea with [[Celestial Concoction]], see card #28."
+    "You can run out of Mana Flask charges on bosses: do not throw nonstop, and add a charge source before you add damage.",
+    "[[Multishot II]] costs 25% less damage: without it one hit is 33% bigger in PoB2. Keep it for maps; drop it on a boss if only one flask lands.",
+    "[[War Banner]] is 23% of the main hit and needs Glory first; Unique monsters give 50% less Glory.",
+    "Maximum Physical hit is only 3,092: dodge slams.",
+    "Reference players are far stronger than the starter: on the reference gear one main hit is 170,228 in PoB2."
   ],
   "profile": {
     "dmg": 4,
@@ -103,98 +123,301 @@
     "novelty": 1
   },
   "provenance": {
-    "source": "poe.ninja live ladder (poe.ninja, softcore trade, 2026-12-27) + character imports",
+    "source": "poe.ninja live ladder read 2027-01-01, sample players, offline PoB2 calculation",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/ranger-107-explosive-concoction-sunsplinter-pathfinder.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/ranger-107-explosive-concoction-sunsplinter-pathfinder.txt",
+    "buildFile": "ranger-107-explosive-concoction-sunsplinter-pathfinder.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Ranger start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Honed Instincts",
-            "distance": "d=5",
-            "note": "6% increased Attack Speed / 10% increased Projectile Speed / +10 to Dexterity"
-          },
-          {
-            "name": "Agile Succession",
-            "distance": "d=11",
-            "note": "6% increased Attack Speed / 30% increased Evasion Rating if you have Hit an Enemy Recently"
-          },
-          {
-            "name": "Harness the Elements",
-            "distance": "d=11",
-            "note": "20% increased Damage for each type of Elemental Ailment on Enemy"
-          },
-          {
-            "name": "General Electric",
-            "distance": "d=12",
-            "note": "40% increased chance to Shock / 5% increased Attack and Cast Speed with Lightning Skills"
-          },
-          {
-            "name": "Honed Blade",
-            "distance": "d=15 · Anoint",
-            "note": "Anoint: Guilt → Disgust → Ire — 50% increased Damage with Hits against Rare and Unique Enemies / 15% increased Accuracy Rating"
-          },
-          {
-            "name": "Glancing Deflection",
-            "distance": "d=17 · Anoint",
-            "note": "Anoint: Suffering → Envy → Envy — 10% increased Deflection Rating"
-          }
-        ]
+        "name": "Explosive Concoction",
+        "role": "Main damage",
+        "meta": "Weapon set I, from Brew Concoction",
+        "coreGems": [
+          "Multishot II",
+          "Elemental Armament II",
+          "Fire Attunement",
+          "Fire Mastery",
+          "Deliberation"
+        ],
+        "altGems": [
+          "Vorana's Siege",
+          "Potent Exposure"
+        ],
+        "notes": "[[Multishot II]]: 2 extra flasks for 25% less damage and lower Attack speed. [[Elemental Armament II]]: 25% more Elemental Attack damage (-20% without). [[Fire Attunement]]: 25% extra Fire, but 50% less Cold and Lightning (-20% without). [[Fire Mastery]]: +1 level (-12% without). [[Deliberation]]: 20% more damage with 30% more movement penalty while throwing; [[Running Assault]] offsets part of it (-17% without)."
       },
       {
-        "stage": "Observed reference snapshot (reZe___, Pathfinder L98, chase ref: Mageblood, Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b92): 98,573 EHP (1,842 Life / 0 ES, 135 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "name": "Elemental Weakness",
+        "role": "Curse, cast before a boss and on packs",
+        "meta": "Gem level 18 or higher",
+        "coreGems": [
+          "Magnified Area II",
+          "Heightened Curse",
+          "Ritualistic Curse"
+        ],
+        "altGems": [],
+        "notes": "Without it the main hit drops 37%. Level 17 stops working above enemy level 78, and maps reach 82. [[Ritualistic Curse]] gives a larger area but delays the curse."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure",
+        "meta": "Gem level 18 or higher, 6 s cooldown",
+        "coreGems": [
+          "Potent Exposure",
+          "Overabundance II",
+          "Prolonged Duration II",
+          "Spell Echo",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Applies Elemental Exposure (30%, growing per pulse up to 50%). Its own hit is tiny (792). [[Overabundance II]] gives +1 limit for 40% less duration; [[Spell Echo]] slows the cast by 30%."
+      },
+      {
+        "name": "War Banner",
+        "role": "Damage buff you place",
+        "meta": "Spirit 30, needs Glory",
+        "coreGems": [
+          "Daresso's Passion",
+          "Glorious Carnage",
+          "Prolonged Duration II",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "[[Daresso's Passion]] halves the Glory needed, [[Glorious Carnage]] adds Glory on kill. Without the banner the main hit is 23% lower."
+      },
+      {
+        "name": "Alchemist's Boon",
+        "role": "Flask charges",
+        "meta": "Spirit 30, level 17",
+        "coreGems": [
+          "Clarity I"
+        ],
+        "altGems": [],
+        "notes": "Your only passive charge source in the starter. [[Direstrike II]] on reference players works only on Low Life; it is useless for this Life version, so the starter leaves it out."
+      },
+      {
+        "name": "Berserk",
+        "role": "Stronger Rage",
+        "meta": "Spirit 30, level 14, needs 103 Strength",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Used by 51% of ladder players. Causes Life loss while you are not losing Rage. Skip it while Strength is short."
+      },
+      {
+        "name": "Parry",
+        "role": "Boss utility",
+        "meta": "Granted by Sunsplinter",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Blocks a Hit and leaves the enemy taking increased Attack damage. That bonus is not counted in the PoB2 numbers."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Off-hand",
+        "tier": "Core",
+        "choice": "Sunsplinter",
+        "alt": "Rare buckler",
+        "notes": "Level 59, 83 Dexterity. 38 ex (cache 2027-01-01). Choose +2 to Fire Skills. Leave the main hand empty."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Fireflower anointed with Burnout",
+        "alt": "Rare with Spirit",
+        "notes": "60 ex (cache 2027-01-01, cheap copy), level 52. +1-4 Fire skill levels (the starter uses +2). Burnout: Isolation, Greed, Paranoia."
+      },
+      {
+        "slot": "Charm",
+        "tier": "Core",
+        "choice": "Ngamahu's Chosen",
+        "alt": "Thawing Charm",
+        "notes": "2 ex. The other charm slot: Thawing or Staunching Charm."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Evasion base: +Life, % Evasion, +Spirit, Resistances",
+        "alt": "",
+        "notes": "Starter: Corsair Coat (121 Dex). Spirit from here pays for Berserk."
+      },
+      {
+        "slot": "Helmet, Gloves, Boots",
+        "tier": "Rare",
+        "choice": "Evasion bases with Life and Resistances",
+        "alt": "",
+        "notes": "Boots need Movement Speed. Starter: Trapper Hood, Engraved Bracers, Drakeskin Boots. Rare prices not checked."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Prismatic Ring: Life, added Fire to Attacks, Intelligence, Resistances",
+        "alt": "",
+        "notes": "Intelligence 137 for Elemental Weakness comes mostly from rings."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Rare",
+        "choice": "Life, Resistances, 2 Charm Slots",
+        "alt": "Keelhaul",
+        "notes": "[[Keelhaul]] gives 1-2 Mana Flask charges per second but costs about 4,000 EHP in PoB2 (19,360 instead of 23,321). 1 ex cached 2027-01-01, likely a poor roll."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Rare Emerald: Elemental and Projectile damage, Mana Flask charges",
+        "alt": "Heart of the Well",
+        "notes": "Heart of the Well adds about 11% to the hit in PoB2 with the reference player's roll (50 ex cached 2027-01-01, a cheap copy can be much worse). Reference Emeralds carry 12% Elemental Damage from Diluted Liquid Greed. Pale Sovereign's Demand is worn by 47% of the ladder; not calculated, price not checked."
+      },
+      {
+        "slot": "Weapon set II",
+        "tier": "Optional",
+        "choice": "Grasp of Undeath",
+        "alt": "Any wand",
+        "notes": "1 ex, 46 Intelligence. +2 levels to Spell Skills for the curse set."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "8 points used by most players.",
         "nodes": [
-          {
-            "name": "Sustainable Practices",
-            "distance": "Ascendancy",
-            "note": "Allocated on reZe___ (Explosive Concoction)."
-          },
-          {
-            "name": "Relentless Pursuit",
-            "distance": "Ascendancy",
-            "note": "Allocated on reZe___ (Explosive Concoction)."
-          },
           {
             "name": "Brew Concoction",
             "distance": "Ascendancy",
-            "note": "Allocated on reZe___ (Explosive Concoction)."
+            "note": "Choose Explosive Concoction."
+          },
+          {
+            "name": "Sustainable Practices",
+            "distance": "Ascendancy",
+            "note": "60% of Evasion Rating also grants Elemental Damage reduction."
           },
           {
             "name": "Running Assault",
             "distance": "Ascendancy",
-            "note": "Allocated on reZe___ (Explosive Concoction)."
+            "note": "Cannot be Heavy Stunned while Sprinting; 40% less Movement Speed Penalty from using Skills while moving."
+          },
+          {
+            "name": "Relentless Pursuit",
+            "distance": "Ascendancy",
+            "note": "Your speed is unaffected by Slows."
+          }
+        ]
+      },
+      {
+        "stage": "Core tree",
+        "goal": "Throw speed, projectiles and ailment damage first.",
+        "nodes": [
+          {
+            "name": "Honed Instincts",
+            "distance": "d=5",
+            "note": "10% Projectile Speed, 6% Attack Speed, +10 Dexterity."
+          },
+          {
+            "name": "Clean Shot",
+            "distance": "d=7",
+            "note": "15% Projectile Damage."
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=11",
+            "note": "20% increased Damage per Elemental Ailment type on the enemy."
+          },
+          {
+            "name": "Kite Runner",
+            "distance": "d=19",
+            "note": "15% Projectile Speed and Damage."
+          }
+        ]
+      },
+      {
+        "stage": "Level 92 (PoB2 file)",
+        "goal": "Reference tree without Chaos Inoculation. It is not optimised for Life: it still holds Energy Shield nodes.",
+        "nodes": [
+          {
+            "name": "Subterfuge Mask",
+            "distance": "d=12",
+            "note": "Evasion from helmet Energy Shield; little value with an Evasion helmet."
+          },
+          {
+            "name": "Burnout",
+            "distance": "Anoint",
+            "note": "+1 Fire skill levels, Ignites 15% faster (Isolation, Greed, Paranoia)."
+          },
+          {
+            "name": "Honed Blade",
+            "distance": "Anoint",
+            "note": "Alternative anoint (Guilt, Disgust, Ire): 50% increased Damage with Hits against Rare and Unique Enemies."
+          },
+          {
+            "name": "Grace of the Ancestors",
+            "distance": "Anoint",
+            "note": "Alternative (22% of ladder): 10% Attack Speed, Evasion per Rage. Melancholy, Envy, Fear."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with any weapon skill until you take Brew Concoction (timing not verified). Alchemist's Boon from level 11, War Banner. Rares with Life and Resistances.",
+        "result": "Keep Resistances up; Dexterity is the attribute for Alchemist's Boon."
+      },
+      {
+        "tier": "Map entry (about 0.3 div in uniques)",
+        "items": "Sunsplinter 38 ex, Fireflower 60 ex, Ngamahu's Chosen 2 ex (cache 2027-01-01), plus rares (price not checked).",
+        "result": "Need 137 Int, 126 Dex, 57 Str (103 with Berserk) and 75% Fire, Cold, Lightning Resistance. Gem levels of Frost Bomb and Elemental Weakness: 18."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Fix charges first (jewel mods, Keelhaul, 1 ex cached), then better Life rares, a Fireflower with a higher Fire level roll, Heart of the Well (cached price is for a bad copy). Rare prices not checked.",
+        "result": "Longer uptime; about 11% more hit from Heart of the Well."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Vorana's Siege, 17.6 div (cache 2027-01-01).",
+        "result": "Only about 8% over Deliberation against an Isolated enemy in PoB2, plus a larger area. A luxury, not a priority."
+      }
+    ],
+    "dontTake": [
+      "[[Chaos Inoculation]] on this starter gear: Maximum Life becomes 1. The Energy Shield version needs different gear (d=22).",
+      "[[Elemental Focus]] or [[Elemental Confluence]] on the main skill: they stop Ignite, and smaller flasks need Ignited enemies.",
+      "[[Direstrike II]] without Low Life does nothing.",
+      "[[Atziri's Allure]] on your self-cast curse: the curse is reflected back to you.",
+      "[[Blood of the Warrior]] from the reference player: 90% less Life recovered from that flask."
+    ]
   },
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: reZe___ (Pathfinder L98, chase ref: Mageblood, Rite of Passage, tree only)",
-      "url": "https://poe.ninja/poe2/pob/34b92",
-      "kind": "pob"
+      "label": "poe.ninja: ComaXY (Chaos Inoculation version)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/HRD-9671/ComaXY",
+      "kind": "ninja"
     },
     {
-      "label": "poe.ninja: reZe___ (Pathfinder L98)",
+      "label": "poe.ninja: reZe___ (Life, Mageblood)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Zukito_09-4458/reZe___",
       "kind": "ninja"
     },
     {
-      "label": "poe.ninja: slavikback (Pathfinder L98)",
+      "label": "poe.ninja: slavikback (Life, chase gear)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/barigaaga-6803/slavikback",
       "kind": "ninja"
+    },
+    {
+      "label": "Proximate PoB2: reZe___ (Pathfinder L98, chase ref: Mageblood, Rite of Passage, tree only)",
+      "url": "https://poe.ninja/poe2/pob/34b92",
+      "kind": "pob"
     }
-  ]
+  ],
+  "detailLevel": "full",
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Mana Flask charges limit how often you can throw."
+  }
 }

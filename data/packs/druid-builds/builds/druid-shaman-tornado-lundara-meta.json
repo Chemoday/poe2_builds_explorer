@@ -3,28 +3,25 @@
   "id": "druid-shaman-tornado-lundara-meta",
   "legacyId": null,
   "kind": "build",
-  "title": "Tornado + Lundara's Gale + The Taming (Shaman, 30%)",
-  "short": "Empower Tornado to hit harder and spawn projectile twisters, scaling elemental damage with Shaman Spirit.",
+  "title": "Tornado Shaman: Lundara's Gale and The Taming Build",
+  "short": "Cast Tornado and Lundara's Gale throws twisters out of the storm, while The Taming can boost them with elements.",
   "classes": [
     "Druid"
   ],
   "ascendancies": [
     "Shaman"
   ],
-  "category": "popular",
-  "secondaryCategories": [
-    "elemental"
-  ],
+  "category": "elemental",
+  "secondaryCategories": [],
   "round": "R1",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "League Meta in builds.sqlite (14/46 Shaman sc_trade = 30.4%, 10 non-chase; med EHP 23,703, med Spirit 280; live poe.ninja not checked). Lundara's Gale has no poe2scout feed; Dialla's Desire (47.4 div) and Headhunter/Kalandra's Touch excluded as upgrades. Budget not scored: Lundara's Gale is core and has no price in the cached feeds (2026-12-28).",
+  "status": "needs_test",
+  "statusNote": "Checked 2027-01-01 on poe.ninja (Conquerors of Wraeclast, Softcore Trade): 97 of 4,925 Shamans run [[The Taming]] with [[Tornado]] (about 2%), 226 run Tornado at all (4.6%). It is a popular off-meta build, not the most played Shaman. 90% of the 97 use [[Lundara's Gale]]. Gear and tree start from the level 91 character Ingtii, made cheaper and calculated in PoB2; not played in game. Budget is not scored: Lundara's Gale has no cached price. Rare item prices were not checked.",
   "tags": [
-    "League Meta",
-    "Pro Proof",
     "Storm",
     "DoT",
-    "1.0.0 Buff"
+    "1.0.0 Buff",
+    "Energy Shield"
   ],
   "primaryIcons": [
     "Tornado",
@@ -34,10 +31,7 @@
   ],
   "keyUniques": [
     "Byrnabas",
-    "The Taming",
-    "Threaded Light",
-    "Sunsplinter",
-    "Keeper of the Arc"
+    "The Taming"
   ],
   "entities": [
     "Druid",
@@ -47,9 +41,9 @@
     "Morgana's Tempest",
     "The Taming",
     "Byrnabas",
-    "Threaded Light",
-    "Sunsplinter",
     "Keeper of the Arc",
+    "Sunsplinter",
+    "Threaded Light",
     "Wildsurge Incantation",
     "Sacred Flow",
     "Wisdom of the Maji",
@@ -61,152 +55,427 @@
     "Whispers of Doom",
     "Sione's Temper",
     "Vilenta's Propulsion",
-    "Swift Affliction II",
     "Zenith II",
     "Acrimony",
-    "Rageforged II",
     "Considered Casting",
     "Uhtred's Chalice",
-    "Lavianga's Spirits",
     "Morior Invictus",
-    "Alpha's Howl",
-    "Runic Influx",
-    "Adaptation",
-    "Storm Caster",
-    "Dialla's Desire",
     "Pain Attunement",
-    "Battle Trance"
+    "Blood Magic",
+    "Frost Bomb",
+    "Elemental Weakness",
+    "Temporal Chains",
+    "Blasphemy",
+    "Trinity",
+    "Cold Mastery",
+    "Uhtred's Omen",
+    "Mana Remnants",
+    "Convalescence",
+    "Overwhelming Presence",
+    "Shroud",
+    "Storm Caster",
+    "Prism of Belief",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Idol of Maxarius",
+    "Farrul's Rune of the Chase",
+    "Hedgewitch Assandra's Rune of Wisdom",
+    "Owl Idol",
+    "Atmohua's Soul Core of Retreat",
+    "Greater Glacial Rune",
+    "Greater Iron Rune",
+    "Emergent Possibility",
+    "Elemental Conflux",
+    "Multitasking",
+    "Lasting Incantations",
+    "Exploit the Elements",
+    "Temporal Mastery"
   ],
   "flow": [
     [
-      "[[Tornado]] (<code>1.0.0</code>: +50% Phys, F/C/L tags) + [[Wildsurge Incantation]]",
-      "<code>+50% more dmg</code>, <code>-50% cost</code>, <code>-75% duration</code> (d=14)"
+      "Keep [[Blasphemy]] ([[Temporal Chains]]), [[Trinity]] and the other auras on",
+      "Enemies slow down near you with no button press"
     ],
     [
-      "[[Lundara's Gale]] (<code>1.0.0</code>) + [[Morgana's Tempest]] (<code>1.0.0</code>)",
-      "Triggers <i>Gale</i> Projectile twisters + <b>+1 Storm Limit</b> (no -35% penalty!)"
+      "[[Elemental Weakness]] on the pack or boss, then [[Frost Bomb]]",
+      "Lower resistances, Exposure and Chill before the storms arrive"
     ],
     [
-      "[[The Taming]] (1.61 div) + [[Byrnabas]] (1 ex)",
-      "25–50% chance each Ele ground boost + [[Storm Caster]] & +1 Storm Limit"
+      "Cast [[Tornado]] on the enemies and recast every 2–3 seconds",
+      "The storm pulls them in and deals damage over time"
     ],
     [
-      "[[Sacred Flow]] + [[Threaded Light]] (1 ex) + [[Keeper of the Arc]] (1 ex)",
-      "Empty Charm Spirit fuels Spell Dmg; CI + [[Runic Influx]] hits 23.7k med EHP"
+      "[[Lundara's Gale]] fires twisters from each Tornado by itself",
+      "Hit damage; [[The Taming]] can give them Fire, Cold and Lightning boosts"
     ]
   ],
   "mechanics": [
-    "Most-played Druid archetype in <code>builds.sqlite</code>: <b>14/46</b> Shaman <code>sc_trade</code> (<b>10 non-chase</b>, median EHP <b>23,703</b>, median Spirit <b>280</b>; <code>8/14</code> [[Chaos Inoculation]], <code>14/14</code> [[Wildsurge Incantation]], <code>13/14</code> [[The Taming]], <code>10/14</code> [[Lundara's Gale]], <code>8/14</code> [[Byrnabas]], <code>8/14</code> [[Morgana's Tempest]], <code>8/14</code> [[Druidic Champion]] + [[Furious Wellspring]]).",
-    "<code>1.0.0</code> supercharged the package: [[Tornado]] gained <b>50% more Physical damage</b> and Fire/Cold/Lightning tags; [[Morgana's Tempest]] (7 ex) lost its 35% less damage penalty; [[Byrnabas]] (1 ex) gained Cold/Lightning variants + <b>+1 Storm Limit</b>; and [[Lundara's Gale]] spawns projectile twisters that scale with [[Sione's Temper]] (65 ex) and [[Vilenta's Propulsion]] (4 ex).",
-    "Defences split between [[Chaos Inoculation]] + [[Avatar of Evolution]] + [[Reactive Growth]] ([[Adaptation]] + Chaos/Bleed immunity — watch Poison!) and high-Spirit hybrid [[Threaded Light]] + [[Alpha's Howl]] (59 ex). Core starter uniques: [[Byrnabas]] (1 ex), [[The Taming]] (1.61 div), [[Threaded Light]] (1 ex), [[Sunsplinter]] (78 ex), [[Keeper of the Arc]] (1 ex). Late upgrades: [[Lavianga's Spirits]] (1.22 div), [[Morior Invictus]] (3.16 div), [[Dialla's Desire]] (47.4 div)."
+    "<b>Two damage sources.</b> PoB2, affordable starter, level 91: [[Tornado]] <b>2,856 damage over time per second</b>; one Gale twister hits for <b>1,403</b> on average. Twisters from one trigger can hit the same target at most once every 0.66 s. PoB2 does not know how many twisters connect, so there is no honest total DPS. Helpers: [[Frost Bomb]] 3,553 per detonation (cooldown 3.9 s), the Lightning [[Storm Caster]] from [[Byrnabas]] 874 per hit.",
+    "<b>Gale.</b> [[Lundara's Gale]] (new in <code>1.0.0</code>) triggers every 2.5 s while a supported Storm Skill lasts and fires 5 projectiles over 2.2 s; each twister lasts 2 s. Cooldown recovery shortens the 2.5 s. The starter has 55% (Multitasking 12%, Temporal Mastery 16%, a small node 5%, [[Owl Idol]] 12%, [[Farrul's Rune of the Chase]] bonded 10%), about 1.6 s. Computed, not tested in game.",
+    "<b>Duration.</b> Tornado lasts 8 s. [[Wildsurge Incantation]] gives 50% more damage, 50% less cost and 75% less duration to Storm Skills (without it PoB2 damage is 33% lower). With 40% increased duration from the tree and anoint, a Tornado lives about <b>2.8 s</b>.",
+    "<b>Limit.</b> Tornado allows 1. [[Morgana's Tempest]], [[Byrnabas]] and the bonded line of [[Idol of Maxarius]] (through [[Wisdom of the Maji]]) add +1 each, so 4. Whether overlapping storms stack their damage on one target is not verified.",
+    "<b>Elements.</b> <code>1.0.0</code>: Tornado deals 50% more Physical damage and gained Fire, Cold and Lightning tags; Wind skills can now take all three ground boosts at once; [[The Taming]] no longer guarantees them and gives a 25–50% chance for each. Elemental twisters gain 50% of damage as that element.",
+    "<b>Defences.</b> [[Chaos Inoculation]]: Life is 1, immune to Chaos damage and Bleeding. Poison deals Chaos damage, so the immunity should cover it (read from the keyword text, not tested). [[Reactive Growth]]: 10% less Elemental damage, and 10% less per matching Adaptation, doubled by [[Avatar of Evolution]]. Starter: <b>ES 4,791, PoB2 EHP 12,562, Physical max hit 4,918</b>, Fire/Cold/Lightning 75%.",
+    "<b>Other 1.0.0 changes used here.</b> [[Morgana's Tempest]] lost its 35% less damage. [[Byrnabas]] now has Cold and Lightning variants, +1 Storm limit and grants Storm Caster. [[Keeper of the Arc]] Runic Influx now cycles over 10 s: 40% to 10% less Hit damage taken and 10% to 40% less damage over time taken. [[Sunsplinter]] grants +2/+1/+1 levels (was +3/+2/+1).",
+    "<b>Requirements and Spirit.</b> Strength 92 ([[Overwhelming Presence]] level 13), Dexterity 80 ([[Trinity]]; 92 for the set 2 dagger), Intelligence 147 ([[Elemental Weakness]] level 19). Spirit 250 of 312: [[Trinity]] 100, [[Blasphemy]] 60, [[Mana Remnants]], [[Overwhelming Presence]] and [[Convalescence]] 30 each.",
+    "<b>Crafted mods on the reference gear, not in the starter.</b> The wand has “+1 to Limit for Elemental Skills” from Runebinder's Alloy; the boots have a crafted 30% Movement Speed with Immune to Chill (source not verified); the gloves have a crafted Energy Shield mod."
   ],
   "caveats": [
-    "[[Tornado]] itself is <code>DegenOnlySpellDamage</code> (NO Hit tag): [[Sione's Temper]] and [[Vilenta's Propulsion]] do <b>not</b> support Tornado directly — verify in-game that they propagate to [[Lundara's Gale]]'s triggered projectiles.",
-    "<code>1.0.0</code> nerfed [[The Taming]] from guaranteed triple ground boost to <b>25–50% chance each</b>. Also [[Lundara's Gale]] currently has no <code>poe2scout</code> price feed.",
-    "Exported DPS in <code>builds.sqlite</code> is <code>0</code> for 12/14 Tornado rows (DoT/Gale unmodeled in snapshot) and <code>phys_max_hit</code> is absent — capped at <code>4</code> across dmg/surv/clear/boss."
+    "Survival is modest for a popular build: EHP 12.5k and a 4.9k Physical max hit in PoB2. The sampled players range from 12k to 44k.",
+    "[[Sione's Temper]] and [[Vilenta's Propulsion]] do not support [[Tornado]] itself; they can only touch Gale's projectiles. PoB2 shows no damage change from either.",
+    "[[Zenith II]] needs Mana above 90%, which PoB2 did not count. Mana sustain under constant casting is not verified.",
+    "The ground boosts of [[The Taming]] are random chances, so damage varies. Whether two rings add their chances is not verified.",
+    "[[Sacred Flow]] gives Spirit for <b>empty</b> Charm slots: equipping Charms removes it, so you have no Charm answer to Freeze or Stun. The starter relies on 48% reduced Freeze duration on boots and +185 Stun Threshold on the body; the Lightning [[Byrnabas]] stops Shock only.",
+    "[[Chaos Inoculation]] and [[Reactive Growth]] are not a Rage build: [[Druidic Champion]] and [[Furious Wellspring]] (36% and 30% of the ladder) are a different version that was not calculated."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 4,
+    "dmg": 3,
+    "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": null,
-    "novelty": 1
+    "novelty": 2
   },
   "provenance": {
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
-    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-tornado-lundara-meta.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/druid-shaman-tornado-lundara-meta.txt",
+    "buildFile": "druid-shaman-tornado-lundara-meta.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — reach the core Storm and CI keystones before filling ES, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Wildsurge Incantation",
-            "distance": "d=14",
-            "note": "Storm and Plant Spells: 50% more damage, 50% less cost, 75% less duration."
-          },
-          {
-            "name": "Pain Attunement",
-            "distance": "d=15",
-            "note": "Taken by stormgodlord — note 50% more incoming Crit Dmg Bonus risk."
-          },
-          {
-            "name": "Whispers of Doom",
-            "distance": "d=19",
-            "note": "Optional +1 Curse with doubled Curse activation delay."
-          },
-          {
-            "name": "Chaos Inoculation",
-            "distance": "d=23",
-            "note": "Max Life = 1; immune to Chaos Damage and Bleeding (watch Poison)."
-          },
-          {
-            "name": "Battle Trance",
-            "distance": "d=24 · Anoint",
-            "note": "Anoint: Isolation → Disgust → Fear (+8 max Rage; used by stormgodlord)."
-          }
-        ]
+        "name": "Tornado",
+        "role": "Main skill: damage over time and Gale source",
+        "meta": "Weapon set 1 (Wand and Focus); gem level 19, quality 20",
+        "coreGems": [
+          "Lundara's Gale",
+          "Sione's Temper",
+          "Morgana's Tempest",
+          "Zenith II",
+          "Considered Casting"
+        ],
+        "altGems": [
+          "Acrimony",
+          "Vilenta's Propulsion"
+        ],
+        "notes": "[[Lundara's Gale]] adds the twisters. [[Sione's Temper]] (Gale only): each cast gives a Wildshard, 20% chance per shard to fire 8 extra projectiles; more coverage, not more single-target hits from one trigger. [[Morgana's Tempest]]: +1 limit and 60% faster storm travel, but 25% less area. [[Zenith II]]: 30% more damage above 90% Mana, 25% better Mana cost efficiency. [[Considered Casting]]: 35% more damage for Tornado (not for the triggered Gale), 15% less Cast Speed. [[Acrimony]] instead of it loses 11% Tornado damage. The reference used [[Vilenta's Propulsion]], which only changes Gale projectile speed."
       },
       {
-        "stage": "Observed reference snapshot (stormgodlord, Shaman L96)",
-        "goal": "PoB2 evaluation of the attached Proximate PoB link (34af3) — unmodeled Gale projectiles may add DPS beyond the Tornado baseline.",
+        "name": "Frost Bomb",
+        "role": "Exposure and Chill",
+        "meta": "Cooldown 6 s, about 3.9 s with this build; gem level 19",
+        "coreGems": [
+          "Spell Echo",
+          "Overabundance I",
+          "Potent Exposure",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Exposure starts at 30% and rises 2% per pulse to 50% (half effect on Uniques). [[Spell Echo]] casts it twice for 30% less Cast Speed; [[Overabundance I]] +1 limit but 50% less duration; [[Potent Exposure]] 30% more effect; [[Magnified Area II]] bigger area. Level 17 or lower stops working on enemies above level 78."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Cast curse",
+        "meta": "Gem level 19 (level 17 stops at enemy level 78)",
+        "coreGems": [
+          "Ritualistic Curse",
+          "Magnified Area II",
+          "Cursed Ground",
+          "Heightened Curse"
+        ],
+        "altGems": [],
+        "notes": "Cast before a pack or boss. [[Whispers of Doom]] allows this second curse but doubles activation delay; [[Ritualistic Curse]] adds 30% more delay for 50% bigger area. [[Heightened Curse]] 25% stronger curse."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura",
+        "meta": "60 Spirit; Temporal Chains gem level 19",
+        "coreGems": [
+          "Temporal Chains",
+          "Ritualistic Curse",
+          "Slow Potency",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Slows everything near you. [[Slow Potency]] 15% stronger slow; [[Ritualistic Curse]] and [[Magnified Area II]] widen the aura."
+      },
+      {
+        "name": "Trinity",
+        "role": "Elemental damage buff",
+        "meta": "100 Spirit",
+        "coreGems": [
+          "Cold Mastery"
+        ],
+        "altGems": [
+          "Uhtred's Omen"
+        ],
+        "notes": "Buffs only the elemental part of your damage and was not counted in PoB2. [[Uhtred's Omen]] (about 12 div cached) is the reference's extra +2 levels, and works only with exactly one other support."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana sustain",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Harmonic Remnants II",
+          "Abundant Remnants II",
+          "Remnant Resonance"
+        ],
+        "altGems": [],
+        "notes": "Remnants from kills on enemies with an Elemental Ailment give Mana that can overflow. Bosses give few kills and you rarely crit, so carry a strong Mana flask."
+      },
+      {
+        "name": "Convalescence",
+        "role": "Energy Shield recovery button",
+        "meta": "30 Spirit; 30 s cooldown",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Cooldown Recovery II",
+          "Reprieve",
+          "Slow Potency"
+        ],
+        "altGems": [],
+        "notes": "Press after taking damage to start Energy Shield recharge that cannot be interrupted. [[Cooldown Recovery II]] brings it back sooner."
+      },
+      {
+        "name": "Overwhelming Presence",
+        "role": "Aura",
+        "meta": "30 Spirit; sets the Strength requirement (92)",
+        "coreGems": [],
+        "altGems": [
+          "Elemental Conflux"
+        ],
+        "notes": "Enemies near you are easier to Stun and to inflict Ailments on. The starter reserves 250 of 312 Spirit; [[Elemental Conflux]] (60) fits in the rest and was not counted. Without the +Spirit body mod the pool is about 260."
+      },
+      {
+        "name": "Shroud",
+        "role": "Optional dash",
+        "meta": "Weapon set 2 only: it needs a Dagger, not a Wand",
+        "coreGems": [
+          "Beguiling Shades",
+          "Rapid Attacks II",
+          "Deatheater",
+          "Rage III"
+        ],
+        "altGems": [],
+        "notes": "Dash into Stealth and leave a Blinding Shade. Storm Caster and Mana Drain come from items: [[Byrnabas]] and the Attuned Wand."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "[[Byrnabas]] (Lightning variant)",
+        "alt": "Cold variant: Cannot be Chilled and Cold Resistance",
+        "notes": "About 5 ex (2027-01-01). +1 Storm limit, grants Storm Caster (level 13 on the reference), Charm slots that you leave empty."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Core, buy one at a time",
+        "choice": "2× [[The Taming]]",
+        "alt": "Two rare rings with resistances",
+        "notes": "About 890 ex (2.55 div) each for a cheap copy. Without both: Tornado −14%, EHP 12,562 → 9,618, and you must replace the resistances."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter",
+        "choice": "[[Keeper of the Arc]]",
+        "alt": "Rare Energy Shield helmet",
+        "notes": "About 2 ex. Needs 36 Strength and 36 Intelligence."
+      },
+      {
+        "slot": "Wand",
+        "tier": "Starter",
+        "choice": "Attuned Wand: % more Spell Damage, +2 Lightning Spell levels, Cast Speed, reduced Attribute Requirements",
+        "alt": "Upgrade: +4 levels and “+1 to Limit for Elemental Skills” (Runebinder's Alloy)",
+        "notes": "Rune [[Hedgewitch Assandra's Rune of Wisdom]] (+1 spell levels, about 47 ex, limit 1). Rare price not checked."
+      },
+      {
+        "slot": "Focus",
+        "tier": "Starter",
+        "choice": "Tasalian Focus: Energy Shield, +1 spell levels, Cast Speed, Intelligence, Fire Resistance",
+        "alt": "[[Threaded Light]] (about 1 ex) in a high-Spirit version",
+        "notes": "Needs 115 Intelligence. Runes [[Owl Idol]] and [[Atmohua's Soul Core of Retreat]]."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter",
+        "choice": "Vile Robe: high Energy Shield, +Spirit, Stun Threshold, Cold and Lightning Resistance",
+        "alt": "[[Morior Invictus]] (about 5 div)",
+        "notes": "Runes [[Idol of Maxarius]] (+1 Charm slot, bonded +1 Storm limit, about 57 ex), [[Greater Glacial Rune]], [[Greater Iron Rune]]."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter",
+        "choice": "Grim Gloves: Energy Shield, Dexterity, Energy Shield Recharge, Cold Resistance",
+        "alt": "—",
+        "notes": "The reference socketed [[Emergent Possibility]] (about 9.7 div); not needed."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Starter",
+        "choice": "Sandals: 25% Movement Speed, Energy Shield, reduced Freeze duration, Fire and Lightning Resistance",
+        "alt": "—",
+        "notes": "Rune [[Farrul's Rune of the Chase]] (about 53 ex): bonded 10% cooldown recovery."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Starter",
+        "choice": "Stellar Amulet: Energy Shield, +1 spell levels, Cast Speed, all Elemental Resistances",
+        "alt": "Upgrade: +3 spell levels",
+        "notes": "Anoint Multitasking."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Optional",
+        "choice": "Midnight Dirk + [[Sunsplinter]]",
+        "alt": "Skip both if you do not use Shroud",
+        "notes": "The dagger needs 92 Dexterity. Their stats count only while set 2 is active. Sunsplinter about 39 ex."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "[[Prism of Belief]] with +Tornado levels",
+        "alt": "[[Pale Sovereign's Demand]] (about 10 div), [[Heart of the Well]] (not priced or modelled)",
+        "notes": "The starter has empty sockets. The 1 ex cached Prism price is a random roll, not a Tornado one."
+      },
+      {
+        "slot": "Flasks",
+        "tier": "Starter",
+        "choice": "Transcendent Mana Flask",
+        "alt": "[[Uhtred's Chalice]] (about 122 ex) for Mana overflow",
+        "notes": "Chalice drains 5% Life per second while you have no Runic Ward; read it before buying. No Charms."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "In this order",
         "nodes": [
           {
-            "name": "Druidic Champion",
+            "name": "Wisdom of the Maji",
             "distance": "Ascendancy",
-            "note": "Paired with Furious Wellspring (and Reactive Growth + Wisdom of the Maji)."
+            "note": "Gain the benefits of Bonded modifiers on Runes and Idols."
           },
           {
-            "name": "Furious Wellspring",
+            "name": "Sacred Flow",
             "distance": "Ascendancy",
-            "note": "Sustains Rage scaling for Tornado; check exact Spirit total (130/130 used)."
+            "note": "+40 to Spirit for each empty Charm slot."
           },
           {
             "name": "Reactive Growth",
             "distance": "Ascendancy",
-            "note": "Defensive layer alongside CI: 38.0k EHP, 6,036 ES, 6,943 Phys max hit, 77/78/76% Res."
+            "note": "Adapt to the highest Elemental damage type of each Hit; 10% less Elemental damage taken; 10% less of each type per matching Adaptation."
+          },
+          {
+            "name": "Avatar of Evolution",
+            "distance": "Ascendancy",
+            "note": "5% of Physical damage taken as each of Fire, Cold, Lightning; Adaptations last 5 s; double Adaptation effect."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ budget checklist",
-        "goal": "Complete the skeleton in PoB2: snapshot shows mana_sustainable=false (597.5/s vs 92.2 regen) and missing 1 STR / 19 INT.",
+        "stage": "Damage first",
+        "goal": "Distances are steps from the Druid start",
+        "nodes": [
+          {
+            "name": "Lasting Incantations",
+            "distance": "d=10",
+            "note": "20% increased Spell Damage, 15% increased Skill Effect Duration."
+          },
+          {
+            "name": "Exploit the Elements",
+            "distance": "d=13",
+            "note": "24% increased damage with Hits against enemies with Elemental Ailments."
+          },
+          {
+            "name": "Wildsurge Incantation",
+            "distance": "d=14",
+            "note": "Storm Skills: 50% more damage, 50% less cost, 75% less duration."
+          },
+          {
+            "name": "Temporal Mastery",
+            "distance": "d=19",
+            "note": "16% increased cooldown recovery: faster Gale, Frost Bomb and Convalescence."
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "One extra curse, double curse activation delay."
+          }
+        ]
+      },
+      {
+        "stage": "Energy Shield and anoint",
+        "goal": "Take Chaos Inoculation only once gear gives a large Energy Shield pool",
         "nodes": [
           {
             "name": "Chaos Inoculation",
-            "distance": "Defenses",
-            "note": "Fixes Chaos (2x vs ES) and Bleed; still pack Poison immunity/mitigation."
+            "distance": "d=23",
+            "note": "Life becomes 1; immune to Chaos damage and Bleeding."
           },
           {
-            "name": "Battle Trance",
-            "distance": "Attributes",
-            "note": "Reserve 137+ STR / 83+ DEX / 137+ INT and enough Spirit for all active buffs."
+            "name": "Multitasking",
+            "distance": "Anoint",
+            "note": "Paranoia → Disgust → Fear: 15% increased Skill Effect Duration, 12% increased Cooldown Recovery Rate."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with any spells. Tornado is listed for level 42+. Take Wisdom of the Maji and Wildsurge Incantation early; keep Life, not Chaos Inoculation.",
+        "result": "Curses and Frost Bomb already work with Tornado."
+      },
+      {
+        "tier": "Map entry (cheap)",
+        "items": "[[Byrnabas]] ~5 ex, [[Keeper of the Arc]] ~2 ex, [[Morgana's Tempest]] ~29 ex, [[Lundara's Gale]] (price not cached), rare wand, focus and Energy Shield gear (not price-checked).",
+        "result": "Gale online. Watch 75% Fire/Cold/Lightning, 92 Strength, 80 Dexterity, 147 Intelligence."
+      },
+      {
+        "tier": "About 5–7 div",
+        "items": "2× [[The Taming]] ~1,781 ex, [[Sione's Temper]] ~98 ex, [[Idol of Maxarius]] ~57, [[Farrul's Rune of the Chase]] ~53, [[Hedgewitch Assandra's Rune of Wisdom]] ~47, [[Sunsplinter]] ~39 ex. Cache of 2027-01-01, 1 div = 349 ex; rares and Lundara's Gale are extra.",
+        "result": "This is the calculated starter: ES 4,791, Tornado 2,856/s, Gale hit 1,403. Switch to Chaos Inoculation."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Tornado [[Prism of Belief]], wand with +4 Lightning levels and +1 elemental limit, amulet with +3 spell levels, [[Uhtred's Chalice]]. None of these rolls was price-checked.",
+        "result": "PoB2: Tornado about 7,000/s with the first three, same EHP. With only Prism and the alloy wand the Gale hit rises 34%. Defence then needs better Energy Shield rolls."
+      }
+    ],
+    "dontTake": [
+      "[[Blood Magic]] (d=14): you would have no Mana, which switches off [[Zenith II]] and changes every cost.",
+      "[[Pain Attunement]] (d=15): needs Low Life and gives enemies 50% more Critical Damage Bonus against you.",
+      "Charms: each filled slot removes 40 Spirit from [[Sacred Flow]].",
+      "[[Elemental Weakness]], [[Temporal Chains]] or [[Frost Bomb]] below gem level 18 in maps.",
+      "[[Vilenta's Propulsion]] in the sixth slot: projectile speed only.",
+      "Buying [[The Taming]] for guaranteed ground boosts: <code>1.0.0</code> made each a 25–50% chance."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Ingtii (gear and tree base)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DDumm-9534/Ingtii",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: stormgodlord",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GeneralMort-4274/stormgodlord",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Spd_ShamNado",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Speedpad-3042/Spd_ShamNado",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: stormgodlord (Shaman L96, CI)",
       "url": "https://poe.ninja/poe2/pob/34af3",
       "kind": "pob"
-    },
-    {
-      "label": "stormgodlord (Shaman L96, CI, 44.5k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GeneralMort-4274/stormgodlord",
-      "kind": "ninja"
     },
     {
       "label": "JoeBitWindyInnit (Shaman L94, 37.3k EHP)",
@@ -217,11 +486,13 @@
       "label": "SunTtie (Shaman L95, Primal Hunger, 35.2k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Sssun22-2896/SunTtie",
       "kind": "ninja"
-    },
-    {
-      "label": "Spd_ShamNado (Shaman L96, CI, 22.7k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Speedpad-3042/Spd_ShamNado",
-      "kind": "ninja"
     }
-  ]
+  ],
+  "detailLevel": "full",
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Prism of Belief and more skill levels take Tornado damage from 2,856 to about 7,000 per second; prices not checked."
+  }
 }

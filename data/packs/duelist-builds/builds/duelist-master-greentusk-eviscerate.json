@@ -3,8 +3,8 @@
   "id": "duelist-master-greentusk-eviscerate",
   "legacyId": null,
   "kind": "build",
-  "title": "Giant's Blood Eviscerate: Greentusk and a Two-Hander",
-  "short": "Hold a two-handed weapon in one hand and Greentusk in the other, so every hit counts as punishing a Parry.",
+  "title": "Eviscerate Master at Arms: Greentusk and Two Greatswords",
+  "short": "Stab with Engage holding Greentusk to bank Frenzy Charges, swap to two-handed swords and let Eviscerate teleport-strike every enemy around you.",
   "classes": [
     "Duelist"
   ],
@@ -15,10 +15,10 @@
   "secondaryCategories": [],
   "round": "R1",
   "isNewPatch": false,
-  "status": "partial",
-  "statusNote": "Pro Proof: 2 characters opened on the live ladder (poe.ninja, 2026-12-29). They were picked by another item, so this says nothing about how common the setup is among 56,566 Masters at Arms.",
+  "status": "needs_test",
+  "statusNote": "League meta: on the poe.ninja ladder (Softcore Trade, read 2027-01-01) 45,177 of 57,462 Masters at Arms (79%) use Greentusk with Eviscerate. The starter here is the cheap Blood Magic version with Kaom's Heart; only 22% of these players take Blood Magic, most keep Mana and Spirit for Berserk (73%) and Scavenged Plating (65%). Starter numbers are from PoB2, not tested in game.",
   "tags": [
-    "Pro Proof",
+    "League Meta",
     "Sword",
     "Parry",
     "Dual Wield"
@@ -27,7 +27,7 @@
     "Eviscerate",
     "Greentusk",
     "Giant's Blood",
-    "Weapon Mastery: Conviction"
+    "Engage"
   ],
   "keyUniques": [
     "Greentusk"
@@ -38,69 +38,98 @@
     "Eviscerate",
     "Greentusk",
     "Giant's Blood",
-    "Weapon Mastery: Conviction",
-    "Rending Dash",
     "Engage",
-    "Weapon Mastery: Determination",
-    "Manifold Master",
+    "Infernal Cry",
+    "Sandblast",
+    "Rending Dash",
     "Blood of the Arena",
-    "Sable Edge",
-    "Kaom's Heart",
-    "The Empty Roar",
-    "Devastation",
-    "Heavy Weaponry",
-    "Colossal Weapon",
-    "Iron Reflexes",
-    "Bestial Rage",
-    "Formative Years",
+    "Weapon Mastery: Conviction",
+    "Weapon Mastery: Determination",
     "Weapon Mastery: Ruin",
-    "Traditions of Combat"
+    "Manifold Master",
+    "Formative Years",
+    "Traditions of Combat",
+    "Defensive Styles",
+    "Kaom's Heart",
+    "Blood Price",
+    "Ryslatha's Coil",
+    "Sable Edge",
+    "The Empty Roar",
+    "Cradle of Blood",
+    "Heart of the Well",
+    "Bestial Rage",
+    "Iron Reflexes"
   ],
   "flow": [
     [
-      "[[Giant's Blood]] (<code>d=18</code>)",
-      "Two-hander in one hand"
+      "Weapon set 2: [[Greentusk]]",
+      "Every hit counts as consuming Parried"
     ],
     [
-      "[[Greentusk]] main hand",
-      "All hits count as consuming Parried"
+      "[[Engage]] the pack",
+      "Explosions and Frenzy Charges"
     ],
     [
-      "[[Rending Dash]] / [[Engage]]",
-      "Frenzy Charges"
+      "[[Infernal Cry]], then [[Eviscerate]]",
+      "Set 1: two two-handed swords"
     ],
     [
-      "[[Eviscerate]]",
-      "3 strikes per charge plus kills"
+      "3 strikes per charge",
+      "Killing blows add strikes and widen the zone"
     ]
   ],
   "mechanics": [
-    "[[Weapon Mastery: Conviction]] makes Physical hits Lucky, [[Weapon Mastery: Determination]] extends Parried by 1 second. [[Manifold Master]] gives both plus an extra weapon set.",
-    "[[Blood of the Arena]] leeches from Blood Loss, so sustain comes from the same Physical hits.",
-    "Two opened players use it with different second weapons: one with [[Sable Edge]] and [[Kaom's Heart]] (Lv93, 5.8k Life, 17.3k EHP), one with [[The Empty Roar]] (Lv97, 11.5k EHP). poe.ninja lists them at 3.3M and 6.7M DPS, not checked in PoB."
+    "<b>Charges.</b> [[Engage]] grants a Frenzy Charge when it consumes Parried. [[Greentusk]] in the <b>main</b> hand makes all hits count as consuming it, so you need no [[Parry]] first.",
+    "<b>Damage.</b> [[Eviscerate]] needs at least 1 Frenzy Charge, strikes 3 times per charge with 480% more Attack Speed, deals 5% more damage per previous strike, and killing blows add strikes and up to 100% zone radius (base 6 m). It hits with both weapons when dual wielding.",
+    "<b>Damage split (PoB2 starter, set 1, average of one hit):</b> Eviscerate 107,374; Engage explosion 44,626; Rending Dash 29,188; Engage stab 12,159; Sand Disk from [[Sandblast]] 3,502 every 0.15 s. Eviscerate matters. These are hits, not DPS: strike count and uptime are not modelled. Engage damage in set 2 was not measured; it is there for charges.",
+    "<b>Two sets.</b> [[Giant's Blood]] lets you hold a two-handed sword in each hand. Put [[Eviscerate]] on set 1 (big swords) and [[Engage]] on set 2 (Greentusk). The same Eviscerate in the Greentusk set loses about 89% of its hit. That charges survive the swap is how players use it, not something the game data states.",
+    "<b>Ascendancy.</b> [[Weapon Mastery: Conviction]]: Physical damage with hits is Lucky, 20% of Blood Loss on enemies leeched on killing blow (put it on set 1). [[Weapon Mastery: Determination]]: Parried lasts +1 s. [[Weapon Mastery: Ruin]]: strikes splash, 1 Glory per kill, Warcries empower one more attack. [[Manifold Master]]: extra weapon set, a free mastery per set, 20% reduced weapon attribute requirements. [[Formative Years]] (Pit Fighter): grants [[Blood of the Arena]]. [[Traditions of Combat]] (Karui): +200 Life, attacks gain Physical damage equal to 15% of their Life cost. [[Defensive Styles]] (Abundance): leech can overflow maximum Life, 80% less leech while on full Life.",
+    "<b>Life costs.</b> [[Blood Price]] grants [[Blood Magic]] (no Mana, skills cost Life) and adds Physical damage equal to 15–20% of that cost, stacking with Karui. Leech from Blood of the Arena and a sword leech suffix pays it back.",
+    "<b>Defences (starter, level 92):</b> 4,621 Life, 12,908 EHP, Fire/Cold/Lightning 75%, Chaos 53%, maximum Physical hit 5,270, Chaos hit 10,572. Spirit 0 of 0 ([[Kaom's Heart]]). Attributes 231/220 Strength and 159/157 Dexterity: the two swords set the requirement.",
+    "<b>Ailments and stun.</b> Charms cover Poison, Ignite and Bleeding. The reference player's boots also have a fractured \"Cannot be Frozen\"; the starter has no Freeze or Stun answer beyond that, so add Stun Threshold or a Freeze charm when you can.",
+    "<b>Do not copy the reference blindly.</b> Its sword has an extra crafted modifier from Astrid's Creativity (essence +3 attack skills, crafted flat Physical, desecrated Attack Speed); a ring has fractured Life, +20% maximum quality and a desecrated Fire and Chaos resist; the boots have fractured Cannot be Frozen; a Ruby has 54% increased effect of prefixes (Potent Liquid Ferocity). The starter uses none of these. [[Greentusk]] also got a Verisium upgrade option in 1.0.1, not used here."
   ],
   "caveats": [
-    "[[Giant's Blood]] <b>triples</b> weapon attribute requirements and halves Life from Strength.",
-    "Both players have weak EHP for their level. Add defence before more damage.",
-    "Hits do not remove Parried only while [[Greentusk]] is in the <b>main</b> hand."
+    "This starter is a minority version on purpose: [[Kaom's Heart]] and [[Blood Price]] are cheap and give Life, but 78% of the ladder group does not use [[Blood Magic]]. When you can afford it, move to a body armour with Spirit and run [[Berserk]] (73% of players) and [[Scavenged Plating]] (65%); in PoB2 a Spirit armour with Berserk gave +14% Eviscerate hit and less EHP.",
+    "[[Giant's Blood]] <b>triples</b> weapon attribute requirements and halves Life from Strength: check Strength and Dexterity before buying a sword.",
+    "[[Greentusk]] only does its work in the <b>main</b> hand of the set that holds [[Engage]].",
+    "[[Kaom's Heart]] leaves you with no Spirit, so no [[Berserk]] or [[Scavenged Plating]].",
+    "Single bosses give no killing blows, so [[Eviscerate]] gets no bonus strikes there.",
+    "[[Feasting Blade]] from [[Sable Edge]] stops leech from restoring Life while active: leave it off unless you know why you want it."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 2,
+    "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "class-fill-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/duelist-master-greentusk-eviscerate.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/duelist-master-greentusk-eviscerate.txt",
+    "buildFile": "duelist-master-greentusk-eviscerate.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: ใจฟูววว",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/KareeSlayer-1597/%E0%B9%83%E0%B8%88%E0%B8%9F%E0%B8%B9%E0%B8%A7%E0%B8%A7%E0%B8%A7",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: SKEETERJEANs (chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/TakeUrL-6531/SKEETERJEANs",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Viraksss (chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Viraks-3490/Viraksss",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: ใจฟูววว (Master at Arms L93)",
       "url": "https://poe.ninja/poe2/pob/34b08",
@@ -110,92 +139,274 @@
       "label": "ДункакМакЛауд (Lv97 Master at Arms)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/nova1302-1718/%D0%94%D1%83%D0%BD%D0%BA%D0%B0%D0%BA%D0%9C%D0%B0%D0%BA%D0%9B%D0%B0%D1%83%D0%B4",
       "kind": "ninja"
-    },
-    {
-      "label": "ใจฟูววว (Lv93 Master at Arms)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/KareeSlayer-1597/%E0%B9%83%E0%B8%88%E0%B8%9F%E0%B8%B9%E0%B8%A7%E0%B8%A7%E0%B8%A7",
-      "kind": "ninja"
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Eviscerate",
+        "role": "Main damage",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Close Combat II",
+          "Rageforged II",
+          "Heft",
+          "Heightened Charges",
+          "Heavy Swing"
+        ],
+        "altGems": [
+          "Medved's Felling",
+          "Brutality II"
+        ],
+        "notes": "[[Close Combat II]]: 30% more Attack damage within 1 m, none past 3.5 m (removing it: -17%). [[Rageforged II]]: spends 10 Rage for 35% more (removing it: -26%); no Rage, no bonus. [[Heft]]: 30% more maximum Physical hit. [[Heightened Charges]]: 25% chance to double the benefit of consumed charges (was 20% before 1.0.0). [[Heavy Swing]]: 35% more melee Physical, 10% less Attack Speed. [[Medved's Felling]] (reworked in 1.0.0) costs Life with Rage and gave a 25% lower hit than Heavy Swing in PoB2. [[Brutality II]] gave +1.8% but halves Elemental damage."
+      },
+      {
+        "name": "Engage",
+        "role": "Charge builder",
+        "meta": "Weapon set 2",
+        "coreGems": [
+          "Charge Profusion II",
+          "Rage III",
+          "Rapid Attacks II",
+          "Ancestral Call II",
+          "Lunar Bombardment"
+        ],
+        "altGems": [
+          "Ancestral Advantage"
+        ],
+        "notes": "[[Charge Profusion II]]: chance for an extra charge. [[Rage III]]: 5 Rage per melee hit to feed Rageforged. [[Rapid Attacks II]]: 20% Attack Speed (was 25%). [[Ancestral Call II]]: periodic Ancestral Boost for strikes. [[Lunar Bombardment]]: gaining a charge makes your next attack trigger Moonbeams. Dual wielding: each weapon hits separately with 35% less damage."
+      },
+      {
+        "name": "Infernal Cry",
+        "role": "Empower",
+        "meta": "Both sets",
+        "coreGems": [
+          "Fire Mastery",
+          "Cooldown Recovery II",
+          "Prolonged Duration II"
+        ],
+        "altGems": [
+          "Battershout"
+        ],
+        "notes": "8 s cooldown, skipped by spending an Endurance Charge. [[Cooldown Recovery II]]: 40% faster (was 30%). Enemies combust on death (61–181% Attack damage since 1.0.0). [[Battershout]] only works on fully broken armour and cannot break it itself, so add it only once [[Sandblast]] with [[Eroding Sands]] breaks armour (not measured)."
+      },
+      {
+        "name": "Sandblast",
+        "role": "Extra area damage",
+        "meta": "Set 1, when Glory is full",
+        "coreGems": [
+          "Eroding Sands",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Prolonged Duration II"
+        ],
+        "notes": "Needs 100 Glory from attack hits (50% less from Uniques). The disk stays on you for 10 s. [[Eroding Sands]]: disk hits break armour. [[Magnified Area II]]: 45% more area. Gem needs level 53."
+      },
+      {
+        "name": "Rending Dash",
+        "role": "Movement",
+        "meta": "Set 1",
+        "coreGems": [
+          "Wind Blades"
+        ],
+        "altGems": [],
+        "notes": "Dash that culls; each kill grants a Frenzy Charge (1 normal/magic, 2 rare, 3 unique). About 3.8 s cooldown in PoB2. [[Wind Blades]]: hits leave a Wind Blade that the dash activates."
+      },
+      {
+        "name": "Blood of the Arena",
+        "role": "Sustain",
+        "meta": "Granted by Formative Years",
+        "coreGems": [
+          "Physical Mastery"
+        ],
+        "altGems": [],
+        "notes": "20% of Physical hit damage causes Blood Loss and you leech Life from it. [[Physical Mastery]]: +1 level."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set 1: both hands",
+        "tier": "Core",
+        "choice": "Two rare two-handed swords (Tyrant Blade): flat Physical, % Physical, flat Lightning, +3 melee levels, Attack Speed; one with Physical leech, one with Strength",
+        "alt": "[[Sable Edge]] off hand (about 228 ex, 2027-01-01)",
+        "notes": "A rare plus Sable Edge hit 22.6% lower than the starter's two mid-tier rares in PoB2; Sable gives leech and attributes. Rare prices not checked."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Core",
+        "choice": "[[Greentusk]] main hand (about 26 ex)",
+        "alt": "Second [[Greentusk]] off hand (Engage then also applies Parried)",
+        "notes": "The main-hand copy is the one that matters. Requires level 10."
+      },
+      {
+        "slot": "Weapon set 3",
+        "tier": "Optional",
+        "choice": "Skip it",
+        "alt": "[[The Empty Roar]] (about 1 ex) with [[Leap Slam]]",
+        "notes": "The reference player's mace set: [[Leap Slam]] needs a mace, and this mace stops Warcries."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter",
+        "choice": "[[Blood Price]] (about 39 ex)",
+        "alt": "Rare Life helmet",
+        "notes": "Blood Magic: check you can sustain Life costs. Cached price is for an average copy."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter",
+        "choice": "[[Kaom's Heart]] (about 80 ex)",
+        "alt": "Rare armour with Spirit, or [[Morior Invictus]] (43% of ladder players; not priced here)",
+        "notes": "A rare with +Spirit and [[Berserk]] gave +14% Eviscerate hit but EHP fell from 12,908 to 9,513."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Starter",
+        "choice": "[[Ryslatha's Coil]] (about 22 ex)",
+        "alt": "Rare Life belt",
+        "notes": "30–40% more maximum and 30% less minimum Physical attack damage; Lucky Physical hits soften the spread."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Starter",
+        "choice": "Rare with Life, % Life, resists, anointed [[Bestial Rage]]",
+        "alt": "[[Fervour]] anoint for +1 Frenzy Charge",
+        "notes": "Bestial Rage: Ire → Disgust → Fear. Fervour: Fear → Guilt → Isolation."
+      },
+      {
+        "slot": "Gloves and Boots",
+        "tier": "Starter",
+        "choice": "Rare armour gloves (Hardened Bracers) and boots (Tasalian Greaves): Life, resists, movement speed",
+        "alt": "Boots with fractured \"Cannot be Frozen\"",
+        "notes": "+1 melee levels on gloves. Runes: Greater Glacial on gloves, Greater Desert on boots."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Starter",
+        "choice": "Vitalic Ring x2: Life, flat damage, resists, Strength",
+        "alt": "Chaos Resistance once attributes are met",
+        "notes": "Rare prices not checked."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Starter",
+        "choice": "Ruby with % damage with Swords and attack/melee damage",
+        "alt": "[[Heart of the Well]] (58% of ladder; cached about 50 ex is a bad roll)",
+        "notes": "The starter uses plain Rubies."
+      },
+      {
+        "slot": "Flasks and charms",
+        "tier": "Starter",
+        "choice": "Life flask; charms against Poison, Ignite ([[Beira's Anguish]]) and Bleeding",
+        "alt": "[[Cradle of Blood]] (about 387 ex) instead of a second flask",
+        "notes": "No Mana flask needed with Blood Magic."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Duelist start 50986)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "1. Damage early",
+        "goal": "Area and melee near the start.",
         "nodes": [
           {
             "name": "Devastation",
             "distance": "d=9",
-            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+            "note": "15% Attack Area Damage, 12% Attack area"
           },
           {
             "name": "Heavy Weaponry",
             "distance": "d=10",
-            "note": "15% increased Melee Damage / +15 to Strength / 15% increased Stun Buildup with Melee Damage"
+            "note": "15% Melee Damage, +15 Strength"
           },
           {
             "name": "Colossal Weapon",
             "distance": "d=11",
-            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
-          },
+            "note": "12% Attack area, +10 Strength"
+          }
+        ]
+      },
+      {
+        "stage": "2. Unlock dual two-handers",
+        "goal": "Take Giant's Blood when you own two swords you can equip.",
+        "nodes": [
           {
             "name": "Iron Reflexes",
             "distance": "d=15",
-            "note": "Converts all Evasion Rating to Armour"
+            "note": "Evasion becomes Armour"
           },
           {
             "name": "Giant's Blood",
             "distance": "d=18",
-            "note": "You can wield Two-Handed Axes, Maces and Swords in one hand; Triple Attribute requirements of Martial Weapons; Inherent Life granted by Stre…"
-          },
-          {
-            "name": "Bestial Rage",
-            "distance": "d=25 · Anoint",
-            "note": "Anoint: Ire → Disgust → Fear — Every 10 Rage also grants 12% increased Physical Damage / Gain 1 Rage on Melee Hit"
+            "note": "Two-handed swords in one hand; triple weapon attribute requirements; half Life from Strength"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (ใจฟูววว, Master at Arms L93)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b08): 3,707,315 Combined DPS, 17,303 EHP (5,791 Life / 0 ES, 0 Spirit).",
+        "stage": "3. Anoint and ascendancy",
+        "goal": "Bestial Rage from the amulet saves 25 steps.",
         "nodes": [
+          {
+            "name": "Bestial Rage",
+            "distance": "d=25 · Anoint",
+            "note": "1 Rage on melee hit; 12% Physical damage per 10 Rage"
+          },
+          {
+            "name": "Manifold Master",
+            "distance": "Ascendancy",
+            "note": "Third set, a mastery per set"
+          },
           {
             "name": "Weapon Mastery: Conviction",
             "distance": "Ascendancy",
-            "note": "Allocated on ใจฟูววว (Eviscerate)."
+            "note": "Lucky Physical hits; set 1"
           },
           {
             "name": "Formative Years",
             "distance": "Ascendancy",
-            "note": "Allocated on ใจฟูววว (Eviscerate)."
-          },
-          {
-            "name": "Weapon Mastery: Ruin",
-            "distance": "Ascendancy",
-            "note": "Allocated on ใจฟูววว (Eviscerate)."
+            "note": "Pit Fighter: Blood of the Arena"
           },
           {
             "name": "Traditions of Combat",
             "distance": "Ascendancy",
-            "note": "Allocated on ใจฟูววว (Eviscerate)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Devastation",
-            "distance": "d=9",
-            "note": "12% increased Area of Effect for Attacks / 15% increased Attack Area Damage"
+            "note": "Karui Artefacts"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Greentusk]] (about 26 ex, level 10) in set 2, [[Engage]], any two-handed sword. [[Rending Dash]] to move. Eviscerate needs level 42.",
+        "result": "Learn the loop: Engage for charges, swap, spend them. Do not take [[Giant's Blood]] before your attributes allow it."
+      },
+      {
+        "tier": "Map entry (under 1 div in uniques)",
+        "items": "[[Giant's Blood]], two rare swords, second [[Greentusk]] (26 ex), [[Kaom's Heart]] (80 ex), [[Blood Price]] (39 ex), [[Ryslatha's Coil]] (22 ex). Uniques total about 193 ex (0.55 div), prices 2027-01-01, rares extra.",
+        "result": "The PoB2 starter: 107k average Eviscerate hit, 12,908 EHP. Watch Strength 220, Dexterity 157, and 75% Fire, Cold, Lightning."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Cradle of Blood]] (387 ex), [[Medved's Felling]] only if you want its speed (about 1215 ex, lower hit in PoB2), better rings and amulet.",
+        "result": "More Chaos Resistance and Life before more damage."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Better two swords, 6x [[Perfect Iron Rune]] (about 657 ex each, about 11.3 div total), plus [[Cradle of Blood]] (1.1 div). Sword prices not checked.",
+        "result": "PoB2: Eviscerate hit +41% at the same level, EHP unchanged."
+      }
+    ],
+    "dontTake": [
+      "[[Pounce]]: a Talisman skill, dead on swords (the reference player still has it slotted).",
+      "[[Leap Slam]] on a sword set: it needs a mace.",
+      "[[Battershout]] without anything that breaks armour.",
+      "[[Chaos Inoculation]]: this build lives on Life.",
+      "Greentusk in the off hand only: hits would not count as consuming Parried."
+    ]
+  },
+  "scaling": {
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Better swords and Perfect Iron Runes add 41% to the Eviscerate hit"
   }
 }

@@ -3,81 +3,62 @@
   "id": "sorc-102-frost-wall-the-whispering-ice-5-38-lv97-37-4k-eh",
   "legacyId": 102,
   "kind": "build",
-  "title": "Frost Wall + The Whispering Ice (5/38, Lv97, 37.4k EHP!)",
-  "short": "Surround the target with Frost Walls, then break them all at once with Snap or Ice Nova.",
+  "title": "Frost Wall Disciple of Varashta: The Whispering Ice Build",
+  "short": "Freeze enemies with Frost Wall and Ice Nova, burst them with Snap, and let Cast on Elemental Ailment drop Comet.",
   "classes": [
     "Sorceress"
   ],
   "ascendancies": [
-    "Disciple of Varashta",
-    "Chronomancer",
-    "Stormweaver"
+    "Disciple of Varashta"
   ],
-  "category": "popular",
+  "category": "elemental",
   "secondaryCategories": [
-    "elemental",
     "staff"
   ],
   "round": "Meta",
   "isNewPatch": true,
   "status": "verified",
-  "statusNote": "Data from builds.sqlite (n=5: 3 Varashta, 1 Chronomancer, 1 Stormweaver). LmZSorc L97: 37,378 EHP, 11,898 ES, CI.",
+  "statusNote": "Checked 2027-01-01 on poe.ninja (Softcore Trade): 21 of 2,155 Disciple of Varashta characters (0.97%) combine The Whispering Ice with Frost Wall, while 1,191 use Frost Wall at all, so most Frost Wall players run other weapons (their gear was not compared). PoB2 says Frost Wall is the setup, not the damage: on the starter its average hit is 15,409, against 120,511 for a Fire-Infused Comet and 107,856 for Snap. The guide is built around that. PoB2 starter, level 92: 19,331 EHP, 6,777 ES, Chaos Inoculation. Not verified in game.",
   "tags": [
-    "Meta #2",
-    "Lv97 37.4k EHP",
-    "1.0.0 CD-fix",
-    "CI"
+    "Frost Wall setup",
+    "Snap + Comet damage",
+    "Chaos Inoculation",
+    "Weapon swap"
   ],
   "primaryIcons": [
     "Frost Wall",
     "The Whispering Ice",
-    "Uhtred's Constellation"
+    "Snap"
   ],
   "keyUniques": [
-    "The Whispering Ice",
-    "Uhtred's Constellation",
-    "Blueflame Bracers",
-    "Nascent Hope",
-    "The Fall of the Axe",
-    "Beira's Anguish",
-    "Lavianga's Spirits"
+    "The Whispering Ice"
   ],
   "entities": [
     "Disciple of Varashta",
-    "Chronomancer",
-    "Stormweaver",
     "Frost Wall",
-    "The Whispering Ice",
-    "Heart of Ice",
+    "Snap",
+    "Comet",
+    "Ice Nova",
+    "Frost Bomb",
+    "Living Bomb",
+    "Orb of Storms",
     "Icestorm",
-    "Uhtred's Constellation",
-    "Spell Cascade",
-    "Vorana's Siege",
-    "Morrigan's Insight",
+    "Heart of Ice",
+    "Cast on Elemental Ailment",
+    "Siphon Elements",
+    "Mana Remnants",
+    "Elemental Weakness",
+    "Mana Tempest",
+    "Sigil of Power",
+    "The Whispering Ice",
     "Blueflame Bracers",
-    "Atmospheric Mana",
-    "Rising Tempest",
-    "Considered Casting",
-    "Cooldown Recovery II",
-    "Short Fuse II",
-    "Overabundance II",
     "Nascent Hope",
-    "The Fall of the Axe",
     "Beira's Anguish",
+    "The Fall of the Axe",
     "Lavianga's Spirits",
     "Pale Sovereign's Demand",
-    "Heart of the Well",
-    "Prism of Belief",
-    "Headhunter",
+    "Uhtred's Constellation",
     "Chaos Inoculation",
-    "Whispers of Doom",
-    "Rhythm of Ice",
-    "Dominion",
-    "Pure Energy",
-    "Dampening Shield",
-    "Rapid Recharge",
-    "Efficient Casting",
-    "Zarokh's Gift",
     "Instruments of Power",
     "Baryanic Leylines",
     "The Fourth Teaching",
@@ -85,154 +66,457 @@
   ],
   "flow": [
     [
-      "Frost Wall",
-      "Patch 1.0.0: 1 use / 3s CD → fixed by [[Uhtred's Constellation]] (+2 uses!)"
+      "[[Orb of Storms]] + [[Frost Bomb]]",
+      "Set up: Lightning and Cold Infusions, plus [[Elemental Weakness]] on the pack."
     ],
     [
-      "The Whispering Ice",
-      "+5–7 Cold Spell, 50–60% Exposure, [[Heart of Ice]] (fixed in 1.0.1!)"
+      "[[Frost Wall]]",
+      "Wall the enemy in. The crystals build Freeze (50% more) and explode when broken."
     ],
     [
-      "Spell Cascade",
-      "Stack walls around the target + detonate with [[Snap]] / [[Ice Nova]] / [[Frost Bomb]]"
+      "[[Ice Nova]]",
+      "Break the crystals and push the Freeze over."
     ],
     [
-      "Atmospheric Mana",
-      "Saves the mana pool when spamming in high-end maps"
+      "[[Snap]] + [[Comet]]",
+      "Snap consumes the Freeze for burst; [[Cast on Elemental Ailment]] drops Comet and [[Living Bomb]] on its own."
     ]
   ],
   "mechanics": [
-    "<b>LmZSorc</b> ([[Disciple of Varashta]] Lv97): <b>37,378 EHP, 11,898 ES</b>, CI, [[The Whispering Ice]], [[Frost Wall]] (<code>Rising Tempest + Spell Cascade + Considered Casting + Cooldown Recovery II + Uhtred's Constellation</code>) + [[Icestorm]] (<code>Growing Storm + Potent Exposure</code>).",
-    "<b>Dwoxsorc</b> ([[Disciple of Varashta]] Lv97): 22,636 EHP, [[The Whispering Ice]] + [[Blueflame Bracers]] + <code>Mageblood</code> + [[Vorana's Siege]] + [[Uhtred's Constellation]] + [[Morrigan's Insight]] on [[Snap]].",
-    "<b>Enividivindicta</b> ([[Chronomancer]] Lv92): 19,974 EHP, 8,385 ES, <code>Wand + Focus</code> + [[Whispers of Doom]] + [[Dominion]]. <b>BigPigCoc</b> ([[Stormweaver]] Lv92): <code>Headhunter</code>.",
-    "<b>1.0.0</b> shift: [[Frost Wall]] went from 3 uses / 5s CD to <b>1 use / 3s CD</b>, so [[Uhtred's Constellation]] (+2 CD uses, -50% CD speed, +8% more per other CD skill) became the de facto standard."
+    "<b>Damage split</b> (PoB2, average of ONE hit on the level 92 starter, enemy set to Frozen, Chilled, Ignited and Exposed): [[Comet]] Fire-Infused 120,511 (65,331 without the Infusion), [[Snap]] cold blast 107,856 (fire blast 34,849), [[Icestorm]] improved bolt 43,056, [[Frost Wall]] 15,409 per explosion, [[Ice Nova]] plain cast 13,994, [[Frost Bomb]] 11,147, [[Orb of Storms]] 6,446; Living Bomb was not measured. These are hits, not DPS: PoB2 does not know the Comet trigger rate, wall overlap or how many explosions land.",
+    "<b>What matters:</b> Comet and Snap are the damage. Frost Wall buys time and Freeze. [[Heart of Ice]] only chills your Presence (the game data gives it no Hit tag); the six-figure number PoB2 prints for it (157,795) is the value it uses for Chill strength, so do not count it as damage.",
+    "<b>Cooldown:</b> Frost Wall has 1 use and 3s in 1.0.0 (was 3 uses and 5s). [[Uhtred's Constellation]] adds 2 uses, cuts Cooldown Recovery Rate by 50% and gives 8% more damage per different cooldown skill used in the last 8s. With [[Cooldown Recovery II]] PoB2 shows 3.61s per use on the starter.",
+    "<b>Weapon sets:</b> set 1 is the rare Chiming Staff plus Leyline Focus (all main damage), set 2 is [[The Whispering Ice]] (+5-7 Cold Spell levels, 10-20% reduced Cast Speed, 50-60% Exposure on Hit). Comet loses 20% of its hit with set 2 active. Heart of Ice and Icestorm come from the staff and are bound to set 2; whether the aura stays on while you hold set 1 is not verified.",
+    "<b>Ascendancy:</b> [[Instruments of Power]] (a Focus with a Staff, 50% reduced bonuses from the Focus), [[The Fourth Teaching]] (40% more ES Recharge Rate on Low ES, -1s Recharge delay), [[Sacred Rituals]] (60% of current ES added to Armour against Physical damage), [[Baryanic Leylines]] (non-Unique Time-Lost Jewels have 40% more radius).",
+    "<b>Defence:</b> 19,331 EHP, 6,777 ES, 1 Life, Fire/Cold/Lightning 76%. Phys maximum hit is only 7,162. [[Chaos Inoculation]] makes you immune to Chaos damage (so Poison) and to Bleeding. [[Nascent Hope]] answers Freeze and starts ES Recharge; Dampening Shield adds 12% of ES to Stun and Ailment Thresholds; [[Beira's Anguish]] covers Ignite.",
+    "<b>Spirit and attributes:</b> [[Cast on Elemental Ailment]] 100 + [[Siphon Elements]] 30 + [[Mana Remnants]] 30 = 160 of 208 (190 with Atmospheric Mana on Siphon Elements). Requirements on the starter are set by support gems: Str 35, Dex 30, Int 160 (you have 37 / 42 / 178).",
+    "<b>Patch 1.0.0 to 1.0.1:</b> Frost Wall 1 use / 3s (was 3 / 5s). [[Comet]] base cast time 2.4s (was 1s, plus 1s removed). [[Snap]] lost its cooldown, casts in 0.75s (was 0.5s) and can consume Freeze several times on Rares and Uniques. [[Uhtred's Constellation]] can no longer support Triggered gems and costs 150% (was 100%). [[Rising Tempest]] is 12% more Elemental damage per Elemental Type of skill used in 8s. [[Cooldown Recovery II]] 40% (was 30%). 1.0.1 fixed damage supports not working on Heart of Ice."
   ],
   "caveats": [
-    "[[Uhtred's Constellation]] cuts base Cooldown Speed by <b>-50%</b>: compensate with [[Cooldown Recovery II]] and different CD skills ([[Frost Bomb]], [[Sigil of Power]]).",
-    "Damage supports on [[Heart of Ice]] were only fixed in <b>1.0.1</b>; [[The Whispering Ice]] has -10–20% Cast Speed."
+    "Frost Wall is not your damage: its explosion is about an eighth of a Comet hit. Use it to Freeze and block.",
+    "Crystals broken within 0.5 seconds by something other than you deal 80% less damage.",
+    "Mana is the weak point: by the support multipliers one wall costs nearly three times its base 72 mana. Keep [[Mana Remnants]] up and use your mana flask.",
+    "Comet and Living Bomb trigger from Freeze, Shock and Ignite energy; how often is not modelled, so test uptime on bosses.",
+    "Physical maximum hit 7,162 is low: dodge big slams."
   ],
   "profile": {
-    "dmg": 4,
+    "dmg": 3,
     "surv": 4,
     "clear": 3,
-    "boss": 4,
+    "boss": 3,
     "budget": 3,
-    "novelty": 1
+    "novelty": 3
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "claude",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-102-frost-wall-the-whispering-ice-5-38-lv97-37-4k-eh.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/sorc-102-frost-wall-the-whispering-ice-5-38-lv97-37-4k-eh.txt",
+    "buildFile": "sorc-102-frost-wall-the-whispering-ice-5-38-lv97-37-4k-eh.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Comet",
+        "role": "Main damage (triggered)",
+        "meta": "In Cast on Elemental Ailment, set 1",
+        "coreGems": [
+          "Comet",
+          "Living Bomb",
+          "Spell Cascade",
+          "Boundless Energy II",
+          "Rising Tempest"
+        ],
+        "altGems": [],
+        "notes": "Cast on Elemental Ailment holds both spells. [[Spell Cascade]]: extra casts to both sides, but 30% less damage and smaller area. [[Boundless Energy II]]: 45% more Energy gained. [[Rising Tempest]]: 12% more Elemental damage per element type used recently. Comet takes a Fire Infusion (from Living Bomb) for a much bigger hit."
+      },
+      {
+        "name": "Snap",
+        "role": "Burst you press",
+        "meta": "Set 1, on Frozen targets",
+        "coreGems": [
+          "Snap",
+          "Rising Tempest",
+          "Elemental Focus",
+          "Considered Casting",
+          "Cold Mastery",
+          "Deliberation"
+        ],
+        "altGems": [],
+        "notes": "Consumes Freeze, Shock or Ignite. [[Elemental Focus]]: 25% more Elemental damage, cannot inflict ailments (fine, Snap never does). [[Considered Casting]]: 35% more damage, 15% less Cast Speed. [[Cold Mastery]]: +1 level. [[Deliberation]]: 20% more damage, 30% more movement penalty while casting."
+      },
+      {
+        "name": "Frost Wall",
+        "role": "Freeze and block",
+        "meta": "1 use + 2 from Uhtred's",
+        "coreGems": [
+          "Frost Wall",
+          "Rising Tempest",
+          "Spell Cascade",
+          "Considered Casting",
+          "Cooldown Recovery II",
+          "Uhtred's Constellation"
+        ],
+        "altGems": [
+          "Glacier",
+          "Icicle"
+        ],
+        "notes": "Three walls per cast through [[Spell Cascade]] (30% less damage each). [[Cooldown Recovery II]]: 40% increased recovery. [[Uhtred's Constellation]]: +2 uses, 50% less recovery. Takes a Lightning Infusion for an extra Lightning explosion. Optional swaps (not measured): [[Glacier]] doubles crystal Life so walls last, [[Icicle]] halves it so they break easier."
+      },
+      {
+        "name": "Ice Nova",
+        "role": "Freeze and break the walls",
+        "meta": "Filler between cooldowns",
+        "coreGems": [
+          "Ice Nova",
+          "Rising Tempest",
+          "Ice Bite II",
+          "Cold Exposure",
+          "Freeze",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "[[Freeze]]: 50% more Freeze Buildup. [[Ice Bite II]]: extra Cold damage buff after a Freeze. [[Cold Exposure]]: Exposure on Freeze. [[Magnified Area II]]: 45% more area. Takes a Cold Infusion from Frost Bomb."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure and Cold Infusion",
+        "meta": "Set up first",
+        "coreGems": [
+          "Frost Bomb",
+          "Overabundance I",
+          "Spell Cascade",
+          "Cooldown Recovery II",
+          "Short Fuse II",
+          "Rapid Casting II"
+        ],
+        "altGems": [],
+        "notes": "Use gem level 18+ in maps. Exposure 30% rising to 50%. [[Short Fuse II]]: 80% less detonation time, 30% less damage. [[Overabundance I]]: +1 bomb, 50% shorter duration."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse",
+        "meta": "Before the burst",
+        "coreGems": [
+          "Elemental Weakness",
+          "Heightened Curse",
+          "Cursed Ground",
+          "Expanse",
+          "Prolonged Duration II",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "Gem level 18+ in maps: level 17 stops working above enemy level 78. [[Expanse]] doubles the area but adds an 8s cooldown. [[Efficiency II]]: 40% less cost."
+      },
+      {
+        "name": "Orb of Storms",
+        "role": "Lightning Infusion",
+        "meta": "Place and leave",
+        "coreGems": [
+          "Orb of Storms",
+          "Overabundance I",
+          "Unleash",
+          "Compressed Duration II",
+          "Shifting Rapid Casting",
+          "Arcane Surge"
+        ],
+        "altGems": [],
+        "notes": "Leaves a Lightning Infusion when it expires, which Frost Wall consumes."
+      },
+      {
+        "name": "Mana Tempest",
+        "role": "Boss window",
+        "meta": "Stand inside",
+        "coreGems": [
+          "Mana Tempest",
+          "Arcane Surge",
+          "Shifting Rapid Casting",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Sigil of Power"
+        ],
+        "notes": "Empowers your mana spells but drains mana. [[Sigil of Power]] (level 18, granted by the Chiming Staff) is the second buff circle."
+      },
+      {
+        "name": "Icestorm",
+        "role": "Extra hail on chilled packs",
+        "meta": "Set 2, from The Whispering Ice",
+        "coreGems": [
+          "Icestorm",
+          "Growing Storm",
+          "Rapid Casting II",
+          "Potent Exposure",
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Consumes Chill and Freeze in front of you to make improved bolts, so do not cast it right before Snap."
+      },
+      {
+        "name": "Heart of Ice",
+        "role": "Aura: chills your Presence",
+        "meta": "Set 2, free of Spirit",
+        "coreGems": [
+          "Heart of Ice"
+        ],
+        "altGems": [],
+        "notes": "Granted by the staff. It feeds Chill to Icestorm. The reference player leaves it without supports."
+      },
+      {
+        "name": "Spirit buffs",
+        "role": "Resources",
+        "meta": "160 Spirit used",
+        "coreGems": [
+          "Siphon Elements",
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Mana Remnants",
+          "Cast on Elemental Ailment"
+        ],
+        "altGems": [
+          "Atmospheric Mana"
+        ],
+        "notes": "[[Siphon Elements]] creates Infusions on Freeze, Ignite and Shock; [[Mana Remnants]] returns mana. [[Atmospheric Mana]] on Siphon Elements costs 30 more Spirit and lets casts continue after Low Mana."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon (set 1)",
+        "tier": "Core",
+        "choice": "Rare Chiming Staff: spell damage, extra Cold, + levels of all spells, Cast Speed",
+        "alt": "Reference-grade staff (84% more spell damage, +4 levels and more)",
+        "notes": "Holds all your damage. Needs Int 46. Starter runes: [[Saqawal's Rune of the Sky]] 23 ex, [[Hedgewitch Assandra's Rune of Wisdom]] 47 ex. Rare price not checked."
+      },
+      {
+        "slot": "Off-hand (set 1)",
+        "tier": "Core",
+        "choice": "Rare Leyline Focus: ES, spell damage, +1 spell level, Cast Speed",
+        "alt": "Better focus with crafted extra Cold and Cast Speed",
+        "notes": "Needs [[Instruments of Power]] and Int 99. Rune: Owl Idol 9 ex. Reference staff + focus together add 84% to the Comet hit in PoB2."
+      },
+      {
+        "slot": "Weapon (set 2)",
+        "tier": "Core",
+        "choice": "[[The Whispering Ice]] 10 ex",
+        "alt": "-",
+        "notes": "Needs Int 114. Grants Heart of Ice and Icestorm."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Rare Ancestral Tiara: ES, Fire and Lightning Resistance",
+        "alt": "-",
+        "notes": "Needs Int 115. Rune in the starter: Saqawal's Rune of Erosion (price not in cache)."
+      },
+      {
+        "slot": "Body",
+        "tier": "Core",
+        "choice": "Rare Vile Robe: +52 Spirit, two ES mods, Fire and Cold Resistance",
+        "alt": "-",
+        "notes": "Needs Int 121. This Spirit plus the amulet gives the 208 pool."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Rare Sirenscale Gloves: ES, Cold Resistance",
+        "alt": "[[Blueflame Bracers]] 1 ex",
+        "notes": "62% of the 21 players wear the Bracers: all Fire becomes Cold, Cold damage can Ignite, and Frostflame rapidly Freezes ignited enemies. The starter EHP drops from 19,331 to 17,626 and Frostflame damage was not measured, so swap only after Resistances are safe. Frostflame's Spirit cost is not verified; check your free Spirit."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Rare Sekhema Sandals: 25% Movement Speed, ES, Resistances",
+        "alt": "-",
+        "notes": "Needs Int 108. Rune: Farrul's Rune of the Chase 53 ex (optional)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Rare Solar Amulet: +Spirit, +1 spell levels, attributes, Resistances; anoint Zarokh's Gift",
+        "alt": "Anoint Harness the Elements (+8.6% Comet in PoB2)",
+        "notes": "Zarokh's Gift (Melancholy, Ferocity, Contempt) adds a jewel socket; the Harness option (Disgust, Disgust, Isolation) gives it up."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Core",
+        "choice": "Pearl Ring and Gold Ring: mana, Cold damage, Cast Speed, Resistances",
+        "alt": "-",
+        "notes": "Cap Fire, Cold and Lightning at 75% here."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "Ornate Belt: Life or Resistances, 2 Charm Slots",
+        "alt": "-",
+        "notes": "Life mods do nothing with Chaos Inoculation; prefer Resistances."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Core",
+        "choice": "[[Nascent Hope]] 9 ex, [[Beira's Anguish]] 1 ex, Silver Charm",
+        "alt": "[[The Fall of the Axe]] 394 ex (1.1 div)",
+        "notes": "Fall of the Axe adds Onslaught when Slowed."
+      },
+      {
+        "slot": "Flasks",
+        "tier": "Upgrade",
+        "choice": "Ordinary Gargantuan Mana Flask",
+        "alt": "[[Lavianga's Spirits]] 566 ex (1.6 div)",
+        "notes": "Lavianga cannot be used but applies constantly; it is the main mana comfort upgrade."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Core",
+        "choice": "Rare Sapphires: ES, spell damage, mana on kill, Meta Energy; Time-Lost Sapphires",
+        "alt": "[[Pale Sovereign's Demand]] 3621 ex (10.4 div)",
+        "notes": "The cached Pale Sovereign price is a random copy. In PoB2 the reference copy did not raise Comet (-2.7%), so buy it last. The reference's 11% Spell Damage jewel mod comes from Liquid Envy."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early tree",
+        "goal": "Energy Shield and mana first. Distances are steps from the Sorceress start.",
         "nodes": [
           {
             "name": "Pure Energy",
             "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "note": "30% increased maximum ES, +10 Int."
           },
           {
             "name": "Dampening Shield",
             "distance": "d=7",
-            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+            "note": "28% increased ES, ES added to Stun and Ailment Thresholds."
           },
           {
             "name": "Rapid Recharge",
             "distance": "d=7",
-            "note": "12% increased Energy Shield Recharge Rate / 12% faster start of Energy Shield Recharge"
+            "note": "Faster and stronger ES Recharge."
           },
           {
             "name": "Efficient Casting",
             "distance": "d=10",
-            "note": "20% increased Mana Cost Efficiency / 15% increased Mana Regeneration Rate"
-          },
-          {
-            "name": "Chaos Inoculation",
-            "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
-          },
-          {
-            "name": "Zarokh's Gift",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+            "note": "20% increased Mana Cost Efficiency, 15% Mana Regeneration."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (LmZSorc, Disciple of Varashta L97)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b16): 37,378 EHP (1 Life / 11,898 ES, 160 Spirit).",
+        "stage": "Ascendancy",
+        "goal": "Disciple of Varashta, four notables.",
         "nodes": [
           {
             "name": "Instruments of Power",
             "distance": "Ascendancy",
-            "note": "Allocated on LmZSorc (Frost Wall)."
-          },
-          {
-            "name": "Baryanic Leylines",
-            "distance": "Ascendancy",
-            "note": "Allocated on LmZSorc (Frost Wall)."
+            "note": "Needed to hold staff and focus together."
           },
           {
             "name": "The Fourth Teaching",
             "distance": "Ascendancy",
-            "note": "Allocated on LmZSorc (Frost Wall)."
+            "note": "Earlier and faster ES Recharge."
           },
           {
             "name": "Sacred Rituals",
             "distance": "Ascendancy",
-            "note": "Allocated on LmZSorc (Frost Wall)."
+            "note": "ES added to Armour."
+          },
+          {
+            "name": "Baryanic Leylines",
+            "distance": "Ascendancy",
+            "note": "Bigger Time-Lost jewel radius."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Maps",
+        "goal": "Take Chaos Inoculation only when your ES pool carries you and Resistances are capped.",
         "nodes": [
           {
-            "name": "Pure Energy",
-            "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Life becomes 1; immune to Chaos and Bleeding."
+          },
+          {
+            "name": "Glaciation",
+            "distance": "d=17",
+            "note": "Extra Cold damage and Cold Penetration."
+          },
+          {
+            "name": "Thin Ice",
+            "distance": "d=17",
+            "note": "20% increased Freeze Buildup, 50% increased damage against Frozen."
+          },
+          {
+            "name": "Zarokh's Gift",
+            "distance": "Anoint",
+            "note": "Melancholy, Ferocity, Contempt: Sinister Jewel Socket."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any rare staff with + spell levels. Frost Wall opens at level 32, Comet at 42; level with Ice Nova and Frost Bomb. Keep Life gear, no Chaos Inoculation yet. This levelling route was not tested.",
+        "result": "Reach your first Ascendancy points."
+      },
+      {
+        "tier": "Map entry (under 1 div in uniques and gems)",
+        "items": "[[The Whispering Ice]] 10 ex, [[Uhtred's Constellation]] 89 ex, [[Nascent Hope]] 9 ex, [[Beira's Anguish]] 1 ex, priced runes about 140 ex, rare Chiming Staff, Focus and armour (rare prices not checked). [[Cast on Elemental Ailment]] from level 59.",
+        "result": "Target: 75% Fire, Cold, Lightning; 160 Spirit; Str 35, Dex 30, Int 160; curse and Frost Bomb gems 18+. The PoB2 code has 19,331 EHP."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Upgrade staff and focus first (rare prices not checked), then [[Lavianga's Spirits]] 566 ex (1.6 div) and [[The Fall of the Axe]] 394 ex (1.1 div). Optional [[Blueflame Bracers]] 1 ex.",
+        "result": "Bigger hits and no more mana stalls. Recheck Resistances after each swap."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Near-reference staff and focus (price not checked; +84% Comet hit in PoB2), then [[Pale Sovereign's Demand]] 3621 ex (10.4 div) if you want its effects.",
+        "result": "Prices from the poe2scout cache of 2027-01-01, 1 div = 349 ex."
+      }
+    ],
+    "dontTake": [
+      "Do not build around Frost Wall hit damage or quote the Heart of Ice number as DPS.",
+      "[[Elemental Equilibrium]] changes which Infusion Remnants you create, so Comet, Ice Nova and Frost Wall stop getting the ones planned here.",
+      "[[Uhtred's Constellation]] cannot support triggered spells such as Comet.",
+      "[[Mórrigan's Insight]] cannot go on Snap: Snap already consumes Freeze.",
+      "Do not fight in set 2 for damage: the Comet hit drops by 20%.",
+      "Mageblood in some ladder copies is not part of this build."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: LmZSorc",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lemosvini-5893/LmZSorc",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: gwens_nova",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DOMV101-4812/gwens_nova",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Dwoxsorc (Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/D_wox-4831/Dwoxsorc",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: LmZSorc (Disciple of Varashta L97)",
       "url": "https://poe.ninja/poe2/pob/34b16",
       "kind": "pob"
     },
     {
-      "label": "poe.ninja: LmZSorc (Disciple of Varashta L97)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lemosvini-5893/LmZSorc",
-      "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: Dwoxsorc (Disciple of Varashta L97)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/D_wox-4831/Dwoxsorc",
-      "kind": "ninja"
-    },
-    {
       "label": "poe.ninja: Enividivindicta (Chronomancer L92)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Pjotter231-3502/Enividivindicta",
       "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: gwens_nova (Disciple of Varashta L94)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DOMV101-4812/gwens_nova",
-      "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth sits in the staff and focus rares, whose live prices were not checked."
+  },
+  "detailLevel": "full"
 }

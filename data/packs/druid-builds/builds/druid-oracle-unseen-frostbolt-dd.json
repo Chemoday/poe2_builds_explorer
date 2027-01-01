@@ -3,40 +3,34 @@
   "id": "druid-oracle-unseen-frostbolt-dd",
   "legacyId": null,
   "kind": "build",
-  "title": "Oracle Crit Spell Shell: Entwined Realities (1.0.1) + Frostbolt / DD",
-  "short": "Oracle's crit shell: reroll missed hits until they crit, while linking distant clusters around keystones.",
+  "title": "Frostbolt Oracle: Archmage Crit with Comet and Snap",
+  "short": "Throw Frostbolt, burst it with Snap and drop Comet on bosses: an Oracle caster that turns a huge mana pool into damage.",
   "classes": [
     "Druid"
   ],
   "ascendancies": [
     "Oracle"
   ],
-  "category": "popular",
-  "secondaryCategories": [
-    "elemental"
-  ],
+  "category": "elemental",
+  "secondaryCategories": [],
   "round": "R1",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "Dominant Oracle sc_trade shell (n=16 excl. user WIP Chemoruid; 16/16 Unseen Path + Forced Outcome + Lesser Harm, 14/16 Entwined Realities). DD (3/16), Lightning Bolt (2/16), Spark (2/16) are ALL chase-flagged (Mageblood/Temporalis) and excluded from starter proof — starter metrics use the 2 non-chase Frostbolt chars (med EHP 17,961) + 1 Comet (11.0k).",
+  "status": "needs_test",
+  "statusNote": "poe.ninja, Conquerors of Wraeclast softcore trade, 2027-01-01: 58 of 1,488 Oracles (3.9%) use Frostbolt and 7 also wear Sanguis Heroum, so this is not a meta build. The numbers come from a PoB2 starter at level 92, not from a game test. Detonate Dead was removed: the Frostbolt players do not run it.",
   "tags": [
-    "League Meta",
-    "Pro Proof",
     "Crit",
-    "Chaos",
+    "Cold",
+    "Mana",
     "1.0.1 Buff"
   ],
   "primaryIcons": [
-    "Entwined Realities",
-    "Forced Outcome",
     "Frostbolt",
+    "Comet",
+    "Archmage",
     "Snakepit"
   ],
   "keyUniques": [
-    "Snakepit",
-    "Eventide Petals",
-    "Nightscale",
-    "Sanguis Heroum"
+    "Snakepit"
   ],
   "entities": [
     "Druid",
@@ -45,183 +39,462 @@
     "Entwined Realities",
     "The Lesser Harm",
     "Forced Outcome",
-    "Frostbolt",
-    "Detonate Dead",
-    "Comet",
-    "Snakepit",
-    "Eventide Petals",
-    "Nightscale",
-    "Sanguis Heroum",
+    "Abundant Remnants II",
+    "All Natural",
+    "Arcane Intensity",
+    "Archmage",
     "Blackflame Covenant",
+    "Blazing Critical",
+    "Cast on Critical",
     "Chaos Inoculation",
-    "Withering Disintegration",
-    "Mind Over Matter",
-    "Eldritch Battery",
-    "Ritual Cadence",
-    "Scarred Faith",
-    "Sione's Temper",
-    "Vilenta's Propulsion",
+    "Clarity I",
+    "Clarity II",
     "Cold Mastery",
-    "Zenith II",
-    "Trickster's Shard",
-    "Ice Bite II",
-    "Verglas",
+    "Comet",
+    "Concentrated Area",
+    "Considered Casting",
+    "Cooked",
+    "Cooldown Recovery II",
     "Deliberation",
-    "Hysseg's Claw",
+    "Efficiency II",
+    "Eldritch Battery",
+    "Elemental Focus",
+    "Elemental Penetration",
+    "Elemental Weakness",
+    "Eventide Petals",
+    "Fortress II",
+    "Frost Bomb",
+    "Frost Wall",
+    "Frostbolt",
+    "Glacier",
+    "Greater Body Rune",
+    "Greater Mind Rune",
+    "Harmonic Remnants II",
+    "Heart of the Well",
+    "Ice Bite II",
+    "Lavianga's Spirits",
+    "Lightning Mastery",
+    "Magnified Area II",
+    "Mana Remnants",
+    "Mana Tempest",
+    "Midnight Zenith",
+    "Mind Over Matter",
+    "Nightscale",
+    "Pale Sovereign's Demand",
+    "Potent Exposure",
+    "Prism of Belief",
+    "Prolonged Duration II",
     "Raw Power",
-    "Practiced Signs",
-    "Split Shot"
+    "Remnant Potency",
+    "Sanguis Heroum",
+    "Scarred Faith",
+    "Sigil of Power",
+    "Sione's Temper",
+    "Snakepit",
+    "Snap",
+    "Spell Cascade",
+    "Split Shot",
+    "Trickster's Shard",
+    "Verglas",
+    "Vilenta's Propulsion",
+    "Whispers of Doom",
+    "Zenith II"
   ],
   "flow": [
     [
-      "[[Entwined Realities]] (<code>1.0.1</code>: <b>Very Large radius!</b>)",
-      "Allocates disconnected clusters around allocated Keystones (14/16 Oracle!)"
+      "[[Frost Wall]] first",
+      "Holds enemies back; destroying its crystals feeds [[Verglas]] (extra cold damage for 6 seconds)"
     ],
     [
-      "[[The Unseen Path]] + [[The Lesser Harm]]",
-      "Unlocks 17 Oracle-only notables + Unlucky enemy Hit dmg & Crit chance"
+      "[[Frost Bomb]] + [[Mana Tempest]]",
+      "Elemental Exposure on the pack; stand in the storm for the damage buff"
     ],
     [
-      "[[Forced Outcome]] (Inevitable Crits) + [[Eventide Petals]] (15 ex)",
-      "Non-crits reroll until Critting — pair w/ high base Crit to dodge <code>-50%</code> penalty!"
+      "[[Frostbolt]] → [[Snap]]",
+      "Throw the slow bolt, cast Snap on it (larger cold blast) or on Frozen enemies"
     ],
     [
-      "[[Snakepit]] (5 ex) + [[Nightscale]] (1 ex) + [[Frostbolt]]",
-      "Fork/Chain clear + +100% Mana Regen on Crit; optional [[Blackflame Covenant]]"
+      "[[Comet]] on rares and bosses",
+      "The biggest single hit; 2.4 s base cast, so cast it into frozen or walled targets"
+    ],
+    [
+      "Collect remnants",
+      "[[Mana Remnants]] refill the mana that [[Archmage]] and [[Eldritch Battery]] spend"
     ]
   ],
   "mechanics": [
-    "<b>Every single</b> non-WIP Oracle <code>sc_trade</code> build (<b>16/16</b>, excl. <i>Chemoruid</i>) takes [[The Unseen Path]] + [[The Lesser Harm]] + [[Forced Outcome]], and <b>14/16</b> take [[Entwined Realities]] — which <code>1.0.1</code> buffed back from Medium to <b>Very Large radius</b>.",
-    "Non-chase starter proof comes from [[Frostbolt]] (<code>2/3</code> non-chase: <i>eventest</i> <b>23.8k EHP CI, 186.6k DPS</b>; <i>졸귀탱메이</i> <b>12.2k EHP, 1.47M DPS</b>; median EHP <b>17,961</b>) and [[Comet]] (<i>玩啊玩</i>, 11.0k EHP, 887k DPS). High-Crit uniques are dirt cheap: [[Snakepit]] (5 ex), [[Eventide Petals]] (15 ex), [[Nightscale]] (1 ex), [[Sanguis Heroum]] (5 ex).",
-    "<code>Detonate Dead</code> (3/16), <code>Lightning Bolt</code> (2/16, <code>Temporalis</code>), and <code>Spark</code> (2/16) also use this shell — all 7 carry <code>Mageblood</code>/<code>Kalandra's Touch</code>/<code>Temporalis</code> so they are <b>not</b> used for starter EHP/DPS ratings."
+    "<b>Damage, PoB2 average hit of the starter (level 92, target Frozen, inside [[Mana Tempest]]):</b> [[Comet]] <b>244k</b>, [[Snap]] cold blast 78k, [[Frostbolt]] explosion <b>70k</b>, its projectile 40k, [[Frost Bomb]] 39k, [[Frost Wall]] 13k. A [[Prism of Belief]] with +3 to Frostbolt is not part of the starter; with it the explosion is 95k and Comet 233k. These are single hits, not DPS: cast rate, overlaps and cooldowns are not modelled.",
+    "Without [[Mana Tempest]] the Frostbolt explosion and Comet both drop by about 25%. The storm drains mana faster the more you spend.",
+    "[[Archmage]] gives 4% of damage as extra Lightning per 100 maximum mana. With 3,059 mana that is about 120%. It replaces [[Cast on Critical]]: Spirit does not fit both, and the Cast on Critical version measured 51% lower on Frostbolt.",
+    "[[Eldritch Battery]] turns all Energy Shield into mana and doubles mana costs. [[Mind Over Matter]] takes all damage from mana before life, with 50% less mana recovery. Mana is your damage and your health at once.",
+    "[[Forced Outcome]]: non-crits re-roll until they crit, with 50% less Critical Damage Bonus per missed crit (1.0.0, was 30%). Every probed skill shows 100% crit; how exactly PoB2 applies the penalty is not verified.",
+    "[[The Unseen Path]] unlocks 17 Oracle-only notables. [[The Lesser Harm]]: enemy crit chance against you and damage of enemies hitting you are Unlucky. [[Entwined Realities]] (1.0.1): allocates non-Keystone passives in a <b>Very Large</b> radius around your allocated Keystones (was Medium).",
+    "[[Snakepit]] in the left ring slot: spell projectiles Fork and cannot Chain, and on this ring they cannot Pierce. Its value is clear and cast speed: the single hit is the same without it.",
+    "Zenith II (30% more while above 90% mana) is <b>not</b> in the numbers above."
   ],
   "caveats": [
-    "<code>1.0.0</code> nerfed [[Forced Outcome]] from 30% → <b>50% less Critical Damage Bonus per missed Crit</b>. Do not run it with low base-Crit skills.",
-    "<code>poe2.sqlite</code> still displays old <i>Medium Radius</i> on [[Entwined Realities]] — trust <code>1.0.1</code> patch notes (Very Large).",
-    "Non-CI [[Blackflame Covenant]] + [[Eldritch Battery]] variants drop near 11–12k EHP; prioritize CI or capped Chaos Res."
+    "Low defence: 11,310 EHP, 1,651 life, 3,059 mana, physical maximum hit 5,020. Keep mana high or you lose damage and life together.",
+    "Mana cost per second is not calculated: [[Archmage]], doubled costs and [[Mana Tempest]] can run you dry. Drop the storm first.",
+    "[[Elemental Focus]] on [[Frostbolt]] would stop it from freezing and break the [[Snap]] loop. Keep it on [[Comet]] only.",
+    "[[Comet]] has no elemental ailments here, so it never sets up Snap.",
+    "Do not add [[Chaos Inoculation]]: it sets life to 1 on a build whose Energy Shield already became mana.",
+    "<code>poe2.sqlite</code> still shows the old Medium radius on [[Entwined Realities]]; 1.0.1 patch notes say Very Large."
   ],
   "profile": {
-    "dmg": 4,
-    "surv": 3,
+    "dmg": 3,
+    "surv": 2,
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 1
+    "novelty": 2
   },
   "provenance": {
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
-    "pobCodePath": "my_tools/build_atlas/data/pob/druid-oracle-unseen-frostbolt-dd.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/druid-oracle-unseen-frostbolt-dd.txt",
+    "buildFile": "druid-oracle-unseen-frostbolt-dd.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Raw Power",
-            "distance": "d=9",
-            "note": "20% increased Spell Damage / +10 to Intelligence"
-          },
-          {
-            "name": "Practiced Signs",
-            "distance": "d=11",
-            "note": "8% increased Cast Speed"
-          },
-          {
-            "name": "Blackflame Covenant",
-            "distance": "d=16",
-            "note": "Fire Spells Convert 100% of Fire Damage to Chaos Damage; Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes; Ig…"
-          },
-          {
-            "name": "Ritual Cadence",
-            "distance": "d=18",
-            "note": "Invocation Skills instead Trigger Spells every 2 seconds; Invocation Skills cannot gain Energy while Triggering Spells; Invoked Spells consu…"
-          },
-          {
-            "name": "Withering Disintegration",
-            "distance": "d=20",
-            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
-          },
-          {
-            "name": "Chaos Inoculation",
-            "distance": "d=23",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
-          },
-          {
-            "name": "Split Shot",
-            "distance": "d=32 · Anoint",
-            "note": "Anoint: Ire → Fear → Paranoia — Projectiles have 75% chance for an additional Projectile when Forking"
-          }
-        ]
+        "name": "Frostbolt",
+        "role": "Main skill: clear",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Zenith II",
+          "Cold Mastery",
+          "Considered Casting",
+          "Deliberation",
+          "Elemental Penetration"
+        ],
+        "altGems": [
+          "Sione's Temper",
+          "Trickster's Shard"
+        ],
+        "notes": "Zenith II: 30% more while above 90% mana, 25% better mana cost efficiency. Cold Mastery: +1 level. Considered Casting: 35% more damage, 15% less cast speed. Deliberation: 20% more damage, but 30% more movement penalty while using it. Elemental Penetration: 30% penetration. The player copy uses [[Sione's Temper]] and [[Trickster's Shard]] (extra novas and mimics, not in PoB2 numbers, about 98 and 61 ex on 2027-01-01) and [[Vilenta's Propulsion]], which only speeds the projectile."
       },
       {
-        "stage": "Observed reference snapshot (eventest, Oracle L95)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b01): 23,772 EHP (1 Life / 10,286 ES, 100 Spirit).",
+        "name": "Comet",
+        "role": "Boss and rare hit",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Cold Mastery",
+          "Elemental Focus",
+          "Concentrated Area"
+        ],
+        "altGems": [
+          "Spell Cascade"
+        ],
+        "notes": "1.0.0: base cast time 2.4 s (was 1 s plus 1 s total cast time). Cold Mastery: +1 level. Elemental Focus: 25% more elemental damage, no ailments. Concentrated Area: 30% more area damage, 50% less area. The 244k hit includes these; the reference player had no Comet, 86% of the 7 matched players run it."
+      },
+      {
+        "name": "Snap",
+        "role": "Payoff on frozen enemies and on Frostbolt",
+        "meta": "Cast by hand",
+        "coreGems": [
+          "Ice Bite II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Magnified Area II"
+        ],
+        "notes": "Consumes Freeze, Shock or Ignite for a blast and an Infusion Remnant; cast on a Frostbolt it makes a larger cold blast (radius 3.2 m). Ice Bite II: freezing grants 30% of damage as extra cold; since 1.0.0 it also works on triggered skills and lasts 50% longer on Unique enemies. Efficiency II: 40% less cost."
+      },
+      {
+        "name": "Frost Wall",
+        "role": "Control and Verglas fuel",
+        "meta": "Cooldown",
+        "coreGems": [
+          "Spell Cascade",
+          "Zenith II",
+          "Glacier",
+          "Fortress II",
+          "Verglas"
+        ],
+        "altGems": [],
+        "notes": "Spell Cascade: extra walls to both sides. Glacier: crystals have 100% more life. Fortress II: wall becomes a circle, 30% less hit damage and smaller area (fine, it is not your damage). Verglas: breaking crystals adds extra cold damage for 6 s."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure",
+        "meta": "6 s cooldown",
+        "coreGems": [
+          "Magnified Area II",
+          "Potent Exposure",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [
+          "Prolonged Duration II"
+        ],
+        "notes": "Use gem level 18+ in endgame: at 17 its effect stops at enemy level 78. Potent Exposure: 30% stronger exposure. Cooldown Recovery II: 40% faster cooldown. The reference player also links [[Blazing Critical]], which only helps Attacks: a dead link, not used here."
+      },
+      {
+        "name": "Mana Tempest",
+        "role": "Damage buff you stand in",
+        "meta": "Both sets",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Empowers mana-costing spells while you stand inside; worth +34% Frostbolt hit in PoB2. The storm lingers 2 s after you leave. [[Elemental Weakness]] in its place measured lower; 57% of matched players also run the curse, and with [[Whispers of Doom]] you can have it as an extra skill."
+      },
+      {
+        "name": "Archmage",
+        "role": "Spirit buff (100)",
+        "meta": "Always on",
+        "coreGems": [
+          "Lightning Mastery",
+          "Clarity II"
+        ],
+        "altGems": [],
+        "notes": "Lightning Mastery: +1 level. Clarity II: 50% more mana regeneration rate."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Spirit buff (30): mana supply",
+        "meta": "Always on",
+        "coreGems": [
+          "Abundant Remnants II",
+          "Harmonic Remnants II",
+          "Clarity I",
+          "Remnant Potency"
+        ],
+        "altGems": [],
+        "notes": "Critically hitting an enemy with an Elemental Ailment spawns a remnant (once per 2 s). Supports: more remnants, 60% longer pickup range, 30% regeneration, 25% stronger effect. Total Spirit reserved in PoB2: 149 of 171."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon (set 1)",
+        "tier": "Buy first",
+        "choice": "Rare Frigid Wand: +levels to Cold and all Spells, Spell Damage, maximum mana, cast speed, spell crit",
+        "alt": "Top rolls with extra Cold damage",
+        "notes": "Needs 80 Int. The wand and focus decide the damage: the reference pair measured about +100% hit. Rare prices not checked."
+      },
+      {
+        "slot": "Off-hand (set 1)",
+        "tier": "Buy first",
+        "choice": "Rare Sacred Focus: +1 Spell levels, Energy Shield (it becomes mana), Cold Resistance, cast speed, spell crit",
+        "alt": "",
+        "notes": "Needs 107 Int. No more than 3 suffixes on a normal copy."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Optional",
+        "choice": "Rare Chiming Staff with [[Sigil of Power]]",
+        "alt": "",
+        "notes": "Only for Sigil; its stats do not count while set 1 is active, and the numbers above are set 1."
+      },
+      {
+        "slot": "Ring 1",
+        "tier": "Early",
+        "choice": "[[Snakepit]] in the left slot",
+        "alt": "Rare mana ring",
+        "notes": "15 ex (cache 2027-01-01). Projectiles fork; see mechanics."
+      },
+      {
+        "slot": "Ring 2",
+        "tier": "Rare",
+        "choice": "Breach Ring: +137 mana, Cold Damage, Fire Resistance, cast speed, mana regeneration",
+        "alt": "",
+        "notes": ""
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare",
+        "choice": "Rare Solar Amulet, anoint [[Cooked]] (Suffering → Ire → Envy)",
+        "alt": "[[Eventide Petals]] (2 ex) for [[Midnight Zenith]]",
+        "notes": "Cooked: 50% Critical Damage Bonus, 25% reduced Armour, Evasion and ES. Petals measured almost the same hit with less EHP. [[Split Shot]] anoint (Ire → Fear → Paranoia) gave a smaller hit."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Rare",
+        "choice": "Ancestral Tiara: Energy Shield, mana, crit chance, resistances",
+        "alt": "",
+        "notes": "Needs 115 Int. 2x [[Greater Mind Rune]]."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Flowing Raiment: Spirit, Energy Shield, Chaos and Cold Resistance",
+        "alt": "",
+        "notes": "Needs 121 Int. Spirit on this slot is required for [[Archmage]] + [[Mana Remnants]]."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Rare",
+        "choice": "Grim Gloves: mana, life, Energy Shield, Chaos and Lightning Resistance",
+        "alt": "[[Nightscale]] is not used by the matched players",
+        "notes": "Rune: [[Greater Body Rune]]."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Sekhema Sandals: 25% movement speed, mana, Fire, Cold, Lightning Resistance",
+        "alt": "Freeze duration suffix",
+        "notes": "Needs 108 Int."
+      },
+      {
+        "slot": "Belt + charms",
+        "tier": "Early",
+        "choice": "Linen Belt with 2 Charm Slots: mana, life, resistances; [[Sanguis Heroum]]",
+        "alt": "Mana-on-use Stone Charm in slot two",
+        "notes": "Sanguis Heroum (3 ex) is used when you start Bleeding and creates Consecrated Ground."
+      },
+      {
+        "slot": "Jewel: Prism",
+        "tier": "Early upgrade",
+        "choice": "[[Prism of Belief]] with +3 to Frostbolt",
+        "alt": "Rare Sapphire",
+        "notes": "An upgrade, not in the starter: +35% Frostbolt hit over the Sapphire in PoB2, Comet 4% lower. The roll is random; the 1 ex cache price is not the Frostbolt copy, whose price was not verified."
+      },
+      {
+        "slot": "Jewel: others",
+        "tier": "Later",
+        "choice": "Rare Sapphires and a Time-Lost Emerald",
+        "alt": "[[Heart of the Well]] (+10% hit with the reference rolls, price not verified)",
+        "notes": "[[Pale Sovereign's Demand]] (about 10 div) measured 4% lower than a Sapphire: skip it."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "All four nodes of the reference and every matched player.",
         "nodes": [
           {
             "name": "The Unseen Path",
             "distance": "Ascendancy",
-            "note": "Allocated on eventest (Frostbolt)."
-          },
-          {
-            "name": "Entwined Realities",
-            "distance": "Ascendancy",
-            "note": "Allocated on eventest (Frostbolt)."
-          },
-          {
-            "name": "The Lesser Harm",
-            "distance": "Ascendancy",
-            "note": "Allocated on eventest (Frostbolt)."
+            "note": "17 Oracle-only notables."
           },
           {
             "name": "Forced Outcome",
             "distance": "Ascendancy",
-            "note": "Allocated on eventest (Frostbolt)."
+            "note": "Inevitable Critical Hits, 50% less Critical Damage Bonus per missed crit."
+          },
+          {
+            "name": "The Lesser Harm",
+            "distance": "Ascendancy",
+            "note": "Enemy crits and damage against you are Unlucky."
+          },
+          {
+            "name": "Entwined Realities",
+            "distance": "Ascendancy",
+            "note": "Very Large radius around allocated Keystones (1.0.1)."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Core keystones (d = steps from the Druid start)",
+        "goal": "Take the mana engine first.",
         "nodes": [
+          {
+            "name": "Scarred Faith",
+            "distance": "d=9",
+            "note": "Reference takes it; no ES recharge or regeneration."
+          },
           {
             "name": "Raw Power",
             "distance": "d=9",
-            "note": "20% increased Spell Damage / +10 to Intelligence"
+            "note": "20% Spell Damage, +10 Int."
+          },
+          {
+            "name": "Mind Over Matter",
+            "distance": "d=13",
+            "note": "Damage taken from mana before life; 50% less mana recovery rate."
+          },
+          {
+            "name": "Blackflame Covenant",
+            "distance": "d=16",
+            "note": "Reference takes it. It converts Fire spell damage, which this setup barely uses."
+          },
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "An extra curse; useful only if you cast one."
+          },
+          {
+            "name": "Eldritch Battery",
+            "distance": "d=21",
+            "note": "Energy Shield becomes mana, costs doubled."
+          }
+        ]
+      },
+      {
+        "stage": "Travel and what to avoid",
+        "goal": "Level 92 = 115 points; the PoB2 code has the exact tree. Blood Magic (d=14) removes your mana and must not be taken; Chaos Inoculation (d=23) and Withering Disintegration (d=20) do not fit.",
+        "nodes": [
+          {
+            "name": "All Natural",
+            "distance": "d=14",
+            "note": "+5% all elemental resistances, 30% elemental damage."
+          },
+          {
+            "name": "Arcane Intensity",
+            "distance": "d=23",
+            "note": "3% Spell Damage per 100 maximum mana."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Snap]] (level 7), [[Mana Remnants]] (11), [[Frostbolt]] (15), [[Frost Wall]] (32), [[Comet]] (42); any cold wand",
+        "result": "Level with the gems you already have; Archmage comes at 59. Watch Int."
+      },
+      {
+        "tier": "Map entry (under 1 div)",
+        "items": "[[Snakepit]] 15 ex + [[Sanguis Heroum]] 3 ex = 18 ex (cache 2027-01-01), rare gear with mana and resistances (prices not checked)",
+        "result": "Starter code: 75/75/75 resistances, 72% Chaos, 11,310 EHP. Needs Str 20 (Str supports; you have 21), Dex 10, Int 147."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Prism of Belief]] +3 Frostbolt, [[Heart of the Well]], better mana rings; optional [[Lavianga's Spirits]] (566 ex, 1.6 div). Rare and jewel prices not checked",
+        "result": "Prism alone is worth about a third more Frostbolt hit than a Sapphire. Keep resistances capped after each swap."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Strong Frigid Wand and Sacred Focus (price not verified, may cost more)",
+        "result": "With the reference wand, focus and Heart of the Well the Frostbolt hit was +108% and EHP 12,049. The Frigid Wand needs 80 Int and the Sacred Focus 107."
+      }
+    ],
+    "dontTake": [
+      "[[Chaos Inoculation]]: life 1, while the build takes damage from mana and then life.",
+      "Blood Magic: removes your mana, so [[Archmage]] and [[Mind Over Matter]] stop working.",
+      "[[Cast on Critical]] together with [[Archmage]]: not enough Spirit.",
+      "[[Elemental Focus]] on [[Frostbolt]]: no Freeze for [[Snap]].",
+      "[[Blazing Critical]] on [[Frost Bomb]]: it only helps Attacks.",
+      "[[Pale Sovereign's Demand]]: about 10 div for no hit gain in PoB2."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: 졸귀탱메이",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EA%B6%8C%EC%94%A8-2713/%EC%A1%B8%EA%B7%80%ED%83%B1%EB%A9%94%EC%9D%B4",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: eventest",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NoIDontThinkSo-6415/eventest",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: eventest (Oracle L95)",
       "url": "https://poe.ninja/poe2/pob/34b01",
       "kind": "pob"
     },
     {
-      "label": "eventest (Oracle L95, CI Frostbolt, 23.8k EHP, 187k DPS)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NoIDontThinkSo-6415/eventest",
-      "kind": "ninja"
-    },
-    {
-      "label": "졸귀탱메이 (Oracle L97, Frostbolt, 12.2k EHP, 1.47M DPS)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%EA%B6%8C%EC%94%A8-2713/%EC%A1%B8%EA%B7%80%ED%83%B1%EB%A9%94%EC%9D%B4",
-      "kind": "ninja"
-    },
-    {
       "label": "玩啊玩 (Oracle L96, Comet, 11.0k EHP, 887k DPS)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Cuber321-3011/%E7%8E%A9%E5%95%8A%E7%8E%A9",
       "kind": "ninja"
     }
-  ]
+  ],
+  "detailLevel": "full",
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "A better wand and focus double the hit, but their price is not verified."
+  }
 }

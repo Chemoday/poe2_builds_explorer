@@ -1,0 +1,767 @@
+{
+  "ascendancy": "Huntress2",
+  "author": "PoE2 Build Atlas",
+  "description": "Mark the boss while the Wild Protector bear and your tamed beasts attack, each borrowing damage from a Giant Maul you hold.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Sylvan's Effigy\nStoic Sceptre}}\n\n<rgb(184, 218, 241)>{15% increased Spirit}\n<rgb(184, 218, 241)>{Bonded: Minions have 30% increased Cooldown Recovery Rate for Command Skills}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Discipline}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Azmerian Wolf}\n<rgb(136, 136, 255)>{62% increased Spirit}\n<rgb(136, 136, 255)>{Allies in your Presence Regenerate 75 Life per second}\n<rgb(136, 136, 255)>{+9 to all Attributes}\n<rgb(136, 136, 255)>{Companions deal 75% increased damage to your Marked targets}\n<rgb(136, 136, 255)>{You can have any number of Companions of different types}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nLeatherbound Hood}}\n\n<rgb(184, 218, 241)>{10% increased Area of Effect}\n<rgb(184, 218, 241)>{Bonded: 12% increased Reservation Efficiency of Companion Skills}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{74% increased Evasion Rating}\n<rgb(136, 136, 255)>{+132 to Evasion Rating}\n<rgb(136, 136, 255)>{+1 to Level of all Minion Skills}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nSlipstrike Vest}}\n\n<rgb(184, 218, 241)>{Bonded: +12% to Cold Resistance}\n<rgb(184, 218, 241)>{10% increased Deflection Rating}\n<rgb(136, 136, 255)>{+190 to maximum Life}\n<rgb(136, 136, 255)>{86% increased Evasion Rating}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{48% reduced Duration of Bleeding on You}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Treefingers\nRiveted Mitts}}\n\n<rgb(136, 136, 255)>{45% increased Armour}\n<rgb(136, 136, 255)>{Adds 8 to 14 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{5% reduced Attack Speed}\n<rgb(136, 136, 255)>{+18 to Strength}\n<rgb(136, 136, 255)>{25% increased Stun Buildup}\n<rgb(136, 136, 255)>{Ignore Strength Requirements of main hand Weapon}\n<rgb(136, 136, 255)>{Giant's Blood}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nCinched Boots}}\n\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{74% increased Evasion Rating}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nGold Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Warlord Leader}\n<rgb(136, 136, 255)>{16% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{+40 to Spirit}\n<rgb(136, 136, 255)>{36% increased maximum Energy Shield}\n<rgb(136, 136, 255)>{+1 to Level of all Minion Skills}\n<rgb(136, 136, 255)>{+20 to all Attributes}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nRuby Ring}}\n\n<rgb(136, 136, 255)>{+25% to Fire Resistance}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nFine Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{Flasks gain 0.3 charges per Second}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Simmering Transcendent Life Flask of the Medic}}\n\n<rgb(136, 136, 255)>{21% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{21% Chance to gain a charge when you kill an enemy}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Abundant Transcendent Mana Flask of the Plentiful}}\n\n<rgb(136, 136, 255)>{56% increased Amount Recovered}\n<rgb(136, 136, 255)>{43% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Beira's Anguish\nDousing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Ignited}\n<rgb(136, 136, 255)>{25% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Nascent Hope\nThawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{22% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Energy Shield Recharge starts on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Hammer of Faith\nGiant Maul}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{325% increased Physical Damage}\n<rgb(136, 136, 255)>{10% reduced Attack Speed}\n<rgb(136, 136, 255)>{+10% to all Elemental Resistances}\n<rgb(136, 136, 255)>{50% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Wild Protector Spirit Walker: Hammer of Faith Companion Build",
+  "passives": [
+    {
+      "id": "attack_speed22",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions4",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Start",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity34",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments42",
+      "weapon_set": 0
+    },
+    {
+      "id": "deflect39",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions15",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions41",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions9",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity22",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals43",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity21",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity81",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions3_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions56",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1959",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion26",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity20",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions11",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments44",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals44",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals51",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes19",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments41_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 23584,
+      "weapon_set": 0
+    },
+    {
+      "id": "companions24",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Small4",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions63",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion31",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1966",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions64",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions4",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions52",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_two_companions",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes29",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1987",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions9",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1964",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions18",
+      "weapon_set": 0
+    },
+    {
+      "id": "deflect38",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions5",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals53_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions19_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity51",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals38",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "id": "companions21",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Notable8",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions51",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions33",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions65",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Notable3",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions61",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity76",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes9",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion32",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals39",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions14",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity23_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions58",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion33",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals47",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions5_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity82_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes36",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions55",
+      "weapon_set": 0
+    },
+    {
+      "id": "deflect41",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions17",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger596",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions60",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions25",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions3",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions7",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion16",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions66",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions10",
+      "weapon_set": 0
+    },
+    {
+      "id": "deflect40",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1960",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity85_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes20-",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions54",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions67",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity50",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity52",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Notable7",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions12",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed24",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity64",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals48",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions2",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions57__",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Small8",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_minions2",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity12_",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions62__",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions27",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity80",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity55",
+      "weapon_set": 0
+    },
+    {
+      "id": "deflect42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity75",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes74",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes10",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions69",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress2Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions11",
+      "weapon_set": 0
+    },
+    {
+      "id": "companions16",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments43",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion22",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes37",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion27",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals54",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gem/SkillGemWildProtector",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gem/SupportGemLoyalty",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+        "Metadata/Items/Gems/SupportGemMinionMeleeSplashTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemMinionMastery",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gem/SkillGemTameBeast"
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemCoursingCurrent"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSnipersMark",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemEternalMark",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gem/SupportGemSingleOutTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemMinionMeleeSplashTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+        "Metadata/Items/Gems/SupportGemMinionMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemWolfPack",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemMinionMeleeSplashTwo",
+        "Metadata/Items/Gem/SupportGemCullingStrikeTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 17 | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemDiscipline"
+    },
+    {
+      "additional_text": "Level 19 | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemAzmerianWolf",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemBiddingTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+      ]
+    }
+  ]
+}

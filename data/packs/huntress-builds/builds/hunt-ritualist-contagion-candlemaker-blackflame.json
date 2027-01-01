@@ -3,8 +3,8 @@
   "id": "hunt-ritualist-contagion-candlemaker-blackflame",
   "legacyId": null,
   "kind": "build",
-  "title": "Ritualist Contagion + Candlemaker + Blackflame",
-  "short": "Turn Fire Ignites into Chaos and spread them through packs with Contagion, boosted by three rings.",
+  "title": "Contagion Ritualist: Candlemaker Blackflame Chaos Ignite",
+  "short": "Your helmet's Radiance ignites enemies with Chaos damage, Contagion spreads it through packs, and Incinerate burns bosses.",
   "classes": [
     "Huntress"
   ],
@@ -18,178 +18,499 @@
   ],
   "round": "R1",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): n=1 Contagion (LANSAIBtwo L96, 22.8k EHP, non-chase). Live poe.ninja not checked.",
+  "status": "needs_test",
+  "statusNote": "poe.ninja, Softcore Trade, read 2027-01-01: 277 of 15,902 Ritualists (1.7%) run Candlemaker + Blackflame with Contagion + Incinerate; the wider Blackflame + Contagion archetype is 2,695 (17%). Unlike the sister Blazing Glare + three rings guide, this version is built around Candlemaker gloves and Incinerate on bosses, but Radiance is still the main damage. Numbers below are PoB2 on a budget starter; in-game behaviour is not verified.",
   "tags": [
-    "Pro Proof",
-    "sc_trade",
-    "n=1",
     "Chaos Ignite",
-    "3 Rings"
+    "Radiance",
+    "3 Rings",
+    "popular off-top",
+    "PoB2 starter"
   ],
   "referenceLinks": [
+    {
+      "label": "poe.ninja: LANSAIBtwo (L96, reference)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/osp1992-0329/LANSAIBtwo",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Juirsalist (L96)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Juirs-6978/Juirsalist",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: LANSAIBtwo (Ritualist L96)",
       "url": "https://poe.ninja/poe2/pob/34b0a",
       "kind": "pob"
-    },
-    {
-      "label": "LANSAIBtwo (Ritualist L96, 22.8k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/osp1992-0329/LANSAIBtwo",
-      "kind": "ninja"
     }
   ],
   "primaryIcons": [
     "Contagion",
-    "Candlemaker",
+    "Radiant Grief",
     "Blackflame",
-    "Guiding Palm of the Heart"
+    "Candlemaker"
   ],
   "keyUniques": [
-    "Candlemaker",
     "Blackflame",
+    "Radiant Grief",
+    "Candlemaker",
+    "Fireflower",
+    "Solerai's Radiance",
     "Guiding Palm of the Heart",
     "Chernobog's Pillar"
   ],
   "entities": [
-    "Huntress",
-    "Ritualist",
-    "Contagion",
-    "Candlemaker",
+    "Avatar of Fire",
     "Blackflame",
-    "Guiding Palm of the Heart",
+    "Blasphemy",
+    "Blazing Glare",
+    "Burgeon II",
+    "Candlemaker",
+    "Candlemaker's Incinerate",
+    "Cannibalism II",
+    "Chaos Mastery",
     "Chernobog's Pillar",
-    "Solerai's Radiance",
-    "Radiant Grief",
+    "Considered Casting",
+    "Contagion",
+    "Despair",
+    "Elemental Focus",
+    "Elemental Weakness",
+    "Eternal Flame II",
+    "Fire Mastery",
     "Fireflower",
-    "Unfurled Finger",
-    "Mystic Attunement",
-    "Blur",
-    "Wasting",
-    "Fast Acting Toxins",
-    "Hunter's Talisman",
-    "Smoke Inhalation",
+    "Flamekeeper",
+    "Guiding Palm of the Heart",
+    "Heart of the Well",
+    "Heatproof",
+    "Heightened Curse",
+    "Hex Bloom",
+    "Huntress",
+    "Ignite III",
+    "Incinerate",
+    "Living Bomb",
+    "Magnified Area II",
     "Magnum Opus",
-    "Intricate Sigils",
-    "Mind Phylacteries"
+    "Mind Phylacteries",
+    "Molten Carapace",
+    "Morior Invictus",
+    "Mystic Attunement",
+    "Overwhelming Presence",
+    "Pale Sovereign's Demand",
+    "Prolonged Duration II",
+    "Radiance",
+    "Radiant Grief",
+    "Rapid Casting II",
+    "Ritualist",
+    "Ritualistic Curse",
+    "Scouring Flame",
+    "Searing Flame III",
+    "Self Immolation",
+    "Solerai's Radiance",
+    "Svalinn",
+    "Swift Affliction II",
+    "Unfurled Finger",
+    "Unleash",
+    "Withering Disintegration",
+    "Withering Presence",
+    "Withering Touch",
+    "Zenith II"
   ],
   "flow": [
     [
-      "[[Candlemaker]] + [[Blackflame]]",
-      "Double Flammability Magnitude -> Chaos Ignite"
+      "[[Radiant Grief]] + [[Blackflame]]",
+      "[[Radiance]] ignites everything near you; the ignite deals Chaos damage"
     ],
     [
-      "[[Guiding Palm of the Heart]] + [[Chernobog's Pillar]]",
-      "+25% Extra Fire + Extra Fire per Block + Meteoric Shrine"
+      "[[Blasphemy]] [[Despair]] + [[Withering Presence]]",
+      "Lower Chaos Resistance and add Withered"
     ],
     [
-      "[[Contagion]] + [[Unfurled Finger]]",
-      "Spreads Chaos DoT boosted by 3 amplified rings"
+      "[[Contagion]] on a pack",
+      "A kill spreads Contagion, curses and Chaos damage over time"
+    ],
+    [
+      "Boss: [[Living Bomb]] then [[Incinerate]]",
+      "Fire Infusion turns Incinerate into Ignited Ground"
     ]
   ],
   "mechanics": [
-    "<code>LANSAIBtwo</code> (non-chase L96, <code>22.8k EHP</code>) replaces <code>Runeseeker's Call</code> with [[Guiding Palm of the Heart]] (~66.4 ex cached, <code>25% Extra Fire</code> + Meteoric Shrine) and [[Candlemaker]] (~6 ex, doubled Flammability + <code>Candlemaker's Incinerate</code>).",
-    "Cheap unique core (~110 ex total in cache before rares!) with strong [[Chernobog's Pillar]] + [[Blackflame]] Chaos-Ignite synergy."
+    "<b>What deals damage:</b> one Ignite per target, the strongest one. PoB2 starter: [[Radiance]] <code>86k</code> damage per second, [[Incinerate]] Ignited Ground <code>87k</code> (needs a Fire Infusion), plain [[Incinerate]] ignite <code>7.8k</code>, [[Candlemaker]]'s own channel <code>22.5k</code>. Do not add them together.",
+    "[[Blackflame]]: Ignite deals Chaos instead of Fire damage, <code>80–100%</code> increased Ignite Magnitude, <code>60–75%</code> reduced Ignite Duration, and Withered does not expire on enemies you ignite. Without it PoB2 shows <code>-68%</code>.",
+    "[[Contagion]] is the spreader, not the damage: its own debuff is about <code>330</code> DPS in PoB2. On death it spreads itself, curses and other Chaos damage over time debuffs within <code>1.7 m</code>. That this carries the Blackflame ignite follows from the skill text; not verified in game.",
+    "[[Mystic Attunement]]: <code>25%</code> increased bonuses from rings and amulet. [[Unfurled Finger]]: <code>+1</code> ring slot, so [[Blackflame]] sits next to two rare rings.",
+    "[[Candlemaker]]: Flammability Magnitude is doubled and <code>30–50%</code> increased Fire Damage. Removing it costs <code>10%</code> of Radiance in PoB2, and PoB2 does not measure how much faster ignites start.",
+    "[[Chernobog's Pillar]]: gain <code>1%</code> of damage as Fire per <code>1%</code> Block chance. Without the shield PoB2 shows <code>-36%</code> damage and EHP drops from <code>14.9k</code> to <code>6.8k</code>.",
+    "Self-ignite package: [[Self Immolation]] (<code>40%</code>) + [[Heatproof]] (<code>30%</code>) + [[Flamekeeper]] (<code>30%</code>) make <code>100%</code> reduced Magnitude of Ignite on you, so your reflected ignite does no damage but still counts for [[Molten Carapace]].",
+    "Patches: [[Blackflame]] Withered now raises only Fire <i>Hit</i> damage taken (was all Fire); Withered itself is <code>5%</code> damage over time taken per stack (was Chaos only); [[Candlemaker]] Fire Damage <code>20–40% → 30–50%</code>, new Incinerate skill, and its stages were fixed in 1.0.1; [[Incinerate]] <code>11.2–57.6 → 39–201.4</code> Fire damage per second at gem levels 9–20, movement penalty <code>70% → 50%</code>; [[Contagion]] now spreads each Poison to 3–5 enemies (1.0.1); [[Mind Phylacteries]] <code>25% → 20%</code> Mana.",
+    "More patches: [[Radiant Grief]] now grants [[Radiance]] and <code>25–35%</code> Fire Resistance (was 15–25%); [[Guiding Palm of the Heart]] has <code>50%</code> reduced Spirit; [[Ignite III]] Flammability <code>200% → 50%</code>, ignites deal damage <code>15% → 30%</code> faster; [[Swift Affliction II]] added <code>30%</code> Ailment Magnitude; [[Living Bomb]] infusions are collected automatically."
   ],
   "caveats": [
-    "<code>n=1</code> sample without PoB2 DPS/<code>phys_max_hit</code>; [[Guiding Palm of the Heart]] applies <code>50% reduced Spirit</code>, tightening reservation budgets.",
-    "[[Candlemaker]] carries <code>-(20-10)% Cold Resistance</code> — compensate on rares."
+    "PoB2 assumes <code>10</code> Withered stacks (inherited from the reference) and its default enemy; a fresh target takes less until [[Withering Presence]] stacks up.",
+    "Low physical maximum hit: <code>2,967</code>. Chaos maximum hit <code>7,559</code>, total EHP <code>14.9k</code>.",
+    "Allocate [[Self Immolation]] only after [[Heatproof]] and [[Flamekeeper]], or your own ignite hurts you.",
+    "[[Fireflower]]: you take <code>100</code> Fire damage each time you ignite an enemy.",
+    "Gem levels are the damage: a <code>+4</code> Fire levels [[Fireflower]] instead of <code>+2</code> is <code>+80%</code> Radiance in PoB2.",
+    "[[Candlemaker]] has <code>-10 to -20%</code> Cold Resistance.",
+    "PoB2 warns that Raise Shield cannot be used with a Sceptre; the starter uses the shield passively. Not verified in game.",
+    "Most ladder players use a wand with the shield (85% of the archetype); in this starter a wand leaves too little Spirit (about 115 against 136 reserved)."
   ],
   "profile": {
     "dmg": 3,
     "surv": 3,
-    "clear": 3,
+    "clear": 4,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 2
   },
   "provenance": {
     "source": "merc-hunt-discovery-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-ritualist-contagion-candlemaker-blackflame.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/hunt-ritualist-contagion-candlemaker-blackflame.txt",
+    "buildFile": "hunt-ritualist-contagion-candlemaker-blackflame.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Blur",
-            "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
-          },
-          {
-            "name": "Wasting",
-            "distance": "d=14",
-            "note": "15% increased Duration of Damaging Ailments on Enemies / 30% increased Damage with Hits against Enemies affected by Ailments"
-          },
-          {
-            "name": "Fast Acting Toxins",
-            "distance": "d=16",
-            "note": "Damaging Ailments deal damage 12% faster"
-          },
-          {
-            "name": "Hunter's Talisman",
-            "distance": "d=17",
-            "note": "+1 Charm Slot"
-          },
-          {
-            "name": "Smoke Inhalation",
-            "distance": "d=17",
-            "note": "Ignites you inflict deal Damage 12% faster / 15% increased Duration of Damaging Ailments on Enemies"
-          },
-          {
-            "name": "Magnum Opus",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Ferocity → Despair → Isolation — Charms applied to you have 100% increased Effect per empty Charm slot"
-          }
-        ]
+        "name": "Radiance",
+        "role": "Main damage",
+        "meta": "From Radiant Grief, always on, Level 19 in the starter",
+        "coreGems": [
+          "Scouring Flame",
+          "Ignite III",
+          "Fire Mastery",
+          "Eternal Flame II",
+          "Swift Affliction II"
+        ],
+        "altGems": [
+          "Magnified Area II"
+        ],
+        "notes": "[[Scouring Flame]] 50% more Ignite Magnitude (part of the cost becomes extra cost); [[Ignite III]] more Flammability and 30% faster ignite; [[Fire Mastery]] +1 level; [[Eternal Flame II]] 100% longer ignite to offset [[Blackflame]]; [[Swift Affliction II]] 30% more ailment magnitude but shorter duration. In PoB2 [[Searing Flame III]] instead of Ignite III is <code>-15%</code>, instead of Swift Affliction II <code>-23%</code>. Light Radius raises both area and ignite magnitude."
       },
       {
-        "stage": "Observed reference snapshot (LANSAIBtwo, Ritualist L96)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b0a): 22,821 EHP (2,196 Life / 26 ES, 166 Spirit).",
+        "name": "Blasphemy",
+        "role": "Curse aura",
+        "meta": "Reserves 60 Spirit per curse",
+        "coreGems": [
+          "Despair",
+          "Hex Bloom",
+          "Ritualistic Curse",
+          "Heightened Curse"
+        ],
+        "altGems": [],
+        "notes": "[[Despair]] lowers Chaos Resistance: PoB2 <code>-15%</code> damage without it. Use gem level 18+: at 17 it stops working above enemy level 78. [[Hex Bloom]] spreads the curse on death; [[Ritualistic Curse]] is a bigger area but a slower curse; [[Heightened Curse]] 25% stronger."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Withered aura",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Chaos Mastery",
+          "Cannibalism II"
+        ],
+        "altGems": [],
+        "notes": "Adds Withered in your Presence; [[Blackflame]] keeps it on ignited enemies. [[Cannibalism II]] recovers 3% Life on kill."
+      },
+      {
+        "name": "Contagion",
+        "role": "Spreader, cast on packs",
+        "meta": "Level 18",
+        "coreGems": [
+          "Unleash",
+          "Magnified Area II",
+          "Rapid Casting II",
+          "Swift Affliction II",
+          "Chaos Mastery"
+        ],
+        "altGems": [],
+        "notes": "[[Magnified Area II]] bigger spread, [[Rapid Casting II]] faster casting, [[Chaos Mastery]] +1 level. [[Unleash]] stores repeats that deal 50% less damage. Its own damage is tiny."
+      },
+      {
+        "name": "Incinerate",
+        "role": "Boss channel",
+        "meta": "Level 19, sets the Intelligence requirement (147)",
+        "coreGems": [
+          "Searing Flame III",
+          "Ignite III",
+          "Considered Casting",
+          "Burgeon II"
+        ],
+        "altGems": [],
+        "notes": "Builds fuel from Mana spent on other skills; consumes a Fire Infusion to lay Ignited Ground (8 s). [[Searing Flame III]] 150% more Ignite but 40% less Hit damage; [[Considered Casting]] 35% more damage, 15% slower; [[Burgeon II]] ramps up to 40% while channelling."
+      },
+      {
+        "name": "Living Bomb",
+        "role": "Fire Infusion for Incinerate",
+        "meta": "Level 18",
+        "coreGems": [
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Added to the reference setup: when the seed explodes it leaves a Fire Infusion Remnant, collected automatically. The reference player had no Fire Infusion source."
+      },
+      {
+        "name": "Blazing Glare",
+        "role": "Automatic blind",
+        "meta": "From Solerai's Radiance, triggers when you are Hit",
+        "coreGems": [
+          "Withering Touch",
+          "Magnified Area II",
+          "Elemental Focus",
+          "Zenith II"
+        ],
+        "altGems": [],
+        "notes": "1 s cooldown; PoB2 hit <code>4.9k</code> with no trigger rate. Blinded enemies cannot inflict damaging ailments and your ignites on them run 80–100% faster. [[Elemental Focus]] means the hit itself cannot ignite (fine); [[Zenith II]] needs over 90% Mana."
+      },
+      {
+        "name": "Candlemaker's Incinerate",
+        "role": "Optional channel",
+        "meta": "From Candlemaker, no supports",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "<code>22.5k</code> ignite damage per second, well below the Ignited Ground. Keep the gloves for their stats."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Core (starter)",
+        "choice": "[[Guiding Palm of the Heart]] (125 ex)",
+        "alt": "Rare wand with extra Fire damage",
+        "notes": "Gives the Spirit the setup needs (pool 165) and +25% damage as extra Fire. A wand is <code>-7%</code> damage in PoB2 and lacks Spirit."
+      },
+      {
+        "slot": "Offhand",
+        "tier": "Core",
+        "choice": "[[Chernobog's Pillar]] (28 ex)",
+        "alt": "[[Svalinn]] (price not checked)",
+        "notes": "Needs Str 86. Block adds Fire damage and most of your defence."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "[[Radiant Grief]] (2 ex)",
+        "alt": "Corrupted copy with a level 20 Radiance (price not checked)",
+        "notes": "Grants [[Radiance]]. A corrupted level 20 one with the reference soul core is <code>+19%</code> in PoB2."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core of this version",
+        "choice": "[[Candlemaker]] (43 ex)",
+        "alt": "Rare gloves (81% of the wider archetype)",
+        "notes": "The corrupted reference gloves with Courtesan Mannan's rune are <code>+8%</code> in PoB2; price not checked."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "[[Fireflower]] (60 ex, cache price of a poor roll), anoint [[Magnum Opus]]",
+        "alt": "Higher Fire level roll",
+        "notes": "Each Fire level matters. Anoint: Ferocity → Despair → Isolation."
+      },
+      {
+        "slot": "Ring (3rd)",
+        "tier": "Core",
+        "choice": "[[Blackflame]] (40 ex)",
+        "alt": "-",
+        "notes": "Turns the ignite into Chaos damage."
+      },
+      {
+        "slot": "Rings 1–2",
+        "tier": "Rare",
+        "choice": "Life, elemental resists, Chaos Resistance",
+        "alt": "Light Radius",
+        "notes": "Starter: Prismatic Ring (Life, Evasion, Fire/Chaos res, Light Radius) and Sapphire Ring (Cold/Lightning/all res, Life). Rare prices not checked."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "[[Solerai's Radiance]] (35 ex)",
+        "alt": "-",
+        "notes": "Blazing Glare, Fire Resistance and charm slots."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Abyssal Cuirass: Life, % Armour, Lightning and Cold res, Armour applies to Elemental damage",
+        "alt": "[[Morior Invictus]] (51% of the archetype, price not checked)",
+        "notes": "Needs Str 121. Starter runes: Greater Storm Rune and Idol of Maxarius (+1 Charm Slot, 57 ex)."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Tasalian Greaves: Movement Speed, Life, Cold, Lightning and Chaos res",
+        "alt": "-",
+        "notes": "The reference Soul Core of Tacati (105 ex) is a later upgrade."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Rare",
+        "choice": "Ruby: Ignite Magnitude, Elemental Damage, Max Fire res, Block",
+        "alt": "[[Heart of the Well]] (50 ex, <code>+3.5%</code> with the reference roll)",
+        "notes": "[[Pale Sovereign's Demand]] (10.4 div) with the reference roll is <code>-4%</code> in PoB2: do not buy it for damage."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Utility",
+        "choice": "Thawing Charm (Freeze), Staunching Charm (Bleeding), Stone Charm (Stun)",
+        "alt": "-",
+        "notes": "[[Magnum Opus]] makes charms stronger per empty charm slot, so do not fill every slot."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Third ring first, then the ring/amulet multiplier.",
         "nodes": [
           {
-            "name": "Intricate Sigils",
+            "name": "Unfurled Finger",
             "distance": "Ascendancy",
-            "note": "Allocated on LANSAIBtwo (Contagion)."
+            "note": "+1 Ring Slot"
           },
           {
             "name": "Mystic Attunement",
             "distance": "Ascendancy",
-            "note": "Allocated on LANSAIBtwo (Contagion)."
+            "note": "25% increased bonuses from Rings and Amulets"
           },
           {
             "name": "Mind Phylacteries",
             "distance": "Ascendancy",
-            "note": "Allocated on LANSAIBtwo (Contagion)."
+            "note": "Charms can spend 20% of maximum Mana when out of charges"
           },
           {
-            "name": "Unfurled Finger",
+            "name": "Intricate Sigils",
             "distance": "Ascendancy",
-            "note": "Allocated on LANSAIBtwo (Contagion)."
+            "note": "+1 Charm Slot, 20% more Charm Charges"
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Early path",
+        "goal": "Steps counted from the Huntress start.",
         "nodes": [
           {
             "name": "Blur",
             "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+            "note": "Movement Speed, Evasion, Dexterity"
+          },
+          {
+            "name": "Wasting",
+            "distance": "d=14",
+            "note": "Longer damaging ailments"
+          },
+          {
+            "name": "Fast Acting Toxins",
+            "distance": "d=16",
+            "note": "Damaging ailments deal damage 12% faster"
+          },
+          {
+            "name": "Smoke Inhalation",
+            "distance": "d=17",
+            "note": "Ignites 12% faster"
+          },
+          {
+            "name": "Searing Heat",
+            "distance": "d=21",
+            "note": "100% increased Flammability Magnitude"
+          }
+        ]
+      },
+      {
+        "stage": "Block and fire",
+        "goal": "Level 92 starter tree is in the PoB2 code.",
+        "nodes": [
+          {
+            "name": "Lay Siege",
+            "distance": "d=24",
+            "note": "1% increased damage per 1% Block"
+          },
+          {
+            "name": "Heatproof",
+            "distance": "d=26",
+            "note": "Armour vs Fire, 30% reduced Ignite on you"
+          },
+          {
+            "name": "Vigilance",
+            "distance": "d=26",
+            "note": "Block chance and +2% maximum"
+          },
+          {
+            "name": "Fulmination",
+            "distance": "d=31",
+            "note": "80% increased Flammability"
+          },
+          {
+            "name": "Flamekeeper",
+            "distance": "d=33",
+            "note": "Fire damage, 30% reduced Ignite on you"
+          },
+          {
+            "name": "Molten Carapace",
+            "distance": "d=34",
+            "note": "Armour and max Fire res while ignited"
+          }
+        ]
+      },
+      {
+        "stage": "Last",
+        "goal": "Only after Heatproof and Flamekeeper.",
+        "nodes": [
+          {
+            "name": "Self Immolation",
+            "distance": "d=36",
+            "note": "Your ignites are reflected to you; 40% reduced Ignite on you"
+          },
+          {
+            "name": "Ancient Aegis",
+            "distance": "d=37",
+            "note": "60% more from body Armour and ES"
+          },
+          {
+            "name": "Magnum Opus",
+            "distance": "Anoint",
+            "note": "Ferocity → Despair → Isolation"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with [[Contagion]]. Early pieces: [[Candlemaker]] (level 12, 43 ex), [[Radiant Grief]] (level 16, 2 ex), [[Blackflame]] (level 20, 40 ex). [[Blasphemy]] and [[Despair]] from level 27–32, [[Incinerate]] from 32 (Int 57 at first).",
+        "result": "About 85 ex of uniques. Watch Cold Resistance (gloves lower it) and Intelligence."
+      },
+      {
+        "tier": "Map entry (about 1 div)",
+        "items": "Add [[Solerai's Radiance]] (35 ex), [[Fireflower]] (60 ex), [[Chernobog's Pillar]] (28 ex), [[Guiding Palm of the Heart]] (125 ex). With the three above about 333 ex, plus Idol of Maxarius 57 ex: about 1.1 div (cache 2027-01-01, 1 div = 349 ex). Rares not priced.",
+        "result": "PoB2 level 92 starter: Radiance 86k, Ignited Ground 87k, EHP 14.9k, res 77/75/75, Chaos 67, Str 126/121, Int 151/147, Spirit 136/165."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Buy first: a [[Fireflower]] with a higher Fire level roll (price not checked). Then better Life and Chaos rares and [[Heart of the Well]] (50 ex).",
+        "result": "A +4 amulet alone is +80% Radiance in PoB2 (reference roll, includes its catalyst)."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Corrupted [[Radiant Grief]] with level 20 Radiance, boots with Soul Core of Tacati (105 ex). Corrupted prices not checked, so the budget is a target, not a quote.",
+        "result": "Amulet + helmet from the reference: +116% Radiance, EHP 15.5k."
+      }
+    ],
+    "dontTake": [
+      "[[Avatar of Fire]]: you deal no non-Fire damage, but the [[Blackflame]] ignite is Chaos.",
+      "[[Withering Disintegration]]: you deal no damage over time.",
+      "[[Elemental Weakness]] from the reference: 0% change in PoB2 for the Chaos ignite; its slot goes to [[Living Bomb]].",
+      "[[Overwhelming Presence]] from the reference: 0% in PoB2, costs 30 Spirit and Str 136. Optional only with spare Spirit and Strength.",
+      "[[Incinerate]] without a Fire Infusion source: no Ignited Ground, only a weak ignite.",
+      "Copying the reference jewel [[Pale Sovereign's Demand]] for damage before gem levels."
+    ]
+  },
+  "detailLevel": "full",
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "+116% Radiance damage from a top-roll Fireflower and Radiant Grief, almost no EHP gain."
   }
 }

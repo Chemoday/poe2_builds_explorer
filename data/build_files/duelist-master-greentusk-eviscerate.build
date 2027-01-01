@@ -1,0 +1,785 @@
+{
+  "ascendancy": "Duelist1",
+  "author": "PoE2 Build Atlas",
+  "description": "Stab with Engage holding Greentusk to bank Frenzy Charges, swap to two-handed swords and let Eviscerate teleport-strike every enemy around you.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon2\nTyrant Blade}}\n\n<rgb(184, 218, 241)>{54% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 60% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Intimidate enemies in your Presence on kill}\n<rgb(136, 136, 255)>{Adds 26 to 45 Physical Damage}\n<rgb(136, 136, 255)>{144% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 6 to 183 Lightning Damage}\n<rgb(136, 136, 255)>{+3 to Level of all Melee Skills}\n<rgb(136, 136, 255)>{21% increased Attack Speed}\n<rgb(136, 136, 255)>{Leeches 7.5% of Physical Damage as Life}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Greentusk\nSanctuary Sword}}\n\n<rgb(136, 136, 255)>{Grants Skill: Parry}\n<rgb(136, 136, 255)>{Parried lasts for an additional +2 second}\n<rgb(136, 136, 255)>{Adds 10 to 17 Physical Damage}\n<rgb(136, 136, 255)>{12% increased Attack Speed}\n<rgb(136, 136, 255)>{+15 to Dexterity}\n<rgb(136, 136, 255)>{Engage applies Parried on Hit while in Off-hand}\n<rgb(136, 136, 255)>{Hits do not remove the Parried Debuff while in your Main Hand}\n<rgb(136, 136, 255)>{All Hits count as Consuming the Parried Debuff while in your Main Hand}",
+      "inventory_id": "Offhand2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Blood Price\nFierce Greathelm}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{90% increased Armour}\n<rgb(136, 136, 255)>{+200 to maximum Life}\n<rgb(136, 136, 255)>{Attacks gain added Physical damage equal to 18% of their Life Cost}\n<rgb(136, 136, 255)>{Enemies in your Presence have at least 10% of Life Reserved}\n<rgb(136, 136, 255)>{Blood Magic}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Kaom's Heart\nConqueror Plate}}\n\n<rgb(136, 136, 255)>{Intimidate enemies when they Hit you}\n<rgb(136, 136, 255)>{+1500 to maximum Life}\n<rgb(136, 136, 255)>{You have no Spirit}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nHardened Bracers}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+1 to Level of all Melee Skills}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nTasalian Greaves}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{74% increased Armour}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Bestial Rage}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{5% increased maximum Life}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}\n<rgb(136, 136, 255)>{+28% to Lightning Resistance}\n<rgb(136, 136, 255)>{+13% to all Elemental Resistances}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nVitalic Ring}}\n\n<rgb(136, 136, 255)>{5% increased maximum Life}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nVitalic Ring}}\n\n<rgb(136, 136, 255)>{5% increased maximum Life}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Ryslatha's Coil\nOrnate Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{12% reduced Charm Charges used}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{40% increased Flask Life Recovery rate}\n<rgb(136, 136, 255)>{35% more maximum Physical Attack Damage}\n<rgb(136, 136, 255)>{30% less minimum Physical Attack Damage}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Potent Ultimate Life Flask of the Apprentice}}\n\n<rgb(136, 136, 255)>{71% increased Amount Recovered}\n<rgb(136, 136, 255)>{15% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Empty Roar\nCultist Greathammer}}\n\n<rgb(136, 136, 255)>{Strikes deal Splash Damage}\n<rgb(136, 136, 255)>{Adds 30 to 43 Physical Damage}\n<rgb(136, 136, 255)>{Leeches 10% of Physical Damage as Life}\n<rgb(136, 136, 255)>{16% chance to inflict Bleeding on Hit}\n<rgb(136, 136, 255)>{All Attacks count as Empowered Attacks}\n<rgb(136, 136, 255)>{Cannot use Warcries}",
+      "inventory_id": "Weapon3",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Anemic Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Lustrous Antidote Charm of the Abundant}}\n\n<rgb(136, 136, 255)>{Used when you become Poisoned}\n<rgb(136, 136, 255)>{Also grants 348 Guard}\n<rgb(136, 136, 255)>{57% increased maximum Charges}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Greentusk\nSanctuary Sword}}\n\n<rgb(136, 136, 255)>{Grants Skill: Parry}\n<rgb(136, 136, 255)>{Parried lasts for an additional +2 second}\n<rgb(136, 136, 255)>{Adds 10 to 17 Physical Damage}\n<rgb(136, 136, 255)>{12% increased Attack Speed}\n<rgb(136, 136, 255)>{+15 to Dexterity}\n<rgb(136, 136, 255)>{Engage applies Parried on Hit while in Off-hand}\n<rgb(136, 136, 255)>{Hits do not remove the Parried Debuff while in your Main Hand}\n<rgb(136, 136, 255)>{All Hits count as Consuming the Parried Debuff while in your Main Hand}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Beira's Anguish\nDousing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Ignited}\n<rgb(136, 136, 255)>{22% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nTyrant Blade}}\n\n<rgb(184, 218, 241)>{54% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 60% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{Intimidate enemies in your Presence on kill}\n<rgb(136, 136, 255)>{Adds 26 to 45 Physical Damage}\n<rgb(136, 136, 255)>{144% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 6 to 183 Lightning Damage}\n<rgb(136, 136, 255)>{+3 to Level of all Melee Skills}\n<rgb(136, 136, 255)>{21% increased Attack Speed}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(96, 192, 96)>{<b>{Sanguis Heroum\nStaunching Charm}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}\n<rgb(136, 136, 255)>{Gains 0.15 Charges per Second}\n<rgb(136, 136, 255)>{Creates Consecrated Ground on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    }
+  ],
+  "name": "Eviscerate Master at Arms: Greentusk and Two Greatswords",
+  "passives": [
+    {
+      "id": "two_handed20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes8_",
+      "weapon_set": 0
+    },
+    {
+      "id": "boosted_skills15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity30_",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed18",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles28_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed14",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes13",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes10",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee56",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks21",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1995",
+      "weapon_set": 0
+    },
+    {
+      "id": "dual_wielding3",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes7",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_giants_blood",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed1",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_iron_reflexes_",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed8",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist76",
+      "weapon_set": 0
+    },
+    {
+      "id": "boosted_skills14",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength84",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles6__",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength36",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength21",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist93",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1ThreeWeaponSetsNode_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "melee54",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks28",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1StyleSelection1",
+      "variant_effect_id": 49529,
+      "weapon_set": 0
+    },
+    {
+      "id": "armour47",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength83",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity79",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice2Notable3",
+      "variant_effect_id": 14514,
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1981",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes2",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice2Small2",
+      "weapon_set": 0
+    },
+    {
+      "id": "sword8",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength39_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity77",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength40_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles18",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed6",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength82",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour49",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength81",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice2Notable2",
+      "weapon_set": 1
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes107",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist77",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes85",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength41",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity76",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles21_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength70",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes108",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks20",
+      "weapon_set": 0
+    },
+    {
+      "id": "boosted_skills3",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee23_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength85",
+      "weapon_set": 0
+    },
+    {
+      "id": "sword1",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes12",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes112",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes106",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength42",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed7",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist105",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist74",
+      "weapon_set": 0
+    },
+    {
+      "id": "dual_wielding2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "id": "melee19",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength37",
+      "weapon_set": 0
+    },
+    {
+      "id": "dual_wielding1",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour48",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee21",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity69",
+      "weapon_set": 0
+    },
+    {
+      "id": "sword7_",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1974",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire9_",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes109",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity13",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice2Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire1",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour46",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice1Small2",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes14",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee55",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes1",
+      "weapon_set": 0
+    },
+    {
+      "id": "vampire4",
+      "weapon_set": 0
+    },
+    {
+      "id": "marauder_brute_notable1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes30_",
+      "weapon_set": 0
+    },
+    {
+      "id": "melee37_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice1Notable2",
+      "weapon_set": 3
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength38",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes18",
+      "weapon_set": 0
+    },
+    {
+      "id": "dual_wielding5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice3Notable3",
+      "weapon_set": 2
+    },
+    {
+      "id": "duelist52",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes7",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks22",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice1Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed17",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity75",
+      "weapon_set": 0
+    },
+    {
+      "id": "sword11_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1StyleSelection3",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice3Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes105",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles4__",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength71",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles19",
+      "weapon_set": 0
+    },
+    {
+      "id": "boosted_skills4",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes100_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes113",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes37",
+      "weapon_set": 0
+    },
+    {
+      "id": "all_attributes15",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemEviscerate",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gem/SupportGemRageforgedTwo",
+        "Metadata/Items/Gem/SupportGemHeft",
+        "Metadata/Items/Gem/SupportGemTwofold",
+        "Metadata/Items/Gems/SupportGemHeavySwing"
+      ]
+    },
+    {
+      "additional_text": "Level 18 | Both",
+      "id": "Metadata/Items/Gems/SkillGemInfernalCry",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemFireMastery",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemSandblast",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemErodingSands",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemRendingDash",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemWindBlades"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemEngage",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gems/SupportGemProfusionTwo",
+        "Metadata/Items/Gems/SupportGemLunarBombardment",
+        "Metadata/Items/Gem/SupportGemAncestralCallTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gems/SkillGemAscendancyBloodOfTheArena",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPhysicalMastery"
+      ]
+    }
+  ]
+}

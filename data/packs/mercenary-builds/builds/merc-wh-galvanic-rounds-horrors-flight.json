@@ -3,8 +3,8 @@
   "id": "merc-wh-galvanic-rounds-horrors-flight",
   "legacyId": null,
   "kind": "build",
-  "title": "Galvanic Rounds + Horror's Flight + Belmund's Bandolier",
-  "short": "Chaining Lightning bolts Shock packs while Witchhunter culls feed Horror's Flight Chaos damage and Belmund's grants free-ammo windows.",
+  "title": "Galvanic Rounds Witchhunter: Stormblast Bolts Crossbow Build",
+  "short": "Load Stormblast Bolts onto the pack, then fire Galvanic Rounds: their chaining Lightning beams set the charged bolts off.",
   "classes": [
     "Mercenary"
   ],
@@ -19,24 +19,29 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 5/13 run Galvanic Rounds. ExilexExile (L98, 69.2k EHP) & 석궁의봄 (L97, 25.1k EHP) lack Mageblood/Headhunter; 3 other refs wear Mageblood (excluded as starter proof). Live poe.ninja not checked.",
+  "statusNote": "Live ladder, 2027-01-01 (Softcore Trade): 323 of 1,262 Witchhunters (26%) use Galvanic Rounds; 89% of them run Herald of Thunder, 72% Stormblast Bolts, 44% wear Leopold's Applause. Horror's Flight and Belmund's Bandolier are a minority choice there. The starter is a PoB2 model (L92), not played in game; rare prices not checked.",
   "tags": [
-    "Pro Proof",
     "sc_trade",
     "Crossbow",
     "Lightning",
-    "1.0.1 Buff"
+    "Life",
+    "1.0.1"
   ],
   "referenceLinks": [
+    {
+      "label": "poe.ninja: ExilexExile",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/darkafu-7153/ExilexExile",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: AddoConq",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Lipah-1856/AddoConq",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: 석궁의봄 (Witchhunter L97)",
       "url": "https://poe.ninja/poe2/pob/34b0f",
       "kind": "pob"
-    },
-    {
-      "label": "ExilexExile (Witchhunter L98, 69.2k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/darkafu-7153/ExilexExile",
-      "kind": "ninja"
     },
     {
       "label": "석궁의봄 (Witchhunter L97, 25.1k EHP)",
@@ -51,158 +56,408 @@
   ],
   "primaryIcons": [
     "Galvanic Rounds",
+    "Stormblast Bolts",
     "Horror's Flight",
-    "Belmund's Bandolier",
-    "Ratha's Assault"
+    "Belmund's Bandolier"
   ],
   "keyUniques": [
-    "Horror's Flight",
-    "Belmund's Bandolier",
-    "Ratha's Assault"
+    "Horror's Flight"
   ],
   "entities": [
-    "Mercenary",
-    "Witchhunter",
-    "Galvanic Rounds",
-    "Horror's Flight",
     "Belmund's Bandolier",
-    "Ratha's Assault",
-    "Pitiless Killer",
-    "Judge, Jury, and Executioner",
-    "Obsessive Rituals",
     "Ceremonial Ablution",
+    "Crushing Fear",
+    "Electrocute",
+    "Elemental Focus",
+    "Elemental Penetration",
+    "Explosive Shot",
+    "Fresh Clip",
+    "Galvanic Rounds",
+    "Herald of Thunder",
+    "Horror's Flight",
+    "Judge, Jury, and Executioner",
+    "Leopold's Applause",
+    "Mercenary",
+    "Obsessive Rituals",
+    "Pitiless Killer",
+    "Projected Mirage",
     "Sorcery Ward",
-    "Shockburst Shards",
-    "Remorseless",
-    "Feel no Pain",
-    "Blur",
-    "Escape Velocity",
-    "Freedom of Movement",
-    "Battle Dance",
-    "Witchbane",
-    "Zealous Inquisition",
-    "No Mercy"
+    "Stormblast Bolts",
+    "Time of Need",
+    "Voltaic Mark",
+    "Wind Dancer",
+    "Witchhunter",
+    "Zealous Inquisition"
   ],
   "flow": [
     [
+      "[[Voltaic Mark]]",
+      "Mark a rare or boss"
+    ],
+    [
+      "Dodge Roll",
+      "Triggers the [[Projected Mirage]] volley when ready"
+    ],
+    [
+      "[[Stormblast Bolts]]",
+      "Scatter charged bolts on and around the targets"
+    ],
+    [
       "[[Galvanic Rounds]]",
-      "Chaining Lightning beams on hit (-62% mana in 1.0.1)"
+      "Beams chain into the bolts and detonate them"
     ],
     [
-      "[[Pitiless Killer]] -> [[Horror's Flight]]",
-      "Culling Strike generates Fear Incarnate + flat Chaos"
-    ],
-    [
-      "[[Belmund's Bandolier]]",
-      "25% empty-clip Reload triggers 4s infinite ammo"
+      "[[Herald of Thunder]]",
+      "Shocked kills add lightning bolts to your next hits"
     ]
   ],
   "mechanics": [
-    "In <code>1.0.0</code>, <code>Shockburst Rounds</code> was renamed to [[Galvanic Rounds]], lost <code>Cannot Shock</code>, and now emits Chaining Lightning beams on Hit; <code>1.0.1</code> cut its mana cost by ~62%.",
-    "[[Horror's Flight]] (~25 ex cached) adds Chaos attack damage and grants <code>1 Fear Incarnate</code> on Cull, pairing straight with [[Pitiless Killer]] (Culling Strike) and [[Judge, Jury, and Executioner]] (Decimating Strike).",
-    "[[Belmund's Bandolier]] (~2 ex) grants 50–75% Reload speed and a 25% chance on empty-clip Reload to fire without spending ammo for 4s. [[Ratha's Assault]] (~7.4 ex) is an optional lineage swap that reloads via Dodge Roll instead."
+    "Damage in the PoB2 starter, average per hit (not DPS): [[Galvanic Rounds]] projectile or beam about <b>21,000</b> with a full [[Fresh Clip]] bonus and about half of that without it, [[Herald of Thunder]] bolt 7,500, one [[Stormblast Bolts]] explosion 6,800. Galvanic is the main damage; Stormblast adds many overlapping explosions that PoB2 does not sum.",
+    "[[Galvanic Rounds]] projectiles convert 70% Physical to Lightning and have 400% more chance to Shock; the beam chains to 2 enemies, converts 30% and has a far lower chance to Shock, so the shot itself Shocks, not the beam. The clip has 20% less Reload speed. Use the skill again to Reload.",
+    "[[Stormblast Bolts]]: 5 bolts per clip, 3 per shot, they wait 10 s (30 active at most) and explode when a Lightning beam chains to them or a Detonator hits them.",
+    "[[Horror's Flight]] adds 19-23 to 31-37 Chaos damage to attacks, 7-17% attack speed, evasion and Dexterity. Each Cull grants 1 Fear Incarnate: 10% increased Culling Strike Threshold for 10 s, up to 20. [[Pitiless Killer]] gives the Culling Strike.",
+    "[[Horror's Flight]] vs [[Leopold's Applause]] (30 ex) in the same starter: Galvanic damage is the same within a few percent, but Horror's Flight gives about 23,000 EHP against 19,400 in PoB2. That is why it stays the starter glove although more ladder players wear Leopold's Applause.",
+    "[[Belmund's Bandolier]]: 100-150% more bolts per clip, 50-75% Reload speed, and a 25% chance on reloading an empty clip to spend no ammunition for 4 s. A rare belt cost only 1.5% damage in PoB2, which does not model the free-ammo window.",
+    "PoB2 counts [[Fresh Clip]] (1% more damage per bolt reloaded in the past 8 s) as roughly doubling the Galvanic hit, i.e. it assumes about 100 reloaded bolts. Without that bonus the hit is about half. Expect less than the number above; not verified in game.",
+    "Patches: [[Galvanic Rounds]] was Shockburst Rounds (renamed in 1.0.0, lost Cannot Shock, gained the beams); 1.0.1 cut its mana cost by about 62%. 1.0.0 lets beams detonate [[Stormblast Bolts]] and lowered the [[Sorcery Ward]] cap from 32,000 to 5,000. [[Fresh Clip]] counts the past 8 s (was 6 s). The [[Electrocute]] support no longer stops Shock.",
+    "Defences: 2,220 Life, about 23,000 EHP, Resistances 75/75/75 and Chaos 75%, maximum Physical hit about <b>5,000</b>, Chaos 19,300. [[Sorcery Ward]] holds 30% of Armour plus Evasion (cap 5,000) and with [[Ceremonial Ablution]] also takes Physical and Chaos hits. Freeze: Thawing Charm; Stun: Stone Charm; [[Time of Need]] removes Elemental Ailments; Bleeding is not covered.",
+    "Odd mods on the ladder reference (not in the starter): its crossbow has fractured damage prefixes, +5 Projectile levels and a desecrated 'Attacks Chain an additional time'; its gloves carry Thane Grannell's Rune of Mastery and Idol of Sirrius (332 ex).",
+    "Starter requirements: 106 Strength ([[Time of Need]]), 147 Dexterity ([[Projected Mirage]]), 42 Intelligence. Spirit 130 of 192: [[Projected Mirage]], [[Wind Dancer]], [[Herald of Thunder]], [[Time of Need]]; [[Sorcery Ward]] costs none."
   ],
   "caveats": [
-    "Non-chase refs rely on [[Obsessive Rituals]] + [[Ceremonial Ablution]] (Sorcery Ward takes Phys/Chaos Hits) to offset 50% less Armour/Evasion; rare crossbow & defensive suffixes are unpriced.",
-    "3 of 5 ladder refs use <code>Mageblood</code> / <code>Kalandra's Touch</code> — treat only <code>ExilexExile</code> / <code>석궁의봄</code> as starter-adjacent proof; not verified in PoB2.",
-    "Do not take [[Obsessive Rituals]] alone. Wait until you can also take [[Ceremonial Ablution]], or 50% less Armour and Evasion leaves you open to Physical and Chaos hits.",
-    "[[Ratha's Assault]] disables normal Reload: bolts load only when you Dodge Roll. That breaks setups that Reload while standing, such as [[Belmund's Bandolier]] and [[Fresh Clip]]."
+    "Take [[Obsessive Rituals]] only together with [[Ceremonial Ablution]]: 50% less Armour and Evasion alone leaves you open.",
+    "The starter has no Bleeding answer: swap the Silver Charm for a Staunching Charm or roll reduced Bleeding duration on the body armour.",
+    "Physical maximum hit is about 5,000: do not stand in heavy slams.",
+    "[[Crushing Fear]], granted by [[Horror's Flight]], needs a Quarterstaff and does nothing here.",
+    "Never put [[Elemental Focus]] on [[Galvanic Rounds]]: no ailments means no Shock and no Herald of Thunder.",
+    "Bosses give no kills: Herald of Thunder and Fear Incarnate do little there, and Culling a Unique works only below 5% Life before the threshold bonus."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 4,
+    "surv": 3,
     "clear": 4,
     "boss": 3,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "merc-hunt-discovery-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-galvanic-rounds-horrors-flight.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/merc-wh-galvanic-rounds-horrors-flight.txt",
+    "buildFile": "merc-wh-galvanic-rounds-horrors-flight.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Galvanic Rounds",
+        "role": "Main damage and detonator",
+        "meta": "Weapon set 1. About 21,000 per hit with full Fresh Clip, about half without",
+        "coreGems": [
+          "Elemental Penetration",
+          "Rapid Attacks II",
+          "Deliberation",
+          "Fresh Clip",
+          "Elemental Armament II"
+        ],
+        "altGems": [
+          "Heavy Projectiles II",
+          "Electrocute"
+        ],
+        "notes": "[[Elemental Penetration]]: ignores part of enemy Resistance (about 30% more hit than Heavy Projectiles II in PoB2). [[Rapid Attacks II]]: 20% Attack Speed. [[Deliberation]]: 20% more damage, but 30% more movement penalty while shooting. [[Fresh Clip]]: damage for recently reloaded bolts. [[Elemental Armament II]]: 25% more Elemental Attack damage."
+      },
+      {
+        "name": "Stormblast Bolts",
+        "role": "Charged bolts for the beams to set off",
+        "meta": "Load, fire at the pack or under the boss, swap to Galvanic",
+        "coreGems": [
+          "Elemental Armament II",
+          "Concentrated Area",
+          "Heavy Projectiles II",
+          "Deliberation",
+          "Electrocute"
+        ],
+        "altGems": [
+          "Magnified Area II"
+        ],
+        "notes": "[[Concentrated Area]]: 30% more area damage, but half the area: swap it out for mapping if bolts miss packs. [[Heavy Projectiles II]]: 15% more, 30% slower projectiles. [[Electrocute]]: builds Electrocution for the Mark. [[Deliberation]]: 20% more, slower movement."
+      },
+      {
+        "name": "Herald of Thunder",
+        "role": "Pack clear",
+        "meta": "30 Spirit",
+        "coreGems": [
+          "Elemental Focus",
+          "Magnified Area II",
+          "Elemental Armament II",
+          "Lightning Attunement",
+          "Living Lightning II"
+        ],
+        "altGems": [],
+        "notes": "[[Elemental Focus]] is safe here: the bolts never Shock anyway. [[Lightning Attunement]]: 25% extra Lightning, less Cold and Fire (none used). [[Magnified Area II]]: 45% area. [[Living Lightning II]]: extra living bolts, up to 8."
+      },
+      {
+        "name": "Voltaic Mark",
+        "role": "Boss buff",
+        "meta": "Cooldown 0.5 s, 79 mana at level 20",
+        "coreGems": [
+          "Eternal Mark",
+          "Prolonged Duration II",
+          "Charged Mark",
+          "Mobility",
+          "Mark of Siphoning II"
+        ],
+        "altGems": [],
+        "notes": "When the marked enemy is Electrocuted you gain a 10 s buff: 30% of damage as extra Lightning. Galvanic has no Electrocute support, so Stormblast and Mirage build it. [[Eternal Mark]] keeps the Mark for the first activation. [[Mark of Siphoning II]] leeches from Physical damage only and does little here. The buff is not in the PoB2 numbers."
+      },
+      {
+        "name": "Projected Mirage",
+        "role": "Free extra volley",
+        "meta": "60 Spirit; dodge roll triggers it",
+        "coreGems": [
+          "Explosive Shot",
+          "Prolonged Duration II",
+          "Cooldown Recovery II",
+          "Electrocute",
+          "Multishot II"
+        ],
+        "altGems": [],
+        "notes": "[[Multishot II]] adds 2 projectiles at 25% less damage. Cooldown and trigger rate are not modelled."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Evasion and knockback",
+        "meta": "30 Spirit",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Evasion stages that burst when you are hit. The reference's Her Declaration (about 188 div) is left out."
+      },
+      {
+        "name": "Time of Need",
+        "role": "Removes curses and Elemental Ailments",
+        "meta": "30 Spirit, Strength 106",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Periodic heal and cleanse."
+      },
+      {
+        "name": "Sorcery Ward",
+        "role": "Barrier from Obsessive Rituals",
+        "meta": "No Spirit",
+        "coreGems": [
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "The reference also uses Uhtred's Omen (about 12 div); not needed."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Crossbow",
+        "tier": "first buy",
+        "choice": "Siege Crossbow: high % Physical, flat Physical and Lightning, +3 Projectile Skill levels, Attack Speed; 2x Greater Iron Rune (3 ex each)",
+        "alt": "+5 Projectile levels, Saqawal's Rune of the Sky",
+        "notes": "Biggest damage slot. Rare price not checked."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "core",
+        "choice": "[[Horror's Flight]] (26 ex, Dexterity 76)",
+        "alt": "[[Leopold's Applause]] (30 ex)",
+        "notes": "Buy a plain copy; the reference's is corrupted with runes. With Leopold's Applause fix Dexterity."
+      },
+      {
+        "slot": "Belt",
+        "tier": "core, cheap",
+        "choice": "[[Belmund's Bandolier]] (1 ex)",
+        "alt": "Rare Life and Resistance belt",
+        "notes": "Charm Slots roll 1-3: with three charms buy a 2+ roll."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "rare",
+        "choice": "Slipstrike Vest: Life, Spirit (about +52), Evasion, Fire, Cold and Chaos Resistance; Greater Glacial Runes (2 ex)",
+        "alt": "48% reduced Bleeding duration",
+        "notes": "Needs Dexterity 121."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "rare",
+        "choice": "Trapper Hood: Life, Evasion, Fire, Lightning and Chaos Resistance",
+        "alt": "",
+        "notes": ""
+      },
+      {
+        "slot": "Boots",
+        "tier": "rare",
+        "choice": "25% movement speed, Life, Lightning, Cold and Chaos Resistance",
+        "alt": "",
+        "notes": ""
+      },
+      {
+        "slot": "Amulet",
+        "tier": "rare",
+        "choice": "Gold Amulet: +40 Spirit, Life, +1 Projectile Skills, Attributes, all Resistances; anoint The Soul Meridian (Envy, Disgust, Fear)",
+        "alt": "+3 Projectile Skills",
+        "notes": "The Spirit here and on the body carries Projected Mirage."
+      },
+      {
+        "slot": "Rings",
+        "tier": "rare",
+        "choice": "Life, flat Lightning to attacks, Fire and Chaos Resistance, Strength, Lightning Resistance",
+        "alt": "",
+        "notes": ""
+      },
+      {
+        "slot": "Jewels",
+        "tier": "later",
+        "choice": "Rares: Crossbow damage, Elemental damage, Attack Speed, Reload speed",
+        "alt": "[[Heart of the Well]] (50 ex), [[Against the Darkness]] (805 ex), [[Prism of Belief]] with +3 Galvanic Rounds",
+        "notes": "Cached unique prices are for bad rolls. The reference's Megalomaniac and Pale Sovereign's Demand (10 div) are corrupted extras."
+      },
+      {
+        "slot": "Charms and flasks",
+        "tier": "cheap",
+        "choice": "Thawing Charm, Stone Charm, Silver Charm; Life and Mana flasks",
+        "alt": "Staunching Charm",
+        "notes": "The reference's Rite of Passage (about 209 div) and The Fall of the Axe (394 ex) are left out."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early (distance from the Mercenary start)",
+        "goal": "Projectile damage and evasion.",
         "nodes": [
           {
             "name": "Remorseless",
             "distance": "d=5",
-            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
-          },
-          {
-            "name": "Feel no Pain",
-            "distance": "d=7",
-            "note": "20% increased Armour and Evasion Rating / 20% increased Stun Threshold"
+            "note": "15% Projectile Damage, Stun near you, Strength and Dexterity"
           },
           {
             "name": "Blur",
             "distance": "d=9",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
-          },
-          {
-            "name": "Escape Velocity",
-            "distance": "d=15",
-            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
-          },
-          {
-            "name": "Freedom of Movement",
-            "distance": "d=15",
-            "note": "20% increased Evasion Rating / 5% reduced Movement Speed Penalty from using Skills while moving / 10% reduced Slowing Potency of Debuffs on …"
-          },
-          {
-            "name": "Battle Dance",
-            "distance": "d=17 · Anoint",
-            "note": "Anoint: Disgust → Envy → Envy — 5% increased Movement Speed Penalty from using Skills while moving / 35% increased Attack Damage while moving"
+            "note": "20% Evasion, 4% movement speed, +10 Dexterity"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (석궁의봄, Witchhunter L97)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b0f): 273,137 Combined DPS, 25,149 EHP (2,734 Life / 76 ES, 164 Spirit).",
+        "stage": "Maps",
+        "goal": "Elemental damage and reload.",
         "nodes": [
           {
-            "name": "Witchbane",
-            "distance": "Ascendancy",
-            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+            "name": "Catalysis",
+            "distance": "d=16",
+            "note": "20% Elemental Attack damage; 5% of Physical taken as random element"
           },
           {
-            "name": "Zealous Inquisition",
-            "distance": "Ascendancy",
-            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+            "name": "Harness the Elements",
+            "distance": "d=17",
+            "note": "20% damage per Elemental Ailment type on the enemy"
           },
           {
-            "name": "No Mercy",
-            "distance": "Ascendancy",
-            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+            "name": "Reusable Ammunition",
+            "distance": "d=18",
+            "note": "30% chance not to spend bolts if reloaded recently"
           },
+          {
+            "name": "Full Salvo",
+            "distance": "d=21",
+            "note": "25% Crossbow damage per ammunition type fired recently: Galvanic plus Stormblast"
+          },
+          {
+            "name": "Conductive Embrace",
+            "distance": "d=23",
+            "note": "+10% Lightning Resistance"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "Culling first, then the Ward pair.",
+        "nodes": [
           {
             "name": "Pitiless Killer",
             "distance": "Ascendancy",
-            "note": "Allocated on 석궁의봄 (Galvanic Rounds)."
+            "note": "Culling Strike; 82% of ladder Galvanic players"
+          },
+          {
+            "name": "Judge, Jury, and Executioner",
+            "distance": "Ascendancy",
+            "note": "Decimating Strike; 36%. Zealous Inquisition (47%) is the clear alternative: 10% chance for kills to explode for 100% Life"
+          },
+          {
+            "name": "Obsessive Rituals",
+            "distance": "Ascendancy",
+            "note": "50% less Armour and Evasion, grants Sorcery Ward; 93%"
+          },
+          {
+            "name": "Ceremonial Ablution",
+            "distance": "Ascendancy",
+            "note": "Ward also takes Physical and Chaos hits; 89%"
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Do not path into",
+        "goal": "Keystones near the route that break or weaken the build.",
         "nodes": [
           {
-            "name": "Remorseless",
-            "distance": "d=5",
-            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+            "name": "Avatar of Fire",
+            "distance": "d=20",
+            "note": "No non-Fire damage: no Shock, no Herald of Thunder"
+          },
+          {
+            "name": "Oasis",
+            "distance": "d=14",
+            "note": "No Charms"
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15",
+            "note": "Converts Evasion to Armour; not needed"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any crossbow with high damage; level Crossbow Shot, take Galvanic Rounds (gem level 15 requirement) and Herald of Thunder; Stormblast Bolts from level 42.",
+        "result": "Watch Dexterity. Use Galvanic for packs until Stormblast is available."
+      },
+      {
+        "tier": "Map entry (under 1 div in uniques and runes)",
+        "items": "Horror's Flight 26 ex, Belmund's Bandolier 1 ex, runes about 14 ex (poe2scout cache, 2027-01-01), plus rare crossbow, armour and jewellery (prices not checked). Buy the crossbow first.",
+        "result": "Cap Fire, Cold and Lightning at 75%, reach 147 Dexterity and 106 Strength, 130 Spirit to run all four Spirit skills."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Against the Darkness 805 ex (2.3 div), Heart of the Well from 50 ex, then a better crossbow. Heart of the Well with good rolls costs more than the cache shows.",
+        "result": "Damage and Resistance gains depend on the rolls; not measured separately."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Crossbow with +5 Projectile Skill levels, amulet with +3, Saqawal's Rune of the Sky (23 ex), Prism of Belief with +3 Galvanic Rounds, plus the jewels above. Rare and good-roll prices are not checked, so the total may differ.",
+        "result": "PoB2: Galvanic hit about +108% (to about 43,700), EHP about 24,200."
+      }
+    ],
+    "dontTake": [
+      "[[Avatar of Fire]]: you deal no non-Fire damage, so no Shock and no Herald of Thunder.",
+      "[[Ratha's Assault]]: no normal Reload, bolts load only on Dodge Roll, which breaks Belmund's Bandolier and Fresh Clip.",
+      "[[Elemental Focus]] on [[Galvanic Rounds]]: no Shock.",
+      "[[Crushing Fear]] gear plans: Quarterstaff only.",
+      "The reference's [[Crossbow Shot]] links: dead weight with Galvanic Rounds.",
+      "Weapon set 2 passive points (such as Electrocution): the starter never swaps sets."
+    ]
+  },
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Better crossbow, amulet levels and jewels about double the hit; rare prices not checked."
   }
 }

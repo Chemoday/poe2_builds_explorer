@@ -3,14 +3,13 @@
   "id": "druid-shaman-flameblast-ignite",
   "legacyId": null,
   "kind": "build",
-  "title": "Flameblast Ignite: Cooldown-Free 1.0.0 + Searing Touch (Shaman, 11%)",
-  "short": "With no cooldown on Flameblast, channel huge Ignite stages scaled by The Searing Touch while Radiant Grief clears packs.",
+  "title": "Flameblast Ignite Shaman: The Searing Touch and Radiant Grief",
+  "short": "Hold Flameblast to full stages and release one huge Ignite that spreads through packs while Radiant Grief burns nearby enemies.",
   "classes": [
     "Druid"
   ],
   "ascendancies": [
-    "Shaman",
-    "Oracle"
+    "Shaman"
   ],
   "category": "popular",
   "secondaryCategories": [
@@ -19,10 +18,9 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "League Meta in builds.sqlite (5/46 Shaman sc_trade = 10.9%, 3 non-chase med EHP 10,008, DPS 41k–95k; + 1/16 Oracle sc_trade Poppsies). Two Mageblood/Kalandra's Touch refs excluded from starter proof.",
+  "statusNote": "poe.ninja, Softcore Trade, 2027-01-01: Flameblast with Solerai's Radiance is 941 of 4,925 Shamans (19%); with The Searing Touch 267 (5.4%). Most of the 941 use a Wand and Buckler (47%), not a Staff (27%): the Searing Touch starter here hits harder in PoB2, the Wand + Sunsplinter swap is tankier. Trade2 and rare prices not checked; not tested in game.",
   "tags": [
     "League Meta",
-    "Pro Proof",
     "Ignite",
     "Fire",
     "1.0.0 Buff"
@@ -30,84 +28,116 @@
   "primaryIcons": [
     "Flameblast",
     "The Searing Touch",
-    "Fireflower",
-    "Radiant Grief"
-  ],
-  "keyUniques": [
-    "The Searing Touch",
-    "Fireflower",
     "Radiant Grief",
-    "Cloak of Flame",
     "Solerai's Radiance"
   ],
-  "entities": [
-    "Druid",
-    "Shaman",
-    "Oracle",
-    "Flameblast",
+  "keyUniques": [
+    "Radiant Grief",
     "The Searing Touch",
     "Fireflower",
-    "Radiant Grief",
-    "Cloak of Flame",
     "Solerai's Radiance",
-    "Sunsplinter",
-    "The Whispering Ice",
-    "Sacrosanctum",
-    "Blackflame",
-    "Blackflame Covenant",
-    "Mind Over Matter",
-    "Whispers of Doom",
-    "Sacred Flow",
-    "Wisdom of the Maji",
-    "Reactive Growth",
+    "Cloak of Flame",
+    "Sunsplinter"
+  ],
+  "entities": [
+    "All Natural",
     "Avatar of Evolution",
-    "Turning of the Seasons",
-    "Searing Flame III",
-    "Ignite III",
+    "Blasphemy",
+    "Blazing Glare",
+    "Blood Magic",
     "Burgeon II",
+    "Burnout",
+    "Cannibalism I",
+    "Cloak of Flame",
+    "Concentrated Area",
     "Considered Casting",
     "Controlled Destruction",
-    "Swift Affliction II",
-    "Concentrated Area",
-    "Wildfire",
-    "Bringer of the Apocalypse",
-    "Burn Away",
-    "All Natural",
+    "Cooldown Recovery II",
+    "Druid",
+    "Elemental Focus",
+    "Elemental Weakness",
+    "Expanse",
+    "Fire Attunement",
+    "Fire Exposure",
+    "Fire Mastery",
+    "Fireflower",
     "Firestarter",
+    "Flameblast",
+    "Frost Bomb",
+    "Heart of the Well",
+    "Hourglass",
+    "Ignite III",
+    "Long Fuse II",
+    "Magnified Area II",
+    "Mana Remnants",
+    "Mind Over Matter",
+    "Perfect Desert Rune",
+    "Potent Exposure",
+    "Prism of Belief",
+    "Radiance",
+    "Radiant Grief",
+    "Reactive Growth",
+    "Ritualistic Curse",
+    "Sacred Flow",
+    "Scouring Flame",
+    "Searing Flame III",
+    "Shaman",
     "Slow Burn",
-    "Magnum Opus"
+    "Solar Orb",
+    "Solerai's Radiance",
+    "Sunsplinter",
+    "Swift Affliction II",
+    "Temporal Chains",
+    "The Searing Touch",
+    "The Whispering Ice",
+    "Whispers of Doom",
+    "Wisdom of the Maji",
+    "Withered",
+    "Withering Presence",
+    "Zenith II"
   ],
   "flow": [
     [
-      "[[Flameblast]] (<code>1.0.0</code>: <b>NO Cooldown!</b>)",
-      "Channel stages for massive Hit + Ignite multiplier (10% more ailment mag/stage)"
+      "Keep [[Blasphemy]] and [[Withering Presence]] on",
+      "[[Elemental Weakness]] and [[Temporal Chains]] follow you as auras; [[Radiance]] Ignites around you"
     ],
     [
-      "[[The Searing Touch]] (13 ex) + [[Fireflower]] (10 ex)",
-      "100% Flam/Ignite Mag, Ignite spread, +1–4 Fire levels"
+      "Cast [[Frost Bomb]] on a Rare or boss",
+      "Elemental Exposure before the big hit (6 s cooldown)"
     ],
     [
-      "[[Radiant Grief]] (1 ex) + [[Solerai's Radiance]] (30 ex)",
-      "Presence Blind + 80–100% faster Ignites + passive Blazing Glare clear"
+      "Hold [[Flameblast]] to 10 stages, then release",
+      "About 1.7 s per full channel (PoB2). This Ignite is the damage"
     ],
     [
-      "[[Cloak of Flame]] (12 ex) + [[Avatar of Evolution]]",
-      "50% + 15% Phys taken as Ele mitigation layer (check Chaos/HP pool!)"
+      "Move while it burns",
+      "[[The Searing Touch]] spreads the Ignite; [[Blazing Glare]] fires by itself when you are Hit and Blinds"
     ]
   ],
   "mechanics": [
-    "<code>1.0.0</code> removed [[Flameblast]]'s cooldown completely. In <code>builds.sqlite</code>, <b>5/46</b> Shaman <code>sc_trade</code> play it (<b>3 non-chase</b>: med EHP <b>10,008</b>, Spirit <b>230</b>, exported DPS <b>41.0k–94.9k</b>), plus <b>1/16</b> Oracle <code>sc_trade</code> (<i>Poppsies</i>, [[Blackflame Covenant]] + [[Blackflame]] + [[Sacrosanctum]], 9.8k EHP, 59.8k DPS).",
-    "Cheap unique core (all <code>1–30 ex</code> cached): [[The Searing Touch]] (13 ex), [[Fireflower]] (10 ex), [[Radiant Grief]] (1 ex), [[Cloak of Flame]] (12 ex), and [[Solerai's Radiance]] (30 ex). Two refs weapon-swap [[The Whispering Ice]] (5 ex) for 50–60% Exposure on Hit.",
-    "Standard links: [[Searing Flame III]], [[Ignite III]], [[Considered Casting]], [[Swift Affliction II]], [[Controlled Destruction]], [[Concentrated Area]] / [[Burgeon II]]. (Oracle variant adds [[Wildfire]] + [[Fiery Death]] for Chaos-Ignite clear.)"
+    "<b>What deals the damage (PoB2, level 92 starter, enemy Ignited, Fire-exposed and Blinded):</b> [[Flameblast]] at 10 stages hits for <b>56,826</b> and its Ignite burns for <b>451,208 per second</b>, or <b>676,812</b> with 10 [[Withered]] stacks on the enemy (5% increased damage over time taken each; [[Withering Presence]] applies them, and holding all 10 is an assumption of the PoB2 code). The other figures below assume those 10 stacks: [[Radiance]] Ignite 169,324/s, [[Solar Orb]] Ignite 66,176/s, [[Blazing Glare]] 10,161 hit and 46,653/s. Only one Ignite (the strongest) burns on an enemy in PoB2, so these do not add up. No trigger or overlap rate is included.",
+    "<b>Stages are everything:</b> each stage gives 75% more damage, up to 10. At 1 stage the same gear shows an 11,682 hit and a 151,784/s Ignite, which is <i>weaker than your own Radiance</i>. Released at full stages it is 4.9x the hit and 4.5x the Ignite.",
+    "<b>Patch 1.0.0:</b> [[Flameblast]] lost its cooldown. The extra Ailment Magnitude per stage belongs to Gemling Legionnaire's quality bonus (changed from 40% to 10% per stage), not to a Shaman.",
+    "[[The Searing Touch]]: 51-62% more Spell Fire Damage, 10-20% increased Cast Speed, 100% increased Flammability and Ignite Magnitude, Ignites spread to enemies within 1.5 m for 0.5 s.",
+    "[[Radiant Grief]] (1.0.0 rework): grants [[Radiance]], +25-35% Fire Resistance (was 15-25%), +30-50 Life; Light Radius now also raises Ignite Magnitude and Radiance area. The old free Ignite in Presence is gone. The Runemastered upgrade no longer adds 30-50% Ignite Magnitude. Removing the helmet costs 16.1% Flameblast damage in PoB2.",
+    "[[Solerai's Radiance]]: grants [[Blazing Glare]] (triggers when you are Hit, Blinds), +30-50% Fire Resistance, Ignites on Blinded targets deal damage 80-100% faster, and Blinded targets cannot inflict Damaging Ailments (your answer to Bleeding and Poison). 1.0.0c fixed its damage not growing with level.",
+    "<b>Ascendancy:</b> [[Sacred Flow]] (+40 Spirit per empty Charm slot), [[Wisdom of the Maji]] (Bonded bonuses of Runes and Idols), [[Reactive Growth]] (adapt to the highest Elemental Damage type of each Hit, 10% less Elemental Damage taken, 10% less of each type per matching Adaptation), [[Avatar of Evolution]] (5% of Physical taken as each of Fire, Cold and Lightning; Adaptations last 5 s and have double effect).",
+    "<b>Defences (PoB2):</b> 11,342 EHP, 1,890 Life + 1,361 Mana through [[Mind Over Matter]] (50% less Mana Recovery), Resistances 75/75/75 and Chaos 64%, maximum hit 6,819 Physical and 9,428 Chaos. [[Cloak of Flame]] takes 50% of Physical as Fire: without a body armour the same character drops to 8,321 EHP.",
+    "<b>Spirit:</b> 198 of 232 used by [[Blasphemy]] (two curses plus supports) and [[Withering Presence]]. The 34 left fit [[Mana Remnants]] (30 Spirit, 40% increased Mana Regeneration Rate), which 83% of ladder players in the live check run; it is not in the PoB2 code.",
+    "<b>Patch 1.0.1:</b> [[Firestarter]] now gives enemies you Ignite -15% Fire Resistance (was -5%); [[Burnout]] also gives +1 to all Fire Skills."
   ],
   "caveats": [
-    "<b>Squishy non-chase shell:</b> median non-chase EHP is only <b>10,008</b> (< 12k, <code>surv: 2</code>) with stationary channelling and [[Fireflower]] self-damage — prioritize Chaos Res, Life+Mana pool, and Phys mitigation.",
-    "[[Flameblast]] cannot use <code>Spell Echo</code> or <code>Unleash</code> (channelled stage skill). Two ladder refs wear <code>Mageblood</code>/<code>Kalandra's Touch</code> and are excluded from starter metrics."
+    "Releasing Flameblast early leaves a weak Ignite: at 1 stage it is below the Radiance Ignite.",
+    "Damage quoted with Withered assumes 10 stacks; on a fresh target expect the lower figure (451k/s).",
+    "Any equipped Charm removes 40 Spirit from [[Sacred Flow]]; the starter then cannot reserve all its skills. Leave both Charm slots empty.",
+    "Below 12k EHP and you channel in place. Freeze and Stun have no built-in answer: take reduced Freeze Duration on boots when Resistances allow.",
+    "[[Fireflower]] makes you take 100 Fire Damage each time you Ignite an enemy.",
+    "Mana is also your life pool through [[Mind Over Matter]]; mana sustain while channelling is not verified in PoB2."
   ],
   "profile": {
-    "dmg": 3,
+    "dmg": 4,
     "surv": 2,
-    "clear": 3,
+    "clear": 4,
     "boss": 3,
     "budget": 4,
     "novelty": 1
@@ -116,116 +146,321 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
-    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-flameblast-ignite.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/druid-shaman-flameblast-ignite.txt",
+    "buildFile": "druid-shaman-flameblast-ignite.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Flameblast",
+        "role": "Main damage (single target and packs)",
+        "meta": "Both weapon sets; starter uses set I. Gem level 18 in the PoB2 code.",
+        "coreGems": [
+          "Searing Flame III",
+          "Ignite III",
+          "Swift Affliction II",
+          "Considered Casting",
+          "Controlled Destruction"
+        ],
+        "altGems": [
+          "Concentrated Area",
+          "Burgeon II",
+          "Fire Mastery"
+        ],
+        "notes": "[[Searing Flame III]]: 150% more Ignite Magnitude, but 40% less Hit damage. [[Ignite III]]: 50% more Flammability, Ignite deals damage 30% faster. [[Swift Affliction II]]: 30% more ailment Magnitude, shorter Ignite. [[Considered Casting]]: 35% more damage, 15% less Cast Speed (slower stages). [[Controlled Destruction]]: 30% more Hit damage, no Critical Hits (this build does not use them). PoB2 swaps: [[Concentrated Area]] instead of Controlled Destruction +11.9% but 50% less area (boss swap); [[Burgeon II]] instead -13.9%; [[Fire Mastery]] instead of Swift Affliction -10.7%, instead of Searing Flame -23.3%."
+      },
+      {
+        "name": "Radiance",
+        "role": "Passive burn around you (from Radiant Grief)",
+        "meta": "Helmet skill, both sets. Level 19 in the PoB2 code.",
+        "coreGems": [
+          "Magnified Area II",
+          "Fire Attunement",
+          "Ignite III",
+          "Scouring Flame",
+          "Fire Mastery"
+        ],
+        "altGems": [],
+        "notes": "Clears what stands near you. [[Magnified Area II]]: 45% more area. [[Fire Attunement]]: 25% extra Fire, 50% less Cold and Lightning (you use neither). [[Ignite III]]: more Flammability, faster Ignite. [[Scouring Flame]]: 50% more Ignite Magnitude; it also adds an extra cost. [[Fire Mastery]]: +1 level."
+      },
+      {
+        "name": "Blazing Glare",
+        "role": "Triggered Blind and Fire nova (from Solerai's Radiance)",
+        "meta": "Belt skill, fires when you are Hit (1 s base cooldown, 0.73 s in PoB2).",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Magnified Area II",
+          "Zenith II",
+          "Fire Exposure",
+          "Ignite III"
+        ],
+        "altGems": [],
+        "notes": "Its job is Blind and Exposure, not damage. [[Fire Exposure]] adds Exposure on Ignite; [[Cooldown Recovery II]] makes it trigger more often. [[Zenith II]] works only above 90% Mana, and with [[Mind Over Matter]] a Hit drains Mana, so treat it as a dead link you can swap."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse auras",
+        "meta": "Spirit: 60 per curse before supports. Both sets.",
+        "coreGems": [
+          "Elemental Weakness",
+          "Temporal Chains",
+          "Heightened Curse",
+          "Ritualistic Curse",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Use [[Elemental Weakness]] at level 19 and [[Temporal Chains]] at 18+: at level 17 curses stop working on enemies above level 78. Two curses need [[Whispers of Doom]]. [[Ritualistic Curse]] gives 50% more area, later activation. Removing both curses costs 26.5% Flameblast damage in PoB2."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure for Rares and bosses",
+        "meta": "6 s cooldown. Level 19.",
+        "coreGems": [
+          "Potent Exposure",
+          "Magnified Area II",
+          "Rapid Casting II",
+          "Long Fuse II"
+        ],
+        "altGems": [],
+        "notes": "Exposure 30%, rising by 2% per pulse to 50%; [[Potent Exposure]] adds 30% effect. [[Long Fuse II]] delays and strengthens the detonation (you want the pulses). Level 17 stops working above enemy level 78."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Wither aura",
+        "meta": "30 Spirit.",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Cannibalism I"
+        ],
+        "altGems": [],
+        "notes": "Withered makes enemies take 5% more increased damage over time per stack, up to 10, so it raises your Ignite (up to +50% in PoB2 at 10 stacks). [[Cannibalism I]]: 2% Life on kill. Keep it before adding other Spirit skills."
+      },
+      {
+        "name": "Solar Orb",
+        "role": "Optional (comes with The Searing Touch)",
+        "meta": "Weapon set I only.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Unsupported on the reference player. Its 66,176/s Ignite is below Radiance, so it is not part of the rotation."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Helmet",
+        "tier": "core",
+        "choice": "[[Radiant Grief]] (2 ex, 2027-01-01)",
+        "alt": "none",
+        "notes": "Buy first: a free Fire skill from level 30. Needs Dex 25. Greater Storm Rune."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "core",
+        "choice": "[[The Searing Touch]] (7 ex) with 3x Greater Desert Rune",
+        "alt": "Rare Wand (+3 Fire Spell Skills, spell damage, extra Fire, cast speed) + [[Sunsplinter]] (38.5 ex)",
+        "notes": "Starter staff, weapon set I. Wand + Sunsplinter: EHP 11,342 to 15,986, Flameblast -16.7% (-6.5% with Concentrated Area). Sunsplinter needs Dex 83 and now gives +2/+1/+1 Fire/Cold/Lightning at random. Wand price not checked."
+      },
+      {
+        "slot": "Belt",
+        "tier": "core",
+        "choice": "[[Solerai's Radiance]] (35 ex)",
+        "alt": "Rare belt loses Blazing Glare and Blind",
+        "notes": "Keep its Charm slots empty (Sacred Flow)."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "core",
+        "choice": "[[Fireflower]] (59.9 ex) anointed with Chakra of Sight",
+        "alt": "Magnum Opus anoint (-6.1% damage in PoB2)",
+        "notes": "+1-4 Fire Skills, 10-15 Spirit; the cached price is a cheap roll. Chakra of Sight: Despair, Despair, Disgust; 30% Light Radius and you cannot be Blinded."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "core",
+        "choice": "[[Cloak of Flame]] (18 ex) with Glacial and Storm runes",
+        "alt": "Rare body armour (loses the Physical-to-Fire conversion)",
+        "notes": "50% of Physical taken as Fire, 30-50% reduced Ignite Duration on you. Needs Int 37."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "starter rare",
+        "choice": "Life, Mana, Cold, Lightning and Chaos Resistance",
+        "alt": "Rarity or ailment damage once capped",
+        "notes": "Rare price not checked."
+      },
+      {
+        "slot": "Boots",
+        "tier": "starter rare",
+        "choice": "25% Movement Speed, Life, Mana, Cold, Lightning, Chaos Resistance",
+        "alt": "48% reduced Freeze Duration",
+        "notes": "The PoB2 base (Runeforged Bold Sabatons) needs Str 45 and Dex 45. Rare price not checked."
+      },
+      {
+        "slot": "Ring 1",
+        "tier": "starter rare",
+        "choice": "Amethyst Ring: Life, Mana, Fire Damage, Chaos and Cold Resistance, Intelligence",
+        "alt": "Light Radius and Mana Regeneration",
+        "notes": "Int matters: level 19 Elemental Weakness needs 147."
+      },
+      {
+        "slot": "Ring 2",
+        "tier": "starter rare",
+        "choice": "Pearl Ring: Life, Mana, Fire Damage, Lightning Resistance, Cast Speed, Dexterity",
+        "alt": "Light Radius roll (raises Ignite Magnitude with Radiant Grief)",
+        "notes": "Dexterity also enables Sunsplinter later."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "upgrade",
+        "choice": "Empty in the starter",
+        "alt": "[[Prism of Belief]] with +1 Flameblast, [[Heart of the Well]] (50 ex, random mods)",
+        "notes": "The reference jewels add 15% Flameblast damage. A good Prism roll is not priced in the cache."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Core",
+        "goal": "Take these first; distances are steps from the Druid start.",
         "nodes": [
-          {
-            "name": "Burn Away",
-            "distance": "d=10",
-            "note": "15% increased Fire Damage / Damage Penetrates 10% Fire Resistance / 10% increased Ignite Magnitude"
-          },
           {
             "name": "Mind Over Matter",
             "distance": "d=13",
-            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+            "note": "All damage is taken from Mana before Life; 50% less Mana Recovery Rate"
           },
           {
             "name": "All Natural",
             "distance": "d=14",
-            "note": "30% increased Elemental Damage / +5% to all Elemental Resistances"
+            "note": "+5% all Elemental Resistances, 30% increased Elemental Damage"
           },
           {
             "name": "Firestarter",
             "distance": "d=14",
-            "note": "80% increased Flammability Magnitude / Enemies Ignited by you have -5% to Fire Resistance"
+            "note": "80% increased Flammability; Ignited enemies -15% Fire Resistance (1.0.1)"
           },
           {
             "name": "Slow Burn",
             "distance": "d=14",
-            "note": "20% increased Ignite Magnitude / 20% increased Ignite Duration on Enemies"
-          },
-          {
-            "name": "Magnum Opus",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Ferocity → Despair → Isolation — Charms applied to you have 100% increased Effect per empty Charm slot"
+            "note": "20% increased Ignite Magnitude and Duration"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (TrueDruidSaren, Shaman L95)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b03): 16,766 EHP (1,804 Life / 451 ES, 122 Spirit).",
+        "stage": "Level 92 tree (in the PoB2 code)",
+        "goal": "Adds curses, auras and fire levels.",
         "nodes": [
+          {
+            "name": "Whispers of Doom",
+            "distance": "d=19",
+            "note": "Second curse, double activation delay"
+          },
+          {
+            "name": "Burnout",
+            "distance": "d=24",
+            "note": "+1 to all Fire Skills (1.0.1), Ignites deal damage 15% faster"
+          },
+          {
+            "name": "Stripped Defences",
+            "distance": "d=15",
+            "note": "Your Exposure lowers Resistances by 5% more"
+          },
+          {
+            "name": "Lone Warrior",
+            "distance": "d=15",
+            "note": "Aura Skills 14% increased Magnitudes; your auras do not affect allies"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "Four notables, as on the reference player.",
+        "nodes": [
+          {
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "+40 Spirit per empty Charm slot"
+          },
           {
             "name": "Wisdom of the Maji",
             "distance": "Ascendancy",
-            "note": "Allocated on TrueDruidSaren (Flameblast)."
+            "note": "Bonded bonuses on Runes and Idols"
           },
           {
             "name": "Reactive Growth",
             "distance": "Ascendancy",
-            "note": "Allocated on TrueDruidSaren (Flameblast)."
+            "note": "Elemental adaptation"
           },
           {
             "name": "Avatar of Evolution",
             "distance": "Ascendancy",
-            "note": "Allocated on TrueDruidSaren (Flameblast)."
-          },
-          {
-            "name": "Turning of the Seasons",
-            "distance": "Ascendancy",
-            "note": "Allocated on TrueDruidSaren (Flameblast)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Burn Away",
-            "distance": "d=10",
-            "note": "15% increased Fire Damage / Damage Penetrates 10% Fire Resistance / 10% increased Ignite Magnitude"
+            "note": "Physical taken as Elemental; double Adaptation effect"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Radiant Grief]] from level 30, [[Cloak of Flame]] from 30, [[Solerai's Radiance]] from 45, [[Fireflower]] from 52, [[The Searing Touch]] once you can equip it. All five: about 122 ex (0.35 div, cache 2027-01-01; cached prices are cheap rolls).",
+        "result": "Flameblast unlocks at level 53; until then lean on Radiance and another Fire skill (levelling setup not verified)."
+      },
+      {
+        "tier": "Map entry",
+        "items": "Searing Touch + 3x Greater Desert Rune (1 ex each), rares with Life, Mana and Resistances (price not checked), full links, curses at gem level 18+.",
+        "result": "Reach 75/75/75 Resistance, Int 147, Str 45, Dex 45. PoB2: 11,342 EHP, 451,208/s Ignite at full stages, 676,812/s with 10 Withered stacks."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Sunsplinter]] (38.5 ex) + a rare Fire wand (price not checked), better Life and Chaos Resistance rares. Keep the staff if you prefer damage.",
+        "result": "PoB2 with the tested wand: 15,986 EHP, Flameblast -16.7% against the staff. Check Dex 83 for the buckler."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Prism of Belief]] with +1 Flameblast, [[Heart of the Well]], better ring. Perfect Desert Runes last (683 ex each in the cache; only +3.8%). Total price not verified.",
+        "result": "PoB2 for the staff with Perfect Runes, reference jewels and ring: +16.6% damage, 11,899 EHP."
+      }
+    ],
+    "dontTake": [
+      "[[Blood Magic]] (d=14): removes Mana and breaks the Mind Over Matter defence.",
+      "[[Elemental Focus]] on Flameblast: Supported Skills cannot inflict Elemental Ailments, so no Ignite.",
+      "[[Hourglass]] or [[Expanse]] on Flameblast: they add a long cooldown to a skill that just lost it.",
+      "Charms: each one costs 40 Spirit from [[Sacred Flow]].",
+      "[[Perfect Desert Rune]] as an early buy: 683 ex each for +3.8% damage.",
+      "Gear on the reference players that the starter does not assume: corrupted items, catalysts, crafted and fractured mods (for example 60% increased effect of Socketed Augment Items on gloves).",
+      "[[The Whispering Ice]] swap: its skills and Exposure are on weapon set II and do nothing for a set I Flameblast rotation."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Fire_Marshal_LKD",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/xMcNASTYxKILLAx-8639/Fire_Marshal_LKD",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: DryadicBlasting",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/radi2god-5756/DryadicBlasting",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: TrueDruidSaren",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/N7%20Saren-8661/TrueDruidSaren",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: TrueDruidSaren (Shaman L95)",
       "url": "https://poe.ninja/poe2/pob/34b03",
       "kind": "pob"
     },
     {
-      "label": "TrueDruidSaren (Shaman L95, 16.8k EHP, 94.9k DPS)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/N7%20Saren-8661/TrueDruidSaren",
-      "kind": "ninja"
-    },
-    {
-      "label": "Fire_Marshal_LKD (Shaman L93, 10.0k EHP, 41.0k DPS)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/xMcNASTYxKILLAx-8639/Fire_Marshal_LKD",
-      "kind": "ninja"
-    },
-    {
-      "label": "DryadicBlasting (Shaman L94, 9.0k EHP, 88.9k DPS)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/radi2god-5756/DryadicBlasting",
-      "kind": "ninja"
-    },
-    {
       "label": "Poppsies (Oracle L96, Blackflame, 9.8k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/MGJanes-6204/Poppsies",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The tested upgrades add about 17% damage and little EHP."
+  }
 }

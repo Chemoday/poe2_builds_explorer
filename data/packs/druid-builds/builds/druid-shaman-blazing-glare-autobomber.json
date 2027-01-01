@@ -3,8 +3,8 @@
   "id": "druid-shaman-blazing-glare-autobomber",
   "legacyId": null,
   "kind": "build",
-  "title": "Blazing Glare Autobomber: Solerai's Radiance + Fireflower (Shaman, 17%)",
-  "short": "Radiant Grief Ignites nearby foes, Fireflower hits you for Fire, and Solerai's Radiance triggers Blazing Glare novas.",
+  "title": "Radiance Ignite Shaman: Blazing Glare Autobomber Build",
+  "short": "Radiance Ignites enemies around you, Blazing Glare fires when you are hit, and Flameblast burns down bosses on your Shaman.",
   "classes": [
     "Druid"
   ],
@@ -18,91 +18,120 @@
   ],
   "round": "R1",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "League Meta in builds.sqlite (8/46 Shaman sc_trade main = 17.4%, ALL 8 non-chase; med EHP 12,373, med Spirit 292; 16/46 = 34.8% wear Solerai's Radiance overall!). Runeseeker's Call (278 div, 2/8) excluded as luxury.",
+  "status": "needs_test",
+  "statusNote": "Popular build. poe.ninja ladder, Softcore Trade, 2027-01-01: 1,383 of 4,925 Shamans (28%) use Solerai's Radiance with Blazing Glare. Among them 99% run Radiance, 89% Blazing Glare, 67% Flameblast. PoB2 starter numbers are for a level 92 character; not tested in game.",
   "tags": [
     "League Meta",
-    "Pro Proof",
     "Autobomber",
     "Ignite",
     "1.0.0c Fix"
   ],
   "primaryIcons": [
+    "Radiance",
     "Blazing Glare",
     "Solerai's Radiance",
-    "Radiant Grief",
-    "Fireflower"
+    "Flameblast"
   ],
   "keyUniques": [
-    "Solerai's Radiance",
     "Radiant Grief",
-    "Fireflower",
-    "Blueflame Bracers",
-    "Sunsplinter"
+    "Solerai's Radiance"
   ],
   "entities": [
     "Druid",
     "Shaman",
-    "Blazing Glare",
-    "Solerai's Radiance",
     "Radiant Grief",
+    "Solerai's Radiance",
     "Fireflower",
-    "Blueflame Bracers",
+    "Ashcaller",
     "Sunsplinter",
+    "Radiance",
+    "Blazing Glare",
+    "Flameblast",
     "Chakra of Sight",
-    "Mind Over Matter",
-    "Eldritch Battery",
-    "Indomitable Will",
+    "Cooldown Recovery II",
+    "Fire Exposure",
+    "Elemental Weakness",
+    "Blasphemy",
+    "Mana Remnants",
+    "Elemental Conflux",
     "Sacred Flow",
+    "Unleash",
+    "Scouring Flame",
+    "Ignite III",
+    "Swift Affliction II",
+    "Fire Mastery",
+    "Fire Attunement",
+    "Wildfire",
+    "Magnified Area II",
+    "Potent Exposure",
+    "Elemental Focus",
+    "Searing Flame III",
+    "Burgeon II",
+    "Eternal Flame II",
+    "Ritualistic Curse",
+    "Clarity II",
+    "Remnant Potency",
+    "Harmonic Remnants II",
+    "Abundant Remnants II",
+    "Blueflame Bracers",
+    "Blackflame",
+    "From Nothing",
+    "Blood Magic",
+    "Cast on Elemental Ailment",
+    "Thunderstorm",
+    "Solerai's Spite",
+    "Controlled Destruction",
+    "Concentrated Area",
+    "Withering Presence",
+    "Prolonged Duration II",
+    "Chaos Mastery",
+    "Radial Force",
+    "Mind Over Matter",
+    "All Natural",
+    "Firestarter",
+    "Indomitable Will",
+    "Breath of Fire",
+    "Slow Burn",
+    "Eldritch Battery",
+    "Burnout",
     "Wisdom of the Maji",
     "Reactive Growth",
     "Avatar of Evolution",
-    "Turning of the Seasons",
-    "Cloak of Flame",
-    "Ashcaller",
-    "Collapsing Horizon",
-    "Cracklecreep",
-    "Blackflame",
-    "Runeseeker's Call",
-    "Elemental Focus",
-    "Cooldown Recovery II",
-    "Blinding Potency",
-    "Potent Exposure",
-    "Magnified Area II",
-    "Radiance",
-    "Frostflame",
-    "Vorana's Siege",
-    "Adaptation",
-    "Radial Force",
-    "All Natural"
+    "Morior Invictus",
+    "Pale Sovereign's Demand",
+    "Heart of the Well",
+    "Runeseeker's Call"
   ],
   "flow": [
     [
-      "[[Radiant Grief]] (1 ex) + [[Chakra of Sight]] anoint",
-      "<i>Radiance</i> auto-Ignites nearby foes; Light Radius scales Ignite Mag + immune to Blind!"
+      "[[Radiant Grief]]",
+      "Grants [[Radiance]]: it Ignites nearby enemies by itself. Light Radius raises Ignite Magnitude."
     ],
     [
-      "[[Fireflower]] (10 ex)",
-      "<i>Take 100 Fire Damage when you Ignite an Enemy</i> (+1–4 Fire levels!)"
+      "[[Solerai's Radiance]]",
+      "[[Blazing Glare]] triggers when you are hit and Blinds. Ignites on Blinded enemies burn 80-100% faster."
     ],
     [
-      "[[Solerai's Radiance]] (30 ex, <code>1.0.0c</code> fix)",
-      "Triggers Level 11 [[Blazing Glare]] Nova on Hit + Ignites on Blinded burn <b>80–100% faster</b>!"
+      "[[Fireflower]] + [[Chakra of Sight]]",
+      "Fire skill levels and Light Radius. You take 100 Fire Damage per Ignite."
     ],
     [
-      "[[Blueflame Bracers]] (1 ex, 5/8) / [[Sunsplinter]] (78 ex, 5/8)",
-      "Optional Fire→Cold conversion (Freeze + Ignite!) + cheap +1 Fire/+3 Max Res"
+      "[[Flameblast]]",
+      "Channel to 10 stages on rares and bosses for the biggest Ignite."
     ]
   ],
   "mechanics": [
-    "<code>1.0.0c</code> fixed [[Blazing Glare]] dealing identical damage at every level, sparking a full Shaman autobomber shell: <b>8/46</b> Shaman <code>sc_trade</code> main it (<b>all 8 non-chase</b>, median EHP <b>12,373</b>, Spirit <b>292</b>), and <b>16/46 (34.8%)</b> wear [[Solerai's Radiance]] across hybrid setups ([[Entangle]], [[Flame Wall]], [[Burning Effigy]], [[Thunderstorm]]).",
-    "<b>8/8</b> stack [[Solerai's Radiance]] (30 ex) + [[Radiant Grief]] (1 ex) + [[Fireflower]] (10 ex) + [[Mind Over Matter]] (d=13); <code>5/8</code> add [[Eldritch Battery]] (d=21) + [[Blueflame Bracers]] (1 ex) + [[Sunsplinter]] (0.22 div); <code>4/8</code> anoint [[Chakra of Sight]] (immune to Blind + 30% Light Radius).",
-    "Blinded enemies <b>cannot inflict Damaging Ailments</b> via [[Solerai's Radiance]] — a sneaky defensive layer against enemy Bleed/Poison/Ignite! Starter rares are ordinary MoM/Mana/Fire-res pieces; [[Runeseeker's Call]] (278 div, 2/8) and [[Vorana's Siege]] (20.2 div) are luxury upgrades only."
+    "<b>What deals the damage:</b> Ignite. [[Radiance]] is the passive clear: 99,747 Ignite DPS in the PoB2 starter. [[Flameblast]] is the boss button: 160,661 Ignite DPS at 10 stages on the same starter with [[Ashcaller]] (1.6x Radiance).",
+    "<b>Blazing Glare:</b> 10,344 average hit per trigger (cooldown about 0.69s with [[Cooldown Recovery II]]). This is not DPS: how often you are hit is unknown. Its jobs are Blind and Fire Exposure; without [[Fire Exposure]] Radiance loses about 33%.",
+    "<b>Buttons:</b> 1) [[Elemental Weakness]] (in [[Blasphemy]]), [[Radiance]] and [[Mana Remnants]] stay on. 2) Walk through packs: Radiance Ignites, Blazing Glare answers hits. 3) Rare or boss: stay close, channel [[Flameblast]] to full stages and release. 4) Keep Radiance on it while you move.",
+    "<b>PoB2 assumes</b> the target is Blinded, Ignited, cursed and has Fire Exposure, and counts the average of [[Elemental Conflux]]. If the target is not Blinded, Radiance drops by about 38%. Treat the two Ignites as not adding up (stacking not verified from game data)."
   ],
   "caveats": [
-    "<b>Self-damage trap:</b> [[Fireflower]] deals 100 Fire per Ignite directly to you — cap Fire Res (75%+ overcap) and avoid starving Mana under [[Mind Over Matter]] + [[Eldritch Battery]] (median non-chase EHP is only <code>12.4k</code>, range <code>7.2k–20.8k</code>!).",
-    "[[Blazing Glare]] has <code>Cooldown</code> + <code>InbuiltTrigger</code> tags: <b>incompatible</b> with <code>Spell Echo</code>, <code>Unleash</code>, and [[Solerai's Spite]].",
-    "Snapshot exports <code>0</code> DPS for all 8 rows (trigger unmodeled), so <code>dmg</code> stays capped at <code>3</code> on brief."
+    "<b>Self damage:</b> [[Fireflower]] deals 100 Fire Damage to you on each Ignite, so keep Fire Resistance capped. Whether it counts as a Hit that triggers [[Blazing Glare]] is not verified.",
+    "<b>Defence is modest:</b> 14,421 EHP, 6,516 physical and 7,113 Chaos maximum hit, 54% Chaos Resistance.",
+    "<b>Bleeding and Poison:</b> Blinded enemies cannot inflict Damaging Ailments on you; anything not Blinded still can. Use a Thawing Charm against Freeze. The build has no dedicated answer to Stun.",
+    "<b>Charms cost Spirit:</b> [[Sacred Flow]] gives 40 Spirit only for each empty Charm slot.",
+    "[[Blazing Glare]] is a trigger skill with its own cooldown. Do not plan it around [[Unleash]] or Spell Echo."
   ],
   "profile": {
     "dmg": 3,
@@ -116,116 +145,340 @@
     "source": "druid-discovery-2026-12-28",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "druid-discovery-agent",
-    "pobCodePath": "my_tools/build_atlas/data/pob/druid-shaman-blazing-glare-autobomber.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/druid-shaman-blazing-glare-autobomber.txt",
+    "buildFile": "druid-shaman-blazing-glare-autobomber.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Radiance",
+        "role": "Passive clear and main Ignite",
+        "meta": "Granted by Radiant Grief, level 19",
+        "coreGems": [
+          "Scouring Flame",
+          "Ignite III",
+          "Swift Affliction II",
+          "Fire Mastery",
+          "Fire Attunement"
+        ],
+        "altGems": [
+          "Wildfire",
+          "Magnified Area II"
+        ],
+        "notes": "[[Scouring Flame]]: 50% more Ignite Magnitude, adds a Runic Ward cost. [[Ignite III]]: 50% more Flammability, Ignite deals damage 30% faster (1.0.0; was 200% and 15%). [[Swift Affliction II]]: 30% more Ailment Magnitude (new in 1.0.0), shorter duration. [[Fire Mastery]]: +1 level. [[Fire Attunement]]: 25% extra Fire, 50% less Cold and Lightning. [[Wildfire]] spreads Ignite but is about 16% less damage than Fire Attunement; [[Magnified Area II]] instead of Fire Mastery is about 14% less."
+      },
+      {
+        "name": "Blazing Glare",
+        "role": "Triggered Blind and Fire Exposure",
+        "meta": "Granted by Solerai's Radiance, level 18 in the PoB2 code",
+        "coreGems": [
+          "Fire Exposure",
+          "Potent Exposure",
+          "Cooldown Recovery II",
+          "Magnified Area II",
+          "Ignite III"
+        ],
+        "altGems": [
+          "Fire Mastery"
+        ],
+        "notes": "Patch 1.0.0c fixed it dealing the same damage at every level. The starter uses [[Fire Exposure]] (Exposure on Ignite), [[Cooldown Recovery II]] (40% faster cooldown), [[Magnified Area II]] (45% more area), [[Ignite III]] and [[Potent Exposure]] (30% stronger Exposure). [[Fire Mastery]] instead of a utility support raises the hit by about 15%. Do not use [[Elemental Focus]]: it stops this skill from Igniting."
+      },
+      {
+        "name": "Flameblast",
+        "role": "Boss damage, channelled by you",
+        "meta": "Level 19, 10 stages",
+        "coreGems": [
+          "Searing Flame III",
+          "Ignite III",
+          "Swift Affliction II",
+          "Burgeon II",
+          "Eternal Flame II"
+        ],
+        "altGems": [
+          "Controlled Destruction",
+          "Concentrated Area"
+        ],
+        "notes": "75% more damage per stage, up to 10; patch 1.0.0 removed its cooldown. [[Searing Flame III]]: stronger Ignite, weaker hit. [[Ignite III]]: more likely and faster Ignite. [[Swift Affliction II]]: stronger but shorter. [[Burgeon II]]: more damage the longer you channel. [[Eternal Flame II]]: longer Ignite. Individual support swaps were not measured."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse aura",
+        "meta": "Inside Blasphemy, level 18+",
+        "coreGems": [
+          "Magnified Area II",
+          "Ritualistic Curse",
+          "Clarity II"
+        ],
+        "altGems": [],
+        "notes": "At level 17 the curse stops working above enemy level 78; maps reach 82. Removing it costs about 15% damage. [[Ritualistic Curse]] gives 50% more area but 30% slower activation. [[Clarity II]]: 50% more Mana Regeneration."
+      },
+      {
+        "name": "Elemental Conflux",
+        "role": "Buff",
+        "meta": "60 Spirit",
+        "coreGems": [
+          "Fire Mastery"
+        ],
+        "altGems": [
+          "Withering Presence"
+        ],
+        "notes": "Boosts one random element at a time. PoB2 gives about 18% to Radiance from its average, so real damage swings."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Extra damage over time",
+        "meta": "30 Spirit, used by 83% of the ladder group",
+        "coreGems": [
+          "Prolonged Duration II"
+        ],
+        "altGems": [
+          "Chaos Mastery"
+        ],
+        "notes": "Each Withered stack is 5% increased Damage over Time taken, up to 10, so it raises your Fire Ignite too. Not in the PoB2 code; how fast stacks build is not verified. With [[Elemental Conflux]] it needs about 200 of 232 Spirit (no Charm). With a Charm, take it instead of Conflux."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana sustain",
+        "meta": "30 Spirit, level 19",
+        "coreGems": [
+          "Remnant Potency",
+          "Harmonic Remnants II",
+          "Abundant Remnants II"
+        ],
+        "altGems": [],
+        "notes": "Remnants drop from enemies with Elemental Ailments. [[Remnant Potency]]: 25% stronger. [[Harmonic Remnants II]]: 60% longer pickup range. [[Abundant Remnants II]]: 35% chance of an extra one. This skill sets the 147 Intelligence requirement."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Starter",
+        "choice": "Ashcaller",
+        "alt": "Rare wand: +2 Fire Spell Skills, Spell Damage, extra Fire Damage, Flammability",
+        "notes": "[[Ashcaller]] (10 ex) gave Radiance about 50% more than that rare wand. Needs 80 Intelligence."
+      },
+      {
+        "slot": "Off-hand",
+        "tier": "Starter",
+        "choice": "Sunsplinter",
+        "alt": "Rare Buckler or Shield",
+        "notes": "38.5 ex. Needs 83 Dexterity. In 1.0.0 it changed from +3/+2/+1 to +2/+1/+1 skill levels, assigned to elements at random: look for the higher Fire roll if offered. Its Parry cannot be used with a wand."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Radiant Grief",
+        "alt": "None",
+        "notes": "2 ex. Grants [[Radiance]]; Light Radius applies to Ignite Magnitude. Patch 1.0.0: 25-35% Fire Resistance, +30-50 Life."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter",
+        "choice": "Cloak of Flame",
+        "alt": "Morior Invictus",
+        "notes": "18 ex. 50% of Physical Damage taken as Fire; needs 37 Intelligence."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "Solerai's Radiance",
+        "alt": "None",
+        "notes": "35 ex. Grants [[Blazing Glare]]; without it Radiance lost about 61% in PoB2."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Fireflower, anointed with Chakra of Sight",
+        "alt": "All Natural anoint for Resistances",
+        "notes": "60 ex, plus Despair, Despair, Disgust for the anoint (price not checked). +1-4 Fire skill levels; PoB2 code uses +2, no catalyst or corruption. All Natural instead costs about 10% Radiance damage."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter",
+        "choice": "Rare: Life, Mana, Lightning and Cold Resistance, Dexterity",
+        "alt": "Blueflame Bracers",
+        "notes": "[[Blueflame Bracers]] converts all Fire Damage to Cold and cost about 33% Radiance damage."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Starter",
+        "choice": "Rare: Movement Speed, Mana, Resistances",
+        "alt": "Farrul's Rune of the Chase",
+        "notes": "The rune (53 ex) is optional."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Starter",
+        "choice": "Two rares: Life, Mana, Resistances, Dexterity, Intelligence",
+        "alt": "Blackflame only as a separate rework",
+        "notes": "Intelligence ends exactly at 147 of 147. [[Blackflame]] turns your Ignite into Chaos Damage and changes the whole build."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Starter",
+        "choice": "Rare Sapphires: Ignite Magnitude, Elemental Damage, Mana on Kill",
+        "alt": "Heart of the Well, Pale Sovereign's Demand",
+        "notes": "The starter does not need [[From Nothing]]; see progression."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Druid start 61525)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Start: core route",
+        "goal": "Distances are passive points from the Druid start.",
         "nodes": [
           {
             "name": "Radial Force",
             "distance": "d=7",
-            "note": "10% increased Area of Effect / 12% increased Immobilisation Buildup"
-          },
-          {
-            "name": "Indomitable Will",
-            "distance": "d=13",
-            "note": "Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or…"
+            "note": "Area and Immobilisation."
           },
           {
             "name": "Mind Over Matter",
             "distance": "d=13",
-            "note": "All Damage is taken from Mana before Life; 50% less Mana Recovery Rate"
+            "note": "All Damage is taken from Mana first; 50% less Mana Recovery."
           },
           {
             "name": "All Natural",
             "distance": "d=14",
-            "note": "30% increased Elemental Damage / +5% to all Elemental Resistances"
+            "note": "+5% all Elemental Resistances, 30% Elemental Damage."
+          },
+          {
+            "name": "Firestarter",
+            "distance": "d=14",
+            "note": "1.0.1: enemies you Ignite have -15% Fire Resistance (was -5%)."
+          }
+        ]
+      },
+      {
+        "stage": "Maps",
+        "goal": "Add Fire and Exposure, then the Mana pool.",
+        "nodes": [
+          {
+            "name": "Indomitable Will",
+            "distance": "d=13",
+            "note": "Energy Shield percentages for thresholds use Mana instead."
+          },
+          {
+            "name": "Breath of Fire",
+            "distance": "d=14",
+            "note": "15% Fire Damage and 15% penetration; 1.0.1 added to its cluster's damage."
+          },
+          {
+            "name": "Slow Burn",
+            "distance": "d=14",
+            "note": "20% Ignite Magnitude and duration."
           },
           {
             "name": "Eldritch Battery",
             "distance": "d=21",
-            "note": "Convert 100% of maximum Energy Shield to maximum Mana; Mana Costs are Doubled"
+            "note": "Energy Shield becomes Mana, Mana costs double. Without it about 3% less EHP."
+          },
+          {
+            "name": "Burnout",
+            "distance": "d=24",
+            "note": "1.0.1: +1 to all Fire Skills, Ignites 15% faster."
           },
           {
             "name": "Chakra of Sight",
             "distance": "d=32 · Anoint",
-            "note": "Anoint: Despair → Despair → Disgust — Cannot be Blinded / 30% increased Light Radius"
+            "note": "Anoint on the amulet: 30% Light Radius, cannot be Blinded."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (Painchan, Shaman L95)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b02): 289,058 Combined DPS, 20,797 EHP (1,515 Life / 0 ES, 274 Spirit).",
+        "stage": "Ascendancy (Shaman)",
+        "goal": "All four are used by the PoB2 code.",
         "nodes": [
-          {
-            "name": "Sacred Flow",
-            "distance": "Ascendancy",
-            "note": "Allocated on Painchan (Blazing Glare)."
-          },
           {
             "name": "Wisdom of the Maji",
             "distance": "Ascendancy",
-            "note": "Allocated on Painchan (Blazing Glare)."
+            "note": "Gain Bonded modifiers of Runes and Idols."
           },
           {
             "name": "Reactive Growth",
             "distance": "Ascendancy",
-            "note": "Allocated on Painchan (Blazing Glare)."
+            "note": "Adapt to the highest Elemental Damage of each Hit; 10% less Elemental Damage, and 10% less of each type per Adaptation."
           },
           {
             "name": "Avatar of Evolution",
             "distance": "Ascendancy",
-            "note": "Allocated on Painchan (Blazing Glare)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
+            "note": "5% of Physical taken as each element, Adaptations last 5 seconds, double effect. Turning of the Seasons instead lost about 7% EHP in PoB2."
+          },
           {
-            "name": "Radial Force",
-            "distance": "d=7",
-            "note": "10% increased Area of Effect / 12% increased Immobilisation Buildup"
+            "name": "Sacred Flow",
+            "distance": "Ascendancy",
+            "note": "+40 Spirit per empty Charm slot."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level with any Fire caster setup. Buy Radiant Grief (2 ex) and Solerai's Radiance (35 ex) when you can wear them.",
+        "result": "Radiance and Blazing Glare work from these two items. Campaign path not tested."
+      },
+      {
+        "tier": "Map entry (about 0.5 div in uniques)",
+        "items": "Radiant Grief 2, Solerai's Radiance 35, Fireflower 60, Cloak of Flame 18, Ashcaller 10, Sunsplinter 38.5 = 163.5 ex (poe2scout cache, 2027-01-01, 1 div = 349 ex; rare prices not checked). Buy helmet, belt and amulet first.",
+        "result": "Starter PoB2: Fire/Cold/Lightning 76/77/78, Chaos 54, Str 56/40, Dex 93/83, Int 147/147, Spirit 170/232, Life 1,687, Mana 1,585."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Morior Invictus (cached about 5 div, needs 41 Str, Dex, Int) with Resistance Runes and an Idol of Maxarius.",
+        "result": "Mainly more Life, Mana and EHP. Recheck Resistances after dropping Cloak of Flame."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Add Pale Sovereign's Demand (cached about 10.4 div).",
+        "result": "With Morior: EHP 17,809 instead of 14,421, Radiance about 5% lower because an Ignite jewel leaves. Runeseeker's Call (cached 394 div) is a luxury, not needed."
+      },
+      {
+        "tier": "Later, optional",
+        "items": "From Nothing for the Trarthan Ingenuity Keystone, to allocate Stopping Power (Ignites deal damage 12% faster) in place of the fourth jewel and one Exposure point. The price of the needed copy is not verified.",
+        "result": "Not a damage upgrade for Radiance in PoB2: about 7% lower than the starter with a rare Sapphire. Skip it unless your jewels are weak."
+      }
+    ],
+    "dontTake": [
+      "[[Elemental Focus]] on [[Blazing Glare]]: no Ignite, no Fire Exposure, about 33% less Radiance damage.",
+      "[[Blueflame Bracers]] in the Fire starter: converts Fire to Cold, about 33% less.",
+      "[[Blood Magic]] (d=14): removes Mana, which Mind Over Matter and your skills rely on.",
+      "[[Cast on Elemental Ailment]] with a low [[Thunderstorm]] gem, as on the copied ladder character: level 5 stops at enemy level 32 and hit for only 257.",
+      "[[Solerai's Spite]]: supported skills cannot Ignite."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Painchan",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/LESUX-3631/Painchan",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: RaineColdRadiance",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dari1ra-5968/RaineColdRadiance",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: ATT_PILA",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DienHiVi-6410/ATT_PILA",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Painchan (Shaman L95)",
       "url": "https://poe.ninja/poe2/pob/34b02",
       "kind": "pob"
     },
     {
-      "label": "Painchan (Shaman L95, 20.8k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/LESUX-3631/Painchan",
-      "kind": "ninja"
-    },
-    {
-      "label": "ATT_PILA (Shaman L93, 15.6k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/DienHiVi-6410/ATT_PILA",
-      "kind": "ninja"
-    },
-    {
-      "label": "RaineColdRadiance (Shaman L95, 14.8k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dari1ra-5968/RaineColdRadiance",
-      "kind": "ninja"
-    },
-    {
       "label": "jvizzz (Shaman L93, 12.8k EHP)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Jviz-7110/jvizzz",
       "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "The tested Morior Invictus and jewel upgrade added EHP, not Ignite damage."
+  }
 }

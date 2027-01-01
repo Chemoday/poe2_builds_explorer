@@ -1,0 +1,777 @@
+{
+  "ascendancy": "Druid2",
+  "author": "PoE2 Build Atlas",
+  "description": "Cast Tornado and Lundara's Gale throws twisters out of the storm, while The Taming can boost them with elements. The in-game planner does not support meta gems, so add these yourself: Blasphemy with Temporal Chains.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon2\nTasalian Focus}}\n\n<rgb(184, 218, 241)>{12% increased Cooldown Recovery Rate}\n<rgb(184, 218, 241)>{Bonded: 20% increased effect of Archon Buffs on you}\n<rgb(184, 218, 241)>{30% increased Energy Shield from Equipped Body Armour}\n<rgb(136, 136, 255)>{+67 to maximum Energy Shield}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{20% increased Cast Speed}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Sunsplinter\nArray Buckler}}\n\n<rgb(136, 136, 255)>{Grants Skill: Parry}\n<rgb(136, 136, 255)>{200% increased Evasion Rating}\n<rgb(136, 136, 255)>{+1 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{+2 to Level of all Cold Skills}\n<rgb(136, 136, 255)>{+3 to Level of all Lightning Skills}\n<rgb(136, 136, 255)>{+1% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{+2% to Maximum Cold Resistance}\n<rgb(136, 136, 255)>{+3% to Maximum Lightning Resistance}",
+      "inventory_id": "Offhand2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Keeper of the Arc\nSpiritbone Crown}}\n\n<rgb(136, 136, 255)>{290% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{20 Life Regeneration per second}\n<rgb(136, 136, 255)>{20% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Runic Influx}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nVile Robe}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(184, 218, 241)>{+1 Charm Slot}\n<rgb(184, 218, 241)>{Bonded: Storm Skills have +1 to Limit}\n<rgb(136, 136, 255)>{+77 to maximum Energy Shield}\n<rgb(136, 136, 255)>{86% increased Energy Shield}\n<rgb(136, 136, 255)>{+52 to Spirit}\n<rgb(136, 136, 255)>{+185 to Stun Threshold}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nGrim Gloves}}\n\n<rgb(136, 136, 255)>{+38 to maximum Energy Shield}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{30% increased Energy Shield}\n<rgb(136, 136, 255)>{+29 to Dexterity}\n<rgb(136, 136, 255)>{18% increased Energy Shield Recharge Rate}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nRuneforged Bound Sandals}}\n\n<rgb(184, 218, 241)>{5% increased Movement Speed}\n<rgb(184, 218, 241)>{Bonded: 10% increased Cooldown Recovery Rate}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+38 to maximum Energy Shield}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{48% reduced Freeze Duration on you}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Multitasking}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+66 to maximum Energy Shield}\n<rgb(136, 136, 255)>{36% increased maximum Energy Shield}\n<rgb(136, 136, 255)>{32% increased Spell Damage}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{+13% to all Elemental Resistances}\n<rgb(136, 136, 255)>{18% increased Cast Speed}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Taming\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+15% to all Elemental Resistances}\n<rgb(136, 136, 255)>{15% increased Damage for each type of Elemental Ailment on Enemy}\n<rgb(136, 136, 255)>{Wind Skills which can be boosted by Elemental Ground Surfaces have:}\n<rgb(136, 136, 255)>{38% chance to count as being boosted by Ignited Ground,}\n<rgb(136, 136, 255)>{38% chance to count as being boosted by Shocked Ground,}\n<rgb(136, 136, 255)>{38% chance to count as being boosted by Chilled Ground}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Taming\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+15% to all Elemental Resistances}\n<rgb(136, 136, 255)>{15% increased Damage for each type of Elemental Ailment on Enemy}\n<rgb(136, 136, 255)>{Wind Skills which can be boosted by Elemental Ground Surfaces have:}\n<rgb(136, 136, 255)>{38% chance to count as being boosted by Ignited Ground,}\n<rgb(136, 136, 255)>{38% chance to count as being boosted by Shocked Ground,}\n<rgb(136, 136, 255)>{38% chance to count as being boosted by Chilled Ground}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Byrnabas\nWide Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{26% increased Flask Charges gained}\n<rgb(136, 136, 255)>{Grants Skill: Level 13 Storm Caster}\n<rgb(136, 136, 255)>{+45 to maximum Mana}\n<rgb(136, 136, 255)>{+38% to Lightning Resistance}\n<rgb(136, 136, 255)>{7.2 Life Regeneration per second}\n<rgb(136, 136, 255)>{Cannot be Shocked}\n<rgb(136, 136, 255)>{Storm Skills have +1 to Limit}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Simmering Ultimate Life Flask of the Surgeon}}\n\n<rgb(136, 136, 255)>{20% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{31% Chance to gain a charge when you kill an enemy}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Transcendent Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1Swap\nMidnight Dirk}}\n\n<rgb(136, 136, 255)>{Ambushing Hits with this weapon inflict Bleeding}\n<rgb(136, 136, 255)>{30% increased Physical Damage; +60 to Accuracy Rating}\n<rgb(136, 136, 255)>{58% increased Elemental Damage with Attacks}\n<rgb(136, 136, 255)>{20% reduced Attribute Requirements}\n<rgb(136, 136, 255)>{+26 to Dexterity}\n<rgb(136, 136, 255)>{18% increased Attack Speed}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nAttuned Wand}}\n\n<rgb(184, 218, 241)>{+1 to Level of all Spell Skills}\n<rgb(184, 218, 241)>{Bonded: Archon recovery period expires 30% faster}\n<rgb(136, 136, 255)>{Grants Skill: Mana Drain}\n<rgb(136, 136, 255)>{44% more Spell Damage}\n<rgb(136, 136, 255)>{20% more Spell Damage; +36 to maximum Mana}\n<rgb(136, 136, 255)>{+2 to Level of all Lightning Spell Skills}\n<rgb(136, 136, 255)>{16% increased Curse Magnitudes}\n<rgb(136, 136, 255)>{23% increased Cast Speed}\n<rgb(136, 136, 255)>{25% reduced Attribute Requirements}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Tornado Shaman: Lundara's Gale and The Taming Build",
+  "passives": [
+    {
+      "id": "mana_regeneration29",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield9",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments16",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses4",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes13",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield14",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold10",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence53_",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_whispers_of_doom",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells27",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells4",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2008",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour3",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold13",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana16",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments6",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells30",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence34",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_wildsurge_incantation",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells16",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence51",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence52",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental13",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental12",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence45",
+      "weapon_set": 0
+    },
+    {
+      "id": "duration12",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental39",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence37",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration4",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "id": "curses5",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed40",
+      "weapon_set": 0
+    },
+    {
+      "id": "slowed_enemies22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes53",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_chaos_inoculation",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses6",
+      "weapon_set": 0
+    },
+    {
+      "id": "templar_druid_notable2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes86",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence39",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes83",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes23",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses7",
+      "weapon_set": 0
+    },
+    {
+      "id": "exploiting_elemental_ailments7",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Notable7",
+      "weapon_set": 0
+    },
+    {
+      "id": "templar598",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield46_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Small8",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1976",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental11_",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Start",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration28_",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence62",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence58",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "id": "spells9",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Small4_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence69",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration30",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence102",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence64",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence38",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes56",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "slowed_enemies23_",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells6",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed24",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells4_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed26",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes69",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses9",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses17",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses16",
+      "weapon_set": 0
+    },
+    {
+      "id": "cast_speed29",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses15",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed10",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold7",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration31_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells25",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence59",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed36",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "placeholder1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyDruid2Notable8",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence29",
+      "weapon_set": 0
+    },
+    {
+      "id": "slowed_enemies16",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence83",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence54",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes14",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence49",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence76",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield36",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana_regeneration20",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour1",
+      "weapon_set": 0
+    },
+    {
+      "id": "spells31",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_spells3",
+      "weapon_set": 0
+    },
+    {
+      "id": "intelligence101_",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold38",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence40",
+      "weapon_set": 0
+    },
+    {
+      "id": "curses18",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes24",
+      "weapon_set": 0
+    },
+    {
+      "id": "mana7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence75_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence60",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemTornado",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemLundarasGale",
+        "Metadata/Items/Gem/SupportGemWildshardsThree",
+        "Metadata/Items/Gem/SupportGemZenithTwo",
+        "Metadata/Items/Gem/SupportGemMorganasTempest",
+        "Metadata/Items/Gem/SupportGemConsideredCasting"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gem/SupportGemCursedGround",
+        "Metadata/Items/Gems/SupportGemHeightenedCurse"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both | Socket into Blasphemy",
+      "id": "Metadata/Items/Gems/SkillGemTemporalChains",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gems/SupportGemEncumbrance",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 17 | Both",
+      "id": "Metadata/Items/Gem/SkillGemManaRemnants",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemDissipateTwo",
+        "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+        "Metadata/Items/Gem/SupportGemInterludeTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 13 | Both",
+      "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence"
+    },
+    {
+      "additional_text": "Level 17, 19% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemConvalescence",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemReprieve",
+        "Metadata/Items/Gems/SupportGemEncumbrance"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemTrinity",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemColdMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 14 | Weapon Set II",
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemBeguilingShades",
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gem/SupportGemDeatheater",
+        "Metadata/Items/Gems/SupportGemRageThree"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemFrostBomb",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemSpellEcho",
+        "Metadata/Items/Gems/SupportGemOverabundance",
+        "Metadata/Items/Gem/SupportGemStripAway",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemPlayerDefaultDagger",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 1 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemManaDrain"
+    },
+    {
+      "additional_text": "Level 13 | Both",
+      "id": "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning"
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set II",
+      "id": "Metadata/Items/Gem/SkillGemParry"
+    }
+  ]
+}

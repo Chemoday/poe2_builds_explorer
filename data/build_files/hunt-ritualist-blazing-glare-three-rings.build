@@ -1,0 +1,786 @@
+{
+  "ascendancy": "Huntress3",
+  "author": "PoE2 Build Atlas",
+  "description": "Radiance in your helmet ignites enemies around you, Blackflame turns the burn into Chaos, and Contagion spreads it when they die. The in-game planner does not support meta gems, so add these yourself: Blasphemy with Despair.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Chernobog's Pillar\nBlacksteel Tower Shield}}\n\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{125% increased Armour}\n<rgb(136, 136, 255)>{+35% to Fire Resistance}\n<rgb(136, 136, 255)>{+26% to Chaos Resistance}\n<rgb(136, 136, 255)>{+175 to Stun Threshold}\n<rgb(136, 136, 255)>{Gain 1% of damage as Fire damage per 1% Chance to Block}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(184, 218, 241)>{Bonded: 20% increased Area of Effect of Curses}\n<rgb(184, 218, 241)>{Enemies you Curse take 6% increased Damage}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{90% increased Evasion Rating}\n<rgb(136, 136, 255)>{+40 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also apply to Ignite Magnitude}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nAbyssal Cuirass}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+36% to Lightning Resistance}\n<rgb(184, 218, 241)>{+1 Charm Slot}\n<rgb(184, 218, 241)>{Bonded: Storm Skills have +1 to Limit}\n<rgb(136, 136, 255)>{+150 to maximum Life}\n<rgb(136, 136, 255)>{86% increased Armour}\n<rgb(136, 136, 255)>{+206 to Armour}\n<rgb(136, 136, 255)>{+22% of Armour also applies to Elemental Damage}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nMassive Mitts}}\n\n<rgb(184, 218, 241)>{+2% to Maximum Fire Resistance}\n<rgb(184, 218, 241)>{Bonded: 15% increased Duration of Damaging Ailments on Enemies}\n<rgb(184, 218, 241)>{20% increased Magnitude of Damaging Ailments you inflict}\n<rgb(136, 136, 255)>{+113 to Armour}\n<rgb(136, 136, 255)>{Adds 6 to 10 Cold damage to Attacks}\n<rgb(136, 136, 255)>{+70 to maximum Life}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{+28% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nTasalian Greaves}}\n\n<rgb(184, 218, 241)>{5% increased Movement Speed}\n<rgb(184, 218, 241)>{Bonded: 10% increased Cooldown Recovery Rate}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+88 to Armour}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+18% to Cold Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Magnum Opus}\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{12% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{35% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 100 Fire Damage when you Ignite an Enemy}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nLazuli Ring}}\n\n<rgb(136, 136, 255)>{+25 to maximum Mana}\n<rgb(136, 136, 255)>{26% increased Fire Damage}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+70 to maximum Life}\n<rgb(136, 136, 255)>{+23% to Lightning Resistance}\n<rgb(136, 136, 255)>{5% increased Light Radius; 10% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{26% increased Fire Damage}\n<rgb(136, 136, 255)>{+70 to maximum Life}\n<rgb(136, 136, 255)>{+97 to maximum Mana}\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{5% increased Light Radius; 10% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{5 Life Regeneration per second}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Blackflame\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{22% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Ignite you inflict deals Chaos Damage instead of Fire Damage}\n<rgb(136, 136, 255)>{90% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{68% reduced Ignite Duration on Enemies}\n<rgb(136, 136, 255)>{Withered you inflict also increases Fire Hit Damage Taken}\n<rgb(136, 136, 255)>{Withered does not expire on Enemies Ignited by you}",
+      "inventory_id": "Ring3",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Solerai's Radiance\nPlate Belt}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Blazing Glare}\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{+160 to Armour}\n<rgb(136, 136, 255)>{+40% to Fire Resistance}\n<rgb(136, 136, 255)>{15% increased Light Radius}\n<rgb(136, 136, 255)>{Ignites you inflict on Blinded targets deal Damage 90% faster}\n<rgb(136, 136, 255)>{Targets Blinded by you cannot inflict Damaging Ailments}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Potent Ultimate Life Flask of the Doctor}}\n\n<rgb(136, 136, 255)>{72% increased Amount Recovered}\n<rgb(136, 136, 255)>{28% Chance to gain a charge when you kill an enemy}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Potent Ultimate Mana Flask of the Surgeon}}\n\n<rgb(136, 136, 255)>{74% increased Amount Recovered}\n<rgb(136, 136, 255)>{31% Chance to gain a charge when you kill an enemy}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Sunburst Ruby Charm of the Surgeon}}\n\n<rgb(136, 136, 255)>{Used when you take Fire damage from a Hit}\n<rgb(136, 136, 255)>{Also grants 452 Guard}\n<rgb(136, 136, 255)>{33% Chance to gain a charge when you kill an enemy}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nRunemastered Runic Fork}}\n\n<rgb(136, 136, 255)>{40% chance for Spell Skills to fire 2 additional Projectiles}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Spell Skills}\n<rgb(136, 136, 255)>{Gain 23% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{+114 to maximum Mana}\n<rgb(136, 136, 255)>{76% increased Flammability Magnitude}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{44% increased Mana Regeneration Rate}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Raindancer's Golden Charm of the Perpetual}}\n\n<rgb(136, 136, 255)>{Used when you kill a Rare or Unique enemy}\n<rgb(136, 136, 255)>{Recover 256 Mana when Used}\n<rgb(136, 136, 255)>{56% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    }
+  ],
+  "name": "Radiance Ritualist: Blackflame Chaos Ignite With Three Rings",
+  "passives": [
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes8_",
+      "weapon_set": 0
+    },
+    {
+      "id": "charms15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes18",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments22",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 28411,
+      "weapon_set": 0
+    },
+    {
+      "id": "fire70",
+      "weapon_set": 0
+    },
+    {
+      "id": "mercenary_fire6",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire65",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire66",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion11",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Notable3_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity65_",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire62",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments36",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2018",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Small1_1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength69",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength76",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes67",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield5",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield16",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength84",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments44",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes19",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments45",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 59392,
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength46",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength83",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire63_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity79",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes71",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield13",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes43",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments23",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire14",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity77",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire17",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "mercenary_fire5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "intelligence8",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire69",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength82",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength64",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength81",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 28333,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity33",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1968",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes85",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour11",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire75",
+      "weapon_set": 0
+    },
+    {
+      "id": "charms6",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength70",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity73",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1969",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour6_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite5",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_and_armour8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity64",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity80",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Notable1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "charms8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength85",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation5",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire40",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength68",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity31",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranger596",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes84",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 29191,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength75",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity66",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation8",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1960",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength65_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Small4",
+      "weapon_set": 0
+    },
+    {
+      "id": "mercenary_fire4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity23_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation4",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield11",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength48",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes20-",
+      "weapon_set": 0
+    },
+    {
+      "id": "charms17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "charms13",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "mercenary_fire1",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire64_",
+      "weapon_set": 0
+    },
+    {
+      "id": "mercenary_fire9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength67",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes59_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength47",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire68",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire21_",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield18_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments25",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 27836,
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation13",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite_mitigation3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes6",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield12",
+      "weapon_set": 0
+    },
+    {
+      "id": "ignite2__",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments35",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield15",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments38",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity75",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Notable4",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield1",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes70",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyHuntress3Small2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength87",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength71",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire59",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity76",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire_penetration25",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments39_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes37",
+      "weapon_set": 0
+    },
+    {
+      "id": "shield14_",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire49_",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire_penetration21",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemRadiance",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIgnitionThree",
+        "Metadata/Items/Gems/SupportGemEternalFlameTwo",
+        "Metadata/Items/Gems/SupportGemScouringFlame",
+        "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+        "Metadata/Items/Gems/SupportGemFireMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemContagion",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemIncinerate",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemSearingFlameThree",
+        "Metadata/Items/Gems/SupportGemIgnitionThree",
+        "Metadata/Items/Gem/SupportGemBurgeonTwo",
+        "Metadata/Items/Gem/SupportGemConsideredCasting",
+        "Metadata/Items/Gems/SupportGemFireInfusion"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemHeightenedCurse",
+        "Metadata/Items/Gems/SupportGemFireMastery",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemHexBloom"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both | Socket into Blasphemy",
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemHeightenedCurse",
+        "Metadata/Items/Gem/SupportGemRitualisticCurse",
+        "Metadata/Items/Gems/SupportGemHexBloom"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemChaosMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemBlazingGlare",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemControlledDestruction",
+        "Metadata/Items/Gems/SupportGemElementalFocus",
+        "Metadata/Items/Gems/SupportGemWitheringTouch",
+        "Metadata/Items/Gem/SupportGemZenithTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemShieldBlock"
+    }
+  ]
+}

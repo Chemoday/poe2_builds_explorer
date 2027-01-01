@@ -3,8 +3,8 @@
   "id": "hunt-spirit-walker-wild-protector-companions",
   "legacyId": null,
   "kind": "build",
-  "title": "Spirit Walker Companion Zoo (Wild Protector + Sylvan's Effigy)",
-  "short": "Ignore Strength requirements to wield a Giant Maul so companions inherit huge weapon damage alongside your Bear Spirit and Tamed Beast.",
+  "title": "Wild Protector Spirit Walker: Hammer of Faith Companion Build",
+  "short": "Mark the boss while the Wild Protector bear and your tamed beasts attack, each borrowing damage from a Giant Maul you hold.",
   "classes": [
     "Huntress"
   ],
@@ -13,37 +13,46 @@
   ],
   "category": "popular",
   "secondaryCategories": [
-    "physical",
-    "staff"
+    "physical"
   ],
   "round": "R1",
   "isNewPatch": true,
-  "status": "partial",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): n=1 Spirit Walker (Hantersha L96, 14.5k EHP, non-chase). Live poe.ninja not checked.",
+  "status": "needs_test",
+  "statusNote": "poe.ninja, Softcore Trade, 2027-01-01: Sylvan's Effigy + The Hammer of Faith + Wild Protector is played by 2,008 of 4,003 Spirit Walkers (50%). This is a League Meta build, not a rare one. The starter numbers are a PoB2 calculation (level 92), not tested in game. Support, weapon and anoint percentages were measured on an earlier tree that used From Nothing; expect small differences. Trade2 and rare item prices were not checked.",
   "tags": [
-    "Pro Proof",
+    "League Meta",
     "sc_trade",
-    "n=1",
     "Companions",
-    "Tame Beast"
+    "Tame Beast",
+    "PoB2 starter"
   ],
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Hantersha",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/dred249-2230/Hantersha",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Femboimonke",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Tomiz-5687/Femboimonke",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Nepidor",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Kolaghan-0691/Nepidor",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Hantersha (Spirit Walker L96, chase ref: Rite of Passage, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b89",
       "kind": "pob"
-    },
-    {
-      "label": "Hantersha (Spirit Walker L96, 14.5k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/dred249-2230/Hantersha",
-      "kind": "ninja"
     }
   ],
   "primaryIcons": [
     "Wild Protector",
-    "Sylvan's Effigy",
     "The Hammer of Faith",
-    "The Mórrigan's Balance"
+    "Sylvan's Effigy",
+    "Treefingers"
   ],
   "keyUniques": [
     "Sylvan's Effigy",
@@ -60,122 +69,431 @@
     "Sylvan's Effigy",
     "The Hammer of Faith",
     "Treefingers",
+    "Giant's Blood",
     "Tame Beast",
+    "Azmerian Wolf",
+    "Wolf Pack",
+    "Discipline",
+    "Sniper's Mark",
     "Trusted Kinship",
+    "Warlord Leader",
+    "Bear Idol",
+    "Beira's Anguish",
+    "Bidding II",
+    "Brutality II",
+    "Cadigan's Epiphany",
+    "Cooldown Recovery II",
+    "Culling Strike II",
+    "Darkness Enthroned",
+    "Eternal Mark",
+    "Feeding Frenzy II",
+    "Forgotten Warden",
+    "From Nothing",
     "Grasp of Undeath",
-    "Blur",
-    "Escape Velocity",
-    "Intense Dose",
-    "Bond of the Cat",
-    "Warlord Leader"
+    "Greater Iron Rune",
+    "Greater Rune of Leadership",
+    "Hawk Idol",
+    "Heft",
+    "Idol of Ralakesh",
+    "Idol of the Sycophant",
+    "Loyalty",
+    "Mark for Death II",
+    "Meat Shield II",
+    "Minion Mastery",
+    "Minion Splash II",
+    "Nascent Hope",
+    "Necromantic Talisman",
+    "Primate Idol",
+    "Prism of Belief",
+    "Prolonged Duration II",
+    "Rabbit Idol",
+    "Rage III",
+    "Rapid Attacks II",
+    "Rite of Passage",
+    "Romira's Requital",
+    "Shock Conduction I",
+    "Spirit Vessel",
+    "Uul-Netol's Embrace"
   ],
   "flow": [
     [
-      "[[The Hammer of Faith]] + [[Treefingers]]",
-      "High-base Giant Maul ignoring STR reqs (Giant's Blood)"
+      "[[Treefingers]] + [[The Hammer of Faith]]",
+      "Hold a Giant Maul without its Strength requirement"
     ],
     [
       "[[The Mórrigan's Balance]]",
-      "Companions gain +60% of main-hand Weapon damage"
+      "Companions add 60% of that maul's damage to their attacks"
     ],
     [
       "[[Wild Protector]] + [[Sylvan's Effigy]]",
-      "Free-slot Bear + unlimited distinct Companions + Mark amp"
+      "Bear, free Azmerian Wolf and several tamed beasts at once"
+    ],
+    [
+      "[[Sniper's Mark]] on rares and bosses",
+      "Companions deal 50–100% increased damage to the marked target"
     ]
   ],
   "mechanics": [
-    "<code>Hantersha</code> (L96, <code>271 Spirit</code>, non-chase) stacks [[Sylvan's Effigy]] (~8 ex: 50–75% inc Spirit, unlimited distinct Companions, 50–100% dmg vs Marked) with [[The Hammer of Faith]] (~76 ex Giant Maul) via [[Treefingers]] (~14 ex, ignores STR reqs!) so [[The Mórrigan's Balance]] feeds massive weapon damage to pets.",
-    "[[The Natural Order]] captures a Unique [[Tame Beast]] possessed by rotating Azmeri Spirits (<code>1.0.0c</code> fixed taming Siro, the Tortured Beast!)."
+    "Your companions are the damage; you do not attack. [[The Mórrigan's Balance]]: \"Companions gain added Attack damage equal to 60% of your main hand Weapon's damage\". Replacing [[The Hammer of Faith]] with a Giant Maul that has no damage mods costs the Bear 45% of its damage in PoB2.",
+    "[[Treefingers]]: \"Ignore Strength Requirements of main hand Weapon\" and \"Giant's Blood\". Patch 1.0.0 added the first line, and older copies were not changed: buy one that has it.",
+    "PoB2 damage per second of <b>one</b> minion (level 92 starter): Bear Spirit 66,530, Diretusk Boar 61,891, [[Azmerian Wolf]] 57,667, each wolf of [[Wolf Pack]] 6,871. PoB2 could not measure Zekoa or the Werewolf Prowler. We did not add the numbers up: minion uptime and positioning are not modelled.",
+    "[[Sylvan's Effigy]]: (50–75)% increased Spirit, Discipline, Azmerian Wolf, \"You can have any number of Companions of different types\", and Companions deal (50–100)% increased damage to your Marked targets. Whether PoB2 counts the mark bonus was not verified, so do not add it to the numbers yourself.",
+    "[[The Natural Order]] lets [[Tame Beast]] capture a Unique beast (only one summoned); it is possessed by a random Azmeri Spirit that changes every 20 seconds. [[Idolatry]]: 10% increased Companion damage and 2% increased Reservation Efficiency per Idol, -4% to all Elemental Resistances per other augment.",
+    "Patch 1.0.0–1.0.1: [[Rapid Attacks II]] 20% attack speed (was 25%); [[Feeding Frenzy II]] 35% more damage and 30% more damage taken (was 30% and 15%); Companions now revive after 15 seconds (other minions 7.5); Companion maximum Resistances fixed to 75% (was 90%); damage taken from supported Companions is now split, not stacked; [[Mark for Death II]] now gives 40% increased Armour Break on marked targets; [[Cooldown Recovery II]] 40% (was 30%); Siro can be tamed."
   ],
   "caveats": [
-    "<code>14.5k EHP</code> is thin (<code>surv: 3</code> -> check Phys max hit & Chaos Res); [[Idolatry]] gives <code>-4% all Ele Res</code> per non-Idol Augment.",
-    "Ref also uses <code>From Nothing</code> / <code>Rite of Passage</code> (~165 div) — treat those as upgrades, NOT starter core.",
-    "[[Trusted Kinship]] gives 20% less Reservation Efficiency to every skill that is not a Companion. Plan extra Spirit for Heralds and other buffs."
+    "<b>Dead companions are lost damage for 15 seconds</b>, and [[Feeding Frenzy II]] makes them take 30% more damage.",
+    "<b>Physical maximum hit is only 2,903</b> (chaos 9,811, EHP 18,592, PoB2). The starter has no Bleeding immunity (48% shorter Bleeding from one suffix) and no Stun protection.",
+    "<b>Spirit is the limit:</b> 279 of 379 reserved. Zekoa takes 96, Diretusk Boar 79, Werewolf Prowler 72, Wolf Pack 32.",
+    "<b>Zekoa has to be captured</b> and the game data gives no spawn location (not verified). Play another beast until you have it.",
+    "<b>Runes cost Resistances:</b> with [[Idolatry]] every non-Idol augment is -4% to all Elemental Resistances. The two Iron Runes in the starter are already counted."
   ],
   "profile": {
-    "dmg": 3,
-    "surv": 2,
+    "dmg": 4,
+    "surv": 3,
     "clear": 3,
     "boss": 3,
     "budget": 4,
-    "novelty": 4
+    "novelty": 1
   },
   "provenance": {
     "source": "merc-hunt-discovery-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-spirit-walker-wild-protector-companions.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/hunt-spirit-walker-wild-protector-companions.txt",
+    "buildFile": "hunt-spirit-walker-wild-protector-companions.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
-    "treeStages": [
+    "skills": [
       {
-        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
-        "nodes": [
-          {
-            "name": "Blur",
-            "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
-          },
-          {
-            "name": "Escape Velocity",
-            "distance": "d=11",
-            "note": "30% increased Evasion Rating / 3% increased Movement Speed"
-          },
-          {
-            "name": "Intense Dose",
-            "distance": "d=11",
-            "note": "20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies"
-          },
-          {
-            "name": "Bond of the Cat",
-            "distance": "d=13",
-            "note": "Companions have 20% increased Movement Speed / 5% reduced Movement Speed Penalty from using Skills while moving"
-          },
-          {
-            "name": "Trusted Kinship",
-            "distance": "d=16",
-            "note": "You can have two Companions of different types; 30% more Reservation Efficiency of Companion Skills; 20% less Reservation Efficiency of non-…"
-          },
-          {
-            "name": "Warlord Leader",
-            "distance": "d=23 · Anoint",
-            "note": "Anoint: Fear → Fear → Paranoia — 40% increased Presence Area of Effect / Allies in your Presence deal 40% increased Damage"
-          }
-        ]
+        "name": "Wild Protector",
+        "role": "Main damage: Bear Spirit",
+        "meta": "Granted by the ascendancy. Both weapon sets. Does not use your Companion limit.",
+        "coreGems": [
+          "Heft",
+          "Loyalty",
+          "Rapid Attacks II",
+          "Feeding Frenzy II",
+          "Minion Splash II"
+        ],
+        "altGems": [
+          "Brutality II"
+        ],
+        "notes": "[[Heft]]: 30% more maximum physical hit damage (-11% damage without it). [[Feeding Frenzy II]]: 35% more damage, takes 30% more (-26.5% without). [[Rapid Attacks II]]: 20% attack speed (-14.6% without). [[Minion Splash II]]: wider strikes for clearing. [[Loyalty]]: 10% of hit damage you take goes to the bear, which has 30% less life. Swapping Loyalty for [[Brutality II]] gives +19% damage and no elemental damage to speak of (it deals 50% less), and you lose the damage redirect (EHP 16,444 to 14,377 in the first PoB2 run). <b>Play order:</b> turn on Discipline, Wolf Pack and companions once; move with the pack; mark Rares and bosses with Sniper's Mark; dodge, and re-mark after the mark ends."
       },
       {
-        "stage": "Observed reference snapshot (Hantersha, Spirit Walker L96, chase ref: Rite of Passage, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b89): 14,452 EHP (1,642 Life / 447 ES, 271 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "name": "Companion: Zekoa, the Headcrusher",
+        "role": "Unique tamed beast",
+        "meta": "96 Spirit. Captured with Tame Beast after The Natural Order. Both weapon sets.",
+        "coreGems": [
+          "Heft",
+          "Feeding Frenzy II",
+          "Rage III",
+          "Minion Mastery",
+          "Rapid Attacks II"
+        ],
+        "altGems": [
+          "Uul-Netol's Embrace"
+        ],
+        "notes": "[[Heft]] raises maximum physical hits; [[Rage III]] builds Rage on melee hits and speeds attacks below maximum Rage; [[Minion Mastery]] +1 level. The reference player uses [[Uul-Netol's Embrace]] (73,488 ex in the cache, far over budget), replaced here by Heft. Its damage was not calculable in PoB2. Played by 78% of the ladder group."
+      },
+      {
+        "name": "Companion: Diretusk Boar",
+        "role": "Second beast, easy to get",
+        "meta": "79 Spirit. Found in Chimeral Wetlands and Infested Barrens (Act 3) and in maps.",
+        "coreGems": [
+          "Heft",
+          "Minion Splash II",
+          "Rapid Attacks II",
+          "Feeding Frenzy II",
+          "Minion Mastery"
+        ],
+        "altGems": [],
+        "notes": "Same logic as the bear: Heft, Feeding Frenzy II and Rapid Attacks II add damage, Minion Splash II helps clearing, Minion Mastery adds a level. Use it in the campaign in place of Zekoa. A Quadrilla (Howling Caves, Act 6, or Jungle Ruins, Act 3) is another choice players use."
+      },
+      {
+        "name": "Companion: Werewolf Prowler",
+        "role": "Third beast, the durable one",
+        "meta": "72 Spirit.",
+        "coreGems": [
+          "Rapid Attacks II",
+          "Meat Shield II",
+          "Heft",
+          "Shock Conduction I"
+        ],
+        "altGems": [
+          "Romira's Requital"
+        ],
+        "notes": "[[Meat Shield II]]: takes 40% less damage and deals 40% less, so this one is there to stay alive. [[Shock Conduction I]] spreads Shock only when a hit shocks. The reference uses [[Romira's Requital]] (about 4.5 ex, a cheap swap) instead of Heft. PoB2 did not measure it."
+      },
+      {
+        "name": "Azmerian Wolf",
+        "role": "Free second attacker",
+        "meta": "Granted by Sylvan's Effigy. Weapon set 1.",
+        "coreGems": [
+          "Bidding II",
+          "Heft",
+          "Feeding Frenzy II",
+          "Rapid Attacks II"
+        ],
+        "altGems": [],
+        "notes": "[[Bidding II]]: 30% more Command skill damage and 30% more Command cooldown recovery. The wolf can inflict Bleeding and Maim."
+      },
+      {
+        "name": "Wolf Pack",
+        "role": "Extra bodies",
+        "meta": "32 Spirit in the starter. Both weapon sets.",
+        "coreGems": [
+          "Rage III",
+          "Feeding Frenzy II",
+          "Rapid Attacks II",
+          "Minion Splash II",
+          "Culling Strike II"
+        ],
+        "altGems": [],
+        "notes": "Low damage per wolf (6,871). [[Culling Strike II]] lets the wolves finish Rare and Unique enemies."
+      },
+      {
+        "name": "Sniper's Mark",
+        "role": "Your button on rares and bosses",
+        "meta": "Level 19 needs 147 Dexterity.",
+        "coreGems": [
+          "Eternal Mark",
+          "Prolonged Duration II",
+          "Mark for Death II",
+          "Cooldown Recovery II"
+        ],
+        "altGems": [
+          "Freezing Mark"
+        ],
+        "notes": "Apply it: Companions deal increased damage to Marked targets from the Effigy. A critical hit activates the mark; [[Eternal Mark]] keeps it the first time. [[Prolonged Duration II]] 35% more duration, [[Mark for Death II]] 40% increased Armour Break, [[Cooldown Recovery II]] 40% (6 s cooldown)."
+      },
+      {
+        "name": "Discipline",
+        "role": "Energy Shield aura",
+        "meta": "Granted by Sylvan's Effigy. Weapon set 1.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Switch it on once. Adds Energy Shield to you and allies in your Presence."
+      },
+      {
+        "name": "Tame Beast",
+        "role": "Capture tool",
+        "meta": "Not used in combat after you have your beasts.",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Cast on a Rare beast and kill it while the wisps hold it."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon (set 1)",
+        "tier": "Core — buy first",
+        "choice": "[[The Hammer of Faith]] (~105 ex, cached 2027-01-01), 2× [[Greater Iron Rune]] (~3 ex each)",
+        "alt": "2× [[Greater Rune of Leadership]] (~408 ex each)",
+        "notes": "(300–350)% increased Physical Damage, 10% reduced Attack Speed, +10% all Elemental Resistances, random Shrine buff every 10 s. Leadership runes add only 0.9% Bear damage over Iron. The reference copy is corrupted with 3 Leadership runes."
+      },
+      {
+        "slot": "Sceptre (set 1)",
+        "tier": "Core — buy first",
+        "choice": "[[Sylvan's Effigy]] (~3 ex) with [[Rabbit Idol]] (~107 ex, 15% increased Spirit)",
+        "alt": "Second socket (corrupted copies): [[Primate Idol]] (~1,372 ex)",
+        "notes": "The 3 ex cached price is for a poor roll. [[Idol of the Sycophant]] (~29 ex) on the reference adds only 2.4% Bear damage and gives companions -20% to all Elemental Resistances."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core — buy first",
+        "choice": "[[Treefingers]] (~43 ex) with the Ignore Strength line",
+        "alt": "[[Cadigan's Epiphany]] (~237 ex) turns its socket into a jewel socket",
+        "notes": "Without it you cannot hold the maul."
+      },
+      {
+        "slot": "Weapon set 2",
+        "tier": "Skip",
+        "choice": "Leave empty",
+        "alt": "[[Grasp of Undeath]] (~1 ex) for Mana Drain",
+        "notes": "The wand kills a nearby minion when you cast a spell (\"Spells you cast remove 100% of your maximum Life from a nearby Minion\"). The starter does not need it."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Rare",
+        "choice": "Slipstrike Vest: Life, Evasion, Spirit; Fire and Lightning Resistance, reduced Bleeding duration; [[Hawk Idol]]",
+        "alt": "[[Forgotten Warden]] (65% of the ladder group)",
+        "notes": "Needs 121 Dexterity. Forgotten Warden grants [[Spirit Vessel]], 150–200% increased Evasion and ES (1.0.0, was 200–300%); it is cached at 2 ex for a poor roll, so try it if your Resistances still reach 75% without the rare."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Rare",
+        "choice": "Leatherbound Hood: Life, Evasion, +1 Minion skills, Cold and Lightning Resistance; [[Bear Idol]]",
+        "alt": "+2 Minion skills and [[Primate Idol]]",
+        "notes": "Needs 71 Dexterity. Bear Idol counts for Idolatry; its price is not checked."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Movement speed, Life, Fire, Lightning and Chaos Resistance",
+        "alt": "Freeze or Stun Threshold suffix",
+        "notes": "Cinched Boots need 86 Dexterity."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Rare + anoint",
+        "choice": "Gold Amulet: Life, Spirit, +1 Minion skills, attributes, Chaos Resistance; anoint [[Warlord Leader]]",
+        "alt": "+3 Level of all Minion Skills",
+        "notes": "Anoint recipe: Fear, Fear, Paranoia (prices not checked). It is worth 9.6% Bear damage."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Rare",
+        "choice": "Life, Fire / Cold / Lightning and Chaos Resistance; Dexterity on one",
+        "alt": "Minion damage and crit mods, as on the reference",
+        "notes": "Starter Ring 1: Sapphire; Ring 2: Ruby."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Rare",
+        "choice": "Fine Belt with 2 Charm Slots: Life, Fire and Cold Resistance, Strength",
+        "alt": "[[Darkness Enthroned]] (~1 ex) once you have good idols",
+        "notes": "Darkness Enthroned is only as good as the augments in it; the reference uses [[Idol of Ralakesh]] (8,018 ex)."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "[[Nascent Hope]] (~9 ex), [[Beira's Anguish]] (~1 ex)",
+        "alt": "[[Rite of Passage]] (chase, ~73,000 ex)",
+        "notes": "Freeze and Ignite answers."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Rare",
+        "choice": "Sapphires: Minion damage, attack speed, minion crit bonus, ES; a fifth Sapphire where the reference has From Nothing",
+        "alt": "[[Prism of Belief]] with +2 or +3 Companion skills",
+        "notes": "Later upgrade: [[From Nothing]] with Blackflame Covenant (see progression). The starter uses plain Sapphires where the reference has From Nothing and Prism of Belief."
+      }
+    ],
+    "treeStages": [
+      {
+        "stage": "Ascendancy",
+        "goal": "Companion damage first. This order is our advice.",
         "nodes": [
+          {
+            "name": "Wild Protector",
+            "distance": "Ascendancy",
+            "note": "Grants the Bear Spirit."
+          },
           {
             "name": "The Mórrigan's Balance",
             "distance": "Ascendancy",
-            "note": "Allocated on Hantersha (Wild Protector)."
+            "note": "60% of main hand weapon damage added to companion attacks."
           },
           {
             "name": "The Natural Order",
             "distance": "Ascendancy",
-            "note": "Allocated on Hantersha (Wild Protector)."
+            "note": "Capture one Unique beast."
           },
           {
             "name": "Idolatry",
             "distance": "Ascendancy",
-            "note": "Allocated on Hantersha (Wild Protector)."
+            "note": "10% increased Companion damage and 2% Reservation Efficiency per Idol; -4% Elemental Resistances per other augment."
+          }
+        ]
+      },
+      {
+        "stage": "Early travel",
+        "goal": "Speed and companion basics (d = points from the Huntress start)",
+        "nodes": [
+          {
+            "name": "Blur",
+            "distance": "d=5",
+            "note": "4% movement speed, 20% increased Evasion, +10 Dexterity."
           },
           {
-            "name": "Wild Protector",
-            "distance": "Ascendancy",
-            "note": "Allocated on Hantersha (Wild Protector)."
+            "name": "Escape Velocity",
+            "distance": "d=11",
+            "note": "3% movement speed, 30% increased Evasion."
+          },
+          {
+            "name": "Bond of the Cat",
+            "distance": "d=13",
+            "note": "Companions 20% faster."
+          }
+        ]
+      },
+      {
+        "stage": "Companion cluster",
+        "goal": "Core of the level 92 tree (115 points)",
+        "nodes": [
+          {
+            "name": "Trusted Kinship",
+            "distance": "d=16",
+            "note": "30% more Companion reservation efficiency, 20% less for other skills (so Wolf Pack and Discipline-type buffs cost more)."
+          },
+          {
+            "name": "Unspoken Bond",
+            "distance": "d=15",
+            "note": "Companions +30% Chaos and +30% Elemental Resistances."
+          },
+          {
+            "name": "Sic 'Em",
+            "distance": "d=15",
+            "note": "60% increased companion damage against Immobilised enemies."
+          },
+          {
+            "name": "Lifelong Friend",
+            "distance": "d=21",
+            "note": "Faster revival if all minions are companions."
+          },
+          {
+            "name": "Easy Going",
+            "distance": "d=23",
+            "note": "25% increased Companion reservation efficiency."
+          },
+          {
+            "name": "Warlord Leader",
+            "distance": "d=23 · anoint",
+            "note": "Allies in your Presence deal 40% increased damage; take it from the amulet."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Wild Protector when you ascend; tame a Diretusk Boar (Act 3). Any two-handed mace you can hold, any sceptre. Path: Blur, Bond of the Cat.",
+        "result": "Companions fight, you keep moving. Not calculated."
+      },
+      {
+        "tier": "Map entry (~0.8 div of uniques and idol + rares)",
+        "items": "Treefingers ~43 ex, The Hammer of Faith ~105 ex, Sylvan's Effigy ~3 ex, Rabbit Idol ~107 ex, 2× Greater Iron Rune ~6 ex, Nascent Hope ~9 ex, Beira's Anguish ~1 ex: about 274 ex (1 div = 349 ex, cache of 2027-01-01). Rares, Bear and Hawk idols, anoint and gems not priced.",
+        "result": "The PoB2 starter: 75% Fire, Cold, Lightning; 72% Chaos; EHP 18,592; Bear 66,530 per second. Needs 147 Dexterity (Sniper's Mark 19) and 379 Spirit."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better rares (+Minion skill levels on amulet and helmet), From Nothing that names the keystone Blackflame Covenant (10 ex is the price of a random copy; the price of the needed copy is not verified), Cadigan's Epiphany ~237 ex, then a first Primate Idol ~1,372 ex (3.9 div).",
+        "result": "From Nothing alone, in PoB2: put it in a jewel socket, move the 3 points of Nurturing Guardian and one Companion life node, and take Vile Mending, Entropic Incarnation and Grip of Evil: Bear 66,530 to 68,440 (+2.9%), Boar +2.1%, Azmerian Wolf +2.8%, each Wolf Pack wolf +4.8%, EHP 18,592 to 18,518. The rest of this step is not calculated. Keep Resistances at 75% after each rune change."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "2× Primate Idol (~2,744 ex) and 2× Greater Rune of Leadership (~816 ex), about 10.2 div together; +3 Minion skills amulet and +2 helmet (not priced); Forgotten Warden (~2 ex for a poor roll).",
+        "result": "PoB2, without Forgotten Warden: Bear +32%, same EHP (measured on the tree with From Nothing)."
+      }
+    ],
+    "dontTake": [
+      "[[Necromantic Talisman]]: all amulet bonuses go to minions, so you lose the amulet's Life and Spirit.",
+      "Casting spells from [[Grasp of Undeath]] with companions out: a companion dies and takes 15 s to revive.",
+      "An old [[Treefingers]] without \"Ignore Strength Requirements of main hand Weapon\".",
+      "[[Idol of the Sycophant]] in the starter: companions get -20% to all Elemental Resistances for 2.4% more Bear damage.",
+      "Filling sockets with runes without recounting Resistances: [[Idolatry]] takes -4% from all three per non-Idol augment.",
+      "[[Uul-Netol's Embrace]] and [[Rite of Passage]] as starter pieces: both are chase items.",
+      "Replacing [[The Hammer of Faith]] with a weak weapon: a Giant Maul without damage mods costs the Bear 45% of its damage."
+    ]
+  },
+  "scaling": {
+    "value": 2,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Plus about 10 div of idols and runes with better skill levels gives 32% more Bear damage and the same EHP."
   }
 }

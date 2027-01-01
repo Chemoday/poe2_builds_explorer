@@ -3,8 +3,8 @@
   "id": "hunt-ritualist-blazing-glare-three-rings",
   "legacyId": null,
   "kind": "build",
-  "title": "Ritualist Blazing Glare Autobomber (3 Rings + Mind Phylacteries)",
-  "short": "Auto-Ignite hits you through Fireflower to fire Chaos-converted Blazing Glare novas, boosted by a third amplified ring slot.",
+  "title": "Radiance Ritualist: Blackflame Chaos Ignite With Three Rings",
+  "short": "Radiance in your helmet ignites enemies around you, Blackflame turns the burn into Chaos, and Contagion spreads it when they die.",
   "classes": [
     "Huntress"
   ],
@@ -14,34 +14,41 @@
   "category": "popular",
   "secondaryCategories": [
     "elemental",
+    "chaos",
     "trigger"
   ],
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=8 Huntress sc_trade, 2026-12-29): 5/8 run Blazing Glare (4 non-chase: 25.1k–41.8k EHP, median 29.3k, incl. POEZD_IZ_TORCHA L96 at 41.8k; DthklRFISBACK wears Kalandra's Touch). Live poe.ninja not checked.",
+  "statusNote": "League meta, not a sleeper: on poe.ninja (Conquerors of Wraeclast, Softcore Trade, read 2027-01-01) 3,013 of 15,902 Ritualists (19%) run Solerai's Radiance + Blackflame with Blazing Glare. Numbers below are a PoB2 starter at level 92 built offline; it was not played in game and rare prices were not checked.",
   "tags": [
-    "Pro Proof",
+    "League Meta",
     "sc_trade",
-    "Autobomber",
+    "Ignite",
+    "Chaos",
     "3 Rings",
     "Fire"
   ],
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: POEZD_IZ_TORCHA (Ritualist L96)",
-      "url": "https://poe.ninja/poe2/pob/34b09",
-      "kind": "pob"
+      "label": "poe.ninja: TwojStaryRadiatorXD",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/delateral-3308/TwojStaryRadiatorXD",
+      "kind": "ninja"
     },
     {
-      "label": "POEZD_IZ_TORCHA (Ritualist L96, 41.8k EHP)",
+      "label": "poe.ninja: POEZD_IZ_TORCHA",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/braindead14-1495/POEZD_IZ_TORCHA",
       "kind": "ninja"
     },
     {
-      "label": "TwojStaryRadiatorXD (Ritualist L97, 31.9k EHP)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/delateral-3308/TwojStaryRadiatorXD",
+      "label": "poe.ninja: Steranixxx",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/fefer21-0504/Steranixxx",
       "kind": "ninja"
+    },
+    {
+      "label": "Proximate PoB2: POEZD_IZ_TORCHA (Ritualist L96)",
+      "url": "https://poe.ninja/poe2/pob/34b09",
+      "kind": "pob"
     },
     {
       "label": "Dee_Dot (Ritualist L96, Chernobog's Pillar)",
@@ -50,94 +57,296 @@
     }
   ],
   "primaryIcons": [
-    "Blazing Glare",
-    "Solerai's Radiance",
+    "Radiance",
     "Blackflame",
+    "Solerai's Radiance",
     "Unfurled Finger"
   ],
   "keyUniques": [
-    "Solerai's Radiance",
     "Radiant Grief",
+    "Blackflame",
     "Fireflower",
-    "Blackflame"
+    "Solerai's Radiance"
   ],
   "entities": [
     "Huntress",
     "Ritualist",
+    "Radiance",
     "Blazing Glare",
+    "Contagion",
+    "Despair",
+    "Blasphemy",
+    "Withering Presence",
+    "Elemental Weakness",
+    "Incinerate",
     "Solerai's Radiance",
     "Radiant Grief",
     "Fireflower",
     "Blackflame",
+    "Chernobog's Pillar",
+    "Svalinn",
     "Unfurled Finger",
     "Mystic Attunement",
     "Intricate Sigils",
     "Mind Phylacteries",
-    "Svalinn",
-    "Chernobog's Pillar",
-    "Ingenuity",
-    "Blur",
-    "Wasting",
-    "Fast Acting Toxins",
-    "Hunter's Talisman",
-    "Smoke Inhalation",
-    "Magnum Opus"
+    "Magnum Opus",
+    "Elemental Focus"
   ],
   "flow": [
     [
-      "[[Radiant Grief]] + [[Fireflower]]",
-      "Auto-Ignite hits you for 100 Fire"
+      "[[Radiant Grief]] -> [[Radiance]]",
+      "Ignites enemies around you: the main damage"
     ],
     [
-      "[[Solerai's Radiance]] -> [[Blazing Glare]]",
-      "Triggers walking nova loop converted via [[Blackflame]]"
+      "[[Blackflame]]",
+      "The Ignite deals Chaos damage; Withered never expires on Ignited enemies"
     ],
     [
-      "[[Unfurled Finger]] + [[Mystic Attunement]]",
-      "3rd ring slot + 25% inc bonuses on Rings & Amulets"
+      "[[Fireflower]] + [[Solerai's Radiance]]",
+      "Each Ignite makes you take 100 Fire damage; [[Blazing Glare]] fires when you are Hit and Blinds"
+    ],
+    [
+      "[[Contagion]]",
+      "Cast on one Ignited enemy; its death spreads the burn and curses"
     ]
   ],
   "mechanics": [
-    "Dominant slice of the tiny Huntress sample (5/8): replicates the self-hit [[Blazing Glare]] engine while leveraging [[Unfurled Finger]] (+1 Ring Slot), [[Mystic Attunement]] (+25% Ring/Amulet bonuses), and [[Mind Phylacteries]] (20% max Mana Charm trigger in <code>1.0.0</code>).",
-    "Cheap core uniques (~1 ex [[Radiant Grief]], ~19 ex [[Solerai's Radiance]], ~19 ex [[Blackflame]], ~29 ex [[Fireflower]]) — non-chase refs layer [[Svalinn]] (~1.02 div) or [[Chernobog's Pillar]] (~19 ex) for Block."
+    "<b>What deals damage (PoB2, starter, one target):</b> the [[Radiance]] Ignite, about <b>154k per second</b>. [[Blazing Glare]] is an 8.3k average hit on a 1 s cooldown and cannot Ignite (it has [[Elemental Focus]]). [[Incinerate]] cone is about 20k. [[Contagion]] is there to spread, not to kill. PoB2 does not know how often Blazing Glare triggers.",
+    "<b>Why Blazing Glare still matters:</b> it Blinds. [[Solerai's Radiance]] makes your Ignites on Blinded targets deal damage 80-100% faster and stops Blinded targets from inflicting Damaging Ailments on you. Without Blind the Radiance number is 27% lower.",
+    "<b>[[Blackflame]]:</b> Ignite deals Chaos instead of Fire, 80-100% increased Ignite Magnitude, 60-75% reduced Ignite duration, Withered you inflict also raises Fire Hit damage taken (1.0.0: before it was all Fire damage), and Withered does not expire on enemies you Ignited. It does not convert your Hits. Without it the Radiance number falls 68% (PoB2).",
+    "<b>[[Radiant Grief]]:</b> grants [[Radiance]]; increases to Light Radius also apply to its Ignite Magnitude and area. 1.0.0: Fire Resistance 25-35% (was 15-25%), and the old automatic Ignite of enemies in your Presence was replaced by this skill.",
+    "<b>Ascendancy:</b> [[Unfurled Finger]] +1 Ring Slot (this holds Blackflame plus two rare rings); [[Mystic Attunement]] 25% increased bonuses from Rings and Amulets; [[Intricate Sigils]] +1 Charm Slot and 20% more Charm Charges; [[Mind Phylacteries]] can spend 20% of maximum Mana to trigger Charms without enough charges (1.0.0: was 25%).",
+    "<b>Starter defence (PoB2):</b> 13,771 EHP without counting Block, 2,054 Life, no Energy Shield, Fire/Cold/Lightning/Chaos Resistance 77/75/75/75%, maximum hit 3,163 Physical and 10,204 Chaos. Spirit 106 of 115 ([[Blasphemy]] with [[Despair]], [[Withering Presence]]). PoB2 assumes 10 Withered stacks and an Ignited, Blinded enemy.",
+    "<b>Attributes:</b> Strength 121 from Abyssal Cuirass (have 136), Dexterity 25 from [[Radiant Grief]] (have 26), Intelligence 147 from [[Contagion]] level 19 (have 183)."
   ],
   "caveats": [
-    "<code>Runeseeker's Call</code> (~272 div in cache) appears on all 5 refs — treat it as an endgame chase upgrade (compare vs rare wand in PoB2 before calling it required; kept out of <code>keyUniques</code>).",
-    "Self-hit Fire/Chaos damage requires tight Fire/Chaos Res caps and recovery; <code>29.3k</code> non-chase median EHP has no PoB2 <code>phys_max_hit</code> check."
+    "<code>Fireflower</code> damages you: 100 Fire damage for each enemy you Ignite. Keep Fire Resistance capped. The ladder combo relies on it to trigger Blazing Glare, but the item text says \"take\", not \"Hit\"; that trigger is not verified in game.",
+    "Never take [[Avatar of Fire]] (you deal no non-Fire damage, and your Ignite is Chaos), [[Withering Disintegration]] (you deal no damage over time) or [[Oasis]] (no Charms).",
+    "Your enemies must be close for Radiance, and the starter is thin: 13.8k EHP, against 25k-42k on six level 96-97 ladder characters in our sample with better gear.",
+    "Nothing in the starter stops Freeze. Carry a Thawing Charm where it matters. Bleeding and Poison from enemies you Blinded are blocked; others are not.",
+    "Starter is far below ladder gear: the same PoB2 reads 669k Radiance Ignite on the reference (level 20 gems, corrupted +5 Fireflower, Runeseeker's Call)."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 4,
+    "surv": 3,
     "clear": 4,
     "boss": 3,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "merc-hunt-discovery-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": "my_tools/build_atlas/data/pob/hunt-ritualist-blazing-glare-three-rings.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/hunt-ritualist-blazing-glare-three-rings.txt",
+    "buildFile": "hunt-ritualist-blazing-glare-three-rings.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Radiance",
+        "role": "Main damage",
+        "meta": "Granted by Radiant Grief; always on; set 1",
+        "coreGems": [
+          "Ignite III",
+          "Swift Affliction II",
+          "Scouring Flame",
+          "Fire Mastery",
+          "Eternal Flame II"
+        ],
+        "altGems": [],
+        "notes": "[[Ignite III]]: 50% more Flammability Magnitude, Ignites 30% faster (-9% if removed). [[Swift Affliction II]]: 30% more Ailment Magnitude, shorter duration, which is fine because the aura keeps re-applying (-23% if removed). [[Scouring Flame]]: 50% more Ignite Magnitude (-33% if removed). [[Fire Mastery]]: +1 level. [[Eternal Flame II]]: 100% increased Ignite duration; no PoB2 damage, it offsets Blackflame's shorter Ignite. Gem level 19 in the numbers."
+      },
+      {
+        "name": "Blazing Glare",
+        "role": "Blind trigger",
+        "meta": "Granted by Solerai's Radiance; triggers when you are Hit; 1 s cooldown",
+        "coreGems": [
+          "Magnified Area II",
+          "Controlled Destruction",
+          "Elemental Focus",
+          "Zenith II",
+          "Withering Touch"
+        ],
+        "altGems": [],
+        "notes": "[[Magnified Area II]]: 45% more area, so more enemies get Blinded. [[Controlled Destruction]]: 30% more hit damage, cannot crit. [[Elemental Focus]]: 25% more Elemental damage, cannot inflict Elemental Ailments, which is fine here. [[Zenith II]]: 30% more only above 90% Mana, so spending Mana on Charms turns it off. [[Withering Touch]]: small chance to Wither. 1.0.0c fixed a bug where this skill did the same damage at every level."
+      },
+      {
+        "name": "Contagion",
+        "role": "Spread",
+        "meta": "Cast by hand; set 1",
+        "coreGems": [
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Energy Retention",
+          "Boundless Energy II"
+        ],
+        "notes": "Put it on an Ignited enemy: when it dies, Contagion, curses and other Chaos damage over time spread. [[Magnified Area II]] widens that spread. With a [[Svalinn]] shield, socket Contagion into [[Cast on Block]] with [[Energy Retention]] and [[Boundless Energy II]] to cast it by blocking. The 1.0.1 change (spreads each Poison to 3-5 enemies, was 1) concerns Poison only."
+      },
+      {
+        "name": "Despair",
+        "role": "Chaos Resistance curse aura",
+        "meta": "Inside Blasphemy; Spirit",
+        "coreGems": [
+          "Blasphemy",
+          "Magnified Area II",
+          "Heightened Curse",
+          "Ritualistic Curse",
+          "Hex Bloom"
+        ],
+        "altGems": [],
+        "notes": "Your Ignite is Chaos, so this is the curse that counts: -16% Radiance damage without it. [[Heightened Curse]]: 25% stronger. [[Ritualistic Curse]]: 50% more area, curses take longer to apply. [[Hex Bloom]]: curses spread on death. Keep gem level 18 or higher; at 17 it stops working above enemy level 78."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Withered aura",
+        "meta": "Spirit 30 base",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Chaos Mastery"
+        ],
+        "altGems": [],
+        "notes": "Keeps Withered on nearby enemies; each stack is 5% more damage over time taken, up to 10. Blackflame stops the stacks expiring on Ignited enemies."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Optional second curse",
+        "meta": "Cast by hand on tough packs",
+        "coreGems": [
+          "Heightened Curse",
+          "Fire Mastery",
+          "Magnified Area II",
+          "Prolonged Duration II",
+          "Hex Bloom"
+        ],
+        "altGems": [],
+        "notes": "Lowers Elemental Resistances: helps Blazing Glare hits and Incinerate. It adds only about 3% to the Chaos Ignite in PoB2, so skip it while mapping. Gem level 18 or higher."
+      },
+      {
+        "name": "Incinerate",
+        "role": "Optional boss button",
+        "meta": "Channel; set 1",
+        "coreGems": [
+          "Searing Flame III",
+          "Ignite III",
+          "Burgeon II",
+          "Considered Casting",
+          "Fire Attunement"
+        ],
+        "altGems": [],
+        "notes": "The cone alone is about 20k, far below Radiance. With a Fire Infusion (for example from [[Living Bomb]]) it leaves Ignited Ground that PoB2 reads at about 230k per second; uptime was not tested, and do not add it to the Radiance number. [[Searing Flame III]]: 150% more Ignite Magnitude, 40% less hit damage. [[Burgeon II]]: up to 40% more while channelling. [[Considered Casting]]: 35% more, 15% slower cast. [[Fire Attunement]]: 25% extra Fire, less Cold and Lightning. 1.0.0: 39-201.4 Fire per second at gem levels 9-20 (was 11.2-57.6), movement penalty 50% (was 70%)."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Helmet",
+        "tier": "Core, buy first",
+        "choice": "[[Radiant Grief]] (2 ex)",
+        "alt": "None",
+        "notes": "Main skill. Needs 25 Dexterity. Idol of Egrin (40 ex) in the starter."
+      },
+      {
+        "slot": "Ring",
+        "tier": "Core",
+        "choice": "[[Blackflame]] (40 ex)",
+        "alt": "None",
+        "notes": "Without it the Ignite is Fire and does far less."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "[[Solerai's Radiance]] (35 ex)",
+        "alt": "None",
+        "notes": "Blazing Glare and Blind; 1-2 Charm Slots."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "[[Fireflower]] (60 ex) anointed [[Magnum Opus]]",
+        "alt": "A rare amulet loses 25% Radiance damage and the self-hit",
+        "notes": "+1 to 4 levels of Fire Skills. Anoint recipe: Ferocity, Despair, Isolation (price not cached)."
+      },
+      {
+        "slot": "Shield",
+        "tier": "Starter",
+        "choice": "[[Chernobog's Pillar]] (28 ex)",
+        "alt": "[[Svalinn]] (354 ex): auto-casts Contagion, but 23% less Radiance damage",
+        "notes": "Pillar gains extra Fire damage from your Block chance and gives Fire and Chaos Resistance. Needs 86 Strength."
+      },
+      {
+        "slot": "Wand",
+        "tier": "Rare",
+        "choice": "Runemastered Runic Fork: +levels of Fire Spells, extra Fire damage, Flammability Magnitude",
+        "alt": "Runeseeker's Call, a chase item above budget",
+        "notes": "Needs 114 Intelligence. The level mod helps Blazing Glare and Incinerate, not Radiance."
+      },
+      {
+        "slot": "Rings ×2",
+        "tier": "Rare",
+        "choice": "Life, Fire damage, Elemental and Chaos Resistance, Light Radius with Mana Regeneration",
+        "alt": "",
+        "notes": "Light Radius also scales Radiance. Mystic Attunement raises these mods by 25%."
+      },
+      {
+        "slot": "Body armour",
+        "tier": "Rare",
+        "choice": "Abyssal Cuirass: Life, Armour, resistances",
+        "alt": "[[Morior Invictus]] (used by 51% of the ladder group): lower EHP without filled sockets in PoB2",
+        "notes": "Needs 121 Strength. Idol of Maxarius (57 ex) adds a Charm Slot."
+      },
+      {
+        "slot": "Gloves and Boots",
+        "tier": "Rare",
+        "choice": "Life, Armour, Cold/Lightning and Chaos Resistance; movement speed on boots",
+        "alt": "",
+        "notes": "Courtesan Mannan's Rune of Cruelty (price not cached) and Soul Core of Puhuarte (30 ex) in gloves; Farrul's Rune of the Chase (53 ex) in boots."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Starter",
+        "choice": "3-4 rare Sapphires: Flammability and Ignite Magnitude, faster Damaging Ailments, Life on kill",
+        "alt": "Heart of the Well, Megalomaniac, Pale Sovereign's Demand",
+        "notes": "The unique jewels on the ladder showed no PoB2 damage gain over rare Sapphires in this starter. Their value depends on the exact rolls."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Huntress start 50459)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Ascendancy",
+        "goal": "All four nodes used by the ladder group.",
         "nodes": [
           {
-            "name": "Blur",
-            "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+            "name": "Unfurled Finger",
+            "distance": "Ascendancy",
+            "note": "+1 Ring Slot (100% of the ladder group)"
           },
+          {
+            "name": "Mystic Attunement",
+            "distance": "Ascendancy",
+            "note": "25% increased bonuses from Rings and Amulets (99%)"
+          },
+          {
+            "name": "Intricate Sigils",
+            "distance": "Ascendancy",
+            "note": "+1 Charm Slot, 20% more Charm Charges (93%)"
+          },
+          {
+            "name": "Mind Phylacteries",
+            "distance": "Ascendancy",
+            "note": "20% of maximum Mana can trigger an empty Charm (87%)"
+          }
+        ]
+      },
+      {
+        "stage": "Core ailment notables",
+        "goal": "Ignite damage first, then Charm slots.",
+        "nodes": [
           {
             "name": "Wasting",
             "distance": "d=14",
-            "note": "15% increased Duration of Damaging Ailments on Enemies / 30% increased Damage with Hits against Enemies affected by Ailments"
+            "note": "15% longer Damaging Ailments, 30% increased Hit damage against affected enemies"
           },
           {
             "name": "Fast Acting Toxins",
@@ -145,61 +354,80 @@
             "note": "Damaging Ailments deal damage 12% faster"
           },
           {
+            "name": "Smoke Inhalation",
+            "distance": "d=17",
+            "note": "Ignites deal damage 12% faster, 15% longer"
+          },
+          {
             "name": "Hunter's Talisman",
             "distance": "d=17",
             "note": "+1 Charm Slot"
           },
           {
-            "name": "Smoke Inhalation",
-            "distance": "d=17",
-            "note": "Ignites you inflict deal Damage 12% faster / 15% increased Duration of Damaging Ailments on Enemies"
-          },
-          {
             "name": "Magnum Opus",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Ferocity → Despair → Isolation — Charms applied to you have 100% increased Effect per empty Charm slot"
+            "distance": "Anoint",
+            "note": "Charms have 100% increased Effect per empty Charm slot"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (POEZD_IZ_TORCHA, Ritualist L96)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b09): 41,849 EHP (2,162 Life / 447 ES, 175 Spirit).",
+        "stage": "Later points",
+        "goal": "More Ignite speed. The level 92 starter skips the Lasting Trauma branch.",
         "nodes": [
           {
-            "name": "Intricate Sigils",
-            "distance": "Ascendancy",
-            "note": "Allocated on POEZD_IZ_TORCHA (Blazing Glare)."
+            "name": "Arsonist",
+            "distance": "d=20",
+            "note": "Ignites deal damage 18% faster"
           },
           {
-            "name": "Mystic Attunement",
-            "distance": "Ascendancy",
-            "note": "Allocated on POEZD_IZ_TORCHA (Blazing Glare)."
+            "name": "Searing Heat",
+            "distance": "d=21",
+            "note": "100% increased Flammability Magnitude, Ignites 10% faster"
           },
           {
-            "name": "Mind Phylacteries",
-            "distance": "Ascendancy",
-            "note": "Allocated on POEZD_IZ_TORCHA (Blazing Glare)."
-          },
-          {
-            "name": "Unfurled Finger",
-            "distance": "Ascendancy",
-            "note": "Allocated on POEZD_IZ_TORCHA (Blazing Glare)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
-          {
-            "name": "Blur",
-            "distance": "d=5",
-            "note": "20% increased Evasion Rating / 4% increased Movement Speed / +10 to Dexterity"
+            "name": "Flamekeeper",
+            "distance": "d=33",
+            "note": "Fire damage and Ignite Magnitude"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
-  }
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "[[Radiant Grief]] early (25 Dexterity), [[Blackflame]], [[Solerai's Radiance]] from level 45, [[Fireflower]] from level 52.",
+        "result": "Use Radiance and add Contagion for packs. Fireflower starts hurting you, so take it only with Fire Resistance near the cap. Levelling was not tested."
+      },
+      {
+        "tier": "Map entry (about 1 div plus rares)",
+        "items": "Uniques 165 ex: Radiant Grief 2, Solerai's Radiance 35, Fireflower 60, Blackflame 40, Chernobog's Pillar 28. Runes another 184 ex (Maxarius 57, Farrul's 53, Egrin 40, Puhuarte 30, two Greater Storm 4), Mannan's rune not cached. poe2scout cache 2027-01-01, 1 div = 349 ex; rare prices not checked.",
+        "result": "PoB2: 154k Radiance Ignite, 13.8k EHP, resistances capped. Watch 121 Strength and 147 Intelligence."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better rares (Life, resistances, Light Radius rings), a higher-level Fireflower roll, optionally [[Svalinn]] (354 ex).",
+        "result": "More EHP and less button pressing. Svalinn trades damage for automatic Contagion."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Top rares first. Then Pale Sovereign's Demand: 10.4 div is the cached price of a random copy, good affinities cost more.",
+        "result": "No PoB2 damage gain was measured for these jewels, so buy for survival and comfort. Runeseeker's Call (394 div) is a chase item outside this guide."
+      }
+    ],
+    "dontTake": [
+      "[[Avatar of Fire]], [[Withering Disintegration]], [[Oasis]]: each breaks the engine.",
+      "Do not swap [[Blackflame]] out for a better rare ring.",
+      "Do not count on [[Blazing Glare]] to kill or Ignite: with [[Elemental Focus]] it cannot inflict Elemental Ailments.",
+      "Do not swap [[Ignite III]] for [[Searing Flame III]] on Radiance: PoB2 showed no gain from Searing Flame there.",
+      "Do not budget around Runeseeker's Call: most ladder characters in our sample have it, the starter does not need it.",
+      "Do not use [[Despair]] or [[Elemental Weakness]] below gem level 18 in endgame."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Tested jewel and shield upgrades did not raise PoB2 damage; real gains need gem levels and chase items."
+  },
+  "detailLevel": "full"
 }
