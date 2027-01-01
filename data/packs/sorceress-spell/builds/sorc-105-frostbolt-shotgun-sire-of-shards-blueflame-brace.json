@@ -3,14 +3,13 @@
   "id": "sorc-105-frostbolt-shotgun-sire-of-shards-blueflame-brace",
   "legacyId": 105,
   "kind": "build",
-  "title": "Frostbolt Shotgun: Sire of Shards + Blueflame Bracers + Snakepit (4/38)",
-  "short": "Fire Frostbolts in a circle so they fork or chain, with Cast Speed also making them fly faster.",
+  "title": "Frostbolt Chronomancer: Comet on Elemental Ailment Build",
+  "short": "Fire Frostbolt to ignite and freeze packs, let Cast on Elemental Ailment drop Comets, and blow up what stays frozen with Snap.",
   "classes": [
     "Sorceress"
   ],
   "ascendancies": [
-    "Chronomancer",
-    "Disciple of Varashta"
+    "Chronomancer"
   ],
   "category": "popular",
   "secondaryCategories": [
@@ -20,189 +19,500 @@
   "round": "Meta",
   "isNewPatch": false,
   "status": "verified",
-  "statusNote": "builds.sqlite (n=4: Czrekdziej L92 25.3k EHP, gummibaerchenn L92 21.1k EHP, PowerPuffGurl L92, Livingbombbb Varashta L94 28.9k EHP / 9,376 ES).",
+  "statusNote": "Live ladder read 2027-01-01 (Conquerors of Wraeclast, Softcore Trade): 182 of 2,120 Chronomancers use Frostbolt; among them Comet 96%, Cast on Elemental Ailment 92%, rare staff 94%, Snakepit 90%, Blueflame Bracers 85%. The older idea of this card, a Sire of Shards Frostbolt shotgun, is worn by 6 of the 182, so the guide now uses a rare Chiming Staff; in PoB2 swapping in Sire of Shards cuts the Comet hit by two thirds. The former Disciple of Varashta variant is not covered.",
   "tags": [
-    "Meta #5",
     "Chronomancer",
-    "Projectile Nova",
-    "No-Pierce"
+    "Cast on Elemental Ailment",
+    "Comet",
+    "Frostbolt"
   ],
   "primaryIcons": [
     "Frostbolt",
-    "Sire of Shards",
+    "Comet",
+    "Blueflame Bracers"
+  ],
+  "keyUniques": [
+    "Blueflame Bracers",
     "Snakepit"
   ],
-  "keyUniques": [],
   "entities": [
-    "Chronomancer",
-    "Disciple of Varashta",
-    "Frostbolt",
-    "Sire of Shards",
+    "Comet",
     "Blueflame Bracers",
-    "Snakepit",
+    "Frostbolt",
+    "Frostflame",
+    "Cast on Elemental Ailment",
+    "Snap",
+    "Frost Bomb",
+    "Elemental Weakness",
+    "Sigil of Power",
+    "Frost Wall",
+    "Temporal Rift",
+    "Boundless Energy II",
+    "Energy Retention",
     "Vilenta's Propulsion",
     "Sione's Temper",
     "Trickster's Shard",
-    "Quicksand Hourglass",
-    "Footprints in the Sand",
+    "Snakepit",
     "Phased Form",
-    "Apex of the Moment",
+    "Footprints in the Sand",
+    "Quicksand Hourglass",
     "Now and Again",
-    "Inevitable Agony",
-    "Doedre's Undoing",
-    "Impending Doom",
-    "Living Lightning II",
+    "Sire of Shards",
+    "Chaos Inoculation",
+    "Fluke",
+    "Rising Tempest",
+    "Elemental Focus",
+    "Rapid Casting II",
+    "Freeze",
+    "Deep Freeze",
     "Atmospheric Mana",
-    "Frost Wall",
-    "Frost Bomb",
-    "Snap",
-    "Comet",
-    "Ice Nova",
-    "Maligaro's Virtuosity",
+    "Rhythm of Ice",
     "Nascent Hope",
     "Beira's Anguish",
     "Forsaken Bangle",
-    "Arakaali's Gift",
     "Heart of the Well",
     "Prism of Belief",
-    "Rhythm of Ice",
-    "The Soul Meridian",
-    "Chaos Inoculation",
+    "Apex of the Moment",
+    "Doedre's Undoing",
+    "Living Lightning II",
+    "Whispers of Doom",
+    "Spell Cascade",
+    "Considered Casting",
+    "Magnified Area I",
+    "Potent Exposure",
+    "Cooldown Recovery I",
+    "Spell Echo",
+    "Heightened Curse",
+    "Ritualistic Curse",
+    "Cursed Ground",
+    "Magnified Area II",
+    "Cooldown Recovery II",
+    "Siphon Elements",
+    "Harmonic Remnants II",
+    "Abundant Remnants II",
+    "Remnant Potency",
+    "Mana Remnants",
+    "Chronomancer",
     "Pure Energy",
     "Dampening Shield",
-    "Practiced Signs",
-    "Mana Blessing",
-    "Instruments of Power",
-    "Baryanic Leylines",
-    "The Fourth Teaching",
-    "Sacred Rituals"
+    "Rapid Recharge",
+    "Elemental Force",
+    "Empowering Infusions",
+    "Endless Blizzard",
+    "Inescapable Cold",
+    "Glaciation",
+    "Potent Incantation"
   ],
   "flow": [
     [
-      "Sire of Shards",
-      "+4 Projectiles in a circle + [[Sigil of Power]]"
+      "Frostbolt",
+      "Cold hits ignite with [[Blueflame Bracers]]"
     ],
     [
-      "Snakepit",
-      "Fork (left slot) or Chain +1 (right slot), no Pierce"
+      "Frostflame",
+      "Ice latches onto ignited enemies and freezes them"
     ],
     [
-      "Vilenta's Propulsion",
-      "Cast Speed → Projectile Speed (75%) + [[Sione's Temper]] + [[Trickster's Shard]]"
+      "Cast on Elemental Ailment",
+      "Ailments fill energy, [[Comet]] falls by itself"
     ],
     [
-      "Blueflame Bracers",
-      "100% Fire→Cold + <code>Frostflame</code> (and <code>Living Lightning II</code> on <code>Frostflame</code>!)"
+      "Snap",
+      "Consume Freeze for a cold blast and an Infusion Remnant"
     ]
   ],
   "mechanics": [
-    "The <b>[[Frostbolt]] + [[Vilenta's Propulsion]] + [[Sione's Temper]] + [[Trickster's Shard]]</b> link is used by two top [[Chronomancer]] players at once (<code>PowerPuffGurl</code>, <code>Czrekdziej</code>): Cast Speed raises projectile speed, [[Sione's Temper]] builds stacks for a burst of +8 projectiles in a nova, and the [[Trickster's Shard]] mimic repeats the volley!",
-    "<b>Czrekdziej</b> ([[Chronomancer]] Lv92): 25,307 EHP, 6,708 ES, [[Sire of Shards]] + [[Blueflame Bracers]] + [[Snakepit]] + [[Atmospheric Mana]] + [[Rhythm of Ice]].",
-    "<b>Livingbombbb</b> ([[Disciple of Varashta]] Lv94): <b>28,933 EHP, 9,376 ES, CI</b>, [[Maligaro's Virtuosity]] + [[Snakepit]] + [[The Soul Meridian]].",
-    "In the snapshot [[Chronomancer]] has a median EHP of 21.1k ([[Frostbolt]]) and 16.7k ([[Ice Nova]]), CI 0/3 (Life + ES + [[Phased Form]] hybrid)."
+    "<b>Engine:</b> [[Blueflame Bracers]] make Cold damage from Hits also contribute to Flammability and Ignite magnitude, so [[Frostbolt]] ignites. Their [[Frostflame]] latches ice onto ignited enemies and rapidly freezes them. [[Cast on Elemental Ailment]] gains Energy from Ignite, Shock and Freeze (10 per enemy Power on Freeze) and casts [[Comet]].",
+    "<b>What deals the damage (PoB2, starter, one hit, not DPS):</b> Comet 74,920, Fire-Infused Comet 149,839, [[Snap]] (cold) 54,424, [[Frost Bomb]] 15,832, Frostbolt explosion 13,907, Frostbolt projectile 8,078. PoB2 does not know the trigger rate, so no DPS figure is claimed. PoB2 assumes a chilled, frozen, ignited, cold-exposed target.",
+    "<b>Rotation:</b> [[Frost Bomb]], [[Elemental Weakness]] and [[Sigil of Power]] on a rare or boss, [[Frost Wall]] to hold them, then keep casting [[Frostbolt]] and let Comets fall; press [[Snap]] when they are frozen. Against packs, Frostbolt and Snap are enough. Use [[Temporal Rift]] after a big hit.",
+    "<b>Comet is the number that matters.</b> Its base cast time is 2.4 s since 1.0.0 (was 1 s), and Cast on Elemental Ailment needs 10 maximum Energy per 0.1 s of it, so each Comet is expensive. That is why [[Boundless Energy II]] and [[Energy Retention]] sit on the meta gem. Also in 1.0.0, Ignite energy now scales with the share of the Ailment Threshold the Ignite deals.",
+    "<b>[[Frostbolt]] is the applier.</b> [[Vilenta's Propulsion]] applies 75% of Cast Speed changes to Projectile Speed; [[Sione's Temper]] gives a growing 20% per stack chance of 8 extra projectiles in a circle; [[Trickster's Shard]] builds Fractured Mimics (limit 4, 5 s) that recast the spell with 50% less damage.",
+    "<b>[[Snakepit]]</b> in the left ring slot: spell projectiles Fork and cannot Chain; in the right slot they Chain +1 and cannot Fork. In either slot they cannot Pierce, although Frostbolt is a piercing projectile by default.",
+    "<b>Chronomancer:</b> [[Phased Form]] takes 30% less damage and returns 30% of the hit 4 s later; [[Temporal Rift]] (from [[Footprints in the Sand]]) removes that delayed damage; [[Quicksand Hourglass]] gives Sands of Time, 60% Skill Speed falling to 1% over 10 s while Area of Effect rises to 60%; [[Now and Again]] gives Cascadable Spells 20% chance to Echo and Repeatable Spells 20% chance to Repeat.",
+    "<b>Starter in PoB2 (level 92):</b> 21,492 EHP, 2,113 Life, 4,899 ES, 932 Mana, Resistances 75/75/75 and 72 Chaos, Spirit 190 of 192, maximum hit 10,035 physical and 23,278 chaos. Str/Dex/Int 56/19/181; Intelligence 147 is set by [[Sigil of Power]] from the staff."
   ],
   "caveats": [
-    "[[Snakepit]] forbids <code>Pierce</code> (the native pierce of [[Frostbolt]] is disabled, so watch how the clear feels!).",
-    "[[Chronomancer]] without CI is vulnerable to Chaos (2× to ES in PoE2!) and Bleed: cover it with resistances or go for the CI version on [[Disciple of Varashta]]."
+    "[[Sire of Shards]] gives more projectiles but no spell levels for Comet: with it active PoB2 shows 66.6% less Comet damage than with the rare staff.",
+    "The build needs ailments to land: a target you cannot ignite or freeze gives Comet little or no energy, so self-cast Comet on bosses when it is ready.",
+    "Life is only 2,113 and [[Chaos Inoculation]] is not taken, so Bleeding is only shortened, not prevented; there is no Poison or Stun answer in the starter.",
+    "Rare prices and the trigger rate of Comet are not verified; nothing here is tested in game.",
+    "Prices: poe2scout cache dated 2027-01-01 (1 div = 345 ex)."
   ],
   "profile": {
     "dmg": 4,
     "surv": 4,
     "clear": 4,
     "boss": 3,
-    "budget": 4,
-    "novelty": 2
+    "budget": 3,
+    "novelty": 1
   },
   "provenance": {
     "source": "brainstorming/2026-12-27_sorceress_spell/findings.md",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "migration",
-    "pobCodePath": "my_tools/build_atlas/data/pob/sorc-105-frostbolt-shotgun-sire-of-shards-blueflame-brace.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/sorc-105-frostbolt-shotgun-sire-of-shards-blueflame-brace.txt",
+    "buildFile": "sorc-105-frostbolt-shotgun-sire-of-shards-blueflame-brace.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Cast on Elemental Ailment",
+        "role": "Main damage",
+        "meta": "Spirit 100, both situations",
+        "coreGems": [
+          "Comet",
+          "Boundless Energy II",
+          "Energy Retention",
+          "Fluke",
+          "Rising Tempest",
+          "Elemental Focus"
+        ],
+        "altGems": [
+          "Spell Cascade"
+        ],
+        "notes": "[[Boundless Energy II]]: 45% more Energy gain. [[Energy Retention]]: 35% chance to refund half the Energy. [[Fluke]]: triggered damage rolls between 40% less and 60% more (PoB2 shows no change). [[Rising Tempest]]: 12% more Elemental Damage per elemental type used in the last 8 s. [[Elemental Focus]]: 25% more, but these Comets inflict no Elemental Ailments, so they give you no freeze for Snap."
+      },
+      {
+        "name": "Frostbolt",
+        "role": "Applier, cast by you",
+        "meta": "Your main button",
+        "coreGems": [
+          "Vilenta's Propulsion",
+          "Sione's Temper",
+          "Rapid Casting II",
+          "Rising Tempest",
+          "Trickster's Shard"
+        ],
+        "altGems": [
+          "Considered Casting"
+        ],
+        "notes": "[[Rapid Casting II]]: 20% Cast Speed (and, through Vilenta, projectile speed). [[Trickster's Shard]] mimics deal 50% less. Cheaper start: run only Vilenta, Rapid Casting II and Rising Tempest until you buy the other two."
+      },
+      {
+        "name": "Snap",
+        "role": "Finisher on frozen enemies",
+        "meta": "Press when packs or bosses are frozen",
+        "coreGems": [
+          "Magnified Area I",
+          "Rising Tempest",
+          "Considered Casting",
+          "Elemental Focus"
+        ],
+        "altGems": [],
+        "notes": "0.75 s cast time since 1.0.0 (was 0.5), no cooldown, and it can consume Freeze several times on Rare and Unique enemies. Can also be cast on a Frostbolt for a larger blast. Elemental Focus costs nothing here because the cold blast never inflicts ailments. Considered Casting: 35% more damage, 15% less Cast Speed."
+      },
+      {
+        "name": "Frostflame",
+        "role": "Freeze engine from the gloves",
+        "meta": "Persistent buff",
+        "coreGems": [
+          "Deep Freeze",
+          "Freeze"
+        ],
+        "altGems": [],
+        "notes": "Granted by [[Blueflame Bracers]] (level 17 on the reference). [[Freeze]] adds 50% Freeze buildup, [[Deep Freeze]] 50% Freeze duration. The reference also links Living Lightning II and Rising Tempest here; the wave deals no damage, so both are dead links and are removed."
+      },
+      {
+        "name": "Frost Bomb",
+        "role": "Exposure and Cold Infusion",
+        "meta": "Keep on the rare or boss",
+        "coreGems": [
+          "Potent Exposure",
+          "Magnified Area I",
+          "Cooldown Recovery I",
+          "Spell Echo"
+        ],
+        "altGems": [],
+        "notes": "60% of ladder Frostbolt players also run Living Bomb (not on the reference; Spell Cascade can support it since 1.0.0c). Level 19 (a level 17 gem stops affecting enemies above level 78). Cooldown 4.62 s in PoB2. Spell Echo has 30% less Cast Speed. Detonates after 4 s."
+      },
+      {
+        "name": "Elemental Weakness",
+        "role": "Curse",
+        "meta": "Before a rare or boss",
+        "coreGems": [
+          "Heightened Curse",
+          "Ritualistic Curse",
+          "Cursed Ground",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Level 19 (level 17 stops at enemy level 78). Removing it costs 18.8% of Comet damage in PoB2. Duration is 8.4-9 s at gem levels 7-20 since 1.0.0. Ritualistic Curse makes the curse land 30% later."
+      },
+      {
+        "name": "Frost Wall",
+        "role": "Control and freeze",
+        "meta": "Drop on a pack or under a boss",
+        "coreGems": [
+          "Spell Cascade",
+          "Magnified Area II",
+          "Cooldown Recovery II",
+          "Rising Tempest",
+          "Considered Casting"
+        ],
+        "altGems": [],
+        "notes": "Since 1.0.0: one use, 3 s cooldown (was three uses, 5 s). Consumes a Lightning Infusion when it can."
+      },
+      {
+        "name": "Sigil of Power",
+        "role": "Boss damage buff",
+        "meta": "From the staff",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Granted by the Chiming Staff (level 19 in the export). Limit 1, up to 4 stages: a stage for each 50% of maximum Mana you spend while standing in it. Its bonus is not counted as verified in the numbers."
+      },
+      {
+        "name": "Siphon Elements",
+        "role": "Infusion Remnants",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Harmonic Remnants II",
+          "Abundant Remnants II",
+          "Remnant Potency",
+          "Atmospheric Mana"
+        ],
+        "altGems": [],
+        "notes": "Freeze, Shock and Ignite can spawn remnants; a Fire Remnant from Ignite feeds the Fire-Infused Comet. [[Atmospheric Mana]] lets triggers continue for a short time after you reach Low Mana."
+      },
+      {
+        "name": "Mana Remnants",
+        "role": "Mana recovery",
+        "meta": "Spirit 30",
+        "coreGems": [
+          "Remnant Potency"
+        ],
+        "altGems": [],
+        "notes": "Remnants from crits on, or kills of, enemies with ailments."
+      },
+      {
+        "name": "Temporal Rift",
+        "role": "Escape and damage reset",
+        "meta": "From Footprints in the Sand",
+        "coreGems": [
+          "Cooldown Recovery II"
+        ],
+        "altGems": [],
+        "notes": "Cooldown 5.1 s before the support. Returns you to an old afterimage, restores Life, Mana and ES to that moment and removes the delayed Phased Form damage."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Buy first",
+        "choice": "Rare Chiming Staff: +3 to Level of all Cold Spell Skills, 72% more Spell Damage, Gain 46% of Damage as Extra Cold Damage, 36% Cast Speed, Freeze buildup, Flammability. Runes: Hedgewitch Assandra's Rune of Wisdom (48 ex) and Greater Glacial Rune (1 ex)",
+        "alt": "[[Sire of Shards]] (1 ex) only as a fun swap",
+        "notes": "Rare price not checked. Staff grants [[Sigil of Power]]. Hedgewitch gives +1 spell skills and 16% extra cold."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "[[Blueflame Bracers]] (1 ex)",
+        "alt": "-",
+        "notes": "The engine: cold damage ignites, grants [[Frostflame]]. Needs Str 24, Int 24. 100% of Fire Damage is converted to Cold. Patch 1.0.0: 120-160% Armour and ES, no more +20 ES."
+      },
+      {
+        "slot": "Ring 1 (left)",
+        "tier": "Core",
+        "choice": "[[Snakepit]] (15 ex)",
+        "alt": "Rare ring",
+        "notes": "Left slot: Fork. No Pierce."
+      },
+      {
+        "slot": "Ring 2",
+        "tier": "Rare",
+        "choice": "Life, Mana, Cold Damage, Lightning and Cold Resistance, Intelligence",
+        "alt": "-",
+        "notes": "Rare price not checked."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Buy second",
+        "choice": "Rare Vile Robe: Energy Shield, Life, +52 Spirit, Fire and Chaos Resistance, reduced Bleeding duration",
+        "alt": "-",
+        "notes": "Needs Int 121. Two Greater Iron Runes (3 ex each). Spirit is what keeps Cast on Elemental Ailment on."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Buy second",
+        "choice": "Rare Jade Amulet: +40 Spirit, ES, Life, +1 to all Spell Skills, Cast Speed, Chaos Resistance; anoint [[Rhythm of Ice]] (Guilt, Ire, Guilt)",
+        "alt": "-",
+        "notes": "45% of Frostbolt Chronomancers anoint Rhythm of Ice."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Rare",
+        "choice": "Kamasan Tiara: Energy Shield, Life, Fire, Lightning and Chaos Resistance",
+        "alt": "-",
+        "notes": "Needs Int 107."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Rare",
+        "choice": "Sandsworn Sandals: 25% Movement Speed, Energy Shield, Life, Lightning, Cold and Chaos Resistance",
+        "alt": "-",
+        "notes": "Needs Int 101. The reference's 'Immune to Chill' line has an unverified source."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Rare",
+        "choice": "Rawhide Belt with 2 Charm Slots: Life, Mana, Fire and Cold Resistance, Strength",
+        "alt": "-",
+        "notes": "Check the Charm Slots before buying."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "[[Nascent Hope]] (9 ex, Freeze) and [[Beira's Anguish]] (1 ex, Ignite)",
+        "alt": "[[Forsaken Bangle]] against Chaos hits",
+        "notes": "The reference lists three charms but its belt shows 2 slots."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade later",
+        "choice": "Three rare Sapphires: maximum ES, Triggered Spells damage, Meta Skills Energy, Freeze buildup",
+        "alt": "[[Heart of the Well]] (50 ex floor for a random copy), +6.1% Comet in PoB2 for the reference copy",
+        "notes": "[[Prism of Belief]] on the reference rolls a random skill and is left out. The reference Sapphire has a crafted 13% maximum ES line from Diluted Liquid Ire."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Sorceress start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Ascendancy",
+        "goal": "Four notables, 8 points. Same set the ladder favours: Phased Form 96%, Quicksand Hourglass 96%, Now and Again 91%, Footprints in the Sand 82%.",
+        "nodes": [
+          {
+            "name": "Quicksand Hourglass",
+            "distance": "Ascendancy",
+            "note": "Sands of Time: Skill Speed and Area cycle."
+          },
+          {
+            "name": "Phased Form",
+            "distance": "Ascendancy",
+            "note": "30% less damage taken, delayed part returns after 4 s."
+          },
+          {
+            "name": "Footprints in the Sand",
+            "distance": "Ascendancy",
+            "note": "Temporal Rift removes the delayed damage."
+          },
+          {
+            "name": "Now and Again",
+            "distance": "Ascendancy",
+            "note": "Repeat and Echo chance; the reference took [[Apex of the Moment]] (enemies in Presence 20% slowed) instead."
+          }
+        ]
+      },
+      {
+        "stage": "Early: Energy Shield and Resistance",
+        "goal": "Take defences first. Distances are steps from the Sorceress start.",
         "nodes": [
           {
             "name": "Pure Energy",
             "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "note": "30% increased maximum ES, +10 Int."
           },
           {
             "name": "Dampening Shield",
             "distance": "d=7",
-            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+            "note": "28% ES, 12% of ES added to Stun Threshold."
           },
           {
-            "name": "Practiced Signs",
+            "name": "Rapid Recharge",
             "distance": "d=7",
-            "note": "8% increased Cast Speed"
+            "note": "12% ES recharge rate and faster start."
           },
           {
-            "name": "Mana Blessing",
+            "name": "Elemental Force",
             "distance": "d=8",
-            "note": "+20 to maximum Mana / 20% increased Mana Regeneration Rate"
-          },
-          {
-            "name": "Chaos Inoculation",
-            "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
-          },
-          {
-            "name": "The Soul Meridian",
-            "distance": "d=19 · Anoint",
-            "note": "Anoint: Envy → Disgust → Fear — 8% faster start of Energy Shield Recharge / Gain Deflection Rating equal to 8% of Evasion Rating / 10% increased Mana Cost Efficiency / 10% …"
+            "note": "+3% all Elemental Resistances, 20% Elemental Damage."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (Livingbombbb, Disciple of Varashta L94)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b19): 53,759 Combined DPS, 28,933 EHP (1 Life / 9,376 ES, 198 Spirit).",
+        "stage": "Maps: ailments and cold",
+        "goal": "Make ailments land harder and faster.",
         "nodes": [
           {
-            "name": "Instruments of Power",
-            "distance": "Ascendancy",
-            "note": "Allocated on Livingbombbb (Frostbolt)."
+            "name": "Empowering Infusions",
+            "distance": "d=15",
+            "note": "35% Spell Damage if you consumed an Infusion recently."
           },
           {
-            "name": "Baryanic Leylines",
-            "distance": "Ascendancy",
-            "note": "Allocated on Livingbombbb (Frostbolt)."
+            "name": "Endless Blizzard",
+            "distance": "d=17",
+            "note": "+1 to all Cold Skills."
           },
           {
-            "name": "The Fourth Teaching",
-            "distance": "Ascendancy",
-            "note": "Allocated on Livingbombbb (Frostbolt)."
+            "name": "Inescapable Cold",
+            "distance": "d=17",
+            "note": "40% Freeze buildup, 20% Freeze duration."
           },
           {
-            "name": "Sacred Rituals",
-            "distance": "Ascendancy",
-            "note": "Allocated on Livingbombbb (Frostbolt)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
+            "name": "Glaciation",
+            "distance": "d=17",
+            "note": "6% extra Cold and 18% Cold Penetration."
+          },
           {
-            "name": "Pure Energy",
-            "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "name": "Rhythm of Ice",
+            "distance": "d=17 · Anoint",
+            "note": "Take it on the amulet: Guilt, Ire, Guilt."
+          },
+          {
+            "name": "Potent Incantation",
+            "distance": "d=11",
+            "note": "1.0.1: 25% Spell Damage (was 30%), the 5% reduced Cast Speed is gone, 25% Mana Cost Efficiency on Low Mana added."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Frostbolt (level 15), Snap (7), Frost Bomb; add Mana Remnants (11), Elemental Weakness (23), Siphon Elements (27), Frost Wall (32), Comet (42). Any rare staff with cold spell levels.",
+        "result": "Cast Frostbolt and Comet yourself, Snap frozen enemies."
+      },
+      {
+        "tier": "Map entry",
+        "items": "[[Blueflame Bracers]] 1 ex, [[Snakepit]] 15 ex, [[Nascent Hope]] 9 ex, [[Vilenta's Propulsion]] 7.4 ex, [[Cast on Elemental Ailment]] (level 59, needs 100 Spirit), rare staff and armour (prices not checked).",
+        "result": "Comet triggers itself. Cap Fire, Cold, Lightning at 75% and reach 190 Spirit and 147 Int."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Sione's Temper]] 101.5 ex, [[Trickster's Shard]] 65.3 ex, Hedgewitch Assandra's Rune of Wisdom 48 ex, then better rare staff, body and amulet (rare prices not checked).",
+        "result": "This is the PoB2 starter: 149,839 Fire-Infused Comet hit, 21,492 EHP. The three items plus Map entry uniques and Beira's Anguish (1 ex) come to 248 ex, about 0.7 div; the rest of the budget goes to rares."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Heart of the Well]] with good rolls (50 ex is only the random-copy floor), higher rolls on staff, body and amulet, [[Doedre's Undoing]] 55.4 ex only as an experiment.",
+        "result": "More ES and Comet damage; no measured total for this stage. Keep Resistances at 75% when swapping pieces."
+      }
+    ],
+    "dontTake": [
+      "[[Sire of Shards]] as the main staff: 66.6% less Comet damage in PoB2.",
+      "[[Chaos Inoculation]] (d=16) without a rebuild: maximum Life becomes 1.",
+      "[[Living Lightning II]] on [[Frostflame]]: the wave deals no damage.",
+      "[[Elemental Focus]] on [[Frostbolt]]: no ailments, so no Comet energy.",
+      "A level 17 [[Frost Bomb]] or [[Elemental Weakness]] in endgame: they stop working above enemy level 78.",
+      "[[Whispers of Doom]] (47% of Frostbolt players) unless you want a second curse: it doubles curse activation delay.",
+      "A [[Prism of Belief]] bought at the cache price: it rolls a random skill."
+    ]
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Czrekdziej",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Kaloryferpl-6061/Czrekdziej",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: gummibaerchenn",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/lenart_-4625/gummibaerchenn",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: PowerPuffGurl",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Peeniksenvenytin-0426/PowerPuffGurl",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Livingbombbb (Disciple of Varashta L94)",
       "url": "https://poe.ninja/poe2/pob/34b19",
@@ -212,16 +522,12 @@
       "label": "poe.ninja: Livingbombbb (Disciple of Varashta L94)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/jakeyone07-6448/Livingbombbb",
       "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: Czrekdziej (Chronomancer L92)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Kaloryferpl-6061/Czrekdziej",
-      "kind": "ninja"
-    },
-    {
-      "label": "poe.ninja: PowerPuffGurl (Chronomancer L92)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Peeniksenvenytin-0426/PowerPuffGurl",
-      "kind": "ninja"
     }
-  ]
+  ],
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth is mainly better rare rolls; no priced upgrade comparison was run."
+  }
 }

@@ -3,8 +3,8 @@
   "id": "merc-wh-fragmentation-rounds-freeze",
   "legacyId": null,
   "kind": "build",
-  "title": "Fragmentation Rounds Freeze-Shatter + Arjun's Medal",
-  "short": "Piercing bolts consume Freeze and shatter Ice Crystals into shrapnel, while Arjun's Medal reloads bolts automatically on every kill.",
+  "title": "Fragmentation Rounds Witchhunter: Pandemonius Freeze Crossbow",
+  "short": "Freeze enemies with Permafrost Bolts, then fire Fragmentation Rounds to burst the ice into shrapnel and shatter packs.",
   "classes": [
     "Mercenary"
   ],
@@ -18,29 +18,34 @@
   "round": "R1",
   "isNewPatch": true,
   "status": "partial",
-  "statusNote": "Sample too small (n=13 Mercenary sc_trade, 2026-12-29): 4/13 run Fragmentation Rounds (3 non-chase: 17.0k–81.4k EHP, incl. Pimp_My_Wheelchair L97 at 81.4k; SneakySLothh wears Mageblood). Live poe.ninja not checked.",
+  "statusNote": "Ladder read 2027-01-01 (Softcore Trade): 617 of 1,262 Witchhunters (49%) use Fragmentation Rounds, mostly with rare gear. The Pandemonius is not among their 12 most common items (rare amulets: 64%), so the starter's core unique is a minority choice, picked on a PoB2 comparison. Rare prices not checked. Not tested in game.",
   "tags": [
-    "Pro Proof",
     "sc_trade",
     "Crossbow",
     "Cold",
-    "1.0.1 Buff"
+    "Freeze",
+    "1.0.1"
   ],
   "referenceLinks": [
     {
-      "label": "Proximate PoB2: Pimp_My_Wheelchair (Witchhunter L97)",
-      "url": "https://poe.ninja/poe2/pob/34b0e",
-      "kind": "pob"
-    },
-    {
-      "label": "Pimp_My_Wheelchair (Witchhunter L97, 81.4k EHP)",
+      "label": "poe.ninja: Pimp_My_Wheelchair",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/akumahoho-5840/Pimp_My_Wheelchair",
       "kind": "ninja"
     },
     {
-      "label": "Permamanj (Witchhunter L92, 61.7k EHP)",
+      "label": "poe.ninja: SneakySLothh (wears Mageblood)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Sneaky_Sloth-3305/SneakySLothh",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Permamanj",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/hubathehut-5052/Permamanj",
       "kind": "ninja"
+    },
+    {
+      "label": "Proximate PoB2: Pimp_My_Wheelchair (Witchhunter L97)",
+      "url": "https://poe.ninja/poe2/pob/34b0e",
+      "kind": "pob"
     },
     {
       "label": "LazinkPFW (Witchhunter L92, 17.0k EHP)",
@@ -50,58 +55,74 @@
   ],
   "primaryIcons": [
     "Fragmentation Rounds",
-    "Heatshiver",
+    "Permafrost Bolts",
     "The Pandemonius",
-    "Arjun's Medal"
+    "Herald of Ice"
   ],
   "keyUniques": [
-    "Heatshiver",
-    "The Pandemonius",
-    "Arjun's Medal"
+    "The Pandemonius"
   ],
   "entities": [
     "Mercenary",
     "Witchhunter",
     "Fragmentation Rounds",
-    "Heatshiver",
-    "The Pandemonius",
-    "Arjun's Medal",
     "Permafrost Bolts",
-    "Glacial Bolt",
-    "Zealous Inquisition",
+    "The Pandemonius",
+    "Heart of Ice",
+    "Herald of Ice",
+    "Freezing Mark",
+    "Thunderstorm",
+    "Shard Scavenger",
+    "Wind Dancer",
+    "Sorcery Ward",
     "Obsessive Rituals",
     "Ceremonial Ablution",
-    "Remorseless",
-    "Ricochet",
-    "Colossal Weapon",
-    "Curved Weapon",
-    "Overwhelm",
-    "Grace of the Ancestors",
-    "Pitiless Killer"
+    "Pitiless Killer",
+    "Zealous Inquisition",
+    "Arjun's Medal",
+    "Heatshiver",
+    "Sanguis Heroum",
+    "Heart of the Well",
+    "Lavianga's Spirits",
+    "Rhythm of Ice",
+    "Elemental Focus",
+    "Elemental Armament II",
+    "Concentrated Area",
+    "Cold Attunement"
   ],
   "flow": [
     [
-      "[[Permafrost Bolts]] / [[Glacial Bolt]]",
-      "Apply Freeze and spawn Ice Crystals"
+      "[[Freezing Mark]] + [[Thunderstorm]]",
+      "Mark a rare or boss, soak the area"
+    ],
+    [
+      "[[Permafrost Bolts]]",
+      "Freeze the target"
     ],
     [
       "[[Fragmentation Rounds]]",
-      "Consumes Freeze / shatters Ice Crystals into shrapnel"
+      "Consume the Freeze for a shrapnel explosion"
     ],
     [
-      "[[Arjun's Medal]] + [[Zealous Inquisition]]",
-      "On-kill bolt reload + 100% Life Phys explosions"
+      "[[Herald of Ice]] + [[Zealous Inquisition]]",
+      "Shattered and exploding enemies clear the pack"
     ]
   ],
   "mechanics": [
-    "[[Fragmentation Rounds]] fires Piercing bolts that fragment in flight, Consuming Freeze or exploding Ice Crystals for shrapnel AoE (<code>1.0.1</code> cut mana cost ~10%).",
-    "[[Heatshiver]] (~1 ex) + [[The Pandemonius]] (~5 ex) scale Cold/Fire payoff on Frozen targets, while [[Arjun's Medal]] (~1 ex lineage) loads a bolt into all Crossbow ammo on kill.",
-    "3 non-chase refs prove the shell maps cleanly (median <code>61.7k EHP</code> on non-chase refs, relying on [[Ceremonial Ablution]] + [[Obsessive Rituals]])."
+    "[[Fragmentation Rounds]] fires 10 Piercing fragments per shot. A fragment that hits a Frozen enemy Consumes the Freeze and causes a secondary explosion (2 metre radius, 100% of Physical converted to Cold). Secondary explosions cannot Consume Freeze.",
+    "One Freeze can be consumed once on Normal and Magic enemies, twice on Rare and three times on Unique enemies.",
+    "[[The Pandemonius]]: Hits against Frozen enemies treat Monster Elemental Resistance values as inverted, Chilled enemies are Blinded, and it grants [[Heart of Ice]], which Chills enemies in your Presence.",
+    "PoB2 (starter, level 92, target Frozen, level 82 enemy with 50% Elemental Resistances): average hit [[Fragmentation Rounds]] 10,375, [[Permafrost Bolts]] 6,445, [[Thunderstorm]] 474, [[Oil Grenade]] 20,372 (on a cooldown; off in the starter). These are hits, not DPS.",
+    "PoB2 returns the same number for the projectile and the Vs Frozen part of [[Fragmentation Rounds]], so the secondary explosion is not measured. Treat 10,375 as the fragment hit. Mana cost of the skill at gem level 20 was set to 47 in 1.0.0 and cut by about 10% in 1.0.1 (42).",
+    "Buttons on a boss: [[Freezing Mark]], [[Thunderstorm]], [[Permafrost Bolts]] until Frozen, swap to [[Fragmentation Rounds]] and fire, then back to [[Permafrost Bolts]]. In packs, a short Permafrost burst then Fragmentation Rounds is enough."
   ],
   "caveats": [
-    "<code>1.0.0</code> removed 50% more explosion damage on Unique enemies and <code>1.0.0b</code> fixed duplicate Freeze explosions — boss DPS needs PoB2 verification.",
-    "[[Arjun's Medal]] is on-kill only, so single-target ammo sustain still needs normal Reload or [[Emergency Reload]].",
-    "[[Fragmentation Rounds]] already consumes Freeze, so [[Biting Frost I]] and [[Biting Frost II]] cannot support it."
+    "[[The Pandemonius]] works only on Frozen targets: if the Freeze is gone, reapply it with [[Permafrost Bolts]]. Against a target with 0% Resistance the inversion adds nothing.",
+    "Do not build around lowering Resistances with [[The Pandemonius]]: inverted, a negative value would work against you (reading of the item text, not verified in game). PoB2 showed no gain from Cold Exposure.",
+    "[[Elemental Focus]] on [[Fragmentation Rounds]] means that skill inflicts no Elemental Ailments: all Freezing comes from [[Permafrost Bolts]].",
+    "Boss damage lost its bonus: 1.0.0 removed 50% more Damage on explosions originating from Unique enemies, and 1.0.0b fixed extra Freeze consumption explosions.",
+    "Bleeding has only a Charm answer and Stun has none beyond your Stun Threshold; Physical maximum hit is about 6,300 in PoB2.",
+    "Bolt reload, explosion chains and boss uptime are not modelled; mana sustain on long fights is not verified."
   ],
   "profile": {
     "dmg": 3,
@@ -109,95 +130,351 @@
     "clear": 4,
     "boss": 3,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "merc-hunt-discovery-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "gemini",
-    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-fragmentation-rounds-freeze.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/merc-wh-fragmentation-rounds-freeze.txt",
+    "buildFile": "merc-wh-fragmentation-rounds-freeze.build"
   },
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Fragmentation Rounds",
+        "role": "Main damage: consumes Freeze",
+        "meta": "Weapon set I · gem level 19 · 39 Mana before supports",
+        "coreGems": [
+          "Elemental Armament II",
+          "Concentrated Area",
+          "Elemental Focus",
+          "Deliberation",
+          "Cold Attunement"
+        ],
+        "altGems": [
+          "Rageforged II",
+          "Arjun's Medal",
+          "Heavy Projectiles II"
+        ],
+        "notes": "[[Elemental Armament II]]: 25% more Elemental Attack damage. [[Concentrated Area]]: 30% more Area Damage, 50% less area. [[Elemental Focus]]: 25% more Elemental Damage, no Ailments. [[Deliberation]]: 20% more damage, 30% more movement penalty while firing. [[Cold Attunement]]: 25% of Damage as extra Cold, 50% less Fire and Lightning. The reference player uses [[Rageforged II]] here (35% more for 10 Rage), which needs [[Eternal Rage]]. [[Heavy Projectiles II]] instead of [[Cold Attunement]] is 12.9% weaker in PoB2. [[Arjun's Medal]] gives a 25% chance to load a bolt on a Killing Blow (cache 1.1 ex); it costs 24.9% of the hit in place of [[Cold Attunement]] (17.9% in place of [[Deliberation]], measured with a rare amulet)."
+      },
+      {
+        "name": "Permafrost Bolts",
+        "role": "Freeze applier",
+        "meta": "Weapon set I · gem level 19",
+        "coreGems": [
+          "Ice Bite II",
+          "Cold Attunement",
+          "Ricochet II",
+          "Elemental Armament II",
+          "Efficiency II"
+        ],
+        "altGems": [
+          "Freeze",
+          "Deep Freeze"
+        ],
+        "notes": "Converts 80% of Physical to Cold and shatters in a 2.7 metre cone. [[Ice Bite II]]: Freezing grants a buff with 30% of Damage as extra Cold. [[Cold Attunement]]: more Cold, less Fire and Lightning. [[Ricochet II]]: 100% chance for an extra Chain from terrain (1.0.0, was 50%). [[Elemental Armament II]]: 25% more. [[Efficiency II]]: 40% less Cost. 1.0.0: [[Ice Bite II]] also works on triggered skills and lasts 50% longer when freezing a Unique; [[Permafrost Bolts]] costs 44 Mana at gem level 20. Never put [[Elemental Focus]] here: it would stop the Freeze."
+      },
+      {
+        "name": "Freezing Mark",
+        "role": "Single-target setup",
+        "meta": "Gem level 19 · needs level 23+",
+        "coreGems": [
+          "Mark of Siphoning II",
+          "Charged Mark",
+          "Prolonged Duration II",
+          "Eternal Mark",
+          "Efficiency II"
+        ],
+        "altGems": [],
+        "notes": "When the marked enemy is Frozen you get a buff: 30% of damage Gained as Cold, and the Mark is consumed. [[Eternal Mark]] stops the first consumption, [[Prolonged Duration II]] gives 35% more duration, [[Charged Mark]] leaves Shocked Ground, [[Mark of Siphoning II]] leeches Mana from Physical Attack Damage, [[Efficiency II]] cuts the cost."
+      },
+      {
+        "name": "Thunderstorm",
+        "role": "Soak before freezing (optional)",
+        "meta": "Gem level 19 · 18+ is required in maps",
+        "coreGems": [
+          "Shock Conduction I",
+          "Prolonged Duration II",
+          "Stormfire",
+          "Blazing Critical",
+          "Growing Storm"
+        ],
+        "altGems": [],
+        "notes": "Drenches enemies so they Freeze and Shock more easily. At gem level 17 the effect stops at enemy level 78, and maps reach 82. [[Shock Conduction I]] spreads Shock, [[Prolonged Duration II]] and [[Growing Storm]] make the storm last and grow, [[Stormfire]] adds 25% of Fire as Lightning to Ignite (1.0.0, was 20%), [[Blazing Critical]] gives Attacks 15% extra Fire after a critical hit of the storm. 42% of the ladder group use the skill. 1.0.0 changed its quality to Drenched magnitude."
+      },
+      {
+        "name": "Herald of Ice",
+        "role": "Pack clear",
+        "meta": "Weapon set I · 30 Spirit",
+        "coreGems": [
+          "Elemental Armament II",
+          "Elemental Focus",
+          "Cold Attunement",
+          "Elemental Penetration",
+          "Magnified Area II"
+        ],
+        "altGems": [],
+        "notes": "Shattering an enemy with a non-Herald Attack causes an icy explosion. The supports are all damage, except [[Magnified Area II]] (45% more area). [[Elemental Penetration]] (30%) is copied from the reference; its interaction with inverted Resistances is not verified."
+      },
+      {
+        "name": "Shard Scavenger",
+        "role": "Reload sustain",
+        "meta": "Weapon set I · 30 Spirit",
+        "coreGems": [
+          "Prolonged Duration II"
+        ],
+        "altGems": [],
+        "notes": "Consuming Freeze reloads the crossbow and grants a buff so attacks do not consume bolts for a while. It can only happen once every few seconds."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Evasion buff",
+        "meta": "Weapon set I · 30 Spirit",
+        "coreGems": [
+          "Pin",
+          "Magnified Area II",
+          "Knockback",
+          "Surprise Attack",
+          "Maim"
+        ],
+        "altGems": [],
+        "notes": "10% more Evasion per stage, up to 3. Being hit releases Gale Force. [[Pin]] lets it Pin but not Stun, [[Surprise Attack]] Blinds full-life targets. 1.0.0: Gale Force no longer deals melee damage."
+      },
+      {
+        "name": "Sorcery Ward",
+        "role": "Barrier (from Obsessive Rituals)",
+        "meta": "No button",
+        "coreGems": [
+          "Cold Mastery"
+        ],
+        "altGems": [],
+        "notes": "Takes Elemental Damage before Life, up to 30% of Armour and Evasion, maximum 5,000 (1.0.0, was 32,000). [[Cold Mastery]] (+1 level to Cold skills) is on the reference; it deals no damage, so the link looks unimportant."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Amulet",
+        "tier": "Buy first",
+        "choice": "[[The Pandemonius]] (about 5 ex)",
+        "alt": "Rare Solar Amulet with Spirit, +1 Projectile levels, Resistances, anointed [[Rhythm of Ice]]",
+        "notes": "PoB2: the rare amulet version hits 40.6% lower and has 39,640 EHP instead of 46,739. Buy the current version: items from before 1.0.0 kept the old text. 50-100% Cold Resistance, requires level 52."
+      },
+      {
+        "slot": "Weapon (set I)",
+        "tier": "Buy second",
+        "choice": "Rare Desolate Crossbow: 144% increased Physical, added Physical and Cold, +3 Projectile levels, Attack Speed, Dexterity; 2 Greater Iron Runes",
+        "alt": "The reference player's crossbow (+4.5% in PoB2)",
+        "notes": "Needs 89 Str and 89 Dex. Quality 20. The reference crossbow has +4 Projectile levels, added Fire and Physical; its price is not checked."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter",
+        "choice": "Rare Leatherbound Hood: Life, Evasion, Fire and Lightning Resistance, Chaos Resistance",
+        "alt": "[[Heatshiver]] (2 ex)",
+        "notes": "[[Heatshiver]] adds only 3.8% to the hit and drops EHP from 46,739 to 33,648 in PoB2."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter",
+        "choice": "Rare Slipstrike Vest: Life, Evasion, Cold and Chaos Resistance, Deflection",
+        "alt": "A Spirit roll for more buffs",
+        "notes": "Needs 121 Dex, the highest requirement of the starter."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter",
+        "choice": "Rare Polished Bracers: Life, added Cold and Physical to Attacks, Fire and Lightning Resistance, Attack Speed",
+        "alt": "",
+        "notes": "The reference gloves carry a fractured Life mod and a desecrated Fire and Chaos Resistance mod: expensive to copy, not needed."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Starter",
+        "choice": "Rare Drakeskin Boots: 25% Movement Speed, Life, Evasion, Cold and Lightning Resistance, Strength",
+        "alt": "",
+        "notes": "The reference boots have a fractured 'Cannot be Frozen' mod (Ezomyte conqueror mod); the starter uses a Charm instead."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Starter",
+        "choice": "Rare Ruby and Amethyst rings: Life, added Cold or Physical damage, Resistances, Strength and Dexterity",
+        "alt": "",
+        "notes": "Reference rings have Tul's catalysts, a desecrated mod and a fractured 'Skill Speed with Storm Skills' mod; none of that is in the starter."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Starter",
+        "choice": "Rare Fine Belt with 2 Charm Slots: Life, Armour, Resistances",
+        "alt": "",
+        "notes": "Only 2 Charm Slots here; the reference wears 3 Charms."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Starter",
+        "choice": "Thawing Charm and [[Sanguis Heroum]] (3 ex)",
+        "alt": "[[Beira's Anguish]] (1 ex) for Ignite",
+        "notes": "Freeze and Bleeding are covered; Stun is not."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Starter, then upgrade",
+        "choice": "3 rare Emeralds: Crossbow and Elemental damage, Attack Speed",
+        "alt": "[[Heart of the Well]] (from 50 ex for a poor roll)",
+        "notes": "[[Heart of the Well]] with the reference roll plus the reference crossbow gives +17.6% in PoB2 (crossbow alone +4.5%). 66% of the ladder group wear it. The reference Emeralds carry dead mods: Maximum Impales and Sand Disk area."
+      },
+      {
+        "slot": "Flask",
+        "tier": "Upgrade",
+        "choice": "Gargantuan Mana Flask",
+        "alt": "[[Lavianga's Spirits]] (566 ex, about 1.6 div)",
+        "notes": "53% of the ladder group use it; buy it when Mana runs short."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Mercenary start 50986)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early passives",
+        "goal": "Projectile and area nodes close to the Mercenary start.",
         "nodes": [
           {
             "name": "Remorseless",
             "distance": "d=5",
-            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+            "note": "15% increased Projectile Damage, 30% increased Stun Buildup within 2 metres, +5 Str and Dex."
           },
           {
             "name": "Ricochet",
             "distance": "d=8",
-            "note": "15% increased Projectile Damage / Projectiles have 10% chance to Chain an additional time from terrain"
+            "note": "15% increased Projectile Damage, 10% chance to Chain from terrain."
           },
           {
             "name": "Colossal Weapon",
             "distance": "d=11",
-            "note": "12% increased Area of Effect for Attacks / +10 to Strength"
-          },
-          {
-            "name": "Curved Weapon",
-            "distance": "d=11",
-            "note": "15% increased Accuracy Rating / +10 to Dexterity"
+            "note": "12% increased Area of Effect for Attacks, +10 Str."
           },
           {
             "name": "Overwhelm",
             "distance": "d=12",
-            "note": "25% increased Damage with Two Handed Weapons / 15% increased Stun Buildup"
-          },
-          {
-            "name": "Grace of the Ancestors",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Melancholy → Envy → Fear — 10% increased Attack Speed / Every Rage also grants 1% increased Evasion Rating"
+            "note": "25% increased Damage with Two Handed Weapons, 15% increased Stun Buildup."
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (Pimp_My_Wheelchair, Witchhunter L97)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b0e): 21,796 Combined DPS, 81,437 EHP (2,531 Life / 0 ES, 204 Spirit).",
+        "stage": "Ascendancy",
+        "goal": "The order below follows how common each node is in the ladder group; the reference player has all four.",
         "nodes": [
           {
-            "name": "Ceremonial Ablution",
-            "distance": "Ascendancy",
-            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
-          },
-          {
-            "name": "Zealous Inquisition",
-            "distance": "Ascendancy",
-            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
-          },
-          {
             "name": "Obsessive Rituals",
-            "distance": "Ascendancy",
-            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
+            "distance": "Ascendancy · 92%",
+            "note": "Grants Sorcery Ward; 50% less Armour and Evasion Rating."
+          },
+          {
+            "name": "Ceremonial Ablution",
+            "distance": "Ascendancy · 88%",
+            "note": "The Barrier also takes Physical and Chaos Damage."
           },
           {
             "name": "Pitiless Killer",
-            "distance": "Ascendancy",
-            "note": "Allocated on Pimp_My_Wheelchair (Fragmentation Rounds)."
+            "distance": "Ascendancy · 82%",
+            "note": "Culling Strike."
+          },
+          {
+            "name": "Zealous Inquisition",
+            "distance": "Ascendancy · 54%",
+            "note": "10% chance for killed enemies to explode for 100% of their maximum Life as Physical Damage; doubled against Undead and Demons. [[Judge, Jury, and Executioner]] (32%) is the common alternative."
           }
         ]
       },
       {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
+        "stage": "Maps, level 92",
+        "goal": "115 points, reference tree minus a few small nodes and [[Curved Weapon]]. Weapon-set II points do nothing until you add a set II weapon.",
         "nodes": [
           {
-            "name": "Remorseless",
-            "distance": "d=5",
-            "note": "15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity"
+            "name": "Forces of Nature",
+            "distance": "d=16",
+            "note": "Attack Damage penetrates 15% Elemental Resistances."
+          },
+          {
+            "name": "Harness the Elements",
+            "distance": "d=17",
+            "note": "20% increased Damage per Elemental Ailment type on the enemy."
+          },
+          {
+            "name": "Reusable Ammunition",
+            "distance": "d=18",
+            "note": "30% chance not to expend bolts if you reloaded recently."
+          },
+          {
+            "name": "Efficient Loading",
+            "distance": "d=19",
+            "note": "30% chance for an immediate Reload."
+          }
+        ]
+      },
+      {
+        "stage": "Anoint (rare amulet only)",
+        "goal": "The starter's unique amulet is left without an anoint; whether it can be instilled is not verified.",
+        "nodes": [
+          {
+            "name": "Rhythm of Ice",
+            "distance": "d=25 · anoint Guilt, Ire, Guilt",
+            "note": "20% increased Cold Damage; chance for your Freeze to be consumable one more time. 32% of the ladder group."
+          },
+          {
+            "name": "Thin Ice",
+            "distance": "d=31 · anoint Suffering, Ire, Greed",
+            "note": "50% increased Damage with Hits against Frozen enemies; 5.6% more hit than Rhythm of Ice on the rare-amulet setup."
+          },
+          {
+            "name": "Climate Change",
+            "distance": "d=35 · anoint Greed, Isolation, Despair",
+            "note": "25% of Cold as extra Fire against Frozen targets."
+          },
+          {
+            "name": "Iron Reflexes",
+            "distance": "d=15 · do not take",
+            "note": "Turns all Evasion into Armour and removes the Deflection this build relies on."
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Level [[Permafrost Bolts]] and [[Fragmentation Rounds]] together; add [[Herald of Ice]] and [[Wind Dancer]] from level 11, [[Freezing Mark]] from 23, [[Shard Scavenger]] from 27. Any crossbow with high damage; Life and Resistances on rares.",
+        "result": "Freeze, then burst. Keep Str for the crossbow and Dex for armour."
+      },
+      {
+        "tier": "Map entry (about 30 ex plus rares)",
+        "items": "[[The Pandemonius]] 5 ex, [[Sanguis Heroum]] 3 ex, 7 Greater Iron Runes at 3 ex, Thawing Charm; rare crossbow and armour as listed in Gear (rare prices not checked). Cache prices, 2027-01-01, 1 div = 345 ex.",
+        "result": "PoB2: 46,739 EHP, 2,316 Life, Resistances 75/75/75 and Chaos 75%, Spirit 87 of 100, Str 108/89, Dex 149/121, Int 102/85."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "[[Lavianga's Spirits]] 566 ex (1.6 div), [[Heart of the Well]] from 50 ex (good rolls cost more, not checked), a better crossbow.",
+        "result": "The reference crossbow plus that jewel add 17.6% to the hit in PoB2. Recheck Resistances after swapping jewels."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Better crossbow and armour, [[Perfect Iron Rune]] (626 ex each, 1.8 div), and only if Spirit allows [[Eternal Rage]] with [[Rageforged II]].",
+        "result": "[[Rageforged II]] in place of [[Deliberation]] is about 36% more hit in PoB2, but [[Eternal Rage]] needs 126 Str and did not fit: without [[Wind Dancer]], with +52 Spirit on the body, it was still 5 Spirit short. Rare prices not checked."
+      }
+    ],
+    "dontTake": [
+      "[[Biting Frost I]] and [[Biting Frost II]] consume the Freeze your explosion needs, and 1.0.0 removed their bonus against Frozen Unique enemies.",
+      "[[Mórrigan's Insight]] and [[Sevira's Malice]] never Freeze and consume Freeze.",
+      "[[Elemental Focus]] on [[Permafrost Bolts]]: no Freeze at all.",
+      "[[Iron Reflexes]]: converts all Evasion to Armour.",
+      "[[Heatshiver]] as a core item: almost no damage gain for a large EHP loss.",
+      "Oil Grenade Exposure as a boss step with [[The Pandemonius]]: no gain in PoB2."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Growth comes mostly from a better rare crossbow and jewels; Eternal Rage is blocked by Spirit with The Pandemonius."
   }
 }

@@ -1,0 +1,827 @@
+{
+  "ascendancy": "Mercenary2",
+  "author": "PoE2 Build Atlas",
+  "description": "Freeze enemies with Permafrost Bolts, then fire Fragmentation Rounds to burst the ice into shrapnel and shatter packs.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{The Pandemonius\nLapis Amulet}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Heart of Ice}\n<rgb(136, 136, 255)>{+12 to Intelligence}\n<rgb(136, 136, 255)>{+75% to Cold Resistance}\n<rgb(136, 136, 255)>{Hits treat Frozen Enemy Monster Elemental Resistance values as inverted}\n<rgb(136, 136, 255)>{Blind Chilled enemies on Hit}\n<rgb(136, 136, 255)>{Hits against Frozen Enemies treat Monster Elemental Resistances values as inverted, Blind Chilled enemies on Hit}\n<rgb(136, 136, 255)>{50-100% to Cold Resistance}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 14 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{26% increased Cold Damage}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nRuby Ring}}\n\n<rgb(136, 136, 255)>{+25% to Fire Resistance}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{Adds 14 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nFine Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{Flasks gain 0.3 charges per Second}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{+246 to Armour}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Concentrated Ultimate Life Flask of the Distiller}}\n\n<rgb(136, 136, 255)>{69% increased Amount Recovered}\n<rgb(136, 136, 255)>{26% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Gargantuan Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Sanguis Heroum\nStaunching Charm}}\n\n<rgb(136, 136, 255)>{Used when you start Bleeding}\n<rgb(136, 136, 255)>{Gains 0.20 Charges per Second}\n<rgb(136, 136, 255)>{Creates Consecrated Ground on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nDesolate Crossbow}}\n\n<rgb(184, 218, 241)>{36% increased Physical Damage}\n<rgb(184, 218, 241)>{Bonded: 40% increased effect of Fully Broken Armour}\n<rgb(136, 136, 255)>{20% increased Cooldown Recovery Rate}\n<rgb(136, 136, 255)>{144% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 26 to 45 Physical Damage}\n<rgb(136, 136, 255)>{Adds 64 to 98 Cold Damage}\n<rgb(136, 136, 255)>{+3 to Level of all Projectile Skills}\n<rgb(136, 136, 255)>{12% increased Attack Speed}\n<rgb(136, 136, 255)>{+26 to Dexterity}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nLeatherbound Hood}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+130 to maximum Life}\n<rgb(136, 136, 255)>{+132 to Evasion Rating}\n<rgb(136, 136, 255)>{74% increased Evasion Rating}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nSlipstrike Vest}}\n\n<rgb(184, 218, 241)>{36% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+190 to maximum Life}\n<rgb(136, 136, 255)>{+221 to Evasion Rating}\n<rgb(136, 136, 255)>{86% increased Evasion Rating}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 19% of Evasion Rating}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nPolished Bracers}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{Adds 14 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{Adds 9 to 17 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{9% increased Attack Speed}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nDrakeskin Boots}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+110 to maximum Life}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{74% increased Evasion Rating}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Fragmentation Rounds Witchhunter: Pandemonius Freeze Crossbow",
+  "passives": [
+    {
+      "id": "attack_speed22",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes8_",
+      "weapon_set": 0
+    },
+    {
+      "id": "boss_slaying2_",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity30_",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow15_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity34",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 47471,
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow26",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow23",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed24",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity65_",
+      "weapon_set": 0
+    },
+    {
+      "id": "heralds10",
+      "weapon_set": 2
+    },
+    {
+      "id": "evasion17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength43",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity81",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes67",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed9",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles6__",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "strength36",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion10",
+      "weapon_set": 0
+    },
+    {
+      "id": "boss_slaying4",
+      "weapon_set": 1
+    },
+    {
+      "id": "azmerianimals51",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles29",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity12_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks10",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes10",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion31",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles20",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion7_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks4",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental25",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1987",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles26",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion6",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack5",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion28",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals53_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion19",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles18",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed6",
+      "weapon_set": 0
+    },
+    {
+      "id": "boss_slaying3",
+      "weapon_set": 1
+    },
+    {
+      "id": "boss_slaying9_",
+      "weapon_set": 1
+    },
+    {
+      "id": "evasion27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity66",
+      "weapon_set": 0
+    },
+    {
+      "id": "immobilisation3",
+      "weapon_set": 2
+    },
+    {
+      "id": "azmerianimals38",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged36",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 53541,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity33",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow16",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion30",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles4__",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion15",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity76",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles21_",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion32",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals39",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold48",
+      "weapon_set": 2
+    },
+    {
+      "id": "two_handed5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks3",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable7",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental28",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion33",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity28",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity82_",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged15",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 37114,
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed9",
+      "weapon_set": 2
+    },
+    {
+      "id": "immobilisation5",
+      "weapon_set": 1
+    },
+    {
+      "id": "boss_slaying7",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength37",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed4",
+      "weapon_set": 2
+    },
+    {
+      "id": "AscendancyMercenary2Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "slaying1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small5",
+      "weapon_set": 0
+    },
+    {
+      "id": "immobilisation2",
+      "weapon_set": 2
+    },
+    {
+      "id": "two_handed7",
+      "weapon_set": 0
+    },
+    {
+      "id": "slaying2_",
+      "weapon_set": 0
+    },
+    {
+      "id": "heralds12_",
+      "weapon_set": 2
+    },
+    {
+      "id": "slaying3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity77",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes37",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity54",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1975",
+      "weapon_set": 0
+    },
+    {
+      "id": "azmerianimals54",
+      "weapon_set": 0
+    },
+    {
+      "id": "immobilisation4",
+      "weapon_set": 1
+    },
+    {
+      "id": "boss_slaying6",
+      "weapon_set": 1
+    },
+    {
+      "id": "two_handed18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes19",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged13",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles27",
+      "weapon_set": 1
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "slaying11",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes20-",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity80",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity51",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack2",
+      "weapon_set": 1
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity75",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1963",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles19",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow18",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity55",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "movement_speed5",
+      "weapon_set": 2
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 24890,
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged12",
+      "weapon_set": 0
+    },
+    {
+      "id": "boss_slaying10",
+      "weapon_set": 1
+    },
+    {
+      "id": "cold46",
+      "weapon_set": 2
+    },
+    {
+      "id": "crossbow14",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion21",
+      "weapon_set": 0
+    },
+    {
+      "id": "cold47",
+      "weapon_set": 2
+    },
+    {
+      "id": "projectiles7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes36",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes9",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity64",
+      "weapon_set": 0
+    },
+    {
+      "id": "immobilisation1",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed17",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "immobilisation6",
+      "weapon_set": 2
+    },
+    {
+      "id": "attack6",
+      "weapon_set": 1
+    },
+    {
+      "id": "crossbow2",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity52",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "strength87",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles28_",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed20",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed14",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion22",
+      "weapon_set": 0
+    },
+    {
+      "id": "ranged11",
+      "weapon_set": 2
+    },
+    {
+      "id": "heralds16_",
+      "weapon_set": 2
+    },
+    {
+      "id": "elemental32",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity50",
+      "weapon_set": 0
+    },
+    {
+      "id": "two_handed20",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemFragmentationRounds",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gems/SupportGemElementalFocus",
+        "Metadata/Items/Gem/SupportGemDeliberation",
+        "Metadata/Items/Gems/SupportGemColdInfusion"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemPermafrostBolts",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIceBiteTwo",
+        "Metadata/Items/Gems/SupportGemColdInfusion",
+        "Metadata/Items/Gem/SupportGemRicochetTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemInspirationTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemThunderstorm",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemCoursingCurrent",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemStormfire",
+        "Metadata/Items/Gems/SupportGemBlazingCritical",
+        "Metadata/Items/Gems/SupportGemGrowingStorms"
+      ]
+    },
+    {
+      "additional_text": "Level 16, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPin",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemBludgeon",
+        "Metadata/Items/Gems/SupportGemBlind",
+        "Metadata/Items/Gems/SupportGemMaim"
+      ]
+    },
+    {
+      "additional_text": "Level 18, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemShardScavenger",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemElementalFocus",
+        "Metadata/Items/Gems/SupportGemColdInfusion",
+        "Metadata/Items/Gems/SupportGemElementalPenetration",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemFreezingMark",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo",
+        "Metadata/Items/Gems/SupportGemChargedMark",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemEternalMark",
+        "Metadata/Items/Gems/SupportGemInspirationTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gem/SkillGemAscendancySorceryWard",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemColdMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 13 | Both",
+      "id": "Metadata/Items/Gem/SkillGemHeartOfIce"
+    }
+  ]
+}

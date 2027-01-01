@@ -3,8 +3,8 @@
   "id": "monk-martial-artist-ailith-falling-thunder-meta",
   "legacyId": null,
   "kind": "build",
-  "title": "Ailith's Chimes: Combo In, Power Charges Out",
-  "short": "Martial Adept doubles Combo, Ailith turns every spent Combo into a Power Charge, Falling Thunder or Flicker Strike burns them all.",
+  "title": "Falling Thunder Martial Artist: Tempest Bell Charge Build",
+  "short": "Spin with Whirling Assault to build Combo, drop Tempest Bell for Power Charges, then release them as Falling Thunder lightning projectiles.",
   "classes": [
     "Monk"
   ],
@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "League Meta on the live ladder: 536/2,455 Martial Artists have Ailith's Chimes + Falling Thunder (21.8%), 247/2,455 have Ailith's Chimes + Flicker Strike (poe.ninja, 2026-12-29). Two characters opened.",
+  "statusNote": "poe.ninja ladder, Softcore Trade, 2027-01-01: 860 of 2,487 Martial Artists (35%) use Falling Thunder. Among those 860: Charged Staff 92%, Whirling Assault 76%, Ailith's Chimes 68%, Flicker Strike 25% (214 characters), Chaos Inoculation 37%. Starter numbers are from PoB2, not tested in game.",
   "tags": [
     "League Meta",
     "Combo",
@@ -26,86 +26,141 @@
     "Quarterstaff"
   ],
   "primaryIcons": [
-    "Ailith's Chimes",
     "Falling Thunder",
-    "Flicker Strike",
-    "Martial Adept"
+    "Tempest Bell",
+    "Ailith's Chimes",
+    "Charged Staff"
   ],
   "keyUniques": [],
   "entities": [
-    "Monk",
-    "Martial Artist",
     "Ailith's Chimes",
+    "Beira's Anguish",
+    "Blazing Critical",
+    "Chaos Inoculation",
+    "Charge Profusion II",
+    "Charge Regulation",
+    "Charged Staff",
+    "Close Combat II",
+    "Cold Mastery",
+    "Concentrated Area",
+    "Cooldown Recovery II",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Elemental Penetration",
+    "Elemental Weakness",
+    "Embitter",
+    "Embrace the Night",
+    "Esh's Prowess",
     "Falling Thunder",
     "Flicker Strike",
+    "Freeze",
+    "Garukhan's Resolve",
+    "Ghost Dance",
+    "Greatsword",
+    "Heart of the Well",
+    "Heavy Projectiles II",
+    "Heightened Charges",
+    "Herald of Ice",
+    "Herald of Thunder",
+    "Killing Palm",
+    "Longshot II",
+    "Magnified Area II",
     "Martial Adept",
-    "Tempest Bell",
-    "Overflowing Power",
-    "Disciplined Training",
+    "Martial Artist",
     "Martial Master",
-    "Way of the Stonefist",
+    "Megalomaniac",
+    "Monk",
+    "Nascent Hope",
+    "Nova Projectiles",
+    "One with the Storm",
+    "Overflowing Power",
+    "Perpetual Charge",
+    "Prism of Belief",
+    "Prolonged Duration II",
+    "Rage III",
+    "Ricochet II",
     "Runic Meridians",
-    "Flow Like Water",
-    "Step Like Mist",
-    "Flow State",
-    "Chaos Inoculation",
-    "Stormbreaker",
-    "Blurred Motion"
+    "Shattering Palm",
+    "Shock",
+    "Spectral Ward",
+    "Subterfuge Mask",
+    "Tempest Bell",
+    "Way of the Stonefist",
+    "Whirling Assault",
+    "Wind Dancer"
   ],
   "flow": [
     [
-      "[[Martial Adept]]",
-      "Every Combo gained is doubled"
+      "[[Whirling Assault]]",
+      "Clear and build Combo"
     ],
     [
-      "Combo skill + [[Ailith's Chimes]]",
-      "1 Power Charge per Combo spent"
+      "[[Tempest Bell]] + [[Ailith's Chimes]]",
+      "4 Combo spent = 4 Power Charges"
     ],
     [
-      "[[Falling Thunder]]",
-      "+100% damage, then +50% more per charge"
+      "[[Charged Staff]]",
+      "Spend charges once for a long lightning buff"
     ],
     [
-      "or [[Flicker Strike]]",
-      "+2 teleports per charge"
+      "Bell again → [[Falling Thunder]]",
+      "Spend the refill on projectiles"
     ]
   ],
   "mechanics": [
-    "[[Ailith's Chimes]] (about 18 ex) supports skills that expend Combo, for example [[Tempest Bell]] (needs 4 Combo). [[Martial Adept]] halves the time to fill it and speeds up Energy Shield Recharge per Combo spent.",
-    "[[Falling Thunder]] fires 3 projectiles per charge. [[Overflowing Power]] (<code>d=17</code>) adds one maximum charge, [[Disciplined Training]] (<code>d=17</code>) slows Combo loss.",
-    "Opened characters: TankDriverCoW (Lv98 [[Falling Thunder]], 5.7k Energy Shield, 71.7k EHP) and COCAOMONKAO (Lv99 [[Flicker Strike]], Chaos Inoculation, 188k EHP). Both take [[Martial Master]], [[Way of the Stonefist]] and [[Runic Meridians]]."
+    "<b>Damage.</b> [[Falling Thunder]] projectiles are the hit that matters: about 195k average per projectile against 25k for its slam (PoB2 starter, 5 charges counted, [[Charged Staff]] active). It fires 3 projectiles per charge; how many hit one target is not modelled, so do not multiply this into DPS.",
+    "<b>Charges are the ammunition.</b> Without Power Charges [[Falling Thunder]] fires no projectiles and loses its charge bonuses: 100% more damage if one was consumed and 50% more per charge. In PoB2 the projectile hit falls by 92%.",
+    "<b>Refill.</b> [[Tempest Bell]] needs 4 Combo. [[Ailith's Chimes]] (1.0.0: a Power Charge when expending Combo, previously 25% Surpassing Chance) turns that into 4 charges. [[Martial Adept]] gains one extra Combo every time you gain Combo, and [[Martial Master]] gains Combo from all Attack Hits.",
+    "<b>Charge count.</b> Base maximum 3, [[Overflowing Power]] adds 1. [[One with the Storm]]: Quarterstaff Skills that consume Power Charges count as consuming one more.",
+    "<b>Other skills, average hit.</b> [[Tempest Bell]] impact 11,307, [[Whirling Assault]] 5,193 per hit. The [[Charged Staff]] shockwave shows 0 in PoB2 and is not measured; removing the buff lowers the projectile hit by 10%. A Shocked target adds 20%.",
+    "<b>Buttons.</b> Packs: [[Whirling Assault]] until the Bell is ready, [[Tempest Bell]], [[Charged Staff]] if the buff is down, otherwise [[Falling Thunder]]. Boss: set up the buff first, then Whirling Assault → Bell → Falling Thunder."
   ],
   "caveats": [
-    "Both opened characters wear Mageblood and a Kalandra's Touch. Expect much lower numbers on a starter budget.",
-    "[[Flicker Strike]] cannot gain Power Charges while it runs. Refill between uses.",
-    "[[Runic Meridians]] takes ordinary Runes only: since 1.0.0 Socket-Bound runes do not fit, and Soul Cores and Idols never did."
+    "PoB2 assumes the [[Charged Staff]] buff and a full set of charges for [[Falling Thunder]] at once; in game that takes two refills.",
+    "Starter maximum physical hit is only about 3,800: do not stand in large physical slams.",
+    "Resistances are exactly 75% Fire, Cold and Lightning with no overcap; Chaos is 5% but [[Chaos Inoculation]] makes you immune.",
+    "Mana is tight: at gem level 19 [[Whirling Assault]] costs 116 and [[Falling Thunder]] 70 before support multipliers, against a 619 pool. Keep a mana flask.",
+    "[[Charge Regulation]] (44% of Falling Thunder players) consumes your charges over time and PoB2 showed no damage from it here, so the starter leaves it off.",
+    "[[Runic Meridians]] takes Runes only, and since 1.0.0 Socket-Bound runes (including Aldur's Legacy Runes) do not fit.",
+    "[[Flicker Strike]] cannot gain Power Charges while it runs; refill between uses."
   ],
   "profile": {
     "dmg": 4,
     "surv": 4,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
     "novelty": 1
   },
   "provenance": {
-    "source": "class-fill-2026-12-29",
+    "source": "class-fill-2026-12-29; full guide 2027-01-01",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/monk-martial-artist-ailith-falling-thunder-meta.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/monk-martial-artist-ailith-falling-thunder-meta.txt",
+    "buildFile": "monk-martial-artist-ailith-falling-thunder-meta.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: DrGrape",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/calyp1soo-9621/DrGrape",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: TankDriverCoW (chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GTX6974-9494/TankDriverCoW",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Moobat (chase gear)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ocram121212-5218/Moobat",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: COCAOMONKAO (Martial Artist L99, chase ref: Kalandra's Touch, Mageblood, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b8c",
       "kind": "pob"
-    },
-    {
-      "label": "TankDriverCoW (Lv98 Martial Artist)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GTX6974-9494/TankDriverCoW",
-      "kind": "ninja"
     },
     {
       "label": "COCAOMONKAO (Lv99 Martial Artist)",
@@ -114,73 +169,304 @@
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Falling Thunder",
+        "role": "Main damage",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Nova Projectiles",
+          "Elemental Armament II",
+          "Concentrated Area",
+          "Ricochet II",
+          "Elemental Penetration"
+        ],
+        "altGems": [
+          "Garukhan's Resolve",
+          "Heavy Projectiles II"
+        ],
+        "notes": "[[Nova Projectiles]] fires them in a circle (good for packs; fewer may reach a single boss). [[Elemental Armament II]] 25% more elemental attack damage. [[Concentrated Area]] 30% more area damage, drawback 50% less area. [[Ricochet II]] one extra chain from terrain. [[Elemental Penetration]] ignores 30% of resistance. [[Garukhan's Resolve]] needs 12 Combo per use and caps crit at 50%: at starter crit (22.5%) it measured 9% worse. [[Heavy Projectiles II]] measured 28% worse. 1.0.0: at 20% quality the bonus per charge is 30% (was 20%)."
+      },
+      {
+        "name": "Tempest Bell",
+        "role": "Charge refill and boss hit",
+        "meta": "Weapon set 1, 4 Combo",
+        "coreGems": [
+          "Ailith's Chimes",
+          "Magnified Area II",
+          "Cooldown Recovery II",
+          "Elemental Armament II"
+        ],
+        "altGems": [],
+        "notes": "[[Ailith's Chimes]] gives a Power Charge per Combo spent (one copy only). [[Magnified Area II]] 45% larger area. [[Cooldown Recovery II]] 40% faster cooldown. [[Elemental Armament II]] 25% more elemental damage. The Bell is destroyed after 10 Hits; ailments on it empower its shockwaves."
+      },
+      {
+        "name": "Charged Staff",
+        "role": "Buff, press between fights",
+        "meta": "Weapon set 1, needs 1+ Power Charge",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Perpetual Charge",
+          "Heightened Charges"
+        ],
+        "altGems": [],
+        "notes": "At gem level 19 adds 1 to 20 Lightning damage per consumed charge, 6 seconds per charge, plus a shockwave on Quarterstaff attacks. [[Prolonged Duration II]] 35% longer. [[Perpetual Charge]] 25% chance to keep each charge. [[Heightened Charges]] 25% chance to double the benefit. Using it again adds duration and damage."
+      },
+      {
+        "name": "Whirling Assault",
+        "role": "Clear and Combo",
+        "meta": "Weapon set 1",
+        "coreGems": [
+          "Rage III",
+          "Close Combat II",
+          "Blazing Critical",
+          "Magnified Area II",
+          "Elemental Armament II"
+        ],
+        "altGems": [
+          "Flicker Strike",
+          "Killing Palm"
+        ],
+        "notes": "[[Rage III]] Rage on melee hit and 10% faster attacks below maximum Rage. [[Close Combat II]] up to 30% more damage within 1 metre, nothing past 3.5 metres. [[Blazing Critical]] crits give your attacks 15% extra Fire for 5 seconds. [[Magnified Area II]] 45% larger. [[Elemental Armament II]] 25% more. 1.0.0: 1.5 s added attack time (was 1 s total), quality gives Stun Buildup. [[Flicker Strike]] (2 extra strikes per charge, not measured here; 1.0.0: later flickers reach 35% less far) competes for the same charges. [[Killing Palm]] gets charges from kills (1.0.0: 2-4 extra targets)."
+      },
+      {
+        "name": "Heralds and defences",
+        "role": "Reservation: 104 of 152 Spirit",
+        "meta": "Always on",
+        "coreGems": [
+          "Herald of Thunder",
+          "Herald of Ice",
+          "Wind Dancer",
+          "Ghost Dance"
+        ],
+        "altGems": [
+          "Charge Regulation"
+        ],
+        "notes": "[[Herald of Thunder]]: killing Shocked enemies releases bolts; linked [[Esh's Prowess]] (+1 level, about 1.5 div, skippable), [[Elemental Armament II]], [[Longshot II]] (up to 35% more beyond 7 m), [[Embitter]] (gained damage becomes Cold), [[Freeze]]. [[Herald of Ice]]: shattering explodes; [[Elemental Armament II]], [[Magnified Area II]], [[Cold Mastery]] (+1 level), [[Longshot II]], [[Shock]] (double shock chance). [[Wind Dancer]]: evasion stages, knockback when hit (1.0.0: no longer a melee attack); [[Freeze]] (50% more buildup), [[Cooldown Recovery II]]. [[Ghost Dance]] + [[Cooldown Recovery II]]: recovers Energy Shield when hit."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Lineage support",
+        "tier": "Buy first",
+        "choice": "[[Ailith's Chimes]], about 11 ex (2027-01-01)",
+        "alt": "—",
+        "notes": "Without it the loop has no refill."
+      },
+      {
+        "slot": "Weapon",
+        "tier": "Core",
+        "choice": "Rare Sinister Quarterstaff: flat Fire, Cold and Lightning damage, attack speed, crit chance, crit bonus; runes Greater Storm + Greater Desert",
+        "alt": "+3 to Level of all Melee Skills staff with Perfect runes: +17% projectile hit in PoB2",
+        "notes": "Needs Dex 104, Int 41. Rare price not checked."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "Rare Ancestral Tiara: Energy Shield, Cold and Lightning Resistance, crit; runes Greater Glacial + Greater Iron",
+        "alt": "—",
+        "notes": "Needs Int 115, the highest Int requirement."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Core",
+        "choice": "Rare Slipstrike Vest: Evasion, Fire and Cold Resistance, Deflection; 3× Greater Iron + Greater Glacial",
+        "alt": "—",
+        "notes": "Four rune sockets with [[Runic Meridians]]. [[Spectral Ward]] turns its Evasion into Energy Shield."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Rare gloves: flat Fire, Cold and Lightning to attacks, Lightning Resistance, Intelligence, attack speed; Greater Desert Rune",
+        "alt": "Well-rolled transformed gloves",
+        "notes": "[[Way of the Stonefist]] turns them into Fists of Stone, strengthens their mods and ignores their attribute requirements. The starter numbers use untransformed mods, so they are a low estimate."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Rare Cavalry Boots: movement speed, Evasion, Dexterity, Fire and Lightning Resistance; Greater Storm + Greater Adept",
+        "alt": "—",
+        "notes": ""
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Rare Solar Amulet: +Spirit, Energy Shield, melee skill level, all Elemental Resistances, crit bonus; anoint [[Subterfuge Mask]] (Ire → Suffering → Paranoia)",
+        "alt": "[[Greatsword]] anoint (Guilt → Disgust → Envy), top ladder pick at 32%, not measured",
+        "notes": "The four buffs need the extra Spirit."
+      },
+      {
+        "slot": "Rings and belt",
+        "tier": "Core",
+        "choice": "Rare Gold Ring / Iron Ring: flat elemental damage to attacks, Resistances, Strength, mana regeneration. Ornate Belt with 2 charm slots and Resistances",
+        "alt": "—",
+        "notes": "Strength 35 comes from 7 Strength supports."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Cheap",
+        "choice": "[[Nascent Hope]] (9 ex, Freeze) and [[Beira's Anguish]] (1 ex, Ignite)",
+        "alt": "—",
+        "notes": ""
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "3 rare Emeralds: elemental and attack damage, attack speed, crit bonus",
+        "alt": "[[Heart of the Well]] (65% of the ladder group, from 50 ex), [[Megalomaniac]] (from 173 ex), [[Prism of Belief]] (49%, price not checked)",
+        "notes": "Cached prices are for random copies; good rolls cost more."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Campaign",
+        "goal": "Speed and first Energy Shield and Evasion.",
         "nodes": [
           {
             "name": "Flow Like Water",
             "distance": "d=5",
-            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+            "note": "8% Skill Speed"
           },
           {
             "name": "Step Like Mist",
             "distance": "d=5",
-            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+            "note": "4% Movement Speed, mana regeneration"
           },
           {
-            "name": "Flow State",
+            "name": "Mindful Awareness",
             "distance": "d=7",
-            "note": "5% increased Skill Speed / 15% increased Mana Regeneration Rate"
+            "note": "24% Evasion and Energy Shield"
           },
           {
-            "name": "Chaos Inoculation",
-            "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
+            "name": "Crashing Wave",
+            "distance": "d=7",
+            "note": "35% increased damage after a recent crit"
           },
           {
-            "name": "Stormbreaker",
-            "distance": "d=19 · Anoint",
-            "note": "Anoint: Isolation → Despair → Guilt — 20% increased Damage for each type of Elemental Ailment on Enemy"
-          },
-          {
-            "name": "Blurred Motion",
-            "distance": "d=27 · Anoint",
-            "note": "Anoint: Despair → Paranoia → Ire — 5% increased Attack Speed / 10% increased Accuracy Rating / 30% increased Evasion Rating while moving"
+            "name": "Pure Energy",
+            "distance": "d=9",
+            "note": "30% Energy Shield"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (COCAOMONKAO, Martial Artist L99, chase ref: Kalandra's Touch, Mageblood, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b8c): 188,078 EHP (1 Life / 8,532 ES, 148 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Maps",
+        "goal": "Charges, damage and the Energy Shield base. Take Chaos Inoculation only once your Energy Shield is high.",
         "nodes": [
           {
-            "name": "Runic Meridians",
-            "distance": "Ascendancy",
-            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+            "name": "Killer Instinct",
+            "distance": "d=12",
+            "note": "40% attack damage on full life"
           },
+          {
+            "name": "Chaos Inoculation",
+            "distance": "d=16",
+            "note": "Life 1, immune to Chaos and Bleeding"
+          },
+          {
+            "name": "Overflowing Power",
+            "distance": "d=17",
+            "note": "+1 maximum Power Charge"
+          },
+          {
+            "name": "Beastial Skin",
+            "distance": "d=17",
+            "note": "100% more increased Evasion from Body Armour"
+          },
+          {
+            "name": "Spectral Ward",
+            "distance": "d=16",
+            "note": "Energy Shield from Body Armour Evasion"
+          }
+        ]
+      },
+      {
+        "stage": "Level 92 (115 points)",
+        "goal": "Finish the quarterstaff cluster. Embrace the Night (d=14) is a trap: it leaves you with no Spirit.",
+        "nodes": [
+          {
+            "name": "Martial Artistry",
+            "distance": "d=18",
+            "note": "Quarterstaff accuracy and crit bonus"
+          },
+          {
+            "name": "Whirling Assault",
+            "distance": "d=18",
+            "note": "8% Quarterstaff attack speed"
+          },
+          {
+            "name": "Chakra of Impact",
+            "distance": "d=19",
+            "note": "Damage per Combo consumed, up to 40%"
+          },
+          {
+            "name": "One with the Storm",
+            "distance": "d=21",
+            "note": "Consumes one extra Power Charge"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "All four nodes of the starter.",
+        "nodes": [
           {
             "name": "Way of the Stonefist",
             "distance": "Ascendancy",
-            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+            "note": "Stronger gloves"
           },
           {
             "name": "Martial Adept",
             "distance": "Ascendancy",
-            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+            "note": "One extra Combo per gain; -0.2 s Energy Shield recharge delay per Combo spent (60% of the ladder group)"
           },
           {
             "name": "Martial Master",
             "distance": "Ascendancy",
-            "note": "Allocated on COCAOMONKAO (Flicker Strike)."
+            "note": "Combo from all Attack Hits, kept across weapon sets (58%)"
+          },
+          {
+            "name": "Runic Meridians",
+            "distance": "Ascendancy",
+            "note": "+1 Helmet, +2 Body, +1 Gloves, +1 Boots rune sockets (75%)"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any quarterstaff with high damage, Falling Thunder, Whirling Assault, Tempest Bell. Before Chimes, get charges from Killing Palm.",
+        "result": "Learn the loop: build Combo, Bell, slam."
+      },
+      {
+        "tier": "Map entry (about 2 div with Esh's Prowess, rares extra)",
+        "items": "Ailith's Chimes (11 ex), Nascent Hope (9 ex), Beira's Anguish (1 ex), Greater runes (23 ex for the listed set): 44 ex in total. Optional Esh's Prowess (526 ex) makes 570 ex. Rare items: price not checked.",
+        "result": "PoB2 level 92: 75/75/75 Resistances, 3,802 Energy Shield, 44k EHP, Str/Dex/Int 48/150/145 against 35/147/115 required. Dexterity is tight: Wind Dancer needs 147."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Better quarterstaff (+3 melee levels, price not checked), then Heart of the Well (50 ex) and Megalomaniac (173 ex), both random copies.",
+        "result": "The weapon step measured +17% projectile hit with Perfect runes included."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Perfect Storm Rune (627 ex) and Perfect Iron Rune (626 ex), about 3.6 div together; spend the rest on rolled jewels, transformed gloves and rares (prices not checked). Try Garukhan's Resolve (287 ex) only after raising crit chance.",
+        "result": "Not measured as a full set. Ladder references: DrGrape 101k EHP; two with Mageblood and Kalandra's Touch 72k and 159k."
+      }
+    ],
+    "dontTake": [
+      "[[Ailith's Chimes]] or [[Charge Profusion II]] on [[Shattering Palm]] (seen on a reference player): the game data says neither can support it.",
+      "[[Embrace the Night]]: no Spirit, so no Heralds or [[Wind Dancer]].",
+      "[[Elemental Focus]] on [[Falling Thunder]]: its hits could no longer Shock or Ignite.",
+      "[[Elemental Weakness]] below gem level 18: at 17 it stops working at enemy level 78, and maps reach 82.",
+      "A Talisman second set with Rend and Pounce (DrGrape): optional and not measured; only 2% of Falling Thunder players use a Talisman."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Power Charge maximum and weapon rolls limit growth."
   }
 }

@@ -1,0 +1,742 @@
+{
+  "ascendancy": "Monk1",
+  "author": "PoE2 Build Atlas",
+  "description": "Spin with Whirling Assault to build Combo, drop Tempest Bell for Power Charges, then release them as Falling Thunder lightning projectiles.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Amulet\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Subterfuge Mask}\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{+40 to Spirit}\n<rgb(136, 136, 255)>{+66 to maximum Energy Shield}\n<rgb(136, 136, 255)>{36% increased maximum Energy Shield}\n<rgb(136, 136, 255)>{27% increased Critical Damage Bonus}\n<rgb(136, 136, 255)>{+13% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+1 to Level of all Melee Skills}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring1\nGold Ring}}\n\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{Adds 16 to 30 Fire damage to Attacks}\n<rgb(136, 136, 255)>{Adds 14 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{44% increased Mana Regeneration Rate}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Ring2\nIron Ring}}\n\n<rgb(136, 136, 255)>{Adds 1 to 4 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{Adds 16 to 30 Fire damage to Attacks}\n<rgb(136, 136, 255)>{Adds 14 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+26 to Strength}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Belt\nOrnate Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{12% reduced Charm Charges used}\n<rgb(136, 136, 255)>{+246 to Armour}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Seething Ultimate Mana Flask of the Endless}}\n\n<rgb(136, 136, 255)>{50% reduced Amount Recovered}\n<rgb(136, 136, 255)>{Instant Recovery}\n<rgb(136, 136, 255)>{44% increased Charges gained}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Beira's Anguish\nDousing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Ignited}\n<rgb(136, 136, 255)>{25% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Weapon1\nSinister Quarterstaff}}\n\n<rgb(184, 218, 241)>{Adds 13 to 16 Fire Damage}\n<rgb(184, 218, 241)>{Adds 1 to 30 Lightning Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(184, 218, 241)>{Bonded: 30% increased Magnitude of Shock you inflict}\n<rgb(136, 136, 255)>{Adds 78 to 120 Fire Damage}\n<rgb(136, 136, 255)>{Adds 64 to 98 Cold Damage}\n<rgb(136, 136, 255)>{Adds 6 to 183 Lightning Damage}\n<rgb(136, 136, 255)>{21% increased Attack Speed}\n<rgb(136, 136, 255)>{42% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{+18% to Critical Damage Bonus}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Helmet\nAncestral Tiara}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{+44 to maximum Energy Shield}\n<rgb(136, 136, 255)>{74% increased Energy Shield}\n<rgb(136, 136, 255)>{30% increased Energy Shield}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{22% increased Critical Hit Chance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter BodyArmour\nSlipstrike Vest}}\n\n<rgb(184, 218, 241)>{54% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +80 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +80 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{+221 to Evasion Rating}\n<rgb(136, 136, 255)>{86% increased Evasion Rating}\n<rgb(136, 136, 255)>{30% increased Evasion Rating}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{Gain Deflection Rating equal to 19% of Evasion Rating}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Gloves\nFists of Stone}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Fire Resistance}\n<rgb(136, 136, 255)>{Has +3 to Evasion Rating per 2 player levels; Has +1 to maximum Energy Shield per 2 player levels}\n<rgb(136, 136, 255)>{Adds 16 to 30 Fire damage to Attacks}\n<rgb(136, 136, 255)>{Adds 14 to 23 Cold damage to Attacks}\n<rgb(136, 136, 255)>{Adds 2 to 44 Lightning damage to Attacks}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{9% increased Attack Speed}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Nascent Hope\nThawing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{24% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Energy Shield Recharge starts on use}",
+      "inventory_id": "Flask1",
+      "slot_x": 4
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Starter Boots\nCavalry Boots}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Dexterity}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{74% increased Evasion Rating}\n<rgb(136, 136, 255)>{+102 to Evasion Rating}\n<rgb(136, 136, 255)>{+26 to Dexterity}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Falling Thunder Martial Artist: Tempest Bell Charge Build",
+  "passives": [
+    {
+      "id": "AscendancyMonk1Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "daze_7",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff7",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "variant_effect_id": 47471,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence69",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed4_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence85",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed30",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity6",
+      "weapon_set": 0
+    },
+    {
+      "id": "power_charges5",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield11",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Small3",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed5",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield21",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence10",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff8",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "variant_effect_id": 57480,
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity47",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence79",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "variant_effect_id": 51539,
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals12",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "variant_effect_id": 53229,
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals11",
+      "weapon_set": 0
+    },
+    {
+      "id": "criticals3",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments48",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence25",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "variant_effect_id": 37405,
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence78",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff9_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes28",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion24_",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1998",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery13",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield27",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion28",
+      "weapon_set": 0
+    },
+    {
+      "id": "passive_keystone_chaos_inoculation",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_damage3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "daze_2",
+      "weapon_set": 0
+    },
+    {
+      "id": "daze_19",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield9_",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff4",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield12",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence84",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "dexterity50",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence77",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments47",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity9",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield22",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield33",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes12",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1996",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "intelligence68",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion21",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Notable8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "attributes11",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion32",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield15",
+      "weapon_set": 0
+    },
+    {
+      "id": "power_charges8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes27",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack24",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield10",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion33",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff18",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield8",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity46",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence17",
+      "weapon_set": 0
+    },
+    {
+      "id": "ailments46",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence67",
+      "weapon_set": 0
+    },
+    {
+      "id": "shadow_monk_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield37",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield20",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity48",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Small2",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff15",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield37",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield31",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery6",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "variant_effect_id": 53541,
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield18",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff6",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield14",
+      "weapon_set": 0
+    },
+    {
+      "id": "stun_threshold_from_energy_shield19_",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield17",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot2002_",
+      "weapon_set": 0
+    },
+    {
+      "id": "daze_4",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield30",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack22",
+      "weapon_set": 0
+    },
+    {
+      "id": "power_charges4",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield_recovery8",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield36",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "variant_effect_id": 24890,
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion22",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff14",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_damage1",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion27",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "power_charges6_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Dexterity",
+      "id": "intelligence7",
+      "weapon_set": 0
+    },
+    {
+      "id": "daze_3",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield34_",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield10_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield11",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield28",
+      "weapon_set": 0
+    },
+    {
+      "id": "six704",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes41",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff10",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield35",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield7",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "attributes34",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed3",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield34",
+      "weapon_set": 0
+    },
+    {
+      "id": "unarmed1",
+      "weapon_set": 0
+    },
+    {
+      "id": "quarterstaff17",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "energy_shield16",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMonk1Notable1_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Intelligence",
+      "id": "dexterity7",
+      "weapon_set": 0
+    },
+    {
+      "id": "evasion_and_energy_shield32",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemFallingThunder",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemNovaProjectiles",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gem/SupportGemRicochetTwo",
+        "Metadata/Items/Gems/SupportGemFirePenetration"
+      ]
+    },
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gem/SkillGemTempestBell",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemAilithLineage",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemChargedStaff",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemPerpetualCharge",
+        "Metadata/Items/Gem/SupportGemTwofold"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemGlaciation",
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemEshsProwess",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemLongshotTwo",
+        "Metadata/Items/Gem/SupportGemEmbitter",
+        "Metadata/Items/Gems/SupportGemGlaciation"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemIngenuityTwo"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemColdMastery",
+        "Metadata/Items/Gems/SupportGemLongshotTwo",
+        "Metadata/Items/Gems/SupportGemConduction"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Weapon Set I",
+      "id": "Metadata/Items/Gems/SkillGemWhirlingAssault",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gems/SupportGemBlazingCritical",
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+      ]
+    }
+  ]
+}

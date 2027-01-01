@@ -3,8 +3,8 @@
   "id": "monk-acolyte-withering-eviscerate",
   "legacyId": null,
   "kind": "build",
-  "title": "Acolyte Eviscerate with Breach Flames",
-  "short": "A sword Monk: Greentusk makes every hit count as a Parry punish, Eviscerate jumps across the room, Breach flames add Chaos damage.",
+  "title": "Eviscerate Acolyte of Chayula: Greentusk Sword Monk Build",
+  "short": "Stab with Engage using Greentusk to gain Frenzy Charges, then press Eviscerate to teleport through enemies with Chaos strikes.",
   "classes": [
     "Monk"
   ],
@@ -18,92 +18,133 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "Pro Proof: the only sampled Monk plays it; sample too small (n=1 Monk sc_trade, 2026-12-27). Live ladder: 27,018 Acolytes of Chayula (2026-12-29), skill share not counted.",
+  "statusNote": "Full guide, not tested in game. Live ladder 2027-01-01: Greentusk + Eviscerate is 2,489 of 25,732 Acolytes of Chayula (9.7%). PoB2, level 92 starter: 77k average per Eviscerate strike with 10 Purple Flames, 10 Withered and 30 Rage assumed; 19k with no flames and no Withered bonus. 18.8k EHP, 75/75/75 Resistances.",
   "tags": [
-    "Pro Proof",
     "Sword",
+    "Frenzy Charges",
     "Remnants",
-    "Chaos Inoculation"
+    "Withered",
+    "Life"
   ],
   "primaryIcons": [
     "Eviscerate",
     "Greentusk",
-    "Into the Breach",
-    "Lucid Dreaming"
+    "Benevolence",
+    "Into the Breach"
   ],
   "keyUniques": [
-    "Greentusk"
+    "Greentusk",
+    "Benevolence"
   ],
   "entities": [
     "Monk",
     "Acolyte of Chayula",
     "Eviscerate",
     "Greentusk",
-    "Into the Breach",
-    "Lucid Dreaming",
-    "Engage",
-    "Rending Dash",
-    "Vorana's Siege",
-    "Close Combat II",
-    "Momentum",
-    "Chaos Attunement",
-    "Withering Touch",
-    "Sap of Nightmares",
-    "Morior Invictus",
     "Benevolence",
-    "Flow Like Water",
-    "Step Like Mist",
-    "Flow State",
-    "Chaos Inoculation",
-    "Withering Disintegration",
-    "Crystallised Immunities",
+    "Into the Breach",
+    "Engage",
+    "Tear Through Reality",
+    "Rending Dash",
+    "Whispers of the Damned",
+    "Wind Dancer",
+    "Ghost Dance",
+    "Charge Regulation",
+    "Execute III",
+    "Rageforged II",
+    "Close Combat II",
+    "Heightened Charges",
+    "Withering Touch",
+    "Chaos Attunement",
+    "Vorana's Siege",
+    "Momentum",
+    "Impale",
+    "Charge Profusion II",
+    "Rage III",
+    "Ancestral Call II",
+    "Magnified Area II",
+    "Esh's Radiance",
+    "Harmonic Remnants II",
+    "Abundant Remnants II",
+    "Bhatair's Vengeance",
+    "Cooldown Recovery II",
+    "Second Wind III",
+    "Direstrike II",
+    "Morior Invictus",
+    "Heart of the Well",
+    "Lucid Dreaming",
+    "Chayula's Gift",
     "Threads of Chaos",
-    "Waking Dream"
+    "Withering Disintegration",
+    "Chaos Inoculation",
+    "Blasphemy"
   ],
   "flow": [
     [
-      "[[Engage]] / [[Rending Dash]]",
-      "Frenzy Charges"
+      "[[Into the Breach]] (always on)",
+      "Walk over Purple Flames: 7% extra Chaos per stack, up to 10"
     ],
     [
-      "[[Eviscerate]]",
-      "3 strikes per charge, more on kills"
+      "[[Whispers of the Damned]]",
+      "Warcry before a dense pack or a rare"
     ],
     [
-      "[[Greentusk]]",
-      "All hits count as consuming Parried"
+      "[[Engage]] on [[Greentusk]] (set II)",
+      "Every Hit counts as consuming Parried: explosion and a Frenzy Charge"
     ],
     [
-      "[[Into the Breach]]",
-      "Purple flames: 7% extra Chaos each, up to 10"
+      "[[Eviscerate]] (set I)",
+      "Spends Frenzy Charges: 3 strikes per charge, killing blows add more"
+    ],
+    [
+      "[[Tear Through Reality]] / [[Rending Dash]]",
+      "Move, hit bosses, refill charges with Rending Dash"
     ]
   ],
   "mechanics": [
-    "[[Eviscerate]] adds more strikes when it kills (1 Normal, 2 Magic, 3 Rare or Unique), so dense maps feed it. Links seen: [[Vorana's Siege]], [[Close Combat II]], [[Momentum]], [[Chaos Attunement]], [[Withering Touch]].",
-    "[[Lucid Dreaming]] makes Remnants 50% stronger, [[Sap of Nightmares]] lets Leech work from Chaos damage.",
-    "The reference character has Chaos Inoculation, 9.6k Energy Shield and 71.6k EHP at level 98."
+    "<b>What deals the damage:</b> [[Eviscerate]] on weapon set I. It needs at least 1 Frenzy Charge, strikes 3 times per charge consumed, gets 5% more damage per previous strike, and cannot gain charges while it runs. Killing blows add strikes and widen the zone by 10% each, up to 100%.",
+    "<b>Why Greentusk:</b> in the main hand 'All Hits count as Consuming the Parried Debuff', so [[Engage]] gets its explosion and Frenzy Charge without a parry. Bind [[Engage]] to weapon set II, which holds [[Greentusk]]. On set I it only pays off against Parried enemies.",
+    "<b>Why Chaos:</b> [[Benevolence]] has Chaos Incarnate (100% of Attack Damage Converted to Chaos). That makes [[Withering Disintegration]] work: Withered you inflict also increases Chaos Hit Damage taken, and you deal no damage over time.",
+    "<b>Average hit in PoB2 (not DPS: strike count and cooldowns are not modelled):</b> Eviscerate 77k per strike, Tear Through Reality dash 95k (4 s cooldown), Engage explosion 53k and Engage stab 16k (both measured on set I), Rending Dash 33k. Eviscerate wins because one use strikes many times.",
+    "<b>How much depends on uptime:</b> without Purple Flames the Eviscerate hit drops 60.5%, without the Withered bonus 38.7%, without both 75.8% (77k to about 19k). PoB2 assumes 10 flames and 10 Withered stacks. One flame appears every 1.4 s and the buff lasts 8 s, so expect less than the maximum, mostly on bosses.",
+    "<b>Ascendancy:</b> Waking Dream grants [[Into the Breach]]. [[Lucid Dreaming]] with Choice of Power: Remnants you create have 50% increased effect, are collected from 50% further away, and all Flames are Purple. [[Chayula's Gift]]: +10% maximum Chaos Resistance, Chaos Resistance doubled, 20% of Physical damage taken as Chaos. [[Threads of Chaos]] with Weaving Cold: Chaos hits also build Freeze."
   ],
   "caveats": [
-    "The reference character wears Mageblood, [[Morior Invictus]] and [[Benevolence]]. Only [[Greentusk]] (about 5 ex) is needed for the mechanic.",
-    "The tree route for a sword Monk was not mapped yet. Check it in PoB before you start."
+    "Most of the damage is conditional: no Purple Flames and no Withered means about a quarter of the listed Eviscerate hit.",
+    "No Frenzy Charge, no [[Eviscerate]]. [[Charge Regulation]] also consumes charges over time; turn it off if you run dry on bosses.",
+    "Do not use [[Eviscerate]] on the [[Greentusk]] set: PoB2 shows 83% less damage there.",
+    "Physical maximum hit is only about 5.3k (Chaos about 20k). Nothing in the starter stops Bleeding; swap a charm for a Staunching Charm, or use a Stone Charm against Stun.",
+    "[[Benevolence]] share on the ladder was not listed. Its skill [[Tear Through Reality]] is on 48% of Greentusk + Eviscerate players, and 41% take Giant's Blood for two-handed swords. This guide follows the one-handed route.",
+    "Eviscerate was measured by average hit only. Rare item prices were not checked on Trade2."
   ],
   "profile": {
     "dmg": 4,
-    "surv": 4,
+    "surv": 3,
     "clear": 4,
-    "boss": 4,
+    "boss": 3,
     "budget": 4,
-    "novelty": 2
+    "novelty": 1
   },
   "provenance": {
     "source": "class-fill-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/monk-acolyte-withering-eviscerate.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/monk-acolyte-withering-eviscerate.txt",
+    "buildFile": "monk-acolyte-withering-eviscerate.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: Devll_Monge",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Dev_ll-7289/Devll_Monge",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: ShinkoConqueror (Life variant)",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/NegativeZerox-3853/ShinkoConqueror",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: 림크리트_ (Acolyte of Chayula L98, chase ref: Mageblood, tree only)",
       "url": "https://poe.ninja/poe2/pob/34b8b",
@@ -116,73 +157,327 @@
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Eviscerate",
+        "role": "Main damage (set I)",
+        "meta": "85 mana at level 20; needs a Frenzy Charge; required level 42",
+        "coreGems": [
+          "Execute III",
+          "Rageforged II",
+          "Close Combat II",
+          "Heightened Charges",
+          "Withering Touch"
+        ],
+        "altGems": [
+          "Chaos Attunement",
+          "Vorana's Siege"
+        ],
+        "notes": "[[Rageforged II]] spends 10 Rage for 35% more (removing it: -25.8%); Rage comes from [[Rage III]] on Engage. [[Close Combat II]] gives 30% more within 1 m, falling to nothing at 3.5 m (-15.1% without). [[Execute III]] is 30% more against Low Life enemies. [[Heightened Charges]]: 25% chance to double charge benefits (1.0.0, was 20%). [[Withering Touch]] applies the Withered that the keystone uses; since 1.0.0 it has no less-damage penalty. [[Chaos Attunement]] shows +7.1% in PoB2 only because PoB keeps 10 Withered stacks anyway. [[Vorana's Siege]] (5,680 ex, 16.5 div) is 25% more only against Isolated targets, which PoB2 did not count. Do not use [[Momentum]]: teleporting does not count as moving."
+      },
+      {
+        "name": "Engage",
+        "role": "Frenzy Charge generator (set II)",
+        "meta": "69 mana at level 20",
+        "coreGems": [
+          "Impale",
+          "Charge Profusion II",
+          "Rage III",
+          "Ancestral Call II",
+          "Magnified Area II"
+        ],
+        "altGems": [
+          "Esh's Radiance"
+        ],
+        "notes": "[[Impale]]: attack hits against Impaled targets extract it for added Physical damage; Impaling hits cannot extract. [[Charge Profusion II]]: 30% chance for an extra charge. [[Rage III]]: 5 Rage on melee hit. [[Ancestral Call II]]: boosted once every 3 s. [[Magnified Area II]]: 45% larger area. [[Esh's Radiance]] is on the reference player (4,773 ex, 13.8 div) and is not needed."
+      },
+      {
+        "name": "Into the Breach",
+        "role": "Damage buff from Waking Dream",
+        "meta": "No Spirit cost in the starter setup",
+        "coreGems": [
+          "Remnant Potency",
+          "Harmonic Remnants II",
+          "Abundant Remnants II"
+        ],
+        "altGems": [],
+        "notes": "Flames appear within 8.5 m every 1.4 s and fade after 25 s. [[Harmonic Remnants II]] collects from 60% further away, [[Abundant Remnants II]] gives a 35% chance for an extra Remnant, Remnant Potency gives 25% more effect (1.0.0, was 20%)."
+      },
+      {
+        "name": "Tear Through Reality",
+        "role": "Travel and burst, granted by Benevolence (set I)",
+        "meta": "4 s cooldown; item grants it at level 18 to 20",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "The dash gains 100% of damage as Fire and converts Physical to Chaos. From Ready Stance it opens a tear for 7 s."
+      },
+      {
+        "name": "Rending Dash",
+        "role": "Boss charge refill",
+        "meta": "About 2.9 s cooldown in this setup",
+        "coreGems": [
+          "Bhatair's Vengeance",
+          "Chaos Attunement",
+          "Cooldown Recovery II",
+          "Execute III"
+        ],
+        "altGems": [],
+        "notes": "Hitting Normal or Magic monsters gives 1 Frenzy Charge, Rare 2, Unique 3. It also Culls. [[Bhatair's Vengeance]] only works when you Freeze."
+      },
+      {
+        "name": "Whispers of the Damned",
+        "role": "Warcry",
+        "meta": "6 s cooldown, 85 mana at level 20",
+        "coreGems": [
+          "Magnified Area II",
+          "Cooldown Recovery II",
+          "Raging Cry",
+          "Prolonged Duration II",
+          "Second Wind III"
+        ],
+        "altGems": [],
+        "notes": "Links enemies so Chaos damage to one makes the others lose Life, and empowers attacks (1.0.0c: all attacks, including triggered). [[Second Wind III]] gives extra uses and recovers Life when the skill goes on cooldown, but has 40% less cooldown recovery, which [[Cooldown Recovery II]] (40% increased) only partly offsets."
+      },
+      {
+        "name": "Wind Dancer",
+        "role": "Defence aura, 30 Spirit",
+        "meta": "Gale Force triggers when you are hit",
+        "coreGems": [
+          "Chaos Attunement",
+          "Cold Attunement",
+          "Freeze",
+          "Impale"
+        ],
+        "altGems": [],
+        "notes": "10% more Evasion per stage, up to 3. Since 1.0.0 Gale Force is not a melee attack. The reference's Olroth's Hubris was removed: it costs Runic Ward."
+      },
+      {
+        "name": "Ghost Dance",
+        "role": "Recovery, 30 Spirit",
+        "meta": "Ghost Shrouds restore Energy Shield when you are hit",
+        "coreGems": [
+          "Cooldown Recovery II",
+          "Clarity I"
+        ],
+        "altGems": [],
+        "notes": "Keep [[Direstrike II]] and Her Declaration (65,311 ex on the reference) out: Direstrike needs Low Life and reserves more Spirit."
+      },
+      {
+        "name": "Charge Regulation",
+        "role": "Charge buff, 30 Spirit",
+        "meta": "Required level 59",
+        "coreGems": [],
+        "altGems": [],
+        "notes": "Buffs based on your charges, including Skill Speed with a Frenzy Charge (18-19% at gem levels 14-20 since 1.0.0), while consuming charges every few seconds. Spirit: 30 + 30 + 30 + Clarity I 10 = at most 100 before efficiency; PoB2 shows 90 of 140 reserved."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon set I, main hand",
+        "tier": "Starter",
+        "choice": "Rare Gothic Sword: added Physical and Cold, % Physical, +2 Melee Skill levels, attack speed, mana leech; 2 Greater Iron Runes",
+        "alt": "Two-handed swords with Giant's Blood (different route, not calculated)",
+        "notes": "Needs Str 49, Dex 69. Not priced. Runes 3 ex each."
+      },
+      {
+        "slot": "Weapon set I, off-hand",
+        "tier": "Buy first",
+        "choice": "Benevolence, 293 ex (0.8 div)",
+        "alt": "A second rare sword: PoB2 shows 79.7% less damage",
+        "notes": "Needs Str 44, Dex 62, level 54. Gives Chaos Incarnate and [[Tear Through Reality]]. Its Ignite bonus does nothing with this keystone."
+      },
+      {
+        "slot": "Weapon set II",
+        "tier": "Buy first",
+        "choice": "Greentusk in the main hand, 26 ex",
+        "alt": "None",
+        "notes": "Needs Str 11, Dex 15. The text that matters works only in the main hand. 1.0.1 added a Verisium Upgrade for it."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Starter, then 5 div",
+        "choice": "Rare Evasion/Energy Shield armour (Falconer's Jacket): Life, % Evasion and Energy Shield, three Resistances; 2 Greater Body Runes",
+        "alt": "Morior Invictus, 1,746 ex (5.1 div): PoB2 EHP 18.8k to 23.2k with 4 Greater Body Runes, same damage",
+        "notes": "Falconer's Jacket needs Dex 67, Int 67. Morior Invictus needs Str, Dex and Int 41; 67% of the ladder group wear it."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Starter",
+        "choice": "Rare Soaring Mask: Life, Evasion and Energy Shield, Resistances, Intelligence",
+        "alt": "Vestige of Darkness, 2 ex (reference, Str 59 and Int 59)",
+        "notes": "Needs Dex 59, Int 59. Rare helmets are on 91%."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Starter",
+        "choice": "Rare Runeforged Secured Wraps: Life, added Cold to attacks, +1 Melee Skill levels, Resistance, Dexterity",
+        "alt": "",
+        "notes": "Needs Dex 55, Int 55."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Starter",
+        "choice": "Rare Wanderer Shoes: 25% Movement Speed, Life, Resistances, Chaos Resistance",
+        "alt": "",
+        "notes": "Needs Dex 47, Int 47."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Starter",
+        "choice": "Rare Lapis Amulet: +40 Spirit, Life, +1 Melee Skill levels, Resistances, Dexterity; anoint The Frenzied Bear",
+        "alt": "",
+        "notes": "Anoint: Envy, Guilt, Fear. 30% of the ladder group use it. The Spirit suffices for all three buffs."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Starter",
+        "choice": "Two rare Prismatic Rings: Life, added Physical or Cold to attacks, Resistances, attributes, Chaos Resistance on one",
+        "alt": "Grip of Kulemak, 1 ex is the price of a bad copy (random mods)",
+        "notes": "Chayula's Gift doubles Chaos Resistance, so little is needed: the starter reaches 82%."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Starter or damage swap",
+        "choice": "Rare Heavy Belt: Life, Strength, Resistances, 2 Charm Slots",
+        "alt": "Coward's Legacy, 20 ex: +45.4% Eviscerate hit on Low Life, but EHP 18.8k to 9.3k and you are cursed with Despair",
+        "notes": "The reference wears Coward's Legacy. Take it only for easy content or with a much better defence."
+      },
+      {
+        "slot": "Charms",
+        "tier": "Starter",
+        "choice": "Nascent Hope 9 ex (Freeze) and Beira's Anguish 1 ex (Ignite)",
+        "alt": "Staunching Charm (Bleeding), Stone Charm (Stun)",
+        "notes": "The Fall of the Axe (394 ex, 1.1 div) is a luxury."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Plain Diamonds and Sapphires: Chaos damage, attack speed, Energy Shield, recovery",
+        "alt": "Heart of the Well (cached 50 ex is a random copy; 73% use it), Megalomaniac (173 ex, random notables)",
+        "notes": "Heroic Tragedy on the reference (1,766 ex) is random by seed and left out. No Trade2 check."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Monk start 44683)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Campaign",
+        "goal": "Attack speed, movement and charges first.",
         "nodes": [
           {
             "name": "Flow Like Water",
             "distance": "d=5",
-            "note": "8% increased Skill Speed / +5 to Dexterity and Intelligence"
+            "note": "8% Skill Speed, +5 Dex and Int"
           },
           {
             "name": "Step Like Mist",
             "distance": "d=5",
-            "note": "15% increased Mana Regeneration Rate / 4% increased Movement Speed / +5 to Dexterity and Intelligence"
+            "note": "4% Movement Speed, mana regeneration"
+          },
+          {
+            "name": "Mindful Awareness",
+            "distance": "d=7",
+            "note": "24% Evasion and 24% Energy Shield"
           },
           {
             "name": "Flow State",
             "distance": "d=7",
-            "note": "5% increased Skill Speed / 15% increased Mana Regeneration Rate"
-          },
-          {
-            "name": "Chaos Inoculation",
-            "distance": "d=16",
-            "note": "Maximum Life is 1; Immune to Chaos Damage and Bleeding"
-          },
-          {
-            "name": "Withering Disintegration",
-            "distance": "d=18",
-            "note": "Withered you inflict also increases Chaos Hit Damage Taken; You deal no Damage over Time"
-          },
-          {
-            "name": "Crystallised Immunities",
-            "distance": "d=29 · Anoint",
-            "note": "Anoint: Isolation → Isolation → Suffering — Gain immunity to an Elemental Ailment if you have more socketed Support Gems of one colour than any other:; • Red: Ignite; • Green: Shock; •…"
+            "note": "5% Skill Speed, mana regeneration"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (림크리트_, Acolyte of Chayula L98, chase ref: Mageblood, tree only)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b8b): 71,550 EHP (1 Life / 9,565 ES, 169 Spirit) — chase gear equipped, do not use for starter DPS/EHP ratings.",
+        "stage": "Maps",
+        "goal": "Damage clusters and the anoint.",
         "nodes": [
           {
-            "name": "Threads of Chaos",
-            "distance": "Ascendancy",
-            "note": "Allocated on 림크리트_ (Eviscerate)."
+            "name": "Frenetic",
+            "distance": "d=12",
+            "note": "35% damage if you consumed a Frenzy Charge in the past 8 s"
           },
           {
-            "name": "Sap of Nightmares",
-            "distance": "Ascendancy",
-            "note": "Allocated on 림크리트_ (Eviscerate)."
+            "name": "Killer Instinct",
+            "distance": "d=12",
+            "note": "40% attack damage on Full Life, 60% on Low Life"
           },
+          {
+            "name": "The Frenzied Bear",
+            "distance": "Anoint",
+            "note": "25% damage and 5% Skill Speed after consuming a Frenzy Charge, +10 Str"
+          }
+        ]
+      },
+      {
+        "stage": "Keystone, once Benevolence is equipped",
+        "goal": "Only useful when your hits are Chaos.",
+        "nodes": [
+          {
+            "name": "Withering Disintegration",
+            "distance": "d=18",
+            "note": "Withered also increases Chaos Hit damage taken; you deal no damage over time"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy",
+        "goal": "In this order.",
+        "nodes": [
           {
             "name": "Waking Dream",
             "distance": "Ascendancy",
-            "note": "Allocated on 림크리트_ (Eviscerate)."
+            "note": "Grants Into the Breach"
           },
           {
             "name": "Lucid Dreaming",
             "distance": "Ascendancy",
-            "note": "Allocated on 림크리트_ (Eviscerate)."
+            "note": "Choice of Power: all Flames Purple"
+          },
+          {
+            "name": "Chayula's Gift",
+            "distance": "Ascendancy",
+            "note": "Doubled Chaos Resistance, +10% maximum"
+          },
+          {
+            "name": "Threads of Chaos",
+            "distance": "Ascendancy",
+            "note": "Weaving Cold: Chaos hits build Freeze"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Any sword; [[Greentusk]] (26 ex) from level 10. Use [[Engage]] and [[Rending Dash]]; take Wind Dancer and Ghost Dance when available.",
+        "result": "Eviscerate opens at level 42. Keep Dexterity ahead: Wind Dancer asks for 147 at gem level 19."
+      },
+      {
+        "tier": "Map entry (about 1 div of uniques)",
+        "items": "[[Benevolence]] 293 ex at level 54, [[Greentusk]] on set II, two charms (10 ex), rare gear with Life and Resistances, [[Withering Disintegration]], [[Charge Regulation]] at level 59.",
+        "result": "75% Fire, Cold and Lightning Resistance. Str 80, Dex 147, Int 80. Rare prices not checked."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "Morior Invictus (1,746 ex, 5.1 div) with Greater Body Runes (4 ex each); use its Spirit and Resistances to free suffixes.",
+        "result": "EHP 18.8k to 23.2k in PoB2; damage unchanged."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "[[Vorana's Siege]] (5,680 ex, 16.5 div) or better swords and jewels; [[Heart of the Well]] after checking the rolls.",
+        "result": "Vorana's Siege counts only on Isolated targets; PoB2 did not measure its gain."
+      }
+    ],
+    "dontTake": [
+      "[[Chaos Inoculation]] (d=16) in this Life starter: Maximum Life becomes 1. 28% of the ladder group take it with Energy Shield gear.",
+      "Embrace the Night (d=14): you have no Spirit.",
+      "Arcane Archery (on the reference): it only lets you use a Wand with a Bow.",
+      "Poison or Ignite mods and the Festering Wounds notable: you deal no damage over time.",
+      "[[Momentum]] on [[Eviscerate]]: teleporting does not count as distance.",
+      "Herald of Ice and [[Blasphemy]] without more Spirit than the 140 of this starter."
+    ]
+  },
+  "scaling": {
+    "value": null,
+    "status": "limited",
+    "basis": null,
+    "note": "Damage upgrades depend on lineage supports and weapons that were not compared as one 20 div set."
   }
 }
