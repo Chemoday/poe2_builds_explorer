@@ -168,6 +168,7 @@ export function validateImportedPack(raw: unknown): { pack: BuildPack | null; er
         updatedAt: String((r.provenance as Record<string, unknown> | undefined)?.updatedAt || new Date().toISOString().slice(0, 10)),
         updatedBy: String((r.provenance as Record<string, unknown> | undefined)?.updatedBy || 'user-import'),
         pobCodePath: null,
+        buildFile: null,
       },
       deepGuide: (r.deepGuide && typeof r.deepGuide === 'object' ? r.deepGuide : null) as BuildCard['deepGuide'],
       detailLevel: 'brief',

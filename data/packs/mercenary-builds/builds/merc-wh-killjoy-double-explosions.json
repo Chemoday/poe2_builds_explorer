@@ -178,7 +178,8 @@
     "verifiedInGame": false,
     "updatedAt": "2026-12-31",
     "updatedBy": "atlas-sari",
-    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-killjoy-double-explosions.txt"
+    "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-killjoy-double-explosions.txt",
+    "buildFile": "merc-wh-killjoy-double-explosions.build"
   },
   "deepGuide": {
     "skills": [

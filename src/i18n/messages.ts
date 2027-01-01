@@ -69,6 +69,8 @@ export interface Messages {
   pobTreeSectionTitle: string
   pobTreeMissing: string
   pobLocalCodeLabel: string
+  downloadBuildBtn: string
+  downloadBuildTitle: string
   guideTabs: Record<'overview' | 'skills' | 'gear' | 'tree' | 'prog' | 'dont', string>
   coreGems: string
   altGems: string
@@ -325,6 +327,8 @@ export const MESSAGES: Messages = {
   pobTreeSectionTitle: 'PoB2 & Full Tree',
   pobTreeMissing: 'No poe.ninja PoB link attached yet.',
   pobLocalCodeLabel: 'Local PoB2 code:',
+  downloadBuildBtn: 'Download .build',
+  downloadBuildTitle: 'Download PoE2 in-game Build Planner (.build) file',
   guideTabs: {
     overview: 'Overview',
     skills: 'Skills & Links',

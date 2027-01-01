@@ -61,12 +61,35 @@ Only when you need real PoB2 numbers or a shareable import code:
 - If the build relies on a PoE2 `1.0.0–1.0.1` mechanic that PoB2 does not model cleanly (e.g. `Bloodmoon Crystals`, `Grasp of Undeath` at 1 HP, `Idle Hands`), state that explicitly in `statusNote` and keep `provenance.verifiedInGame = false`.
 - **Note on `poe.ninja` / `pobb.in`:** Do NOT upload or publish externally without user permission. If the user provides a `pobb.in` / `poe.ninja` PoB URL, add it to `referenceLinks` with `kind: "pob"`.
 
-### 5. Update Provenance & Verify
+### 5. Optional: Generate an In-Game `.build` File (`full` Cards Only)
+To expose a one-click **`Download .build`** button for the PoE2 in-game Build Planner (verified working in PoE2 `1.0.1` directly from `poe2brain` / `BuildExportPoE2.lua` — no format conversion needed for `support_skills` strings or `<rgb>` item markup):
+- **Prerequisites:** the card must have `detailLevel: "full"` (all 5 `deepGuide` sections populated) and a real PoB2 source (`data/pob/<build-id>.txt`, share code, or XML). Never attach `provenance.buildFile` to `brief` or `partial` cards.
+- **Generate offline in a temporary `atlas_*` slot** (never overwrite `main`; prefer offline generation over client-side JS so the bundle does not duplicate PoB2 ID tables):
+  ```bash
+  POE2=/home/chemoday/projects/poe2char/poe2brain/.venv/bin/poe2
+  SLOT="atlas_export_tmp"
+  $POE2 pob load data/pob/<build-id>.txt --slot "$SLOT" --json
+  $POE2 pob export --format .build --slot "$SLOT" --out data/build_files/<build-id>.build --json
+  rm -f ~/.cache/poe2brain/pob_slots/"$SLOT".xml ~/.cache/poe2brain/pob_slots/"$SLOT".checkpoints.json
+  ```
+  *(In `poe2 pob export`, `.build` / `build` / `ggg_build` are aliases for `ggg_json`.)*
+- **Clean up metadata** inside `data/build_files/<build-id>.build` (because `poe2 pob export` has no CLI flags for title/author/description):
+  - `name`: clear card title (e.g., `"<Build Name> (<Ascendancy>)"`)
+  - `author`: `"PoE2 Build Atlas"`
+  - `description`: the card's plain-English `short`
+  - Sanity-check that `ascendancy`, `passives` (array), `skills` (array), and `inventory_slots` look right for the card.
+- **Wire into the card:** set `"buildFile": "<build-id>.build"` inside `provenance`.
+  - Value must be a bare filename matching `^[a-zA-Z0-9][a-zA-Z0-9._-]*\.build$` (no directories, no `..`).
+  - `scripts/sync_entities.py` validates the filename and JSON object, copies referenced files **only for `detailLevel: "full"`** into `public/data/build_files/`, and deletes stale `.build` files from `public/data/build_files/` automatically. Never hand-edit `public/data/build_files/`.
+- **How the UI uses it:** `BuildShowcase.vue` computes `./data/build_files/<filename>` (strictly when `detailLevel === 'full'`) and renders **`Download .build`** both in the card header (`.sc-links-right`) and in the **`Tree (BFS)`** tab (`DeepGuideTabs.vue`). `validateImportedPack()` strips `buildFile` to `null` on user-imported packs.
+- **In-game verification rule:** do not flip `provenance.verifiedInGame` to `true` just because the `.build` file imports cleanly — only after the user confirms the build mechanics in game.
+
+### 6. Update Provenance & Verify
 - Update `provenance.updatedAt` (ISO date), `provenance.updatedBy` (agent name), and `provenance.patchVerified`.
 - Run:
   ```bash
   cd /home/chemoday/projects/poe2char/my_tools/build_atlas
   npm run verify
   ```
-- Check `0` missing entities/tokens, `11/11+` Vitest passing, and clean `vue-tsc` + `vite build`.
-- Commit **only** the modified build file (and optional `data/pob/<id>.txt`).
+- Check `0` missing entities/tokens, all Vitest checks passing (including `.build` integrity when `provenance.buildFile` is set), and clean `vue-tsc` + `vite build`.
+- Commit **only** the modified build file (plus optional `data/pob/<id>.txt`, `data/build_files/<id>.build`, `public/data/build_files/<id>.build`, and regenerated `public/data/*.json`).

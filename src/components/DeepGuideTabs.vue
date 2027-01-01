@@ -3,6 +3,7 @@ import type { Messages } from '../i18n/messages'
 import type { DeepGuide, EntityEntry, GuideTab } from '../types/atlas'
 import type { DisplayReferenceLink } from '../utils/referenceLinks'
 import RichText from './RichText.vue'
+import UiIcon from './UiIcon.vue'
 
 defineProps<{
   guide: DeepGuide
@@ -10,6 +11,7 @@ defineProps<{
   entities: Record<string, EntityEntry>
   pobLinks?: DisplayReferenceLink[]
   pobCodePath?: string | null
+  buildFileDownload?: { href: string; filename: string } | null
   m: Messages
 }>()
 
@@ -63,7 +65,17 @@ const tabOrder: GuideTab[] = ['overview', 'skills', 'gear', 'tree', 'prog', 'don
     <div v-else-if="tab === 'tree'" class="dg-panel">
       <div class="dg-card dg-pob-card">
         <div class="dg-role">{{ m.pobTreeSectionTitle }}</div>
-        <div v-if="pobLinks && pobLinks.length" class="dg-pob-actions">
+        <div v-if="(pobLinks && pobLinks.length) || buildFileDownload" class="dg-pob-actions">
+          <a
+            v-if="buildFileDownload"
+            :href="buildFileDownload.href"
+            :download="buildFileDownload.filename"
+            class="btn btn-sm ref-pob-btn"
+            :title="m.downloadBuildTitle"
+          >
+            <UiIcon name="action:download" />
+            <span>{{ m.downloadBuildBtn }}</span>
+          </a>
           <a
             v-for="ln in pobLinks"
             :key="ln.safeUrl"

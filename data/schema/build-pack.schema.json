@@ -147,7 +147,8 @@
         "verifiedInGame": { "type": "boolean" },
         "updatedAt": { "type": "string" },
         "updatedBy": { "type": "string" },
-        "pobCodePath": { "type": ["string", "null"] }
+        "pobCodePath": { "type": ["string", "null"] },
+        "buildFile": { "type": ["string", "null"] }
       }
     },
     "deepGuide": {

@@ -4,8 +4,8 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 
 ## Available Playbooks
 - **[Discover New Builds (Multi-Pass)](skills/discover-builds.md)** — given a class/ascendancy and rough idea, run multi-pass discovery across `poe2.sqlite`, `patch_feed`, `builds.sqlite`, and `poe2scout` cache, fact-check every combo, and add validated `BuildCard v1` JSON files.
-- **[Add Passive Tree / PoB2 Export](skills/add-passive-tree-pob.md)** — how to compute a shortest-path passive skeleton (`poe2.sqlite` BFS), verify attribute/Spirit/resist budgets, generate a local PoB2 export (`data/pob/<id>.txt`), and attach real `poe.ninja` / `pob` `referenceLinks`.
-- **[Enrich Brief / Partial Card](skills/enrich-build-card.md)** — how to pick a card from `public/data/incomplete_queue.json`, upgrade it from `brief`/`partial` to `full` (all 5 `deepGuide` sections), validate, and commit atomically.
+- **[Add Passive Tree / PoB2 Export](skills/add-passive-tree-pob.md)** — how to compute a shortest-path passive skeleton (`poe2.sqlite` BFS), verify attribute/Spirit/resist budgets, generate a local PoB2 export (`data/pob/<id>.txt`) and optional in-game `.build` file (`data/build_files/<id>.build`, `full` cards only), and attach real `poe.ninja` / `pob` `referenceLinks`.
+- **[Enrich Brief / Partial Card](skills/enrich-build-card.md)** — how to pick a card from `public/data/incomplete_queue.json`, upgrade it from `brief`/`partial` to `full` (all 5 `deepGuide` sections, optional `.build` download), validate, and commit atomically.
 
 ## Golden Rules
 1. **Default language:** UI, code, and skill docs are **English-only** (`lang="en"`); all PoE2 entity names are strictly **English**. Preserve existing Russian prose when editing migrated cards unless asked to translate.
@@ -14,7 +14,7 @@ This directory (`my_tools/build_atlas/`) hosts the unified Vue 3 + Vite + TypeSc
 4. **Always verify before finishing:** run `npm run verify` (`sync` + `vitest` + `vue-tsc` + `vite build` + `npm run seo` via `scripts/generate_seo.py`).
 5. **SEO metadata requirements (enforced by `scripts/generate_seo.py`):** every card `id` must be unique and match `^[a-z0-9][a-z0-9-]*$` (lowercase ASCII, digits, hyphens only); keep `short` non-empty in plain English (feeds `<meta name="description">`, OG, and JSON-LD); keep `provenance.updatedAt` in `YYYY-MM-DD` (feeds `sitemap.xml` `<lastmod>`); `status: "deprecated"` cards automatically get `noindex,follow` and are excluded from `sitemap.xml` and root links.
 6. **Patch drift awareness:** check `data/entity_overrides.json` and `~/.cache/poe2brain/patch_feed/notes.sqlite` for `1.0.0–1.0.1` updates before trusting stale `poe2.sqlite` tooltip lines.
-7. **Selective git commits only:** never run `git add -A`; stage only the exact files changed for the task (plus regenerated `public/data/*.json` only when their content actually changed).
+7. **Selective git commits only:** never run `git add -A`; stage only the exact files changed for the task (plus regenerated `public/data/*.json`, and `data/build_files/<id>.build` + `public/data/build_files/<id>.build` when changed).
 
 ## Unified Qualitative Rating Rubric (`profile`, `1–5` or `null`)
 - **Single-version rule:** all 6 axes evaluate the **same working starter version without chase luxuries** (`Mageblood` and `Headhunter` are never core). If a mandatory item > ~20 div defines the build, mark `Over budget` + `budget: 1`.

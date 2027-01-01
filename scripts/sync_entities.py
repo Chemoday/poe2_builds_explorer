@@ -28,10 +28,13 @@ DEFAULT_BOOK = Path(
     )
 )
 PACKS_DIR = ROOT / "data" / "packs"
+BUILD_FILES_DIR = ROOT / "data" / "build_files"
 OVERRIDES_PATH = ROOT / "data" / "entity_overrides.json"
 OUT_DIR = ROOT / "public" / "data"
+BUILD_FILES_OUT_DIR = OUT_DIR / "build_files"
 
 TOKEN_RE = re.compile(r"\[\[([^\]]+)\]\]")
+BUILD_FILE_RE = re.compile(r"^[a-zA-Z0-9][a-zA-Z0-9._-]*\.build$")
 DG_SECTIONS = ("skills", "gear", "treeStages", "progression", "dontTake")
 PROFILE_KEYS = ("dmg", "surv", "clear", "boss", "budget", "novelty")
 VALID_CLASSES = {
@@ -211,6 +214,22 @@ def validate_card(card: dict, pack_id: str, valid_asc: set[str]) -> list[str]:
                 errs.append(f"{cid}: invalid scaling.basis {bs!r}")
             if not isinstance(note, str):
                 errs.append(f"{cid}: scaling.note must be a string")
+    prov = card.get("provenance")
+    bf_name = prov.get("buildFile") if isinstance(prov, dict) else None
+    if bf_name is not None:
+        if not isinstance(bf_name, str) or ".." in bf_name or not BUILD_FILE_RE.match(bf_name):
+            errs.append(f"{cid}: provenance.buildFile {bf_name!r} must be a safe *.build filename")
+        else:
+            bf_path = BUILD_FILES_DIR / bf_name
+            if not bf_path.is_file():
+                errs.append(f"{cid}: provenance.buildFile missing at {bf_path.relative_to(ROOT)}")
+            else:
+                try:
+                    bf_obj = json.loads(bf_path.read_text(encoding="utf-8"))
+                    if not isinstance(bf_obj, dict):
+                        errs.append(f"{cid}: provenance.buildFile must be a JSON object")
+                except Exception as exc:
+                    errs.append(f"{cid}: provenance.buildFile invalid JSON: {exc}")
     return errs
 
 
@@ -519,6 +538,7 @@ def main() -> None:
     seen_ids: set[str] = set()
     errors: list[str] = []
     incomplete_queue: list[dict] = []
+    referenced_build_files: set[str] = set()
 
     for pack_file in sorted(PACKS_DIR.glob("*/pack.json")):
         pack_dir = pack_file.parent
@@ -538,6 +558,9 @@ def main() -> None:
             card["packId"] = pack_id
             rev = card.get("revision")
             card["revision"] = rev if (isinstance(rev, int) and not isinstance(rev, bool) and 1 <= rev <= 999) else 1
+            bf_name = (card.get("provenance") or {}).get("buildFile")
+            if level == "full" and isinstance(bf_name, str) and BUILD_FILE_RE.match(bf_name) and ".." not in bf_name:
+                referenced_build_files.add(bf_name)
             builds.append(card)
 
             ents, toks = collect_refs(card)
@@ -662,6 +685,21 @@ def main() -> None:
     ):
         if atomic_write_json(OUT_DIR / out_name, payload):
             data_changed = True
+
+    if referenced_build_files:
+        BUILD_FILES_OUT_DIR.mkdir(parents=True, exist_ok=True)
+        for bf_name in sorted(referenced_build_files):
+            src_bf = BUILD_FILES_DIR / bf_name
+            dst_bf = BUILD_FILES_OUT_DIR / bf_name
+            raw_bf = src_bf.read_bytes()
+            if not dst_bf.exists() or dst_bf.read_bytes() != raw_bf:
+                tmp_bf = dst_bf.with_suffix(dst_bf.suffix + ".tmp")
+                tmp_bf.write_bytes(raw_bf)
+                os.replace(tmp_bf, dst_bf)
+    if BUILD_FILES_OUT_DIR.is_dir():
+        for existing_bf in sorted(BUILD_FILES_OUT_DIR.glob("*.build")):
+            if existing_bf.name not in referenced_build_files:
+                existing_bf.unlink()
 
     manifest_body = {
         "schemaVersion": 1,

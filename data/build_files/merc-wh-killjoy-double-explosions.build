@@ -1,0 +1,716 @@
+{
+  "ascendancy": "Mercenary2",
+  "author": "PoE2 Build Atlas",
+  "description": "Jump into a pack and every landing slams up to four times in a row. Each kill then rolls the Witchhunter corpse explosion twice, so packs wipe themselves out.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Ultimate Life Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Ultimate Mana Flask}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Staunching Charm}}\n",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Sol Batter\nMolten Hammer}}\n\n<rgb(136, 136, 255)>{Adds 1 to 4 Physical Damage}\n<rgb(136, 136, 255)>{Adds 8 to 19 Fire Damage}\n<rgb(136, 136, 255)>{Adds 2 to 46 Lightning Damage}\n<rgb(136, 136, 255)>{+3 to Level of all Melee Skills}\n<rgb(136, 136, 255)>{Leeches 6.32% of Physical Damage as Mana}\n<rgb(136, 136, 255)>{+10 to Maximum Rage}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Decree of Acuity\nAncient Visor}}\n\n<rgb(136, 136, 255)>{207% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+32 to Dexterity}\n<rgb(136, 136, 255)>{Gain 22% of Evasion Rating as extra Armour}\n<rgb(136, 136, 255)>{You are Blind}\n<rgb(136, 136, 255)>{The Effect of Blind on you is reversed}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Damnation Guard\nGrand Targe}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+12 to Strength}\n<rgb(136, 136, 255)>{+151 to maximum Life}\n<rgb(136, 136, 255)>{89% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+35% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+34% of Armour also applies to Elemental Damage}\n<rgb(136, 136, 255)>{+76 to Armour}\n<rgb(136, 136, 255)>{+74 to Evasion Rating}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Onslaught Jack\nDeath Mail}}\n\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(184, 218, 241)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+93 to Armour}\n<rgb(136, 136, 255)>{+93 to Evasion Rating}\n<rgb(136, 136, 255)>{+223 to maximum Life}\n<rgb(136, 136, 255)>{+35% to Fire Resistance}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+24% to Chaos Resistance}\n<rgb(136, 136, 255)>{41% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+49 to maximum Life}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Killjoy\nLinen Wraps}}\n\n<rgb(136, 136, 255)>{85% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{25% increased Critical Damage Bonus}\n<rgb(136, 136, 255)>{Flasks do not recover Life}\n<rgb(136, 136, 255)>{On-Kill Effects happen twice}\n<rgb(136, 136, 255)>{Gain 30 Life per enemy killed}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Thunderstep\nStudded Boots}}\n\n<rgb(136, 136, 255)>{86% increased Evasion Rating}\n<rgb(136, 136, 255)>{15% increased Movement Speed}\n<rgb(136, 136, 255)>{+13 to Dexterity}\n<rgb(136, 136, 255)>{+35% to Lightning Resistance}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Thunderous Impact}\n<rgb(136, 136, 255)>{Skills which Leap into the air Trigger Thunderous Impact when you land}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(175, 96, 37)>{<b>{Surefooted Sigil\nJade Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Impact Force}\n<rgb(136, 136, 255)>{+13 to Dexterity}\n<rgb(136, 136, 255)>{+50 to maximum Life}\n<rgb(136, 136, 255)>{+12 to Dexterity}\n<rgb(136, 136, 255)>{+1 metre to Dodge Roll distance}\n<rgb(136, 136, 255)>{50% increased Evasion Rating if you've Dodge Rolled Recently}\n<rgb(136, 136, 255)>{Skills which leap into the air grant Agility when you land}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Vortex Grasp\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+24% to Cold Resistance}\n<rgb(136, 136, 255)>{26% increased Cold Damage}\n<rgb(136, 136, 255)>{+91 to maximum Life}\n<rgb(136, 136, 255)>{+118 to maximum Mana}\n<rgb(136, 136, 255)>{+27 to Strength}\n<rgb(136, 136, 255)>{+26 to Intelligence}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Doom Circle\nGold Ring}}\n\n<rgb(136, 136, 255)>{15% increased Rarity of Items found}\n<rgb(136, 136, 255)>{24% increased Fire Damage}\n<rgb(136, 136, 255)>{+92 to maximum Life}\n<rgb(136, 136, 255)>{+118 to maximum Mana}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}\n<rgb(136, 136, 255)>{37% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{+19% to Chaos Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Golem Lock\nDouble Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{27% increased Charm Charges gained}\n<rgb(136, 136, 255)>{+97 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+31% to Cold Resistance}\n<rgb(136, 136, 255)>{+40% to Lightning Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Double Pop Leaper (Killjoy + Zealous Inquisition Witchhunter)",
+  "passives": [
+    {
+      "id": "armour_and_evasion25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes8_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion20_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion40",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes18",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes46",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks10",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small7",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks21",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion27",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion23",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed13_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength76",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks15",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion10",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small6",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded4",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning25",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveJusticeScaleActive",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed2_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded13",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks2",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion11",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks28",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks10",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion19",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable6",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength83",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks7",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks18",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist94",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning_penetration14",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion2",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion4",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength50",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength27",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength32",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity77",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning35",
+      "weapon_set": 0
+    },
+    {
+      "id": "rage3",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength82",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small5",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength81",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock_mitigation5",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed33",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded15",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded17_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength31",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed45",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded24",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed4",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion7",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity73",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion5",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Notable7",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded6",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion18",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1993_",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks20",
+      "weapon_set": 0
+    },
+    {
+      "id": "rage6",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded14",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning26_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength80",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack38_",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire57",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion12",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion3",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion14__",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion16",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks11",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack34",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks4",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed28",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning24",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks1",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning27",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks14",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist87",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion17",
+      "weapon_set": 0
+    },
+    {
+      "id": "lightning_penetration16",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion9",
+      "weapon_set": 0
+    },
+    {
+      "id": "rage1",
+      "weapon_set": 0
+    },
+    {
+      "id": "rage42",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes45",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "dexterity13",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "attributes64",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed35",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Small1",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack31",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary2Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack23_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion28",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed43",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength40_",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_",
+      "weapon_set": 0
+    },
+    {
+      "id": "rage2",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire55",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock_mitigation6_",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength86",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist86",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion26",
+      "weapon_set": 0
+    },
+    {
+      "id": "shock_mitigation10",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded10",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion21",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks22",
+      "weapon_set": 0
+    },
+    {
+      "id": "jewel_slot1982",
+      "weapon_set": 0
+    },
+    {
+      "id": "fire56",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion13",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion8",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded9",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack32_",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks5",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "area_attacks31",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion6",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set": 0
+    },
+    {
+      "additional_text": "Allocate Strength",
+      "id": "strength79",
+      "weapon_set": 0
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed1",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack21",
+      "weapon_set": 0
+    },
+    {
+      "id": "elemental_attacks3",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion22",
+      "weapon_set": 0
+    },
+    {
+      "id": "being_surrounded7",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 19 | Both",
+      "id": "Metadata/Items/Gems/SkillGemTriggeredThunderousImpact",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemLightningInfusion",
+        "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+        "Metadata/Items/Gems/SupportGemLightningMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 20 | Both",
+      "id": "Metadata/Items/Gem/SkillGemAscendancySorceryWard",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemColdMastery"
+      ]
+    },
+    {
+      "additional_text": "Level 7, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+        "Metadata/Items/Gem/SupportGemHolyDescent",
+        "Metadata/Items/Gems/SupportGemInspirationTwo",
+        "Metadata/Items/Gems/SupportGemRageThree",
+        "Metadata/Items/Gem/SupportGemXibaquasRending"
+      ]
+    },
+    {
+      "additional_text": "Level 19, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemBerserk"
+    },
+    {
+      "additional_text": "Level 12, 20% Quality | Both",
+      "id": "Metadata/Items/Gem/SkillGemAttrition"
+    },
+    {
+      "additional_text": "Level 12, 20% Quality | Both",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder"
+    },
+    {
+      "additional_text": "Level 20 | Weapon Set I",
+      "id": "Metadata/Items/Gem/SkillGemParry"
+    }
+  ]
+}

@@ -72,4 +72,20 @@ describe('public/data integrity', () => {
       expect(card?.referenceLinks?.length ?? 0, `sorc #${lid}`).toBeGreaterThan(0)
     }
   })
+
+  it('ships valid .build downloads only for full cards that reference them', () => {
+    const all = packs.flatMap((p) => p.builds)
+    const withBuildFile = all.filter((b) => b.provenance?.buildFile)
+    expect(withBuildFile.length).toBeGreaterThanOrEqual(1)
+    for (const b of withBuildFile) {
+      expect(b.detailLevel, `${b.id} must be full`).toBe('full')
+      const bf = b.provenance.buildFile as string
+      expect(bf).toMatch(/^[a-zA-Z0-9][a-zA-Z0-9._-]*\.build$/)
+      const fullPath = path.join(DATA, 'build_files', bf)
+      expect(fs.existsSync(fullPath), `${b.id} missing ${fullPath}`).toBe(true)
+      const parsed = JSON.parse(fs.readFileSync(fullPath, 'utf-8')) as Record<string, unknown>
+      expect(Array.isArray(parsed.passives), `${b.id} passives`).toBe(true)
+      expect(Array.isArray(parsed.skills), `${b.id} skills`).toBe(true)
+    }
+  })
 })

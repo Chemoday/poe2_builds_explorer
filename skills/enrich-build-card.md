@@ -29,6 +29,13 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 5. **`dontTake`** — array of plain strings (with optional `[[Entity]]` tokens)
    - Keystones, uniques, supports, or patch `1.0.0–1.0.1` changes that actively break the build.
 
+## Optional: In-Game `.build` Download (`full` Cards Only)
+If the card has a verified PoB2 export (`data/pob/<build-id>.txt` or a real reference code/XML), attach a downloadable PoE2 in-game Build Planner file so the `Download .build` button appears in the card header and the `Tree (BFS)` tab:
+- Generate `data/build_files/<build-id>.build` via the step-by-step recipe in [add-passive-tree-pob.md](add-passive-tree-pob.md#5-optional-generate-an-in-game-build-file-full-cards-only) (uses a temporary `atlas_*` PoB2 slot and `poe2 pob export --format .build`).
+- Set `provenance.buildFile` to `"<build-id>.build"` (safe filename only, no path prefix or `..`). Never attach `buildFile` to `brief` or `partial` cards — `sync_entities.py` only publishes files for `detailLevel: "full"` and `tests/dataIntegrity.test.ts` enforces this.
+- Keep `provenance.verifiedInGame: false` unless the user explicitly verifies the build mechanics in game (importing a `.build` file alone does not verify mechanics).
+- Do not hand-copy files into `public/data/build_files/`; `npm run sync` / `npm run verify` validates JSON, copies referenced files, and prunes stale `.build` files automatically.
+
 ## Formatting & Validation Rules
 - Wrap entity names in `[[Entity Name]]` (strictly English) so hover tooltips attach cleanly.
 - Inline `<b>`, `<i>`, `<code>`, `**bold**`, and `` `code` `` are rendered safely by `RichText.vue` (no `v-html`).
@@ -39,6 +46,6 @@ Use this playbook to upgrade cards listed in `public/data/incomplete_queue.json`
 - Run `npm run verify` — confirm:
   - `SYNC OK` with `0` missing entities/tokens;
   - `fullCount` incremented by `+1` and `incomplete_queue.json` shrunk by `-1` (per card);
-  - Vitest + `vue-tsc` + `vite build` all green;
+  - Vitest + `vue-tsc` + `vite build` all green (if `provenance.buildFile` is set, confirms it exists under `public/data/build_files/` with valid `passives` and `skills` arrays and belongs to a `full` card);
   - `SEO OK:` passes with updated `dist/builds/<id>/index.html` and zero `SEO WARN:` lines (`skills` and `gear` from `deepGuide` are injected into the static HTML page; priority bumps from `0.6` to `0.8` in `sitemap.xml`).
-- Commit only the updated card file (`data/packs/<packId>/builds/<build-id>.json`) and regenerated `public/data/*.json` if tracked.
+- Commit only the updated card file (`data/packs/<packId>/builds/<build-id>.json`), optional `data/pob/<build-id>.txt`, optional `data/build_files/<build-id>.build` + `public/data/build_files/<build-id>.build`, and regenerated `public/data/*.json` if tracked.

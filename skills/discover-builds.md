@@ -112,7 +112,7 @@ Before writing any card, try to **break** every synergy:
    - Use **`kind: "build"`**.
    - Use unified **`profile`**: `{ dmg, surv, clear, boss, budget, novelty }` (`1..5 | null` — follow the **Unified Qualitative Rating Rubric** in [../SKILL.md](../SKILL.md); `brief` caps `novelty/dmg/boss/clear <= 4` without live/PoB2 proof).
    - Wrap referenced items, skills, supports, notables, keystones, and keywords in `[[Entity Name]]` (no raw unescaped HTML other than `<b>`, `<i>`, `<code>`).
-   - Set `provenance`: `{ source, patchVerified, verifiedInGame: false, updatedAt, updatedBy, pobCodePath: null }`.
+   - Set `provenance`: `{ source, patchVerified, verifiedInGame: false, updatedAt, updatedBy, pobCodePath: null, buildFile: null }` (only populate `buildFile` on `full` cards via [add-passive-tree-pob.md](add-passive-tree-pob.md#5-optional-generate-an-in-game-build-file-full-cards-only)).
    - Attach `referenceLinks` ONLY when extracted from real `builds.sqlite` / verified sources (`https://` only).
    - Leave `deepGuide: null` for `brief` cards (or populate all 5 sections for top 1–2 picks using [enrich-build-card.md](enrich-build-card.md) + [add-passive-tree-pob.md](add-passive-tree-pob.md)).
 3. Keep `data/packs/<packId>/pack.json` metadata (`updatedAt`, `description`) accurate.
@@ -140,7 +140,7 @@ Before writing any card, try to **break** every synergy:
    npm run verify
    ```
    This runs `sync`, `vitest`, `vue-tsc`, `vite build`, and `npm run seo` (`scripts/generate_seo.py`). Confirm `SEO OK:` prints the updated build page count, `noindex` count (deprecated only), and `sitemap.xml` URL count with zero `SEO WARN:` lines. Fix any missing entities, unlinked tokens, override warnings, SEO warnings/errors, or test failures before committing. (The root `meta description` build count is auto-updated in `dist/index.html` by `generate_seo.py`.)
-6. Stage and commit **only** the intended new/updated pack files, overrides (if changed), and regenerated `public/data/*.json` (never use `git add -A`).
+6. Stage and commit **only** the intended new/updated pack files, overrides (if changed), optional `data/build_files/<id>.build` + `public/data/build_files/<id>.build` (if a `full` card adds one), and regenerated `public/data/*.json` (never use `git add -A`).
 
 ---
 

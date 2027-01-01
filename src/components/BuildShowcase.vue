@@ -334,11 +334,26 @@ const showLocalPobPath = computed(
   () => isLocalhostRuntime() && Boolean(props.build.provenance.pobCodePath),
 )
 
+const BUILD_FILE_RE = /^[a-zA-Z0-9][a-zA-Z0-9._-]*\.build$/
+const buildFileDownload = computed<{ href: string; filename: string } | null>(() => {
+  if (props.build.detailLevel !== 'full') return null
+  const name = props.build.provenance.buildFile
+  if (!name || name.includes('..') || !BUILD_FILE_RE.test(name)) return null
+  return {
+    href: `./data/build_files/${encodeURIComponent(name)}`,
+    filename: name,
+  }
+})
+
 const avgScore = computed(() => scoreOf(props.build, 'total'))
 
 const groupedLinks = computed(() => groupReferenceLinks(props.build.referenceLinks))
 const hasHeaderLinks = computed(
-  () => groupedLinks.value.pob.length > 0 || groupedLinks.value.live.length > 0 || groupedLinks.value.guide.length > 0,
+  () =>
+    Boolean(buildFileDownload.value) ||
+    groupedLinks.value.pob.length > 0 ||
+    groupedLinks.value.live.length > 0 ||
+    groupedLinks.value.guide.length > 0,
 )
 const showActionsBar = computed(() => firebaseReady || hasHeaderLinks.value)
 
@@ -539,6 +554,16 @@ function classBadgeClass(cls: string): string {
         </div>
 
         <div v-if="hasHeaderLinks" ref="linksWrapEl" class="sc-links-right">
+          <a
+            v-if="buildFileDownload"
+            :href="buildFileDownload.href"
+            :download="buildFileDownload.filename"
+            class="btn btn-sm ref-pob-btn"
+            :title="m.downloadBuildTitle"
+          >
+            <UiIcon name="action:download" />
+            <span>{{ m.downloadBuildBtn }}</span>
+          </a>
           <template v-if="groupedLinks.pob.length === 1">
             <a
               :href="groupedLinks.pob[0].safeUrl"
@@ -666,6 +691,7 @@ function classBadgeClass(cls: string): string {
       :entities="entities"
       :pob-links="groupedLinks.pob"
       :pob-code-path="showLocalPobPath ? build.provenance.pobCodePath : null"
+      :build-file-download="buildFileDownload"
       :m="m"
       @set-tab="emit('setGuideTab', $event)"
     />

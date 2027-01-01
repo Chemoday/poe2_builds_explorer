@@ -89,6 +89,7 @@ export interface BuildProvenance {
   updatedAt: string
   updatedBy: string
   pobCodePath?: string | null
+  buildFile?: string | null
 }
 
 export interface SkillGuideItem {
