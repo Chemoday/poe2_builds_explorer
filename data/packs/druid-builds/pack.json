@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "druid-builds",
   "title": "Druid Atlas (Shaman & Oracle)",
-  "description": "23 Druid cards grounded in PoE2 1.0.0–1.0.1 and the local n=63 non-WIP builds.sqlite snapshot (Shaman 46 sc_trade; Oracle 16 sc_trade + 1 hc_ssf; user WIP Chemoruid excluded): 6 league-meta / pro-proof pillars, 13 hidden/off-meta synergies (Shapeshift, Plant, Storm, Bonded Runes/Idols, Spirit Vessel, Recoup, Unseen Path, Ravenous Swarm). Live poe.ninja not checked.",
+  "description": "24 Druid cards grounded in PoE2 1.0.0–1.0.1 and the local n=63 non-WIP builds.sqlite snapshot (Shaman 46 sc_trade; Oracle 16 sc_trade + 1 hc_ssf; user WIP Chemoruid excluded): 6 league-meta / pro-proof pillars, 13 hidden/off-meta synergies (Shapeshift, Plant, Storm, Bonded Runes/Idols, Spirit Vessel, Recoup, Unseen Path, Ravenous Swarm). Live poe.ninja not checked.",
   "patch": "1.0.0-1.0.1",
   "league": "Conquerors of Wraeclast",
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

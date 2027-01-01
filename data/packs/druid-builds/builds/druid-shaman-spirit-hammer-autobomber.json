@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "druid-shaman-spirit-hammer-autobomber",
+  "legacyId": null,
+  "kind": "build",
+  "title": "Spirit Is the Hammer (Marohi Erqi Shaman)",
+  "short": "Roll through a pack and it explodes. Your huge Spirit pool powers the hammer, so the passive tree can go into staying alive.",
+  "classes": [
+    "Druid"
+  ],
+  "ascendancies": [
+    "Shaman"
+  ],
+  "category": "physical",
+  "secondaryCategories": [
+    "elemental",
+    "trigger",
+    "tech"
+  ],
+  "round": "TH11",
+  "isNewPatch": true,
+  "status": "needs_test",
+  "statusNote": "Two known halves, one new combination. True Sleeper on the live ladder (poe.ninja, 2027-01-01): 0 characters of any class wear Marohi Erqi together with Threaded Light. Control: 527 of 4,938 Shamans pair Threaded Light with Crown of Eyes, 472 of them with Ancestral Cry, and the ones we opened swing Oro's Sacrifice. 240 characters of any class roll with Marohi Erqi, Concussive Runes and Trail of Caltrops, one of them a Shaman without Threaded Light. Nobody has tested this version in game. Key uniques cost about 0.4 div together (poe2scout, 2027-01-01). The rare items in our PoB2 model are invented, so their price is not checked.",
+  "tags": [
+    "Off-Meta",
+    "True Sleeper",
+    "Autobomber",
+    "Few Buttons",
+    "Spirit Stacking",
+    "Heavy Stun",
+    "Runic Ward",
+    "Rage",
+    "Two-Hand Mace",
+    "Low Budget"
+  ],
+  "referenceLinks": [
+    {
+      "label": "Original rolling engine by Lyrthos (Titan, without the Spirit part)",
+      "url": "https://mobalytics.gg/poe-2/profile/iron-dragon-51lmv4/builds/270ed239-0858-4a49-8bf4-ac3d8cdf6495",
+      "kind": "guide"
+    }
+  ],
+  "primaryIcons": [
+    "Marohi Erqi",
+    "Threaded Light",
+    "Crown of Eyes",
+    "Trail of Caltrops"
+  ],
+  "keyUniques": [
+    "Marohi Erqi",
+    "Threaded Light",
+    "Crown of Eyes",
+    "Treefingers",
+    "Bijouborne",
+    "Decree of Flight"
+  ],
+  "entities": [
+    "Druid",
+    "Shaman",
+    "Treefingers",
+    "Giant's Blood",
+    "Marohi Erqi",
+    "Threaded Light",
+    "Sacred Flow",
+    "Bijouborne",
+    "Idol of Maxarius",
+    "Rune of Liberation",
+    "Crown of Eyes",
+    "Furious Wellspring",
+    "Druidic Champion",
+    "Berserk",
+    "Legacy of Bristleboar",
+    "Trail of Caltrops",
+    "Concussive Runes",
+    "Armour Explosion",
+    "Overpowering Fury",
+    "Enduring Impact II",
+    "Armour Demolisher II",
+    "Ancestral Cry",
+    "Prolonged Duration II",
+    "Glorious Carnage",
+    "Remnants of Kalguur",
+    "Herald of Ash",
+    "Blasphemy",
+    "Elemental Weakness",
+    "Elemental Conflux",
+    "Scavenged Plating",
+    "Wisdom of the Maji",
+    "Greater Charging Rune",
+    "Oro's Sacrifice",
+    "Infernal Step"
+  ],
+  "flow": [
+    [
+      "1. Hammer and focus",
+      "[[Treefingers]] give [[Giant's Blood]] and remove the Strength requirement, so [[Marohi Erqi]] fits in one hand and [[Threaded Light]] in the other"
+    ],
+    [
+      "2. Collect Spirit",
+      "[[Sacred Flow]] gives 40 Spirit for each empty Charm slot. [[Bijouborne]], [[Idol of Maxarius]] in the body armour and [[Rune of Liberation]] in the mace open 6 slots: 240 Spirit. Use no Charms. The campaign, body armour and amulet bring the total to about 450"
+    ],
+    [
+      "3. Spirit becomes hammer damage",
+      "[[Threaded Light]] turns every 10 Spirit into 8-12% Spell Damage, reserved Spirit counts too. [[Crown of Eyes]] applies it to Attacks"
+    ],
+    [
+      "4. Rage that never falls",
+      "[[Furious Wellspring]] refills Rage without a single Hit, [[Druidic Champion]] is on the way. [[Berserk]] strengthens it, [[Legacy of Bristleboar]] in the body armour pays back the Life it burns"
+    ],
+    [
+      "5. Roll",
+      "[[Trail of Caltrops]] + [[Concussive Runes]], [[Armour Explosion]], [[Overpowering Fury]], [[Enduring Impact II]], [[Armour Demolisher II]]. A Caltrop hits, [[Marohi Erqi]] Heavy Stuns with the Opening Blow, a runic shockwave erupts"
+    ],
+    [
+      "6. Every step explodes",
+      "Press [[Ancestral Cry]] when its Glory is full, then just run. Supports: [[Concussive Runes]], [[Armour Explosion]], [[Prolonged Duration II]], [[Glorious Carnage]], [[Armour Demolisher II]]"
+    ],
+    [
+      "7. Spend the spare Spirit",
+      "[[Trail of Caltrops]], [[Remnants of Kalguur]], [[Herald of Ash]] and [[Berserk]] take 120. Add [[Blasphemy]] + [[Elemental Weakness]] (60), [[Elemental Conflux]] (60) and [[Scavenged Plating]] (30): 270 in total"
+    ],
+    [
+      "8. Pay with Runic Ward",
+      "Each shockwave costs about 31 Runic Ward at gem level 17. [[Wisdom of the Maji]] makes the Bonded part of [[Greater Charging Rune]] work: with two of them our model restores 85 Ward per second, about 2.7 waves"
+    ]
+  ],
+  "mechanics": [
+    "<b>Why Shaman.</b> 100% increased damage means little when you already have 1,000%. The point is that Spirit replaces the damage part of the passive tree. With both trees built for defence the Shaman wave is about 2.3 times bigger than on a Titan in the same items (PoB2 plus our estimate).",
+    "<b>Shockwave damage, our estimate.</b> We scaled the average PoB2 mace Hit against a level 81 map enemy to gem level 17: about 62,000 normally and 86,000 during [[Ancestral Cry]], when everything is Fire and [[Elemental Weakness]] and [[Elemental Conflux]] help. Each step deals about 40,000. A Normal monster has about 25,000-35,000 Life in endgame maps.",
+    "<b>PoB2, level 97, defensive tree, invented rares.</b> 36k EHP on maps and 14.6k against a pinnacle boss, 1,748 Life, 1,748 Energy Shield, 490 Runic Ward, Elemental Resistances 75-77%, Chaos 70%.",
+    "<b>Damage tree instead.</b> The same items reach about 133,000 per wave during [[Ancestral Cry]], but EHP falls to 28k and 11k.",
+    "<b>Against the meta version.</b> On the same Shaman one step with [[Marohi Erqi]] deals about 35% more than with [[Oro's Sacrifice]] at 3 Sacrificial Flames, and it stuns. You lose [[Infernal Step]], the big single-target button of that build."
+  ],
+  "caveats": [
+    "<b>Test this first.</b> We found no text that excludes the shockwave from [[Crown of Eyes]] and Rage, but nobody has confirmed it in game. Without the helmet modifier damage drops about 2.6 times. Compare one pack with and without the helmet.",
+    "<b>Bosses are weak.</b> A Unique enemy takes an Opening Blow only above 95% Life, and Curses have half effect on it. Without [[Oro's Sacrifice]] nothing guarantees an Ignite, so Glory for [[Ancestral Cry]] may build slowly.",
+    "<b>It is fragile.</b> The Witchhunter version of this engine has about twice the EHP. Take it if you want safety.",
+    "<b>Only one Legacy rune per character.</b> [[Legacy of Bristleboar]] uses the slot. Without it [[Berserk]] costs about 100 Life per second.",
+    "<b>No Runic Ward, no explosions.</b> The shockwave does not trigger when you cannot pay for it. 490 Ward is about 16 waves before regeneration.",
+    "<b>Watch Intelligence.</b> [[Trail of Caltrops]] and the curse gems ask for more than the tree gives. Keep [[Elemental Weakness]] near level 9 or put Intelligence on a ring.",
+    "<b>The tree is a draft</b> from a simple planner. We are still looking for better uses of the spare 180 Spirit and for more of it on jewels."
+  ],
+  "profile": {
+    "dmg": 4,
+    "surv": 3,
+    "clear": 4,
+    "boss": 2,
+    "budget": 4,
+    "novelty": 5
+  },
+  "scaling": {
+    "value": null,
+    "status": "not_calculable",
+    "basis": null,
+    "note": "PoB2 cannot calculate the runic shockwave. More Spirit and higher gem levels both raise it, but every gem level also raises the Runic Ward cost."
+  },
+  "provenance": {
+    "source": "shaman-high-spirit-discussion-2027-01-01",
+    "patchVerified": "1.0.1",
+    "verifiedInGame": false,
+    "updatedAt": "2027-01-01",
+    "updatedBy": "atlas-keno",
+    "pobCodePath": null,
+    "buildFile": null
+  },
+  "deepGuide": null
+}
