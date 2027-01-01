@@ -18,7 +18,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Theory with PoB2 numbers, not tested in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). Across all classes 15 of 523 sampled builds wear Kaom's Roots, and on two Titans Mountain's Wake is the main skill. Live ladder for Witchhunter: not verified yet. Every item of the starter was on Trade2 on 2026-12-31: about 1.6 div together, plus about 1.1 div for the anoint. Gems are not priced.",
+  "statusNote": "Theory with PoB2 numbers, not tested in game. Live ladder (poe.ninja, 2027-01-01): 0 of 1,270 Witchhunters wear Kaom's Roots. The boots with Mountain's Wake are known elsewhere: 271 characters across all classes, half of them Masters at Arms. So only the Witchhunter version is new. Characters were not opened. Every item of the starter was on Trade2 on 2026-12-31: about 1.6 div together, plus about 1.1 div for the anoint. Gems are not priced.",
   "tags": [
     "Off-Meta",
     "Concept",
@@ -144,7 +144,7 @@
     "source": "witchhunter-live-discussion-2026-12-31",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "updatedBy": "atlas-sari",
     "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-kaoms-roots-shield-walker.txt"
   },
@@ -438,5 +438,5 @@
       "Patch 1.0.0: [[Sorcery Ward]] is capped at 5,000 (was 32,000), so old 'huge Ward' guides are outdated. [[Brutality II]] now gives 30% extra Physical and halves Elemental damage."
     ]
   },
-  "revision": 3
+  "revision": 4
 }

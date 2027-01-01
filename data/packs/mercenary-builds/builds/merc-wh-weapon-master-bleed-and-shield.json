@@ -18,7 +18,7 @@
   "round": "TH11",
   "isNewPatch": true,
   "status": "needs_test",
-  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Not seen in sample (0/23 Witchhunter sc_trade in the local builds.sqlite, sample too small, 2026-12-31). Live ladder: not verified yet. Every item of the starter was on Trade2 on 2026-12-31: about 0.6 div together, plus about 1.1 div for the anoint. Gems are not priced. Price badges use poe2scout and can differ from these listings.",
+  "statusNote": "Theory with PoB2 numbers, nobody has tested it in game. Live ladder (poe.ninja, 2027-01-01): 46 of 1,270 Witchhunters (3.6%) take Weapon Master, 2 wear Marohi Erqi, and neither of those two has Weapon Master. Most Weapon Masters play Fire crossbows. Hammer of the Gods with another mace was not checked, so this is not called a True Sleeper. Characters were not opened. Every item of the starter was on Trade2 on 2026-12-31: about 0.6 div together, plus about 1.1 div for the anoint. Gems are not priced. Price badges use poe2scout and can differ from these listings.",
   "tags": [
     "Off-Meta",
     "Concept",
@@ -152,7 +152,7 @@
     "source": "witchhunter-live-discussion-2026-12-31",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "updatedBy": "atlas-sari",
     "pobCodePath": "my_tools/build_atlas/data/pob/merc-wh-weapon-master-bleed-and-shield.txt"
   },
@@ -469,5 +469,5 @@
       "Patch 1.0.0: the hammer's fall time can no longer be shortened, so old 'faster hammer' setups do not work."
     ]
   },
-  "revision": 5
+  "revision": 6
 }
