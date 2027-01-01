@@ -3,8 +3,8 @@
   "id": "witch-lich-eternal-life-essence-drain-meta",
   "legacyId": null,
   "kind": "build",
-  "title": "Eternal Life Essence Drain Lich",
-  "short": "High Energy Shield Lich: Life is frozen while Energy Shield is up, Essence Drain and Contagion kill the screen.",
+  "title": "Essence Drain Lich: Eternal Life Contagion Build",
+  "short": "Spread Essence Drain with Contagion, curse with Despair, and let Eternal Life lock your Life while Energy Shield lasts.",
   "classes": [
     "Witch"
   ],
@@ -18,7 +18,7 @@
   "round": "R1",
   "isNewPatch": false,
   "status": "partial",
-  "statusNote": "League Meta inside the local sample: 7/8 Lich sc_trade (fetched 2026-12-25 to 2026-12-27). Live ladder: 4,756 Liches (2026-12-29), archetype share not counted.",
+  "statusNote": "poe.ninja Softcore Trade, 2027-01-01: 2,056 of 4,476 Liches (46%) use Essence Drain, 2,032 (45%) with Despair. Starter numbers are PoB2 only; not tested in game; Trade2 rare prices not checked.",
   "tags": [
     "League Meta",
     "Chaos DoT",
@@ -31,56 +31,80 @@
     "Crystalline Phylactery"
   ],
   "keyUniques": [
-    "Atziri's Disdain",
-    "Nascent Hope"
+    "Atziri's Disdain"
   ],
   "entities": [
     "Witch",
     "Lich",
     "Essence Drain",
     "Contagion",
-    "Eternal Life",
-    "Crystalline Phylactery",
     "Despair",
-    "Whispers of Doom",
+    "Temporal Chains",
+    "Blasphemy",
+    "Soul Extraction",
+    "Dark Effigy",
     "Soulrend",
+    "Withering Presence",
+    "Convalescence",
+    "Eternal Life",
     "Soulless Form",
+    "Crystalline Phylactery",
+    "Rupture the Soul",
+    "Whispers of Doom",
+    "Doedre's Undoing",
     "Atziri's Disdain",
     "Nascent Hope",
+    "Hedgewitch Assandra's Rune of Wisdom",
     "Pure Energy",
+    "Raw Power",
     "Dampening Shield",
-    "Practiced Signs",
-    "Mana Blessing",
-    "Zarokh's Gift",
-    "Necromantic Conduit"
+    "Melding",
+    "Lingering Horror",
+    "Void",
+    "Wither Away",
+    "Dark Entries",
+    "Growing Peril",
+    "Chaos Inoculation"
   ],
   "flow": [
     [
-      "[[Contagion]] + [[Essence Drain]]",
-      "Chaos damage over time spreads through packs"
+      "[[Despair]] on the pack or boss",
+      "Lowers Chaos Resistance; [[Doedre's Undoing]] spawns Witchtoads there"
     ],
     [
-      "[[Despair]] + [[Whispers of Doom]]",
-      "Two Curses, lower Chaos Resistance"
+      "[[Contagion]], then [[Essence Drain]] on the same enemy",
+      "When it dies, both Debuffs and Curses spread within 1.7 metres"
     ],
     [
-      "[[Eternal Life]]",
-      "Life cannot change while Energy Shield holds"
+      "[[Dark Effigy]] and walk on",
+      "The totem bombards enemies that already have Chaos damage over time"
     ],
     [
-      "[[Crystalline Phylactery]]",
-      "Doubles the jewel placed in it"
+      "Rare or boss: [[Soulrend]], then channel [[Soul Extraction]]",
+      "Spends the Decay you stacked for a much larger hit of damage over time"
+    ],
+    [
+      "[[Convalescence]] when the Energy Shield is low",
+      "Starts recharge at once and stops it being interrupted"
     ]
   ],
   "mechanics": [
-    "7 of 8 sampled Liches play this: [[Essence Drain]] or [[Soulrend]] with [[Eternal Life]], [[Soulless Form]], [[Crystalline Phylactery]] and [[Whispers of Doom]] (<code>d=15</code>).",
-    "They reach 7.1k-12.3k Energy Shield and about 22k-35k EHP without Mageblood. One character shows 95.8k with it.",
-    "[[Soulless Form]] turns maximum Life into Mana Regeneration (6% per second), which is why a Life pool of 1.3k-1.9k is enough."
+    "Damage is Chaos damage over time. Starter in PoB2 (level 92, gems 19, 4 Withered stacks): [[Essence Drain]] 59.7k per second, [[Soulrend]] 33.5k while its 0.8 s debuff lasts, [[Soul Extraction]] 32.9k, [[Contagion]] 3.4k before its spread bonus.",
+    "[[Contagion]] deals 100% more damage per spread, up to 300%. [[Dark Effigy]], the Witchtoad explosions (Dark Consequences) and the [[Rupture the Soul]] explosion are not counted in these numbers.",
+    "[[Eternal Life]]: Your Life cannot change while you have Energy Shield. [[Soulless Form]]: no natural Mana Regeneration, regenerate Mana equal to 6% of maximum Life per second, and 10% of damage taken bypasses Energy Shield.",
+    "[[Crystalline Phylactery]] takes one non-Unique Basic Jewel and gives 100% increased effect of its bonuses. [[Rupture the Soul]]: cursed enemies you kill have a 33% chance to explode for a quarter of their maximum Life as Chaos damage.",
+    "[[Whispers of Doom]] (<code>d=15</code>) allows a second Curse: [[Temporal Chains]] runs as an aura through [[Blasphemy]], [[Despair]] is cast by hand. It also doubles Curse activation delay; Focused Curse cuts the delay by 50%.",
+    "Starter defences in PoB2: 25.7k EHP, 7,706 Energy Shield, 1,820 Life, Resistances 75/75/75 and 75 Chaos, maximum hit 12.1k Physical and 27.8k Chaos. Spirit 115 of 140 reserved.",
+    "Patch 1.0.0: [[Essence Drain]] went from 19.3-443.5 to 16.5-454.8 Chaos damage per second (levels 3-20); Withered now adds 5% damage over time taken per stack, up to 10."
   ],
   "caveats": [
-    "[[Soulless Form]] also lets 10% of damage bypass Energy Shield, and [[Eternal Life]] stops working once Energy Shield is gone.",
-    "Chaos damage hits Energy Shield twice as hard in PoE2, so Chaos Resistance is not optional.",
-    "Life costs are not free under [[Eternal Life]]: since 1.0.0c you cannot use a skill you cannot pay for."
+    "Once Energy Shield hits zero, [[Eternal Life]] stops protecting you and only about 1.8k Life is left.",
+    "20% of damage taken skips Energy Shield (10% from [[Soulless Form]], 10% from [[Atziri's Disdain]]). How this behaves in game with [[Eternal Life]] is not verified.",
+    "Bleeding and Poison have no separate answer here: the build relies on [[Eternal Life]] while Energy Shield holds. Freeze is handled by [[Nascent Hope]].",
+    "Since 1.0.0c you cannot use a skill with a Life cost that [[Eternal Life]] stops you from paying.",
+    "[[Soulrend]] comes at the level printed on the staff: the starter assumes level 18. Check that line before you buy.",
+    "The [[Decaying Hex]], [[Soul Extraction]] Decay bonus, [[Dark Effigy]] and Witchtoad damage are not verified in PoB2.",
+    "Patch 1.0.0 removed [[Convalescence]] from the Witch page of the Spirit gemcutting menu; how to get it on a Witch is not verified."
   ],
   "profile": {
     "dmg": 3,
@@ -94,11 +118,27 @@
     "source": "class-fill-2026-12-29",
     "patchVerified": "1.0.1",
     "verifiedInGame": false,
-    "updatedAt": "2026-12-29",
-    "updatedBy": "atlas-zira",
-    "pobCodePath": "my_tools/build_atlas/data/pob/witch-lich-eternal-life-essence-drain-meta.txt"
+    "updatedAt": "2027-01-01",
+    "updatedBy": "claude-sonnet",
+    "pobCodePath": "data/pob/witch-lich-eternal-life-essence-drain-meta.txt",
+    "buildFile": "witch-lich-eternal-life-essence-drain-meta.build"
   },
   "referenceLinks": [
+    {
+      "label": "poe.ninja: MaortisS",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/GwaihirWindlordEUR-3367/MaortisS",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Putrefactory",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Eqque-1599/Putrefactory",
+      "kind": "ninja"
+    },
+    {
+      "label": "poe.ninja: Juan_one",
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/juanpereira2-7483/Juan_one",
+      "kind": "ninja"
+    },
     {
       "label": "Proximate PoB2: Juan_one (Lich L97)",
       "url": "https://poe.ninja/poe2/pob/34b40",
@@ -110,95 +150,345 @@
       "kind": "ninja"
     },
     {
-      "label": "Juan_one (Lv97 Lich)",
-      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/juanpereira2-7483/Juan_one",
-      "kind": "ninja"
-    },
-    {
       "label": "StepLichImStuck (Lv92 Lich)",
       "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/HurricaneRunaan-4889/StepLichImStuck",
       "kind": "ninja"
     }
   ],
   "deepGuide": {
-    "skills": [],
-    "gear": [],
+    "skills": [
+      {
+        "name": "Essence Drain",
+        "role": "Main damage",
+        "meta": "96-98% of ladder group link it with Contagion",
+        "coreGems": [
+          "Swift Affliction II",
+          "Considered Casting",
+          "Acrimony",
+          "Deliberation",
+          "Chain III"
+        ],
+        "altGems": [
+          "Derange"
+        ],
+        "notes": "[[Swift Affliction II]]: 30% more damage over time, 10% less duration. [[Considered Casting]]: 35% more, 15% less Cast Speed (removing it costs 26%). [[Acrimony]]: 20% more and no enemy Life regeneration. [[Deliberation]]: 20% more, slower movement while casting. [[Chain III]]: +2 Chains for pack clear, 40% less Hit damage after chaining, adds no damage over time. [[Derange]] instead of Deliberation gives +8.3% but adds an Energy Shield cost equal to the Mana cost."
+      },
+      {
+        "name": "Contagion",
+        "role": "Spreader",
+        "meta": "Cast before Essence Drain",
+        "coreGems": [
+          "Unleash",
+          "Magnified Area II",
+          "Chaotic Freeze",
+          "Decay"
+        ],
+        "altGems": [
+          "Deliberation"
+        ],
+        "notes": "[[Unleash]] stores extra casts (repeats deal 50% less). [[Magnified Area II]]: 45% more radius. [[Chaotic Freeze]] adds Freeze from Chaos damage over time. [[Decay]] Support: 100% more Decay, 25% less damage."
+      },
+      {
+        "name": "Despair",
+        "role": "Curse, cast by hand",
+        "meta": "99% of ladder group",
+        "coreGems": [
+          "Heightened Curse",
+          "Decaying Hex",
+          "Focused Curse",
+          "Doedre's Undoing"
+        ],
+        "altGems": [
+          "Impending Doom"
+        ],
+        "notes": "Level 18+ or it does not work on level 82 monsters. Removing Despair costs 24% of Essence Drain damage. [[Doedre's Undoing]] (lineage support) adds Witchtoads that trigger Dark Consequences (68% of the ladder group use that skill). [[Impending Doom]] adds Doom Blast when cursed targets die (42% use Doom Blast)."
+      },
+      {
+        "name": "Blasphemy",
+        "role": "Curse aura with Temporal Chains",
+        "meta": "60 Spirit per Curse",
+        "coreGems": [
+          "Temporal Chains",
+          "Magnified Area II",
+          "Slow Potency"
+        ],
+        "altGems": [],
+        "notes": "[[Temporal Chains]] must be level 18+ (the reference player's level 13 gem stops at enemy level 66). Duration 8.4-9 s since 1.0.0."
+      },
+      {
+        "name": "Soul Extraction",
+        "role": "Rare and boss finisher",
+        "meta": "67% of ladder group",
+        "coreGems": [
+          "Chaos Mastery",
+          "Acrimony",
+          "Swift Affliction II"
+        ],
+        "altGems": [
+          "Deliberation"
+        ],
+        "notes": "Channelled cone, 3.8 metres. Removes Decay from enemies to deal much more damage; stack Decay first with [[Contagion]], [[Essence Drain]] and [[Decaying Hex]]."
+      },
+      {
+        "name": "Soulrend",
+        "role": "Granted by the Rending Staff",
+        "meta": "Weapon set 1 only",
+        "coreGems": [
+          "Acute Affliction",
+          "Deliberation",
+          "Acrimony",
+          "Derange",
+          "Chaos Mastery"
+        ],
+        "altGems": [],
+        "notes": "Piercing seeker with a 0.8 s debuff that removes Decay for much more damage. [[Acute Affliction]] gives 50% more damage over time to effects of 1 s or less. [[Derange]] adds Energy Shield cost. A Wand setup loses this skill (50% of the ladder group use a Staff, 43% Wand and Focus)."
+      },
+      {
+        "name": "Dark Effigy",
+        "role": "Totem, extra damage",
+        "meta": "92-93% of ladder group",
+        "coreGems": [
+          "Overabundance I",
+          "Urgent Totems I",
+          "Controlled Destruction",
+          "Withering Touch"
+        ],
+        "altGems": [
+          "Chaos Mastery"
+        ],
+        "notes": "Totem lasts 8 s. [[Overabundance I]]: +1 totem, 50% less duration. [[Controlled Destruction]] removes Critical Hits. Mana cost was cut by 70% in 1.0.0."
+      },
+      {
+        "name": "Withering Presence",
+        "role": "Spirit aura (30)",
+        "meta": "94% of ladder group",
+        "coreGems": [],
+        "altGems": [
+          "Ravenous Swarm"
+        ],
+        "notes": "Withers enemies near you. Our numbers assume 4 stacks. [[Ravenous Swarm]] (30% of ladder group) needs 30 Spirit; the starter has only 25 spare."
+      },
+      {
+        "name": "Convalescence",
+        "role": "Energy Shield button (30 Spirit)",
+        "meta": "82% of ladder group",
+        "coreGems": [
+          "Prolonged Duration II",
+          "Cooldown Recovery II",
+          "Efficiency II",
+          "Shifting Rapid Casting"
+        ],
+        "altGems": [],
+        "notes": "Starts Energy Shield recharge at once and protects it from interruption. 30 s cooldown; cannot be used at full Energy Shield."
+      }
+    ],
+    "gear": [
+      {
+        "slot": "Weapon",
+        "tier": "Buy first",
+        "choice": "Rare Rending Staff: 72% more Spell Damage, Gain 46% of Damage as Extra Fire Damage, +3 to Chaos Spell Skills, Decay, Withered Magnitude, lower requirements",
+        "alt": "+5 Chaos levels with 56% extra damage (upgrade)",
+        "notes": "Grants [[Soulrend]] (reference: level 18). Needs 60 Int before the reduced requirements. Runes: [[Hedgewitch Assandra's Rune of Wisdom]] (+1 Spell levels, 48 ex) and Greater Iron Rune. Set 1 is the only set used."
+      },
+      {
+        "slot": "Helmet",
+        "tier": "Core",
+        "choice": "[[Atziri's Disdain]] (Gold Circlet), 1 ex",
+        "alt": "Rare Energy Shield helmet",
+        "notes": "68% of ladder group. Energy Shield from 10-15% of Life, but 10% of damage bypasses Energy Shield. Needs 58 Int."
+      },
+      {
+        "slot": "Amulet",
+        "tier": "Core",
+        "choice": "Rare Jade Amulet anointed [[Growing Peril]]: +40 Spirit, +1 Spell levels, Int, Chaos Resistance",
+        "alt": "+3 to Spell Skills (upgrade)",
+        "notes": "[[Growing Peril]]: 1% more increased Chaos damage over time per 1% capped Chaos Resistance. Liquid Melancholy, Suffering and Despair. 11% of ladder group anoint it; Spaghettification (19%) gives +3.9% damage but -7% Chaos Resistance, which we did not re-balance."
+      },
+      {
+        "slot": "Body Armour",
+        "tier": "Buy second",
+        "choice": "Rare Vile Robe: Energy Shield %, flat Energy Shield, Life, Cold, Lightning and Chaos Resistance, 20% quality",
+        "alt": "Max-roll Energy Shield robe",
+        "notes": "Needs 121 Int. Runes: Greater Desert and Greater Glacial."
+      },
+      {
+        "slot": "Gloves",
+        "tier": "Core",
+        "choice": "Rare Opulent Gloves: Energy Shield, Life, Fire, Lightning, Chaos Resistance",
+        "alt": "Gloves with Withered and Decay mods as on the reference",
+        "notes": "Needs 87 Int. The reference gloves carry a Decay-type mod and a Katla's Gloom rune (148 ex)."
+      },
+      {
+        "slot": "Boots",
+        "tier": "Core",
+        "choice": "Rare Sekhema Sandals: 25% movement speed, Energy Shield, resistances",
+        "alt": "More Chaos Resistance",
+        "notes": "Needs 108 Int."
+      },
+      {
+        "slot": "Rings",
+        "tier": "Core",
+        "choice": "Two rare rings: Chaos Damage, Life or Mana, resistances, Chaos Resistance, Cast Speed",
+        "alt": "Higher rolls",
+        "notes": "Life also feeds Mana regeneration through [[Soulless Form]]."
+      },
+      {
+        "slot": "Belt",
+        "tier": "Core",
+        "choice": "Rare Fine Belt with 2 Charm Slots: Life, resistances, Chaos Resistance",
+        "alt": "Darkness Enthroned (1 ex base, but the socketed runes are what cost)",
+        "notes": "The reference wears Darkness Enthroned."
+      },
+      {
+        "slot": "Charm",
+        "tier": "Core",
+        "choice": "[[Nascent Hope]] (9 ex) for Freeze",
+        "alt": "Cold damage charm",
+        "notes": "Nascent Hope starts Energy Shield recharge on use; 61% of ladder group. The reference wears a second Thawing Charm, which only duplicates the Freeze trigger."
+      },
+      {
+        "slot": "Jewels",
+        "tier": "Upgrade",
+        "choice": "Two Sapphires: Chaos Damage, maximum Energy Shield, Cast Speed",
+        "alt": "[[Prism of Belief]] or Pale Sovereign's Demand (1,197 ex or more)",
+        "notes": "Put the better one in [[Crystalline Phylactery]] for double effect."
+      }
+    ],
     "treeStages": [
       {
-        "stage": "BFS shortest-path skeleton (from Witch start 54447)",
-        "goal": "Shortest-path skeleton, not a finished Lv 90 tree — grab core keystones/notables first, then fill Life/ES, resists, Spirit, and attribute travel nodes.",
+        "stage": "Early points",
+        "goal": "Energy Shield and spell damage near the Witch start",
         "nodes": [
           {
             "name": "Pure Energy",
             "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "note": "30% increased maximum Energy Shield, +10 Int"
+          },
+          {
+            "name": "Raw Power",
+            "distance": "d=5",
+            "note": "20% increased Spell Damage, +10 Int"
           },
           {
             "name": "Dampening Shield",
             "distance": "d=7",
-            "note": "28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ail…"
+            "note": "28% Energy Shield; 12% of it added to Stun and Ailment Threshold"
+          }
+        ]
+      },
+      {
+        "stage": "Core",
+        "goal": "Second Curse and damage",
+        "nodes": [
+          {
+            "name": "Melding",
+            "distance": "d=10",
+            "note": "40% increased Energy Shield, 10% reduced Mana"
           },
           {
-            "name": "Practiced Signs",
-            "distance": "d=7",
-            "note": "8% increased Cast Speed"
-          },
-          {
-            "name": "Mana Blessing",
-            "distance": "d=8",
-            "note": "+20 to maximum Mana / 20% increased Mana Regeneration Rate"
+            "name": "Lingering Horror",
+            "distance": "d=12",
+            "note": "29% Chaos Damage, 15% duration"
           },
           {
             "name": "Whispers of Doom",
             "distance": "d=15",
-            "note": "You can apply an additional Curse; Double Activation Delay of Curses"
+            "note": "Second Curse, double activation delay"
           },
           {
-            "name": "Zarokh's Gift",
-            "distance": "disconnected · Anoint",
-            "note": "Anoint: Melancholy → Ferocity → Contempt — Sinister Jewel Socket"
+            "name": "Void",
+            "distance": "d=16",
+            "note": "29% Chaos Damage; cursed enemies -3% Chaos Resistance"
           }
         ]
       },
       {
-        "stage": "Observed reference snapshot (Juan_one, Lich L97)",
-        "goal": "builds.sqlite snapshot for Proximate PoB (34b40): 765,545 Combined DPS, 34,951 EHP (1,515 Life / 11,466 ES, 150 Spirit).",
+        "stage": "Endgame",
+        "goal": "Levels and Withered",
+        "nodes": [
+          {
+            "name": "Wither Away",
+            "distance": "d=20",
+            "note": "Enemies entering your Presence are Withered; 20% Withered Magnitude"
+          },
+          {
+            "name": "Dark Entries",
+            "distance": "d=20",
+            "note": "+1 to Level of all Chaos Skills"
+          },
+          {
+            "name": "Growing Peril",
+            "distance": "Anoint",
+            "note": "Melancholy, Suffering, Despair"
+          },
+          {
+            "name": "Jewel Socket",
+            "distance": "see PoB code",
+            "note": "Two Sapphires"
+          }
+        ]
+      },
+      {
+        "stage": "Ascendancy (8 points)",
+        "goal": "Soulless Form is on the path to Eternal Life",
         "nodes": [
           {
             "name": "Crystalline Phylactery",
             "distance": "Ascendancy",
-            "note": "Allocated on Juan_one (Essence Drain)."
+            "note": "Double-effect jewel"
           },
           {
-            "name": "Necromantic Conduit",
+            "name": "Rupture the Soul",
             "distance": "Ascendancy",
-            "note": "Allocated on Juan_one (Essence Drain)."
-          },
-          {
-            "name": "Eternal Life",
-            "distance": "Ascendancy",
-            "note": "Allocated on Juan_one (Essence Drain)."
+            "note": "33% chance to explode cursed kills; 68% of ladder group"
           },
           {
             "name": "Soulless Form",
             "distance": "Ascendancy",
-            "note": "Allocated on Juan_one (Essence Drain)."
-          }
-        ]
-      },
-      {
-        "stage": "Travel fill & Lv 60+ checklist",
-        "goal": "Open the Proximate PoB link to inspect exact passive pathing, gear, resist caps (75%+ Ele, Chaos >=60% or CI), Bleed/Poison mitigation, Spirit total, and attribute gates.",
-        "nodes": [
+            "note": "Mana from Life; 10% bypass"
+          },
           {
-            "name": "Pure Energy",
-            "distance": "d=5",
-            "note": "30% increased maximum Energy Shield / +10 to Intelligence"
+            "name": "Eternal Life",
+            "distance": "Ascendancy",
+            "note": "Take once your Energy Shield is large. Alternatives: Necromantic Conduit 20%, Eldritch Empowerment 11%"
           }
         ]
       }
     ],
-    "progression": [],
-    "dontTake": []
+    "progression": [
+      {
+        "tier": "Campaign",
+        "items": "Contagion from level 1, Essence Drain from 7; Temporal Chains (23), Blasphemy (27), Despair and Dark Effigy (32). Any rare staff with Chaos levels.",
+        "result": "Level by spreading with Contagion; take Crystalline Phylactery and Rupture the Soul first."
+      },
+      {
+        "tier": "Map entry",
+        "items": "Rare Energy Shield gear with resistances, Atziri's Disdain (1 ex), Nascent Hope (9 ex). Watch Int 147 for level 19 gems, Dex 45 for green supports.",
+        "result": "Cap Fire, Cold, Lightning at 75% before damage. Take Soulless Form and Eternal Life once Energy Shield is large."
+      },
+      {
+        "tier": "About 5 div",
+        "items": "The starter: +3 Chaos staff, Hedgewitch rune (48 ex), Doedre's Undoing (about 55-79 ex in cached data), Growing Peril anoint, Chaos Resistance to 75%. Uniques, rune and lineage support together are well under 1 div; rare prices not checked.",
+        "result": "PoB2: 59.7k Essence Drain per second, 25.7k EHP."
+      },
+      {
+        "tier": "About 20 div",
+        "items": "Staff with +5 Chaos levels, amulet with +3 Spell levels, gems 20 (rare prices not checked; may exceed 20 div). Later Pale Sovereign's Demand (1,197 ex or more) and Perfect Iron Rune (626 ex).",
+        "result": "PoB2: +134% Essence Drain damage for the staff and amulet pair. The full reference gear shows +204% and 31.5k EHP."
+      }
+    ],
+    "dontTake": [
+      "[[Chaos Inoculation]] (<code>d=16</code>): Maximum Life becomes 1, so [[Soulless Form]] gives almost no Mana.",
+      "Eldritch Battery: converts Energy Shield to Mana and removes the defence.",
+      "Barrier Invocation with Ice Nova (on the reference): a Cold nova adds nothing to a Chaos damage over time build.",
+      "A [[Temporal Chains]] or [[Despair]] gem below level 18: it stops working on endgame enemies.",
+      "Ravenous Swarm instead of [[Withering Presence]] unless you have the Spirit for both."
+    ]
+  },
+  "scaling": {
+    "value": 3,
+    "status": "rated",
+    "basis": "pob2",
+    "note": "Staff with +5 Chaos levels and +3 Spell amulet: 2.34x Essence Drain damage; price of these rares not checked."
   }
 }
